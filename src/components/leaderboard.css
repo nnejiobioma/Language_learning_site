@@ -351,6 +351,7 @@
 }
 
 .table-body {
+  position: relative; /* rows measure their place against this when ranks change */
   display: flex;
   flex-direction: column;
 }
@@ -359,9 +360,17 @@
   position: relative;
   padding: 0.85rem 1.5rem;
   border-bottom: 1px solid var(--border);
-  transition: background 0.15s ease, transform 0.15s ease;
-  animation: rowIn 0.4s ease both;
-  animation-delay: calc(min(var(--row, 0), 15) * 40ms);
+  transition: background 0.2s ease, box-shadow 0.2s ease;
+  opacity: 0;
+}
+
+/* Rows rise in as they scroll into view, a little after one another */
+.table-row.is-visible {
+  animation: rowIn 0.5s cubic-bezier(0.2, 0.8, 0.2, 1) var(--delay, 0ms) both;
+}
+
+.table-row.is-unranked {
+  opacity: 1;
 }
 
 .table-row:last-child {
@@ -370,7 +379,49 @@
 
 .table-row:hover {
   background: var(--surface-2);
+  box-shadow: inset 0 0 0 1px var(--border);
 }
+
+.table-row:hover .lb-avatar {
+  animation: avatarHop 0.5s ease;
+}
+
+.table-row:hover .rank-chip.gold,
+.table-row:hover .rank-chip.silver,
+.table-row:hover .rank-chip.bronze {
+  animation: medalWiggle 0.6s ease;
+}
+
+/* A row that just changed place flashes green (up) or amber (down) */
+/* (rowIn stays first in the list so it doesn't replay when the flash ends) */
+.table-row.is-visible.moved-up {
+  animation: rowIn 0.5s cubic-bezier(0.2, 0.8, 0.2, 1) var(--delay, 0ms) both, movedUp 1.6s ease;
+}
+
+.table-row.is-visible.moved-down {
+  animation: rowIn 0.5s cubic-bezier(0.2, 0.8, 0.2, 1) var(--delay, 0ms) both, movedDown 1.6s ease;
+}
+
+.rank-col {
+  position: relative;
+}
+
+.rank-move {
+  position: absolute;
+  left: 34px;
+  top: -6px;
+  padding: 1px 6px;
+  border-radius: 999px;
+  font-size: 0.68rem;
+  font-weight: 800;
+  line-height: 1.4;
+  color: #fff;
+  animation: movePop 3.5s ease both;
+  pointer-events: none;
+}
+
+.rank-move.up { background: #16a34a; }
+.rank-move.down { background: #d97706; }
 
 .table-row.top-1 { background: linear-gradient(90deg, rgba(245, 158, 11, 0.12), transparent 60%); }
 .table-row.top-2 { background: linear-gradient(90deg, rgba(148, 163, 184, 0.16), transparent 60%); }
@@ -379,6 +430,25 @@
 /* Your row: a green wash and an accent bar down the left edge */
 .table-row.current-user-row {
   background: var(--brand-soft);
+}
+
+/* Once it appears, a light sweeps across your row and its edge pulses */
+.table-row.current-user-row {
+  overflow: hidden;
+}
+
+.table-row.current-user-row.is-visible::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(100deg, transparent 30%, rgba(255, 255, 255, 0.45) 50%, transparent 70%);
+  transform: translateX(-100%);
+  animation: rowShine 1.3s ease 0.7s both;
+  pointer-events: none;
+}
+
+.table-row.current-user-row.is-visible::before {
+  animation: edgePulse 1.4s ease 0.8s 2;
 }
 
 .table-row.current-user-row::before {
@@ -495,6 +565,8 @@
 }
 
 .table-streak-wrap.is-hot svg {
+  animation: flameFlicker 1.6s ease-in-out infinite;
+  transform-origin: 50% 80%;
   color: #fff;
 }
 
@@ -526,8 +598,13 @@
   border-radius: inherit;
   background: linear-gradient(90deg, #22c55e, #facc15);
   transform-origin: left;
-  animation: barGrow 0.9s cubic-bezier(0.2, 0.8, 0.2, 1) both;
-  animation-delay: calc(min(var(--row, 0), 15) * 40ms + 0.2s);
+  transform: scaleX(0);
+  transition: width 0.7s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.table-row.is-visible .xp-bar span {
+  animation: barGrow 1s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+  animation-delay: calc(var(--delay, 0ms) + 0.2s);
 }
 
 /* Your own row before you have earned XP this week */
@@ -560,6 +637,50 @@
 @keyframes barGrow {
   from { transform: scaleX(0); }
   to { transform: scaleX(1); }
+}
+
+@keyframes avatarHop {
+  0%, 100% { transform: translateY(0); }
+  40% { transform: translateY(-5px) scale(1.06); }
+}
+
+@keyframes medalWiggle {
+  0%, 100% { transform: rotate(0); }
+  25% { transform: rotate(-12deg) scale(1.08); }
+  60% { transform: rotate(10deg) scale(1.08); }
+}
+
+@keyframes rowShine {
+  to { transform: translateX(100%); }
+}
+
+@keyframes edgePulse {
+  0%, 100% { box-shadow: none; }
+  50% { box-shadow: 0 0 14px 3px var(--brand); }
+}
+
+@keyframes movedUp {
+  0% { box-shadow: inset 0 0 0 999px rgba(34, 197, 94, 0.25); }
+  100% { box-shadow: inset 0 0 0 999px rgba(34, 197, 94, 0); }
+}
+
+@keyframes movedDown {
+  0% { box-shadow: inset 0 0 0 999px rgba(245, 158, 11, 0.22); }
+  100% { box-shadow: inset 0 0 0 999px rgba(245, 158, 11, 0); }
+}
+
+@keyframes movePop {
+  0% { opacity: 0; transform: translateY(6px) scale(0.6); }
+  10% { opacity: 1; transform: translateY(0) scale(1.1); }
+  18% { transform: scale(1); }
+  85% { opacity: 1; }
+  100% { opacity: 0; }
+}
+
+@keyframes flameFlicker {
+  0%, 100% { transform: scale(1) rotate(0); }
+  30% { transform: scale(1.15) rotate(-6deg); }
+  60% { transform: scale(0.95) rotate(5deg); }
 }
 
 /* ---------- Smaller screens ---------- */
@@ -643,8 +764,29 @@
 @media (prefers-reduced-motion: reduce) {
   .podium-card,
   .podium-crown,
-  .table-row,
-  .xp-bar span {
+  .table-row.is-visible,
+  .table-row.is-visible.moved-up,
+  .table-row.is-visible.moved-down,
+  .table-row:hover .lb-avatar,
+  .table-row:hover .rank-chip.gold,
+  .table-row:hover .rank-chip.silver,
+  .table-row:hover .rank-chip.bronze,
+  .rank-move,
+  .table-row.is-visible .xp-bar span,
+  .table-streak-wrap.is-hot svg,
+  .table-row.current-user-row.is-visible::before {
     animation: none;
+  }
+
+  .table-row.current-user-row.is-visible::after {
+    display: none;
+  }
+
+  .table-row {
+    opacity: 1;
+  }
+
+  .xp-bar span {
+    transform: none;
   }
 }
