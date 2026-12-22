@@ -25,6 +25,60 @@
   margin-top: 0.35rem;
 }
 
+.leaderboard-reset {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  margin-top: 0.75rem;
+  padding: 0.3rem 0.8rem;
+  border-radius: 999px;
+  background: var(--brand-soft);
+  color: var(--brand-text);
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.leaderboard-note {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  margin: -1.5rem auto 0;
+  padding: 0.6rem 1rem;
+  max-width: 640px;
+  border-radius: 12px;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  color: var(--text-2);
+  font-size: 0.85rem;
+  text-align: center;
+}
+
+.leaderboard-note.is-error {
+  background: var(--danger-soft);
+  border-color: var(--danger-border);
+  color: var(--danger-text);
+}
+
+.leaderboard-empty {
+  padding: 2rem 1.5rem;
+  text-align: center;
+  color: var(--text-2);
+  font-size: 0.95rem;
+}
+
+/* Your own row before you have earned XP this week */
+.table-row.is-unranked {
+  grid-template-columns: 80px 1.5fr 2fr;
+}
+
+.unranked-hint {
+  grid-column: 3 / -1;
+  color: var(--text-2);
+  font-size: 0.85rem;
+  text-align: right;
+}
+
 /* Podium */
 .podium-row {
   display: flex;
@@ -228,8 +282,15 @@
 
 @media (max-width: 768px) {
   .table-header-row,
-  .table-row {
+  .table-row,
+  .table-row.is-unranked {
     grid-template-columns: 50px 1fr 90px;
+  }
+
+  .unranked-hint {
+    grid-column: 1 / -1;
+    text-align: left;
+    margin-top: 0.4rem;
   }
 
   .th-cell.lang-col,
@@ -279,7 +340,8 @@
 
 @media (max-width: 520px) {
   .table-header-row,
-  .table-row {
+  .table-row,
+  .table-row.is-unranked {
     grid-template-columns: 36px 1fr 75px;
     padding: 0.75rem 0.65rem;
     font-size: 0.8rem;

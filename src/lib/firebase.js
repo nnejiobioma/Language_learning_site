@@ -22,7 +22,10 @@ import {
   updateDoc,
   onSnapshot,
   collection,
-  getDocs
+  getDocs,
+  query,
+  where,
+  limit
 } from 'firebase/firestore';
 
 const firebaseConfig = {
@@ -73,5 +76,8 @@ export {
   updateDoc,
   onSnapshot,
   collection,
-  getDocs
+  getDocs,
+  query,
+  where,
+  limit
 };

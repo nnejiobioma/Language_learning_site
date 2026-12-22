@@ -4,11 +4,12 @@ import React, { createContext, useContext, useState, useEffect } from 'react';
 import { useAuth } from './AuthContext';
 import { soundEngine } from '../lib/audio';
 import { getSavedLanguage, saveLanguagePreference } from '../lib/cookies';
+import { currentWeekId, effectiveStreak, nextStreak, publishLeaderboardEntry } from '../lib/progress';
 
 const GameContext = createContext(null);
 
 export function GameProvider({ children }) {
-  const { profile, saveProfileData: saveToCloud } = useAuth();
+  const { user, profile, saveProfileData: saveToCloud } = useAuth();
   // Game progress saves happen in the background; log failures instead of throwing.
   const saveProfileData = (fields) =>
     saveToCloud(fields).catch((err) => console.warn('Progress save failed:', err));
@@ -25,7 +26,17 @@ export function GameProvider({ children }) {
   // Sync state from profile
   const hearts = profile?.hearts ?? 5;
   const xp = profile?.xp ?? 0;
-  const streak = profile?.streak ?? 1;
+  const streak = effectiveStreak(profile?.streak, profile?.lastActive);
+  // XP earned since Monday (UTC); a new week starts from zero.
+  const weekId = currentWeekId();
+  const weeklyXp = profile?.weekId === weekId ? (profile?.weeklyXp || 0) : 0;
+
+  // XP goes to the total and to this week's league; the public leaderboard entry follows.
+  const saveProgress = (gain, extra = {}) => {
+    const fields = { xp: xp + gain, weeklyXp: weeklyXp + gain, weekId, ...extra };
+    saveProfileData(fields);
+    publishLeaderboardEntry(user?.uid, { ...profile, streak, ...fields }, currentLanguage);
+  };
   const completedLessons = profile?.completedLessons ?? [];
 
   useEffect(() => {
@@ -94,9 +105,7 @@ export function GameProvider({ children }) {
     }
 
     const totalGain = xpBonus + (newCombo > 2 ? 5 : 0);
-    saveProfileData({
-      xp: xp + totalGain,
-    });
+    saveProgress(totalGain);
     return totalGain;
   };
 
@@ -119,15 +128,16 @@ export function GameProvider({ children }) {
       ? completedLessons
       : [...completedLessons, lessonId];
 
-    const nextStreak = (streak || 0) + 1;
+    // The streak counts days with a finished lesson, not lessons.
+    const now = new Date();
+    const newStreak = nextStreak(profile?.streak, profile?.lastActive, now);
     const nextXp = (xp || 0) + earnedXp;
 
-    saveProfileData({
-      xp: nextXp,
-      streak: nextStreak,
+    saveProgress(earnedXp, {
+      streak: newStreak,
       completedLessons: nextCompleted,
       level: Math.floor(nextXp / 100) + 1,
-      lastActive: new Date().toISOString()
+      lastActive: now.toISOString()
     });
   };
 
@@ -148,6 +158,7 @@ export function GameProvider({ children }) {
       toggleSound,
       hearts,
       xp,
+      weeklyXp,
       streak,
       combo,
       completedLessons,
