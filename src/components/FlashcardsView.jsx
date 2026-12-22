@@ -4,13 +4,21 @@ import React, { useCallback, useEffect, useState } from 'react';
 import { useGame } from '../context/GameContext';
 import { LANGUAGES } from '../data/languages';
 import { soundEngine } from '../lib/audio';
-import { Volume2, ChevronLeft, ChevronRight, Check, Shuffle } from 'lucide-react';
+import { Volume2, ChevronLeft, ChevronRight, Check, Shuffle, Pencil, Plus } from 'lucide-react';
+import { useCanEditLessons, useSavedCards } from '../lib/lessonEditing';
+import FlashcardEditor from './FlashcardEditor';
 import './flashcards.css';
 
 export default function FlashcardsView() {
   const { currentLanguage } = useGame();
   const langData = LANGUAGES[currentLanguage] || LANGUAGES.pidgin;
-  const cards = langData.flashcards || [];
+
+  // Editors (the site's admin accounts) can edit and add cards.
+  const canEdit = useCanEditLessons();
+  const cards = useSavedCards(canEdit, currentLanguage, langData.flashcards || []);
+  const [cardEditor, setCardEditor] = useState(null);
+  const [editorToast, setEditorToast] = useState('');
+  const [focusCardId, setFocusCardId] = useState(null);
 
   const [currentIndex, setCurrentIndex] = useState(0);
   const [isFlipped, setIsFlipped] = useState(false);
@@ -25,6 +33,41 @@ export default function FlashcardsView() {
 
   const deckSize = filteredCards.length;
   const currentCard = filteredCards[currentIndex] || filteredCards[0];
+
+  // After a save: show the saved card. After deleting a group's last card: show all.
+  useEffect(() => {
+    if (!deckSize && selectedCategory !== 'All') {
+      setSelectedCategory('All');
+      setCurrentIndex(0);
+      return;
+    }
+    if (currentIndex >= deckSize && deckSize) setCurrentIndex(deckSize - 1);
+    if (focusCardId) {
+      const i = filteredCards.findIndex((c) => c.id === focusCardId);
+      if (i !== -1) {
+        setCurrentIndex(i);
+        setIsFlipped(false);
+        setFocusCardId(null);
+      }
+    }
+  }, [deckSize, selectedCategory, currentIndex, focusCardId, filteredCards]);
+
+  useEffect(() => {
+    if (!editorToast) return undefined;
+    const t = setTimeout(() => setEditorToast(''), 9000);
+    return () => clearTimeout(t);
+  }, [editorToast]);
+
+  const openCardEditor = (mode) =>
+    setCardEditor({
+      mode,
+      language: currentLanguage,
+      languageName: langData.name,
+      card: mode === 'edit' ? currentCard : null,
+      afterId: currentCard?.id,
+      categories: categories.filter((c) => c !== 'All' && c),
+      defaultCategory: selectedCategory !== 'All' ? selectedCategory : currentCard?.category || '',
+    });
 
   // Reset to the full deck when the language changes
   useEffect(() => {
@@ -88,7 +131,28 @@ export default function FlashcardsView() {
     return () => window.removeEventListener('keydown', onKey);
   }, [goNext, goPrev, toggleMastered, currentCard]);
 
-  if (!currentCard) return null;
+  if (!currentCard) {
+    if (!canEdit) return null;
+    return (
+      <div className="card-editor-row">
+        <p>This course has no flashcards yet.</p>
+        <button type="button" className="lesson-edit-btn" onClick={() => openCardEditor('new')}>
+          <Plus size={13} /> Add the first card
+        </button>
+        {cardEditor && (
+          <FlashcardEditor
+            target={cardEditor}
+            onClose={() => setCardEditor(null)}
+            onSaved={(message, savedId) => {
+              setCardEditor(null);
+              setEditorToast(message);
+              if (savedId) setFocusCardId(savedId);
+            }}
+          />
+        )}
+      </div>
+    );
+  }
 
   const isCurrentMastered = masteredIds.includes(currentCard.id);
   const masteredPct = cards.length ? (masteredIds.length / cards.length) * 100 : 0;
@@ -208,6 +272,38 @@ export default function FlashcardsView() {
           <span>Shuffle</span>
         </button>
       </div>
+
+      {canEdit && (
+        <div className="card-editor-row">
+          <button type="button" className="lesson-edit-btn" onClick={() => openCardEditor('edit')}>
+            <Pencil size={13} /> Edit this card
+          </button>
+          <button type="button" className="lesson-edit-btn" onClick={() => openCardEditor('new')}>
+            <Plus size={13} /> Add card
+          </button>
+        </div>
+      )}
+
+      {cardEditor && (
+        <FlashcardEditor
+          target={cardEditor}
+          onClose={() => setCardEditor(null)}
+          onSaved={(message, savedId, category) => {
+            setCardEditor(null);
+            setEditorToast(`${message} Everyone else sees it in about 2–3 minutes, once the site has rebuilt.`);
+            if (savedId) {
+              if (selectedCategory !== 'All' && category !== selectedCategory) setSelectedCategory(category);
+              setFocusCardId(savedId);
+            }
+          }}
+        />
+      )}
+      {editorToast && (
+        <div className="editor-toast" role="status">
+          <span>{editorToast}</span>
+          <button type="button" onClick={() => setEditorToast('')} aria-label="Dismiss">✕</button>
+        </div>
+      )}
 
       <p className="keyboard-hint" aria-hidden="true">
         <kbd>Space</kbd> flip · <kbd>←</kbd> <kbd>→</kbd> move · <kbd>M</kbd> mark learned

@@ -774,3 +774,136 @@
     bottom: calc(80px + env(safe-area-inset-bottom));
   }
 }
+
+/* Flashcard editor (FlashcardEditor.jsx): a dialog over the Cards tab */
+.fe-overlay {
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-4);
+  background: rgba(15, 23, 42, 0.55);
+}
+
+.fe-dialog {
+  display: flex;
+  flex-direction: column;
+  width: min(820px, 100%);
+  max-height: calc(100vh - 32px);
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-md);
+  overflow: hidden;
+}
+
+.fe-head,
+.fe-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding: var(--space-4) var(--space-5);
+  background: var(--surface);
+}
+
+.fe-head {
+  border-bottom: 1px solid var(--border);
+}
+
+.fe-head h2 {
+  margin: 2px 0 0;
+  font-family: var(--font-heading);
+  font-size: var(--text-lg);
+}
+
+.fe-foot {
+  border-top: 1px solid var(--border);
+}
+
+.fe-foot-right {
+  display: flex;
+  gap: var(--space-2);
+}
+
+.fe-body {
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+  gap: var(--space-5);
+  padding: var(--space-5);
+  overflow-y: auto;
+}
+
+.fe-preview {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.fe-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding: var(--space-5) var(--space-4);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+  text-align: center;
+}
+
+.fe-card.is-back {
+  background: var(--brand-soft);
+  border-color: var(--brand-border);
+}
+
+.fe-tag {
+  font-size: var(--text-xs);
+  font-weight: var(--weight-bold);
+  color: var(--text-3);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.fe-word {
+  font-family: var(--font-heading);
+  font-size: var(--text-xl);
+  word-break: break-word;
+}
+
+.fe-phon,
+.fe-example {
+  font-size: var(--text-sm);
+  color: var(--text-2);
+}
+
+.fe-error {
+  margin: 0 var(--space-5) var(--space-3);
+}
+
+/* Editor buttons under the flashcard (editors only) */
+.card-editor-row {
+  display: flex;
+  justify-content: center;
+  gap: var(--space-2);
+  margin-top: var(--space-3);
+}
+
+.card-editor-row .lesson-edit-btn {
+  padding: 8px 12px;
+}
+
+@media (max-width: 640px) {
+  .fe-overlay {
+    padding: 0;
+  }
+
+  .fe-dialog {
+    width: 100%;
+    max-height: 100vh;
+    height: 100%;
+    border-radius: 0;
+  }
+
+  .fe-body {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

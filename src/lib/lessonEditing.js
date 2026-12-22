@@ -201,17 +201,21 @@ async function editorApi(user, action, params) {
   return body;
 }
 
-export async function readLessonFile(user, path) {
+// Any content file (a lesson, or a course file for flashcards).
+export async function readContentFile(user, path) {
   const { data } = await editorApi(user, 'getEntry', { path });
   return JSON.parse(data);
 }
 
-export async function saveLessonFile(user, path, lesson, message) {
+export async function saveContentFile(user, path, content, message) {
   await editorApi(user, 'persistEntry', {
-    dataFiles: [{ path, raw: `${JSON.stringify(lesson, null, 2)}\n` }],
+    dataFiles: [{ path, raw: `${JSON.stringify(content, null, 2)}\n` }],
     options: { commitMessage: message },
   });
 }
+
+export const readLessonFile = readContentFile;
+export const saveLessonFile = saveContentFile;
 
 export async function deleteLessonFile(user, path, message) {
   await editorApi(user, 'deleteFiles', { paths: [path], options: { commitMessage: message } });
@@ -290,4 +294,50 @@ export function applySavedLessons(units, language, overrides, sources) {
     lessons = lessons.sort((a, b) => a.order - b.order).map((x) => x.lesson);
     return { ...unit, lessons };
   });
+}
+
+// ---- Just-saved flashcards ------------------------------------------------
+// Flashcards live in the course file (customFlashcards). After a save, the
+// editor's browser uses the saved list until the site has rebuilt.
+
+const CARDS_KEY = 'fl_card_edits';
+const cardListeners = new Set();
+
+function readCardOverrides() {
+  try {
+    const all = JSON.parse(localStorage.getItem(CARDS_KEY) || '{}');
+    const now = Date.now();
+    return Object.fromEntries(Object.entries(all).filter(([, o]) => now - o.savedAt < OVERRIDE_TTL_MS));
+  } catch {
+    return {};
+  }
+}
+
+export function rememberSavedCards(language, cards) {
+  const next = { ...readCardOverrides(), [language]: { cards, savedAt: Date.now() } };
+  try {
+    localStorage.setItem(CARDS_KEY, JSON.stringify(next));
+  } catch {
+    // Storage full: the change still shows once the site has rebuilt.
+  }
+  cardListeners.forEach((fn) => fn(next));
+}
+
+// The flashcards to show: the just-saved list for this language, if any.
+export function useSavedCards(enabled, language, cards) {
+  const [overrides, setOverrides] = useState({});
+  useEffect(() => {
+    if (!enabled) {
+      setOverrides({});
+      return undefined;
+    }
+    setOverrides(readCardOverrides());
+    cardListeners.add(setOverrides);
+    return () => cardListeners.delete(setOverrides);
+  }, [enabled]);
+  const saved = overrides[language]?.cards;
+  if (!saved) return cards;
+  // Keep any extra fields the site adds to a card it already knows.
+  const known = new Map(cards.map((c) => [c.id, c]));
+  return saved.filter((c) => c && (c.front || c.back)).map((c) => ({ ...(known.get(c.id) || {}), ...c }));
 }
