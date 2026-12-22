@@ -211,32 +211,35 @@ export default function QuizModal() {
   };
 
   // Pair matching handlers
-  const handleMatchSelect = (type, val) => {
+  // Tiles are tracked by position, so repeated words in a set can't block it.
+  // selectedNative = index in currentQ.pairs; selectedEnglish = index in the shuffled right column.
+  const handleMatchSelect = (type, idx) => {
     if (feedbackStatus) return;
     if (type === 'native') {
-      setSelectedNative(val);
-      if (selectedEnglish) {
-        checkPair(val, selectedEnglish);
+      setSelectedNative(idx);
+      if (selectedEnglish !== null) {
+        checkPair(idx, selectedEnglish);
       }
     } else {
-      setSelectedEnglish(val);
-      if (selectedNative) {
-        checkPair(selectedNative, val);
+      setSelectedEnglish(idx);
+      if (selectedNative !== null) {
+        checkPair(selectedNative, idx);
       }
     }
   };
 
-  const checkPair = (nativeVal, engVal) => {
+  const checkPair = (leftIdx, rightIdx) => {
     const pairs = currentQ.pairs || [];
-    const pairFound = pairs.find(p => {
-      const n = getPairNative(p);
-      const e = getPairEnglish(p);
-      return (n === nativeVal && e === engVal) || (n === engVal && e === nativeVal);
-    });
-    if (pairFound) {
+    const rightList = shuffledEnglishPairs.length > 0 ? shuffledEnglishPairs : pairs;
+    const left = pairs[leftIdx];
+    const right = rightList[rightIdx];
+    // Correct if the right tile belongs to this pair, or to another pair with the same text on either side
+    const isPair = !!left && !!right && (
+      getPairNative(left) === getPairNative(right) || getPairEnglish(left) === getPairEnglish(right)
+    );
+    if (isPair) {
       soundEngine.playSuccess();
-      const matchedKey = getPairNative(pairFound);
-      const newMatches = [...matchedPairs, matchedKey];
+      const newMatches = [...matchedPairs, { l: leftIdx, r: rightIdx }];
       setMatchedPairs(newMatches);
       setSelectedNative(null);
       setSelectedEnglish(null);
@@ -563,13 +566,13 @@ export default function QuizModal() {
                     <div className="matching-col">
                       {(currentQ.pairs || []).map((p, i) => {
                         const nativeText = getPairNative(p);
-                        const isMatched = matchedPairs.includes(nativeText);
-                        const isSelected = selectedNative === nativeText;
+                        const isMatched = matchedPairs.some((m) => m.l === i);
+                        const isSelected = selectedNative === i;
                         return (
                           <button
                             key={i}
                             className={`match-tile-btn ${isMatched ? 'matched' : ''} ${isSelected ? 'selected' : ''}`}
-                            onClick={() => !isMatched && handleMatchSelect('native', nativeText)}
+                            onClick={() => !isMatched && handleMatchSelect('native', i)}
                             disabled={isMatched}
                           >
                             {nativeText}
@@ -580,15 +583,14 @@ export default function QuizModal() {
 
                     <div className="matching-col">
                       {(shuffledEnglishPairs.length > 0 ? shuffledEnglishPairs : (currentQ.pairs || [])).map((p, i) => {
-                        const nativeKey = getPairNative(p);
                         const englishText = getPairEnglish(p);
-                        const isMatched = matchedPairs.includes(nativeKey);
-                        const isSelected = selectedEnglish === englishText;
+                        const isMatched = matchedPairs.some((m) => m.r === i);
+                        const isSelected = selectedEnglish === i;
                         return (
                           <button
                             key={`${englishText}-${i}`}
                             className={`match-tile-btn ${isMatched ? 'matched' : ''} ${isSelected ? 'selected' : ''}`}
-                            onClick={() => !isMatched && handleMatchSelect('english', englishText)}
+                            onClick={() => !isMatched && handleMatchSelect('english', i)}
                             disabled={isMatched}
                           >
                             {englishText}
