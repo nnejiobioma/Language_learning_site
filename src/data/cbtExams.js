@@ -219,7 +219,7 @@ Jos tukea ei palauteta ajoissa, Kela perii liikaa maksetun tuen takaisin 7,5 pro
             "D) 'Arvoisa Tasavallan Presidentti, joudun ilmoittamaan poissaolostani valtiollisista tehtävistä.'"
           ],
           correctAnswer: "B) 'Hei Johanna, Ilmoitan valitettavasti, että olen sairastunut kovaan flunssaan ja lääkärin arvion mukaan joudun olemaan sairauslomalla tämän viikon torstaihin saakka. Toimitan sairauslomatodistuksen heti kun mahdollista. Ystävällisin terveisin, Alex.'",
-          explanation: "Vaihtoehto B käyttää asiallista, selkeää ja ammatillista suomen kielen rekisteriä ilmoittaen poissaolon syyn, keston ja todistuksen toimituksen."
+          explanation: "Oikea vastaus käyttää asiallista, selkeää ja ammatillista suomen kielen rekisteriä ilmoittaen poissaolon syyn, keston ja todistuksen toimituksen."
         },
         {
           id: "fi-cbt-14",
@@ -547,7 +547,7 @@ Jos tukea ei palauteta ajoissa, Kela perii liikaa maksetun tuen takaisin 7,5 pro
             "D) 'La culpa fue del tráfico, no mía.'"
           ],
           correctAnswer: "B) 'Le ruego disculpe el retraso en mi respuesta debido a circunstancias imprevistas.'",
-          explanation: "La opción B mantiene un registro formal, respetuoso y profesional adecuado para correspondencia oficial."
+          explanation: "La respuesta correcta mantiene un registro formal, respetuoso y profesional adecuado para correspondencia oficial."
         }
       ]
     }

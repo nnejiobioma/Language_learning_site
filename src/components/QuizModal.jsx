@@ -15,6 +15,7 @@ import {
   RotateCcw,
   Award
 } from 'lucide-react';
+import { shuffleAllOptions } from '../lib/shuffleOptions';
 import './quizModal.css';
 
 // Helper to safely get native/foreign term from a pair
@@ -50,15 +51,26 @@ function derangePairs(pairs) {
   return pairs.slice(1).concat(pairs.slice(0, 1));
 }
 
-// Fisher-Yates shuffle to randomize questions order each time a lesson starts
-function shuffleQuestions(questions) {
-  if (!questions || questions.length <= 1) return questions ? [...questions] : [];
-  const copy = [...questions];
+// Fisher-Yates shuffle
+function shuffle(items) {
+  const copy = [...items];
   for (let i = copy.length - 1; i > 0; i--) {
     const j = Math.floor(Math.random() * (i + 1));
     [copy[i], copy[j]] = [copy[j], copy[i]];
   }
   return copy;
+}
+
+// Text a listening question reads aloud (older lesson files use other field names)
+function getAudioText(q) {
+  return q?.phrase || q?.audioText || q?.audioPhrase || '';
+}
+
+// Randomize question order, and the order of each question's answer options,
+// every time a lesson starts (the content lists the correct answer first)
+function shuffleQuestions(questions) {
+  if (!questions || questions.length === 0) return [];
+  return shuffleAllOptions(shuffle(questions));
 }
 
 export default function QuizModal() {
@@ -138,15 +150,17 @@ export default function QuizModal() {
       setMatchedPairs([]);
     } else if (currentQ.type === 'audio_listen') {
       // Auto-play audio on question load
-      soundEngine.speak(currentQ.phrase, currentLanguage);
+      const text = getAudioText(currentQ);
+      if (text) soundEngine.speak(text, currentLanguage);
     }
   }, [currentIndex, currentQ, currentLanguage]);
 
   if (!activeLesson || !currentQ) return null;
 
   const playAudioPrompt = () => {
-    if (currentQ.phrase) {
-      soundEngine.speak(currentQ.phrase, currentLanguage);
+    const text = getAudioText(currentQ);
+    if (text) {
+      soundEngine.speak(text, currentLanguage);
     } else if (currentQ.prompt) {
       soundEngine.speak(currentQ.prompt, currentLanguage);
     }

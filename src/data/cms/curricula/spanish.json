@@ -175,7 +175,7 @@
     {
       "id": "es-fc-u1-12",
       "front": "Él / Ella es...",
-      "phonetic": "ehl / EH-lyah ehs",
+      "phonetic": "ehl / EH-yah ehs",
       "back": "He / She / You (formal 'usted') is/are.",
       "category": "Unidad 1: Primeros Pasos",
       "example": "Ella es profesora de literatura en la universidad."
@@ -199,7 +199,7 @@
     {
       "id": "es-fc-u1-15",
       "front": "Ellos / Ellas / Ustedes son...",
-      "phonetic": "EH-lyos sohn",
+      "phonetic": "EH-yos sohn",
       "back": "They are / You all are (universal 3rd person plural).",
       "category": "Unidad 1: Primeros Pasos",
       "example": "Ustedes son muy puntuales para la cita."
@@ -6186,7 +6186,7 @@
       "phonetic": "kon-thep-TEES-mo",
       "back": "Baroque literary movement led by Francisco de Quevedo, prioritizing wit, concision, double entendres, paradoxes, and sharp intellectual puns ('conceptos').",
       "category": "Unidad 20: Alta Literatura y Ensayo",
-      "example": "El conceptismo de Quevedo se condensa en su aforismo: «Lo bueno, si breve, dos veces bueno» (Baltasar Gracián)."
+      "example": "«Érase un hombre a una nariz pegado»: Quevedo convierte una exageración en un juego de ingenio, rasgo típico del conceptismo."
     },
     {
       "id": "es-fc-u20-04",
@@ -6278,11 +6278,11 @@
     },
     {
       "id": "es-fc-u20-15",
-      "front": "El Realismo Mágico",
-      "phonetic": "re-a-LEES-mo MA-khee-ko",
-      "back": "Literary genre where supernatural, marvelous, or mythical occurrences are accepted as natural, mundane parts of everyday reality.",
+      "front": "Gustavo Adolfo Bécquer y las Rimas",
+      "phonetic": "gus-TA-bo a-DOL-fo BEK-ker",
+      "back": "Late-Romantic poet whose 'Rimas' (1871) are short, intimate poems about love, longing and the mystery of poetry; they bridge Romanticism and modern Spanish lyric.",
       "category": "Unidad 20: Alta Literatura y Ensayo",
-      "example": "En el realismo mágico, la ascensión al cielo de Remedios la Bella entre sábanas de lino se asume sin asombro."
+      "example": "«¿Qué es poesía?, dices mientras clavas / en mi pupila tu pupila azul. / ¿Qué es poesía? ¿Y tú me lo preguntas? / Poesía... eres tú.»"
     },
     {
       "id": "es-fc-u20-16",
@@ -6382,11 +6382,11 @@
     },
     {
       "id": "es-fc-u20-28",
-      "front": "La sinestesia poética",
-      "phonetic": "si-nes-TE-sya po-E-ti-ka",
-      "back": "Metaphorical blending of two distinct sensory domains (e.g., visual sound, sweet color, bitter fragrance).",
+      "front": "Juan Ramón Jiménez y Platero y yo",
+      "phonetic": "khwan ra-MON khee-MEH-neth",
+      "back": "Andalusian poet (Nobel Prize 1956) whose prose poem 'Platero y yo' (1914) and search for 'pure poetry' shaped modern Spanish verse.",
       "category": "Unidad 20: Alta Literatura y Ensayo",
-      "example": "Juan Ramón Jiménez evoca una «luz tibia» y Lorca habla de un «verde chillón y áspero», uniendo tacto, sonido y vista."
+      "example": "«Platero es pequeño, peludo, suave; tan blando por fuera, que se diría todo de algodón, que no lleva huesos.»"
     },
     {
       "id": "es-fc-u20-29",
@@ -6398,7 +6398,7 @@
     },
     {
       "id": "es-fc-u20-30",
-      "front": "La anáfora y el epífrasis lírico",
+      "front": "La anáfora y la epífrasis",
       "phonetic": "a-NA-fo-ra y e-PEE-fra-sis",
       "back": "Repetition of words at the beginning of successive verses, followed by an amplifying final thought.",
       "category": "Unidad 20: Alta Literatura y Ensayo",
@@ -6534,19 +6534,19 @@
               "pairs": [
                 {
                   "native": "Yo",
-                  "english": "I am"
+                  "english": "soy"
                 },
                 {
                   "native": "Tú",
-                  "english": "You are (informal)"
+                  "english": "eres"
                 },
                 {
                   "native": "Él / Ella / Usted",
-                  "english": "He / She / You (formal) is"
+                  "english": "es"
                 },
                 {
                   "native": "Nosotros / Nosotras",
-                  "english": "We are"
+                  "english": "somos"
                 }
               ],
               "explanation": ""
@@ -6640,7 +6640,7 @@
               "id": "es-u1-l1-q7",
               "type": "audio_listen",
               "prompt": "Escucha el saludo y elige el momento adecuado del día para usarlo:",
-              "phrase": "",
+              "phrase": "¡Buenos días! ¿Cómo amaneció hoy?",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -6669,7 +6669,7 @@
               "pairs": [
                 {
                   "native": "Mucho gusto",
-                  "english": "Encantado / El gusto es mío"
+                  "english": "Encantado / Igualmente"
                 },
                 {
                   "native": "¿Qué tal?",
@@ -6677,11 +6677,11 @@
                 },
                 {
                   "native": "Buenas noches",
-                  "english": "Buenas noches / Que descanses"
+                  "english": "Que descanses"
                 },
                 {
                   "native": "Hasta luego",
-                  "english": "Nos vemos / Adiós"
+                  "english": "Nos vemos pronto"
                 }
               ],
               "explanation": ""
@@ -6772,19 +6772,19 @@
               "pairs": [
                 {
                   "native": "España",
-                  "english": "Spanish"
+                  "english": "español"
                 },
                 {
                   "native": "Alemania",
-                  "english": "German"
+                  "english": "alemán"
                 },
                 {
                   "native": "Francia",
-                  "english": "French"
+                  "english": "francés"
                 },
                 {
                   "native": "Japón",
-                  "english": "Japanese"
+                  "english": "japonés"
                 }
               ],
               "explanation": ""
@@ -6924,7 +6924,7 @@
               "id": "es-u1-l2-q9",
               "type": "audio_listen",
               "prompt": "Escucha el diálogo y selecciona la profesión correcta:",
-              "phrase": "",
+              "phrase": "Soy Laura, soy médica y trabajo en el hospital central de Madrid.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -7029,19 +7029,19 @@
               "pairs": [
                 {
                   "native": "Ducharse",
-                  "english": "To shower"
+                  "english": "Lavar el cuerpo con agua"
                 },
                 {
                   "native": "Peinarse",
-                  "english": "To comb one's hair"
+                  "english": "Arreglar el cabello"
                 },
                 {
-                  "native": "Cepillarse los dientes",
-                  "english": "To brush teeth"
+                  "native": "Cepillarse",
+                  "english": "Limpiar los dientes con cepillo"
                 },
                 {
                   "native": "Acostarse",
-                  "english": "To go to bed"
+                  "english": "Ir a la cama a dormir"
                 }
               ],
               "explanation": ""
@@ -7130,19 +7130,19 @@
               "pairs": [
                 {
                   "native": "Lunes",
-                  "english": "Monday (1st day)"
+                  "english": "Primer día laboral"
                 },
                 {
                   "native": "Miércoles",
-                  "english": "Wednesday (midweek)"
+                  "english": "Mitad de semana"
                 },
                 {
                   "native": "Viernes",
-                  "english": "Friday (end of work week)"
+                  "english": "Último día laboral"
                 },
                 {
                   "native": "Domingo",
-                  "english": "Sunday (rest day)"
+                  "english": "Día de descanso"
                 }
               ],
               "explanation": ""
@@ -7198,7 +7198,7 @@
               "id": "es-u2-l1-q10",
               "type": "audio_listen",
               "prompt": "Escucha la hora mencionada en el anuncio y elígela:",
-              "phrase": "",
+              "phrase": "El tren de cercanías con destino a Toledo saldrá a las cuatro menos cuarto.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -7272,19 +7272,19 @@
               "correctTokens": [],
               "pairs": [
                 {
-                  "native": "Querer (yo quiero)",
+                  "native": "Querer",
                   "english": "e ➔ ie"
                 },
                 {
-                  "native": "Dormir (yo duermo)",
+                  "native": "Dormir",
                   "english": "o ➔ ue"
                 },
                 {
-                  "native": "Poder (yo puedo)",
+                  "native": "Poder",
                   "english": "o ➔ ue"
                 },
                 {
-                  "native": "Pedir (yo pido)",
+                  "native": "Pedir",
                   "english": "e ➔ i"
                 }
               ],
@@ -7368,19 +7368,19 @@
               "pairs": [
                 {
                   "native": "Siempre",
-                  "english": "100% of the time"
+                  "english": "Todos los días sin excepción"
                 },
                 {
-                  "native": "A menudo / Frecuentemente",
-                  "english": "Frequently / Often"
+                  "native": "A menudo",
+                  "english": "Con bastante regularidad"
                 },
                 {
                   "native": "A veces",
-                  "english": "Sometimes"
+                  "english": "En algunas ocasiones"
                 },
                 {
                   "native": "Nunca",
-                  "english": "Never (0%)"
+                  "english": "En ninguna ocasión"
                 }
               ],
               "explanation": ""
@@ -7526,19 +7526,19 @@
               "pairs": [
                 {
                   "native": "Encima de",
-                  "english": "Above / on top of"
+                  "english": "Debajo de"
                 },
                 {
                   "native": "Delante de",
-                  "english": "In front of"
+                  "english": "Detrás de"
                 },
                 {
                   "native": "Cerca de",
-                  "english": "Near"
+                  "english": "Lejos de"
                 },
                 {
                   "native": "Dentro de",
-                  "english": "Inside of"
+                  "english": "Fuera de"
                 }
               ],
               "explanation": ""
@@ -7627,19 +7627,19 @@
               "pairs": [
                 {
                   "native": "La cocina",
-                  "english": "Kitchen"
+                  "english": "Preparar alimentos y cocinar"
                 },
                 {
                   "native": "El dormitorio",
-                  "english": "Bedroom"
+                  "english": "Dormir y descansar"
                 },
                 {
                   "native": "El cuarto de baño",
-                  "english": "Bathroom"
+                  "english": "Aseo personal e higiene"
                 },
                 {
                   "native": "El salón",
-                  "english": "Living room"
+                  "english": "Reunirse y ver televisión"
                 }
               ],
               "explanation": ""
@@ -7697,7 +7697,7 @@
               "id": "es-u3-l1-q10",
               "type": "audio_listen",
               "prompt": "Escucha la descripción del piso y selecciona el número de habitaciones:",
-              "phrase": "",
+              "phrase": "Es un apartamento moderno en la tercera planta con dos dormitorios y un balcón soleado.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -7749,7 +7749,7 @@
               "options": [
                 "cuesta",
                 "cuestan",
-                "vale",
+                "costar",
                 "precio"
               ],
               "correctAnswer": "cuesta",
@@ -7772,19 +7772,19 @@
               "pairs": [
                 {
                   "native": "Carnicería",
-                  "english": "Butcher shop"
+                  "english": "Filetes de ternera y pollo"
                 },
                 {
                   "native": "Pescadería",
-                  "english": "Fish market"
+                  "english": "Merluza, salmón y marisco"
                 },
                 {
                   "native": "Frutería",
-                  "english": "Greengrocer"
+                  "english": "Naranjas, plátanos y lechugas"
                 },
                 {
                   "native": "Farmacia",
-                  "english": "Pharmacy"
+                  "english": "Medicamentos y tiritas"
                 }
               ],
               "explanation": ""
@@ -7828,7 +7828,7 @@
               "missingWord": "recto",
               "options": [
                 "recto",
-                "derecho",
+                "delante",
                 "enfrente",
                 "izquierda"
               ],
@@ -7851,20 +7851,20 @@
               "correctTokens": [],
               "pairs": [
                 {
-                  "native": "Gira a la derecha",
-                  "english": "Turn right"
+                  "native": "A la derecha",
+                  "english": "Girar hacia la mano derecha"
                 },
                 {
-                  "native": "Gira a la izquierda",
-                  "english": "Turn left"
+                  "native": "A la izquierda",
+                  "english": "Girar hacia la mano izquierda"
                 },
                 {
-                  "native": "Sigue todo recto",
-                  "english": "Go straight on"
+                  "native": "Todo recto",
+                  "english": "Continuar hacia adelante sin desviarse"
                 },
                 {
-                  "native": "Cruza la calle",
-                  "english": "Cross the street"
+                  "native": "Cruzar",
+                  "english": "Pasar de una acera a otra"
                 }
               ],
               "explanation": ""
@@ -8029,19 +8029,19 @@
               "pairs": [
                 {
                   "native": "A mí",
-                  "english": "Me gusta"
+                  "english": "me"
                 },
                 {
                   "native": "A ti",
-                  "english": "Te gusta"
+                  "english": "te"
                 },
                 {
-                  "native": "A él / ella / usted",
-                  "english": "Le gusta"
+                  "native": "A él / ella",
+                  "english": "le"
                 },
                 {
-                  "native": "A nosotros / nosotras",
-                  "english": "Nos gusta"
+                  "native": "A nosotros",
+                  "english": "nos"
                 }
               ],
               "explanation": ""
@@ -8129,20 +8129,20 @@
               "correctTokens": [],
               "pairs": [
                 {
-                  "native": "Fútbol / Baloncesto / Tenis",
-                  "english": "Play a sport with ball"
+                  "native": "Deportes de pelota / equipo",
+                  "english": "Jugar al (fútbol, tenis...)"
                 },
                 {
-                  "native": "Natación / Atletismo / Senderismo",
-                  "english": "Do an exercise"
+                  "native": "Actividades físicas individuales",
+                  "english": "Hacer (natación, yoga...)"
                 },
                 {
-                  "native": "Montar en bicicleta",
-                  "english": "Ride a bicycle"
+                  "native": "Ciclismo",
+                  "english": "Montar en bici"
                 },
                 {
-                  "native": "Tocar la guitarra",
-                  "english": "Play an instrument"
+                  "native": "Instrumentos musicales",
+                  "english": "Tocar (el piano, la guitarra...)"
                 }
               ],
               "explanation": ""
@@ -8189,7 +8189,7 @@
               "id": "es-u4-l1-q10",
               "type": "audio_listen",
               "prompt": "Escucha el pasatiempo favorito de Javier y selecciónalo:",
-              "phrase": "",
+              "phrase": "En mi tiempo libre me encanta salir a la montaña y hacer senderismo con mis amigos.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -8272,20 +8272,20 @@
               "correctTokens": [],
               "pairs": [
                 {
-                  "native": "¿Vamos a cenar unas tapas?",
-                  "english": "Great idea!"
+                  "native": "¿Vamos a tomar algo?",
+                  "english": "¡Vale, me parece genial!"
                 },
                 {
-                  "native": "¿Te apetece ver una película?",
-                  "english": "I'd love to!"
+                  "native": "¿Te apetece una peli?",
+                  "english": "¡Me encantaría, de acuerdo!"
                 },
                 {
-                  "native": "¿Nos vemos a las ocho en la plaza?",
-                  "english": "Perfect, see you there"
+                  "native": "¿A las ocho en la plaza?",
+                  "english": "Perfecto, allí nos vemos."
                 },
                 {
-                  "native": "¿Vienes al concierto de rock?",
-                  "english": "I can't, I have to work"
+                  "native": "¿Vienes al concierto?",
+                  "english": "Lo siento, tengo que trabajar."
                 }
               ],
               "explanation": ""
@@ -8407,20 +8407,20 @@
               "correctTokens": [],
               "pairs": [
                 {
-                  "native": "Me gusta el fútbol -> A mí también",
-                  "english": "Agreement with affirmative"
+                  "native": "Afirmativo + Afirmativo",
+                  "english": "A mí también"
                 },
                 {
-                  "native": "Me gusta el fútbol -> A mí no",
-                  "english": "Disagreement with affirmative"
+                  "native": "Afirmativo + Negativo",
+                  "english": "A mí no"
                 },
                 {
-                  "native": "No me gusta el fútbol -> A mí tampoco",
-                  "english": "Agreement with negative"
+                  "native": "Negativo + Negativo",
+                  "english": "A mí tampoco"
                 },
                 {
-                  "native": "No me gusta el fútbol -> A mí sí",
-                  "english": "Disagreement with negative"
+                  "native": "Negativo + Afirmativo",
+                  "english": "A mí sí"
                 }
               ],
               "explanation": ""
@@ -8533,20 +8533,20 @@
               "correctTokens": [],
               "pairs": [
                 {
-                  "native": "Ayer / Anoche",
-                  "english": "Yesterday / Last night -> Indefinido"
+                  "native": "Ayer / El año pasado",
+                  "english": "Pretérito Indefinido"
                 },
                 {
-                  "native": "Siempre / Todos los días",
-                  "english": "Always / Everyday -> Imperfecto"
+                  "native": "Siempre / De niño",
+                  "english": "Pretérito Imperfecto"
                 },
                 {
-                  "native": "De repente / En ese momento",
-                  "english": "Suddenly / At that moment -> Indefinido"
+                  "native": "De repente",
+                  "english": "Pretérito Indefinido"
                 },
                 {
                   "native": "Mientras",
-                  "english": "While (simultaneous background) -> Imperfecto"
+                  "english": "Pretérito Imperfecto"
                 }
               ],
               "explanation": ""
@@ -8627,7 +8627,7 @@
               "options": [
                 "Hizo",
                 "Hizó",
-                "Hacia",
+                "Hacía",
                 "Hicieron"
               ],
               "correctAnswer": "Hizo",
@@ -8649,20 +8649,20 @@
               "correctTokens": [],
               "pairs": [
                 {
-                  "native": "Tener -> tuv-",
-                  "english": "to have past stem"
+                  "native": "Tener",
+                  "english": "tuv-"
                 },
                 {
-                  "native": "Estar -> estuv-",
-                  "english": "to be past stem"
+                  "native": "Estar",
+                  "english": "estuv-"
                 },
                 {
-                  "native": "Poner -> pus-",
-                  "english": "to put past stem"
+                  "native": "Poner",
+                  "english": "pus-"
                 },
                 {
-                  "native": "Saber -> sup-",
-                  "english": "to know past stem"
+                  "native": "Saber",
+                  "english": "sup-"
                 }
               ],
               "explanation": ""
@@ -8765,8 +8765,8 @@
             {
               "id": "es-u5-l2-q4",
               "type": "audio_listen",
-              "prompt": "Escucha la narración histórica y selecciona el verbo correcto:",
-              "phrase": "",
+              "prompt": "Escucha la frase y selecciona el verbo correcto:",
+              "phrase": "El año pasado viajé por primera vez a los Andes peruanos.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -8833,19 +8833,19 @@
               "pairs": [
                 {
                   "native": "Yo",
-                  "english": "I was"
+                  "english": "era"
                 },
                 {
                   "native": "Tú",
-                  "english": "You were"
+                  "english": "eras"
                 },
                 {
                   "native": "Nosotros",
-                  "english": "We were"
+                  "english": "éramos"
                 },
                 {
                   "native": "Ellos",
-                  "english": "They were"
+                  "english": "eran"
                 }
               ],
               "explanation": ""
@@ -9201,20 +9201,20 @@
               "correctTokens": [],
               "pairs": [
                 {
-                  "native": "Andén",
-                  "english": "Platform where train arrives"
+                  "native": "El andén",
+                  "english": "Platform"
                 },
                 {
-                  "native": "Vuelo de ida y vuelta",
-                  "english": "Round-trip flight"
+                  "native": "Ida y vuelta",
+                  "english": "Round trip"
                 },
                 {
                   "native": "Equipaje de mano",
-                  "english": "Carry-on luggage"
+                  "english": "Carry-on"
                 },
                 {
                   "native": "Hacer transbordo",
-                  "english": "To transfer / change train or flight"
+                  "english": "To transfer / switch"
                 }
               ],
               "explanation": ""
@@ -9291,7 +9291,7 @@
               "id": "es-u6-l2-q6",
               "type": "audio_listen",
               "prompt": "Escucha el anuncio de viaje y elige el destino mencionado:",
-              "phrase": "",
+              "phrase": "Atención señores pasajeros: el vuelo con destino a Valencia va a despegar por la puerta cuatro.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -9319,20 +9319,20 @@
               "correctTokens": [],
               "pairs": [
                 {
-                  "native": "¿Qué vas a hacer este verano?",
-                  "english": "What will you do this summer?"
+                  "native": "¿Qué planes tienes?",
+                  "english": "Voy a viajar a México."
                 },
                 {
-                  "native": "¿Cuándo es la reunión?",
-                  "english": "When is the meeting?"
+                  "native": "¿Cuándo nos vemos?",
+                  "english": "El jueves por la mañana."
                 },
                 {
-                  "native": "¿Cómo vas a ir al aeropuerto?",
-                  "english": "How will you go to airport?"
+                  "native": "¿En qué vas?",
+                  "english": "Voy a tomar el metro."
                 },
                 {
-                  "native": "¿Cuánto tiempo te vas a quedar?",
-                  "english": "How long staying?"
+                  "native": "¿Cuánto dura el viaje?",
+                  "english": "Unos diez días."
                 }
               ],
               "explanation": ""
@@ -9354,7 +9354,7 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "Conjunción de 2ª persona singular 'tú vas'."
+              "explanation": "Conjugación de 2ª persona singular 'tú vas'."
             },
             {
               "id": "es-u6-l2-q9",
@@ -9388,20 +9388,20 @@
               "correctTokens": [],
               "pairs": [
                 {
-                  "native": "Pasaporte en regla",
-                  "english": "Valid passport"
+                  "native": "El pasaporte",
+                  "english": "Identificación internacional"
                 },
                 {
                   "native": "Tarjeta de embarque",
-                  "english": "Boarding pass"
+                  "english": "Acceso al avión"
                 },
                 {
-                  "native": "Seguro de viaje",
-                  "english": "Travel insurance"
+                  "native": "Póliza médica",
+                  "english": "Cobertura sanitaria"
                 },
                 {
-                  "native": "Visado de turista",
-                  "english": "Tourist visa"
+                  "native": "El visado",
+                  "english": "Permiso de entrada al país"
                 }
               ],
               "explanation": ""
@@ -9484,7 +9484,7 @@
                   "english": "Back"
                 },
                 {
-                  "native": "El estómago / La barriga",
+                  "native": "El estómago",
                   "english": "Stomach"
                 },
                 {
@@ -9554,20 +9554,20 @@
               "correctTokens": [],
               "pairs": [
                 {
-                  "native": "Dolor de cabeza",
-                  "english": "Headache"
+                  "native": "Cefalea / Jaqueca",
+                  "english": "Tomar un analgésico"
                 },
                 {
-                  "native": "Corte en el dedo",
-                  "english": "Cut on finger"
+                  "native": "Herida leve",
+                  "english": "Poner una tirita"
                 },
                 {
-                  "native": "Quemadura solar",
-                  "english": "Sunburn"
+                  "native": "Piel enrojecida",
+                  "english": "Aplicar crema hidratante"
                 },
                 {
-                  "native": "Esguince de tobillo",
-                  "english": "Sprained ankle"
+                  "native": "Hinchazón articular",
+                  "english": "Poner hielo y vendar"
                 }
               ],
               "explanation": ""
@@ -9646,7 +9646,7 @@
               "id": "es-u7-l1-q10",
               "type": "audio_listen",
               "prompt": "Escucha la recomendación del doctor y elige la acción indicada:",
-              "phrase": "",
+              "phrase": "Guarda reposo en cama durante tres días y bebe mucha agua.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -9768,19 +9768,19 @@
               "pairs": [
                 {
                   "native": "Poner",
-                  "english": "Put (tú)"
+                  "english": "Pon"
                 },
                 {
                   "native": "Salir",
-                  "english": "Leave / Go out (tú)"
+                  "english": "Sal"
                 },
                 {
                   "native": "Tener",
-                  "english": "Have (tú)"
+                  "english": "Ten"
                 },
                 {
                   "native": "Venir",
-                  "english": "Come (tú)"
+                  "english": "Ven"
                 }
               ],
               "explanation": ""
@@ -9833,14 +9833,14 @@
               "options": [
                 "lavaos",
                 "lavad",
-                "lávense",
+                "laváis",
                 "lavas"
               ],
               "correctAnswer": "lavaos",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "Al añadir 'os' a la forma 'lavad' de vosotros, se elide la 'd': lavad + os = 'lavaos'."
+              "explanation": "Al añadir 'os' a la forma 'lavad' de vosotros, se elide la 'd': lavad + os = 'lavaos'. (En Hispanoamérica, con 'ustedes', se diría 'lávense'.)"
             },
             {
               "id": "es-u7-l2-q9",
@@ -9989,19 +9989,19 @@
               "pairs": [
                 {
                   "native": "Compro el pan",
-                  "english": "I buy the bread -> I buy it"
+                  "english": "Lo compro"
                 },
                 {
                   "native": "Veo las películas",
-                  "english": "I watch the movies -> I watch them"
+                  "english": "Las veo"
                 },
                 {
                   "native": "Leo el libro",
-                  "english": "I read the book -> I read it"
+                  "english": "Lo leo"
                 },
                 {
-                  "native": "Bebo agua",
-                  "english": "I drink water -> I drink it"
+                  "native": "Bebo la limonada",
+                  "english": "La bebo"
                 }
               ],
               "explanation": ""
@@ -10170,19 +10170,19 @@
               "pairs": [
                 {
                   "native": "Habitación individual",
-                  "english": "Single room"
+                  "english": "Para un solo huésped"
                 },
                 {
                   "native": "Media pensión",
-                  "english": "Half board"
+                  "english": "Alojamiento, desayuno y una comida"
                 },
                 {
                   "native": "Pensión completa",
-                  "english": "Full board"
+                  "english": "Desayuno, almuerzo y cena incluidos"
                 },
                 {
-                  "native": "Hacer el check-out",
-                  "english": "Check out"
+                  "native": "Dejar la habitación",
+                  "english": "Salida formal del hotel"
                 }
               ],
               "explanation": ""
@@ -10221,7 +10221,7 @@
               "id": "es-u8-l2-q5",
               "type": "audio_listen",
               "prompt": "Escucha el diálogo en la recepción del hotel y selecciona el tipo de habitación solicitada:",
-              "phrase": "",
+              "phrase": "Buenas tardes, tenemos una reserva para una habitación doble con vistas al mar.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -10268,20 +10268,20 @@
               "correctTokens": [],
               "pairs": [
                 {
-                  "native": "Pagar en efectivo / en metálico",
-                  "english": "Pay in cash"
+                  "native": "Con billetes y monedas",
+                  "english": "Pagar en efectivo"
                 },
                 {
-                  "native": "Pagar con tarjeta de crédito",
-                  "english": "Pay by credit card"
+                  "native": "Con plástico / TPV",
+                  "english": "Pagar con tarjeta"
                 },
                 {
-                  "native": "Pagar a plazos",
-                  "english": "Pay in installments"
+                  "native": "En cuotas mensuales",
+                  "english": "Pagar a plazos"
                 },
                 {
-                  "native": "Dejar propina",
-                  "english": "Leave a tip"
+                  "native": "Dinero extra al camarero",
+                  "english": "Dejar propina"
                 }
               ],
               "explanation": ""
@@ -10451,19 +10451,19 @@
               "pairs": [
                 {
                   "native": "Pretérito Indefinido",
-                  "english": "Past simple / Main storyline"
+                  "english": "Acciones puntuales que avanzan la trama"
                 },
                 {
                   "native": "Pretérito Imperfecto",
-                  "english": "Past continuous / Background description"
+                  "english": "Descripciones, causas y hábitos de fondo"
                 },
                 {
-                  "native": "Pretérito Pluscuamperfecto",
-                  "english": "Past perfect / Anterior to another past"
+                  "native": "Pluscuamperfecto",
+                  "english": "Acción anterior a otro momento del pasado"
                 },
                 {
-                  "native": "Pretérito Perfecto Compuesto",
-                  "english": "Present perfect / Open time frame"
+                  "native": "Perfecto Compuesto",
+                  "english": "Acciones conectadas con el presente (hoy, esta semana)"
                 }
               ],
               "explanation": ""
@@ -10501,19 +10501,19 @@
               "pairs": [
                 {
                   "native": "Abrir",
-                  "english": "To open"
+                  "english": "Abierto"
                 },
                 {
                   "native": "Romper",
-                  "english": "To break"
+                  "english": "Roto"
                 },
                 {
                   "native": "Volver",
-                  "english": "To return"
+                  "english": "Vuelto"
                 },
                 {
                   "native": "Morir",
-                  "english": "To die"
+                  "english": "Muerto"
                 }
               ],
               "explanation": ""
@@ -10554,7 +10554,7 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "Conjunción: 'habíamos' + participio irregular 'dicho'."
+              "explanation": "Conjugación: 'habíamos' + participio irregular 'dicho'."
             },
             {
               "id": "es-u9-l1-q9",
@@ -10659,7 +10659,7 @@
               "id": "es-u9-l2-q3",
               "type": "audio_listen",
               "prompt": "Escucha el testimonio del autor y selecciona su profesión en el pasado:",
-              "phrase": "",
+              "phrase": "Antes de publicar mi primera novela, yo ya había trabajado durante una década como periodista de investigación.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -10688,19 +10688,19 @@
               "pairs": [
                 {
                   "native": "Ya",
-                  "english": "Already (completed before)"
+                  "english": "Indica acción consumada con anterioridad"
                 },
                 {
-                  "native": "Todavía no / Aún no",
-                  "english": "Not yet"
+                  "native": "Todavía no",
+                  "english": "Indica acción pendiente en ese punto"
                 },
                 {
-                  "native": "Al cabo de unos años",
-                  "english": "After a few years"
+                  "native": "Al cabo de",
+                  "english": "Transcurso de un período posterior"
                 },
                 {
                   "native": "Poco antes de",
-                  "english": "Shortly before"
+                  "english": "Inmediata anterioridad"
                 }
               ],
               "explanation": ""
@@ -10759,7 +10759,7 @@
             {
               "id": "es-u9-l2-q7",
               "type": "fill_blank",
-              "prompt": "",
+              "prompt": "Cuando empezó el curso, ¿ustedes ya ___ leído esta novela de realismo mágico?",
               "phrase": "",
               "sentence": "¿Ustedes ya ___ leído esta novela de realismo mágico?",
               "missingWord": "habían",
@@ -10773,7 +10773,7 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "Sujeto formal plural 'ustedes habían leído'."
+              "explanation": "Acción anterior a otro momento del pasado ('cuando empezó el curso'): pluscuamperfecto. Con 'ustedes' el verbo va en 3ª persona del plural: 'habían leído'."
             },
             {
               "id": "es-u9-l2-q8",
@@ -10807,20 +10807,20 @@
               "correctTokens": [],
               "pairs": [
                 {
-                  "native": "Licenciarse / Graduarse",
-                  "english": "To graduate university"
+                  "native": "Terminar los estudios",
+                  "english": "Graduarse / Licenciarse"
                 },
                 {
-                  "native": "Jubilarse",
-                  "english": "To retire from workforce"
+                  "native": "Dejar de trabajar por vejez",
+                  "english": "Jubilarse"
                 },
                 {
-                  "native": "Fundar una empresa",
-                  "english": "To establish a business"
+                  "native": "Crear una sociedad o negocio",
+                  "english": "Fundar o emprender"
                 },
                 {
-                  "native": "Conseguir un galardón",
-                  "english": "To win an award"
+                  "native": "Obtener un premio",
+                  "english": "Ser galardonado"
                 }
               ],
               "explanation": ""
@@ -10945,19 +10945,19 @@
               "pairs": [
                 {
                   "native": "Pienso que...",
-                  "english": "I think that... -> Indicativo"
+                  "english": "Indicativo (certeza / afirmación)"
                 },
                 {
                   "native": "No pienso que...",
-                  "english": "I don't think that... -> Subjuntivo"
+                  "english": "Subjuntivo (negación de opinión)"
                 },
                 {
                   "native": "Es verdad que...",
-                  "english": "It is true that... -> Indicativo"
+                  "english": "Indicativo (hecho constatado)"
                 },
                 {
                   "native": "No es verdad que...",
-                  "english": "It's not true that... -> Subjuntivo"
+                  "english": "Subjuntivo (falsedad o duda)"
                 }
               ],
               "explanation": ""
@@ -11014,19 +11014,19 @@
               "pairs": [
                 {
                   "native": "Ser",
-                  "english": "To be"
+                  "english": "sea"
                 },
                 {
                   "native": "Ir",
-                  "english": "To go"
+                  "english": "vaya"
                 },
                 {
                   "native": "Saber",
-                  "english": "To know"
+                  "english": "sepa"
                 },
                 {
                   "native": "Haber",
-                  "english": "There to be"
+                  "english": "haya"
                 }
               ],
               "explanation": ""
@@ -11164,7 +11164,7 @@
               "id": "es-u10-l2-q3",
               "type": "audio_listen",
               "prompt": "Escucha el fragmento del debate y determina la postura del ponente:",
-              "phrase": "",
+              "phrase": "Es innegable que las nuevas tecnologías han transformado positivamente la educación moderna.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -11211,20 +11211,20 @@
               "correctTokens": [],
               "pairs": [
                 {
-                  "native": "Por un lado... por otro lado",
-                  "english": "On the one hand... on the other hand"
+                  "native": "Por un lado / por otro",
+                  "english": "Presentar dos perspectivas contrastadas"
                 },
                 {
-                  "native": "En conclusión / En definitiva",
-                  "english": "In conclusion"
+                  "native": "En conclusión",
+                  "english": "Cierre o síntesis final"
                 },
                 {
-                  "native": "Asimismo / Además",
-                  "english": "Likewise / Furthermore"
+                  "native": "Asimismo",
+                  "english": "Añadir nuevos argumentos acumulativos"
                 },
                 {
                   "native": "En efecto",
-                  "english": "Indeed / In fact"
+                  "english": "Confirmar una afirmación previa"
                 }
               ],
               "explanation": ""
@@ -11342,20 +11342,20 @@
               "correctTokens": [],
               "pairs": [
                 {
-                  "native": "Estoy convencido de que...",
-                  "english": "Total certainty -> Indicativo"
+                  "native": "Estoy convencido de que",
+                  "english": "Certeza absoluta (indicativo)"
                 },
                 {
-                  "native": "No estoy seguro de que...",
-                  "english": "Uncertainty -> Subjuntivo"
+                  "native": "No estoy seguro de que",
+                  "english": "Incertidumbre (subjuntivo)"
                 },
                 {
-                  "native": "Es evidente que...",
-                  "english": "Obvious evidence -> Indicativo"
+                  "native": "Es evidente que",
+                  "english": "Evidencia manifiesta (indicativo)"
                 },
                 {
-                  "native": "Es poco probable que...",
-                  "english": "Low probability -> Subjuntivo"
+                  "native": "Es poco probable que",
+                  "english": "Baja probabilidad (subjuntivo)"
                 }
               ],
               "explanation": ""
@@ -11506,20 +11506,20 @@
               "correctTokens": [],
               "pairs": [
                 {
-                  "native": "Prohibir que...",
-                  "english": "To forbid that... (+ subj)"
+                  "native": "Prohibir que",
+                  "english": "Impedir una acción por norma"
                 },
                 {
-                  "native": "Recomendar que...",
-                  "english": "To recommend that... (+ subj)"
+                  "native": "Recomendar que",
+                  "english": "Sugerir una opción favorable"
                 },
                 {
-                  "native": "Permitir que...",
-                  "english": "To allow that... (+ subj)"
+                  "native": "Permitir que",
+                  "english": "Autorizar una acción"
                 },
                 {
-                  "native": "Rogar que...",
-                  "english": "To plead that... (+ subj)"
+                  "native": "Rogar que",
+                  "english": "Pedir con vehemencia o súplica"
                 }
               ],
               "explanation": ""
@@ -11575,20 +11575,20 @@
               "correctTokens": [],
               "pairs": [
                 {
-                  "native": "Me alegro de que...",
-                  "english": "I am glad that... (+ subjuntivo)"
+                  "native": "Me alegro de que",
+                  "english": "Alegría (+ subjuntivo)"
                 },
                 {
-                  "native": "Siento mucho que...",
-                  "english": "I am very sorry that... (+ subjuntivo)"
+                  "native": "Siento mucho que",
+                  "english": "Lamento / Tristeza (+ subjuntivo)"
                 },
                 {
-                  "native": "Me da miedo que...",
-                  "english": "It scares me that... (+ subjuntivo)"
+                  "native": "Me da miedo que",
+                  "english": "Temor (+ subjuntivo)"
                 },
                 {
-                  "native": "Me molesta que...",
-                  "english": "It bothers me that... (+ subjuntivo)"
+                  "native": "Me molesta que",
+                  "english": "Enfado / Irritación (+ subjuntivo)"
                 }
               ],
               "explanation": ""
@@ -11703,7 +11703,7 @@
               "id": "es-u11-l2-q5",
               "type": "audio_listen",
               "prompt": "Escucha el mensaje de la tarjeta de felicitación e identifica la ocasión:",
-              "phrase": "",
+              "phrase": "¡Feliz cumpleaños, amiga querida! Que todos tus sueños se cumplan en este nuevo año de vida.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -11750,20 +11750,20 @@
               "correctTokens": [],
               "pairs": [
                 {
-                  "native": "¡Que tengas buen viaje!",
-                  "english": "Have a good trip! (departure)"
+                  "native": "Antes de salir de viaje",
+                  "english": "¡Que tengas buen viaje!"
                 },
                 {
-                  "native": "¡Que aproveche! / ¡Buen provecho!",
-                  "english": "Bon appétit! (before eating)"
+                  "native": "Antes de comer",
+                  "english": "¡Que aproveche!"
                 },
                 {
-                  "native": "¡Enhorabuena por tu boda!",
-                  "english": "Congratulations on wedding!"
+                  "native": "Celebración nupcial",
+                  "english": "¡Enhorabuena / Felicidades!"
                 },
                 {
-                  "native": "Mi más sentido pésame",
-                  "english": "My deepest condolences (funeral)"
+                  "native": "Duelo o fallecimiento",
+                  "english": "Mi más sentido pésame"
                 }
               ],
               "explanation": ""
@@ -11926,20 +11926,20 @@
               "correctTokens": [],
               "pairs": [
                 {
-                  "native": "Tener -> tendr-",
-                  "english": "to have stem"
+                  "native": "Tener",
+                  "english": "tendr- (tendría)"
                 },
                 {
-                  "native": "Poner -> pondr-",
-                  "english": "to put stem"
+                  "native": "Poner",
+                  "english": "pondr- (pondría)"
                 },
                 {
-                  "native": "Hacer -> har-",
-                  "english": "to do / make stem"
+                  "native": "Hacer",
+                  "english": "har- (haría)"
                 },
                 {
-                  "native": "Decir -> dir-",
-                  "english": "to say stem"
+                  "native": "Decir",
+                  "english": "dir- (diría)"
                 }
               ],
               "explanation": ""
@@ -12048,20 +12048,20 @@
               "correctTokens": [],
               "pairs": [
                 {
-                  "native": "Cortesía o atenuación",
-                  "english": "Polite request"
+                  "native": "¿Me pasaría la sal?",
+                  "english": "Cortesía o atenuación"
                 },
                 {
-                  "native": "Consejo personal",
-                  "english": "Personal advice"
+                  "native": "Deberías comer más fruta",
+                  "english": "Consejo o sugerencia"
                 },
                 {
-                  "native": "Hipótesis en el pasado",
-                  "english": "Past probability"
+                  "native": "Ayer tendría unos 40 años",
+                  "english": "Estimación o probabilidad pasada"
                 },
                 {
-                  "native": "Deseo o preferencia",
-                  "english": "Wish / Preference"
+                  "native": "Me encantaría viajar a Japón",
+                  "english": "Expresión de deseo"
                 }
               ],
               "explanation": ""
@@ -12135,7 +12135,7 @@
               "id": "es-u12-l2-q2",
               "type": "audio_listen",
               "prompt": "Escucha el pronóstico meteorológico y selecciona la previsión climática:",
-              "phrase": "",
+              "phrase": "Si continúa bajando la temperatura esta noche, es muy probable que se produzcan heladas en la meseta central.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -12232,19 +12232,19 @@
               "pairs": [
                 {
                   "native": "Valdría",
-                  "english": "Valer (to be worth)"
+                  "english": "Valer"
                 },
                 {
                   "native": "Cabría",
-                  "english": "Caber (to fit)"
+                  "english": "Caber"
                 },
                 {
                   "native": "Habría",
-                  "english": "Haber (there would be)"
+                  "english": "Haber"
                 },
                 {
                   "native": "Saldría",
-                  "english": "Salir (to go out)"
+                  "english": "Salir"
                 }
               ],
               "explanation": ""
@@ -12523,7 +12523,7 @@
                 "fueron",
                 "estuvieron",
                 "hubieron",
-                "eran"
+                "habían"
               ],
               "correctAnswer": "fueron",
               "tokens": [],
@@ -12544,20 +12544,20 @@
               "correctTokens": [],
               "pairs": [
                 {
-                  "native": "Departamento de Recursos Humanos (RRHH)",
-                  "english": "Human Resources"
+                  "native": "Recursos Humanos",
+                  "english": "Contratación, nóminas y bienestar del personal"
                 },
                 {
-                  "native": "Departamento de I+D (Investigación y Desarrollo)",
-                  "english": "R&D"
+                  "native": "I+D",
+                  "english": "Innovación científica y diseño de productos"
                 },
                 {
-                  "native": "Departamento Financiero / Contabilidad",
-                  "english": "Finance / Accounting"
+                  "native": "Finanzas",
+                  "english": "Gestión de presupuestos, balance y liquidez"
                 },
                 {
-                  "native": "Departamento de Mercadotecnia / Marketing",
-                  "english": "Marketing Department"
+                  "native": "Marketing",
+                  "english": "Estrategias de marca, publicidad y posicionamiento"
                 }
               ],
               "explanation": ""
@@ -12576,19 +12576,19 @@
               "pairs": [
                 {
                   "native": "Puesto vacante",
-                  "english": "Job vacancy"
+                  "english": "Empleo libre disponible para contratación"
                 },
                 {
-                  "native": "Indemnización por despido",
-                  "english": "Severance pay"
+                  "native": "Indemnización",
+                  "english": "Compensación económica al cesar el contrato"
                 },
                 {
                   "native": "Período de prueba",
-                  "english": "Probationary period"
+                  "english": "Fase inicial evaluativa antes de la fijeza"
                 },
                 {
-                  "native": "Nómina mensual",
-                  "english": "Monthly payslip"
+                  "native": "La nómina",
+                  "english": "Documento oficial del salario devengado"
                 }
               ],
               "explanation": ""
@@ -12614,20 +12614,20 @@
               "correctTokens": [],
               "pairs": [
                 {
-                  "native": "Presente ('Trabajo aquí')",
-                  "english": "Imperfecto ('Dijo que trabajaba allí')"
+                  "native": "Presente de indicativo",
+                  "english": "Pretérito Imperfecto"
                 },
                 {
-                  "native": "Pretérito Indefinido ('Llegué tarde')",
-                  "english": "Pluscuamperfecto ('Dijo que había llegado')"
+                  "native": "Pretérito Indefinido",
+                  "english": "Pretérito Pluscuamperfecto"
                 },
                 {
-                  "native": "Futuro Simple ('Firmaré el contrato')",
-                  "english": "Condicional ('Dijo que firmaría')"
+                  "native": "Futuro Simple",
+                  "english": "Condicional Simple"
                 },
                 {
-                  "native": "Presente Subjuntivo ('Estudie más')",
-                  "english": "Imperfecto Subjuntivo ('Dijo que estudiara')"
+                  "native": "Presente de Subjuntivo",
+                  "english": "Imperfecto de Subjuntivo"
                 }
               ],
               "explanation": ""
@@ -12689,7 +12689,7 @@
               "id": "es-u13-l2-q4",
               "type": "audio_listen",
               "prompt": "Escucha la declaración del director y selecciona la resolución comunicada:",
-              "phrase": "",
+              "phrase": "El director general anunció que la compañía abrirá una nueva sede operativa en Buenos Aires durante el primer trimestre.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -12756,19 +12756,19 @@
               "pairs": [
                 {
                   "native": "Contrato indefinido",
-                  "english": "Permanent contract"
+                  "english": "Sin fecha de finalización predeterminada"
                 },
                 {
-                  "native": "Contrato temporal / por obra",
-                  "english": "Fixed-term contract"
+                  "native": "Contrato temporal",
+                  "english": "Vinculado a un proyecto de duración determinada"
                 },
                 {
-                  "native": "Contrato de prácticas",
-                  "english": "Internship / traineeship contract"
+                  "native": "Contrato en prácticas",
+                  "english": "Orientado a titulados recién graduados"
                 },
                 {
-                  "native": "Jornada parcial",
-                  "english": "Part-time schedule"
+                  "native": "Jornada a tiempo parcial",
+                  "english": "Menos horas que la jornada completa estándar"
                 }
               ],
               "explanation": ""
@@ -12832,12 +12832,12 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "Quedo a su entera disposición para cualquier aclaración y les saluda atentamente,",
+                "Quedo a su entera disposición para cualquier aclaración. Atentamente,",
                 "Un abrazo y nos vemos el lunes,",
                 "Chao bacano,",
                 "Hasta la próxima vez,"
               ],
-              "correctAnswer": "Quedo a su entera disposición para cualquier aclaración y les saluda atentamente,",
+              "correctAnswer": "Quedo a su entera disposición para cualquier aclaración. Atentamente,",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
@@ -12933,19 +12933,19 @@
               "pairs": [
                 {
                   "native": "Tuvieron",
-                  "english": "They had -> Tuviera"
+                  "english": "Tuviera / Tuviese"
                 },
                 {
                   "native": "Fueron",
-                  "english": "They went/were -> Fuera"
+                  "english": "Fuera / Fuese"
                 },
                 {
                   "native": "Pusieron",
-                  "english": "They put -> Pusiera"
+                  "english": "Pusiera / Pusiese"
                 },
                 {
                   "native": "Supieron",
-                  "english": "They knew -> Supiera"
+                  "english": "Supiera / Supiese"
                 }
               ],
               "explanation": ""
@@ -13119,20 +13119,20 @@
               "correctTokens": [],
               "pairs": [
                 {
-                  "native": "Editorial",
-                  "english": "Editorial opinion piece (institutional)"
+                  "native": "El editorial",
+                  "english": "Artículo de opinión que refleja la postura del diario"
                 },
                 {
-                  "native": "Reportaje de investigación",
-                  "english": "Investigative report"
+                  "native": "Reportaje a fondo",
+                  "english": "Investigación exhaustiva y contrastada"
                 },
                 {
                   "native": "Columna de opinión",
-                  "english": "Opinion column (signed by writer)"
+                  "english": "Texto firmado con la visión subjetiva del autor"
                 },
                 {
-                  "native": "Crónica",
-                  "english": "Chronicle / event narrative"
+                  "native": "La crónica",
+                  "english": "Narración cronológica valorativa de un acontecimiento"
                 }
               ],
               "explanation": ""
@@ -13175,7 +13175,7 @@
               "id": "es-u14-l2-q4",
               "type": "audio_listen",
               "prompt": "Escucha el titular informativo y selecciona el tema central de la emisión:",
-              "phrase": "",
+              "phrase": "El parlamento aprobó anoche por unanimidad la nueva ley de protección de datos y transparencia informativa.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -13204,19 +13204,19 @@
               "pairs": [
                 {
                   "native": "Cámara de eco",
-                  "english": "Echo chamber (social media)"
+                  "english": "Entorno donde solo se refuerzan opiniones afines"
                 },
                 {
                   "native": "Sesgo de confirmación",
-                  "english": "Confirmation bias"
+                  "english": "Tendencia a aceptar solo datos que respaldan prejuicios"
                 },
                 {
                   "native": "Libertad de prensa",
-                  "english": "Freedom of the press"
+                  "english": "Derecho fundamental a difundir información veraz"
                 },
                 {
                   "native": "Polarización social",
-                  "english": "Social polarization"
+                  "english": "División extrema de la opinión pública en bandos"
                 }
               ],
               "explanation": ""
@@ -13306,20 +13306,20 @@
               "correctTokens": [],
               "pairs": [
                 {
-                  "native": "Según fuentes gubernamentales",
-                  "english": "According to governmental sources"
+                  "native": "Según fuentes oficiales",
+                  "english": "Cita respaldada por portavoces autorizados"
                 },
                 {
-                  "native": "Bajo condición de anonimato",
-                  "english": "Off the record / under anonymity"
+                  "native": "Bajo anonimato",
+                  "english": "Testimonio con reserva estricta de identidad"
                 },
                 {
-                  "native": "En declaraciones exclusivas",
-                  "english": "In exclusive statements"
+                  "native": "En exclusiva",
+                  "english": "Información otorgada únicamente a ese medio"
                 },
                 {
-                  "native": "Al cierre de esta edición",
-                  "english": "At press time"
+                  "native": "Al cierre de edición",
+                  "english": "Última hora antes de imprimir o emitir"
                 }
               ],
               "explanation": ""
@@ -13445,20 +13445,20 @@
               "correctTokens": [],
               "pairs": [
                 {
-                  "native": "Autor de una obra de arte",
-                  "english": "Author by -> Por"
+                  "native": "Pintado / Escrito por...",
+                  "english": "Agente de la creación artística (por)"
                 },
                 {
-                  "native": "Plazo límite temporal",
-                  "english": "Deadline -> Para"
+                  "native": "El cuadro estará listo para el viernes",
+                  "english": "Fecha límite o término (para)"
                 },
                 {
-                  "native": "Espacio indeterminado de paso",
-                  "english": "Through / around -> Por"
+                  "native": "Pasear por el museo",
+                  "english": "Tránsito o espacio aproximado (por)"
                 },
                 {
-                  "native": "Destinatario del homenaje",
-                  "english": "Recipient -> Para"
+                  "native": "Un poema para su musa",
+                  "english": "Destinatario final (para)"
                 }
               ],
               "explanation": ""
@@ -13514,20 +13514,20 @@
               "correctTokens": [],
               "pairs": [
                 {
-                  "native": "Estar para + infinitivo",
-                  "english": "To be about to / ready to"
+                  "native": "El tren está para salir",
+                  "english": "A punto de suceder de forma inminente"
                 },
                 {
-                  "native": "Estar por + infinitivo (persona)",
-                  "english": "To be in favor of doing"
+                  "native": "Estoy por irme a casa",
+                  "english": "Inclinación o voluntad subjetiva"
                 },
                 {
-                  "native": "Por si acaso",
-                  "english": "Just in case"
+                  "native": "Por si las moscas / acaso",
+                  "english": "Precaución ante posible contingencia"
                 },
                 {
-                  "native": "Para colmo",
-                  "english": "To make matters worse"
+                  "native": "Para colmo de males",
+                  "english": "Añadido que empeora la situación"
                 }
               ],
               "explanation": ""
@@ -13580,7 +13580,7 @@
               "options": [
                 "para",
                 "por",
-                "de modo",
+                "a fin",
                 "porque"
               ],
               "correctAnswer": "para",
@@ -13664,19 +13664,19 @@
               "pairs": [
                 {
                   "native": "Miguel de Cervantes",
-                  "english": "Golden Age (Siglo de Oro)"
+                  "english": "Siglo de Oro (Barroco / Renacimiento)"
                 },
                 {
                   "native": "Gabriel García Márquez",
-                  "english": "Realismo Mágico (Boom Latinoamericano)"
+                  "english": "Realismo Mágico / Boom Latinoamericano"
                 },
                 {
                   "native": "Federico García Lorca",
-                  "english": "Generación del 27"
+                  "english": "Generación del 27 (Vanguardias y tradición lírica)"
                 },
                 {
                   "native": "Benito Pérez Galdós",
-                  "english": "Realismo español del siglo XIX"
+                  "english": "Realismo y naturalismo decimonónico"
                 }
               ],
               "explanation": ""
@@ -13719,7 +13719,7 @@
               "id": "es-u15-l2-q5",
               "type": "audio_listen",
               "prompt": "Escucha el comentario estético y señala la valoración del crítico:",
-              "phrase": "",
+              "phrase": "El uso del claroscuro en esta pintura barroca logra una atmósfera envolvente de una tensión sobrecogedora.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -13800,20 +13800,20 @@
               "correctTokens": [],
               "pairs": [
                 {
-                  "native": "A pesar de que...",
-                  "english": "Although / Despite (+ indicativo o subjuntivo)"
+                  "native": "A pesar de que",
+                  "english": "Conector concesivo común"
                 },
                 {
-                  "native": "Pese a...",
-                  "english": "In spite of (+ sustantivo / infinitivo)"
+                  "native": "Pese a sus esfuerzos",
+                  "english": "Concesión de registro elevado"
                 },
                 {
-                  "native": "No obstante",
-                  "english": "Nevertheless"
+                  "native": "No obstante,",
+                  "english": "Adversativo formal sinónimo de sin embargo"
                 },
                 {
-                  "native": "Por el contrario",
-                  "english": "On the contrary"
+                  "native": "Por el contrario,",
+                  "english": "Contraste polar antagónico"
                 }
               ],
               "explanation": ""
@@ -14009,20 +14009,20 @@
               "correctTokens": [],
               "pairs": [
                 {
-                  "native": "Condición Real (Tipo 1)",
-                  "english": "Real / Probable future"
+                  "native": "Si estudias...",
+                  "english": "...aprobarás el examen (Presente + Futuro)"
                 },
                 {
-                  "native": "Condición Potencial (Tipo 2)",
-                  "english": "Hypothetical present"
+                  "native": "Si estudiaras...",
+                  "english": "...aprobarías el examen (Imperfecto Subj + Condicional)"
                 },
                 {
-                  "native": "Condición Irreal (Tipo 3)",
-                  "english": "Counterfactual past"
+                  "native": "Si hubieras estudiado...",
+                  "english": "...habrías aprobado (Pluscuamperfecto Subj + Condicional Compuesto)"
                 },
                 {
-                  "native": "Condición Mixta",
-                  "english": "Past cause, present effect"
+                  "native": "Si hubieras nacido allí...",
+                  "english": "...ahora hablarías dos lenguas"
                 }
               ],
               "explanation": ""
@@ -14138,19 +14138,19 @@
               "pairs": [
                 {
                   "native": "Huella de carbono",
-                  "english": "Carbon footprint"
+                  "english": "Volumen de gases de efecto invernadero emitidos"
                 },
                 {
-                  "native": "Energías renovables",
-                  "english": "Renewable energy"
+                  "native": "Fuentes limpias",
+                  "english": "Energía solar, eólica, geotérmica e hidráulica"
                 },
                 {
                   "native": "Biodiversidad",
-                  "english": "Biodiversity"
+                  "english": "Variedad de especies biológicas en un ecosistema"
                 },
                 {
                   "native": "Economía circular",
-                  "english": "Circular economy"
+                  "english": "Modelo de reciclaje, reutilización y residuo cero"
                 }
               ],
               "explanation": ""
@@ -14193,7 +14193,7 @@
               "id": "es-u16-l2-q3",
               "type": "audio_listen",
               "prompt": "Escucha el fragmento de la cumbre sobre el clima y selecciona la meta propuesta:",
-              "phrase": "",
+              "phrase": "Los delegados acordaron reducir las emisiones netas de carbono a cero para el año 2050 mediante la inversión en energías limpias.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -14240,20 +14240,20 @@
               "correctTokens": [],
               "pairs": [
                 {
-                  "native": "Inteligencia Artificial generativa",
-                  "english": "Generative AI"
+                  "native": "IA generativa",
+                  "english": "Modelos neuronales de procesamiento de lenguaje y datos"
                 },
                 {
-                  "native": "Transición energética",
-                  "english": "Energy transition"
+                  "native": "Descarbonización",
+                  "english": "Abandono de combustibles fósiles por energías limpias"
                 },
                 {
-                  "native": "Gestión de residuos nucleares",
-                  "english": "Nuclear waste management"
+                  "native": "Residuos radiactivos",
+                  "english": "Almacenamiento geológico profundo seguro"
                 },
                 {
-                  "native": "Desertificación del suelo",
-                  "english": "Soil desertification"
+                  "native": "Degradación de tierras fértiles",
+                  "english": "Pérdida de cubierta vegetal por sequías y sobreexplotación"
                 }
               ],
               "explanation": ""
@@ -14342,19 +14342,19 @@
               "pairs": [
                 {
                   "native": "Extinguirse",
-                  "english": "To become extinct"
+                  "english": "Desaparición total e irreversible de una especie"
                 },
                 {
                   "native": "Regenerarse",
-                  "english": "To regenerate"
+                  "english": "Recuperación natural de un bosque o hábitat"
                 },
                 {
                   "native": "Contaminar",
-                  "english": "To pollute / contaminate"
+                  "english": "Introducir agentes nocivos en un medio físico"
                 },
                 {
                   "native": "Mitigar",
-                  "english": "To mitigate / alleviate"
+                  "english": "Atenuar o suavizar la gravedad de un impacto"
                 }
               ],
               "explanation": ""
@@ -14448,20 +14448,20 @@
               "correctTokens": [],
               "pairs": [
                 {
-                  "native": "Tú cantas -> Vos cantás",
-                  "english": "You sing (voseo)"
+                  "native": "Tú cantas",
+                  "english": "Vos cantás"
                 },
                 {
-                  "native": "Tú comes -> Vos comés",
-                  "english": "You eat (voseo)"
+                  "native": "Tú comes",
+                  "english": "Vos comés"
                 },
                 {
-                  "native": "Tú sales -> Vos salís",
-                  "english": "You go out (voseo)"
+                  "native": "Tú sales",
+                  "english": "Vos salís"
                 },
                 {
-                  "native": "Tú puedes -> Vos podés",
-                  "english": "You can (voseo)"
+                  "native": "Tú puedes",
+                  "english": "Vos podés"
                 }
               ],
               "explanation": ""
@@ -14557,7 +14557,7 @@
               "id": "es-u17-l1-q8",
               "type": "audio_listen",
               "prompt": "Escucha el testimonio y determina la procedencia dialectal del hablante:",
-              "phrase": "",
+              "phrase": "Parce, nosotros nos fuimos a dar una vuelta por el parque antes de empezar a camellar en la oficina.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -14643,7 +14643,7 @@
                   "english": "Colectivo"
                 },
                 {
-                  "native": "Cuba / Canarias",
+                  "native": "Cuba y Canarias",
                   "english": "Guagua"
                 }
               ],
@@ -14711,19 +14711,19 @@
               "correctTokens": [],
               "pairs": [
                 {
-                  "native": "España (coloquial)",
+                  "native": "España",
                   "english": "Pasta / Pasta gansa"
                 },
                 {
-                  "native": "México (coloquial)",
+                  "native": "México",
                   "english": "Lana / Varos"
                 },
                 {
-                  "native": "Argentina (lunfardo)",
+                  "native": "Argentina",
                   "english": "Guita / Mango"
                 },
                 {
-                  "native": "Chile (coloquial)",
+                  "native": "Chile",
                   "english": "Plata / Lucas"
                 }
               ],
@@ -14732,34 +14732,34 @@
             {
               "id": "es-u17-l2-q5",
               "type": "scramble",
-              "prompt": "Ordena los elementos para analizar una estructura arcaica conservada en zonas rurales:",
+              "prompt": "Ordena las palabras de esta frase con la forma arcaica 'vide' (= vi), que aún se oye en algunas zonas rurales:",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [],
               "correctAnswer": "",
               "tokens": [
-                "¿Ha",
-                "habido",
-                "vastedad",
-                "de",
-                "tierras",
+                "Ayer",
+                "vide",
+                "a",
+                "tu",
+                "hermano",
                 "en",
-                "esta",
-                "comarca?"
+                "la",
+                "feria."
               ],
               "correctTokens": [
-                "¿Ha",
-                "habido",
-                "vastedad",
-                "de",
-                "tierras",
+                "Ayer",
+                "vide",
+                "a",
+                "tu",
+                "hermano",
                 "en",
-                "esta",
-                "comarca?"
+                "la",
+                "feria."
               ],
               "pairs": [],
-              "explanation": "Léxico de filología hispánica clásica."
+              "explanation": "'Vide' es la forma antigua de 'vi' (pretérito de 'ver'). Se conserva en el habla rural de algunas zonas de España y América, como 'truje' por 'traje'."
             },
             {
               "id": "es-u17-l2-q6",
@@ -14793,20 +14793,20 @@
               "correctTokens": [],
               "pairs": [
                 {
-                  "native": "Tomate, chocolate, aguacate",
-                  "english": "Náhuatl (Mesoamérica)"
+                  "native": "Náhuatl",
+                  "english": "Tomate, chocolate, aguacate"
                 },
                 {
-                  "native": "Canoa, huracán, colibrí, maíz",
-                  "english": "Taíno (Caribe)"
+                  "native": "Taíno",
+                  "english": "Canoa, huracán, colibrí, maíz"
                 },
                 {
-                  "native": "Cóndor, llama, papa, pampa",
-                  "english": "Quechua (Andes)"
+                  "native": "Quechua",
+                  "english": "Cóndor, llama, papa, pampa"
                 },
                 {
-                  "native": "Jaguar, tapioca, maraca",
-                  "english": "Guaraní / Tupí"
+                  "native": "Guaraní",
+                  "english": "Jaguar, tapioca, maraca"
                 }
               ],
               "explanation": ""
@@ -14987,20 +14987,20 @@
               "correctTokens": [],
               "pairs": [
                 {
-                  "native": "Focalización temporal",
-                  "english": "Time clefting"
+                  "native": "Fue en 1939 cuando...",
+                  "english": "Focalización de marco temporal histórico"
                 },
                 {
-                  "native": "Focalización causal",
-                  "english": "Causal clefting"
+                  "native": "Es por ese motivo por el que...",
+                  "english": "Subrayado de la causa determinante"
                 },
                 {
-                  "native": "Focalización modal",
-                  "english": "Manner clefting"
+                  "native": "Fue así como...",
+                  "english": "Énfasis en el procedimiento o modo"
                 },
                 {
-                  "native": "Tematización con infinitivo",
-                  "english": "Infinitive topicalization"
+                  "native": "Llegar, seguro que llegará",
+                  "english": "Énfasis de certeza o reiteración verbal"
                 }
               ],
               "explanation": ""
@@ -15015,7 +15015,7 @@
               "options": [
                 "había despuntado",
                 "ha despuntado",
-                "despuntaba",
+                "despunte",
                 "despuntaría"
               ],
               "correctAnswer": "había despuntado",
@@ -15079,7 +15079,7 @@
               "id": "es-u18-l1-q8",
               "type": "audio_listen",
               "prompt": "Escucha el fragmento del editorial y señala la tesis crítica sustentada:",
-              "phrase": "",
+              "phrase": "No es la falta de recursos económicos lo que lastra la investigación científica, sino la burocracia asfixiante que paraliza la gestión cotidiana.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -15172,20 +15172,20 @@
               "correctTokens": [],
               "pairs": [
                 {
-                  "native": "Pregunta retórica",
-                  "english": "Rhetorical question"
+                  "native": "Interrogación retórica",
+                  "english": "Provocar la reflexión del lector sin esperar respuesta"
                 },
                 {
-                  "native": "Ironía fina",
-                  "english": "Subtle irony"
+                  "native": "Ironía sutil",
+                  "english": "Dar a entender lo contrario de lo que se dice formalmente"
                 },
                 {
-                  "native": "Antítesis",
-                  "english": "Antithesis"
+                  "native": "Antítesis conceptual",
+                  "english": "Contraponer dos ideas antagónicas para resaltar un contraste"
                 },
                 {
-                  "native": "Gradación ascendente",
-                  "english": "Climax / gradation"
+                  "native": "Gradación o clímax",
+                  "english": "Escala progresiva de intensidad en los argumentos"
                 }
               ],
               "explanation": ""
@@ -15204,19 +15204,19 @@
               "pairs": [
                 {
                   "native": "Hasta cierto punto",
-                  "english": "Up to a certain point"
+                  "english": "Limitación cuantitativa de la afirmación"
                 },
                 {
                   "native": "Por así decirlo",
-                  "english": "So to speak"
+                  "english": "Atenuación metafórica de un término atrevido"
                 },
                 {
-                  "native": "Dicho con la debida cautela",
-                  "english": "Said with caution"
+                  "native": "Con debida cautela",
+                  "english": "Prevención frente a interpretaciones apresuradas"
                 },
                 {
                   "native": "En rigor de verdad",
-                  "english": "Strictly speaking"
+                  "english": "Exigencia de máxima precisión objetiva"
                 }
               ],
               "explanation": ""
@@ -15224,7 +15224,7 @@
             {
               "id": "es-u18-l2-q4",
               "type": "scramble",
-              "prompt": "Ordena las palabras de una oración con negación expletiva o enfática:",
+              "prompt": "Ordena las palabras para formular un juicio enfático con 'nadie':",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -15377,19 +15377,19 @@
               "pairs": [
                 {
                   "native": "Hipérbaton",
-                  "english": "Hyperbaton (syntactic rearrangement)"
+                  "english": "Alteración premeditada del orden sintáctico habitual"
                 },
                 {
-                  "native": "Pleonasmo deliberado",
-                  "english": "Deliberate pleonasm"
+                  "native": "Pleonasmo",
+                  "english": "Uso de palabras redundantes para intensificar la expresión"
                 },
                 {
                   "native": "Asíndeton",
-                  "english": "Asyndeton (omission of conjunctions)"
+                  "english": "Supresión de conjunciones para dar dinamismo al texto"
                 },
                 {
                   "native": "Polisíndeton",
-                  "english": "Polysyndeton (repetition of conjunctions)"
+                  "english": "Repetición insistente de nexos para marcar gravedad"
                 }
               ],
               "explanation": ""
@@ -15430,7 +15430,7 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'El abajo firmante' o 'el suscrito' es la fórmula canónica de apertura en instancias e instancias administrativas."
+              "explanation": "'El abajo firmante' o 'el suscrito' es la fórmula canónica de apertura en instancias y escritos administrativas."
             },
             {
               "id": "es-u19-l1-q2",
@@ -15482,19 +15482,19 @@
               "pairs": [
                 {
                   "native": "De facto",
-                  "english": "In practice / in fact"
+                  "english": "De hecho o en la práctica, sin reconocimiento legal formal"
                 },
                 {
                   "native": "De iure",
-                  "english": "By right / by law"
+                  "english": "De derecho, con plena validez jurídica legal"
                 },
                 {
                   "native": "Habeas corpus",
-                  "english": "Right against unlawful detention"
+                  "english": "Derecho del detenido a comparecer de inmediato ante el juez"
                 },
                 {
                   "native": "In dubio pro reo",
-                  "english": "When in doubt, in favor of the accused"
+                  "english": "Principio de que la duda beneficia siempre al acusado"
                 }
               ],
               "explanation": ""
@@ -15717,20 +15717,20 @@
               "correctTokens": [],
               "pairs": [
                 {
-                  "native": "Cláusula de rescisión",
-                  "english": "Termination / severance clause"
+                  "native": "Cláusula rescisoria",
+                  "english": "Condición que permite anular o finalizar el contrato"
                 },
                 {
                   "native": "Fuerza mayor",
-                  "english": "Force majeure"
+                  "english": "Acontecimiento imprevisible e inevitable que exime de culpa"
                 },
                 {
                   "native": "Vicios ocultos",
-                  "english": "Hidden defects"
+                  "english": "Defectos graves no perceptibles a simple vista en una compra"
                 },
                 {
                   "native": "Daños y perjuicios",
-                  "english": "Damages and losses"
+                  "english": "Perjuicio material o moral evaluable para indemnización"
                 }
               ],
               "explanation": ""
@@ -15739,7 +15739,7 @@
               "id": "es-u19-l2-q3",
               "type": "audio_listen",
               "prompt": "Escucha el fallo judicial y determina el veredicto del tribunal:",
-              "phrase": "",
+              "phrase": "El tribunal falla desestimar íntegramente la demanda interpuesta y condenar a la parte actora al pago de las costas procesales.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -15806,19 +15806,19 @@
               "pairs": [
                 {
                   "native": "Poder notarial",
-                  "english": "Power of attorney"
+                  "english": "Facultad legal otorgada a un tercero para actuar en su nombre"
                 },
                 {
                   "native": "Escritura pública",
-                  "english": "Public deed"
+                  "english": "Documento oficial redactado y fedatado por notario"
                 },
                 {
                   "native": "Testamento ológrafo",
-                  "english": "Holographic will"
+                  "english": "Testamento redactado a mano de puño y letra por el testador"
                 },
                 {
                   "native": "Acta de notoriedad",
-                  "english": "Notarial certificate of fact"
+                  "english": "Constatación notarial de hechos públicos conocidos"
                 }
               ],
               "explanation": ""
@@ -15874,20 +15874,20 @@
               "correctTokens": [],
               "pairs": [
                 {
-                  "native": "Parte actora / demandante",
-                  "english": "Plaintiff / claimant"
+                  "native": "Demandante",
+                  "english": "Sujeto que inicia la acción judicial y ejercita la pretensión"
                 },
                 {
-                  "native": "Parte demandada",
-                  "english": "Defendant"
+                  "native": "Demandado",
+                  "english": "Sujeto contra quien se dirige la acción procesal"
                 },
                 {
                   "native": "Medidas cautelares",
-                  "english": "Precautionary / injunctive measures"
+                  "english": "Garantías provisionales para asegurar el cumplimiento del fallo"
                 },
                 {
                   "native": "Cosa juzgada",
-                  "english": "Res judicata (final binding judgement)"
+                  "english": "Efecto definitivo que impide reabrir un pleito ya resuelto"
                 }
               ],
               "explanation": ""
@@ -15981,7 +15981,7 @@
               "correctTokens": [],
               "pairs": [
                 {
-                  "native": "El ingenioso hidalgo Don Quijote de la Mancha",
+                  "native": "Don Quijote de la Mancha",
                   "english": "Miguel de Cervantes"
                 },
                 {
@@ -15989,11 +15989,11 @@
                   "english": "Gabriel García Márquez"
                 },
                 {
-                  "native": "Ficciones / El Aleph",
+                  "native": "El Aleph y Ficciones",
                   "english": "Jorge Luis Borges"
                 },
                 {
-                  "native": "Romancero Gitano / Poeta en Nueva York",
+                  "native": "Poeta en Nueva York",
                   "english": "Federico García Lorca"
                 }
               ],
@@ -16082,20 +16082,20 @@
               "correctTokens": [],
               "pairs": [
                 {
-                  "native": "Culteranismo (Luis de Góngora)",
-                  "english": "Ornamental, sensory, complex syntax"
+                  "native": "Culteranismo",
+                  "english": "Exuberancia formal, mitología y latinismos sintácticos"
                 },
                 {
-                  "native": "Conceptismo (Francisco de Quevedo)",
-                  "english": "Witty concision, double meanings"
+                  "native": "Conceptismo",
+                  "english": "Agudeza mental, concisión, polisemia y juego de ideas"
                 },
                 {
-                  "native": "Mística (San Juan de la Cruz)",
-                  "english": "Spiritual union of the soul"
+                  "native": "Poesía Mística",
+                  "english": "Unión extática del alma con la divinidad"
                 },
                 {
-                  "native": "Teatro Nacional (Lope de Vega)",
-                  "english": "Tragicomedy breaking Aristotelian rules"
+                  "native": "Comedia Nueva",
+                  "english": "Ruptura de las tres unidades clásicas en verso polimétrico"
                 }
               ],
               "explanation": ""
@@ -16176,7 +16176,7 @@
               "id": "es-u20-l2-q1",
               "type": "audio_listen",
               "prompt": "Escucha el poema lírico y selecciona la metáfora nuclear de la composición:",
-              "phrase": "",
+              "phrase": "Nuestras vidas son los ríos que van a dar en la mar, que es el morir.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -16243,19 +16243,19 @@
               "pairs": [
                 {
                   "native": "Sinestesia",
-                  "english": "Synesthesia (cross-sensory imagery)"
+                  "english": "Cruce de impresiones sensoriales distintas ('dulce fragancia dorada')"
                 },
                 {
                   "native": "Encabalgamiento",
-                  "english": "Enjambment (overflow of verse line)"
+                  "english": "Desajuste entre la pausa versal y la sintaxis gramatical"
                 },
                 {
                   "native": "Metonimia",
-                  "english": "Metonymy (part for whole / cause for effect)"
+                  "english": "Designar una realidad con el nombre de otra contigua"
                 },
                 {
                   "native": "Anáfora",
-                  "english": "Anaphora (repetition at start of clauses)"
+                  "english": "Repetición intencionada de palabras al inicio de verso o frase"
                 }
               ],
               "explanation": ""
@@ -16345,20 +16345,20 @@
               "correctTokens": [],
               "pairs": [
                 {
-                  "native": "Gabriela Mistral (1945)",
-                  "english": "Chilean poet"
+                  "native": "Gabriela Mistral",
+                  "english": "Chile (Primera escritora latinoamericana galardonada)"
                 },
                 {
-                  "native": "Octavio Paz (1990)",
-                  "english": "Mexican essayist and poet"
+                  "native": "Octavio Paz",
+                  "english": "México (El laberinto de la soledad)"
                 },
                 {
-                  "native": "Mario Vargas Llosa (2010)",
-                  "english": "Peruvian novelist"
+                  "native": "Mario Vargas Llosa",
+                  "english": "Perú / España (La fiesta del Chivo)"
                 },
                 {
-                  "native": "Vicente Aleixandre (1977)",
-                  "english": "Spanish Generation of '27 poet"
+                  "native": "Vicente Aleixandre",
+                  "english": "España (Generación del 27)"
                 }
               ],
               "explanation": ""

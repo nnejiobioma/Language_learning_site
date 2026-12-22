@@ -2143,7 +2143,7 @@
               "id": "pt-u1-l1-q6",
               "type": "audio_listen",
               "prompt": "Ouça a solicitação ao balcão e identifique o número mencionado:",
-              "phrase": "",
+              "phrase": "Para o seu processo no Centro de Saúde, necessito do seu Número de Utente do SNS.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -2338,7 +2338,7 @@
               "id": "pt-u1-l2-q6",
               "type": "audio_listen",
               "prompt": "Ouça a descrição do imóvel e identifique a despesa incluída:",
-              "phrase": "",
+              "phrase": "Arrenda-se quarto mobilado em Coimbra com despesas de água, luz e internet incluídas na mensalidade.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -2533,7 +2533,7 @@
               "id": "pt-u1-l3-q6",
               "type": "audio_listen",
               "prompt": "Ouça a informação da funcionária pública e selecione o documento em falta:",
-              "phrase": "",
+              "phrase": "Para concluirmos a sua alteração de morada, tem de apresentar o comprovativo de domicílio emitido pela Junta de Freguesia.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -2730,7 +2730,7 @@
               "id": "pt-u1-l4-q6",
               "type": "audio_listen",
               "prompt": "Ouça o aviso fiscal e anote a data limite comunicada:",
-              "phrase": "",
+              "phrase": "Atenção: o prazo limite para confirmação das faturas pendentes no portal e-Fatura termina no dia vinte e cinco de fevereiro.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -2929,7 +2929,7 @@
               "id": "pt-u1-l5-q6",
               "type": "audio_listen",
               "prompt": "Ouça a confirmação do balcão e assinale o procedimento final:",
-              "phrase": "",
+              "phrase": "O seu registo no Centro de Saúde foi concluído com sucesso. Guarde o comprovativo carimbado com o seu número provisório de utente.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -3137,7 +3137,7 @@
               "id": "pt-u2-l1-q6",
               "type": "audio_listen",
               "prompt": "Ouça a chamada de recrutamento e selecione a área profissional indicada:",
-              "phrase": "",
+              "phrase": "Estamos a contactá-lo do departamento de recursos humanos da cadeia hoteleira. Analisámos o seu perfil e gostaríamos de agendar uma entrevista para rececionista.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -3332,7 +3332,7 @@
               "id": "pt-u2-l2-q6",
               "type": "audio_listen",
               "prompt": "Ouça o encarregado a explicar a regra do refeitório:",
-              "phrase": "",
+              "phrase": "Todos os trabalhadores têm direito a uma hora de pausa para refeição entre o meio-dia e as duas da tarde no refeitório da empresa.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -3529,7 +3529,7 @@
               "id": "pt-u2-l3-q6",
               "type": "audio_listen",
               "prompt": "Ouça a justificação deixada no correio de voz do supervisor:",
-              "phrase": "",
+              "phrase": "Bom dia, senhor Engenheiro Ferreira. O meu filho adoeceu durante a noite e tive de levá-lo ao hospital pediátrico. Logo que possível enviarei a declaração médica.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -3724,7 +3724,7 @@
               "id": "pt-u2-l4-q6",
               "type": "audio_listen",
               "prompt": "Ouça o anúncio do técnico de segurança e assinale a instrução dada:",
-              "phrase": "",
+              "phrase": "Atenção a todos os operários: durante a manutenção da caldeira é obrigatório desligar o quadro elétrico geral e usar luvas térmicas ignífugas.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -3919,7 +3919,7 @@
               "id": "pt-u2-l5-q6",
               "type": "audio_listen",
               "prompt": "Ouça o email de confirmação e verifique o procedimento de receção:",
-              "phrase": "",
+              "phrase": "Confirmamos a receção do seu email e do respetivo certificado médico. Informamos que a sua ausência de três dias foi devidamente justificada no portal interno.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -4125,7 +4125,7 @@
               "id": "pt-u3-l1-q6",
               "type": "audio_listen",
               "prompt": "Ouça a leitura da cláusula rescisória pelo advogado da empresa:",
-              "phrase": "",
+              "phrase": "Em caso de denúncia do contrato pelo trabalhador com mais de dois anos de antiguidade, este obriga-se a cumprir o pré-aviso de sessenta dias.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -4322,7 +4322,7 @@
               "id": "pt-u3-l2-q6",
               "type": "audio_listen",
               "prompt": "Ouça a explicação do contabilista sobre o cartão de refeição:",
-              "phrase": "",
+              "phrase": "Se o subsídio de alimentação for pago em cartão eletrónico de refeição, o valor fica isento de IRS e Segurança Social até ao limite legal diário fixado em Diário da República.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -4519,7 +4519,7 @@
               "id": "pt-u3-l3-q6",
               "type": "audio_listen",
               "prompt": "Ouça a pergunta do entrevistador e identifique a competência requerida:",
-              "phrase": "",
+              "phrase": "Para esta posição técnica, valorizamos muito a facilidade de adaptação a novos softwares de gestão e a capacidade de comunicação com fornecedores.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -4716,7 +4716,7 @@
               "id": "pt-u3-l4-q6",
               "type": "audio_listen",
               "prompt": "Ouça a resposta da entidade reguladora após a receção da queixa:",
-              "phrase": "",
+              "phrase": "Exmo. Senhor: informamos que a sua reclamação no Livro Eletrónico foi remetida ao operador económico para resposta no prazo de quinze dias úteis.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -4913,7 +4913,7 @@
               "id": "pt-u3-l5-q6",
               "type": "audio_listen",
               "prompt": "Ouça o veredito final da comissão de avaliação vocacional:",
-              "phrase": "",
+              "phrase": "Após deliberação da comissão avaliadora, consideramos que o candidato demonstrou sólida competência comunicativa em contexto profissional, obtendo aproveitamento com distinção.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -5119,7 +5119,7 @@
               "id": "pt-u4-l1-q6",
               "type": "audio_listen",
               "prompt": "Ouça o anúncio sonoro da campainha e selecione a informação veiculada:",
-              "phrase": "",
+              "phrase": "Atenção alunos: o toque assinala o fim do intervalo de almoço. Devem dirigir-se imediatamente às respetivas salas de aula para o terceiro bloco.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -5314,7 +5314,7 @@
               "id": "pt-u4-l2-q6",
               "type": "audio_listen",
               "prompt": "Ouça o aluno a ler o seu horário de terça-feira e assinale o que tem de levar:",
-              "phrase": "",
+              "phrase": "Na terça-feira de manhã temos dois tempos de Educação Física e depois Matemática. Não te esqueças de trazer o equipamento de desporto e a calculadora científica.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -5511,7 +5511,7 @@
               "id": "pt-u4-l3-q6",
               "type": "audio_listen",
               "prompt": "Ouça a professora a relembrar uma regra de participação e selecione-a:",
-              "phrase": "",
+              "phrase": "Meninos, lembrem-se: para falar na sala de aula devemos levantar o braço e esperar que o professor nos dê a palavra.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -5708,7 +5708,7 @@
               "id": "pt-u4-l4-q6",
               "type": "audio_listen",
               "prompt": "Ouça a questão colocada pelo aluno e selecione o assunto correspondente:",
-              "phrase": "",
+              "phrase": "Senhor professor, temos de entregar o trabalho sobre a expansão marítima impresso em papel ou podemos submetê-lo no Google Classroom?",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -5903,7 +5903,7 @@
               "id": "pt-u4-l5-q6",
               "type": "audio_listen",
               "prompt": "Ouça a apreciação final do professor sobre a prova:",
-              "phrase": "",
+              "phrase": "Parabéns a todos pelo empenho demonstrado nesta ficha de avaliação. A maioria dos alunos respondeu com precisão e cumpriu as regras de pontuação.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -6113,7 +6113,7 @@
               "id": "pt-u5-l1-q6",
               "type": "audio_listen",
               "prompt": "Ouça o resumo histórico e aponte a data fundamental mencionada:",
-              "phrase": "",
+              "phrase": "Em 1290, o Rei D. Dinis fundou o primeiro Estudo Geral português, que viria a dar origem à prestigiada Universidade de Coimbra.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -6310,7 +6310,7 @@
               "id": "pt-u5-l2-q6",
               "type": "audio_listen",
               "prompt": "Ouça o professor a ditar os pontos essenciais do resumo e aponte a conclusão:",
-              "phrase": "",
+              "phrase": "Em conclusão das notas de Ciências: a biodiversidade nos ecossistemas fluviais portugueses encontra-se ameaçada pelas espécies invasoras e pela escassez de água.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -6509,7 +6509,7 @@
               "id": "pt-u5-l3-q6",
               "type": "audio_listen",
               "prompt": "Ouça a conclusão do relatório de Físico-Química e identifique a confirmação:",
-              "phrase": "",
+              "phrase": "Os resultados obtidos no ensaio corroboram integralmente a hipótese inicial: a densidade do líquido varia na razão inversa da sua temperatura.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -6710,7 +6710,7 @@
               "id": "pt-u5-l4-q6",
               "type": "audio_listen",
               "prompt": "Ouça a intervenção da aluna delegada no Clube Europeu da escola:",
-              "phrase": "",
+              "phrase": "É fundamental que os jovens portugueses exerçam o seu direito cívico de voto nas eleições do Parlamento Europeu para moldar o futuro verde e tecnológico da União.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -6909,7 +6909,7 @@
               "id": "pt-u5-l5-q6",
               "type": "audio_listen",
               "prompt": "Ouça as instruções de cotação transmitidas pelo júri examinador:",
-              "phrase": "",
+              "phrase": "Atenção aos critérios de classificação do IAVE: a extensão do texto deve situar-se entre cento e quarenta e duzentas palavras. Desvios aos limites de palavras implicam penalizações na nota global.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -7119,7 +7119,7 @@
               "id": "pt-u6-l1-q6",
               "type": "audio_listen",
               "prompt": "Ouça a declamação das palavras do Velho do Restelo e identifique o seu aviso:",
-              "phrase": "",
+              "phrase": "Ó glória de mandar, ó vã cobiça desta vaidade a quem chamamos Fama! A que novos desastres determinas de levar estes reinos e esta gente?",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -7316,7 +7316,7 @@
               "id": "pt-u6-l2-q6",
               "type": "audio_listen",
               "prompt": "Ouça o início do magistral poema 'Tabacaria' de Álvaro de Campos:",
-              "phrase": "",
+              "phrase": "Não sou nada. Nunca serei nada. Não posso querer ser nada. À parte isso, tenho em mim todos os sonhos do mundo.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -7515,7 +7515,7 @@
               "id": "pt-u6-l3-q6",
               "type": "audio_listen",
               "prompt": "Ouça o excerto da narrativa de Saramago sobre os trabalhadores da pedra de Mafra:",
-              "phrase": "",
+              "phrase": "Mais de cinquenta mil homens passaram por aqui, arrastando pedras colossais com as próprias mãos e o suor do seu sangue para que a corte tivesse o seu palácio e a sua basílica.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -7710,7 +7710,7 @@
               "id": "pt-u6-l4-q6",
               "type": "audio_listen",
               "prompt": "Ouça a formulação acadêmica e aponte a tese defendida pelo ensaísta:",
-              "phrase": "",
+              "phrase": "Considerar-se-á legítimo concluir que a literatura constitui um espelho crítico e insubstituível das contradições éticas de qualquer época civilizacional.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -7907,7 +7907,7 @@
               "id": "pt-u6-l5-q6",
               "type": "audio_listen",
               "prompt": "Ouça a proclamação das pautas de exame na escola secundária:",
-              "phrase": "",
+              "phrase": "Informa-se que as pautas definitivas do Exame Nacional de Português foram afixadas no átrio principal. Os alunos admitidos obtiveram a qualificação necessária para a candidatura ao Ensino Superior.",
               "sentence": "",
               "missingWord": "",
               "options": [

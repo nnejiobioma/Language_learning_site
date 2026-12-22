@@ -2150,7 +2150,7 @@
               "id": "zh-u1-l1-q7",
               "type": "audio_listen",
               "prompt": "听语音：说话人在道别时表达的具体时间约定是什么？",
-              "phrase": "",
+              "phrase": "再见，明天见！",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -2321,7 +2321,7 @@
               "id": "zh-u1-l2-q7",
               "type": "audio_listen",
               "prompt": "听语音：双方约定的见面具体时间是什么？",
-              "phrase": "",
+              "phrase": "我们下午两点半在图书馆见面。",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -2492,7 +2492,7 @@
               "id": "zh-u1-l3-q7",
               "type": "audio_listen",
               "prompt": "听语音：说话人所介绍的家庭成员是什么职业？",
-              "phrase": "",
+              "phrase": "这是我哥哥，他是一名大学教授。",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -2663,7 +2663,7 @@
               "id": "zh-u1-l4-q7",
               "type": "audio_listen",
               "prompt": "听语音：说话人在询问什么爱好倾向？",
-              "phrase": "",
+              "phrase": "你喜欢吃中国菜吗？",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -2845,7 +2845,7 @@
               "id": "zh-u2-l1-q7",
               "type": "audio_listen",
               "prompt": "听语音：提问者正在向路人咨询什么信息？",
-              "phrase": "",
+              "phrase": "请问，去高铁站坐几号线地铁？",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -3016,7 +3016,7 @@
               "id": "zh-u2-l2-q7",
               "type": "audio_listen",
               "prompt": "听语音：顾客在结账时询问什么现代支付方式？",
-              "phrase": "",
+              "phrase": "老板，请问可以用微信或者支付宝付款吗？",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -3187,7 +3187,7 @@
               "id": "zh-u2-l3-q7",
               "type": "audio_listen",
               "prompt": "听语音：说话人在表达中国餐桌上的哪一种典型文化现象？",
-              "phrase": "",
+              "phrase": "服务员，这桌菜我来买单，千万别跟我抢！",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -3358,7 +3358,7 @@
               "id": "zh-u2-l4-q7",
               "type": "audio_listen",
               "prompt": "听语音：说话人发出的社交邀请是什么？",
-              "phrase": "",
+              "phrase": "你明天晚上想不想和我一起去看电影？",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -3540,7 +3540,7 @@
               "id": "zh-u3-l1-q7",
               "type": "audio_listen",
               "prompt": "听语音：说话人正在描述会议室里的什么存在状态？",
-              "phrase": "",
+              "phrase": "会议室里坐着很多来自各国的专家。",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -3711,7 +3711,7 @@
               "id": "zh-u3-l2-q7",
               "type": "audio_listen",
               "prompt": "听语音：老师要求学生执行什么课堂动作？",
-              "phrase": "",
+              "phrase": "请同学们翻开课本，跟我读起来！",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -3882,7 +3882,7 @@
               "id": "zh-u3-l3-q7",
               "type": "audio_listen",
               "prompt": "听语音：医生给出的诊断与康复建议是什么？",
-              "phrase": "",
+              "phrase": "医生诊断说你只是普通流感，按时吃药多休息，过两天就会好起来的。",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -4053,7 +4053,7 @@
               "id": "zh-u3-l4-q7",
               "type": "audio_listen",
               "prompt": "听语音：说话人对学习汉语表达的核心观点是什么？",
-              "phrase": "",
+              "phrase": "虽然汉语声调比较难学，但是只要每天坚持开口练习，就一定能说得很流利。",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -4235,7 +4235,7 @@
               "id": "zh-u4-l1-q7",
               "type": "audio_listen",
               "prompt": "听语音：说话人在下班前对部门员工提出的具体工作要求是什么？",
-              "phrase": "",
+              "phrase": "请大家在下班之前，把今天统计好的数据报表发到总监的邮箱里。",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -4406,7 +4406,7 @@
               "id": "zh-u4-l2-q7",
               "type": "audio_listen",
               "prompt": "听语音：城市绿化方案在市政委员会获得了怎样的审批结果？",
-              "phrase": "",
+              "phrase": "这个极富创意的城市绿化方案最终被市政规划委员会一致通过了。",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -4577,7 +4577,7 @@
               "id": "zh-u4-l3-q7",
               "type": "audio_listen",
               "prompt": "听语音：工程师是以怎样的状态处理突发故障的？",
-              "phrase": "",
+              "phrase": "面对突发技术故障，工程师沉着冷静地排查，系统很快恢复了稳定运行。",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -4748,7 +4748,7 @@
               "id": "zh-u4-l4-q7",
               "type": "audio_listen",
               "prompt": "听语音：发言员工对方案交付给出的进度判断是什么？",
-              "phrase": "",
+              "phrase": "张经理，下周二的方案交付，如果今天能敲定设计图纸，我们组绝对赶得出来！",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -4930,7 +4930,7 @@
               "id": "zh-u5-l1-q7",
               "type": "audio_listen",
               "prompt": "听语音：新能源汽车行业在全球保持领先的关键竞争优势是什么？",
-              "phrase": "",
+              "phrase": "我国新能源汽车产销量已连续多年位居全球首位，技术创新与完善的产业链成为出海的核心驱动力。",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -5101,7 +5101,7 @@
               "id": "zh-u5-l2-q7",
               "type": "audio_listen",
               "prompt": "听语音：防沙治沙工程带来了哪些综合效益？",
-              "phrase": "",
+              "phrase": "沙漠化土地治理不仅改善了当地小气候，更为周边农牧民开辟了发展特色光伏与生态种植的增收新渠道。",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -5272,7 +5272,7 @@
               "id": "zh-u5-l3-q7",
               "type": "audio_listen",
               "prompt": "听语音：说话人引用成语'未雨绸缪'在此处的核心含义是？",
-              "phrase": "",
+              "phrase": "面对瞬息万变的市场竞争，企业唯有未雨绸缪、勇于革新，方能在危机来临之际立于不败之地。",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -5443,7 +5443,7 @@
               "id": "zh-u5-l4-q7",
               "type": "audio_listen",
               "prompt": "听语音：该篇学术论文引言所明确的研究主旨是什么？",
-              "phrase": "",
+              "phrase": "本项研究基于跨学科视角，旨在系统探究人工智能对当代知识生产范式的影响机制。",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -5625,7 +5625,7 @@
               "id": "zh-u6-l1-q7",
               "type": "audio_listen",
               "prompt": "听语音：林则徐这句著名自勉联所倡导的人格修养境界是什么？",
-              "phrase": "",
+              "phrase": "海纳百川，有容乃大；壁立千仞，无欲则刚。",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -5796,7 +5796,7 @@
               "id": "zh-u6-l2-q7",
               "type": "audio_listen",
               "prompt": "听语音：说话人所说的'改天有空我做东'在日常人际交往中通常表示什么？",
-              "phrase": "",
+              "phrase": "王处长，改天有空我做东，咱们一定要聚一聚，尝尝我们老家的土特产！",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -5967,7 +5967,7 @@
               "id": "zh-u6-l3-q7",
               "type": "audio_listen",
               "prompt": "听语音：清代诗人龚自珍在这首诗中借落花表达了怎样崇高的奉献精神？",
-              "phrase": "",
+              "phrase": "落红不是无情物，化作春泥更护花。",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -6138,7 +6138,7 @@
               "id": "zh-u6-l4-q7",
               "type": "audio_listen",
               "prompt": "听语音：这段文明互鉴论述所阐明的文明演进递进逻辑是？",
-              "phrase": "",
+              "phrase": "文明因多样而交流，因交流而互鉴，因互鉴而发展。",
               "sentence": "",
               "missingWord": "",
               "options": [

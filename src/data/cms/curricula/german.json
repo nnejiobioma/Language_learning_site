@@ -3421,7 +3421,7 @@
               "id": "de-u1-l1-q6",
               "type": "audio_listen",
               "prompt": "Hören Sie die Begrüßung und wählen Sie die passende Tageszeit:",
-              "phrase": "",
+              "phrase": "Guten Abend! Herzlich willkommen in Berlin.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -3631,7 +3631,7 @@
               "id": "de-u1-l2-q7",
               "type": "audio_listen",
               "prompt": "Hören Sie den Satz und identifizieren Sie den Wohnort des Sprechers:",
-              "phrase": "",
+              "phrase": "Mein Name ist Amira, ich komme aus Ägypten, aber ich lebe in Köln.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -3803,7 +3803,7 @@
               "id": "de-u1-l3-q6",
               "type": "audio_listen",
               "prompt": "Hören Sie die Durchsage am Schalter des Bürgeramts und wählen Sie die gezogene Nummer:",
-              "phrase": "",
+              "phrase": "Nummer siebenundvierzig bitte an Schalter drei.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -3996,7 +3996,7 @@
               "id": "de-u1-l4-q6",
               "type": "audio_listen",
               "prompt": "Hören Sie die Telefonnachricht. Welche Handynummer wird genannt?",
-              "phrase": "",
+              "phrase": "Meine Handynummer lautet: null eins sieben zwei, drei vier fünf sechs sieben.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -4200,7 +4200,7 @@
               "id": "de-u2-l1-q6",
               "type": "audio_listen",
               "prompt": "Hören Sie die Verkäuferin auf dem Markt. Was fragt sie?",
-              "phrase": "",
+              "phrase": "Darf es sonst noch etwas sein?",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -4412,7 +4412,7 @@
               "id": "de-u2-l2-q7",
               "type": "audio_listen",
               "prompt": "Hören Sie die Bestellung im Café. Was bestellt der Gast?",
-              "phrase": "",
+              "phrase": "Ich möchte bitte ein Stück Käsekuchen und einen schwarzen Tee.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -4586,7 +4586,7 @@
               "id": "de-u2-l3-q6",
               "type": "audio_listen",
               "prompt": "Hören Sie die Frage des Verkäufers und wählen Sie die Absicht:",
-              "phrase": "",
+              "phrase": "Kann ich Ihnen behilflich sein oder suchen Sie etwas Bestimmtes?",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -4777,7 +4777,7 @@
               "id": "de-u2-l4-q6",
               "type": "audio_listen",
               "prompt": "Hören Sie die Ansage im Supermarkt. Wann schließt der Markt heute?",
-              "phrase": "",
+              "phrase": "Sehr geehrte Kundinnen und Kunden, unser Markt schließt in fünfzehn Minuten. Bitte begeben Sie sich zu den Kassen.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -4981,7 +4981,7 @@
               "id": "de-u3-l1-q6",
               "type": "audio_listen",
               "prompt": "Hören Sie die Vermieterin auf der Mailbox. Wie hoch ist die Warmmiete?",
-              "phrase": "",
+              "phrase": "Guten Tag, die Kaltmiete beträgt sechshundert Euro und die Warmmiete achthundert Euro im Monat.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -5174,7 +5174,7 @@
               "id": "de-u3-l2-q6",
               "type": "audio_listen",
               "prompt": "Hören Sie die Wegbeschreibung im Zimmer. Wo steht der Kleiderschrank?",
-              "phrase": "",
+              "phrase": "Der Kleiderschrank steht neben der Tür hinter dem Bett.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -5367,7 +5367,7 @@
               "id": "de-u3-l3-q6",
               "type": "audio_listen",
               "prompt": "Hören Sie die Lautsprecherdurchsage am Bahnhof. Warum verzögert sich der ICE?",
-              "phrase": "",
+              "phrase": "Information zu ICE 574 nach Hamburg: Wegen einer Signalstörung verzögert sich die Abfahrt um circa zwanzig Minuten.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -5562,7 +5562,7 @@
               "id": "de-u3-l4-q6",
               "type": "audio_listen",
               "prompt": "Hören Sie den Hausmeister. Welche Regel erklärt er dem neuen Mieter?",
-              "phrase": "",
+              "phrase": "Bitte stellen Sie keine Fahrräder oder Müllsäcke in den Hausflur, das ist ein Fluchtweg.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -5766,7 +5766,7 @@
               "id": "de-u4-l1-q6",
               "type": "audio_listen",
               "prompt": "Hören Sie den Arzt. Was diagnostiziert er?",
-              "phrase": "",
+              "phrase": "Sie haben eine akute Bronchitis mit hohem Fieber. Sie müssen fünf Tage im Bett bleiben.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -5961,7 +5961,7 @@
               "id": "de-u4-l2-q6",
               "type": "audio_listen",
               "prompt": "Hören Sie die Apothekerin. Wie oft soll das Medikament eingenommen werden?",
-              "phrase": "",
+              "phrase": "Nehmen Sie bitte morgens und abends jeweils eine Tablette mit ausreichend Wasser.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -6158,7 +6158,7 @@
               "id": "de-u4-l3-q6",
               "type": "audio_listen",
               "prompt": "Hören Sie die Bewerberin. Was hat sie im Heimatland gemacht?",
-              "phrase": "",
+              "phrase": "In meiner Heimat habe ich Wirtschaftswissenschaften studiert und danach in einer Bank gearbeitet.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -6353,7 +6353,7 @@
               "id": "de-u4-l4-q6",
               "type": "audio_listen",
               "prompt": "Hören Sie die Stellenanforderung im Radio. Welche Sprachkenntnisse werden verlangt?",
-              "phrase": "",
+              "phrase": "Wir suchen Servicemitarbeiter. Voraussetzung sind gute Deutschkenntnisse auf B1-Niveau und Teamfähigkeit.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -6565,7 +6565,7 @@
               "id": "de-u5-l1-q6",
               "type": "audio_listen",
               "prompt": "Hören Sie die Sachbearbeiterin bei der Ausländerbehörde. Welche Unterlage fehlt?",
-              "phrase": "",
+              "phrase": "Ihr Antrag ist fast vollständig, aber uns fehlt noch der aktuelle Gehaltsnachweis Ihres Arbeitgebers.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -6762,7 +6762,7 @@
               "id": "de-u5-l2-q6",
               "type": "audio_listen",
               "prompt": "Hören Sie die Fristbelehrung auf dem behördlichen Bescheid. Wie lang ist die Widerspruchsfrist?",
-              "phrase": "",
+              "phrase": "Gegen diesen Bescheid können Sie innerhalb eines Monats nach Bekanntgabe schriftlich Widerspruch einlegen.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -6965,7 +6965,7 @@
               "id": "de-u5-l3-q6",
               "type": "audio_listen",
               "prompt": "Hören Sie die Lehrerin beim Elterngespräch. Was lobt sie besonders an der Schülerin?",
-              "phrase": "",
+              "phrase": "Sara arbeitet im Unterricht sehr aktiv mit und hilft ihren Mitschülern gerne bei Gruppenarbeiten.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -7162,7 +7162,7 @@
               "id": "de-u5-l4-q6",
               "type": "audio_listen",
               "prompt": "Hören Sie die Mitteilung der Hausverwaltung. Wann wird der Sperrmüll abgeholt?",
-              "phrase": "",
+              "phrase": "Die diesjährige Sperrmüllabfuhr für Großmöbel findet am Dienstag, den 18. Juni, ab sechs Uhr morgens statt.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -7370,7 +7370,7 @@
               "id": "de-u6-l1-q6",
               "type": "audio_listen",
               "prompt": "Hören Sie den Karriereberater. Worauf kommt es beim Bewerbungsanschreiben an?",
-              "phrase": "",
+              "phrase": "Im Anschreiben sollten Sie präzise begründen, warum genau Ihr Profil und Ihre Motivation perfekt zum Unternehmen passen.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -7567,7 +7567,7 @@
               "id": "de-u6-l2-q6",
               "type": "audio_listen",
               "prompt": "Hören Sie die Frage der Personalleiterin. Worüber möchte sie sprechen?",
-              "phrase": "",
+              "phrase": "Kommen wir nun zu Ihren Gehaltsvorstellungen: Welches Bruttojahresgehalt stellen Sie sich vor?",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -7766,7 +7766,7 @@
               "id": "de-u6-l3-q6",
               "type": "audio_listen",
               "prompt": "Hören Sie die Sicherheitsunterweisung. Welcher Schutzkleidung ist Pflicht?",
-              "phrase": "",
+              "phrase": "Achtung: Im gesamten Lagerbereich müssen Sicherheitsschuhe der Schutzklasse S3 getragen werden.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -7967,7 +7967,7 @@
               "id": "de-u6-l4-q6",
               "type": "audio_listen",
               "prompt": "Hören Sie den Projektleiter im Teammeeting. Welchen Vorschlag unterbreitet er?",
-              "phrase": "",
+              "phrase": "Um Überstunden zu vermeiden, schlage ich vor, die Aufgaben auf zwei Teams aufzuteilen.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -8177,7 +8177,7 @@
               "id": "de-u7-l1-q6",
               "type": "audio_listen",
               "prompt": "Hören Sie die Antwort des Kundendienstleiters. Welche Lösung bietet er an?",
-              "phrase": "",
+              "phrase": "Wir bedauern die Unannehmlichkeiten zutiefst und werden Ihnen unverzüglich eine kostenfreie Ersatzlieferung per Express zukommen lassen.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -8376,7 +8376,7 @@
               "id": "de-u7-l2-q6",
               "type": "audio_listen",
               "prompt": "Hören Sie den Sitzungsleiter. Was wird unter TOP 3 beschlossen?",
-              "phrase": "",
+              "phrase": "Unter TOP 3 wurde einstimmig beschlossen, das Budget für die Marketingkampagne um fünfzehn Prozent zu erhöhen.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -8573,7 +8573,7 @@
               "id": "de-u7-l3-q6",
               "type": "audio_listen",
               "prompt": "Hören Sie den Personalleiter zur Kündigungsfrist. Wie lange beträgt sie nach der Probezeit?",
-              "phrase": "",
+              "phrase": "Nach erfolgreichem Ablauf der Probezeit beträgt die Kündigungsfrist drei Monate zum Monatsende.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -8774,7 +8774,7 @@
               "id": "de-u7-l4-q6",
               "type": "audio_listen",
               "prompt": "Hören Sie die Assistentin. Zu welcher Uhrzeit ist der Geschäftsführer wieder erreichbar?",
-              "phrase": "",
+              "phrase": "Herr Dr. Franke ist auf einer Geschäftsreise, aber er wird morgen ab vierzehn Uhr wieder in seinem Büro erreichbar sein.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -8984,7 +8984,7 @@
               "id": "de-u8-l1-q6",
               "type": "audio_listen",
               "prompt": "Hören Sie den Fertigungsleiter. Welche Abweichung wurde im Audit festgestellt?",
-              "phrase": "",
+              "phrase": "Bei der thermischen Härtung wurde eine Temperaturabweichung von drei Grad Celsius gemessen, woraufhin die Charge gesperrt wurde.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -9181,7 +9181,7 @@
               "id": "de-u8-l2-q6",
               "type": "audio_listen",
               "prompt": "Hören Sie die Warnmeldung über die Werkssirene. Was ist zu tun?",
-              "phrase": "",
+              "phrase": "Achtung, dies ist kein Probealarm: Verlassen Sie das Gebäude über die gekennzeichneten Notausgänge und finden Sie sich am Sammelplatz ein.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -9382,7 +9382,7 @@
               "id": "de-u8-l3-q6",
               "type": "audio_listen",
               "prompt": "Hören Sie den Analystenbericht. Welcher Sektor verzeichnete den stärksten Zuwachs?",
-              "phrase": "",
+              "phrase": "Besonders die erneuerbaren Energien und die Halbleiterindustrie verzeichneten im vergangenen Geschäftsjahr ein zweistelliges Wachstum.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -9587,7 +9587,7 @@
               "id": "de-u8-l4-q6",
               "type": "audio_listen",
               "prompt": "Hören Sie die Aufgabenstellung der Prüferin. Worüber soll der Prüfling sprechen?",
-              "phrase": "",
+              "phrase": "Wählen Sie eines der beiden Themen: Präsentieren Sie die Vor- und Nachteile von Homeoffice und schildern Sie eigene Erfahrungen.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -9799,7 +9799,7 @@
               "id": "de-u9-l1-q6",
               "type": "audio_listen",
               "prompt": "Hören Sie den Auszug aus der Universitätsvorlesung. Was wird zur Forschungsförderung mitgeteilt?",
-              "phrase": "",
+              "phrase": "Die Universität stellt den Nachwuchswissenschaftlern zusätzliche Drittmittel für interdisziplinäre Forschungsprojekte zur Verfügung.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -9998,7 +9998,7 @@
               "id": "de-u9-l2-q6",
               "type": "audio_listen",
               "prompt": "Hören Sie das Kolloquiumsreferat. Wie referiert die Referentin die Ansicht von Professor Weber?",
-              "phrase": "",
+              "phrase": "Weber vertritt die Auffassung, dass die bisherigen Rechenmodelle die soziokulturellen Variablen unzureichend abbildeten.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -10197,7 +10197,7 @@
               "id": "de-u9-l3-q6",
               "type": "audio_listen",
               "prompt": "Hören Sie die Argumentation im wissenschaftlichen Radio-Feature. Welches Fazit zieht der Philosoph?",
-              "phrase": "",
+              "phrase": "Zusammenfassend lässt sich konstatieren, dass technologischer Fortschritt ohne ethische Reflexion in blinden Aktionismus umschlägt.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -10396,7 +10396,7 @@
               "id": "de-u9-l4-q6",
               "type": "audio_listen",
               "prompt": "Hören Sie den Tagungsleiter. Welche Fragerunde eröffnet er?",
-              "phrase": "",
+              "phrase": "Ich bedanke mich für diesen brillanten Vortrag und eröffne hiermit die Diskussion für das Plenum.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -10622,7 +10622,7 @@
               "id": "de-u10-l1-q6",
               "type": "audio_listen",
               "prompt": "Hören Sie die Urteilsverkündung des Bundesverfassungsgerichts. Welche Entscheidung wird verkündet?",
-              "phrase": "",
+              "phrase": "Die angegriffene Norm ist mit dem allgemeinen Gleichheitssatz des Artikels drei Absatz eins Grundgesetz unvereinbar und daher nichtig.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -10829,7 +10829,7 @@
               "id": "de-u10-l2-q6",
               "type": "audio_listen",
               "prompt": "Hören Sie den Parlamentsredner. Welches rhetorische Mittel dominiert seinen Appell?",
-              "phrase": "",
+              "phrase": "Wir wollen den Wandel gestalten. Wir wollen die Zukunft sichern. Wir wollen den Zusammenhalt stärken.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -11038,7 +11038,7 @@
               "id": "de-u10-l3-q6",
               "type": "audio_listen",
               "prompt": "Hören Sie den Rezitator. Welches Gedicht von Johann Wolfgang von Goethe wird vorgetragen?",
-              "phrase": "",
+              "phrase": "Wer reitet so spät durch Nacht und Wind? Es ist der Vater mit seinem Kind; Er hat den Knaben wohl in dem Arm, Er fasst ihn sicher, er hält ihn warm.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -11231,7 +11231,7 @@
               "id": "de-u10-l4-q6",
               "type": "audio_listen",
               "prompt": "Hören Sie die Redewendung. Was bedeutet sie im übertragenen Sinn?",
-              "phrase": "",
+              "phrase": "Da müssen wir jetzt wohl oder übel in den sauren Apfel beißen.",
               "sentence": "",
               "missingWord": "",
               "options": [

@@ -2143,7 +2143,7 @@
               "id": "sv-u1-l1-q6",
               "type": "audio_listen",
               "prompt": "Lyssna på handläggaren på Skatteverket och identifiera frågan:",
-              "phrase": "",
+              "phrase": "Hej! Kan du vara snäll och uppge ditt fullständiga namn och personnummer?",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -2338,7 +2338,7 @@
               "id": "sv-u1-l2-q6",
               "type": "audio_listen",
               "prompt": "Lyssna på meddelandet från hyresvärden och ange tvättiden:",
-              "phrase": "",
+              "phrase": "Hej! Du har bokat tvättstugan i källaren på torsdag mellan klockan sju och elva på förmiddagen.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -2531,7 +2531,7 @@
               "id": "sv-u1-l3-q6",
               "type": "audio_listen",
               "prompt": "Lyssna på utropet i tunnelbanan och ange nästa station:",
-              "phrase": "",
+              "phrase": "Nästa: Odenplan. Byte till pendeltåg och stadsbussar. Dörrarna öppnas på höger sida.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -2726,7 +2726,7 @@
               "id": "sv-u1-l4-q6",
               "type": "audio_listen",
               "prompt": "Lyssna på sjukanmälan på telefonsvararen och ange elevens orsak:",
-              "phrase": "",
+              "phrase": "Hej läraren! Det här är Omar i grupp B2. Jag har feber och ont i halsen idag, så jag kan tyvärr inte komma till lektionen.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -2932,7 +2932,7 @@
               "id": "sv-u1-l5-q6",
               "type": "audio_listen",
               "prompt": "Lyssna på rekryteraren och notera vad som krävs för tjänsten:",
-              "phrase": "",
+              "phrase": "För den här tjänsten som undersköterska krävs godkänd yrkesexamen, B-körkort samt goda kunskaper i svenska i både tal och skrift.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -3129,7 +3129,7 @@
               "id": "sv-u1-l6-q6",
               "type": "audio_listen",
               "prompt": "Lyssna på instruktionen från teamledaren och identifiera regeln:",
-              "phrase": "",
+              "phrase": "Påminnelse till alla montörer i verkstaden: hörselskydd och skyddsglasögon ska alltid bäras i hall två.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -3324,7 +3324,7 @@
               "id": "sv-u1-l7-q6",
               "type": "audio_listen",
               "prompt": "Lyssna på handläggaren från Försäkringskassan och identifiera beslutet:",
-              "phrase": "",
+              "phrase": "Ditt ärende har nu handlagts och beslutet är godkänt. Ersättningen för vård av barn kommer att betalas ut till ditt bankkonto den tjugofemte denna månad.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -3521,7 +3521,7 @@
               "id": "sv-u1-l8-q6",
               "type": "audio_listen",
               "prompt": "Lyssna på provledarens instruktion och notera skrivtiden:",
-              "phrase": "",
+              "phrase": "Välkomna till delprov Skriva i SFI Kurs D. Ni har sammanlagt två timmar på er att läsa instruktionen, skriva ert textutkast och renskriva den slutliga texten.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -3727,7 +3727,7 @@
               "id": "sv-u1-l9-q6",
               "type": "audio_listen",
               "prompt": "Lyssna på föreläsaren och identifiera kärnan i den demografiska utmaningen:",
-              "phrase": "",
+              "phrase": "Sveriges åldrande befolkning i kombination med urbaniseringen ställer kommunerna inför exceptionella utmaningar när det gäller välfärdens långsiktiga finansiering.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -3926,7 +3926,7 @@
               "id": "sv-u1-l10-q6",
               "type": "audio_listen",
               "prompt": "Lyssna på essäns slutsats och notera rekommendationen:",
-              "phrase": "",
+              "phrase": "Sammanfattningsvis talar övervägande skäl för att en omställning till cirkulär ekonomi inte enbart är en ekologisk nödvändighet utan jämväl en ekonomisk möjlighet för svensk industri.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -4123,7 +4123,7 @@
               "id": "sv-u1-l11-q6",
               "type": "audio_listen",
               "prompt": "Lyssna på examinatorns fråga och välj det bäst strukturerade svaret:",
-              "phrase": "",
+              "phrase": "Hur anser du att digitaliseringen påverkar det personliga mötet i framtidens hälso- och sjukvård?",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -4320,7 +4320,7 @@
               "id": "sv-u1-l12-q6",
               "type": "audio_listen",
               "prompt": "Lyssna på bedömningen från betygsnämnden vid Tisus:",
-              "phrase": "",
+              "phrase": "Efter samlad bedömning finner examinatorerna att kandidatens skriftliga produktion uppvisar erforderlig språklig stringens, precision och stilistisk mognad för betyget Godkänd.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -4530,7 +4530,7 @@
               "id": "sv-u4-l1-q6",
               "type": "audio_listen",
               "prompt": "Lyssna på texten och välj vad barnen hittade i skogsbacken:",
-              "phrase": "",
+              "phrase": "I skogsbacken bakom skolan fann barnen söta blåbär och en liten igelkott.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -4729,7 +4729,7 @@
               "id": "sv-u4-l2-q6",
               "type": "audio_listen",
               "prompt": "Lyssna och välj vad barnen fann bakom den gamla träporten:",
-              "phrase": "",
+              "phrase": "Sedan öppnade vi den knarrande dörren och fann en hemlig kista full med gamla brev.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -4928,7 +4928,7 @@
               "id": "sv-u4-l3-q6",
               "type": "audio_listen",
               "prompt": "Lyssna och avgör vad föredraget handlar om:",
-              "phrase": "",
+              "phrase": "Hej allihop! I dag ska jag berätta om min samling av gamla nordiska frimärken.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -5125,7 +5125,7 @@
               "id": "sv-u4-l4-q6",
               "type": "audio_listen",
               "prompt": "Lyssna på textavsnittet och svara på frågan om björnen:",
-              "phrase": "",
+              "phrase": "Björnen sover i sitt ide under hela vintern och vaknar först när vårsolen smälter den sista snön.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -5333,7 +5333,7 @@
               "id": "sv-u5-l1-q6",
               "type": "audio_listen",
               "prompt": "Lyssna och avgör varför denna forskningsrapport har hög trovärdighet:",
-              "phrase": "",
+              "phrase": "Enligt en vetenskaplig metastudie från Karolinska Institutet, baserad på tjugo oberoende granskade studier, förbättras inlärningen av regelbunden fysisk aktivitet.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -5534,7 +5534,7 @@
               "id": "sv-u5-l2-q6",
               "type": "audio_listen",
               "prompt": "Lyssna och identifiera skribentens tes i anförandet:",
-              "phrase": "",
+              "phrase": "Skolan måste omgående införa en garanterad lästimme varje morgon. Vår förmåga till djupkoncentration hotas av korta digitala klipp.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -5731,7 +5731,7 @@
               "id": "sv-u5-l3-q6",
               "type": "audio_listen",
               "prompt": "Lyssna och identifiera vilket verk och tema som presenteras:",
-              "phrase": "",
+              "phrase": "I Jonas Hassen Khemiris hyllade debutroman 'Ett öga rött' gestaltas Halims sökande efter identitet och makt över språket i ett segregerat Stockholm.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -5930,7 +5930,7 @@
               "id": "sv-u5-l4-q6",
               "type": "audio_listen",
               "prompt": "Lyssna på provledarens instruktion inför Delprov C:",
-              "phrase": "",
+              "phrase": "Tänk på att disponera din tid väl. Du har tre klocktimmar på dig. Läs instruktionen noga och glöm inte att ange författare och titel när du refererar till texterna.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -6142,7 +6142,7 @@
               "id": "sv-u6-l1-q6",
               "type": "audio_listen",
               "prompt": "Lyssna och avgör vilken retorisk fas talaren befinner sig i:",
-              "phrase": "",
+              "phrase": "Låt oss därför gemensamt lova varandra i dag: vi ska inte tveka, vi ska inte ge upp, vi ska bygga en framtid där varje röst räknas!",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -6343,7 +6343,7 @@
               "id": "sv-u6-l2-q6",
               "type": "audio_listen",
               "prompt": "Lyssna och identifiera vilket historiskt monument som omtalas:",
-              "phrase": "",
+              "phrase": "Rökstenen i Östergötland, rest på 800-talet, bär världens längsta runinskrift och speglar övergången från urnordiska till runsvenska.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -6542,7 +6542,7 @@
               "id": "sv-u6-l3-q6",
               "type": "audio_listen",
               "prompt": "Lyssna och avgör vilket epos av Vilhelm Moberg som beskrivs:",
-              "phrase": "",
+              "phrase": "Vilhelm Mobergs storslagna Utvandrarsvit skildrar småländska bönders hårda liv, religiösa förtryck och den mödosamma resan till Minnesota i Amerika.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -6741,7 +6741,7 @@
               "id": "sv-u6-l4-q6",
               "type": "audio_listen",
               "prompt": "Lyssna på informationen om Skolverkets digitala provplattform:",
-              "phrase": "",
+              "phrase": "I Skolverkets digitala provsystem genomförs provet i en säker nedlåst webbläsare utan internetåtkomst, med integrerad ordbehandlare och digital tillgång till källtexterna.",
               "sentence": "",
               "missingWord": "",
               "options": [

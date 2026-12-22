@@ -48,6 +48,7 @@ import {
   Square
 } from 'lucide-react';
 import './cbtExam.css';
+import { shuffleAllOptions } from '../lib/shuffleOptions';
 
 export default function CBTExamView() {
   const { currentLanguage } = useGame();
@@ -198,6 +199,11 @@ export default function CBTExamView() {
         subtestLabel: "General Language Proficiency Examination",
         isBrandNewSession: dynamicRes.isBrandNew
       };
+    }
+
+    // Shuffle answer options so the correct answer is not always in the same place
+    if (session?.questions) {
+      session = { ...session, questions: shuffleAllOptions(session.questions) };
     }
 
     // Record newly assigned question IDs into the logged-in user's seen history
