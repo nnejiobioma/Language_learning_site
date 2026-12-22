@@ -1,0 +1,466 @@
+{
+  "language": "french",
+  "unit": "fr-unit-4",
+  "order": 1,
+  "id": "fr-u4-l1",
+  "title": "Lesson 1: Café Culture & Ordering",
+  "description": "Experience Parisian café culture: order drinks, pastries, specify indoor or terrace seating, and request the bill politely.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "fr-u4-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "How do you politely order a coffee with milk and a croissant in a French café?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Un café au lait et un croissant, s'il vous plaît",
+        "Je veux café et croissant immédiatement",
+        "Donne-moi un café et un pain",
+        "Prenez un café avec du pain"
+      ],
+      "correctAnswer": "Un café au lait et un croissant, s'il vous plaît",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Un café au lait et un croissant, s'il vous plaît' is polite, natural, and standard."
+    },
+    {
+      "id": "fr-u4-l1-q2",
+      "type": "matching",
+      "prompt": "Match French café beverages with their English translations:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Un café noir / un expresso",
+          "english": "Black coffee / espresso"
+        },
+        {
+          "native": "Un café crème",
+          "english": "Coffee with steamed milk"
+        },
+        {
+          "native": "Un chocolat chaud",
+          "english": "Hot chocolate"
+        },
+        {
+          "native": "Une tisane / une infusion",
+          "english": "Herbal tea"
+        }
+      ],
+      "explanation": "In a French café, 'un café' means an espresso. For milk, ask for 'un café crème' (or 'un crème')."
+    },
+    {
+      "id": "fr-u4-l1-q3",
+      "type": "audio_listen",
+      "prompt": "Listen to the customer speaking to the server. What are they asking for?",
+      "phrase": "L'addition, s'il vous plaît.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "The check / bill",
+        "More sugar",
+        "A glass of wine",
+        "The dessert menu"
+      ],
+      "correctAnswer": "The check / bill",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'L'addition, s'il vous plaît' means 'The bill, please'."
+    },
+    {
+      "id": "fr-u4-l1-q4",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Bonjour, je ___ un thé à la menthe, s'il vous plaît.",
+      "missingWord": "voudrais",
+      "options": [
+        "voudrais",
+        "suis",
+        "fais",
+        "vais"
+      ],
+      "correctAnswer": "voudrais",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Je voudrais' (I would like) is the classic polite formula for ordering in French."
+    },
+    {
+      "id": "fr-u4-l1-q5",
+      "type": "scramble",
+      "prompt": "Assemble the polite request: 'Pour moi, un verre d'eau'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Pour",
+        "moi,",
+        "un",
+        "verre",
+        "d'eau"
+      ],
+      "correctTokens": [
+        "Pour",
+        "moi,",
+        "un",
+        "verre",
+        "d'eau"
+      ],
+      "pairs": [],
+      "explanation": "'Pour moi, un verre d'eau' means 'For me, a glass of water'."
+    },
+    {
+      "id": "fr-u4-l1-q6",
+      "type": "multiple_choice",
+      "prompt": "If you want free tap water at a French café, what specific phrase do you use?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Une carafe d'eau, s'il vous plaît",
+        "Une bouteille d'eau minérale",
+        "Un verre de bière",
+        "De l'eau gazeuse payante"
+      ],
+      "correctAnswer": "Une carafe d'eau, s'il vous plaît",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "In France, 'une carafe d'eau' is a pitcher of tap water provided free of charge by law with meals/orders."
+    },
+    {
+      "id": "fr-u4-l1-q7",
+      "type": "matching",
+      "prompt": "Match French café seating & service terms:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "En terrasse",
+          "english": "On the outdoor terrace / patio"
+        },
+        {
+          "native": "En salle",
+          "english": "Indoors / inside the dining room"
+        },
+        {
+          "native": "Au comptoir / au bar",
+          "english": "At the bar / counter (often cheaper)"
+        },
+        {
+          "native": "À emporter",
+          "english": "To go / takeaway"
+        }
+      ],
+      "explanation": "Drinks at the counter ('au comptoir') are often cheaper than at a table. 'À emporter' = to take away."
+    },
+    {
+      "id": "fr-u4-l1-q8",
+      "type": "audio_listen",
+      "prompt": "Listen to the customer entering the restaurant. What seating do they request?",
+      "phrase": "Deux personnes en terrasse, s'il vous plaît.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Table for two outside on the terrace",
+        "Table for two indoors near the window",
+        "Table for four in the back",
+        "A seat at the bar"
+      ],
+      "correctAnswer": "Table for two outside on the terrace",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'En terrasse' means on the outdoor terrace."
+    },
+    {
+      "id": "fr-u4-l1-q9",
+      "type": "multiple_choice",
+      "prompt": "What is 'un pain au chocolat' also called in Southwestern France?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Une chocolatine",
+        "Un pain doré",
+        "Un beignet",
+        "Une baguette sucrée"
+      ],
+      "correctAnswer": "Une chocolatine",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "In Southwestern France, a pain au chocolat is famously called 'une chocolatine'."
+    },
+    {
+      "id": "fr-u4-l1-q10",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Est-ce que le service est ___ dans l'addition ?",
+      "missingWord": "compris",
+      "options": [
+        "compris",
+        "fermé",
+        "chaud",
+        "cher"
+      ],
+      "correctAnswer": "compris",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Service compris' means the service tip is already included in the bill in France."
+    },
+    {
+      "id": "fr-u4-l1-q11",
+      "type": "matching",
+      "prompt": "Match popular breakfast bakery items in France:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Le croissant au beurre",
+          "english": "Butter croissant"
+        },
+        {
+          "native": "Le pain aux raisins",
+          "english": "Raisin pastry / swirl"
+        },
+        {
+          "native": "La tartine",
+          "english": "Slice of baguette with butter and jam"
+        },
+        {
+          "native": "La brioche",
+          "english": "Sweet egg-and-butter enriched bread"
+        }
+      ],
+      "explanation": "'Une tartine' is a slice of bread with butter and jam, the classic French breakfast with a hot drink."
+    },
+    {
+      "id": "fr-u4-l1-q12",
+      "type": "audio_listen",
+      "prompt": "Listen to the waiter's question. What are they asking you?",
+      "phrase": "Vous désirez autre chose ?",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Would you like anything else?",
+        "Are you ready to pay?",
+        "Where do you come from?",
+        "Do you like your food?"
+      ],
+      "correctAnswer": "Would you like anything else?",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Vous désirez autre chose ?' means 'Would you like anything else?'."
+    },
+    {
+      "id": "fr-u4-l1-q13",
+      "type": "scramble",
+      "prompt": "Assemble: 'Ce sera tout, merci beaucoup'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Ce",
+        "sera",
+        "tout,",
+        "merci",
+        "beaucoup"
+      ],
+      "correctTokens": [
+        "Ce",
+        "sera",
+        "tout,",
+        "merci",
+        "beaucoup"
+      ],
+      "pairs": [],
+      "explanation": "'Ce sera tout, merci beaucoup' means 'That will be all, thank you very much'."
+    },
+    {
+      "id": "fr-u4-l1-q14",
+      "type": "multiple_choice",
+      "prompt": "How do you ask for still water versus sparkling water?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "De l'eau plate / de l'eau gazeuse",
+        "De l'eau douce / de l'eau salée",
+        "De l'eau fraîche / de l'eau chaude",
+        "De l'eau du robinet / de l'eau minérale"
+      ],
+      "correctAnswer": "De l'eau plate / de l'eau gazeuse",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Eau plate' is still (non-carbonated) water, while 'eau gazeuse' or 'pétillante' is sparkling."
+    },
+    {
+      "id": "fr-u4-l1-q15",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Garçon ! Une ___ d'eau fraîche, s'il vous plaît.",
+      "missingWord": "carafe",
+      "options": [
+        "carafe",
+        "cuillère",
+        "serviette",
+        "fourchette"
+      ],
+      "correctAnswer": "carafe",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Une carafe d'eau' is a jug or carafe of water."
+    },
+    {
+      "id": "fr-u4-l1-q16",
+      "type": "audio_listen",
+      "prompt": "What does this restaurant inquiry ask?",
+      "phrase": "Quel est le plat du jour aujourd'hui ?",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "What is today's daily special?",
+        "What time does lunch end?",
+        "Is the kitchen still open?",
+        "Can I order a sandwich?"
+      ],
+      "correctAnswer": "What is today's daily special?",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Le plat du jour' is the dish of the day / daily special in French bistros."
+    },
+    {
+      "id": "fr-u4-l1-q17",
+      "type": "matching",
+      "prompt": "Match French restaurant courses with English equivalents:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "L'entrée",
+          "english": "Appetizer / starter"
+        },
+        {
+          "native": "Le plat principal",
+          "english": "Main course"
+        },
+        {
+          "native": "Le fromage",
+          "english": "Cheese course (before dessert)"
+        },
+        {
+          "native": "Le dessert",
+          "english": "Dessert"
+        }
+      ],
+      "explanation": "In French, 'l'entrée' is the starter, not the main course. A full meal often has cheese before dessert."
+    },
+    {
+      "id": "fr-u4-l1-q18",
+      "type": "multiple_choice",
+      "prompt": "How do French people say 'Enjoy your meal!' before eating?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Bon appétit !",
+        "Bon voyage !",
+        "Bonne nuit !",
+        "Bonne chance !"
+      ],
+      "correctAnswer": "Bon appétit !",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Bon appétit !' means 'Enjoy your meal!'."
+    },
+    {
+      "id": "fr-u4-l1-q19",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Je prends le menu à midi : entrée, plat et ___.",
+      "missingWord": "dessert",
+      "options": [
+        "dessert",
+        "addition",
+        "serveur",
+        "couvert"
+      ],
+      "correctAnswer": "dessert",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "A French set menu ('une formule') is usually 'entrée, plat et dessert'. 'L'addition' is the bill."
+    },
+    {
+      "id": "fr-u4-l1-q20",
+      "type": "scramble",
+      "prompt": "Assemble: 'Une table pour deux personnes, s'il vous plaît'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Une",
+        "table",
+        "pour",
+        "deux",
+        "personnes,",
+        "s'il",
+        "vous",
+        "plaît"
+      ],
+      "correctTokens": [
+        "Une",
+        "table",
+        "pour",
+        "deux",
+        "personnes,",
+        "s'il",
+        "vous",
+        "plaît"
+      ],
+      "pairs": [],
+      "explanation": "'Une table pour deux personnes, s'il vous plaît' = 'A table for two, please'."
+    }
+  ]
+}

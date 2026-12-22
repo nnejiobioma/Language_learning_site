@@ -1,0 +1,196 @@
+{
+  "language": "swedish",
+  "unit": "sv-unit-1",
+  "order": 3,
+  "id": "sv-u1-l3",
+  "title": "Lesson 1.3: Ute i stan (Out in Town)",
+  "description": "Shopping, ordering at a café, asking the way, and en/ett nouns with their definite forms.",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "sv-u1-l3-q1",
+      "type": "multiple_choice",
+      "prompt": "How do you make most en-words definite ('the …')?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Add -en or -n to the end: en buss → bussen",
+        "Put 'den' in front: den buss",
+        "Change the vowel: en buss → en bass",
+        "They have no definite form"
+      ],
+      "correctAnswer": "Add -en or -n to the end: en buss → bussen",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Swedish puts 'the' at the end: en stol → stolen (the chair); ett bord → bordet (the table)."
+    },
+    {
+      "id": "sv-u1-l3-q2",
+      "type": "fill_blank",
+      "prompt": "'Excuse me, does the metro to T-Centralen go from this platform?' Choose the verb.",
+      "phrase": "",
+      "sentence": "Ursäkta, ___ tunnelbanan mot T-Centralen från det här spåret?",
+      "missingWord": "går",
+      "options": [
+        "går",
+        "åker",
+        "springer",
+        "flyger"
+      ],
+      "correctAnswer": "går",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Trains, buses and the metro 'go': tåget går, bussen går. People travel (åker) on them."
+    },
+    {
+      "id": "sv-u1-l3-q3",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'What's the easiest way to get to the city library?'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Hur",
+        "kommer",
+        "jag",
+        "enklast",
+        "till",
+        "stadsbiblioteket?"
+      ],
+      "correctTokens": [
+        "Hur",
+        "kommer",
+        "jag",
+        "enklast",
+        "till",
+        "stadsbiblioteket?"
+      ],
+      "pairs": [],
+      "explanation": "Hur kommer jag enklast till…? = How do I most easily get to…? A polite, useful question."
+    },
+    {
+      "id": "sv-u1-l3-q4",
+      "type": "matching",
+      "prompt": "Match each noun with its definite form (the …):",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "en kopp",
+          "english": "koppen"
+        },
+        {
+          "native": "ett äpple",
+          "english": "äpplet"
+        },
+        {
+          "native": "en biljett",
+          "english": "biljetten"
+        },
+        {
+          "native": "ett apotek",
+          "english": "apoteket"
+        }
+      ],
+      "explanation": "En-words add -en or -n (koppen); ett-words add -et or -t (äpplet). Learn each noun with en or ett."
+    },
+    {
+      "id": "sv-u1-l3-q5",
+      "type": "multiple_choice",
+      "prompt": "How do people usually pay in Sweden today?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "By card, app or Swish; cash is rarely used",
+        "Mostly in cash",
+        "Mostly by cheque",
+        "Only with gift cards"
+      ],
+      "correctAnswer": "By card, app or Swish; cash is rarely used",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Sweden is almost cashless: bank cards, mobile apps and Swish (instant payment by phone) are used everywhere. Some shops no longer take cash."
+    },
+    {
+      "id": "sv-u1-l3-q6",
+      "type": "audio_listen",
+      "prompt": "Listen to the announcement. What is the next station?",
+      "phrase": "Nästa: Odenplan. Byte till pendeltåg och stadsbussar. Dörrarna öppnas på höger sida.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Odenplan, with changes to commuter trains and buses",
+        "Odenplan, with changes to the airport train",
+        "Östermalmstorg, with changes to buses",
+        "Odenplan, the last stop"
+      ],
+      "correctAnswer": "Odenplan, with changes to commuter trains and buses",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Nästa: Odenplan. Byte till pendeltåg och stadsbussar' = Next: Odenplan. Change for commuter trains and city buses."
+    },
+    {
+      "id": "sv-u1-l3-q7",
+      "type": "fill_blank",
+      "prompt": "'Do you want a receipt? — No thanks, that's fine.' Choose the word.",
+      "phrase": "",
+      "sentence": "Vill du ha kvitto? — Nej tack, det är bra ___.",
+      "missingWord": "så",
+      "options": [
+        "så",
+        "mycket",
+        "nu",
+        "inte"
+      ],
+      "correctAnswer": "så",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Det är bra så' = that's fine (as it is). You'll hear it in every shop."
+    },
+    {
+      "id": "sv-u1-l3-q8",
+      "type": "matching",
+      "prompt": "Match each direction with its meaning:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Ta till höger",
+          "english": "Turn right"
+        },
+        {
+          "native": "Gå rakt fram",
+          "english": "Go straight on"
+        },
+        {
+          "native": "På andra sidan gatan",
+          "english": "Across the street"
+        },
+        {
+          "native": "Vid trafikljusen",
+          "english": "At the traffic lights"
+        }
+      ],
+      "explanation": "ta till höger (turn right), gå rakt fram (go straight on), på andra sidan gatan (across the street), vid trafikljusen (at the traffic lights)."
+    }
+  ]
+}

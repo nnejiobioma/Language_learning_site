@@ -1,0 +1,474 @@
+{
+  "language": "hausa",
+  "unit": "ha-unit-11",
+  "order": 1,
+  "id": "ha-u11-l1",
+  "title": "Lesson 1: Tsarin Jumla Mai Sarƙaƙiya (Complex Syntax & Conditionals)",
+  "description": "Master Hausa relative pronouns, subjunctive clauses, conditional hypotheticals, and causative/passive transformations.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "ha-u11-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "Which relative pronoun refers to a masculine singular antecedent ('the boy WHO came')?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Wanda",
+        "Wadda",
+        "Waɗanda",
+        "Wace"
+      ],
+      "correctAnswer": "Wanda",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Wanda' is the masculine singular relative pronoun ('yaron da ya zo' or 'yaro wanda ya zo'). 'Wadda' is feminine singular, and 'Waɗanda' is plural."
+    },
+    {
+      "id": "ha-u11-l1-q2",
+      "type": "matching",
+      "prompt": "Match Hausa relative pronouns with their grammatical agreement:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Wanda",
+          "english": "Who / which (Masculine Singular)"
+        },
+        {
+          "native": "Wadda",
+          "english": "Who / which (Feminine Singular)"
+        },
+        {
+          "native": "Waɗanda",
+          "english": "Who / which (Plural all genders)"
+        },
+        {
+          "native": "Abin da",
+          "english": "That which / What (Neuter / Thing)"
+        }
+      ],
+      "explanation": "wanda (masculine), wadda (feminine), waɗanda (plural), abin da (the thing that / what)."
+    },
+    {
+      "id": "ha-u11-l1-q3",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Idan ruwa ya yi, ___ za mu zauna a gida. (If it rains, then we will stay at home.)",
+      "missingWord": "to",
+      "options": [
+        "to",
+        "kuma",
+        "amma",
+        "saboda"
+      ],
+      "correctAnswer": "to",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Idan … to …' = 'If … then …'."
+    },
+    {
+      "id": "ha-u11-l1-q4",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'If you study hard, you will pass the exam.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Idan",
+        "ka",
+        "yi",
+        "karatu",
+        "sosai,",
+        "to",
+        "za",
+        "ka",
+        "ci",
+        "jarrabawa"
+      ],
+      "correctTokens": [
+        "Idan",
+        "ka",
+        "yi",
+        "karatu",
+        "sosai,",
+        "to",
+        "za",
+        "ka",
+        "ci",
+        "jarrabawa"
+      ],
+      "pairs": [],
+      "explanation": "Idan = if, ka yi karatu sosai = you study well, to = then, za ka ci jarrabawa = you will pass the exam."
+    },
+    {
+      "id": "ha-u11-l1-q5",
+      "type": "audio_listen",
+      "prompt": "Listen to the passive construction. What does 'An gina...' express?",
+      "phrase": "An gina sabon asibiti a cikin garinmu",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Passive: 'A new hospital was built in our town'",
+        "Future: 'We will build a new hospital'",
+        "Habitual: 'They usually build hospitals'",
+        "Negative: 'No hospital was built'"
+      ],
+      "correctAnswer": "Passive: 'A new hospital was built in our town'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'An' + verb makes an impersonal passive: an gina = it was built (someone built it)."
+    },
+    {
+      "id": "ha-u11-l1-q6",
+      "type": "multiple_choice",
+      "prompt": "How does Hausa derive a causative verb (e.g., 'to cause to enter / bring in' from 'shiga' [enter])?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Shigar da",
+        "Shigowa",
+        "Shigewa",
+        "Shigi"
+      ],
+      "correctAnswer": "Shigar da",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Adding '-r da' to the verb root creates the causative/transitive grade (grade 5): 'shiga' (enter) -> 'shigar da' (bring in / introduce)."
+    },
+    {
+      "id": "ha-u11-l1-q7",
+      "type": "matching",
+      "prompt": "Match simple verbs with their causative (-r da) derivations:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Fita (go out)",
+          "english": "Fitar da (bring out / export)"
+        },
+        {
+          "native": "Koma (return)",
+          "english": "Mayar da (give back)"
+        },
+        {
+          "native": "Tashi (rise)",
+          "english": "Tayar da (wake up / raise)"
+        },
+        {
+          "native": "Ci (eat)",
+          "english": "Ciyar da (feed)"
+        }
+      ],
+      "explanation": "Many causatives add -r da or change form: fita → fitar da, koma → mayar da, tashi → tayar da, ci → ciyar da."
+    },
+    {
+      "id": "ha-u11-l1-q8",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "To express hypothetical unfulfilled condition ('Had I known, I would not have gone'), Hausa uses 'Da': 'Da na sani, ___ ban je ba'.",
+      "missingWord": "da",
+      "options": [
+        "da",
+        "to",
+        "kuma",
+        "idan"
+      ],
+      "correctAnswer": "da",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Counterfactual hypothetical conditionals use 'Da ... da ...' ('Da na sani, da ban je ba')."
+    },
+    {
+      "id": "ha-u11-l1-q9",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'This is the woman who helped us.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Wannan",
+        "ita",
+        "ce",
+        "matar",
+        "da",
+        "ta",
+        "taimake",
+        "mu"
+      ],
+      "correctTokens": [
+        "Wannan",
+        "ita",
+        "ce",
+        "matar",
+        "da",
+        "ta",
+        "taimake",
+        "mu"
+      ],
+      "pairs": [],
+      "explanation": "Wannan ita ce = this is, matar da = the woman who, ta taimake mu = helped us."
+    },
+    {
+      "id": "ha-u11-l1-q10",
+      "type": "multiple_choice",
+      "prompt": "What is the function of the subjunctive particle (e.g., 'Ina son ya tafi')?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "To express desire, necessity, or purpose in subordinate clauses",
+        "To mark completed historical events",
+        "To express negative physical actions",
+        "To ask mathematical questions"
+      ],
+      "correctAnswer": "To express desire, necessity, or purpose in subordinate clauses",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "The subjunctive (ya/ta/su without tense aspect auxiliaries) expresses modal subordination: wishes, commands, and intentions."
+    },
+    {
+      "id": "ha-u11-l1-q11",
+      "type": "audio_listen",
+      "prompt": "Listen to the statement of necessity. What does it urge?",
+      "phrase": "Dole ne mu kare muhallinmu",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "It is necessary that we protect our environment",
+        "We must clean our bedrooms",
+        "We should plant trees tomorrow",
+        "The environment is clean and safe"
+      ],
+      "correctAnswer": "It is necessary that we protect our environment",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Dole ne...' expresses strict necessity/obligation: 'It is necessary that we protect our environment (muhalli)'."
+    },
+    {
+      "id": "ha-u11-l1-q12",
+      "type": "matching",
+      "prompt": "Match modal expressions of obligation and permission:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Dole ne",
+          "english": "It is mandatory / necessary"
+        },
+        {
+          "native": "Ya kamata",
+          "english": "It is proper / appropriate / ought to"
+        },
+        {
+          "native": "Za a iya",
+          "english": "It is possible / One can"
+        },
+        {
+          "native": "Bai halatta ba",
+          "english": "It is forbidden / unlawful"
+        }
+      ],
+      "explanation": "dole ne (must), ya kamata (ought to), za a iya (one can), bai halatta ba (not permitted)."
+    },
+    {
+      "id": "ha-u11-l1-q13",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "To say 'Although it was late, he came': '___ dare ya yi, ya zo'.",
+      "missingWord": "Ko da yake",
+      "options": [
+        "Ko da yake",
+        "Domin",
+        "Kafin",
+        "Bayan"
+      ],
+      "correctAnswer": "Ko da yake",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ko da yake' = although / even though."
+    },
+    {
+      "id": "ha-u11-l1-q14",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'A new leader was elected.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "An",
+        "zaɓi",
+        "sabon",
+        "shugaba"
+      ],
+      "correctTokens": [
+        "An",
+        "zaɓi",
+        "sabon",
+        "shugaba"
+      ],
+      "pairs": [],
+      "explanation": "An zaɓi = was elected (impersonal passive), sabon = new, shugaba = leader."
+    },
+    {
+      "id": "ha-u11-l1-q15",
+      "type": "multiple_choice",
+      "prompt": "What does the connective 'koda shike' or 'koda yake' express syntactically?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Concession (Although / Even though)",
+        "Strict condition (Only if)",
+        "Cause (Because)",
+        "Time (While)"
+      ],
+      "correctAnswer": "Concession (Although / Even though)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ko da yake' functions as a concessive subordinator equivalent to 'although / albeit'."
+    },
+    {
+      "id": "ha-u11-l1-q16",
+      "type": "audio_listen",
+      "prompt": "Listen to the sophisticated clause. What is the speaker emphasizing?",
+      "phrase": "Ba wai don kudi ba, sai don gaskiya",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Not for the sake of money, but solely for truth",
+        "Money cannot buy truth",
+        "We spent all the money honestly",
+        "Whoever has money knows the truth"
+      ],
+      "correctAnswer": "Not for the sake of money, but solely for truth",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ba wai don... ba, sai don...' is an advanced rhetorical pattern: 'Not because of X, but rather for Y'."
+    },
+    {
+      "id": "ha-u11-l1-q17",
+      "type": "multiple_choice",
+      "prompt": "What is the meaning of 'Kada a manta' in formal discourse?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Lest it be forgotten / Let it not be forgotten",
+        "Never speak aloud",
+        "Remember everything",
+        "Do not write down"
+      ],
+      "correctAnswer": "Lest it be forgotten / Let it not be forgotten",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Kada a manta' is an impersonal negative subjunctive meaning 'Let it not be forgotten / Lest we forget'."
+    },
+    {
+      "id": "ha-u11-l1-q18",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "When connecting two simultaneous actions ('While he was singing, she danced'), Hausa uses: '___ yana waka, tana rawa'.",
+      "missingWord": "Yayin da",
+      "options": [
+        "Yayin da",
+        "Amma",
+        "Domin",
+        "Koda"
+      ],
+      "correctAnswer": "Yayin da",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Yayin da' or 'A lokacin da' introduces simultaneous ongoing clauses ('While / During the time that')."
+    },
+    {
+      "id": "ha-u11-l1-q19",
+      "type": "multiple_choice",
+      "prompt": "In Hausa linguistic terminology, what is a complex sentence called?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Jumla mai haɗa-haɗa / Jumla mai sarƙaƙiya",
+        "Jumla maras tushe",
+        "Kalma daya",
+        "Haruffa"
+      ],
+      "correctAnswer": "Jumla mai haɗa-haɗa / Jumla mai sarƙaƙiya",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Jumla mai haɗa-haɗa' or 'jumla sarƙaƙƙiya' designates a complex or compound-complex sentence structure."
+    },
+    {
+      "id": "ha-u11-l1-q20",
+      "type": "matching",
+      "prompt": "Match Hausa subordinating expressions with their meanings:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Matukar",
+          "english": "As long as / Provided that"
+        },
+        {
+          "native": "Maimakon",
+          "english": "Instead of / In lieu of"
+        },
+        {
+          "native": "Tamkar",
+          "english": "Just like / As if"
+        },
+        {
+          "native": "Har ila yau",
+          "english": "Furthermore / Moreover / In addition"
+        }
+      ],
+      "explanation": "matuƙar (as long as), maimakon (instead of), tamkar (just like), har ila yau (moreover)."
+    }
+  ]
+}

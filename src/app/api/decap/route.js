@@ -23,6 +23,15 @@ import finnishJson from '../../../data/cms/curricula/finnish.json';
 import igboJson from '../../../data/cms/curricula/igbo.json';
 import hausaJson from '../../../data/cms/curricula/hausa.json';
 
+// One file per lesson, read at build time (see src/data/courseLessons.js).
+const LESSONS_FOLDER = 'src/data/cms/lessons';
+const LESSON_FILE = /^src\/data\/cms\/lessons\/[a-z0-9_-]+\.json$/i;
+const BUNDLED_LESSONS = Object.fromEntries(
+  Object.entries(import.meta.glob('../../../data/cms/lessons/*.json', { eager: true, import: 'default' })).map(
+    ([key, data]) => [`${LESSONS_FOLDER}/${key.split('/').pop()}`, data]
+  )
+);
+
 const ROOT_DIR = process.cwd();
 const GITHUB_REPO = process.env.GITHUB_REPO || 'nnejiobioma/Language_learning_site';
 const GITHUB_BRANCH = process.env.GITHUB_BRANCH || 'main';
@@ -47,8 +56,12 @@ const BUNDLED_FILES = {
   'src/data/cms/curricula/swedish.json': swedishJson,
   'src/data/cms/curricula/finnish.json': finnishJson,
   'src/data/cms/curricula/igbo.json': igboJson,
-  'src/data/cms/curricula/hausa.json': hausaJson
+  'src/data/cms/curricula/hausa.json': hausaJson,
+  ...BUNDLED_LESSONS
 };
+
+// The commit this deployment was built from (set by Vercel).
+const DEPLOY_SHA = process.env.VERCEL_GIT_COMMIT_SHA || '';
 
 const BUILTIN_MEDIA = [
   'mascot.jpg',
@@ -106,6 +119,123 @@ function folderPath(folder) {
     throw new Error(`The editor can't list "${p}".`);
   }
   return p;
+}
+
+function lessonPath(relPath) {
+  const p = normalizeRelPath(relPath);
+  if (hasDotSegments(p) || !LESSON_FILE.test(p)) {
+    throw new Error(`The editor can only delete lessons, not "${p}".`);
+  }
+  return p;
+}
+
+function parseOrNull(text) {
+  try {
+    return JSON.parse(text);
+  } catch {
+    return null;
+  }
+}
+
+// Every lesson file as { path: text }. Locally: read the folder. On Vercel:
+// the lessons this deployment was built with, plus any lesson added, changed
+// or deleted on GitHub since then (one API call), so the list is current
+// while the next deployment builds.
+async function readAllLessonFiles() {
+  const files = new Map();
+  if (!IS_SERVERLESS) {
+    const dir = resolveSafePath(LESSONS_FOLDER);
+    if (fs.existsSync(/*turbopackIgnore: true*/ dir)) {
+      for (const name of fs.readdirSync(/*turbopackIgnore: true*/ dir)) {
+        if (!name.toLowerCase().endsWith('.json')) continue;
+        files.set(`${LESSONS_FOLDER}/${name}`, fs.readFileSync(/*turbopackIgnore: true*/ path.join(dir, name), 'utf8'));
+      }
+    }
+    return files;
+  }
+
+  for (const [p, data] of Object.entries(BUNDLED_FILES)) {
+    if (p.startsWith(`${LESSONS_FOLDER}/`) && data) files.set(p, JSON.stringify(data, null, 2));
+  }
+  if (GITHUB_TOKEN && DEPLOY_SHA) {
+    try {
+      const res = await fetch(
+        `https://api.github.com/repos/${GITHUB_REPO}/compare/${DEPLOY_SHA}...${encodeURIComponent(GITHUB_BRANCH)}`,
+        {
+          headers: {
+            Authorization: `Bearer ${GITHUB_TOKEN}`,
+            Accept: 'application/vnd.github+json',
+            'X-GitHub-Api-Version': '2022-11-28'
+          },
+          cache: 'no-store'
+        }
+      );
+      if (res.ok) {
+        const { files: changed = [] } = await res.json();
+        for (const c of changed) {
+          if (c.previous_filename && LESSON_FILE.test(c.previous_filename)) files.delete(c.previous_filename);
+          if (!LESSON_FILE.test(c.filename)) continue;
+          if (c.status === 'removed') {
+            files.delete(c.filename);
+          } else {
+            const text = await readEntryContent(c.filename);
+            if (text !== null) files.set(c.filename, text);
+          }
+        }
+      }
+    } catch {
+      // Fall back to the lessons this deployment was built with.
+    }
+  }
+  return files;
+}
+
+// Lessons in course order: language, then unit as listed in the course, then
+// the lesson's number in its unit.
+async function lessonEntries() {
+  const files = await readAllLessonFiles();
+  const unitIndex = new Map();
+  for (const [p, doc] of Object.entries(BUNDLED_FILES)) {
+    if (!p.startsWith('src/data/cms/curricula/')) continue;
+    (doc?.customUnits || []).forEach((u, i) => unitIndex.set(`${doc.id}|${u?.id}`, i));
+  }
+  const rows = [...files].map(([p, text]) => ({ p, text, d: parseOrNull(text) || {} }));
+  const num = (v, fallback) => (Number.isFinite(Number(v)) ? Number(v) : fallback);
+  rows.sort(
+    (a, b) =>
+      String(a.d.language || '').localeCompare(String(b.d.language || '')) ||
+      num(unitIndex.get(`${a.d.language}|${a.d.unit}`), 1e6) - num(unitIndex.get(`${b.d.language}|${b.d.unit}`), 1e6) ||
+      num(a.d.order, 1e6) - num(b.d.order, 1e6) ||
+      String(a.d.title || '').localeCompare(String(b.d.title || '')) ||
+      a.p.localeCompare(b.p)
+  );
+  const nowIso = new Date().toISOString();
+  return rows.map(({ p, text }) => ({
+    file: { path: p, id: p, author: 'CMS Admin', updatedOn: nowIso },
+    data: text
+  }));
+}
+
+async function deleteFileOnGitHub(relPath, commitMessage) {
+  if (!GITHUB_TOKEN) return false;
+  const apiUrl = `https://api.github.com/repos/${GITHUB_REPO}/contents/${relPath}`;
+  const headers = {
+    Authorization: `Bearer ${GITHUB_TOKEN}`,
+    Accept: 'application/vnd.github+json',
+    'Content-Type': 'application/json',
+    'X-GitHub-Api-Version': '2022-11-28'
+  };
+  const getRes = await fetch(`${apiUrl}?ref=${encodeURIComponent(GITHUB_BRANCH)}`, { headers, cache: 'no-store' });
+  if (getRes.status === 404) return true;
+  if (!getRes.ok) throw new Error(`GitHub API lookup failed (${getRes.status}).`);
+  const { sha } = await getRes.json();
+  const delRes = await fetch(apiUrl, {
+    method: 'DELETE',
+    headers,
+    body: JSON.stringify({ message: commitMessage || `Delete ${relPath} via Decap CMS`, sha, branch: GITHUB_BRANCH })
+  });
+  if (!delRes.ok) throw new Error(`GitHub API delete failed (${delRes.status}): ${await delRes.text()}`);
+  return true;
 }
 
 const notSignedIn = () => NextResponse.json(
@@ -241,6 +371,9 @@ export async function POST(req) {
         const { folder, extension } = params;
         const cleanFolder = folderPath(folder);
         const extSuffix = extension ? `.${extension.toLowerCase()}` : '.json';
+        if (cleanFolder === LESSONS_FOLDER) {
+          return NextResponse.json(await lessonEntries());
+        }
 
         // Collect all candidate paths from both bundled files and local disk
         const candidatePaths = new Set(
@@ -281,6 +414,23 @@ export async function POST(req) {
         );
 
         return NextResponse.json(entries.filter(Boolean));
+      }
+
+      // For the lesson editor's "Course and unit" dropdown.
+      case 'listUnits': {
+        const coursePaths = Object.keys(BUNDLED_FILES).filter((p) => p.startsWith('src/data/cms/curricula/'));
+        const courses = await Promise.all(
+          coursePaths.map(async (p) => {
+            const doc = parseOrNull(await readEntryContent(p)) || BUNDLED_FILES[p] || {};
+            return {
+              id: doc.id,
+              title: doc.title,
+              units: (doc.customUnits || []).filter(Boolean).map((u) => ({ id: u.id, title: u.title, level: u.level }))
+            };
+          })
+        );
+        courses.sort((x, y) => String(x.title || '').localeCompare(String(y.title || '')));
+        return NextResponse.json(courses.filter((c) => c.id));
       }
 
       case 'entriesByFiles': {
@@ -486,8 +636,25 @@ export async function POST(req) {
       case 'deleteFile':
       case 'deleteFiles': {
         const paths = params.paths || (params.path ? [params.path] : []);
+        // Lessons are deleted from the repository too; pictures only locally.
+        const lessons = [];
+        const uploads = [];
+        for (const p of paths) {
+          const clean = normalizeRelPath(p);
+          // Anything else is refused before a single file is touched.
+          if (LESSON_FILE.test(clean)) lessons.push(lessonPath(clean));
+          else uploads.push(uploadPath(clean));
+        }
+        for (const p of lessons) {
+          if (!IS_SERVERLESS) {
+            const absFile = resolveSafePath(p);
+            if (fs.existsSync(/*turbopackIgnore: true*/ absFile)) fs.unlinkSync(/*turbopackIgnore: true*/ absFile);
+          }
+          delete BUNDLED_FILES[p];
+          await deleteFileOnGitHub(p, params.options?.commitMessage || params.commitMessage);
+        }
         if (!IS_SERVERLESS) {
-          for (const p of paths) {
+          for (const p of uploads) {
             try {
               const absFile = resolveSafePath(uploadPath(p));
               if (fs.existsSync(/*turbopackIgnore: true*/ absFile)) {

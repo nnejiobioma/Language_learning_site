@@ -1,0 +1,196 @@
+{
+  "language": "german",
+  "unit": "de-unit-3",
+  "order": 4,
+  "id": "de-u3-l4",
+  "title": "Lesson 3.4: Hausordnung und Nachbarschaft (Modalverben)",
+  "description": "Modal verbs (können, müssen, dürfen), quiet hours and living with neighbours.",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "de-u3-l4-q1",
+      "type": "multiple_choice",
+      "prompt": "What does 'Hier darf man nicht rauchen' mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Smoking is not allowed here",
+        "Smoking is recommended here",
+        "You don’t have to smoke here",
+        "You can smoke if you like"
+      ],
+      "correctAnswer": "Smoking is not allowed here",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'nicht dürfen' = must not / not be allowed to. 'nicht müssen' would mean 'don't have to'."
+    },
+    {
+      "id": "de-u3-l4-q2",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Ab 22:00 Uhr gilt die Nachtruhe. Man ___ keinen lauten Lärm mehr machen.",
+      "missingWord": "darf",
+      "options": [
+        "darf",
+        "muss",
+        "will",
+        "mag"
+      ],
+      "correctAnswer": "darf",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Man darf keinen Lärm machen' = you're not allowed to make noise. 'dürfen' = to be allowed to."
+    },
+    {
+      "id": "de-u3-l4-q3",
+      "type": "matching",
+      "prompt": "Match each modal verb with its English meaning:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "müssen",
+          "english": "Must / have to"
+        },
+        {
+          "native": "können",
+          "english": "Can / be able to"
+        },
+        {
+          "native": "dürfen",
+          "english": "May / be allowed to"
+        },
+        {
+          "native": "wollen",
+          "english": "Want to"
+        }
+      ],
+      "explanation": "Modal verbs send the main verb to the end: 'Ich muss heute arbeiten.'"
+    },
+    {
+      "id": "de-u3-l4-q4",
+      "type": "scramble",
+      "prompt": "Put the words in order to make a house rule:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Im",
+        "Treppenhaus",
+        "dürfen",
+        "keine",
+        "Fahrräder",
+        "stehen."
+      ],
+      "correctTokens": [
+        "Im",
+        "Treppenhaus",
+        "dürfen",
+        "keine",
+        "Fahrräder",
+        "stehen."
+      ],
+      "pairs": [],
+      "explanation": "'Im Treppenhaus dürfen keine Fahrräder stehen.' = No bikes may be left in the stairwell. The modal verb is second, the infinitive goes to the end."
+    },
+    {
+      "id": "de-u3-l4-q5",
+      "type": "multiple_choice",
+      "prompt": "In most German house rules, when is the night-time quiet period?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "From 10 pm to 6 or 7 am",
+        "From midnight to 5 am",
+        "From 8 pm to 8 am",
+        "Only on Sundays"
+      ],
+      "correctAnswer": "From 10 pm to 6 or 7 am",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Nachtruhe' usually runs from 22:00 to 06:00 or 07:00. Many buildings also have a midday quiet time ('Mittagsruhe')."
+    },
+    {
+      "id": "de-u3-l4-q6",
+      "type": "audio_listen",
+      "prompt": "Listen to the caretaker. Which rule does he explain?",
+      "phrase": "Bitte stellen Sie keine Fahrräder oder Müllsäcke in den Hausflur, das ist ein Fluchtweg.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Keep the hallway free of bikes and rubbish",
+        "Park bikes in the hallway, not outside",
+        "Put rubbish bags in the hallway on Mondays",
+        "Keep the front door locked at night"
+      ],
+      "correctAnswer": "Keep the hallway free of bikes and rubbish",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Bitte stellen Sie keine Fahrräder oder Müllsäcke in den Hausflur, das ist ein Fluchtweg' = Please don't put bikes or rubbish bags in the hallway; it's an escape route."
+    },
+    {
+      "id": "de-u3-l4-q7",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Wir ___ am Samstag gern eine kleine Feier machen. Ist das in Ordnung?",
+      "missingWord": "möchten",
+      "options": [
+        "möchten",
+        "müssen",
+        "darf",
+        "sollst"
+      ],
+      "correctAnswer": "möchten",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Wir möchten gern…' = We would like to… 'möchten' expresses a wish. 'darf' and 'sollst' don't fit 'wir', and 'müssen gern' makes no sense."
+    },
+    {
+      "id": "de-u3-l4-q8",
+      "type": "matching",
+      "prompt": "Match each pronoun with its form of 'können' (can):",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "ich",
+          "english": "kann"
+        },
+        {
+          "native": "du",
+          "english": "kannst"
+        },
+        {
+          "native": "wir",
+          "english": "können"
+        },
+        {
+          "native": "ihr",
+          "english": "könnt"
+        }
+      ],
+      "explanation": "'können' changes its vowel in the singular: ich kann, du kannst, er kann; plural: wir können, ihr könnt, sie können."
+    }
+  ]
+}

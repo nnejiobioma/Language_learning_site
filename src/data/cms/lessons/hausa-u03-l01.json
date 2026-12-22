@@ -1,0 +1,453 @@
+{
+  "language": "hausa",
+  "unit": "ha-unit-3",
+  "order": 1,
+  "id": "ha-u3-l1",
+  "title": "Lesson 1: Ƙidaya, Ranaku da Launuka",
+  "description": "Master counting from 1 to 50, days from Litinin to Lahadi, and core descriptive colors.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "ha-u3-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "What is the Hausa number for 'One' and 'Two'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Ɗaya da Biyu",
+        "Uku da Huɗu",
+        "Biyar da Shida",
+        "Goma da Ashirin"
+      ],
+      "correctAnswer": "Ɗaya da Biyu",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "In Hausa: 1 = Ɗaya, 2 = Biyu."
+    },
+    {
+      "id": "ha-u3-l1-q2",
+      "type": "matching",
+      "prompt": "Match the Hausa numerals from 1 to 5:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Ɗaya",
+          "english": "1 (One)"
+        },
+        {
+          "native": "Biyu",
+          "english": "2 (Two)"
+        },
+        {
+          "native": "Uku",
+          "english": "3 (Three)"
+        },
+        {
+          "native": "Huɗu",
+          "english": "4 (Four)"
+        }
+      ],
+      "explanation": "ɗaya (1), biyu (2), uku (3), huɗu (4). Five is biyar."
+    },
+    {
+      "id": "ha-u3-l1-q3",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "The number 5 in Hausa is '___', and 10 is 'goma'.",
+      "missingWord": "biyar",
+      "options": [
+        "biyar",
+        "shida",
+        "bakwai",
+        "tara"
+      ],
+      "correctAnswer": "biyar",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "1 to 5: ɗaya, biyu, uku, huɗu, biyar. 10 is goma."
+    },
+    {
+      "id": "ha-u3-l1-q4",
+      "type": "scramble",
+      "prompt": "Put the words in order: the numbers 6 to 9",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Shida",
+        "Bakwai",
+        "Takwas",
+        "Tara"
+      ],
+      "correctTokens": [
+        "Shida",
+        "Bakwai",
+        "Takwas",
+        "Tara"
+      ],
+      "pairs": [],
+      "explanation": "shida (6), bakwai (7), takwas (8), tara (9). Ten is goma."
+    },
+    {
+      "id": "ha-u3-l1-q5",
+      "type": "audio_listen",
+      "prompt": "Listen to the number. What is 'Ashirin da biyar'?",
+      "phrase": "Ashirin da biyar",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "25",
+        "20",
+        "15",
+        "50"
+      ],
+      "correctAnswer": "25",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ashirin' = 20, 'da biyar' = and five, totaling 25."
+    },
+    {
+      "id": "ha-u3-l1-q6",
+      "type": "multiple_choice",
+      "prompt": "What is the Hausa word for 'Twenty' and 'Thirty'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Ashirin da Talatin",
+        "Goma da Biyar",
+        "Hamsin da Saba'in",
+        "Ɗari da Dubu"
+      ],
+      "correctAnswer": "Ashirin da Talatin",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Tens: 10 = Goma, 20 = Ashirin, 30 = Talatin, 40 = Arba'in, 50 = Hamsin."
+    },
+    {
+      "id": "ha-u3-l1-q7",
+      "type": "multiple_choice",
+      "prompt": "What is the Hausa number for 50?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Hamsin",
+        "Arba'in",
+        "Talatin",
+        "Ɗari"
+      ],
+      "correctAnswer": "Hamsin",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "50 is 'Hamsin', derived from the Afroasiatic/Arabic root for five."
+    },
+    {
+      "id": "ha-u3-l1-q8",
+      "type": "matching",
+      "prompt": "Match the primary Hausa colors with their English equivalents:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Ja",
+          "english": "Red"
+        },
+        {
+          "native": "Fari",
+          "english": "White"
+        },
+        {
+          "native": "Baƙi",
+          "english": "Black"
+        },
+        {
+          "native": "Kore",
+          "english": "Green"
+        }
+      ],
+      "explanation": "ja (red), fari (white), baƙi (black), kore (green)."
+    },
+    {
+      "id": "ha-u3-l1-q9",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "The color yellow is called '___' in Hausa.",
+      "missingWord": "rawaya",
+      "options": [
+        "rawaya",
+        "ja",
+        "kore",
+        "shudi"
+      ],
+      "correctAnswer": "rawaya",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Rawaya' is the standard Hausa term for the color yellow."
+    },
+    {
+      "id": "ha-u3-l1-q10",
+      "type": "multiple_choice",
+      "prompt": "What color is 'shudi' in Hausa?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Blue",
+        "Yellow",
+        "Orange",
+        "Pink"
+      ],
+      "correctAnswer": "Blue",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Shudi' represents blue, often associated with sky and traditional indigo dye."
+    },
+    {
+      "id": "ha-u3-l1-q11",
+      "type": "multiple_choice",
+      "prompt": "Which day of the week is 'Ranar Litinin'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Monday",
+        "Friday",
+        "Sunday",
+        "Wednesday"
+      ],
+      "correctAnswer": "Monday",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Litinin' corresponds to Monday (from the Arabic root al-Ithnayn)."
+    },
+    {
+      "id": "ha-u3-l1-q12",
+      "type": "matching",
+      "prompt": "Match the Hausa days of the week:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Litinin",
+          "english": "Monday"
+        },
+        {
+          "native": "Talata",
+          "english": "Tuesday"
+        },
+        {
+          "native": "Laraba",
+          "english": "Wednesday"
+        },
+        {
+          "native": "Alhamis",
+          "english": "Thursday"
+        }
+      ],
+      "explanation": "Litinin (Mon), Talata (Tue), Laraba (Wed), Alhamis (Thu), then Juma’a, Asabar, Lahadi."
+    },
+    {
+      "id": "ha-u3-l1-q13",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "The sacred Muslim congregational prayer day on Friday is called 'Ranar ___'.",
+      "missingWord": "Juma'a",
+      "options": [
+        "Juma'a",
+        "Asabar",
+        "Lahadi",
+        "Talata"
+      ],
+      "correctAnswer": "Juma'a",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Friday is 'Ranar Juma'a', the day of the weekly Friday congregational prayer."
+    },
+    {
+      "id": "ha-u3-l1-q14",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'Saturday and Sunday are rest days.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Asabar",
+        "da",
+        "Lahadi",
+        "ranakun",
+        "hutu",
+        "ne"
+      ],
+      "correctTokens": [
+        "Asabar",
+        "da",
+        "Lahadi",
+        "ranakun",
+        "hutu",
+        "ne"
+      ],
+      "pairs": [],
+      "explanation": "Asabar = Saturday, Lahadi = Sunday, ranakun hutu = days of rest, ne = are."
+    },
+    {
+      "id": "ha-u3-l1-q15",
+      "type": "audio_listen",
+      "prompt": "Listen to the phrase. What does 'Kwanaki bakwai a mako' mean?",
+      "phrase": "Kwanaki bakwai a mako",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Seven days in a week",
+        "Five hours in a day",
+        "Twelve months in a year",
+        "Four seasons in time"
+      ],
+      "correctAnswer": "Seven days in a week",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Kwanaki' = days, 'bakwai' = seven, 'a mako' = in a week."
+    },
+    {
+      "id": "ha-u3-l1-q16",
+      "type": "multiple_choice",
+      "prompt": "How do you say 'Forty' in Hausa?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Arba'in",
+        "Talatin",
+        "Hamsin",
+        "Ashirin"
+      ],
+      "correctAnswer": "Arba'in",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "40 is 'Arba'in'."
+    },
+    {
+      "id": "ha-u3-l1-q17",
+      "type": "multiple_choice",
+      "prompt": "What does 'Yau wace rana ce?' ask?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "What day is today?",
+        "What time is it?",
+        "How much does it cost?",
+        "Where is the road?"
+      ],
+      "correctAnswer": "What day is today?",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Yau wace rana ce?' translates directly to 'What day is today?' ('yau' = today)."
+    },
+    {
+      "id": "ha-u3-l1-q18",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "To say 'Tomorrow is Wednesday', you say: 'Gobe Ranar ___ ce'.",
+      "missingWord": "Laraba",
+      "options": [
+        "Laraba",
+        "Litinin",
+        "Alhamis",
+        "Asabar"
+      ],
+      "correctAnswer": "Laraba",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Laraba' is Wednesday."
+    },
+    {
+      "id": "ha-u3-l1-q19",
+      "type": "multiple_choice",
+      "prompt": "What is 'Ɗari' in Hausa numbering?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "100 (One Hundred)",
+        "1,000",
+        "50",
+        "10"
+      ],
+      "correctAnswer": "100 (One Hundred)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ɗari' = 100, while 'Dubu' = 1,000."
+    },
+    {
+      "id": "ha-u3-l1-q20",
+      "type": "matching",
+      "prompt": "Match the complex numerals with their digits:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Goma sha ɗaya",
+          "english": "11 (Eleven)"
+        },
+        {
+          "native": "Goma sha biyar",
+          "english": "15 (Fifteen)"
+        },
+        {
+          "native": "Ashirin da tara",
+          "english": "29 (Twenty-nine)"
+        },
+        {
+          "native": "Talatin da biyu",
+          "english": "32 (Thirty-two)"
+        }
+      ],
+      "explanation": "Teens use “sha”: goma sha ɗaya (10 + 1). Tens use “da”: ashirin da tara (20 and 9), talatin da biyu (30 and 2)."
+    }
+  ]
+}

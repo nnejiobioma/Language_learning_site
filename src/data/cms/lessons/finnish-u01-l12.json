@@ -1,0 +1,461 @@
+{
+  "language": "finnish",
+  "unit": "fi-unit-1",
+  "order": 12,
+  "id": "fi-u1-l10",
+  "title": "Lesson 12: Places",
+  "description": "Explore cities, schools, nature, transit, and master Finnish location cases (-ssa, -lla, -lle, -on).",
+  "xp": 30,
+  "questions": [
+    {
+      "id": "fi-l10-q1",
+      "type": "multiple_choice",
+      "prompt": "What is 'kirjasto'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Library",
+        "School",
+        "Train station",
+        "Forest"
+      ],
+      "correctAnswer": "Library",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Kirjasto' means library, derived from 'kirja' (book)."
+    },
+    {
+      "id": "fi-l10-q2",
+      "type": "matching",
+      "prompt": "Match places in Finnish:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Kaupunki",
+          "english": "City / Town"
+        },
+        {
+          "native": "Koulu",
+          "english": "School"
+        },
+        {
+          "native": "Järvi",
+          "english": "Lake"
+        },
+        {
+          "native": "Metsä",
+          "english": "Forest"
+        }
+      ],
+      "explanation": "kaupunki (city), koulu (school), järvi (lake), metsä (forest)."
+    },
+    {
+      "id": "fi-l10-q3",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'Excuse me, where is the library?'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Anteeksi,",
+        "missä",
+        "on",
+        "kirjasto?"
+      ],
+      "correctTokens": [
+        "Anteeksi,",
+        "missä",
+        "on",
+        "kirjasto?"
+      ],
+      "pairs": [],
+      "explanation": "Missä on …? = Where is …?"
+    },
+    {
+      "id": "fi-l10-q4",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Minä olen ___.",
+      "missingWord": "koulussa",
+      "options": [
+        "koulussa",
+        "kouluun",
+        "koulu",
+        "koulusta"
+      ],
+      "correctAnswer": "koulussa",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "The inessive suffix '-ssa' expresses being inside/at: 'koulussa' = 'at school'."
+    },
+    {
+      "id": "fi-l10-q5",
+      "type": "multiple_choice",
+      "prompt": "What place is 'sairaala'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Hospital",
+        "Police station",
+        "Hotel",
+        "Post office"
+      ],
+      "correctAnswer": "Hospital",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Sairaala' means hospital (from 'sairas' = sick)."
+    },
+    {
+      "id": "fi-l10-q6",
+      "type": "matching",
+      "prompt": "Match city spots and nature:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Ravintola",
+          "english": "Restaurant"
+        },
+        {
+          "native": "Kauppa",
+          "english": "Store / Shop"
+        },
+        {
+          "native": "Puisto",
+          "english": "Park"
+        },
+        {
+          "native": "Meri",
+          "english": "Sea"
+        }
+      ],
+      "explanation": "ravintola (restaurant), kauppa (shop), puisto (park), meri (sea)."
+    },
+    {
+      "id": "fi-l10-q7",
+      "type": "audio_listen",
+      "prompt": "Listen to the word and select what it means:",
+      "phrase": "Juna-asema",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Train station",
+        "Airport",
+        "Bus stop",
+        "Harbor"
+      ],
+      "correctAnswer": "Train station",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Juna-asema' is the train station ('juna' = train, 'asema' = station)."
+    },
+    {
+      "id": "fi-l10-q8",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Menemme huomenna ___.",
+      "missingWord": "kaupunkiin",
+      "options": [
+        "kaupunkiin",
+        "kaupungissa",
+        "kaupungista",
+        "kaupunki"
+      ],
+      "correctAnswer": "kaupunkiin",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Illative case '-Vn' shows motion into: 'kaupunkiin' = 'into the city'."
+    },
+    {
+      "id": "fi-l10-q9",
+      "type": "multiple_choice",
+      "prompt": "What is 'lentokenttä'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Airport",
+        "Runway",
+        "Train station",
+        "Bus terminal"
+      ],
+      "correctAnswer": "Airport",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Lentokenttä' means airport ('lento' = flight, 'kenttä' = field)."
+    },
+    {
+      "id": "fi-l10-q10",
+      "type": "scramble",
+      "prompt": "Assemble: 'There are many lakes in Finland'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Suomessa",
+        "on",
+        "paljon",
+        "järviä",
+        "metsiä"
+      ],
+      "correctTokens": [
+        "Suomessa",
+        "on",
+        "paljon",
+        "järviä"
+      ],
+      "pairs": [],
+      "explanation": "'Suomessa on paljon järviä' means 'In Finland there are many lakes'."
+    },
+    {
+      "id": "fi-l10-q11",
+      "type": "matching",
+      "prompt": "Match urban attractions:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Tori",
+          "english": "Market square"
+        },
+        {
+          "native": "Ranta",
+          "english": "Beach / Shore"
+        },
+        {
+          "native": "Museo",
+          "english": "Museum"
+        },
+        {
+          "native": "Kirkko",
+          "english": "Church"
+        }
+      ],
+      "explanation": "tori (market square), ranta (beach), museo (museum), kirkko (church)."
+    },
+    {
+      "id": "fi-l10-q12",
+      "type": "audio_listen",
+      "prompt": "Listen to the word and select what it means:",
+      "phrase": "Pysäkki",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Bus stop",
+        "Crossroad",
+        "Parking lot",
+        "Traffic light"
+      ],
+      "correctAnswer": "Bus stop",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Pysäkki' is a bus/tram stop."
+    },
+    {
+      "id": "fi-l10-q13",
+      "type": "multiple_choice",
+      "prompt": "What does 'hotelli' mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Hotel",
+        "Hostel",
+        "Restaurant",
+        "Apartment"
+      ],
+      "correctAnswer": "Hotel",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Hotelli' means hotel in Finnish."
+    },
+    {
+      "id": "fi-l10-q14",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Olen nyt ___.",
+      "missingWord": "kirjastossa",
+      "options": [
+        "kirjastossa",
+        "kirjastoon",
+        "kirjastosta",
+        "kirjasto"
+      ],
+      "correctAnswer": "kirjastossa",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'-ssa' indicates location: 'kirjastossa' = 'in/at the library'."
+    },
+    {
+      "id": "fi-l10-q15",
+      "type": "scramble",
+      "prompt": "Assemble: 'The school is near the park'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Koulu",
+        "on",
+        "lähellä",
+        "puistoa",
+        "järveä"
+      ],
+      "correctTokens": [
+        "Koulu",
+        "on",
+        "lähellä",
+        "puistoa"
+      ],
+      "pairs": [],
+      "explanation": "'Lähellä' takes the partitive: 'Koulu on lähellä puistoa'."
+    },
+    {
+      "id": "fi-l10-q16",
+      "type": "matching",
+      "prompt": "Match geography and pathway words:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Katu",
+          "english": "Street"
+        },
+        {
+          "native": "Silta",
+          "english": "Bridge"
+        },
+        {
+          "native": "Vuori",
+          "english": "Mountain"
+        },
+        {
+          "native": "Saari",
+          "english": "Island"
+        }
+      ],
+      "explanation": "katu (street), silta (bridge), vuori (mountain), saari (island)."
+    },
+    {
+      "id": "fi-l10-q17",
+      "type": "audio_listen",
+      "prompt": "Listen to the word and select what it means:",
+      "phrase": "Apteekki",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Pharmacy / Chemist",
+        "Supermarket",
+        "Bakery",
+        "Clinic"
+      ],
+      "correctAnswer": "Pharmacy / Chemist",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Apteekki' means pharmacy or chemist's."
+    },
+    {
+      "id": "fi-l10-q18",
+      "type": "multiple_choice",
+      "prompt": "What is 'kahvila'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Cafe / Coffee shop",
+        "Bar",
+        "Bakery",
+        "Kitchen"
+      ],
+      "correctAnswer": "Cafe / Coffee shop",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Kahvila' means cafe or coffee shop."
+    },
+    {
+      "id": "fi-l10-q19",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Istumme kauniissa ___.",
+      "missingWord": "puistossa",
+      "options": [
+        "puistossa",
+        "puistoon",
+        "puistosta",
+        "puisto"
+      ],
+      "correctAnswer": "puistossa",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Adjective and noun agree in case: 'kauniissa puistossa' = 'in a beautiful park'."
+    },
+    {
+      "id": "fi-l10-q20",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'The train station is over there.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Rautatieasema",
+        "on",
+        "tuolla",
+        "vasemmalla."
+      ],
+      "correctTokens": [
+        "Rautatieasema",
+        "on",
+        "tuolla",
+        "vasemmalla."
+      ],
+      "pairs": [],
+      "explanation": "Tuolla = over there. Vasemmalla = on the left."
+    }
+  ]
+}

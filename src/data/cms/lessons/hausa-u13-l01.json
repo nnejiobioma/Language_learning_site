@@ -1,0 +1,472 @@
+{
+  "language": "hausa",
+  "unit": "ha-unit-13",
+  "order": 1,
+  "id": "ha-u13-l1",
+  "title": "Lesson 1: Insha'i, Wasikun Aiki da Mukalu (Formal Insha & Epistolary Writing)",
+  "description": "Master formal business correspondence (Wasikar Aiki), standard civic essays (Insha'i), debate structure, and editorial rhetoric.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "ha-u13-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "What is the standard formal opening salutation in an official Hausa business letter?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Zuwa ga Mai Girma...",
+        "Sannu abokina!",
+        "Ina kwana kawata?",
+        "Barka da yamma dai"
+      ],
+      "correctAnswer": "Zuwa ga Mai Girma...",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Zuwa ga Mai Girma...' (To the Honorable / Respected...) is the standard formal opening in Hausa epistolary conventions."
+    },
+    {
+      "id": "ha-u13-l1-q2",
+      "type": "matching",
+      "prompt": "Match epistolary components in Hausa letter writing:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Adireshi",
+          "english": "Address (top right for writer, top left for recipient in formal letters)"
+        },
+        {
+          "native": "Kwanan wata",
+          "english": "Date"
+        },
+        {
+          "native": "Taken wasika",
+          "english": "Letter subject / Title (bolded/underlined)"
+        },
+        {
+          "native": "Kammalawa",
+          "english": "Formal valediction and signature signoff"
+        }
+      ],
+      "explanation": "adireshi (address), kwanan wata (date), taken wasiƙa (subject line), kammalawa (closing)."
+    },
+    {
+      "id": "ha-u13-l1-q3",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "A formal letter usually ends: 'Naku mai ___,' (Yours faithfully).",
+      "missingWord": "biyayya",
+      "options": [
+        "biyayya",
+        "ƙauna",
+        "aboki",
+        "gaisuwa"
+      ],
+      "correctAnswer": "biyayya",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Naku mai biyayya' = yours obediently/faithfully. 'Mai ƙauna' (lovingly) belongs in a personal letter."
+    },
+    {
+      "id": "ha-u13-l1-q4",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'Application for a teaching job in a secondary school'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Neman",
+        "Aikin",
+        "Koyarwa",
+        "a",
+        "Makarantar",
+        "Sakandare"
+      ],
+      "correctTokens": [
+        "Neman",
+        "Aikin",
+        "Koyarwa",
+        "a",
+        "Makarantar",
+        "Sakandare"
+      ],
+      "pairs": [],
+      "explanation": "Neman aiki = applying for work, koyarwa = teaching, makarantar sakandare = secondary school."
+    },
+    {
+      "id": "ha-u13-l1-q5",
+      "type": "audio_listen",
+      "prompt": "Listen to the opening formula. What does it convey?",
+      "phrase": "Bayan gaisuwa mai tarin yawa da fatan alheri",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "After abundant greetings and wishing you every good fortune",
+        "I am demanding immediate payment of my debts",
+        "We regret to inform you that the meeting is cancelled",
+        "Please return my book by tomorrow"
+      ],
+      "correctAnswer": "After abundant greetings and wishing you every good fortune",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Bayan gaisuwa mai tarin yawa da fatan alheri' is the classic polite opening formula in Hausa letter composition."
+    },
+    {
+      "id": "ha-u13-l1-q6",
+      "type": "multiple_choice",
+      "prompt": "What is an essay called in Hausa curriculum standards?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Insha'i",
+        "Tatsuniya",
+        "Wakar baka",
+        "Almara"
+      ],
+      "correctAnswer": "Insha'i",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Insha'i' (from Arabic Insha) is the formal term for an essay or continuous written composition."
+    },
+    {
+      "id": "ha-u13-l1-q7",
+      "type": "matching",
+      "prompt": "Match essay composition genres (Nau'o'in Insha'i):",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Insha'i mai bayani",
+          "english": "Expository / Explanatory essay"
+        },
+        {
+          "native": "Insha'i mai siffantawa",
+          "english": "Descriptive essay"
+        },
+        {
+          "native": "Insha'i mai labari",
+          "english": "Narrative essay"
+        },
+        {
+          "native": "Insha'i mai gardama / muhawara",
+          "english": "Argumentative / Persuasive / Debate essay"
+        }
+      ],
+      "explanation": "Insha’i mai bayani (explains), mai siffantawa (describes), mai labari (tells a story), mai muhawara (argues)."
+    },
+    {
+      "id": "ha-u13-l1-q8",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "The introductory paragraph of an essay is called '___' in Hausa literary analysis.",
+      "missingWord": "Shimfida",
+      "options": [
+        "Shimfida",
+        "Kammalawa",
+        "Karewa",
+        "Tsakiya"
+      ],
+      "correctAnswer": "Shimfida",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Shimfida' (literally: laying out the carpet / foundation) is the introduction of an essay or discourse."
+    },
+    {
+      "id": "ha-u13-l1-q9",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'Girls’ education is very important.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Ilimin",
+        "'ya'ya",
+        "mata",
+        "yana",
+        "da",
+        "muhimmanci",
+        "sosai"
+      ],
+      "correctTokens": [
+        "Ilimin",
+        "'ya'ya",
+        "mata",
+        "yana",
+        "da",
+        "muhimmanci",
+        "sosai"
+      ],
+      "pairs": [],
+      "explanation": "Ilimin 'ya'ya mata = the education of girls, yana da muhimmanci = is important, sosai = very."
+    },
+    {
+      "id": "ha-u13-l1-q10",
+      "type": "multiple_choice",
+      "prompt": "How do you say 'In conclusion / To sum up' in a formal Hausa essay?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "A karshe / A taƙaice",
+        "A farko",
+        "Ba shakka",
+        "Kafin nan"
+      ],
+      "correctAnswer": "A karshe / A taƙaice",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'A karshe' (In the end) or 'A taƙaice' (In summary / briefly) introduces the conclusion paragraph."
+    },
+    {
+      "id": "ha-u13-l1-q11",
+      "type": "audio_listen",
+      "prompt": "Listen to the thesis sentence. What does it argue?",
+      "phrase": "Wannan matsala tana barazana ga ci gaban al'umma",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "This problem poses a threat to the development of society",
+        "Our community has solved all its problems",
+        "Development requires buying more cars",
+        "Young people are traveling abroad"
+      ],
+      "correctAnswer": "This problem poses a threat to the development of society",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Barazana' means threat; 'ci gaban al'umma' means social development."
+    },
+    {
+      "id": "ha-u13-l1-q12",
+      "type": "matching",
+      "prompt": "Match contemporary civic essay themes in Hausa:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Kare muhalli da tsafta",
+          "english": "Environmental protection and public sanitation"
+        },
+        {
+          "native": "Tattalin arziki da noma",
+          "english": "Economy and modern agriculture"
+        },
+        {
+          "native": "Hanyoyin magance rashin aikin yi",
+          "english": "Strategies for curbing youth unemployment"
+        },
+        {
+          "native": "Tasirin fasahar zamani",
+          "english": "The impact of modern information technology"
+        }
+      ],
+      "explanation": "Common essay themes: the environment and sanitation, economy and farming, youth unemployment, and similar civic topics."
+    },
+    {
+      "id": "ha-u13-l1-q13",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "When writing an informal letter to an intimate friend, one addresses them warmly as: 'Zuwa ga babban ___' (To my dear friend).",
+      "missingWord": "abokina",
+      "options": [
+        "abokina",
+        "shugabana",
+        "gwamna",
+        "sarki"
+      ],
+      "correctAnswer": "abokina",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Zuwa ga babban abokina' (To my dear/great friend) is standard in informal letters (wasikar sada zumunci)."
+    },
+    {
+      "id": "ha-u13-l1-q14",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'I am writing this letter to let you know.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Ina",
+        "rubuta",
+        "wannan",
+        "wasika",
+        "domin",
+        "sanar",
+        "da",
+        "kai"
+      ],
+      "correctTokens": [
+        "Ina",
+        "rubuta",
+        "wannan",
+        "wasika",
+        "domin",
+        "sanar",
+        "da",
+        "kai"
+      ],
+      "pairs": [],
+      "explanation": "Ina rubuta = I am writing, wannan wasiƙa = this letter, domin sanar da kai = in order to inform you."
+    },
+    {
+      "id": "ha-u13-l1-q15",
+      "type": "multiple_choice",
+      "prompt": "What does 'Muhawara' mean in school curriculum activities?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Debate / Formal argumentation",
+        "Song competition",
+        "Football tournament",
+        "Dramatized comedy"
+      ],
+      "correctAnswer": "Debate / Formal argumentation",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Muhawara' is a formal debate between proposing and opposing sides."
+    },
+    {
+      "id": "ha-u13-l1-q16",
+      "type": "audio_listen",
+      "prompt": "Listen to the debater. What stance are they taking?",
+      "phrase": "Ina goyon bayan wannan batu saboda dalilai kamar haka",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "I support this motion because of the following reasons",
+        "I vehemently reject this false motion",
+        "I am neutral and do not wish to speak",
+        "The debate should be postponed till next week"
+      ],
+      "correctAnswer": "I support this motion because of the following reasons",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ina goyon bayan...' = I support/stand with this motion; 'dalilai' = reasons."
+    },
+    {
+      "id": "ha-u13-l1-q17",
+      "type": "multiple_choice",
+      "prompt": "What is 'Wasiƙar neman aiki'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Job application letter",
+        "Resignation letter",
+        "Love letter",
+        "Invitation to a birthday party"
+      ],
+      "correctAnswer": "Job application letter",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Wasiƙar neman aiki' is an employment application letter."
+    },
+    {
+      "id": "ha-u13-l1-q18",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "The core body paragraphs of an essay containing arguments and examples are termed '___ insha'i'.",
+      "missingWord": "Gangar jikin",
+      "options": [
+        "Gangar jikin",
+        "Farkon",
+        "Kan",
+        "Karshen"
+      ],
+      "correctAnswer": "Gangar jikin",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Gangar jiki' (literally: the torso / main trunk) designates the body paragraphs."
+    },
+    {
+      "id": "ha-u13-l1-q19",
+      "type": "multiple_choice",
+      "prompt": "Which connective should be used to introduce an opposing perspective ('On the contrary / On the other hand')?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Akasin haka",
+        "Haka kuma",
+        "Kamar yadda aka sani",
+        "Bisa ga dukkan alamu"
+      ],
+      "correctAnswer": "Akasin haka",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Akasin haka' means 'on the contrary / on the other hand'."
+    },
+    {
+      "id": "ha-u13-l1-q20",
+      "type": "matching",
+      "prompt": "Match formal letter expressions with English equivalents:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Ina mai mika godiyata",
+          "english": "I hereby express my profound gratitude"
+        },
+        {
+          "native": "Ina fatan za a duba bukatata",
+          "english": "I hope my request will be favorably considered"
+        },
+        {
+          "native": "Bisa umarnin",
+          "english": "Under the directive / order of"
+        },
+        {
+          "native": "Takardar shaidar karatu",
+          "english": "Academic credential / Certificate"
+        }
+      ],
+      "explanation": "Ina miƙa godiyata = I offer my thanks; ina fatan… = I hope…; bisa umarnin = on the orders of."
+    }
+  ]
+}

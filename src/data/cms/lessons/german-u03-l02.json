@@ -1,0 +1,196 @@
+{
+  "language": "german",
+  "unit": "de-unit-3",
+  "order": 2,
+  "id": "de-u3-l2",
+  "title": "Lesson 3.2: Einrichten und Beschreiben (Wechselpräpositionen)",
+  "description": "Furniture and saying where things are: the dative after in, an, auf, unter, neben…",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "de-u3-l2-q1",
+      "type": "multiple_choice",
+      "prompt": "With two-way prepositions (in, an, auf…), which question takes the dative?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'Wo?' (where something is)",
+        "'Wohin?' (where something is going)",
+        "'Warum?' (why)",
+        "'Wann?' (when)"
+      ],
+      "correctAnswer": "'Wo?' (where something is)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Wo? (position) → dative: 'Das Buch liegt auf dem Tisch.' Wohin? (movement) → accusative: 'Ich lege das Buch auf den Tisch.'"
+    },
+    {
+      "id": "de-u3-l2-q2",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Das Bild hängt an ___ Wand (feminin, Dativ).",
+      "missingWord": "der",
+      "options": [
+        "der",
+        "die",
+        "den",
+        "dem"
+      ],
+      "correctAnswer": "der",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'die Wand' is feminine; in the dative 'die' becomes 'der': 'an der Wand' = on the wall."
+    },
+    {
+      "id": "de-u3-l2-q3",
+      "type": "matching",
+      "prompt": "Match each gap with the dative article:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "auf ___ Tisch (der Tisch)",
+          "english": "dem"
+        },
+        {
+          "native": "in ___ Küche (die Küche)",
+          "english": "der"
+        },
+        {
+          "native": "in ___ Regalen (die Regale)",
+          "english": "den"
+        },
+        {
+          "native": "auf ___ Stuhl (ein Stuhl)",
+          "english": "einem"
+        }
+      ],
+      "explanation": "Dative articles: der/das → dem, die → der, plural die → den (and the noun adds -n), ein → einem."
+    },
+    {
+      "id": "de-u3-l2-q4",
+      "type": "scramble",
+      "prompt": "Put the words in order to say where the rug is:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Der",
+        "Teppich",
+        "liegt",
+        "unter",
+        "dem",
+        "Schreibtisch."
+      ],
+      "correctTokens": [
+        "Der",
+        "Teppich",
+        "liegt",
+        "unter",
+        "dem",
+        "Schreibtisch."
+      ],
+      "pairs": [],
+      "explanation": "'Der Teppich liegt unter dem Schreibtisch.' = The rug is under the desk. 'Wo?' → dative: 'unter dem Schreibtisch'."
+    },
+    {
+      "id": "de-u3-l2-q5",
+      "type": "multiple_choice",
+      "prompt": "Which preposition do you use for something fixed to a wall, like a poster?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "an",
+        "auf",
+        "in",
+        "unter"
+      ],
+      "correctAnswer": "an",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'an' = on (a vertical surface): an der Wand, am Fenster. 'auf' = on top of (a horizontal surface)."
+    },
+    {
+      "id": "de-u3-l2-q6",
+      "type": "audio_listen",
+      "prompt": "Listen. Where is the wardrobe?",
+      "phrase": "Der Kleiderschrank steht neben der Tür hinter dem Bett.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Next to the door",
+        "Behind the door",
+        "In front of the bed",
+        "Next to the window"
+      ],
+      "correctAnswer": "Next to the door",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Der Kleiderschrank steht neben der Tür hinter dem Bett' = The wardrobe is next to the door, behind the bed."
+    },
+    {
+      "id": "de-u3-l2-q7",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Die Katze schläft zwischen den beiden ___ (Plural, Dativ).",
+      "missingWord": "Stühlen",
+      "options": [
+        "Stühlen",
+        "Stühle",
+        "Stuhl",
+        "Stuhles"
+      ],
+      "correctAnswer": "Stühlen",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "In the dative plural most nouns add -n: 'zwischen den Stühlen' = between the chairs."
+    },
+    {
+      "id": "de-u3-l2-q8",
+      "type": "matching",
+      "prompt": "Match each piece of furniture with its room:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "der Kühlschrank",
+          "english": "in der Küche"
+        },
+        {
+          "native": "das Doppelbett",
+          "english": "im Schlafzimmer"
+        },
+        {
+          "native": "die Badewanne",
+          "english": "im Badezimmer"
+        },
+        {
+          "native": "die Couch",
+          "english": "im Wohnzimmer"
+        }
+      ],
+      "explanation": "der Kühlschrank (fridge) – in der Küche, das Doppelbett – im Schlafzimmer, die Badewanne (bath) – im Badezimmer, die Couch – im Wohnzimmer. 'im' = in dem."
+    }
+  ]
+}

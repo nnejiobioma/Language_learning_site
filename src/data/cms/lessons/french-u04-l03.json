@@ -1,0 +1,480 @@
+{
+  "language": "french",
+  "unit": "fr-unit-4",
+  "order": 3,
+  "id": "fr-u4-l3",
+  "title": "Lesson 3: Handling Currency & Paying",
+  "description": "Ask prices, pay in euros and centimes, understand change, receipts, and choose payment methods.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "fr-u4-l3-q1",
+      "type": "matching",
+      "prompt": "Match French payment terms with their English meanings:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "En espèces / en liquide",
+          "english": "In cash"
+        },
+        {
+          "native": "Par carte bancaire",
+          "english": "By debit / credit card"
+        },
+        {
+          "native": "Sans contact",
+          "english": "Contactless payment"
+        },
+        {
+          "native": "Par chèque",
+          "english": "By cheque"
+        }
+      ],
+      "explanation": "'Payer en espèces' (in cash), 'par carte' (by card), 'sans contact' (contactless). Cheques are still used in France, but less and less."
+    },
+    {
+      "id": "fr-u4-l3-q2",
+      "type": "audio_listen",
+      "prompt": "Listen to the cashier. What is the total price?",
+      "phrase": "Ça fait quinze euros et cinquante centimes.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "€15.50",
+        "€50.15",
+        "€15.05",
+        "€5.50"
+      ],
+      "correctAnswer": "€15.50",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Quinze euros et cinquante centimes' = €15.50."
+    },
+    {
+      "id": "fr-u4-l3-q3",
+      "type": "multiple_choice",
+      "prompt": "How do you ask 'How much does this cost?' in French?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Combien ça coûte ?",
+        "Quand ça coûte ?",
+        "Où ça coûte ?",
+        "Pourquoi ça coûte ?"
+      ],
+      "correctAnswer": "Combien ça coûte ?",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Combien ça coûte ?' is the direct and standard question for 'How much does this cost?'."
+    },
+    {
+      "id": "fr-u4-l3-q4",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Est-ce que vous acceptez la ___ bancaire ?",
+      "missingWord": "carte",
+      "options": [
+        "carte",
+        "banque",
+        "facture",
+        "monnaie"
+      ],
+      "correctAnswer": "carte",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'La carte bancaire' (or 'CB') is the bank/credit card."
+    },
+    {
+      "id": "fr-u4-l3-q5",
+      "type": "scramble",
+      "prompt": "Assemble: 'Ça fait combien au total ?'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Ça",
+        "fait",
+        "combien",
+        "au",
+        "total",
+        "?"
+      ],
+      "correctTokens": [
+        "Ça",
+        "fait",
+        "combien",
+        "au",
+        "total",
+        "?"
+      ],
+      "pairs": [],
+      "explanation": "'Ça fait combien au total ?' means 'How much does that come to in total?'."
+    },
+    {
+      "id": "fr-u4-l3-q6",
+      "type": "matching",
+      "prompt": "Match French transaction expressions with English:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Voici votre monnaie",
+          "english": "Here is your change (coins/notes returned)"
+        },
+        {
+          "native": "Le ticket de caisse",
+          "english": "The receipt / register slip"
+        },
+        {
+          "native": "Avez-vous de la monnaie ?",
+          "english": "Do you have smaller coins/change?"
+        },
+        {
+          "native": "Vous avez l'appoint ?",
+          "english": "Do you have exact change?"
+        }
+      ],
+      "explanation": "'La monnaie' means change (coins), not money in general. 'L'appoint' is the exact amount."
+    },
+    {
+      "id": "fr-u4-l3-q7",
+      "type": "audio_listen",
+      "prompt": "What is the cashier or card machine asking you to do?",
+      "phrase": "Tapez votre code secret, s'il vous plaît.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Enter your PIN / secret code",
+        "Show your identity card",
+        "Sign the paper receipt",
+        "Tap your card again"
+      ],
+      "correctAnswer": "Enter your PIN / secret code",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Tapez votre code secret' means 'Enter your PIN / secret code'."
+    },
+    {
+      "id": "fr-u4-l3-q8",
+      "type": "multiple_choice",
+      "prompt": "How is the currency amount '24,90 €' pronounced in French?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Vingt-quatre euros quatre-vingt-dix",
+        "Vingt-quatre et neuf",
+        "Quarante-deux euros neuf",
+        "Vingt-quatre centimes quatre-vingt-dix"
+      ],
+      "correctAnswer": "Vingt-quatre euros quatre-vingt-dix",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "In French, €24.90 is read 'vingt-quatre euros quatre-vingt-dix'."
+    },
+    {
+      "id": "fr-u4-l3-q9",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Voulez-vous un ___ pour vos courses ?",
+      "missingWord": "sac",
+      "options": [
+        "sac",
+        "lit",
+        "verre",
+        "train"
+      ],
+      "correctAnswer": "sac",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Un sac' (bag) is asked at the checkout for carrying groceries."
+    },
+    {
+      "id": "fr-u4-l3-q10",
+      "type": "matching",
+      "prompt": "Match monetary denominations and parts:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Un billet de dix euros",
+          "english": "A 10 euro banknote"
+        },
+        {
+          "native": "Une pièce de deux euros",
+          "english": "A 2 euro coin"
+        },
+        {
+          "native": "Cinquante centimes",
+          "english": "50 cents"
+        },
+        {
+          "native": "Le distributeur automatique (DAB)",
+          "english": "ATM / cash machine"
+        }
+      ],
+      "explanation": "'Un billet' is a banknote and also a ticket; 'une pièce' is a coin. A cash machine is 'un distributeur' or 'un DAB'."
+    },
+    {
+      "id": "fr-u4-l3-q11",
+      "type": "audio_listen",
+      "prompt": "Listen to the store clerk. What is the store policy?",
+      "phrase": "Désolé, nous ne prenons pas la carte en dessous de dix euros.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Card payments are not accepted below 10 euros",
+        "Card payments are completely forbidden",
+        "Cash is not accepted under 10 euros",
+        "They only accept bank checks"
+      ],
+      "correctAnswer": "Card payments are not accepted below 10 euros",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'En dessous de dix euros' means below 10 euros (minimum card limit)."
+    },
+    {
+      "id": "fr-u4-l3-q12",
+      "type": "scramble",
+      "prompt": "Assemble: 'Je peux payer par carte bancaire ?'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Je",
+        "peux",
+        "payer",
+        "par",
+        "carte",
+        "bancaire",
+        "?"
+      ],
+      "correctTokens": [
+        "Je",
+        "peux",
+        "payer",
+        "par",
+        "carte",
+        "bancaire",
+        "?"
+      ],
+      "pairs": [],
+      "explanation": "'Je peux payer par carte bancaire ?' means 'Can I pay by credit/debit card?'."
+    },
+    {
+      "id": "fr-u4-l3-q13",
+      "type": "multiple_choice",
+      "prompt": "What does 'Garder la monnaie' mean when tipping in France?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Keep the change",
+        "Return the coins",
+        "Count the cash",
+        "Exchange the banknotes"
+      ],
+      "correctAnswer": "Keep the change",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Gardez la monnaie' tells the taxi driver or waiter to keep the change as a tip."
+    },
+    {
+      "id": "fr-u4-l3-q14",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Vous désirez votre ___ de caisse ?",
+      "missingWord": "ticket",
+      "options": [
+        "ticket",
+        "billet",
+        "carte",
+        "livre"
+      ],
+      "correctAnswer": "ticket",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ticket de caisse' is the till receipt."
+    },
+    {
+      "id": "fr-u4-l3-q15",
+      "type": "matching",
+      "prompt": "Match shopping bargain terms with English:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "En solde / Les soldes",
+          "english": "On sale / The official sales"
+        },
+        {
+          "native": "Une réduction / Une remise",
+          "english": "A discount"
+        },
+        {
+          "native": "C'est bon marché",
+          "english": "It is cheap / inexpensive"
+        },
+        {
+          "native": "C'est trop cher",
+          "english": "It is too expensive"
+        }
+      ],
+      "explanation": "'Les soldes' are the official sales periods in January and summer. 'Bon marché' (cheap) never changes its form."
+    },
+    {
+      "id": "fr-u4-l3-q16",
+      "type": "audio_listen",
+      "prompt": "What discount applies according to the clerk?",
+      "phrase": "Il y a une remise de vingt pour cent sur cet article.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "20% discount",
+        "50% discount",
+        "10% discount",
+        "Buy one get one free"
+      ],
+      "correctAnswer": "20% discount",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Une remise de vingt pour cent' = a discount of 20%."
+    },
+    {
+      "id": "fr-u4-l3-q17",
+      "type": "multiple_choice",
+      "prompt": "Where can you withdraw cash in France?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Au distributeur automatique (DAB)",
+        "À la boulangerie",
+        "Au guichet de la gare",
+        "À la mairie"
+      ],
+      "correctAnswer": "Au distributeur automatique (DAB)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Le distributeur automatique de billets' (DAB) is an ATM."
+    },
+    {
+      "id": "fr-u4-l3-q18",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Je vais payer en ___ (cash).",
+      "missingWord": "espèces",
+      "options": [
+        "espèces",
+        "papier",
+        "lettres",
+        "carte"
+      ],
+      "correctAnswer": "espèces",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Payer en espèces' means to pay in cash."
+    },
+    {
+      "id": "fr-u4-l3-q19",
+      "type": "scramble",
+      "prompt": "Assemble: 'Voici un billet de vingt euros'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Voici",
+        "un",
+        "billet",
+        "de",
+        "vingt",
+        "euros"
+      ],
+      "correctTokens": [
+        "Voici",
+        "un",
+        "billet",
+        "de",
+        "vingt",
+        "euros"
+      ],
+      "pairs": [],
+      "explanation": "'Voici un billet de vingt euros' means 'Here is a twenty euro note'."
+    },
+    {
+      "id": "fr-u4-l3-q20",
+      "type": "matching",
+      "prompt": "Match currency symbols and figures with French words:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "1,50 €",
+          "english": "Un euro cinquante"
+        },
+        {
+          "native": "100 €",
+          "english": "Cent euros"
+        },
+        {
+          "native": "0,20 €",
+          "english": "Vingt centimes"
+        },
+        {
+          "native": "10,00 €",
+          "english": "Dix euros pile"
+        }
+      ],
+      "explanation": "Prices are read 'euros' then cents: 1,50 € = un euro cinquante. 'Pile' means exactly: dix euros pile."
+    }
+  ]
+}

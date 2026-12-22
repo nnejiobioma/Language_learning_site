@@ -1,0 +1,468 @@
+{
+  "language": "igbo",
+  "unit": "ig-unit-15",
+  "order": 1,
+  "id": "ig-u15-l1",
+  "title": "Lesson 1: Ntụgharị Asụsụ, Akpaalaokwu na Olu Mba Dị Iche Iche (Translation & Dialects)",
+  "description": "Master dynamic translation methodologies, deep idioms (Akpaalaokwu), and dialect comparison across Onitsha, Owerri, Nsukka, and Central Igbo.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "ig-u15-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "Which standardized dialect forms the foundation of official written Igbo (Igbo Izugbe)?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Central Igbo (developed from Owerri-Umuahia core by F.C. Ogbalu and the SPILC)",
+        "Calabar dialect",
+        "Lagos dialect",
+        "Kano dialect"
+      ],
+      "correctAnswer": "Central Igbo (developed from Owerri-Umuahia core by F.C. Ogbalu and the SPILC)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Standard Igbo (Igbo Izugbe) was built on Central Igbo dialects, codified under Dr. S.E. Onwu and F.C. Ogbalu's SPILC."
+    },
+    {
+      "id": "ig-u15-l1-q2",
+      "type": "matching",
+      "prompt": "Match the words about Igbo dialects:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Onitsha 'ife'",
+          "english": "Standard 'ihe' (thing)"
+        },
+        {
+          "native": "Owerri 'ehu'",
+          "english": "Standard 'ewu' (goat)"
+        },
+        {
+          "native": "Igbo Izugbe",
+          "english": "Standard written Igbo"
+        },
+        {
+          "native": "Olu mba",
+          "english": "A regional dialect"
+        }
+      ],
+      "explanation": "Igbo has many dialects; Igbo Izugbe is the shared standard used in writing, school and media."
+    },
+    {
+      "id": "ig-u15-l1-q3",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "An idiom or figure of speech in Igbo is formally designated as '___'.",
+      "missingWord": "Akpaalaokwu",
+      "options": [
+        "Akpaalaokwu",
+        "Ilu",
+        "Ahịrịokwu",
+        "Ụdaume"
+      ],
+      "correctAnswer": "Akpaalaokwu",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Akpaalaokwu' is the technical grammatical term for idioms and figures of speech."
+    },
+    {
+      "id": "ig-u15-l1-q4",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'He left empty-handed.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Ọ",
+        "gbara",
+        "aka",
+        "pụọ"
+      ],
+      "correctTokens": [
+        "Ọ",
+        "gbara",
+        "aka",
+        "pụọ"
+      ],
+      "pairs": [],
+      "explanation": "Ọ gbara aka pụọ = he went out with empty hands."
+    },
+    {
+      "id": "ig-u15-l1-q5",
+      "type": "audio_listen",
+      "prompt": "Listen to the idiomatic expression. What does 'ịgba n'anwụ' convey metaphorically?",
+      "phrase": "Ịgba n'anwụ na ịta ahụhụ",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Enduring severe toil, suffering, and hardship in life",
+        "Sunbathing at the beach",
+        "Planting crops at midday",
+        "Wearing yellow clothes"
+      ],
+      "correctAnswer": "Enduring severe toil, suffering, and hardship in life",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ịgba n'anwụ' (standing in the scorching sun) metaphorically expresses rigorous suffering and labor."
+    },
+    {
+      "id": "ig-u15-l1-q6",
+      "type": "multiple_choice",
+      "prompt": "What does the idiom 'Imechi anya' mean when used euphemistically regarding human life?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "To pass away / die",
+        "To blink",
+        "To sleep for an hour",
+        "To refuse to look"
+      ],
+      "correctAnswer": "To pass away / die",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Imechi anya' (closing eyes) is a respectful euphemism for death or passing away."
+    },
+    {
+      "id": "ig-u15-l1-q7",
+      "type": "matching",
+      "prompt": "Match deep Igbo idioms (Akpaalaokwu) with metaphorical meanings:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Ịgbaji ukwu",
+          "english": "To dance with passionate vigor and agility"
+        },
+        {
+          "native": "Ibu ọnụ",
+          "english": "Fasting / Abstaining from food"
+        },
+        {
+          "native": "Iri ego",
+          "english": "Taking a bribe / Embezzling funds"
+        },
+        {
+          "native": "Ịgba aka",
+          "english": "To be destitute / Empty-handed"
+        }
+      ],
+      "explanation": "Akpaalaokwu say things indirectly: \"eat money\" (iri ego) means to take a bribe."
+    },
+    {
+      "id": "ig-u15-l1-q8",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "When translating text, translation that captures the deeper contextual sense rather than word-for-word is 'Ntụgharị ___' (Sense-for-sense translation).",
+      "missingWord": "nghọta",
+      "options": [
+        "nghọta",
+        "okwu",
+        "akwụkwọ",
+        "ọsọ"
+      ],
+      "correctAnswer": "nghọta",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ntụgharị nghọta' is dynamic/idiomatic translation prioritizing meaning over literal words."
+    },
+    {
+      "id": "ig-u15-l1-q9",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'The Igbo language has many dialects.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Asụsụ",
+        "Igbo",
+        "nwere",
+        "ọtụtụ",
+        "olu",
+        "mba"
+      ],
+      "correctTokens": [
+        "Asụsụ",
+        "Igbo",
+        "nwere",
+        "ọtụtụ",
+        "olu",
+        "mba"
+      ],
+      "pairs": [],
+      "explanation": "Nwere = has; ọtụtụ = many; olu mba = dialects."
+    },
+    {
+      "id": "ig-u15-l1-q10",
+      "type": "multiple_choice",
+      "prompt": "How is 'Artificial Intelligence' (AI) accurately translated in contemporary technological Igbo?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Amamihe Ngwa Kọmputa / Amamihe Nchịkọta Na-arụrụ Onwe Ya",
+        "Igwe ọkụ",
+        "Ego kọmputa",
+        "Ụlọ akwụkwọ"
+      ],
+      "correctAnswer": "Amamihe Ngwa Kọmputa / Amamihe Nchịkọta Na-arụrụ Onwe Ya",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Amamihe Ngwa / Amamihe aka mere' is the standard modern technical term for Artificial Intelligence."
+    },
+    {
+      "id": "ig-u15-l1-q11",
+      "type": "audio_listen",
+      "prompt": "Listen to the legal administrative phrase. What institution is this?",
+      "phrase": "Ụlọ ikpe kacha elu na Naịjirịa",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "The Supreme Court of Nigeria",
+        "The Federal Police Headquarters",
+        "The National Assembly",
+        "The Ministry of Foreign Affairs"
+      ],
+      "correctAnswer": "The Supreme Court of Nigeria",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ụlọ ikpe kacha elu' translates to the Supreme Court."
+    },
+    {
+      "id": "ig-u15-l1-q12",
+      "type": "matching",
+      "prompt": "Match modern administrative translations in Igbo:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Iwu nchịkwa ala / Usoro iwu",
+          "english": "National Constitution"
+        },
+        {
+          "native": "Ụlọ omeiwu",
+          "english": "Legislative Parliament / Assembly"
+        },
+        {
+          "native": "Ọchịchị onye kwuo uche ya",
+          "english": "Democracy (governance of free expression)"
+        },
+        {
+          "native": "Mgbasa ozi",
+          "english": "Broadcasting / Mass media communication"
+        }
+      ],
+      "explanation": "Civic words: constitution, legislature, democracy and broadcasting."
+    },
+    {
+      "id": "ig-u15-l1-q13",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Literal word-for-word translation that often sounds unnatural is called 'Ntụgharị okwu na ___'.",
+      "missingWord": "okwu",
+      "options": [
+        "okwu",
+        "ilu",
+        "akwụkwọ",
+        "akpaalaokwu"
+      ],
+      "correctAnswer": "okwu",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ntụgharị okwu na okwu' (word-for-word translation) often fails to convey idiomatic resonance."
+    },
+    {
+      "id": "ig-u15-l1-q14",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'The state governor promised to grow the economy.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Gọvanọ",
+        "steeti",
+        "ahụ",
+        "kwere",
+        "nkwa",
+        "iwuli",
+        "akụ",
+        "na",
+        "ụba"
+      ],
+      "correctTokens": [
+        "Gọvanọ",
+        "steeti",
+        "ahụ",
+        "kwere",
+        "nkwa",
+        "iwuli",
+        "akụ",
+        "na",
+        "ụba"
+      ],
+      "pairs": [],
+      "explanation": "Kwere nkwa = promised; akụ na ụba = economy (wealth and plenty)."
+    },
+    {
+      "id": "ig-u15-l1-q15",
+      "type": "multiple_choice",
+      "prompt": "What does the idiom 'Imebi ihu' mean in interpersonal relations?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "To frown / scowl in anger",
+        "To wash one's face",
+        "To apply makeup",
+        "To smile broadly"
+      ],
+      "correctAnswer": "To frown / scowl in anger",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Imebi ihu' (literally: to spoil face) means to scowl, frown, or show angry displeasure."
+    },
+    {
+      "id": "ig-u15-l1-q16",
+      "type": "audio_listen",
+      "prompt": "Listen to the economic broadcast. What is reported?",
+      "phrase": "Ọnọdụ akụ na ụba na-akawanye mma",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "The economic situation is steadily improving",
+        "Inflation has reached record levels",
+        "The central bank has devalued the currency",
+        "Markets are closed due to a strike"
+      ],
+      "correctAnswer": "The economic situation is steadily improving",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Akụ na ụba' = economy/wealth; 'na-akawanye mma' = is improving."
+    },
+    {
+      "id": "ig-u15-l1-q17",
+      "type": "multiple_choice",
+      "prompt": "Which founding literary giant founded the Society for Promoting Igbo Language and Culture (SPILC) in 1949?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Chief F.C. Ogbalu",
+        "Chinua Achebe",
+        "Cyprian Ekwensi",
+        "Christopher Okigbo"
+      ],
+      "correctAnswer": "Chief F.C. Ogbalu",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Chief Frederick Chidozie Ogbalu dedicated his life to standardizing, preserving, and popularizing Igbo literature through the SPILC."
+    },
+    {
+      "id": "ig-u15-l1-q18",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "The phrase 'Olu mba' in Igbo linguistics refers to regional ___.",
+      "missingWord": "dialects",
+      "options": [
+        "dialects",
+        "towns",
+        "kings",
+        "markets"
+      ],
+      "correctAnswer": "dialects",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Olu mba' signifies regional dialects or local accents of the language."
+    },
+    {
+      "id": "ig-u15-l1-q19",
+      "type": "multiple_choice",
+      "prompt": "What does the idiom 'Ihe mere n'abalị agaghị ezo n'ehihie' assert about justice?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Secret deeds done under darkness will inevitably be revealed in the light of day",
+        "Daytime is hotter than night",
+        "Never sleep in the afternoon",
+        "Night travel is dangerous"
+      ],
+      "correctAnswer": "Secret deeds done under darkness will inevitably be revealed in the light of day",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "This classic idiom underscores truth, accountability, and the impossibility of permanently concealing wrongdoing."
+    },
+    {
+      "id": "ig-u15-l1-q20",
+      "type": "matching",
+      "prompt": "Match media broadcasting terms in Igbo journalism:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Ụlọ ọrụ mgbasa ozi",
+          "english": "Broadcasting station / Media corporation"
+        },
+        {
+          "native": "Akụkọ ụwa",
+          "english": "World news / International affairs"
+        },
+        {
+          "native": "Nchịkọta akụkọ",
+          "english": "News bulletin / Summary"
+        },
+        {
+          "native": "Onye na-agụ akụkọ",
+          "english": "News anchor / Broadcaster"
+        }
+      ],
+      "explanation": "Media words: broadcasting house, world news, news summary, newsreader."
+    }
+  ]
+}

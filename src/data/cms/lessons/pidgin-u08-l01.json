@@ -1,0 +1,439 @@
+{
+  "language": "pidgin",
+  "unit": "p-unit-8",
+  "order": 1,
+  "id": "p-u8-l1",
+  "title": "Lesson 1: High-Frequency Urban Idioms & Slang Register",
+  "description": "Deconstruct street vernacular, kinetic metaphors, and urban slangs: 'Fall hand', 'Carry first', 'Shine eye', 'Ginger', and 'Soft work'.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "p-u8-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "What does the high-frequency idiom 'No fall my hand' mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'Do not disappoint me / Do not let me down'",
+        "'Do not trip me while walking'",
+        "'Catch my arm before I stumble'",
+        "'Wave your hands in the air'"
+      ],
+      "correctAnswer": "'Do not disappoint me / Do not let me down'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Fall person hand' is the foundational somatic metaphor for betrayal, failure of expectations, or disappointment."
+    },
+    {
+      "id": "p-u8-l1-q2",
+      "type": "multiple_choice",
+      "prompt": "What does 'Shine your eye' advise someone to do in a busy Nigerian city?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'Be vigilant, perceptive, and street-smart against deception'",
+        "'Put bright cosmetic drops into your eyes'",
+        "'Stare at the sun without blinking'",
+        "'Wear expensive sunglasses at night'"
+      ],
+      "correctAnswer": "'Be vigilant, perceptive, and street-smart against deception'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Shine your eye' is universal counsel to remain acutely alert and avoid scams or street pitfalls."
+    },
+    {
+      "id": "p-u8-l1-q3",
+      "type": "multiple_choice",
+      "prompt": "What does 'Ginger' mean when used as a dynamic slang verb or noun ('Ginger the team')?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "To motivate, invigorate, inspire, or energize with passion",
+        "To cook food with spicy ginger roots",
+        "To yellow the skin",
+        "To plant crops in the rainy season"
+      ],
+      "correctAnswer": "To motivate, invigorate, inspire, or energize with passion",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ginger' means infectious enthusiasm, adrenaline, and morale-boosting motivation."
+    },
+    {
+      "id": "p-u8-l1-q4",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: 'Bro, no worry at all, this task na _____ (effortless/easy task).' ",
+      "phrase": "",
+      "sentence": "Bro, no worry at all, this task na ___ (effortless/easy task).",
+      "missingWord": "soft work",
+      "options": [
+        "soft work",
+        "heavy stone",
+        "iron hammer",
+        "dry garri"
+      ],
+      "correctAnswer": "soft work",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Soft work' denotes tasks executed with ease, grace, and minimal stress."
+    },
+    {
+      "id": "p-u8-l1-q5",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: 'My guy, _____ (be vigilant/alert), these boys dey find who dem go trick.'",
+      "phrase": "",
+      "sentence": "My guy, ___ (be vigilant/alert), these boys dey find who dem go trick.",
+      "missingWord": "shine your eye",
+      "options": [
+        "shine your eye",
+        "close your mouth",
+        "wash your foot",
+        "bend your knee"
+      ],
+      "correctAnswer": "shine your eye",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Shine your eye' warns against impending trickery."
+    },
+    {
+      "id": "p-u8-l1-q6",
+      "type": "multiple_choice",
+      "prompt": "What does the modern slang term 'Japa' mean in Nigerian discourse?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "To emigrate abroad or flee dangerous circumstances swiftly",
+        "To dance cultural music",
+        "To eat Japanese noodles",
+        "To buy a brand new vehicle"
+      ],
+      "correctAnswer": "To emigrate abroad or flee dangerous circumstances swiftly",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Japa' (from Yoruba 'jàpá') means to escape, run away, or migrate abroad in pursuit of better opportunities."
+    },
+    {
+      "id": "p-u8-l1-q7",
+      "type": "multiple_choice",
+      "prompt": "What does 'I no fit shout' signify when someone is confronted with shocking news?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Speechless resignation or astonishment: 'I am so overwhelmed that words fail me'",
+        "Losing one's physical vocal cords",
+        "A medical throat ailment",
+        "Whispering because baby is sleeping"
+      ],
+      "correctAnswer": "Speechless resignation or astonishment: 'I am so overwhelmed that words fail me'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'I no fit shout' captures quiet bewilderment and tired irony in the face of unbelievable absurdities."
+    },
+    {
+      "id": "p-u8-l1-q8",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: 'Why you dey _____ (boast/show off) like say you be king?'",
+      "phrase": "",
+      "sentence": "Why you dey ___ (boast/show off) like say you be king?",
+      "missingWord": "shakara",
+      "options": [
+        "shakara",
+        "sabi",
+        "chop",
+        "commot"
+      ],
+      "correctAnswer": "shakara",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Shakara' means flamboyant pretension, feigned disinterest, or showing off."
+    },
+    {
+      "id": "p-u8-l1-q9",
+      "type": "multiple_choice",
+      "prompt": "What does 'Aproko' mean in community social dynamics?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "A chronic gossip / person obsessed with nosing into other people's affairs",
+        "A traditional title for an elder",
+        "A delicious type of pepper soup",
+        "A merchant who sells fabrics"
+      ],
+      "correctAnswer": "A chronic gossip / person obsessed with nosing into other people's affairs",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Aproko' describes unsolicited curiosity and busybody tendencies."
+    },
+    {
+      "id": "p-u8-l1-q10",
+      "type": "multiple_choice",
+      "prompt": "What does 'Carry first' mean in academic or professional achievement?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "To emerge in first place / champion top honors",
+        "To carry baggage into an airplane",
+        "To be the first person to arrive at a party",
+        "To win a race by cheating"
+      ],
+      "correctAnswer": "To emerge in first place / champion top honors",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Carry first' (or 'take first') is the classic NPE expression for academic supremacy."
+    },
+    {
+      "id": "p-u8-l1-q11",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: 'Please no _____ (disappoint) me for this contract.'",
+      "phrase": "",
+      "sentence": "Please no ___ (disappoint) me for this contract.",
+      "missingWord": "fall my hand",
+      "options": [
+        "fall my hand",
+        "break my leg",
+        "slap my face",
+        "kick my back"
+      ],
+      "correctAnswer": "fall my hand",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'No fall my hand' = do not disappoint me."
+    },
+    {
+      "id": "p-u8-l1-q12",
+      "type": "multiple_choice",
+      "prompt": "What does 'Vawulence' mean in social media street banter?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Playful, chaotic trolling or savage back-and-forth drama online",
+        "Actual armed robbery",
+        "A peaceful academic symposium",
+        "A botanical classification"
+      ],
+      "correctAnswer": "Playful, chaotic trolling or savage back-and-forth drama online",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Vawulence' (humorous spelling of violence) refers to intentional comedic roast drama."
+    },
+    {
+      "id": "p-u8-l1-q13",
+      "type": "multiple_choice",
+      "prompt": "What does 'Over-sabi' mean when describing a coworker or student?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "A know-it-all whose unsolicited interference ruins or complicates simple tasks",
+        "A certified university professor",
+        "A person who cannot read",
+        "A very polite guest"
+      ],
+      "correctAnswer": "A know-it-all whose unsolicited interference ruins or complicates simple tasks",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Over-sabi' combines 'over' with 'sabi' (knowledge) to diagnose self-important hubris."
+    },
+    {
+      "id": "p-u8-l1-q14",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: 'We go celebrate because my brother don _____ (emigrated/relocated) abroad.'",
+      "phrase": "",
+      "sentence": "We go celebrate because my brother don ___ (emigrated/relocated) abroad.",
+      "missingWord": "japa",
+      "options": [
+        "japa",
+        "commot",
+        "chop",
+        "run enter"
+      ],
+      "correctAnswer": "japa",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Japa' is the preeminent term for emigrating abroad."
+    },
+    {
+      "id": "p-u8-l1-q15",
+      "type": "scramble",
+      "prompt": "Arrange the words to say: 'Please do not disappoint me on this matter.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "dis",
+        "hand",
+        "my",
+        "matter",
+        "fall",
+        "No",
+        "for"
+      ],
+      "correctTokens": [
+        "No",
+        "fall",
+        "my",
+        "hand",
+        "for",
+        "dis",
+        "matter"
+      ],
+      "pairs": [],
+      "explanation": "'No fall my hand for dis matter' is the standard plea against disappointment."
+    },
+    {
+      "id": "p-u8-l1-q16",
+      "type": "scramble",
+      "prompt": "Arrange the words to say: 'Be alert in the market so they will not trick you.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "dem",
+        "eye",
+        "no",
+        "Shine",
+        "make",
+        "trick",
+        "your",
+        "you"
+      ],
+      "correctTokens": [
+        "Shine",
+        "your",
+        "eye",
+        "make",
+        "dem",
+        "no",
+        "trick",
+        "you"
+      ],
+      "pairs": [],
+      "explanation": "'Shine your eye make dem no trick you' counsels proactive vigilance."
+    },
+    {
+      "id": "p-u8-l1-q17",
+      "type": "matching",
+      "prompt": "Match the urban Pidgin slang with its English translation:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Disappoint / let down",
+          "english": "Fall hand"
+        },
+        {
+          "native": "Be vigilant and alert",
+          "english": "Shine eye"
+        },
+        {
+          "native": "Energize / motivate",
+          "english": "Ginger"
+        },
+        {
+          "native": "Emigrate / flee abroad",
+          "english": "Japa"
+        }
+      ],
+      "explanation": "Essential four urban slangs of modern Nigerian vernacular."
+    },
+    {
+      "id": "p-u8-l1-q18",
+      "type": "matching",
+      "prompt": "Match the social label to its behavioral definition:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Chronic gossip / busybody",
+          "english": "Aproko"
+        },
+        {
+          "native": "Arrogant know-it-all",
+          "english": "Over-sabi"
+        },
+        {
+          "native": "Sheltered, pampered child",
+          "english": "Ajebutter"
+        },
+        {
+          "native": "Savvy in navigating urban realities",
+          "english": "Street-smart"
+        }
+      ],
+      "explanation": "Sociological personality typologies in NPE."
+    },
+    {
+      "id": "p-u8-l1-q19",
+      "type": "audio_listen",
+      "prompt": "Listen to the audio text: 'My guy, this project sweet pass, na pure soft work.' How does the speaker describe the project?",
+      "phrase": "My guy, this project sweet pass, na pure soft work.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "An enjoyable, smooth, and easily accomplished assignment",
+        "A tortuous task that broke their tools",
+        "A project that requires ten years of labor",
+        "An unpaid punishment"
+      ],
+      "correctAnswer": "An enjoyable, smooth, and easily accomplished assignment",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Na pure soft work' describes effortless and rewarding execution."
+    },
+    {
+      "id": "p-u8-l1-q20",
+      "type": "audio_listen",
+      "prompt": "Listen to the audio text: 'When police arrive, all the bad boys just japa.' What happened when the police showed up?",
+      "phrase": "When police arrive, all the bad boys just japa.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "All the hoodlums fled and scattered immediately",
+        "They shook hands and had tea together",
+        "They sat down to negotiate peace",
+        "The hoodlums called a lawyer"
+      ],
+      "correctAnswer": "All the hoodlums fled and scattered immediately",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Just japa' indicates rapid, panicked flight from authority."
+    }
+  ]
+}

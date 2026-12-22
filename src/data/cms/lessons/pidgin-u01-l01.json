@@ -1,0 +1,437 @@
+{
+  "language": "pidgin",
+  "unit": "p-unit-1",
+  "order": 1,
+  "id": "p-u1-l1",
+  "title": "Lesson 1: Sounds: 'th' Becomes t and d",
+  "description": "Learn how 'th' changes in Pidgin (thing → ting, that → dat) and how some speakers drop the 'h' in words like house.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "p-u1-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "In Nigerian Pidgin phonology, how is the English voiceless dental fricative 'th' in 'thing' pronounced?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'Ting' (the dental fricative /θ/ systematically becomes /t/)",
+        "'Sing' (it turns into an /s/)",
+        "'Fing' (it turns into an /f/)",
+        "It remains identical to British English 'thing'"
+      ],
+      "correctAnswer": "'Ting' (the dental fricative /θ/ systematically becomes /t/)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Nigerian Pidgin (West Africa) systematically replaces the voiceless dental fricative /θ/ with the alveolar plosive /t/ (thing -> ting, thank -> tank, three -> tree)."
+    },
+    {
+      "id": "p-u1-l1-q2",
+      "type": "multiple_choice",
+      "prompt": "How does the voiced 'th' in 'them' or 'they' sound in standard Nigerian Pidgin?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'Dem' (the voiced dental /ð/ becomes /d/)",
+        "'Zem' (it becomes a /z/)",
+        "'Vem' (it becomes a /v/)",
+        "'Them' (no phonetic change)"
+      ],
+      "correctAnswer": "'Dem' (the voiced dental /ð/ becomes /d/)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "The voiced dental fricative /ð/ systematically becomes /d/, producing 'dem' (them/they), 'dat' (that), and 'dis' (this)."
+    },
+    {
+      "id": "p-u1-l1-q3",
+      "type": "multiple_choice",
+      "prompt": "Some Nigerian speakers drop the 'h' at the start of words like 'house'. How is 'house' usually written in Pidgin?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'House' — the dropped 'h' is an accent, not the spelling",
+        "'Ouse' — the 'h' is never written",
+        "'Kouse' — a k is added",
+        "'Hause' — the vowel always changes"
+      ],
+      "correctAnswer": "'House' — the dropped 'h' is an accent, not the spelling",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "In some accents, especially in the south-west, 'house' can sound like 'ouse'. Written Pidgin (for example BBC News Pidgin) keeps the h: house, hungry, heart."
+    },
+    {
+      "id": "p-u1-l1-q4",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: 'I want go back to my ___.' (house)",
+      "phrase": "",
+      "sentence": "I want go back to my ___.",
+      "missingWord": "house",
+      "options": [
+        "house",
+        "ouse",
+        "houze",
+        "hous"
+      ],
+      "correctAnswer": "house",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Written Pidgin keeps the h: 'I want go back to my house.' Some speakers may say 'ouse'."
+    },
+    {
+      "id": "p-u1-l1-q5",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: 'No worry yourself, na small _____ (thing) dey happen.'",
+      "phrase": "",
+      "sentence": "No worry yourself, na small ___ (thing) dey happen.",
+      "missingWord": "ting",
+      "options": [
+        "ting",
+        "sing",
+        "thingy",
+        "tinng"
+      ],
+      "correctAnswer": "ting",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Thing' becomes 'ting' through dental fricative replacement /θ/ -> /t/."
+    },
+    {
+      "id": "p-u1-l1-q6",
+      "type": "multiple_choice",
+      "prompt": "How is the English word 'three' pronounced in Pidgin when counting items?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'Tree'",
+        "'Free'",
+        "'Sree'",
+        "'Tiri'"
+      ],
+      "correctAnswer": "'Tree'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Three' shifts phonetically to 'tree' (/θriː/ -> /tri/). E.g. 'Give me tree bottle of water.'"
+    },
+    {
+      "id": "p-u1-l1-q7",
+      "type": "multiple_choice",
+      "prompt": "How does the English word 'think' appear in spoken Nigerian Pidgin?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'Tink'",
+        "'Fink'",
+        "'Sink'",
+        "'Chink'"
+      ],
+      "correctAnswer": "'Tink'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Think' becomes 'tink' (e.g. 'Wetin you tink say make we do?')."
+    },
+    {
+      "id": "p-u1-l1-q8",
+      "type": "multiple_choice",
+      "prompt": "How is 'thank you' typically rendered in natural Pidgin interaction?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'Tank you' or 'Tank you well-well'",
+        "'Sank you so much'",
+        "'Fank you kindly'",
+        "'Grace unto you'"
+      ],
+      "correctAnswer": "'Tank you' or 'Tank you well-well'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Voiceless /θ/ becomes /t/ ('tank you'), often doubled with 'well-well' for gratitude."
+    },
+    {
+      "id": "p-u1-l1-q9",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: 'Give _____ (them) their books.'",
+      "phrase": "",
+      "sentence": "Give ___ (them) their books.",
+      "missingWord": "dem",
+      "options": [
+        "dem",
+        "zem",
+        "dey",
+        "dema"
+      ],
+      "correctAnswer": "dem",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "The object pronoun 'them' is rendered as 'dem'."
+    },
+    {
+      "id": "p-u1-l1-q10",
+      "type": "multiple_choice",
+      "prompt": "In the word 'thief', how is the initial sound transformed in Pidgin?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "It becomes 'tief'",
+        "It becomes 'fief'",
+        "It becomes 'sief'",
+        "It becomes 'lief'"
+      ],
+      "correctAnswer": "It becomes 'tief'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Thief' is pronounced and written as 'tief' (/tiːf/)."
+    },
+    {
+      "id": "p-u1-l1-q11",
+      "type": "multiple_choice",
+      "prompt": "How do you write 'My heart is beating fast' in Pidgin?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "My heart dey beat fast",
+        "My heart is beat fast",
+        "My heart don beating fast",
+        "Fast my heart dey beat"
+      ],
+      "correctAnswer": "My heart dey beat fast",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Dey' marks an action that is happening now: my heart dey beat fast."
+    },
+    {
+      "id": "p-u1-l1-q12",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: 'I dey feel ___ for belly.' (hunger)",
+      "phrase": "",
+      "sentence": "I dey feel ___ for belly.",
+      "missingWord": "hunger",
+      "options": [
+        "hunger",
+        "ungry",
+        "hungar",
+        "hongry"
+      ],
+      "correctAnswer": "hunger",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'I dey feel hunger' or 'hunger dey catch me' = I'm hungry. Written with the h."
+    },
+    {
+      "id": "p-u1-l1-q13",
+      "type": "multiple_choice",
+      "prompt": "How is 'that' pronounced and spelled in standard Nigerian Pidgin (West Africa)?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'Dat'",
+        "'Zat'",
+        "'Vat'",
+        "'That'"
+      ],
+      "correctAnswer": "'Dat'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'That' becomes 'dat' (e.g. 'Dat book wey dey table')."
+    },
+    {
+      "id": "p-u1-l1-q14",
+      "type": "multiple_choice",
+      "prompt": "How is 'this' rendered in standard Nigerian Pidgin (West Africa)?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'Dis'",
+        "'Zis'",
+        "'Vis'",
+        "'Thees'"
+      ],
+      "correctAnswer": "'Dis'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'This' becomes 'dis' (e.g. 'Dis lesson sweet well-well')."
+    },
+    {
+      "id": "p-u1-l1-q15",
+      "type": "scramble",
+      "prompt": "Arrange the words to say: 'Give them that thing in the house.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Give",
+        "dem",
+        "dat",
+        "ting",
+        "wey",
+        "dey",
+        "for",
+        "house"
+      ],
+      "correctTokens": [
+        "Give",
+        "dem",
+        "dat",
+        "ting",
+        "wey",
+        "dey",
+        "for",
+        "house"
+      ],
+      "pairs": [],
+      "explanation": "Th → t/d: dem (them), dat (that), ting (thing). Wey dey for house = that is in the house."
+    },
+    {
+      "id": "p-u1-l1-q16",
+      "type": "scramble",
+      "prompt": "Arrange the words to form: 'Thank them for this good thing.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "for",
+        "dis",
+        "Tank",
+        "ting",
+        "dem",
+        "good"
+      ],
+      "correctTokens": [
+        "Tank",
+        "dem",
+        "for",
+        "dis",
+        "good",
+        "ting"
+      ],
+      "pairs": [],
+      "explanation": "Using 'Tank', 'dem', 'dis', and 'ting' demonstrates all primary phonetic shifts."
+    },
+    {
+      "id": "p-u1-l1-q17",
+      "type": "matching",
+      "prompt": "Match the English word with its standard Nigerian Pidgin phonetic form:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Ting",
+          "english": "Thing"
+        },
+        {
+          "native": "Tink",
+          "english": "Think"
+        },
+        {
+          "native": "Dem",
+          "english": "Them"
+        },
+        {
+          "native": "Tree",
+          "english": "Three"
+        }
+      ],
+      "explanation": "The 'th' in thing, think and three becomes t; the 'th' in them becomes d."
+    },
+    {
+      "id": "p-u1-l1-q18",
+      "type": "matching",
+      "prompt": "Match each English phrase to its authentic Pidgin equivalent:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Tank you",
+          "english": "Thank you"
+        },
+        {
+          "native": "Dat house",
+          "english": "That house"
+        },
+        {
+          "native": "Catch tief",
+          "english": "Catch the thief"
+        },
+        {
+          "native": "Hunger dey catch me",
+          "english": "I am hungry"
+        }
+      ],
+      "explanation": "Everyday phrases with the t/d sound change."
+    },
+    {
+      "id": "p-u1-l1-q19",
+      "type": "audio_listen",
+      "prompt": "Listen: 'Dat boy don run enter house.' What did the boy do?",
+      "phrase": "Dat boy don run enter house.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "He ran into the house",
+        "He ran out of the house",
+        "He is running to the house",
+        "He ran past the house"
+      ],
+      "correctAnswer": "He ran into the house",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Don = has (completed). Run enter = run into."
+    },
+    {
+      "id": "p-u1-l1-q20",
+      "type": "audio_listen",
+      "prompt": "Listen to the audio text: 'We get tree different-different ting to talk.' What does the speaker mean?",
+      "phrase": "We get tree different-different ting to talk.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "We have three different matters to discuss",
+        "We found three trees in the forest",
+        "We are drinking three cups of tea",
+        "We have no matters to discuss"
+      ],
+      "correctAnswer": "We have three different matters to discuss",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Tree' = three; 'different-different ting' = various distinct things/topics."
+    }
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "language": "japanese",
+  "unit": "ja-unit-4",
+  "order": 3,
+  "id": "ja-u4-l3",
+  "title": "Lesson 4.3: ニュース論説と社会構造表現 (Media & Advanced Grammar Patterns)",
+  "description": "高難度構文：〜につれて、〜に伴って、〜を巡って、〜にすぎない、〜わけではない。",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "ja-u4-l3-q1",
+      "type": "multiple_choice",
+      "prompt": "「少子高齢化が進む【 につれて 】、労働力不足が深刻化している」の「〜につれて」の意味は何ですか？",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "一方の事態の変化に比例して、もう一方の事態も自然に変化する",
+        "一方の原因によって、瞬時に動作が中断される",
+        "二つの事態が正反対に対立している",
+        "過去の事態を後悔している"
+      ],
+      "correctAnswer": "一方の事態の変化に比例して、もう一方の事態も自然に変化する",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "「〜につれて」は、一方の事態の進行・変化に伴って、もう一方の事態も連動して変化していく相関関係を表します。"
+    },
+    {
+      "id": "ja-u4-l3-q2",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "高い給料をもらっているからといって、必ずしも幸福だという ___ 。",
+      "missingWord": "わけではない",
+      "options": [
+        "わけではない",
+        "ことだ",
+        "ものだ",
+        "はずがない"
+      ],
+      "correctAnswer": "わけではない",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "「〜わけではない」は一部否定（全体が完全にそうとは限らない）を表す重要構文です。「必ずしも〜というわけではない (doesn't necessarily mean that ~)」。"
+    },
+    {
+      "id": "ja-u4-l3-q3",
+      "type": "scramble",
+      "prompt": "単語を並べ替えて「新政策の是非を巡って、議会で激しい議論が行われた」という文を作ってください：",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "新政策の",
+        "是非を",
+        "巡って、",
+        "議会で",
+        "激しい議論が",
+        "行われた。"
+      ],
+      "correctTokens": [
+        "新政策の",
+        "是非を",
+        "巡って、",
+        "議会で",
+        "激しい議論が",
+        "行われた。"
+      ],
+      "pairs": [],
+      "explanation": "〜を巡って＝〜について（争いや議論の中心）。"
+    },
+    {
+      "id": "ja-u4-l3-q4",
+      "type": "matching",
+      "prompt": "JLPT N2頻出の複合助詞構文と意味を結びつけてください：",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "〜において",
+          "english": "〜で（場所・時代・分野における公式表現）"
+        },
+        {
+          "native": "〜に関して",
+          "english": "〜について（公式な情報・調査対象）"
+        },
+        {
+          "native": "〜に基づいて",
+          "english": "〜を基礎・根拠として"
+        },
+        {
+          "native": "〜を契機に（けいきに）",
+          "english": "〜をきっかけとして大きな転換が起きる"
+        }
+      ],
+      "explanation": "N2 の硬い表現：において（で）、に関して（について）、に基づいて（を根拠に）、を契機に（をきっかけに）。"
+    },
+    {
+      "id": "ja-u4-l3-q5",
+      "type": "audio_listen",
+      "prompt": "気象ニュースを聞いて、伝えられている内容として正しいものを選んでください：",
+      "phrase": "たいふうのせっきんにともない、こんやからあすのあさにかけてぼうふううがよそうされます。",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "台風が近づいているので、今夜から明日の朝にかけて暴風雨になりそうだ",
+        "台風はもう消えた",
+        "今夜は晴れる",
+        "明日の朝は電車が普通に動く"
+      ],
+      "correctAnswer": "台風が近づいているので、今夜から明日の朝にかけて暴風雨になりそうだ",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "「台風の接近に伴い」＝台風が近づくのにつれて。"
+    },
+    {
+      "id": "ja-u4-l3-q6",
+      "type": "multiple_choice",
+      "prompt": "「彼はまだ新入社員にすぎない」の「〜にすぎない」のニュアンスは何ですか？",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "「ただ〜であるだけで、それ以上のものではない」という限定・評価",
+        "将来の偉大な可能性を称賛する表現",
+        "過去の過ちを非難する表現",
+        "他者との協同関係を示す表現"
+      ],
+      "correctAnswer": "「ただ〜であるだけで、それ以上のものではない」という限定・評価",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "「〜にすぎない (nothing more than / merely)」は、評価や事実を低く見積もり、「単にそれだけにとどまる」と限定する表現です。"
+    },
+    {
+      "id": "ja-u4-l3-q7",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "本調査は、全国の20歳以上の男女二千人を ___ 行われました。",
+      "missingWord": "対象として",
+      "options": [
+        "対象として",
+        "目的として",
+        "原因として",
+        "結果として"
+      ],
+      "correctAnswer": "対象として",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "調査や研究の被験者・ターゲットを示す構文は「〜を対象として (targeting ~ / having ~ as subjects)」です。"
+    },
+    {
+      "id": "ja-u4-l3-q8",
+      "type": "audio_listen",
+      "prompt": "音声のニュース解説が伝えている論理関係として正しいものを選んでください：",
+      "phrase": "けいざいがかいふくしつつあるものの、こようのふあんはかいしょうされていない。",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "経済は回復しているが、雇用の不安はまだ消えていない",
+        "経済も雇用も悪い",
+        "雇用が回復したので経済もよくなった",
+        "経済と雇用は関係ない"
+      ],
+      "correctAnswer": "経済は回復しているが、雇用の不安はまだ消えていない",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "〜つつある（変化の途中）＋ものの（けれども）。"
+    }
+  ]
+}

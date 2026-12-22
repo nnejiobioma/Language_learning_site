@@ -1,0 +1,454 @@
+{
+  "language": "hausa",
+  "unit": "ha-unit-6",
+  "order": 1,
+  "id": "ha-u6-l1",
+  "title": "Lesson 1: Wakilan Suna da Mallaka (Pronouns & Ownership)",
+  "description": "Master Hausa independent pronouns, person-aspect prefixes, and possessive suffixes (-na, -ka, -ki, -sa, -ta).",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "ha-u6-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "What is the Hausa independent first-person singular pronoun ('I / me')?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Ni",
+        "Kai",
+        "Shi",
+        "Mu"
+      ],
+      "correctAnswer": "Ni",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ni' is the independent pronoun for 'I/me'. 'Kai' is 'you (male)', 'Shi' is 'he', and 'Mu' is 'we'."
+    },
+    {
+      "id": "ha-u6-l1-q2",
+      "type": "matching",
+      "prompt": "Match independent Hausa pronouns with their English equivalents:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Kai",
+          "english": "You (singular masculine)"
+        },
+        {
+          "native": "Ke",
+          "english": "You (singular feminine)"
+        },
+        {
+          "native": "Shi",
+          "english": "He / him"
+        },
+        {
+          "native": "Ita",
+          "english": "She / her"
+        }
+      ],
+      "explanation": "kai (you, man), ke (you, woman), shi (he), ita (she)."
+    },
+    {
+      "id": "ha-u6-l1-q3",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "To say 'This book is mine', you say: 'Wannan littafi ___ ne'.",
+      "missingWord": "nawa",
+      "options": [
+        "nawa",
+        "naka",
+        "nata",
+        "nasu"
+      ],
+      "correctAnswer": "nawa",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Nawa' means 'mine' for a masculine noun (littafi). 'Tawa' would be used for a feminine noun."
+    },
+    {
+      "id": "ha-u6-l1-q4",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'We are all students.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Mu",
+        "duka",
+        "ɗalibai",
+        "ne"
+      ],
+      "correctTokens": [
+        "Mu",
+        "duka",
+        "ɗalibai",
+        "ne"
+      ],
+      "pairs": [],
+      "explanation": "Mu = we, duka = all, ɗalibai = students, ne = are."
+    },
+    {
+      "id": "ha-u6-l1-q5",
+      "type": "audio_listen",
+      "prompt": "Listen to the phrase. What does 'Wannan motar tawa ce' mean?",
+      "phrase": "Wannan motar tawa ce",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "This car is mine",
+        "This car is broken",
+        "That car belongs to him",
+        "Who owns this car?"
+      ],
+      "correctAnswer": "This car is mine",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Mota' is feminine, so the feminine possessive 'tawa' and stabilizer 'ce' are used: 'Wannan motar tawa ce'."
+    },
+    {
+      "id": "ha-u6-l1-q6",
+      "type": "multiple_choice",
+      "prompt": "How do you say 'your house' speaking to a male?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Gidanka",
+        "Gidanki",
+        "Gidansa",
+        "Gidanmu"
+      ],
+      "correctAnswer": "Gidanka",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "The masculine possessive suffix attached to a masculine noun is '-nka': 'Gidanka'."
+    },
+    {
+      "id": "ha-u6-l1-q7",
+      "type": "matching",
+      "prompt": "Match the attached possessive forms (masculine noun root 'Gida'):",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Gidanki",
+          "english": "Your house (to a female)"
+        },
+        {
+          "native": "Gidansa",
+          "english": "His house"
+        },
+        {
+          "native": "Gidanta",
+          "english": "Her house"
+        },
+        {
+          "native": "Gidanmu",
+          "english": "Our house"
+        }
+      ],
+      "explanation": "gida + -nki (your, woman), -nsa (his), -nta (her), -nmu (our)."
+    },
+    {
+      "id": "ha-u6-l1-q8",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "The independent pronoun for 'They / them' in Hausa is '___'.",
+      "missingWord": "Su",
+      "options": [
+        "Su",
+        "Ku",
+        "Mu",
+        "Shi"
+      ],
+      "correctAnswer": "Su",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Su' means 'they' or 'them', while 'Ku' is plural 'you all'."
+    },
+    {
+      "id": "ha-u6-l1-q9",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'This money is yours (plural).'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Wannan",
+        "kuɗin",
+        "naku",
+        "ne"
+      ],
+      "correctTokens": [
+        "Wannan",
+        "kuɗin",
+        "naku",
+        "ne"
+      ],
+      "pairs": [],
+      "explanation": "Wannan kuɗin = this money, naku = yours (plural), ne = is."
+    },
+    {
+      "id": "ha-u6-l1-q10",
+      "type": "multiple_choice",
+      "prompt": "Which pair shows the difference between masculine 'ne' and feminine 'ce' stabilization?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Littafi ne / Hula ce",
+        "Littafi ce / Hula ne",
+        "Kudi ce / Ruwa ce",
+        "Nama ce / Kifi ce"
+      ],
+      "correctAnswer": "Littafi ne / Hula ce",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "In Hausa, 'ne' stabilizes masculine nouns (littafi ne), and 'ce' stabilizes feminine nouns (hula ce)."
+    },
+    {
+      "id": "ha-u6-l1-q11",
+      "type": "audio_listen",
+      "prompt": "Listen to the question. What does 'Wa ya kira ni?' ask?",
+      "phrase": "Wa ya kira ni?",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Who called me?",
+        "Where did you go?",
+        "Who is coming?",
+        "Why did you call them?"
+      ],
+      "correctAnswer": "Who called me?",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Wa' = who; 'ya kira' = he called; 'ni' = me: 'Who called me?'."
+    },
+    {
+      "id": "ha-u6-l1-q12",
+      "type": "matching",
+      "prompt": "Match plural subject pronouns with English meanings:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Mu",
+          "english": "We / us"
+        },
+        {
+          "native": "Ku",
+          "english": "You all (plural)"
+        },
+        {
+          "native": "Su",
+          "english": "They / them"
+        },
+        {
+          "native": "Ku duka",
+          "english": "All of you"
+        }
+      ],
+      "explanation": "mu (we), ku (you all), su (they); ku duka = all of you."
+    },
+    {
+      "id": "ha-u6-l1-q13",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "When asking 'Whose pencil is this?', you say: 'Alkalami na ___ ne wannan?'.",
+      "missingWord": "wa",
+      "options": [
+        "wa",
+        "ina",
+        "yaushe",
+        "me"
+      ],
+      "correctAnswer": "wa",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Na wa' means 'whose' (literally: of whom); 'wa' means who."
+    },
+    {
+      "id": "ha-u6-l1-q14",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'She is my best friend.' (said by a woman)",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Ita",
+        "ce",
+        "babbar",
+        "ƙawata"
+      ],
+      "correctTokens": [
+        "Ita",
+        "ce",
+        "babbar",
+        "ƙawata"
+      ],
+      "pairs": [],
+      "explanation": "Ita ce = she is, babbar = big/best (feminine), ƙawata = my female friend."
+    },
+    {
+      "id": "ha-u6-l1-q15",
+      "type": "multiple_choice",
+      "prompt": "What is the meaning of 'Namu ne'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "It is ours",
+        "It is yours",
+        "It is theirs",
+        "It is his"
+      ],
+      "correctAnswer": "It is ours",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Namu' = ours; 'Namu ne' = It is ours."
+    },
+    {
+      "id": "ha-u6-l1-q16",
+      "type": "audio_listen",
+      "prompt": "Listen to the phrase. What does 'Wannan babban gidan nasu ne' mean?",
+      "phrase": "Wannan babban gidan nasu ne",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "This big house is theirs",
+        "This big house is mine",
+        "Our house is very big",
+        "Their house is far away"
+      ],
+      "correctAnswer": "This big house is theirs",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Gidan nasu' = their house; 'Wannan babban gidan nasu ne' = This big house is theirs."
+    },
+    {
+      "id": "ha-u6-l1-q17",
+      "type": "multiple_choice",
+      "prompt": "How do you say 'My father' in Hausa using possessive suffixing?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Ubana / Babana",
+        "Ubanka",
+        "Ubanta",
+        "Ubansu"
+      ],
+      "correctAnswer": "Ubana / Babana",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'-na' attached to Uba/Baba signifies first person singular: 'Ubana' or 'Babana' = my father."
+    },
+    {
+      "id": "ha-u6-l1-q18",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "For feminine possession, 'tawa' means 'mine', while '___' means 'hers'.",
+      "missingWord": "tata",
+      "options": [
+        "tata",
+        "taka",
+        "taki",
+        "tasu"
+      ],
+      "correctAnswer": "tata",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Tata' is the feminine independent possessive pronoun for 'hers'."
+    },
+    {
+      "id": "ha-u6-l1-q19",
+      "type": "multiple_choice",
+      "prompt": "What does 'Ku saurara' mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "You all listen!",
+        "We are going",
+        "They arrived",
+        "He is singing"
+      ],
+      "correctAnswer": "You all listen!",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ku' is 2nd person plural, and 'saurara' means listen: 'You all listen!'."
+    },
+    {
+      "id": "ha-u6-l1-q20",
+      "type": "matching",
+      "prompt": "Match demonstrative pronouns with their meanings:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Wannan",
+          "english": "This / this one"
+        },
+        {
+          "native": "Wancan",
+          "english": "That (masculine over there)"
+        },
+        {
+          "native": "Waccan",
+          "english": "That (feminine over there)"
+        },
+        {
+          "native": "Waɗannan",
+          "english": "These ones"
+        }
+      ],
+      "explanation": "wannan (this), wancan (that, masculine), waccan (that, feminine), waɗannan (these)."
+    }
+  ]
+}

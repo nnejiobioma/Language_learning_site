@@ -1,0 +1,196 @@
+{
+  "language": "german",
+  "unit": "de-unit-4",
+  "order": 1,
+  "id": "de-u4-l1",
+  "title": "Lesson 4.1: Beim Arzt",
+  "description": "Body parts and symptoms ('tut weh'), seeing a doctor and the health insurance card.",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "de-u4-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "How do you say you have a bad headache?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Ich habe starke Kopfschmerzen.",
+        "Ich bin starke Kopfschmerzen.",
+        "Mein Kopf tut mich weh.",
+        "Ich habe starken Kopf."
+      ],
+      "correctAnswer": "Ich habe starke Kopfschmerzen.",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ich habe Kopfschmerzen' = I have a headache. You can also say 'Mein Kopf tut mir weh' (dative 'mir', not 'mich')."
+    },
+    {
+      "id": "de-u4-l1-q2",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Bitte zeigen Sie mir an der Anmeldung Ihre ___.",
+      "missingWord": "Gesundheitskarte",
+      "options": [
+        "Gesundheitskarte",
+        "Fahrkarte",
+        "Visitenkarte",
+        "Postkarte"
+      ],
+      "correctAnswer": "Gesundheitskarte",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "At the doctor's reception you show your 'Gesundheitskarte' (health insurance card)."
+    },
+    {
+      "id": "de-u4-l1-q3",
+      "type": "matching",
+      "prompt": "Match each problem with the right doctor:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Zahnschmerzen",
+          "english": "Zahnarzt"
+        },
+        {
+          "native": "Fieber, Husten, Grippe",
+          "english": "Hausarzt (Allgemeinmediziner)"
+        },
+        {
+          "native": "Sehprobleme",
+          "english": "Augenarzt"
+        },
+        {
+          "native": "Knochenbruch / Gelenkunfall",
+          "english": "Orthopäde / Notaufnahme"
+        }
+      ],
+      "explanation": "Zahnschmerzen (toothache) → Zahnarzt (dentist); Fieber, Husten (fever, cough) → Hausarzt (GP); Sehprobleme (eye problems) → Augenarzt; a broken bone → Orthopäde or Notaufnahme (A&E)."
+    },
+    {
+      "id": "de-u4-l1-q4",
+      "type": "scramble",
+      "prompt": "Put the doctor's instruction in order:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Nehmen",
+        "Sie",
+        "diese",
+        "Tabletten",
+        "dreimal",
+        "täglich."
+      ],
+      "correctTokens": [
+        "Nehmen",
+        "Sie",
+        "diese",
+        "Tabletten",
+        "dreimal",
+        "täglich."
+      ],
+      "pairs": [],
+      "explanation": "'Nehmen Sie diese Tabletten dreimal täglich.' = Take these tablets three times a day. Formal command: verb first, then 'Sie'."
+    },
+    {
+      "id": "de-u4-l1-q5",
+      "type": "multiple_choice",
+      "prompt": "Which number do you call in Germany in a life-threatening emergency?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "112",
+        "110",
+        "116 117",
+        "118 33"
+      ],
+      "correctAnswer": "112",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "112 = ambulance and fire brigade (all over Europe). 110 = police. 116 117 = out-of-hours doctor."
+    },
+    {
+      "id": "de-u4-l1-q6",
+      "type": "audio_listen",
+      "prompt": "Listen to the doctor. What is the diagnosis?",
+      "phrase": "Sie haben eine akute Bronchitis mit hohem Fieber. Sie müssen fünf Tage im Bett bleiben.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Acute bronchitis with a high fever (5 days in bed)",
+        "Acute bronchitis without fever (back to work tomorrow)",
+        "A bad cold (2 days in bed)",
+        "A mild allergy"
+      ],
+      "correctAnswer": "Acute bronchitis with a high fever (5 days in bed)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Sie haben eine akute Bronchitis mit hohem Fieber. Sie müssen fünf Tage im Bett bleiben.' = You have acute bronchitis with a high fever. You must stay in bed for five days."
+    },
+    {
+      "id": "de-u4-l1-q7",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Seit wann ___ Sie diese Beschwerden schon? — Seit zwei Tagen.",
+      "missingWord": "haben",
+      "options": [
+        "haben",
+        "bist",
+        "macht",
+        "geht"
+      ],
+      "correctAnswer": "haben",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Seit wann haben Sie diese Beschwerden?' = How long have you had these symptoms? German uses the present tense with 'seit'."
+    },
+    {
+      "id": "de-u4-l1-q8",
+      "type": "matching",
+      "prompt": "Match each body part with its article:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Kopf",
+          "english": "der"
+        },
+        {
+          "native": "Hand",
+          "english": "die"
+        },
+        {
+          "native": "Bein",
+          "english": "das"
+        },
+        {
+          "native": "Augen",
+          "english": "die (Plural)"
+        }
+      ],
+      "explanation": "der Kopf (head), die Hand, das Bein (leg), die Augen (eyes, plural)."
+    }
+  ]
+}

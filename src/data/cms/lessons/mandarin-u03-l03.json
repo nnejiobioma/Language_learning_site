@@ -1,0 +1,186 @@
+{
+  "language": "mandarin",
+  "unit": "zh-unit-3",
+  "order": 3,
+  "id": "zh-u3-l3",
+  "title": "Lesson 3.3: 比较句结构与看病就诊 (Comparative 'Bi' & Health Symptoms)",
+  "description": "掌握'A 比 B + 形容词'及其扩展结构（大两岁/得多/一点儿），以及医院就诊、身体部位与症状描述表达。",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "zh-u3-l3-q1",
+      "type": "multiple_choice",
+      "prompt": "在中文核心比较句'A 比 B + 形容词'中，如果要表达程度很大（如'哥哥比我高得多'），程度补语应当放在何处？",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "放在形容词后面：A 比 B 高得多",
+        "放在形容词前面：A 比 B 很高",
+        "放在'比'前面：A 很比 B 高",
+        "放在句末：A 比 B 高很"
+      ],
+      "correctAnswer": "放在形容词后面：A 比 B 高得多",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "比字句里形容词前不能用'很、非常'；差别大要说'高得多'或'高很多'。"
+    },
+    {
+      "id": "zh-u3-l3-q2",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "医生，我从昨天开始发高烧，嗓子也很 ___。",
+      "missingWord": "疼",
+      "options": [
+        "疼",
+        "高",
+        "冷",
+        "硬"
+      ],
+      "correctAnswer": "疼",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "就医问诊中'嗓子疼'（喉咙疼痛，Sǎngzi téng）是上呼吸道感染的常见典型症状。"
+    },
+    {
+      "id": "zh-u3-l3-q3",
+      "type": "scramble",
+      "prompt": "连词成句：将词语排列成'上海的冬天下雪比北京少一点儿'：",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "上海的冬天下雪比北京少一点儿。",
+      "tokens": [
+        "上海的",
+        "冬天",
+        "下雪",
+        "比",
+        "北京",
+        "少",
+        "一点儿。"
+      ],
+      "correctTokens": [
+        "上海的",
+        "冬天",
+        "下雪",
+        "比",
+        "北京",
+        "少",
+        "一点儿。"
+      ],
+      "pairs": [],
+      "explanation": "A + 比 + B + 形容词 + 一点儿：差别不大。"
+    },
+    {
+      "id": "zh-u3-l3-q4",
+      "type": "matching",
+      "prompt": "将下列健康症状与对应的中文诊断建议进行匹配：",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "感冒发烧 (Gǎnmào fāshāo)",
+          "english": "Catch a cold with fever (多喝水，吃退烧药)"
+        },
+        {
+          "native": "胃疼肚子不舒服 (Wèiténg)",
+          "english": "Stomachache (去消化科检查，注意清淡饮食)"
+        },
+        {
+          "native": "头晕头痛 (Tóuyūn tóutòng)",
+          "english": "Dizziness and headache (多休息，保证睡眠)"
+        },
+        {
+          "native": "按时吃药 (Ànshí chīyào)",
+          "english": "Take medication on schedule (一日三次，饭后服用)"
+        }
+      ],
+      "explanation": "看病时常用：感冒发烧、胃疼、头晕头痛，医生常说：多喝水、多休息、按时吃药。"
+    },
+    {
+      "id": "zh-u3-l3-q5",
+      "type": "multiple_choice",
+      "prompt": "比字句的否定形式通常有两种：'A 不比 B...' 与 'A 没有 B...'，两者在语用含义上有何微妙区别？",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'A 没有 B 高'表示 A 不如 B；'A 不比 B 高'常用来反驳，意思是差不多",
+        "两者完全一样",
+        "'A 没有 B'只用于钱",
+        "'A 不比 B'是错的"
+      ],
+      "correctAnswer": "'A 没有 B 高'表示 A 不如 B；'A 不比 B 高'常用来反驳，意思是差不多",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "我没有他高 = I'm shorter than him. 我不比他差 = I'm not worse than him (I'm at least as good)."
+    },
+    {
+      "id": "zh-u3-l3-q6",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "这个西瓜比那个西瓜 ___ 两公斤。",
+      "missingWord": "重",
+      "options": [
+        "重",
+        "贵",
+        "大",
+        "长"
+      ],
+      "correctAnswer": "重",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "与单位'公斤'（重量）搭配的最佳形容词是'重'（Zhòng）。"
+    },
+    {
+      "id": "zh-u3-l3-q7",
+      "type": "audio_listen",
+      "prompt": "听语音：医生给出的诊断与康复建议是什么？",
+      "phrase": "医生诊断说你只是普通流感，按时吃药多休息，过两天就会好起来的。",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "普通流感，按时吃药、多休息就好",
+        "严重感冒，需要住院",
+        "食物中毒，需要马上检查",
+        "没有生病，不用吃药"
+      ],
+      "correctAnswer": "普通流感，按时吃药、多休息就好",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'只是普通流感，按时吃药多休息，过两天就会好起来'。"
+    },
+    {
+      "id": "zh-u3-l3-q8",
+      "type": "multiple_choice",
+      "prompt": "在中文中表达两者相同时，使用'A 跟/和 B 一样 (+ 形容词)'。如果表示'我和他一样喜欢音乐'，句型中'一样'的位置是？",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "放在动词或形容词前面：A 和 B 一样喜欢音乐",
+        "放在句末",
+        "放在主语前面",
+        "只能跟名词，不能跟动词"
+      ],
+      "correctAnswer": "放在动词或形容词前面：A 和 B 一样喜欢音乐",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "A + 和/跟 + B + 一样 + 形容词/动词：弟弟跟我一样喜欢打篮球。"
+    }
+  ]
+}

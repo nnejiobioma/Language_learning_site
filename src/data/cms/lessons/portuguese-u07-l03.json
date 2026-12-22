@@ -1,0 +1,202 @@
+{
+  "language": "portuguese",
+  "unit": "pt-unit-6",
+  "order": 3,
+  "id": "pt-u2-l13",
+  "title": "Lesson 6.3: A Prosa Contemporânea",
+  "description": "Análise estilística de José Saramago (Memorial do Convento) e Sophia de Mello Breyner Andresen. Pontuação saramaguiana e voz do narrador.",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "pt-u6-l3-q1",
+      "type": "multiple_choice",
+      "prompt": "Qual inovação formal revolucionária na pontuação caracteriza os romances de José Saramago (Prémio Nobel da Literatura de 1998)?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "A ausência de travessões, aspas e pontos de interrogação nos diálogos, marcados só por vírgulas e maiúsculas",
+        "A escrita de todos os diálogos entre aspas",
+        "A alternância entre capítulos em verso e em prosa",
+        "A narração sempre na segunda pessoa"
+      ],
+      "correctAnswer": "A ausência de travessões, aspas e pontos de interrogação nos diálogos, marcados só por vírgulas e maiúsculas",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Saramago escreve os diálogos sem a pontuação habitual: a mudança de voz é marcada por uma vírgula e uma maiúscula."
+    },
+    {
+      "id": "pt-u6-l3-q2",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "No romance 'Memorial do Convento', a passarola voadora foi concebida pelo Padre Bartolomeu Lourenço de ___ com o auxílio de Baltasar e Blimunda.",
+      "missingWord": "Gusmão",
+      "options": [
+        "Gusmão",
+        "Herculano",
+        "Queirós",
+        "Pessoa"
+      ],
+      "correctAnswer": "Gusmão",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "O Padre Bartolomeu de Gusmão inventa a máquina voadora sustentada pelo éter recolhido pelas vontades humanas que Blimunda enxerga."
+    },
+    {
+      "id": "pt-u6-l3-q3",
+      "type": "scramble",
+      "prompt": "Ordene a frase de Sophia de Mello Breyner Andresen sobre a poesia (Arte Poética II):",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "A",
+        "poesia",
+        "é",
+        "a",
+        "minha",
+        "explicação",
+        "com",
+        "o",
+        "universo."
+      ],
+      "correctTokens": [
+        "A",
+        "poesia",
+        "é",
+        "a",
+        "minha",
+        "explicação",
+        "com",
+        "o",
+        "universo."
+      ],
+      "pairs": [],
+      "explanation": "Na 'Arte Poética II', Sophia escreve: 'A poesia é a minha explicação com o universo, a minha convivência com as coisas'."
+    },
+    {
+      "id": "pt-u6-l3-q4",
+      "type": "matching",
+      "prompt": "Associe as personagens icónicas de 'Memorial do Convento' aos seus papéis narrativos:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Baltasar Sete-Sóis",
+          "english": "Soldado maneta da Guerra da Sucessão e trabalhador da passarola"
+        },
+        {
+          "native": "Blimunda Sete-Luas",
+          "english": "Mulher visionária dotada do poder de ver por dentro das pessoas em jejum"
+        },
+        {
+          "native": "D. João V",
+          "english": "Monarca absolutista que manda erguer o Convento de Mafra para cumprir promessa"
+        },
+        {
+          "native": "Domenico Scarlatti",
+          "english": "Músico italiano que cura as dores com o cravo no palácio e no monte"
+        }
+      ],
+      "explanation": "Baltasar (o soldado maneta), Blimunda (a mulher que vê por dentro), D. João V (o rei do Convento de Mafra) e Scarlatti (o músico)."
+    },
+    {
+      "id": "pt-u6-l3-q5",
+      "type": "multiple_choice",
+      "prompt": "Qual tema transversal domina a lírica e a prosa de Sophia de Mello Breyner Andresen?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "O mar, a luz, a Grécia clássica e a luta contra a injustiça",
+        "A cidade moderna, a máquina e a velocidade",
+        "A vida rural do Minho e as tradições populares",
+        "A guerra colonial e o regresso dos soldados"
+      ],
+      "correctAnswer": "O mar, a luz, a Grécia clássica e a luta contra a injustiça",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Sophia une a paisagem marítima e a luz à exigência ética de justiça e liberdade."
+    },
+    {
+      "id": "pt-u6-l3-q6",
+      "type": "audio_listen",
+      "prompt": "Ouça o texto sobre os trabalhadores de Mafra em 'Memorial do Convento':",
+      "phrase": "Mais de cinquenta mil homens passaram por aqui, arrastando pedras colossais com as próprias mãos e o suor do seu sangue para que a corte tivesse o seu palácio e a sua basílica.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "O sofrimento dos milhares de homens anónimos que construíram o convento",
+        "A generosidade do rei para com os trabalhadores",
+        "A rapidez e facilidade da construção",
+        "A riqueza que a obra trouxe ao povo"
+      ],
+      "correctAnswer": "O sofrimento dos milhares de homens anónimos que construíram o convento",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Saramago dá voz ao povo anónimo que construiu o Convento de Mafra para o rei e a corte."
+    },
+    {
+      "id": "pt-u6-l3-q7",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "José Saramago foi o primeiro escritor de língua portuguesa a ser galardoado com o Prémio ___ de Literatura.",
+      "missingWord": "Nobel",
+      "options": [
+        "Nobel",
+        "Camões",
+        "Cervantes",
+        "Goncourt"
+      ],
+      "correctAnswer": "Nobel",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Em 1998, a Academia Sueca atribuiu a Saramago o Prémio Nobel da Literatura pela universalidade da sua prosa."
+    },
+    {
+      "id": "pt-u6-l3-q8",
+      "type": "matching",
+      "prompt": "Associe as obras marcantes da literatura portuguesa moderna aos respetivos autores:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "O Ano da Morte de Ricardo Reis",
+          "english": "José Saramago"
+        },
+        {
+          "native": "Contos Exemplares / O Cavaleiro da Dinamarca",
+          "english": "Sophia de Mello Breyner Andresen"
+        },
+        {
+          "native": "Os Maias / O Primo Basílio",
+          "english": "Eça de Queirós"
+        },
+        {
+          "native": "Amor de Perdição",
+          "english": "Camilo Castelo Branco"
+        }
+      ],
+      "explanation": "'O Ano da Morte de Ricardo Reis' (Saramago), 'Contos Exemplares' (Sophia), 'Os Maias' (Eça de Queirós) e 'Amor de Perdição' (Camilo)."
+    }
+  ]
+}

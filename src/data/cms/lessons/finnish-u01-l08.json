@@ -1,0 +1,461 @@
+{
+  "language": "finnish",
+  "unit": "fi-unit-1",
+  "order": 8,
+  "id": "fi-u1-l5",
+  "title": "Lesson 8: At Home",
+  "description": "Explore rooms, furniture, home appliances, household objects, and the Finnish sauna.",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "fi-l5-q1",
+      "type": "multiple_choice",
+      "prompt": "What room is 'keittiö'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Kitchen",
+        "Bedroom",
+        "Bathroom",
+        "Balcony"
+      ],
+      "correctAnswer": "Kitchen",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Keittiö' is the kitchen."
+    },
+    {
+      "id": "fi-l5-q2",
+      "type": "matching",
+      "prompt": "Match fundamental household objects:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Ovi",
+          "english": "Door"
+        },
+        {
+          "native": "Ikkuna",
+          "english": "Window"
+        },
+        {
+          "native": "Pöytä",
+          "english": "Table"
+        },
+        {
+          "native": "Sänky",
+          "english": "Bed"
+        }
+      ],
+      "explanation": "ovi (door), ikkuna (window), pöytä (table), sänky (bed)."
+    },
+    {
+      "id": "fi-l5-q3",
+      "type": "audio_listen",
+      "prompt": "Listen to the word and select what it means:",
+      "phrase": "Tuoli",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Chair",
+        "Table",
+        "Door",
+        "Bed"
+      ],
+      "correctAnswer": "Chair",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Tuoli' means chair in Finnish."
+    },
+    {
+      "id": "fi-l5-q4",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'Excuse me, where is the kitchen?'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Anteeksi,",
+        "missä",
+        "keittiö",
+        "on?"
+      ],
+      "correctTokens": [
+        "Anteeksi,",
+        "missä",
+        "keittiö",
+        "on?"
+      ],
+      "pairs": [],
+      "explanation": "Missä = where (at). In questions the verb 'on' often comes last: Missä keittiö on?"
+    },
+    {
+      "id": "fi-l5-q5",
+      "type": "multiple_choice",
+      "prompt": "What room is 'makuuhuone'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Bedroom",
+        "Living room",
+        "Kitchen",
+        "Hallway"
+      ],
+      "correctAnswer": "Bedroom",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Makuuhuone' is composed of 'makuu' (sleeping/lying) and 'huone' (room)."
+    },
+    {
+      "id": "fi-l5-q6",
+      "type": "matching",
+      "prompt": "Match rooms and spaces in a home:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Olohuone",
+          "english": "Living room"
+        },
+        {
+          "native": "Kylpyhuone",
+          "english": "Bathroom"
+        },
+        {
+          "native": "Parveke",
+          "english": "Balcony"
+        },
+        {
+          "native": "Eteinen",
+          "english": "Hallway"
+        }
+      ],
+      "explanation": "Huone = room: olohuone (living room), kylpyhuone (bathroom). Eteinen is the entrance hall."
+    },
+    {
+      "id": "fi-l5-q7",
+      "type": "audio_listen",
+      "prompt": "Listen to the word and select what it means:",
+      "phrase": "Sohva",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Sofa / Couch",
+        "Chair",
+        "Bed",
+        "Table"
+      ],
+      "correctAnswer": "Sofa / Couch",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Sohva' is sofa or couch."
+    },
+    {
+      "id": "fi-l5-q8",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Menen lauantaina ___.",
+      "missingWord": "saunaan",
+      "options": [
+        "saunaan",
+        "saunassa",
+        "saunasta",
+        "sauna"
+      ],
+      "correctAnswer": "saunaan",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Mennä (to go) needs the illative (into): sauna → saunaan."
+    },
+    {
+      "id": "fi-l5-q9",
+      "type": "multiple_choice",
+      "prompt": "What does 'kaappi' mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Cupboard / Closet",
+        "Desk",
+        "Lamp",
+        "Rug"
+      ],
+      "correctAnswer": "Cupboard / Closet",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Kaappi' means cupboard, closet, or cabinet."
+    },
+    {
+      "id": "fi-l5-q10",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'Please open the window, it is hot.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Avaa",
+        "ikkuna,",
+        "täällä",
+        "on",
+        "kuuma."
+      ],
+      "correctTokens": [
+        "Avaa",
+        "ikkuna,",
+        "täällä",
+        "on",
+        "kuuma."
+      ],
+      "pairs": [],
+      "explanation": "Avaa = open! (command). Täällä on kuuma = it is hot here."
+    },
+    {
+      "id": "fi-l5-q11",
+      "type": "matching",
+      "prompt": "Match kitchen appliances:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Jääkaappi",
+          "english": "Refrigerator"
+        },
+        {
+          "native": "Uuni",
+          "english": "Oven"
+        },
+        {
+          "native": "Tiskikone",
+          "english": "Dishwasher"
+        },
+        {
+          "native": "Mikrouuni",
+          "english": "Microwave"
+        }
+      ],
+      "explanation": "jääkaappi (fridge, literally ice cupboard), uuni (oven), tiskikone (dishwasher), mikroaaltouuni or mikro (microwave)."
+    },
+    {
+      "id": "fi-l5-q12",
+      "type": "audio_listen",
+      "prompt": "Listen to the word and select what it means:",
+      "phrase": "Avain",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Key",
+        "Lock",
+        "Door",
+        "Bell"
+      ],
+      "correctAnswer": "Key",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Avain' means key in Finnish."
+    },
+    {
+      "id": "fi-l5-q13",
+      "type": "multiple_choice",
+      "prompt": "What is 'peili'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Mirror",
+        "Clock",
+        "Lamp",
+        "Painting"
+      ],
+      "correctAnswer": "Mirror",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Peili' means mirror."
+    },
+    {
+      "id": "fi-l5-q14",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Istun mukavalla ___.",
+      "missingWord": "tuolilla",
+      "options": [
+        "tuolilla",
+        "tuoli",
+        "tuolille",
+        "tuolista"
+      ],
+      "correctAnswer": "tuolilla",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Istun (I sit) + where = adessive (on): tuolilla. Mukavalla agrees with it."
+    },
+    {
+      "id": "fi-l5-q15",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'Remember to close the door when you leave.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Muista",
+        "sulkea",
+        "ovi",
+        "lähtiessäsi."
+      ],
+      "correctTokens": [
+        "Muista",
+        "sulkea",
+        "ovi",
+        "lähtiessäsi."
+      ],
+      "pairs": [],
+      "explanation": "Muista = remember! Sulkea ovi = to close the door. Lähtiessäsi = when you leave."
+    },
+    {
+      "id": "fi-l5-q16",
+      "type": "matching",
+      "prompt": "Match decorative and household fixtures:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Lamppu",
+          "english": "Lamp / Light"
+        },
+        {
+          "native": "Matto",
+          "english": "Carpet / Rug"
+        },
+        {
+          "native": "Kello",
+          "english": "Clock"
+        },
+        {
+          "native": "Verhot",
+          "english": "Curtains"
+        }
+      ],
+      "explanation": "lamppu (lamp), matto (rug), kello (clock), verhot (curtains)."
+    },
+    {
+      "id": "fi-l5-q17",
+      "type": "audio_listen",
+      "prompt": "Listen to the word and select what it means:",
+      "phrase": "Lattia",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Floor",
+        "Roof",
+        "Wall",
+        "Door"
+      ],
+      "correctAnswer": "Floor",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Lattia' means floor in Finnish."
+    },
+    {
+      "id": "fi-l5-q18",
+      "type": "multiple_choice",
+      "prompt": "What does 'seinä' mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Wall",
+        "Ceiling",
+        "Floor",
+        "Stairs"
+      ],
+      "correctAnswer": "Wall",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Seinä' means wall."
+    },
+    {
+      "id": "fi-l5-q19",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Pöytä on keskellä ___.",
+      "missingWord": "huonetta",
+      "options": [
+        "huonetta",
+        "tuolia",
+        "ovea",
+        "avainta"
+      ],
+      "correctAnswer": "huonetta",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Pöytä on keskellä huonetta' means 'The table is in the middle of the room'."
+    },
+    {
+      "id": "fi-l5-q20",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'The dishwasher is in the kitchen.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Meidän",
+        "tiskikone",
+        "on",
+        "keittiössä."
+      ],
+      "correctTokens": [
+        "Meidän",
+        "tiskikone",
+        "on",
+        "keittiössä."
+      ],
+      "pairs": [],
+      "explanation": "Keittiössä = in the kitchen (inessive -ssä, front vowels)."
+    }
+  ]
+}

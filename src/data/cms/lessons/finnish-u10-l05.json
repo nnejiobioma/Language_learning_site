@@ -1,0 +1,239 @@
+{
+  "language": "finnish",
+  "unit": "fi-unit-10",
+  "order": 5,
+  "id": "fi-u10-review",
+  "title": "Unit 10 Review: Advanced Literature & C2 Mastery Checkpoint",
+  "description": "The crowning achievement checkpoint: participial replacement clauses (lauseenvastikkeet), statutory jurisprudence, rhetoric, and cultural epics.",
+  "xp": 60,
+  "questions": [
+    {
+      "id": "fi-u10-rev-q1",
+      "type": "multiple_choice",
+      "prompt": "Which participial replacement structure (lauseenvastike) replaces 'Kun aurinko nousi'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Auringon noustessa (Temporal replacement -essa/-essä)",
+        "Aurinko nousemaan",
+        "Auringon noustua",
+        "Noustaakseen auringon"
+      ],
+      "correctAnswer": "Auringon noustessa (Temporal replacement -essa/-essä)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "The temporal structure with genitive agent + 2nd infinitive inessive: 'Auringon noustessa' = When the sun rose."
+    },
+    {
+      "id": "fi-u10-rev-q2",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Hän opiskeli ahkerasti ___ kokeen erinomaisin arvosanoin.",
+      "missingWord": "läpäistäkseen",
+      "options": [
+        "läpäistäkseen",
+        "läpäisee",
+        "läpäisi",
+        "läpäisemään"
+      ],
+      "correctAnswer": "läpäistäkseen",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "The final structure expresses purpose ('in order to pass'): translative 1st infinitive + possessive suffix."
+    },
+    {
+      "id": "fi-u10-rev-q3",
+      "type": "matching",
+      "prompt": "Match participial replacement clauses with their subordinate clause meanings:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Tietämäni asia",
+          "english": "Asia, jonka minä tiedän (Agent construction)"
+        },
+        {
+          "native": "Kotiin tultuaan",
+          "english": "Kun hän oli tullut kotiin (Past temporal)"
+        },
+        {
+          "native": "Sanoaksemme suoraan",
+          "english": "Jotta sanoisimme suoraan (Final purpose)"
+        },
+        {
+          "native": "Kuulin hänen laulavan",
+          "english": "Kuulin, että hän laulaa (Indirect discourse)"
+        }
+      ],
+      "explanation": "Each short form replaces a full clause: tietämäni = jonka tiedän, tultuaan = kun hän oli tullut."
+    },
+    {
+      "id": "fi-u10-rev-q4",
+      "type": "multiple_choice",
+      "prompt": "What is 'oikeusvaltioperiaate' in constitutional jurisprudence?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "The Rule of Law principle",
+        "Separation of church and state",
+        "Freedom of the press",
+        "Universal suffrage"
+      ],
+      "correctAnswer": "The Rule of Law principle",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Oikeusvaltioperiaate' defines the fundamental constitutional tenet that all public authority is bound by law."
+    },
+    {
+      "id": "fi-u10-rev-q5",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'Distinguished guests and dear listeners' (a formal opening)",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Arvoisa",
+        "juhlaväki",
+        "ja",
+        "hyvät",
+        "kuulijat"
+      ],
+      "correctTokens": [
+        "Arvoisa",
+        "juhlaväki",
+        "ja",
+        "hyvät",
+        "kuulijat"
+      ],
+      "pairs": [],
+      "explanation": "Arvoisa = esteemed, juhlaväki = guests at a celebration, hyvät kuulijat = dear listeners."
+    },
+    {
+      "id": "fi-u10-rev-q6",
+      "type": "audio_listen",
+      "prompt": "Listen to the famous opening verse and identify the seminal national work:",
+      "phrase": "Mieleni minun tekevi, aivoni ajattelevi",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Kalevala (The national epic compiled by Elias Lönnrot)",
+        "Seitsemän veljestä by Aleksis Kivi",
+        "Tuntematon sotilas by Väinö Linna",
+        "Vänrikki Stoolin tarinat by J.L. Runeberg"
+      ],
+      "correctAnswer": "Kalevala (The national epic compiled by Elias Lönnrot)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "The immortal opening runo meter of the Kalevala: 'Mieleni minun tekevi, aivoni ajattelevi...'"
+    },
+    {
+      "id": "fi-u10-rev-q7",
+      "type": "matching",
+      "prompt": "Match literary milestones of Finnish history:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Mikael Agricola",
+          "english": "Father of written Finnish (ABC-kiria, 1543)"
+        },
+        {
+          "native": "Elias Lönnrot",
+          "english": "Compiler of the national epic Kalevala (1835/1849)"
+        },
+        {
+          "native": "Aleksis Kivi",
+          "english": "Author of Seitsemän veljestä (First major Finnish novel, 1870)"
+        },
+        {
+          "native": "Väinö Linna",
+          "english": "Author of Tuntematon sotilas & Täällä Pohjantähden alla"
+        }
+      ],
+      "explanation": "Agricola (1543) started written Finnish, Lönnrot compiled Kalevala, Kivi wrote the first great Finnish novel, Linna wrote about war and the civil war."
+    },
+    {
+      "id": "fi-u10-rev-q8",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Päätös on saanut lainvoiman ja se on nyt ___.",
+      "missingWord": "täytäntöönpanokelpoinen",
+      "options": [
+        "täytäntöönpanokelpoinen",
+        "vanhentunut",
+        "hylätty",
+        "kumottu"
+      ],
+      "correctAnswer": "täytäntöönpanokelpoinen",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Täytäntöönpanokelpoinen' means legally enforceable in administrative and court decisions."
+    },
+    {
+      "id": "fi-u10-rev-q9",
+      "type": "multiple_choice",
+      "prompt": "What does the timeless Finnish concept of 'Sisu' represent at the C2 cultural mastery level?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Quiet, stubborn determination in the face of hardship",
+        "The steam that rises from the sauna stones",
+        "Comfortable silence between friends",
+        "Everyone's right to roam in nature"
+      ],
+      "correctAnswer": "Quiet, stubborn determination in the face of hardship",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Sisu = grit. Löyly is sauna steam, and jokamiehenoikeus is the right to roam."
+    },
+    {
+      "id": "fi-u10-rev-q10",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'Finally, I want to express my heartfelt thanks.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Lopuksi",
+        "haluan",
+        "esittää",
+        "sydämelliset",
+        "kiitokseni"
+      ],
+      "correctTokens": [
+        "Lopuksi",
+        "haluan",
+        "esittää",
+        "sydämelliset",
+        "kiitokseni"
+      ],
+      "pairs": [],
+      "explanation": "Lopuksi = finally. Esittää kiitokset = to express thanks (formal)."
+    }
+  ]
+}

@@ -1,0 +1,198 @@
+{
+  "language": "german",
+  "unit": "de-unit-2",
+  "order": 5,
+  "id": "de-u2-l5",
+  "title": "Lesson 2.5: Mein Tag (Uhrzeit & trennbare Verben)",
+  "description": "Telling the time and talking about your day with separable verbs like aufstehen and einkaufen.",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "de-u2-l5-q1",
+      "type": "multiple_choice",
+      "prompt": "What time is 'halb acht'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "7:30",
+        "8:30",
+        "7:15",
+        "8:15"
+      ],
+      "correctAnswer": "7:30",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'halb acht' means 'half (way) to eight' = 7:30. Germans count towards the next hour, unlike English 'half past seven'."
+    },
+    {
+      "id": "de-u2-l5-q2",
+      "type": "matching",
+      "prompt": "Match each time with the clock:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Viertel nach drei",
+          "english": "3:15"
+        },
+        {
+          "native": "Viertel vor drei",
+          "english": "2:45"
+        },
+        {
+          "native": "halb drei",
+          "english": "2:30"
+        },
+        {
+          "native": "drei Uhr",
+          "english": "3:00"
+        }
+      ],
+      "explanation": "nach = past, vor = to, halb = half to the next hour. Timetables use the 24-hour clock: 15:15 = fünfzehn Uhr fünfzehn."
+    },
+    {
+      "id": "de-u2-l5-q3",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Ich ___ jeden Tag um sechs Uhr auf.",
+      "missingWord": "stehe",
+      "options": [
+        "stehe",
+        "aufstehe",
+        "steht",
+        "stehen"
+      ],
+      "correctAnswer": "stehe",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'aufstehen' (to get up) is a separable verb: the verb goes second, 'auf' goes to the end: 'Ich stehe um sechs Uhr auf.'"
+    },
+    {
+      "id": "de-u2-l5-q4",
+      "type": "scramble",
+      "prompt": "Put the words in order:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Der",
+        "Supermarkt",
+        "macht",
+        "um",
+        "acht",
+        "Uhr",
+        "auf."
+      ],
+      "correctTokens": [
+        "Der",
+        "Supermarkt",
+        "macht",
+        "um",
+        "acht",
+        "Uhr",
+        "auf."
+      ],
+      "pairs": [],
+      "explanation": "'aufmachen' = to open. 'macht' is second, 'auf' goes to the very end: 'Der Supermarkt macht um acht Uhr auf.'"
+    },
+    {
+      "id": "de-u2-l5-q5",
+      "type": "multiple_choice",
+      "prompt": "Which sentence is correct?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Ich rufe dich morgen an.",
+        "Ich anrufe dich morgen.",
+        "Ich rufe an dich morgen.",
+        "Ich dich rufe morgen an."
+      ],
+      "correctAnswer": "Ich rufe dich morgen an.",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'anrufen' = to call (on the phone). The prefix 'an' always goes to the end of the sentence: 'Ich rufe dich morgen an.'"
+    },
+    {
+      "id": "de-u2-l5-q6",
+      "type": "audio_listen",
+      "prompt": "Listen. When does the course start?",
+      "phrase": "Der Kurs fängt um Viertel nach neun an und hört um halb zwölf auf.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "At 9:15",
+        "At 8:45",
+        "At 9:30",
+        "At 11:30"
+      ],
+      "correctAnswer": "At 9:15",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'fängt um Viertel nach neun an' = starts at 9:15. It finishes ('hört auf') at 'halb zwölf' = 11:30."
+    },
+    {
+      "id": "de-u2-l5-q7",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Wann ___ der Zug in Berlin an?",
+      "missingWord": "kommt",
+      "options": [
+        "kommt",
+        "ankommt",
+        "kommen",
+        "angekommen"
+      ],
+      "correctAnswer": "kommt",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'ankommen' = to arrive. In a question the verb comes first or after the question word, and 'an' goes to the end: 'Wann kommt der Zug an?'"
+    },
+    {
+      "id": "de-u2-l5-q8",
+      "type": "matching",
+      "prompt": "Match each separable verb with its English meaning:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "aufstehen",
+          "english": "To get up"
+        },
+        {
+          "native": "einkaufen",
+          "english": "To go shopping"
+        },
+        {
+          "native": "fernsehen",
+          "english": "To watch TV"
+        },
+        {
+          "native": "anfangen",
+          "english": "To begin"
+        }
+      ],
+      "explanation": "The stress is on the prefix: AUFstehen, EINkaufen. In a main clause the prefix goes to the end: 'Ich kaufe heute ein.'"
+    }
+  ]
+}

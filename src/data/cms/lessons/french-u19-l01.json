@@ -1,0 +1,202 @@
+{
+  "language": "french",
+  "unit": "fr-unit-19",
+  "order": 1,
+  "id": "fr-u19-l1",
+  "title": "Lesson 1: Critical Review of Literature & Cinema",
+  "description": "Evaluate narrative arcs, cinematography, emotional resonance, and compose critical reviews.",
+  "xp": 35,
+  "questions": [
+    {
+      "id": "fr-u19-l1-q1",
+      "type": "matching",
+      "prompt": "Match film and literary review terms:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Un chef-d'œuvre",
+          "english": "A masterpiece"
+        },
+        {
+          "native": "L'intrigue / Le dénouement",
+          "english": "The plot / The climax and resolution"
+        },
+        {
+          "native": "Un jeu d'acteur remarquable",
+          "english": "Remarkable acting performance"
+        },
+        {
+          "native": "Une mise en scène poignante",
+          "english": "A poignant artistic direction / staging"
+        }
+      ],
+      "explanation": "'Le dénouement' is how the story is resolved. 'La mise en scène' covers directing in film and staging in theatre."
+    },
+    {
+      "id": "fr-u19-l1-q2",
+      "type": "multiple_choice",
+      "prompt": "What does 'un navet' mean when talking about a film?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "A very bad film",
+        "A big box-office hit",
+        "A short film",
+        "A documentary"
+      ],
+      "correctAnswer": "A very bad film",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Un navet' (literally a turnip) is a flop or a terrible film. A hit is 'un succès' or 'un carton'."
+    },
+    {
+      "id": "fr-u19-l1-q3",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Ce film m'a beaucoup ___ : je l'ai trouvé bouleversant.",
+      "missingWord": "ému",
+      "options": [
+        "ému",
+        "émouvant",
+        "émotion",
+        "émouvoir"
+      ],
+      "correctAnswer": "ému",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Émouvoir' (to move emotionally) → past participle 'ému': ce film m'a ému. 'Émouvant' is the adjective (moving)."
+    },
+    {
+      "id": "fr-u19-l1-q4",
+      "type": "audio_listen",
+      "prompt": "Listen to the review. What is the critic's view?",
+      "phrase": "La mise en scène est brillante, mais le scénario manque de rythme.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "The directing is brilliant but the script lacks pace",
+        "Both the directing and the script are brilliant",
+        "The script is brilliant but the directing is weak",
+        "The acting lacks pace"
+      ],
+      "correctAnswer": "The directing is brilliant but the script lacks pace",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'La mise en scène est brillante' (praise), 'mais le scénario manque de rythme' (criticism of the script)."
+    },
+    {
+      "id": "fr-u19-l1-q5",
+      "type": "multiple_choice",
+      "prompt": "Which art movement is known for visible brushstrokes and light, like Monet?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Impressionism",
+        "Cubism",
+        "Surrealism",
+        "Classicism"
+      ],
+      "correctAnswer": "Impressionism",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "The name comes from Monet's painting 'Impression, soleil levant' (1872)."
+    },
+    {
+      "id": "fr-u19-l1-q6",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'The novel tells the story of a family during the war.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Le",
+        "roman",
+        "raconte",
+        "l'histoire",
+        "d'une",
+        "famille",
+        "pendant",
+        "la",
+        "guerre."
+      ],
+      "correctTokens": [
+        "Le",
+        "roman",
+        "raconte",
+        "l'histoire",
+        "d'une",
+        "famille",
+        "pendant",
+        "la",
+        "guerre."
+      ],
+      "pairs": [],
+      "explanation": "'Raconter l'histoire de' = to tell the story of. 'Pendant' = during."
+    },
+    {
+      "id": "fr-u19-l1-q7",
+      "type": "matching",
+      "prompt": "Match the review words with their meaning:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "le protagoniste",
+          "english": "The main character"
+        },
+        {
+          "native": "une exposition",
+          "english": "An art exhibition"
+        },
+        {
+          "native": "une critique élogieuse",
+          "english": "A rave review"
+        },
+        {
+          "native": "un rebondissement",
+          "english": "A plot twist"
+        }
+      ],
+      "explanation": "'Élogieux' comes from 'éloge' (praise). 'Rebondir' means to bounce back, so 'un rebondissement' is a sudden turn in the story."
+    },
+    {
+      "id": "fr-u19-l1-q8",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "J'ai lu ce livre d'une ___ : impossible de m'arrêter !",
+      "missingWord": "traite",
+      "options": [
+        "traite",
+        "fois",
+        "page",
+        "course"
+      ],
+      "correctAnswer": "traite",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'D'une traite' = in one go, without stopping."
+    }
+  ]
+}

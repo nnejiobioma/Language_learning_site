@@ -1,0 +1,184 @@
+{
+  "language": "portuguese",
+  "unit": "pt-unit-0",
+  "order": 1,
+  "id": "pt-u0-l1",
+  "title": "Lesson 0.1: Olá! (Hello!)",
+  "description": "Greetings, introducing yourself and saying where you are from.",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "pt-u0-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "How do you say 'Good morning' in Portuguese?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Bom dia",
+        "Boa tarde",
+        "Boa noite",
+        "Olá"
+      ],
+      "correctAnswer": "Bom dia",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Bom dia' is used until lunchtime, 'Boa tarde' in the afternoon and 'Boa noite' in the evening. 'Olá' simply means 'hello'."
+    },
+    {
+      "id": "pt-u0-l1-q2",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Olá! Eu ___ a Ana.",
+      "missingWord": "sou",
+      "options": [
+        "sou",
+        "é",
+        "está",
+        "tem"
+      ],
+      "correctAnswer": "sou",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Eu sou' = I am. In Portugal people often put 'a' or 'o' before a name: 'Sou a Ana', 'Sou o Pedro'."
+    },
+    {
+      "id": "pt-u0-l1-q3",
+      "type": "matching",
+      "prompt": "Match each Portuguese word with its meaning:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Olá",
+          "english": "Hello"
+        },
+        {
+          "native": "Obrigado / Obrigada",
+          "english": "Thank you"
+        },
+        {
+          "native": "Por favor",
+          "english": "Please"
+        },
+        {
+          "native": "Adeus",
+          "english": "Goodbye"
+        }
+      ],
+      "explanation": "'Obrigado' is said by a man, 'obrigada' by a woman. 'Adeus' is goodbye; 'Até logo' means see you later."
+    },
+    {
+      "id": "pt-u0-l1-q4",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'Nice to meet you, I am from Angola.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Muito",
+        "prazer,",
+        "eu",
+        "sou",
+        "de",
+        "Angola."
+      ],
+      "correctTokens": [
+        "Muito",
+        "prazer,",
+        "eu",
+        "sou",
+        "de",
+        "Angola."
+      ],
+      "pairs": [],
+      "explanation": "'Muito prazer' = nice to meet you. 'Sou de…' = I am from…"
+    },
+    {
+      "id": "pt-u0-l1-q5",
+      "type": "audio_listen",
+      "prompt": "Listen. Where is Pedro from?",
+      "phrase": "Olá, eu sou o Pedro e sou de Lisboa.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Lisbon",
+        "Porto",
+        "Brazil",
+        "Coimbra"
+      ],
+      "correctAnswer": "Lisbon",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Sou de Lisboa' = I am from Lisbon."
+    },
+    {
+      "id": "pt-u0-l1-q6",
+      "type": "multiple_choice",
+      "prompt": "How do you ask 'How are you?' politely to an adult you don't know?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Como está?",
+        "Como estás?",
+        "Quem é?",
+        "Onde está?"
+      ],
+      "correctAnswer": "Como está?",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Como está?' is polite (you formal). 'Como estás?' is for friends and family. 'Quem é?' = Who is it? 'Onde está?' = Where is it?"
+    },
+    {
+      "id": "pt-u0-l1-q7",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Eu sou ___ Porto.",
+      "missingWord": "do",
+      "options": [
+        "do",
+        "da",
+        "de",
+        "em"
+      ],
+      "correctAnswer": "do",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'De' + 'o' = 'do'. Porto takes the article 'o', so you say 'sou do Porto'. Lisboa has no article: 'sou de Lisboa'."
+    },
+    {
+      "id": "pt-u0-l1-q8",
+      "type": "multiple_choice",
+      "prompt": "A man says 'obrigado'. What does a woman say?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Obrigada",
+        "Obrigado",
+        "Obrigadas",
+        "Obrigados"
+      ],
+      "correctAnswer": "Obrigada",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "The word agrees with the speaker: a man says 'obrigado', a woman says 'obrigada'."
+    }
+  ]
+}

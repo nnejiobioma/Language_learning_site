@@ -1,0 +1,213 @@
+{
+  "language": "spanish",
+  "unit": "es-unit-14",
+  "order": 1,
+  "id": "es-u14-l1",
+  "title": "Lección 1: Pretérito Imperfecto de Subjuntivo y Secuencia de Tiempos",
+  "description": "Aprende las desinencias del imperfecto de subjuntivo (-ra / -se) a partir de la 3ª persona del indefinido y su concordancia con tiempos del pasado.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "es-u14-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "¿Cómo se obtiene la raíz para conjugar el Pretérito Imperfecto de Subjuntivo de CUALQUIER verbo?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "A partir de la 3ª persona del plural del Pretérito Indefinido (quitando -ron)",
+        "A partir del infinitivo",
+        "A partir de la primera persona del presente",
+        "A partir del gerundio"
+      ],
+      "correctAnswer": "A partir de la 3ª persona del plural del Pretérito Indefinido (quitando -ron)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Regla universal: tomar la 3ª persona plural del indefinido (ellos hablaron -> habla-; ellos tuvieron -> tuvie-) y añadir las desinencias -ra/-se."
+    },
+    {
+      "id": "es-u14-l1-q2",
+      "type": "multiple_choice",
+      "prompt": "¿Cuáles son las dos series de desinencias intercambiables del imperfecto de subjuntivo?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "-ra, -ras, -ra, -ramos, -rais, -ran Y -se, -ses, -se, -semos, -seis, -sen",
+        "-ba, -bas, -ba Y -ía, -ías, -ía",
+        "-ría, -rías, -ría Y -ré, -rás, -rá",
+        "-ndo, -nda, -ndos Y -do, -da, -dos"
+      ],
+      "correctAnswer": "-ra, -ras, -ra, -ramos, -rais, -ran Y -se, -ses, -se, -semos, -seis, -sen",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Ambas formas (ej. hablara / hablase) son equivalentes y legítimas en toda la comunidad hispanohablante."
+    },
+    {
+      "id": "es-u14-l1-q3",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Me pareció indignante que los medios no ___ la verdad.",
+      "missingWord": "dijeran",
+      "options": [
+        "dijeran",
+        "digan",
+        "dijeron",
+        "dirían"
+      ],
+      "correctAnswer": "dijeran",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Matriz valorativa en pasado ('me pareció indignante que') rige imperfecto de subjuntivo: 'dijeran' (o dijesen)."
+    },
+    {
+      "id": "es-u14-l1-q4",
+      "type": "matching",
+      "prompt": "Empareja los verbos en 3ª persona plural del indefinido con su imperfecto de subjuntivo (forma en -ra):",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Tuvieron",
+          "english": "Tuviera / Tuviese"
+        },
+        {
+          "native": "Fueron",
+          "english": "Fuera / Fuese"
+        },
+        {
+          "native": "Pusieron",
+          "english": "Pusiera / Pusiese"
+        },
+        {
+          "native": "Supieron",
+          "english": "Supiera / Supiese"
+        }
+      ],
+      "explanation": "El imperfecto de subjuntivo se forma desde la 3ª persona plural del indefinido sin '-ron': tuvieron → tuviera/tuviese, fueron → fuera/fuese, pusieron → pusiera/pusiese, supieron → supiera/supiese."
+    },
+    {
+      "id": "es-u14-l1-q5",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "La ciudadanía exigió que el gobierno ___ medidas urgentes contra la inflación.",
+      "missingWord": "tomara",
+      "options": [
+        "tomara",
+        "toma",
+        "tomaría",
+        "tomará"
+      ],
+      "correctAnswer": "tomara",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Verbo de influencia en pasado ('exigió que') rige imperfecto de subjuntivo: 'tomara' (o tomase)."
+    },
+    {
+      "id": "es-u14-l1-q6",
+      "type": "multiple_choice",
+      "prompt": "En la secuencia de tiempos (consecutio temporum), si el verbo principal está en pretérito indefinido o imperfecto, ¿qué subjuntivo corresponde a una acción simultánea o posterior?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Pretérito Imperfecto de Subjuntivo (cantara / cantase)",
+        "Presente de Subjuntivo (cante)",
+        "Pretérito Perfecto de Subjuntivo (haya cantado)",
+        "Futuro de Subjuntivo (cantare)"
+      ],
+      "correctAnswer": "Pretérito Imperfecto de Subjuntivo (cantara / cantase)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "La correspondencia temporal exige el imperfecto de subjuntivo tras un tiempo del ámbito del pasado en la cláusula principal."
+    },
+    {
+      "id": "es-u14-l1-q7",
+      "type": "multiple_choice",
+      "prompt": "¿Cuál es el imperfecto de subjuntivo de 'hacer' para 'nosotros'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Hiciéramos / Hiciésemos",
+        "Hicieron",
+        "Hagamos",
+        "Hacíamos"
+      ],
+      "correctAnswer": "Hiciéramos / Hiciésemos",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "De 'hicieron' -> raíz 'hicie-' + -ramos: 'hiciéramos' (con tilde esdrújula obligatoria)."
+    },
+    {
+      "id": "es-u14-l1-q8",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Dudaba mucho que los portavoces ___ la verdad en la rueda de prensa.",
+      "missingWord": "supieran",
+      "options": [
+        "supieran",
+        "sepan",
+        "sabían",
+        "sabrán"
+      ],
+      "correctAnswer": "supieran",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Verbo de duda en imperfecto ('dudaba que') + imperfecto de subjuntivo: 'supieran'."
+    },
+    {
+      "id": "es-u14-l1-q9",
+      "type": "multiple_choice",
+      "prompt": "¿Cuál es la tildación obligatoria en la forma de 'nosotros' en el imperfecto de subjuntivo?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Siempre lleva tilde por ser palabra esdrújula (cantáramos, tuviéramos)",
+        "Nunca lleva tilde",
+        "Solo lleva tilde si termina en consonante",
+        "Es opcional"
+      ],
+      "correctAnswer": "Siempre lleva tilde por ser palabra esdrújula (cantáramos, tuviéramos)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "En la 1ª persona plural de ambas formas (-áramos / -ásemos, -iéramos / -iésemos), la palabra siempre es esdrújula y lleva tilde gráfica."
+    },
+    {
+      "id": "es-u14-l1-q10",
+      "type": "multiple_choice",
+      "prompt": "Identifica la forma verbal correcta: 'El moderador no permitió que los ponentes se ___ durante el debate'.",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "interrumpieran",
+        "interrumpan",
+        "interrumpieron",
+        "interrumpirían"
+      ],
+      "correctAnswer": "interrumpieran",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Verbo en pasado ('no permitió que') rige imperfecto de subjuntivo: 'se interrumpieran'."
+    }
+  ]
+}

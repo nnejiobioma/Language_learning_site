@@ -1,0 +1,200 @@
+{
+  "language": "portuguese",
+  "unit": "pt-unit-4",
+  "order": 4,
+  "id": "pt-u2-l4",
+  "title": "Lesson 4.4: Interação com Pares e Professores",
+  "description": "Asking for help, sharing materials and speaking politely to teachers and classmates.",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "pt-u4-l4-q1",
+      "type": "multiple_choice",
+      "prompt": "How do students in Portugal address their teachers politely?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'Professor' / 'Professora' (or 'Stôr' / 'Stora' informally)",
+        "By their first name only",
+        "'Ei, você!'",
+        "'Tu' and their first name"
+      ],
+      "correctAnswer": "'Professor' / 'Professora' (or 'Stôr' / 'Stora' informally)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Students say 'Professor' or 'Professora'. In speech you'll often hear the shortened 'stôr' / 'stora'. Teachers are addressed with the 3rd person, not 'tu'."
+    },
+    {
+      "id": "pt-u4-l4-q2",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Desculpe, professor, ___ explicar novamente este exercício de gramática?",
+      "missingWord": "pode",
+      "options": [
+        "pode",
+        "podes",
+        "posso",
+        "podemos"
+      ],
+      "correctAnswer": "pode",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "With a teacher, use the 3rd person: 'Professor, pode explicar…?' (can you explain…?). 'Podes' is the 'tu' form for friends."
+    },
+    {
+      "id": "pt-u4-l4-q3",
+      "type": "scramble",
+      "prompt": "Put the words in order: ‘Would you mind lending me an eraser, please?’",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Importas-te",
+        "de",
+        "me",
+        "emprestar",
+        "uma",
+        "borracha,",
+        "por",
+        "favor?"
+      ],
+      "correctTokens": [
+        "Importas-te",
+        "de",
+        "me",
+        "emprestar",
+        "uma",
+        "borracha,",
+        "por",
+        "favor?"
+      ],
+      "pairs": [],
+      "explanation": "'Importas-te de me emprestar uma borracha, por favor?' Between classmates use 'tu'. 'Borracha' = eraser (rubber)."
+    },
+    {
+      "id": "pt-u4-l4-q4",
+      "type": "matching",
+      "prompt": "Match each request with its purpose:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Não percebi, pode repetir?",
+          "english": "Asking for an explanation again"
+        },
+        {
+          "native": "Posso ir ao quadro?",
+          "english": "Offering to answer at the board"
+        },
+        {
+          "native": "Posso ir à casa de banho?",
+          "english": "Asking to go to the toilet"
+        },
+        {
+          "native": "Em que página estamos?",
+          "english": "Finding your place in the book"
+        }
+      ],
+      "explanation": "'Perceber' is the everyday word for 'to understand' in Portugal."
+    },
+    {
+      "id": "pt-u4-l4-q5",
+      "type": "multiple_choice",
+      "prompt": "Which describes good group work?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Sharing the tasks fairly, discussing ideas and writing one report together",
+        "Letting the best student do most of the work",
+        "Each student writing a separate report",
+        "Copying a text from the internet and sharing it"
+      ],
+      "correctAnswer": "Sharing the tasks fairly, discussing ideas and writing one report together",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Group work is assessed on cooperation as well as the final product."
+    },
+    {
+      "id": "pt-u4-l4-q6",
+      "type": "audio_listen",
+      "prompt": "Listen to the student. What is the question about?",
+      "phrase": "Senhor professor, temos de entregar o trabalho sobre a expansão marítima impresso em papel ou podemos submetê-lo no Google Classroom?",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "How to hand in the project: on paper or online",
+        "The deadline for the project",
+        "How many pages the project should have",
+        "Which topic to choose for the project"
+      ],
+      "correctAnswer": "How to hand in the project: on paper or online",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Temos de entregar o trabalho… impresso em papel ou podemos submetê-lo no Google Classroom?' = on paper or online?"
+    },
+    {
+      "id": "pt-u4-l4-q7",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "— Muito obrigado pelo teu apontamento. — De ___, sempre que precisares!",
+      "missingWord": "nada",
+      "options": [
+        "nada",
+        "tudo",
+        "nunca",
+        "coisa"
+      ],
+      "correctAnswer": "nada",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'De nada' = you're welcome, the usual reply to 'obrigado' / 'obrigada'."
+    },
+    {
+      "id": "pt-u4-l4-q8",
+      "type": "matching",
+      "prompt": "Match each greeting with when you use it:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Bom dia, senhor professor.",
+          "english": "Formal (dirigido ao docente)"
+        },
+        {
+          "native": "Olá malta, tudo bem?",
+          "english": "Informal (dirigido ao grupo de amigos e colegas)"
+        },
+        {
+          "native": "Até amanhã e bom descanso.",
+          "english": "Despedida cortês ao final do dia letivo"
+        },
+        {
+          "native": "Com licença, posso entrar?",
+          "english": "Fórmula de cortesia ao entrar numa sala ocupada"
+        }
+      ],
+      "explanation": "'Malta' is informal for 'guys' (a group of friends). Use 'Bom dia' and the title with teachers."
+    }
+  ]
+}

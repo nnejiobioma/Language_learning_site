@@ -32,7 +32,8 @@
     <tr><th>To change…</th><th>Open</th></tr>
     <tr><td>Home page text, pictures, the announcement bar, the tutoring card</td><td>📄 Website pages → Home page</td></tr>
     <tr><td>About us or Contact us</td><td>📄 Website pages → About us / Contact us</td></tr>
-    <tr><td>Lessons, questions, flashcards, culture tips for a language</td><td>📚 Courses → the language</td></tr>
+    <tr><td>A lesson and its questions, or a new lesson</td><td>📝 Lessons</td></tr>
+    <tr><td>Flashcards, culture tips, units, a course's greeting and motto</td><td>📚 Courses → the language</td></tr>
     <tr><td>A language's name, greeting, badge picture or colours</td><td>🌍 Language list</td></tr>
     <tr><td>Newsletter subscribers</td><td>🗂️ Subscribers &amp; extras</td></tr>
   </table>
@@ -46,13 +47,26 @@
   </ol>
   <div class="card">Nothing is saved until you publish. If you leave the page first, the editor asks before throwing your changes away.</div>
 
-  <h2>Editing a course</h2>
-  <p>A course is laid out the same way as the Learn page: <strong>units → lessons → questions</strong>. Open a unit, then a lesson, then a question.</p>
-  <ul>
-    <li><strong>Add a question:</strong> open the lesson, click <em>Add questions</em> under “Questions”, and choose the type. Each type only asks for what it needs.</li>
-    <li><strong>Reorder:</strong> drag the <kbd>≡</kbd> handle on the left of an item.</li>
-    <li><strong>Remove:</strong> the <kbd>×</kbd> on the right of an item.</li>
-  </ul>
+  <h2>Editing a lesson</h2>
+  <p>Every lesson has its own page in <strong>📝 Lessons</strong>. The left side is the form; the right side shows the questions the way learners will see them, and warns you about mistakes, such as a correct answer that isn't in the list of answers.</p>
+  <ol>
+    <li>Open <strong>📝 Lessons</strong>. Use <strong>Filter by</strong> to show one language. Lessons are listed in course order: unit by unit.</li>
+    <li>Click a lesson to open it.</li>
+    <li>Click <strong>›</strong> beside “Questions”, then <strong>›</strong> beside a question to open it.</li>
+    <li>Check the preview on the right, then <strong>Publish → Publish now</strong>.</li>
+  </ol>
+
+  <h2>Adding a lesson</h2>
+  <ol>
+    <li>In <strong>📝 Lessons</strong>, click <strong>＋ New lesson</strong>.</li>
+    <li><strong>Course and unit:</strong> choose the unit the lesson belongs to. Units are grouped by language.</li>
+    <li><strong>Lesson number in the unit:</strong> where it goes in that unit. If the unit has 3 lessons and this is the fourth, type 4. To put it between lessons 2 and 3, type 2.5.</li>
+    <li>Fill in the title, a short description and the XP (20 is usual).</li>
+    <li>Click <strong>Add question</strong>, choose a type, and fill it in. Repeat for each question: 8–10 is a good lesson.</li>
+    <li>When the preview shows no ⚠️ warnings, <strong>Publish → Publish now</strong>.</li>
+  </ol>
+  <p>To reorder questions, drag the <kbd>≡</kbd> handle. To remove one, click the <kbd>×</kbd> on its right.</p>
+  <p>A new unit is added in <strong>📚 Courses → the language → Units</strong> (title and level only). Publish it first; it then appears in the “Course and unit” list for new lessons.</p>
 
   <table>
     <tr><th>Question type</th><th>What to fill in</th></tr>
@@ -78,7 +92,9 @@
   <div class="card warn">
     <ul>
       <li><strong>IDs</strong> (grey, “set automatically”) can't be edited. Learners' progress is saved against them. New items get one automatically.</li>
-      <li><strong>Deleting a lesson</strong> removes it for everyone, and learners who finished it lose that tick. Prefer editing a lesson to deleting it.</li>
+      <li><strong>Deleting a lesson</strong> (<em>Delete entry</em> at the top of the lesson) removes it for everyone, and learners who finished it lose that tick. Prefer editing a lesson to deleting it.</li>
+      <li><strong>Deleting a unit</strong> hides all of its lessons. Move or delete the lessons first.</li>
+      <li><strong>After publishing,</strong> the live site and the lesson list catch up within a few minutes, while the site rebuilds.</li>
       <li><strong>Level</strong> on a unit groups units on the Learn page. Copy the exact wording from another unit at the same level.</li>
       <li><strong>New languages</strong> can't be added here. That needs a developer.</li>
       <li><strong>Pictures</strong> must be JPG, PNG, GIF, WebP or AVIF.</li>

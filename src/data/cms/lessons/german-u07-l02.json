@@ -1,0 +1,202 @@
+{
+  "language": "german",
+  "unit": "de-unit-7",
+  "order": 2,
+  "id": "de-u7-l2",
+  "title": "Lesson 7.2: Protokollführung in Meetings",
+  "description": "Besprechungsprotokolle verfassen, Verlaufsprotokoll vs. Ergebnisprotokoll, Tagesordnungspunkte (TOP) und Beschlussfassung.",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "de-u7-l2-q1",
+      "type": "multiple_choice",
+      "prompt": "Was ist der Unterschied zwischen einem 'Ergebnisprotokoll' und einem 'Verlaufsprotokoll'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Das Ergebnisprotokoll hält nur Beschlüsse und Aufgaben fest, das Verlaufsprotokoll auch den Diskussionsverlauf",
+        "Das Verlaufsprotokoll hält nur Beschlüsse fest, das Ergebnisprotokoll auch die Diskussion",
+        "Das Ergebnisprotokoll schreibt man vor, das Verlaufsprotokoll nach der Sitzung",
+        "Das Verlaufsprotokoll ist wörtlich, das Ergebnisprotokoll eine Tonaufnahme"
+      ],
+      "correctAnswer": "Das Ergebnisprotokoll hält nur Beschlüsse und Aufgaben fest, das Verlaufsprotokoll auch den Diskussionsverlauf",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "In der Wirtschaftspraxis dominiert das effiziente Ergebnisprotokoll mit klaren To-Dos, Verantwortlichen und Deadlines."
+    },
+    {
+      "id": "de-u7-l2-q2",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Wir eröffnen die Teamsitzung und gehen zu ___ 1 (Tagesordnungspunkt) über.",
+      "missingWord": "TOP",
+      "options": [
+        "TOP",
+        "SMS",
+        "LKW",
+        "GmbH"
+      ],
+      "correctAnswer": "TOP",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'TOP' steht für 'Tagesordnungspunkt' auf der Agenda einer Besprechung."
+    },
+    {
+      "id": "de-u7-l2-q3",
+      "type": "matching",
+      "prompt": "Ordnen Sie die Protokollelemente ihren Abschnitten zu:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Kopfdaten",
+          "english": "Datum, Uhrzeit, Ort, Sitzungsleiter, Protokollant"
+        },
+        {
+          "native": "Anwesenheitsliste",
+          "english": "Teilnehmer und entschuldigt fehlende Personen"
+        },
+        {
+          "native": "Beschlüsse (Decisions)",
+          "english": "Einstimmig oder mehrheitlich getroffene Entscheidungen"
+        },
+        {
+          "native": "To-Do-Liste / Action Items",
+          "english": "Wer macht was bis wann (Zuständigkeit und Frist)"
+        }
+      ],
+      "explanation": "Kopfdaten und Anwesenheit stehen am Anfang; danach folgen Beschlüsse und die Aufgabenliste mit Verantwortlichen und Fristen."
+    },
+    {
+      "id": "de-u7-l2-q4",
+      "type": "scramble",
+      "prompt": "Formulieren Sie den Protokolleintrag sachlich im Präsens/Perfekt:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Herr",
+        "Bauer",
+        "übernimmt",
+        "die",
+        "Erstellung",
+        "des",
+        "Kostenplans",
+        "bis",
+        "Freitag."
+      ],
+      "correctTokens": [
+        "Herr",
+        "Bauer",
+        "übernimmt",
+        "die",
+        "Erstellung",
+        "des",
+        "Kostenplans",
+        "bis",
+        "Freitag."
+      ],
+      "pairs": [],
+      "explanation": "Präziser Eintrag mit Person, Aufgabe und Fertigstellungstermin."
+    },
+    {
+      "id": "de-u7-l2-q5",
+      "type": "multiple_choice",
+      "prompt": "In welcher Zeitform (Tempus) verfasst man üblicherweise geschäftliche Protokolle im Deutschen?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Im Präsens",
+        "Im Futur I",
+        "Im Plusquamperfekt",
+        "Im Konjunktiv II"
+      ],
+      "correctAnswer": "Im Präsens",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Geschäftliche Ergebnisprotokolle stehen im Präsens. Redebeiträge gibt man in Verlaufsprotokollen oft im Konjunktiv I wieder (Frau X sagt, sie sei…)."
+    },
+    {
+      "id": "de-u7-l2-q6",
+      "type": "audio_listen",
+      "prompt": "Hören Sie den Sitzungsleiter. Was wird unter TOP 3 beschlossen?",
+      "phrase": "Unter TOP 3 wurde einstimmig beschlossen, das Budget für die Marketingkampagne um fünfzehn Prozent zu erhöhen.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Das Marketingbudget wird einstimmig um 15 % erhöht",
+        "Das Marketingbudget wird mehrheitlich um 15 % erhöht",
+        "Das Marketingbudget wird einstimmig um 50 % erhöht",
+        "Das Marketingbudget wird einstimmig um 15 % gekürzt"
+      ],
+      "correctAnswer": "Das Marketingbudget wird einstimmig um 15 % erhöht",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Der Beschluss lautet: 'einstimmig beschlossen, das Budget... um fünfzehn Prozent zu erhöhen'."
+    },
+    {
+      "id": "de-u7-l2-q7",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Am Ende unterzeichnen der Sitzungsleiter und der ___ das Dokument.",
+      "missingWord": "Protokollant",
+      "options": [
+        "Protokollant",
+        "Besucher",
+        "Lieferant",
+        "Hausmeister"
+      ],
+      "correctAnswer": "Protokollant",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Die Person, die das Protokoll verfasst hat, nennt man 'Protokollant' (bzw. Protokollführer)."
+    },
+    {
+      "id": "de-u7-l2-q8",
+      "type": "matching",
+      "prompt": "Nominalisieren Sie Verben zu professionellen Substantiven:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "entscheiden",
+          "english": "die Entscheidung"
+        },
+        {
+          "native": "durchführen",
+          "english": "die Durchführung"
+        },
+        {
+          "native": "genehmigen",
+          "english": "die Genehmigung"
+        },
+        {
+          "native": "vereinbaren",
+          "english": "die Vereinbarung"
+        }
+      ],
+      "explanation": "Verben auf -ieren/-en werden oft zu Nomen auf -ung: entscheiden → die Entscheidung. Alle Nomen auf -ung sind feminin."
+    }
+  ]
+}

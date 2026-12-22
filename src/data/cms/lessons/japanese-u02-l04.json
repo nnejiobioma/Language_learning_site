@@ -1,0 +1,182 @@
+{
+  "language": "japanese",
+  "unit": "ja-unit-2",
+  "order": 4,
+  "id": "ja-u2-l4",
+  "title": "Lesson 2.4: JLPT N4 文の組み立てと読解演習 (N4 Text Scramble & Reading)",
+  "description": "Review at JLPT N4 level: word-order puzzles, notices and public signs.",
+  "xp": 30,
+  "questions": [
+    {
+      "id": "ja-u2-l4-q1",
+      "type": "multiple_choice",
+      "prompt": "Word-order puzzle. Put 大きな, 声で, 話しては, いけません in the gaps. Which goes in the ★ gap? 図書館で（　）（　）（★）（　）。",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "話しては",
+        "大きな",
+        "声で",
+        "いけません"
+      ],
+      "correctAnswer": "話しては",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "図書館で大きな声で話してはいけません = you must not talk loudly in the library. The third gap (★) is 話しては."
+    },
+    {
+      "id": "ja-u2-l4-q2",
+      "type": "fill_blank",
+      "prompt": "Notice board: 'Put rubbish out by 8 am on the right day, without fail.' Choose the adverb.",
+      "phrase": "",
+      "sentence": "ゴミは決められた日の朝八時までに ___ 出してください。",
+      "missingWord": "必ず",
+      "options": [
+        "必ず",
+        "たぶん",
+        "ぜんぜん",
+        "あまり"
+      ],
+      "correctAnswer": "必ず",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "必ず = without fail. It is common on notices and rules."
+    },
+    {
+      "id": "ja-u2-l4-q3",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'Because it rained, the match was cancelled.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "雨が",
+        "降ったので、",
+        "試合は",
+        "中止に",
+        "なりました。"
+      ],
+      "correctTokens": [
+        "雨が",
+        "降ったので、",
+        "試合は",
+        "中止に",
+        "なりました。"
+      ],
+      "pairs": [],
+      "explanation": "〜ので = because (a reason). 中止になりました = was cancelled."
+    },
+    {
+      "id": "ja-u2-l4-q4",
+      "type": "matching",
+      "prompt": "Match each sign with its meaning:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "使用禁止（しようきんし）",
+          "english": "Do Not Use / Out of Order"
+        },
+        {
+          "native": "非常口（ひじょうぐち）",
+          "english": "Emergency Exit"
+        },
+        {
+          "native": "立入禁止（たちいりきんし）",
+          "english": "Keep Out / Authorized Personnel Only"
+        },
+        {
+          "native": "年中無休（ねんじゅうむきゅう）",
+          "english": "Open 365 Days / No Holidays"
+        }
+      ],
+      "explanation": "Signs you’ll see everywhere: 使用禁止 (do not use), 非常口 (emergency exit), 立入禁止 (keep out), 年中無休 (open every day)."
+    },
+    {
+      "id": "ja-u2-l4-q5",
+      "type": "audio_listen",
+      "prompt": "Listen to the announcement. What has changed?",
+      "phrase": "でんしゃのおくれにより、かいぎのじかんをさんじゅうぷんくりさげます。",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "The meeting starts 30 minutes later because of a train delay",
+        "The meeting has been cancelled",
+        "The meeting starts 30 minutes earlier",
+        "The meeting has moved to the station"
+      ],
+      "correctAnswer": "The meeting starts 30 minutes later because of a train delay",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "繰り下げます = move back (later). 電車の遅れにより = because the trains are delayed."
+    },
+    {
+      "id": "ja-u2-l4-q6",
+      "type": "multiple_choice",
+      "prompt": "What does 〜つもりです express?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Your plan or intention",
+        "An order to someone else",
+        "Something you regret",
+        "A weather report"
+      ],
+      "correctAnswer": "Your plan or intention",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Dictionary form + つもりです = I plan to: 来年日本へ行くつもりです = I’m planning to go to Japan next year."
+    },
+    {
+      "id": "ja-u2-l4-q7",
+      "type": "fill_blank",
+      "prompt": "'Mr Yamada can speak not only English but also Chinese.' Choose the particle.",
+      "phrase": "",
+      "sentence": "山田さんは英語だけでなく、中国語 ___ 話せます。",
+      "missingWord": "も",
+      "options": [
+        "も",
+        "が",
+        "を",
+        "に"
+      ],
+      "correctAnswer": "も",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "〜だけでなく〜も = not only… but also…"
+    },
+    {
+      "id": "ja-u2-l4-q8",
+      "type": "audio_listen",
+      "prompt": "Listen to the platform announcement. What should passengers do?",
+      "phrase": "きけんですから、きいろいせんのうちがわまでおさがりください。",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Step back behind the yellow line",
+        "Board the train quickly",
+        "Move to the front of the platform",
+        "Show their tickets to the guard"
+      ],
+      "correctAnswer": "Step back behind the yellow line",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "黄色い線の内側までお下がりください = please stand back behind the yellow line. You will hear it on every platform in Japan."
+    }
+  ]
+}

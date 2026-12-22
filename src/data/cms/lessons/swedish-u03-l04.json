@@ -1,0 +1,200 @@
+{
+  "language": "swedish",
+  "unit": "sv-unit-3",
+  "order": 4,
+  "id": "sv-u1-l12",
+  "title": "Lesson 3.4: Proctored Tisus Simulation",
+  "description": "Fullskalig simulering av Tisus (Läsa, Skriva och Tala) kalibrerad efter Stockholms universitets bedömningsmatris och Socialstyrelsens krav.",
+  "xp": 30,
+  "questions": [
+    {
+      "id": "sv-u1-l12-q1",
+      "type": "multiple_choice",
+      "prompt": "Vilket betygssystem tillämpas vid Tisus-examinationen vid Stockholms universitet?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Godkänd eller Underkänd på varje delprov",
+        "A–F som i gymnasieskolan",
+        "Poäng från 0 till 100",
+        "Nivåerna B1–C2"
+      ],
+      "correctAnswer": "Godkänd eller Underkänd på varje delprov",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Tisus tillämpar enbart tvågradig skala (Godkänd/Underkänd). Samtliga tre delprov måste vara godkända för intyg."
+    },
+    {
+      "id": "sv-u1-l12-q2",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "För att erhålla läkarlegitimation kräver Socialstyrelsen godkänt resultat på Tisus eller Svenska som andraspråk ___.",
+      "missingWord": "3",
+      "options": [
+        "3",
+        "1",
+        "2",
+        "grundläggande"
+      ],
+      "correctAnswer": "3",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Kravet för Socialstyrelsens yrkeslegitimation är C1-nivå, motsvarande Tisus eller SVA 3."
+    },
+    {
+      "id": "sv-u1-l12-q3",
+      "type": "scramble",
+      "prompt": "Ordna den sammanfattande slutsatsen i en Tisus-uppsats:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Avslutningsvis",
+        "kan",
+        "konstateras",
+        "att",
+        "frågan",
+        "kräver",
+        "ytterligare",
+        "belysning."
+      ],
+      "correctTokens": [
+        "Avslutningsvis",
+        "kan",
+        "konstateras",
+        "att",
+        "frågan",
+        "kräver",
+        "ytterligare",
+        "belysning."
+      ],
+      "pairs": [],
+      "explanation": "Slutsats med opersonligt s-passiv: 'Avslutningsvis kan konstateras att...'."
+    },
+    {
+      "id": "sv-u1-l12-q4",
+      "type": "matching",
+      "prompt": "Para ihop delproven på Tisus med vad de prövar:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Läsförståelse",
+          "english": "Förstå längre sakprosa och debattexter"
+        },
+        {
+          "native": "Skriftlig färdighet",
+          "english": "Skriva en argumenterande eller utredande text"
+        },
+        {
+          "native": "Muntlig färdighet",
+          "english": "Diskutera och utveckla resonemang muntligt"
+        },
+        {
+          "native": "Restprov",
+          "english": "Göra om ett underkänt delprov"
+        }
+      ],
+      "explanation": "Tisus har tre delprov: läsa, skriva och tala. Alla tre måste vara godkända. Den som blir underkänd på ett delprov kan göra ett restprov."
+    },
+    {
+      "id": "sv-u1-l12-q5",
+      "type": "multiple_choice",
+      "prompt": "Vad händer om en kandidat blir godkänd på två delprov men underkänd på ett delprov på Tisus?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Kandidaten kan göra ett restprov på det underkända delprovet",
+        "Kandidaten får intyg ändå om snittet är godkänt",
+        "Kandidaten måste göra om alla tre delproven",
+        "Kandidaten får ett intyg på B2-nivå"
+      ],
+      "correctAnswer": "Kandidaten kan göra ett restprov på det underkända delprovet",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Tisus medger restprov för det enskilda delprov som inte nådde godkänd nivå inom ett år från ordinarie provtillfälle."
+    },
+    {
+      "id": "sv-u1-l12-q6",
+      "type": "audio_listen",
+      "prompt": "Lyssna på bedömningen från betygsnämnden vid Tisus:",
+      "phrase": "Efter samlad bedömning finner examinatorerna att kandidatens skriftliga produktion uppvisar erforderlig språklig stringens, precision och stilistisk mognad för betyget Godkänd.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Kandidaten är godkänd på det skriftliga delprovet",
+        "Kandidaten är godkänd på det muntliga delprovet",
+        "Kandidaten måste komplettera texten",
+        "Examinatorerna skjuter upp beslutet"
+      ],
+      "correctAnswer": "Kandidaten är godkänd på det skriftliga delprovet",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Beskedet intygar att uppsatsen uppfyller kriterierna för betyget Godkänd."
+    },
+    {
+      "id": "sv-u1-l12-q7",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Tisus-intyget öppnar vägen för antagning till alla universitet och ___ i Sverige.",
+      "missingWord": "högskolor",
+      "options": [
+        "högskolor",
+        "folkhögskolor",
+        "gymnasier",
+        "yrkeshögskolor"
+      ],
+      "correctAnswer": "högskolor",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Universitet och högskolor: Tisus ger behörighet i svenska för högre studier."
+    },
+    {
+      "id": "sv-u1-l12-q8",
+      "type": "matching",
+      "prompt": "Koppla examensnivåerna i svenska till deras respektive utbildningsmål:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "SFI Kurs D (SeQF 3 / B1)",
+          "english": "Basal självständighet i vardag, samhälle och enklare arbetsliv"
+        },
+        {
+          "native": "SVA 1–2 (SeQF 4–5 / B2)",
+          "english": "Gymnasial nivå med god förmåga att uttrycka sig i tal och skrift"
+        },
+        {
+          "native": "Tisus / SVA 3 (SeQF 6 / C1)",
+          "english": "Akademisk nivå för högskolestudier och Socialstyrelsens legitimation"
+        },
+        {
+          "native": "Modersmålsnivå (C2)",
+          "english": "Fullständig idiomatisering och stilistisk virtuositet i alla register"
+        }
+      ],
+      "explanation": "Nivåerna bygger på varandra: SFI D (B1) för vardag och arbete, SVA 1–2 (B2) på gymnasiet, Tisus/SVA 3 (C1) för högskola, och C2 för fullständig behärskning."
+    }
+  ]
+}

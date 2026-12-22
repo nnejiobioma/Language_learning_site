@@ -1,0 +1,206 @@
+{
+  "language": "german",
+  "unit": "de-unit-5",
+  "order": 3,
+  "id": "de-u5-l3",
+  "title": "Lesson 5.3: Kinderbetreuung und Schule",
+  "description": "Kindertagesstätte (Kita), Schulanmeldung, Grundschule und weiterführende Schulen, Elternabende und Zeugnisse.",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "de-u5-l3-q1",
+      "type": "multiple_choice",
+      "prompt": "Was versteht man in Deutschland unter einer 'Kita'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Eine Kindertagesstätte für Kinder vor der Schule (Krippe und Kindergarten)",
+        "Eine Nachmittagsbetreuung für Schulkinder",
+        "Die erste Klasse der Grundschule",
+        "Eine private Vorschule mit Schulgeld"
+      ],
+      "correctAnswer": "Eine Kindertagesstätte für Kinder vor der Schule (Krippe und Kindergarten)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Kita' ist das Kurzwort für Kindertagesstätte (Krippe und Kindergarten)."
+    },
+    {
+      "id": "de-u5-l3-q2",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Am Donnerstagabend findet in der Grundschule der erste ___ für alle Eltern statt.",
+      "missingWord": "Elternabend",
+      "options": [
+        "Elternabend",
+        "Elternzeit",
+        "Elterngeld",
+        "Feierabend"
+      ],
+      "correctAnswer": "Elternabend",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Der 'Elternabend' ist das Treffen von Lehrkräften und Eltern. 'Elternzeit' und 'Elterngeld' sind Leistungen für Eltern von Babys, 'Feierabend' ist das Ende des Arbeitstags."
+    },
+    {
+      "id": "de-u5-l3-q3",
+      "type": "matching",
+      "prompt": "Ordnen Sie die deutschen Schulformen zu:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Grundschule",
+          "english": "Klassen 1 bis 4 (in Berlin/Brandenburg 1 bis 6)"
+        },
+        {
+          "native": "Gymnasium",
+          "english": "Führt nach Klasse 12 oder 13 zum Abitur"
+        },
+        {
+          "native": "Realschule / Gesamtschule",
+          "english": "Mittlerer Schulabschluss (Realschulabschluss)"
+        },
+        {
+          "native": "Berufsschule",
+          "english": "Theoretischer Teil der dualen Ausbildung"
+        }
+      ],
+      "explanation": "Nach der Grundschule teilt sich der Weg: Das Gymnasium führt zum Abitur, Real- und Gesamtschule zum mittleren Abschluss. Die Berufsschule begleitet die betriebliche Ausbildung."
+    },
+    {
+      "id": "de-u5-l3-q4",
+      "type": "scramble",
+      "prompt": "Bringen Sie die Entschuldigung für die Schule in die richtige Form:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Mein",
+        "Sohn",
+        "kann",
+        "heute",
+        "nicht",
+        "zur",
+        "Schule",
+        "kommen,",
+        "weil",
+        "er",
+        "fiebert."
+      ],
+      "correctTokens": [
+        "Mein",
+        "Sohn",
+        "kann",
+        "heute",
+        "nicht",
+        "zur",
+        "Schule",
+        "kommen,",
+        "weil",
+        "er",
+        "fiebert."
+      ],
+      "pairs": [],
+      "explanation": "Krankmeldung des Kindes mit Kausalsatz ('weil er fiebert')."
+    },
+    {
+      "id": "de-u5-l3-q5",
+      "type": "multiple_choice",
+      "prompt": "Welches ist die beste Note im deutschen Schulnotensystem (von 1 bis 6)?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Note 1 (sehr gut)",
+        "Note 6 (ungenügend)",
+        "Note 4 (ausreichend)",
+        "Note 0 (ausgezeichnet)"
+      ],
+      "correctAnswer": "Note 1 (sehr gut)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Die Skala reicht von 1 (sehr gut) bis 6 (ungenügend); mit 4 hat man gerade noch bestanden. Eine Note 0 gibt es nicht. In der Oberstufe zählt man zusätzlich in Punkten von 0 bis 15."
+    },
+    {
+      "id": "de-u5-l3-q6",
+      "type": "audio_listen",
+      "prompt": "Hören Sie die Lehrerin beim Elterngespräch. Was lobt sie besonders an der Schülerin?",
+      "phrase": "Sara arbeitet im Unterricht sehr aktiv mit und hilft ihren Mitschülern gerne bei Gruppenarbeiten.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Sie arbeitet aktiv mit und hilft ihren Mitschülern",
+        "Sie arbeitet sehr selbstständig und still",
+        "Sie macht ihre Hausaufgaben immer pünktlich",
+        "Sie hat sich in Mathematik stark verbessert"
+      ],
+      "correctAnswer": "Sie arbeitet aktiv mit und hilft ihren Mitschülern",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Die Lehrerin lobt ausdrücklich Saras aktive Mitarbeit und Hilfsbereitschaft."
+    },
+    {
+      "id": "de-u5-l3-q7",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Am Ende des Schulhalbjahres erhalten alle Schüler ihr ___.",
+      "missingWord": "Zeugnis",
+      "options": [
+        "Zeugnis",
+        "Attest",
+        "Diplom",
+        "Formular"
+      ],
+      "correctAnswer": "Zeugnis",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Die offizielle Beurteilung mit Noten am Halbjahres- und Schuljahresende heißt 'Zeugnis'."
+    },
+    {
+      "id": "de-u5-l3-q8",
+      "type": "matching",
+      "prompt": "Ordnen Sie die Begriffe der Kinderbetreuung zu:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Tagesmutter / Tagesvater",
+          "english": "Kindertagespflege in kleiner Gruppe"
+        },
+        {
+          "native": "Hort / Ganztagsbetreuung",
+          "english": "Nachmittagsbetreuung nach dem Grundschulunterricht"
+        },
+        {
+          "native": "Einschulung",
+          "english": "Erster Schultag mit Schultüte"
+        },
+        {
+          "native": "Schulpflicht",
+          "english": "Gesetzliche Pflicht zum Schulbesuch ab 6 Jahren"
+        }
+      ],
+      "explanation": "Tagesmutter und Hort sind Betreuungsformen, die Einschulung ist der erste Schultag (mit Schultüte), und die Schulpflicht beginnt mit etwa sechs Jahren."
+    }
+  ]
+}

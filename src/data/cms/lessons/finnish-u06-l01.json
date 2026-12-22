@@ -1,0 +1,123 @@
+{
+  "language": "finnish",
+  "unit": "fi-unit-6",
+  "order": 1,
+  "id": "fi-u6-l1",
+  "title": "Lesson 1: The Passive Voice (Passiivi: Puhutaan, Tehtiin)",
+  "description": "Form and deploy the Finnish passive voice for general statements and colloquial 'we' speech.",
+  "xp": 45,
+  "questions": [
+    {
+      "id": "fi-u6-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "What does 'Suomessa juodaan paljon kahvia' mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "In Finland a lot of coffee is drunk (people drink)",
+        "I drink a lot of coffee in Finland",
+        "We drank coffee yesterday",
+        "Who drinks coffee?"
+      ],
+      "correctAnswer": "In Finland a lot of coffee is drunk (people drink)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Juodaan' is the present passive of 'juoda' (it is drunk / one drinks)."
+    },
+    {
+      "id": "fi-u6-l1-q2",
+      "type": "matching",
+      "prompt": "Match active verbs with their present passives:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Puhua → puhutaan",
+          "english": "People speak / is spoken"
+        },
+        {
+          "native": "Tehdä → tehdään",
+          "english": "People do / is done"
+        },
+        {
+          "native": "Syödä → syödään",
+          "english": "People eat / let’s eat"
+        },
+        {
+          "native": "Mennä → mennään",
+          "english": "People go / let’s go"
+        }
+      ],
+      "explanation": "The passive has no named doer: 'täällä puhutaan suomea' = Finnish is spoken here. In speech it also means 'we' or 'let's': mennään!"
+    },
+    {
+      "id": "fi-u6-l1-q3",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Eilisessä kokouksessa ___ (päättää) uudesta strategiasta.",
+      "missingWord": "päätettiin",
+      "options": [
+        "päätettiin",
+        "päätetään",
+        "päätti",
+        "päättivät"
+      ],
+      "correctAnswer": "päätettiin",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Past passive uses '-ttiin': 'päätettiin' (it was decided)."
+    },
+    {
+      "id": "fi-u6-l1-q4",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'Shall we go to lunch together?' (spoken 'we' passive)",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Mennäänkö",
+        "yhdessä",
+        "syömään",
+        "lounasta?"
+      ],
+      "correctTokens": [
+        "Mennäänkö",
+        "yhdessä",
+        "syömään",
+        "lounasta?"
+      ],
+      "pairs": [],
+      "explanation": "In speech the passive means 'we' or 'let's': mennään. Mennäänkö? = shall we go?"
+    },
+    {
+      "id": "fi-u6-l1-q5",
+      "type": "audio_listen",
+      "prompt": "Listen to the sentence and select what it means:",
+      "phrase": "Täällä puhutaan useita kieliä",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Multiple languages are spoken here",
+        "We speak only Finnish here",
+        "Do you speak languages?",
+        "I study several languages"
+      ],
+      "correctAnswer": "Multiple languages are spoken here",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Puhutaan' is the impersonal passive."
+    }
+  ]
+}

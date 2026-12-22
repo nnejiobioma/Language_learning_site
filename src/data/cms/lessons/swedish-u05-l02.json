@@ -1,0 +1,204 @@
+{
+  "language": "swedish",
+  "unit": "sv-unit-5",
+  "order": 2,
+  "id": "sv-u2-l6",
+  "title": "Lesson 5.2: Structure of the Opinion Piece (Argumenterande text)",
+  "description": "Tes, argument, motargument och bemötande. Sambandsord och markörer: å ena sidan, å andra sidan, dessutom, emellertid, följaktligen.",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "sv-u5-l2-q1",
+      "type": "multiple_choice",
+      "prompt": "Vad kallas den centrala åsikt som en argumenterande text vill övertyga läsaren om?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Tes",
+        "Motargument",
+        "Liknelse",
+        "Hypotes"
+      ],
+      "correctAnswer": "Tes",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Tesen är textens huvudpåstående (t.ex. 'Inför gratis kollektivtrafik för alla ungdomar'). All argumentation syftar till att stödja tesen."
+    },
+    {
+      "id": "sv-u5-l2-q2",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "För att visa att du har förstått frågan ur flera perspektiv bör du ta upp ett starkt ___ och sedan bemöta det.",
+      "missingWord": "motargument",
+      "options": [
+        "motargument",
+        "belägg",
+        "exempel",
+        "påstående"
+      ],
+      "correctAnswer": "motargument",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Ett motargument är motpartens invändning. Att bemöta det visar att man ser frågan från flera håll."
+    },
+    {
+      "id": "sv-u5-l2-q3",
+      "type": "scramble",
+      "prompt": "Ordna den balanserade argumenterande strukturen:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Å",
+        "ena",
+        "sidan",
+        "finns",
+        "fördelar,",
+        "å",
+        "andra",
+        "sidan",
+        "finns",
+        "risker."
+      ],
+      "correctTokens": [
+        "Å",
+        "ena",
+        "sidan",
+        "finns",
+        "fördelar,",
+        "å",
+        "andra",
+        "sidan",
+        "finns",
+        "risker."
+      ],
+      "pairs": [],
+      "explanation": "Paret 'Å ena sidan... å andra sidan' är en klassisk svensk konstruktion för att belysa två sidor av ett mynt."
+    },
+    {
+      "id": "sv-u5-l2-q4",
+      "type": "matching",
+      "prompt": "Koppla sambandsorden till deras funktion i argumentationen:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Dessutom / Vidare",
+          "english": "Lägger till ytterligare ett stödjande argument i samma riktning"
+        },
+        {
+          "native": "Emellertid / Däremot",
+          "english": "Signalerar en kontrast, invändning eller motsats"
+        },
+        {
+          "native": "Följaktligen / Därför",
+          "english": "Visar en logisk slutsats eller orsak-verkan-effekt"
+        },
+        {
+          "native": "Sammanfattningsvis",
+          "english": "Knyter ihop resonemanget och upprepar tesen i avslutningen"
+        }
+      ],
+      "explanation": "Dessutom lägger till, emellertid markerar kontrast, följaktligen drar slutsatser och sammanfattningsvis knyter ihop."
+    },
+    {
+      "id": "sv-u5-l2-q5",
+      "type": "multiple_choice",
+      "prompt": "Vad innebär de tre retoriska övertygelsemedlen ethos, logos och pathos?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Ethos bygger trovärdighet, logos vädjar till förnuftet, pathos till känslorna",
+        "Ethos vädjar till känslorna, logos till trovärdigheten, pathos till förnuftet",
+        "Ethos är inledningen, logos argumenten och pathos avslutningen",
+        "De är tre typer av tal: hyllningstal, politiskt tal och försvarstal"
+      ],
+      "correctAnswer": "Ethos bygger trovärdighet, logos vädjar till förnuftet, pathos till känslorna",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Aristoteles tre appellformer utgör grunden för att övertyga läsare: trovärdighet (ethos), logiska sakskäl (logos) och empati/känsla (pathos)."
+    },
+    {
+      "id": "sv-u5-l2-q6",
+      "type": "audio_listen",
+      "prompt": "Lyssna och identifiera skribentens tes i anförandet:",
+      "phrase": "Skolan måste omgående införa en garanterad lästimme varje morgon. Vår förmåga till djupkoncentration hotas av korta digitala klipp.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Skolan måste införa en garanterad lästimme varje morgon",
+        "Skolan måste förbjuda mobiltelefoner under lektionerna",
+        "Eleverna behöver mer tid för läxor",
+        "Skolan bör införa en lästimme en gång i veckan"
+      ],
+      "correctAnswer": "Skolan måste införa en garanterad lästimme varje morgon",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Skribenten slår fast sin tes direkt: 'Skolan måste omgående införa en garanterad lästimme varje morgon.'"
+    },
+    {
+      "id": "sv-u5-l2-q7",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "För att ett argument ska vara bärkraftigt måste det vara både sant och ___ för tesen.",
+      "missingWord": "relevant",
+      "options": [
+        "relevant",
+        "utförligt",
+        "känslosamt",
+        "originellt"
+      ],
+      "correctAnswer": "relevant",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "I argumentationsanalys ställs två krav på argument: Hållbarhet (att påståendet är sant) och Relevans (att det faktiskt har med tesen att göra)."
+    },
+    {
+      "id": "sv-u5-l2-q8",
+      "type": "matching",
+      "prompt": "Para ihop dispositionens delar i en argumenterande uppsats i årskurs 9:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Inledning med tes",
+          "english": "Väcka intresse, presentera bakgrund och slå fast åsikten"
+        },
+        {
+          "native": "Argument 1 och 2",
+          "english": "Presentera de starkaste sakliga argumenten med bevis och exempel"
+        },
+        {
+          "native": "Motargument och bemötande",
+          "english": "Lyfta motståndarens invändning och sakligt motbevisa den"
+        },
+        {
+          "native": "Avslutning med uppmaning",
+          "english": "Sammanfatta huvudargumenten och rikta en kraftfull appell"
+        }
+      ],
+      "explanation": "Inledning med tes, starka argument, motargument med bemötande och en avslutning som sammanfattar."
+    }
+  ]
+}

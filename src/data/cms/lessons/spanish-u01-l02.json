@@ -1,0 +1,237 @@
+{
+  "language": "spanish",
+  "unit": "es-unit-1",
+  "order": 2,
+  "id": "es-u1-l2",
+  "title": "Lección 2: Presentaciones, Países, Nacionalidades y Números",
+  "description": "Aprende a indicar tu procedencia, expresar nacionalidades con concordancia de género y dominar los números del 0 al 100.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "es-u1-l2-q1",
+      "type": "scramble",
+      "prompt": "Put the words in order to say where someone is from:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Mi",
+        "profesor",
+        "es",
+        "de",
+        "Colombia."
+      ],
+      "correctTokens": [
+        "Mi",
+        "profesor",
+        "es",
+        "de",
+        "Colombia."
+      ],
+      "pairs": [],
+      "explanation": "'Mi profesor es de Colombia.' = My teacher is from Colombia. Origin uses 'ser + de + place'."
+    },
+    {
+      "id": "es-u1-l2-q2",
+      "type": "matching",
+      "prompt": "Match each country with its nationality (masculine form):",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "España",
+          "english": "español"
+        },
+        {
+          "native": "Alemania",
+          "english": "alemán"
+        },
+        {
+          "native": "Francia",
+          "english": "francés"
+        },
+        {
+          "native": "Japón",
+          "english": "japonés"
+        }
+      ],
+      "explanation": "España → español, Alemania (Germany) → alemán, Francia → francés, Japón → japonés. Nationalities are not capitalised in Spanish."
+    },
+    {
+      "id": "es-u1-l2-q3",
+      "type": "multiple_choice",
+      "prompt": "María was born in Mexico. What is her nationality?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Mexicana",
+        "Mexicano",
+        "Mexicanas",
+        "México"
+      ],
+      "correctAnswer": "Mexicana",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Nationalities agree with the person: a woman is 'mexicana', a man 'mexicano'. 'México' is the country."
+    },
+    {
+      "id": "es-u1-l2-q4",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Tengo ___ años y mi hermano tiene quince.",
+      "missingWord": "veinte",
+      "options": [
+        "veinte",
+        "veinti",
+        "veintes",
+        "vigésimo"
+      ],
+      "correctAnswer": "veinte",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Veinte' = 20. Spanish uses 'tener' (to have) for age: 'Tengo veinte años' = I am twenty (literally 'I have twenty years')."
+    },
+    {
+      "id": "es-u1-l2-q5",
+      "type": "scramble",
+      "prompt": "Put the numbers in order from smallest to largest:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "diez,",
+        "veinte,",
+        "treinta,",
+        "cuarenta."
+      ],
+      "correctTokens": [
+        "diez,",
+        "veinte,",
+        "treinta,",
+        "cuarenta."
+      ],
+      "pairs": [],
+      "explanation": "diez (10), veinte (20), treinta (30), cuarenta (40)."
+    },
+    {
+      "id": "es-u1-l2-q6",
+      "type": "multiple_choice",
+      "prompt": "Which letter is in the Spanish alphabet but not the English one?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Ñ / ñ",
+        "W / w",
+        "K / k",
+        "H / h"
+      ],
+      "correctAnswer": "Ñ / ñ",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ñ' (eñe) sounds like the 'ny' in 'canyon': España, mañana, niño."
+    },
+    {
+      "id": "es-u1-l2-q7",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Disculpe, ¿cómo se ___ su apellido? —G-A-R-C-Í-A.",
+      "missingWord": "deletrea",
+      "options": [
+        "deletrea",
+        "escribe",
+        "pronuncia",
+        "llama"
+      ],
+      "correctAnswer": "deletrea",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Deletrear' = to spell out letter by letter. '¿Cómo se deletrea su apellido?' = How do you spell your surname?"
+    },
+    {
+      "id": "es-u1-l2-q8",
+      "type": "matching",
+      "prompt": "Match the numbers written as words with their digits:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Doce",
+          "english": "12"
+        },
+        {
+          "native": "Quince",
+          "english": "15"
+        },
+        {
+          "native": "Cincuenta",
+          "english": "50"
+        },
+        {
+          "native": "Cien",
+          "english": "100"
+        }
+      ],
+      "explanation": "doce = 12, quince = 15, cincuenta = 50, cien = 100."
+    },
+    {
+      "id": "es-u1-l2-q9",
+      "type": "audio_listen",
+      "prompt": "Listen. What is Laura’s job?",
+      "phrase": "Soy Laura, soy médica y trabajo en el hospital central de Madrid.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "A doctor at a hospital",
+        "A teacher at a school",
+        "A lawyer at a law firm",
+        "A software engineer"
+      ],
+      "correctAnswer": "A doctor at a hospital",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Laura says 'soy médica y trabajo en el hospital central' = I'm a doctor and I work at the central hospital."
+    },
+    {
+      "id": "es-u1-l2-q10",
+      "type": "multiple_choice",
+      "prompt": "How do you ask someone where they are from, politely (using 'usted')?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "¿De dónde es usted?",
+        "¿De dónde eres tú?",
+        "¿Dónde estás?",
+        "¿Cómo te llamas?"
+      ],
+      "correctAnswer": "¿De dónde es usted?",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Usted' (formal 'you') takes the same verb form as 'él/ella': '¿De dónde es usted?' With a friend you'd say '¿De dónde eres?'."
+    }
+  ]
+}

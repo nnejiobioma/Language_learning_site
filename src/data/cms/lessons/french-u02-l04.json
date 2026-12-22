@@ -1,0 +1,465 @@
+{
+  "language": "french",
+  "unit": "fr-unit-2",
+  "order": 4,
+  "id": "fr-u2-l4",
+  "title": "Lesson 4: Family & Hobbies",
+  "description": "Describe family members, possessive adjectives (mon/ma/mes), and express favorite hobbies and sports.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "fr-u2-l4-q1",
+      "type": "matching",
+      "prompt": "Match immediate family members:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Le père",
+          "english": "Father"
+        },
+        {
+          "native": "La mère",
+          "english": "Mother"
+        },
+        {
+          "native": "Le frère",
+          "english": "Brother"
+        },
+        {
+          "native": "La sœur",
+          "english": "Sister"
+        }
+      ],
+      "explanation": "le père, la mère, le frère, la sœur. Together, parents are 'les parents'; brothers and sisters are 'les frères et sœurs'."
+    },
+    {
+      "id": "fr-u2-l4-q2",
+      "type": "matching",
+      "prompt": "Match extended family members:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Le grand-père",
+          "english": "Grandfather"
+        },
+        {
+          "native": "La grand-mère",
+          "english": "Grandmother"
+        },
+        {
+          "native": "L'oncle",
+          "english": "Uncle"
+        },
+        {
+          "native": "La tante",
+          "english": "Aunt"
+        }
+      ],
+      "explanation": "Grand-père and grand-mère both take a hyphen. 'L'oncle' and 'la tante' complete the extended family."
+    },
+    {
+      "id": "fr-u2-l4-q3",
+      "type": "multiple_choice",
+      "prompt": "Which possessive adjectives correspond to 'my' in French?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "mon (masc), ma (fem), mes (plural)",
+        "ton, ta, tes",
+        "son, sa, ses",
+        "notre, nos"
+      ],
+      "correctAnswer": "mon (masc), ma (fem), mes (plural)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Possessives agree with the possessed noun: 'mon frère', 'ma sœur', 'mes parents'."
+    },
+    {
+      "id": "fr-u2-l4-q4",
+      "type": "audio_listen",
+      "prompt": "Listen to the sentence. Who is being presented?",
+      "phrase": "Voici mon frère et ma sœur.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "My brother and my sister",
+        "My mother and my father",
+        "My uncle and my aunt",
+        "My cousins"
+      ],
+      "correctAnswer": "My brother and my sister",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Voici mon frère et ma sœur' means 'Here are my brother and my sister'."
+    },
+    {
+      "id": "fr-u2-l4-q5",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "C'est ___ amie Sophie. (She is my friend)",
+      "missingWord": "mon",
+      "options": [
+        "mon",
+        "ma",
+        "mes",
+        "sa"
+      ],
+      "correctAnswer": "mon",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Rule: Before a feminine noun starting with a vowel ('amie'), use 'mon' instead of 'ma' for sound flow!"
+    },
+    {
+      "id": "fr-u2-l4-q6",
+      "type": "multiple_choice",
+      "prompt": "Why do we say 'mon école' (my school) even though 'école' is feminine?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "To avoid two vowel sounds clashing ('ma école')",
+        "Because école is a masculine noun",
+        "Because école starts with a capital letter",
+        "Because possessives are always masculine"
+      ],
+      "correctAnswer": "To avoid two vowel sounds clashing ('ma école')",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Mon', 'ton', 'son' are used before feminine words starting with a vowel or silent h (mon école, ton amie, son histoire)."
+    },
+    {
+      "id": "fr-u2-l4-q7",
+      "type": "matching",
+      "prompt": "Match possessive adjectives for 'your' (informal):",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Ton",
+          "english": "Your (masculine singular)"
+        },
+        {
+          "native": "Ta",
+          "english": "Your (feminine singular)"
+        },
+        {
+          "native": "Tes",
+          "english": "Your (plural)"
+        },
+        {
+          "native": "Votre",
+          "english": "Your (formal or plural)"
+        }
+      ],
+      "explanation": "ton (masculine), ta (feminine), tes (plural) are for 'tu'. With 'vous', use votre (singular) and vos (plural)."
+    },
+    {
+      "id": "fr-u2-l4-q8",
+      "type": "audio_listen",
+      "prompt": "Listen to the hobby. What does the speaker enjoy doing?",
+      "phrase": "J'aime jouer au football.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Playing soccer / football",
+        "Playing the piano",
+        "Reading novels",
+        "Cooking dinner"
+      ],
+      "correctAnswer": "Playing soccer / football",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Jouer au football' means playing soccer."
+    },
+    {
+      "id": "fr-u2-l4-q9",
+      "type": "multiple_choice",
+      "prompt": "What is the key preposition difference between playing sports vs musical instruments with 'jouer'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'Jouer à' for sports/games (jouer au tennis); 'Jouer de' for instruments (jouer du piano)",
+        "There is no difference, both use 'avec'",
+        "'Jouer de' for sports; 'Jouer à' for music",
+        "Instruments require the verb 'faire'"
+      ],
+      "correctAnswer": "'Jouer à' for sports/games (jouer au tennis); 'Jouer de' for instruments (jouer du piano)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "French uses 'jouer à + sport' (au football) and 'jouer de + instrument' (du violon, de la guitare)."
+    },
+    {
+      "id": "fr-u2-l4-q10",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Elle joue ___ guitare tous les soirs.",
+      "missingWord": "de la",
+      "options": [
+        "de la",
+        "à la",
+        "du",
+        "au"
+      ],
+      "correctAnswer": "de la",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Musical instrument (feminine: la guitare) -> 'jouer de la guitare'."
+    },
+    {
+      "id": "fr-u2-l4-q11",
+      "type": "scramble",
+      "prompt": "Assemble: 'Mon passe-temps préféré est la lecture'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Mon",
+        "passe-temps",
+        "préféré",
+        "est",
+        "la",
+        "lecture"
+      ],
+      "correctTokens": [
+        "Mon",
+        "passe-temps",
+        "préféré",
+        "est",
+        "la",
+        "lecture"
+      ],
+      "pairs": [],
+      "explanation": "'Mon passe-temps préféré est la lecture' means 'My favorite hobby is reading'."
+    },
+    {
+      "id": "fr-u2-l4-q12",
+      "type": "matching",
+      "prompt": "Match hobbies with English:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Faire du vélo",
+          "english": "Cycling / Riding a bike"
+        },
+        {
+          "native": "Faire de la natation",
+          "english": "Swimming"
+        },
+        {
+          "native": "Regarder des films",
+          "english": "Watching movies"
+        },
+        {
+          "native": "Écouter de la musique",
+          "english": "Listening to music"
+        }
+      ],
+      "explanation": "'Faire du / de la' + activity: faire du vélo, faire de la natation. 'Écouter de la musique' = to listen to music."
+    },
+    {
+      "id": "fr-u2-l4-q13",
+      "type": "audio_listen",
+      "prompt": "Listen to the sentence. Who lives in Bordeaux?",
+      "phrase": "Mes parents habitent à Bordeaux.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "My parents",
+        "My grandparents",
+        "My cousins",
+        "My friends"
+      ],
+      "correctAnswer": "My parents",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Mes parents habitent à Bordeaux' means 'My parents live in Bordeaux'."
+    },
+    {
+      "id": "fr-u2-l4-q14",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Il a deux ___ : un fils et une fille.",
+      "missingWord": "enfants",
+      "options": [
+        "enfants",
+        "parents",
+        "frères",
+        "amis"
+      ],
+      "correctAnswer": "enfants",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Enfants' means children (a son and a daughter)."
+    },
+    {
+      "id": "fr-u2-l4-q15",
+      "type": "multiple_choice",
+      "prompt": "How do you say 'My husband' and 'My wife' in French?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Mon mari et ma femme",
+        "Mon homme et ma fille",
+        "Mon père et ma mère",
+        "Mon cousin et ma cousine"
+      ],
+      "correctAnswer": "Mon mari et ma femme",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Mon mari' is my husband and 'ma femme' is my wife."
+    },
+    {
+      "id": "fr-u2-l4-q16",
+      "type": "matching",
+      "prompt": "Match family relations:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Le fils",
+          "english": "Son"
+        },
+        {
+          "native": "La fille",
+          "english": "Daughter"
+        },
+        {
+          "native": "Le cousin",
+          "english": "Male cousin"
+        },
+        {
+          "native": "La cousine",
+          "english": "Female cousin"
+        }
+      ],
+      "explanation": "'La fille' means both 'the girl' and 'the daughter'. 'Le cousin' / 'la cousine' changes by gender."
+    },
+    {
+      "id": "fr-u2-l4-q17",
+      "type": "scramble",
+      "prompt": "Assemble: 'J'aime voyager et cuisiner'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "J'aime",
+        "voyager",
+        "et",
+        "cuisiner"
+      ],
+      "correctTokens": [
+        "J'aime",
+        "voyager",
+        "et",
+        "cuisiner"
+      ],
+      "pairs": [],
+      "explanation": "'J'aime voyager et cuisiner' means 'I like traveling and cooking'."
+    },
+    {
+      "id": "fr-u2-l4-q18",
+      "type": "audio_listen",
+      "prompt": "What is this question asking?",
+      "phrase": "Quel est ton loisir préféré ?",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "What is your favorite hobby?",
+        "What is your father's name?",
+        "Where do you work?",
+        "How many pets do you have?"
+      ],
+      "correctAnswer": "What is your favorite hobby?",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Loisir' is a synonym of hobby or pastime."
+    },
+    {
+      "id": "fr-u2-l4-q19",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Nous adorons nous promener en ___ (nature).",
+      "missingWord": "forêt",
+      "options": [
+        "forêt",
+        "bureau",
+        "cuisine",
+        "garage"
+      ],
+      "correctAnswer": "forêt",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Se promener en forêt' means walking in the forest/woods."
+    },
+    {
+      "id": "fr-u2-l4-q20",
+      "type": "multiple_choice",
+      "prompt": "Which possessive adjective is used for 'their' with plural nouns (e.g. 'their books')?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Leurs (leurs livres)",
+        "Leur",
+        "Ses",
+        "Nos"
+      ],
+      "correctAnswer": "Leurs (leurs livres)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Leurs' with an 's' is used for plural possessed nouns ('leurs enfants', 'leurs livres')."
+    }
+  ]
+}

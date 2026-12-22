@@ -1,0 +1,445 @@
+{
+  "language": "french",
+  "unit": "fr-unit-1",
+  "order": 3,
+  "id": "fr-u1-l3",
+  "title": "Lesson 3: Introducing Yourself & Others",
+  "description": "Introduce your name, ask for someone's identity, and spell your name in French.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "fr-u1-l3-q1",
+      "type": "multiple_choice",
+      "prompt": "How do you say 'My name is Lucas' in French?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Je m'appelle Lucas",
+        "J'appelle Lucas",
+        "Je suis appelé Lucas",
+        "Moi appelle Lucas"
+      ],
+      "correctAnswer": "Je m'appelle Lucas",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Je m'appelle…' (literally 'I call myself') is the normal way to give your name. 'J'appelle Lucas' means 'I'm calling Lucas'."
+    },
+    {
+      "id": "fr-u1-l3-q2",
+      "type": "audio_listen",
+      "prompt": "Listen to the question. What is being asked?",
+      "phrase": "Comment vous appelez-vous ?",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "What is your name? (formal)",
+        "Where do you live?",
+        "How old are you?",
+        "What do you do?"
+      ],
+      "correctAnswer": "What is your name? (formal)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Comment vous appelez-vous ?' is the formal question asking for someone's name."
+    },
+    {
+      "id": "fr-u1-l3-q3",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Bonjour, je ___ Marc.",
+      "missingWord": "m'appelle",
+      "options": [
+        "m'appelle",
+        "suis",
+        "t'appelles",
+        "ai"
+      ],
+      "correctAnswer": "m'appelle",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Je m'appelle Marc' means 'My name is Marc'."
+    },
+    {
+      "id": "fr-u1-l3-q4",
+      "type": "matching",
+      "prompt": "Match the introduction phrases:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Je m'appelle",
+          "english": "My name is"
+        },
+        {
+          "native": "Tu t'appelles comment ?",
+          "english": "What is your name? (informal)"
+        },
+        {
+          "native": "Enchanté / Enchantée",
+          "english": "Delighted / Nice to meet you"
+        },
+        {
+          "native": "Voici mon ami",
+          "english": "This is my friend"
+        }
+      ],
+      "explanation": "'Enchanté' is what a man says (or writes) on meeting someone; a woman writes 'Enchantée'. 'Voici' introduces a person or thing."
+    },
+    {
+      "id": "fr-u1-l3-q5",
+      "type": "multiple_choice",
+      "prompt": "What is the meaning of 'Enchanté' when meeting someone?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Nice to meet you / Delighted",
+        "Goodbye",
+        "I'm sorry",
+        "Please repeat"
+      ],
+      "correctAnswer": "Nice to meet you / Delighted",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Enchanté(e)' literally means enchanted/delighted to meet you."
+    },
+    {
+      "id": "fr-u1-l3-q6",
+      "type": "audio_listen",
+      "prompt": "Listen to the sentence. What polite phrase is this?",
+      "phrase": "C'est un plaisir de faire votre connaissance.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "It's a pleasure to make your acquaintance.",
+        "I have to leave now.",
+        "Could you please speak slower?",
+        "Do you speak English?"
+      ],
+      "correctAnswer": "It's a pleasure to make your acquaintance.",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'C'est un plaisir de faire votre connaissance' is an elegant formal introduction."
+    },
+    {
+      "id": "fr-u1-l3-q7",
+      "type": "scramble",
+      "prompt": "Assemble: 'Je m'appelle Marie et voici Paul'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Je",
+        "m'appelle",
+        "Marie",
+        "et",
+        "voici",
+        "Paul"
+      ],
+      "correctTokens": [
+        "Je",
+        "m'appelle",
+        "Marie",
+        "et",
+        "voici",
+        "Paul"
+      ],
+      "pairs": [],
+      "explanation": "'Je m'appelle Marie et voici Paul' means 'My name is Marie and this is Paul'."
+    },
+    {
+      "id": "fr-u1-l3-q8",
+      "type": "multiple_choice",
+      "prompt": "If a woman is writing 'Nice to meet you', how should she spell 'Enchanté'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Enchantée (with extra 'e')",
+        "Enchanté",
+        "Enchantés",
+        "Enchantement"
+      ],
+      "correctAnswer": "Enchantée (with extra 'e')",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "In writing, a female speaker adds an agreement 'e': 'Enchantée'."
+    },
+    {
+      "id": "fr-u1-l3-q9",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Comment ça s'___ ? (How do you spell that?)",
+      "missingWord": "écrit",
+      "options": [
+        "écrit",
+        "appelle",
+        "écoute",
+        "parle"
+      ],
+      "correctAnswer": "écrit",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Comment ça s'écrit ?' asks 'How is that written / spelled?'."
+    },
+    {
+      "id": "fr-u1-l3-q10",
+      "type": "audio_listen",
+      "prompt": "Listen to the sentence. What action is taking place?",
+      "phrase": "Je vous présente madame Dupont.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Introducing Mrs. Dupont to someone",
+        "Saying goodbye to Mrs. Dupont",
+        "Asking for Mrs. Dupont's address",
+        "Inviting Mrs. Dupont to lunch"
+      ],
+      "correctAnswer": "Introducing Mrs. Dupont to someone",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Je vous présente...' means 'I introduce to you / This is...'."
+    },
+    {
+      "id": "fr-u1-l3-q11",
+      "type": "matching",
+      "prompt": "Match identity terms with English:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Le prénom",
+          "english": "First name / Given name"
+        },
+        {
+          "native": "Le nom de famille",
+          "english": "Last name / Surname"
+        },
+        {
+          "native": "La signature",
+          "english": "Signature"
+        },
+        {
+          "native": "L'identité",
+          "english": "Identity"
+        }
+      ],
+      "explanation": "French forms ask for 'le nom' (surname) and 'le prénom' (first name) separately. 'Nom' on its own usually means surname."
+    },
+    {
+      "id": "fr-u1-l3-q12",
+      "type": "multiple_choice",
+      "prompt": "How do you ask someone to spell their surname in French?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Pouvez-vous épeler votre nom, s'il vous plaît ?",
+        "Pouvez-vous écrire votre adresse, s'il vous plaît ?",
+        "Pouvez-vous répéter votre âge, s'il vous plaît ?",
+        "Pouvez-vous appeler votre nom, s'il vous plaît ?"
+      ],
+      "correctAnswer": "Pouvez-vous épeler votre nom, s'il vous plaît ?",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "The verb 'épeler' means 'to spell out letter by letter'."
+    },
+    {
+      "id": "fr-u1-l3-q13",
+      "type": "scramble",
+      "prompt": "Arrange: 'Quel est votre nom de famille ?'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Quel",
+        "est",
+        "votre",
+        "nom",
+        "de",
+        "famille ?"
+      ],
+      "correctTokens": [
+        "Quel",
+        "est",
+        "votre",
+        "nom",
+        "de",
+        "famille ?"
+      ],
+      "pairs": [],
+      "explanation": "'Quel est votre nom de famille ?' asks 'What is your last name?'."
+    },
+    {
+      "id": "fr-u1-l3-q14",
+      "type": "audio_listen",
+      "prompt": "What is Thomas doing in this audio?",
+      "phrase": "Je m'appelle Thomas, T-H-O-M-A-S.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Stating and spelling his first name",
+        "Giving his phone number",
+        "Saying where he lives",
+        "Complaining about the weather"
+      ],
+      "correctAnswer": "Stating and spelling his first name",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Thomas states his name and spells each letter: T-H-O-M-A-S."
+    },
+    {
+      "id": "fr-u1-l3-q15",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Je te ___ mon collègue Alexandre.",
+      "missingWord": "présente",
+      "options": [
+        "présente",
+        "donne",
+        "appelle",
+        "écris"
+      ],
+      "correctAnswer": "présente",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Je te présente...' is used to introduce someone informally."
+    },
+    {
+      "id": "fr-u1-l3-q16",
+      "type": "multiple_choice",
+      "prompt": "How do you say 'He is called Pierre' in French?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Il s'appelle Pierre",
+        "Elle s'appelle Pierre",
+        "Je m'appelle Pierre",
+        "Tu t'appelles Pierre"
+      ],
+      "correctAnswer": "Il s'appelle Pierre",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Il s'appelle...' is the third person singular masculine ('He is called...')."
+    },
+    {
+      "id": "fr-u1-l3-q17",
+      "type": "matching",
+      "prompt": "Match subject pronouns with 's'appeler' conjugations:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Je",
+          "english": "m'appelle"
+        },
+        {
+          "native": "Tu",
+          "english": "t'appelles"
+        },
+        {
+          "native": "Il / Elle",
+          "english": "s'appelle"
+        },
+        {
+          "native": "Nous",
+          "english": "nous appelons"
+        }
+      ],
+      "explanation": "'s'appeler' doubles the l when the ending is silent: je m'appelle, tu t'appelles, il s'appelle. With nous and vous there is one l: nous nous appelons."
+    },
+    {
+      "id": "fr-u1-l3-q18",
+      "type": "audio_listen",
+      "prompt": "Listen to the phrase. What does it mean?",
+      "phrase": "Ravi de vous rencontrer !",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Delighted to meet you! / Pleased to meet you!",
+        "Thank you for the meal!",
+        "I need some assistance!",
+        "Where is the train station?"
+      ],
+      "correctAnswer": "Delighted to meet you! / Pleased to meet you!",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ravi de vous rencontrer !' expresses delight in meeting someone."
+    },
+    {
+      "id": "fr-u1-l3-q19",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Elles ___ Sophie et Camille.",
+      "missingWord": "s'appellent",
+      "options": [
+        "s'appellent",
+        "m'appelle",
+        "s'appelle",
+        "t'appelles"
+      ],
+      "correctAnswer": "s'appellent",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Third person plural feminine takes 's'appellent'."
+    },
+    {
+      "id": "fr-u1-l3-q20",
+      "type": "multiple_choice",
+      "prompt": "Which answer correctly answers 'Qui est-ce ?' (Who is this?)?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "C'est mon ami Nicolas.",
+        "Il est cinq heures.",
+        "Il fait beau.",
+        "Merci beaucoup."
+      ],
+      "correctAnswer": "C'est mon ami Nicolas.",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'C'est mon ami Nicolas' (This is my friend Nicolas) directly identifies a person."
+    }
+  ]
+}

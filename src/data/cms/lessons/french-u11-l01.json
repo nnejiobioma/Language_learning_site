@@ -1,0 +1,196 @@
+{
+  "language": "french",
+  "unit": "fr-unit-11",
+  "order": 1,
+  "id": "fr-u11-l1",
+  "title": "Lesson 1: The French Job Interview & CV",
+  "description": "Articulate work experience, competencies, motivation letters, and answer interview questions with poise.",
+  "xp": 30,
+  "questions": [
+    {
+      "id": "fr-u11-l1-q1",
+      "type": "matching",
+      "prompt": "Match French professional recruitment terms with English:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Un entretien d'embauche",
+          "english": "A job interview"
+        },
+        {
+          "native": "La lettre de motivation",
+          "english": "Cover letter"
+        },
+        {
+          "native": "Le curriculum vitae (CV)",
+          "english": "Resume / CV"
+        },
+        {
+          "native": "Les compétences clés",
+          "english": "Key skills / competencies"
+        }
+      ],
+      "explanation": "'Un entretien d'embauche' is a job interview; 'la lettre de motivation' is the cover letter that goes with your CV."
+    },
+    {
+      "id": "fr-u11-l1-q2",
+      "type": "multiple_choice",
+      "prompt": "How do you state: 'I have five years of experience in project management'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "J'ai cinq ans d'expérience en gestion de projet",
+        "Je suis cinq années expérimenté gestion",
+        "J'ai fait cinq ans pour les projets",
+        "Mon travail est cinq ans projet"
+      ],
+      "correctAnswer": "J'ai cinq ans d'expérience en gestion de projet",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'J'ai cinq ans d'expérience en...' is the professional standard formula."
+    },
+    {
+      "id": "fr-u11-l1-q3",
+      "type": "audio_listen",
+      "prompt": "Listen to the recruiter's question. What are they inquiring about?",
+      "phrase": "Quels sont vos principaux points forts et vos axes d'amélioration ?",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Main strengths and areas for improvement",
+        "Salary expectations and vacation days",
+        "Commute duration and transport preference",
+        "University graduation year"
+      ],
+      "correctAnswer": "Main strengths and areas for improvement",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Points forts' = strengths; 'axes d'amélioration' = areas for improvement."
+    },
+    {
+      "id": "fr-u11-l1-q4",
+      "type": "scramble",
+      "prompt": "Assemble: 'Je suis dynamique, rigoureux et autonome'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Je",
+        "suis",
+        "dynamique,",
+        "rigoureux",
+        "et",
+        "autonome"
+      ],
+      "correctTokens": [
+        "Je",
+        "suis",
+        "dynamique,",
+        "rigoureux",
+        "et",
+        "autonome"
+      ],
+      "pairs": [],
+      "explanation": "'Je suis dynamique, rigoureux et autonome' highlights key professional qualities."
+    },
+    {
+      "id": "fr-u11-l1-q5",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Je vous remercie de l'intérêt que vous porterez à ma ___.",
+      "missingWord": "candidature",
+      "options": [
+        "candidature",
+        "candidat",
+        "carrière",
+        "congé"
+      ],
+      "correctAnswer": "candidature",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Votre candidature' = your application. This sentence is a classic ending for a cover letter."
+    },
+    {
+      "id": "fr-u11-l1-q6",
+      "type": "multiple_choice",
+      "prompt": "Which closing is right for a French cover letter?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées.",
+        "Bien à toi,",
+        "Amitiés,",
+        "Gros bisous,"
+      ],
+      "correctAnswer": "Je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées.",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Cover letters use the formal 'vous' formula. 'Bien à toi' and 'Amitiés' are for people you know; 'bisous' only for close friends."
+    },
+    {
+      "id": "fr-u11-l1-q7",
+      "type": "audio_listen",
+      "prompt": "Listen. What kind of job is it?",
+      "phrase": "Le poste est à pourvoir immédiatement, en CDI, à temps plein.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Permanent, full-time, starting now",
+        "Fixed-term, full-time, starting now",
+        "Permanent, part-time, starting now",
+        "Permanent, full-time, starting next year"
+      ],
+      "correctAnswer": "Permanent, full-time, starting now",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'À pourvoir immédiatement' = to be filled now; 'CDI' = permanent contract; 'à temps plein' = full-time."
+    },
+    {
+      "id": "fr-u11-l1-q8",
+      "type": "matching",
+      "prompt": "Match the employment terms with their English meaning:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "un CDI",
+          "english": "A permanent contract"
+        },
+        {
+          "native": "un CDD",
+          "english": "A fixed-term contract"
+        },
+        {
+          "native": "un stage",
+          "english": "An internship"
+        },
+        {
+          "native": "la période d'essai",
+          "english": "The probation period"
+        }
+      ],
+      "explanation": "CDI = contrat à durée indéterminée; CDD = contrat à durée déterminée. A stage is usually done during studies."
+    }
+  ]
+}

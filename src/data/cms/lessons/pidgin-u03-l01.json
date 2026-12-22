@@ -1,0 +1,437 @@
+{
+  "language": "pidgin",
+  "unit": "p-unit-3",
+  "order": 1,
+  "id": "p-u3-l1",
+  "title": "Lesson 1: Post-Nominal Pluralization Dem",
+  "description": "Learn how Nigerian Pidgin forms plurals using the post-nominal marker 'dem' and uses reduplication for descriptive distribution.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "p-u3-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "How is the plural form of nouns created in standard Nigerian Pidgin?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "By placing 'dem' immediately after the noun ('book dem', 'boy dem')",
+        "By adding an '-s' or '-es' suffix like English",
+        "By doubling the first consonant",
+        "By adding 'many' before every noun without exception"
+      ],
+      "correctAnswer": "By placing 'dem' immediately after the noun ('book dem', 'boy dem')",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Nigerian Pidgin does not use plural inflections like '-s'. Instead, it uses the post-nominal marker 'dem' (e.g. 'pikin dem' = children)."
+    },
+    {
+      "id": "p-u3-l1-q2",
+      "type": "multiple_choice",
+      "prompt": "In standard Nigerian Pidgin, how are collective groups or communities referred to when describing people?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'Our people' or 'Village people'",
+        "'People of ours'",
+        "'Our peoples'",
+        "'We folk dem'"
+      ],
+      "correctAnswer": "'Our people' or 'Village people'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "In standard Nigerian Pidgin, collective categories and community groups are formed using 'people' (e.g. 'our people', 'village people') or 'dem' (e.g. 'teacher dem')."
+    },
+    {
+      "id": "p-u3-l1-q3",
+      "type": "multiple_choice",
+      "prompt": "What does reduplication like 'fine-fine' or 'big-big' express in Nigerian Pidgin?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Plurality, intensity, or variety across items ('all kinds of beautiful / big things')",
+        "Diminution (making something smaller)",
+        "Negation (meaning not fine)",
+        "Past tense"
+      ],
+      "correctAnswer": "Plurality, intensity, or variety across items ('all kinds of beautiful / big things')",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Reduplication functions distributively and intensively: 'fine-fine cloth' = various lovely clothes."
+    },
+    {
+      "id": "p-u3-l1-q4",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: 'Call all the teacher _____ (plural marker) make they come.'",
+      "phrase": "",
+      "sentence": "Call all the teacher ___ (plural marker) make they come.",
+      "missingWord": "dem",
+      "options": [
+        "dem",
+        "s",
+        "plural",
+        "many"
+      ],
+      "correctAnswer": "dem",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Teacher dem' = the teachers."
+    },
+    {
+      "id": "p-u3-l1-q5",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: 'We dey for _____ (different kinds of) country.'",
+      "phrase": "",
+      "sentence": "We dey for ___ (different kinds of) country.",
+      "missingWord": "different-different",
+      "options": [
+        "different-different",
+        "different dem",
+        "diff-diff",
+        "plenty"
+      ],
+      "correctAnswer": "different-different",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Standard literary text: 'We dey for different-different country, we de talk different-different language'."
+    },
+    {
+      "id": "p-u3-l1-q6",
+      "type": "multiple_choice",
+      "prompt": "What does 'The pikin dem dey play ball' mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "The children are playing soccer",
+        "A single child bought a ball",
+        "The ball is broken",
+        "The father is playing with his child"
+      ],
+      "correctAnswer": "The children are playing soccer",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Pikin dem' = children; 'dey play ball' = are playing soccer."
+    },
+    {
+      "id": "p-u3-l1-q7",
+      "type": "multiple_choice",
+      "prompt": "If someone says 'E pack plenty sweet-sweet mango', what does 'sweet-sweet' imply?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Every single mango was exceptionally delicious and sweet",
+        "The mangoes had sugar artificially added to them",
+        "The mangoes were sour and unripe",
+        "There was only one small mango"
+      ],
+      "correctAnswer": "Every single mango was exceptionally delicious and sweet",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Adjectival reduplication distributes the sweetness across all the individual fruits."
+    },
+    {
+      "id": "p-u3-l1-q8",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: 'The student _____ (plural) don pass their exam.'",
+      "phrase": "",
+      "sentence": "The student ___ (plural) don pass their exam.",
+      "missingWord": "dem",
+      "options": [
+        "dem",
+        "s",
+        "them",
+        "all"
+      ],
+      "correctAnswer": "dem",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Student dem' indicates the group of students."
+    },
+    {
+      "id": "p-u3-l1-q9",
+      "type": "multiple_choice",
+      "prompt": "Can a numeral make the plural explicit without 'dem', as in 'tree book'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Yes, when a cardinal number precedes the noun, 'dem' is optional ('tree book' or 'the tree book dem')",
+        "No, 'dem' is strictly forbidden with numbers",
+        "No, you must always add an English '-s'",
+        "Only on Fridays"
+      ],
+      "correctAnswer": "Yes, when a cardinal number precedes the noun, 'dem' is optional ('tree book' or 'the tree book dem')",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Numerals alone ('tree book') can carry plurality, but 'dem' may be added for definite specificity ('the tree book dem')."
+    },
+    {
+      "id": "p-u3-l1-q10",
+      "type": "multiple_choice",
+      "prompt": "What does 'quick-quick' mean in 'Make we go quick-quick'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Very rapidly / without delay",
+        "Slowly like a tortoise",
+        "Quietly without noise",
+        "Later in the evening"
+      ],
+      "correctAnswer": "Very rapidly / without delay",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Adverbial reduplication reinforces speed and urgency."
+    },
+    {
+      "id": "p-u3-l1-q11",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: 'Buy me two _____ (fresh) orange for road.'",
+      "phrase": "",
+      "sentence": "Buy me two ___ (fresh) orange for road.",
+      "missingWord": "fresh-fresh",
+      "options": [
+        "fresh-fresh",
+        "fresh dem",
+        "freshly",
+        "freshest"
+      ],
+      "correctAnswer": "fresh-fresh",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Fresh-fresh orange' emphasizes freshness across the items."
+    },
+    {
+      "id": "p-u3-l1-q12",
+      "type": "multiple_choice",
+      "prompt": "In Pidgin, how do you express associative plurality, like 'Chidi and his friends/family'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'Chidi dem'",
+        "'Chidi and all'",
+        "'The Chidis'",
+        "'Group of Chidi'"
+      ],
+      "correctAnswer": "'Chidi dem'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'[Name] dem' is associative plural meaning that person together with their peers or household."
+    },
+    {
+      "id": "p-u3-l1-q13",
+      "type": "multiple_choice",
+      "prompt": "What does 'small-small' mean in 'Take am small-small'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Gradually, gently, or step by step",
+        "In miniature pieces",
+        "Throw it away",
+        "Drink it all at once"
+      ],
+      "correctAnswer": "Gradually, gently, or step by step",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Small-small' means bit by bit, gradually, or taking caution."
+    },
+    {
+      "id": "p-u3-l1-q14",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: 'The woman _____ (plural) dey cook for party.'",
+      "phrase": "",
+      "sentence": "The woman ___ (plural) dey cook for party.",
+      "missingWord": "dem",
+      "options": [
+        "dem",
+        "s",
+        "people",
+        "group"
+      ],
+      "correctAnswer": "dem",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Woman dem' is the plural form for women."
+    },
+    {
+      "id": "p-u3-l1-q15",
+      "type": "scramble",
+      "prompt": "Arrange the words to say: 'We speak different languages as one people.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "We",
+        "dey",
+        "talk",
+        "different-different",
+        "language",
+        "as",
+        "one",
+        "people"
+      ],
+      "correctTokens": [
+        "We",
+        "dey",
+        "talk",
+        "different-different",
+        "language",
+        "as",
+        "one",
+        "people"
+      ],
+      "pairs": [],
+      "explanation": "Reduplication (different-different) shows variety: many different languages."
+    },
+    {
+      "id": "p-u3-l1-q16",
+      "type": "scramble",
+      "prompt": "Arrange the words to say: 'The children have gone to the house.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "don",
+        "house",
+        "go",
+        "The",
+        "dem",
+        "pikin"
+      ],
+      "correctTokens": [
+        "The",
+        "pikin",
+        "dem",
+        "don",
+        "go",
+        "house"
+      ],
+      "pairs": [],
+      "explanation": "'The pikin dem don go house' uses post-nominal 'dem'."
+    },
+    {
+      "id": "p-u3-l1-q17",
+      "type": "matching",
+      "prompt": "Match the singular Pidgin noun to its plural post-nominal form:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Pikin dem (children)",
+          "english": "Pikin (child)"
+        },
+        {
+          "native": "Motor dem (cars)",
+          "english": "Motor (car)"
+        },
+        {
+          "native": "Book dem (books)",
+          "english": "Book (book)"
+        },
+        {
+          "native": "Friend dem (friends)",
+          "english": "Friend (friend)"
+        }
+      ],
+      "explanation": "Pluralization with post-nominal 'dem'."
+    },
+    {
+      "id": "p-u3-l1-q18",
+      "type": "matching",
+      "prompt": "Match the reduplicated Pidgin term with its communicative nuance:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Thoroughly / deeply",
+          "english": "Well-well"
+        },
+        {
+          "native": "Urgent / rapid speed",
+          "english": "Quick-quick"
+        },
+        {
+          "native": "Gradually / gently",
+          "english": "Small-small"
+        },
+        {
+          "native": "Assorted variety",
+          "english": "Different-different"
+        }
+      ],
+      "explanation": "Core reduplicative patterns."
+    },
+    {
+      "id": "p-u3-l1-q19",
+      "type": "audio_listen",
+      "prompt": "Listen to the audio text: 'All the elder dem don enter palace.' Who entered the palace?",
+      "phrase": "All the elder dem don enter palace.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "All the elders have entered the palace",
+        "Only one elderly person entered",
+        "A small child entered the palace",
+        "The palace is completely empty"
+      ],
+      "correctAnswer": "All the elders have entered the palace",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Elder dem' = the elders; 'don enter' = have entered."
+    },
+    {
+      "id": "p-u3-l1-q20",
+      "type": "audio_listen",
+      "prompt": "Listen to the audio text: 'Bring those clean-clean cup dem come.' Which cups should be brought?",
+      "phrase": "Bring those clean-clean cup dem come.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "The sparkling clean cups",
+        "The dirty cups from yesterday",
+        "The broken clay pots",
+        "Only one plastic bottle"
+      ],
+      "correctAnswer": "The sparkling clean cups",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Clean-clean cup dem' = the clean cups (plural & intensive)."
+    }
+  ]
+}

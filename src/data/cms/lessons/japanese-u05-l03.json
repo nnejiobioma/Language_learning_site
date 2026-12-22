@@ -1,0 +1,184 @@
+{
+  "language": "japanese",
+  "unit": "ja-unit-5",
+  "order": 3,
+  "id": "ja-u5-l3",
+  "title": "Lesson 5.3: 意見文と小論文のレトリック (Argumentative Essay Conventions)",
+  "description": "常体（だ・である調）の徹底、客観的論述法、根拠の提示、大学入試小論文の書き方。",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "ja-u5-l3-q1",
+      "type": "multiple_choice",
+      "prompt": "学術論文や小論文、新聞の社説で必須とされる文体（スタイル）はどれですか？",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "「だ・である調」（常体・客観体）",
+        "「です・ます調」（敬体・会話体）",
+        "古文・漢文訓読体",
+        "体言止めのみで構成される文体"
+      ],
+      "correctAnswer": "「だ・である調」（常体・客観体）",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "学術論文、論説文、大学小論文では、主観的な感情を排し客観的論理性を示すため、例外なく「だ・である調（常体）」で書くことが絶対規則です。"
+    },
+    {
+      "id": "ja-u5-l3-q2",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "本稿の目的は、AIの導入が雇用構造に与える影響を多角的に ___ ことである。",
+      "missingWord": "考察する",
+      "options": [
+        "考察する",
+        "お話しする",
+        "見てあげる",
+        "聞きたがる"
+      ],
+      "correctAnswer": "考察する",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "論文で深く客観的に分析・検討することを表す学術語彙は「考察する (kōsatsu suru)」です。"
+    },
+    {
+      "id": "ja-u5-l3-q3",
+      "type": "scramble",
+      "prompt": "小論文の論理的な文を作ってください：",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "以上の",
+        "理由から、",
+        "私は",
+        "制度改革に",
+        "強く",
+        "賛成する。"
+      ],
+      "correctTokens": [
+        "以上の",
+        "理由から、",
+        "私は",
+        "制度改革に",
+        "強く",
+        "賛成する。"
+      ],
+      "pairs": [],
+      "explanation": "小論文の結論：以上の理由から＝for the reasons above。"
+    },
+    {
+      "id": "ja-u5-l3-q4",
+      "type": "matching",
+      "prompt": "会話表現とそれに対応する小論文の学術的表現を結びつけてください：",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "とても（会話）",
+          "english": "極めて / 著しく（学術）"
+        },
+        {
+          "native": "だから（会話）",
+          "english": "したがって / それゆえに（学術）"
+        },
+        {
+          "native": "いろんな（会話）",
+          "english": "多様な / 様々な（学術）"
+        },
+        {
+          "native": "〜と思う（会話）",
+          "english": "〜と考えられる / 〜と推察される（学術）"
+        }
+      ],
+      "explanation": "小論文では話し言葉を書き言葉に変えます：とても → 極めて、だから → したがって、いろんな → 様々な、〜と思う → 〜と考えられる。"
+    },
+    {
+      "id": "ja-u5-l5-q5",
+      "type": "audio_listen",
+      "prompt": "音声の文が伝えている論理的な主張として正しいものを選んでください：",
+      "phrase": "かんきょうもんだいは、いっこくのどりょくだけではかいけつしえない。",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "環境問題は一つの国の努力だけでは解決できない",
+        "環境問題はもう解決した",
+        "一つの国で簡単に解決できる",
+        "環境対策は必要ない"
+      ],
+      "correctAnswer": "環境問題は一つの国の努力だけでは解決できない",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "「〜しえない」＝〜することができない（硬い言い方）。"
+    },
+    {
+      "id": "ja-u5-l3-q6",
+      "type": "multiple_choice",
+      "prompt": "小論文で自分の意見を主張する際、避けるべきNG表現はどれですか？",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "「〜だと思います」「〜かもしれません」",
+        "「〜と考えられる」",
+        "「したがって」",
+        "「具体的には〜が挙げられる」"
+      ],
+      "correctAnswer": "「〜だと思います」「〜かもしれません」",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "小論文では「思います」「かもしれません」のような曖昧な表現は避けます。"
+    },
+    {
+      "id": "ja-u5-l3-q7",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "確かに反対意見にも一理ある。___ 、長期的な視点に立てば改革は不可避である。",
+      "missingWord": "だが",
+      "options": [
+        "だが",
+        "だから",
+        "そこで",
+        "つまり"
+      ],
+      "correctAnswer": "だが",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "相手の意見に一定の理解を示した（譲歩した）直後に、自分の本質的主張を切り出す逆接「だが (However)」が適切です。"
+    },
+    {
+      "id": "ja-u5-l3-q8",
+      "type": "audio_listen",
+      "prompt": "学術結論の音声が示している評価として正しいものを選んでください：",
+      "phrase": "このぎろんは、こんごのせいさくけっていにおいてきわめてじゅうようなしさをふくんでいる。",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "この議論は今後の政策決定に重要なヒントを与える",
+        "この議論には価値がない",
+        "政策決定を延期すべきだ",
+        "これまでの議論は無効だ"
+      ],
+      "correctAnswer": "この議論は今後の政策決定に重要なヒントを与える",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "「示唆」＝ヒント、指針。"
+    }
+  ]
+}

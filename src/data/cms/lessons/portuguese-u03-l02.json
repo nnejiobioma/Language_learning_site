@@ -1,0 +1,198 @@
+{
+  "language": "portuguese",
+  "unit": "pt-unit-2",
+  "order": 2,
+  "id": "pt-u1-l7",
+  "title": "Lesson 2.2: A Rotina na Empresa",
+  "description": "Working hours, shifts, breaks and the workplace. Reflexive verbs (levantar-se, deslocar-se).",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "pt-u2-l2-q1",
+      "type": "multiple_choice",
+      "prompt": "What is the normal maximum working week for most private-sector workers in Portugal?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "40 hours (8 hours a day)",
+        "35 hours (7 hours a day)",
+        "45 hours (9 hours a day)",
+        "48 hours (8 hours, 6 days)"
+      ],
+      "correctAnswer": "40 hours (8 hours a day)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "The Labour Code sets a normal limit of 8 hours a day and 40 hours a week. Many public-sector workers have 35 hours."
+    },
+    {
+      "id": "pt-u2-l2-q2",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Eu ___ às seis da manhã todos os dias para apanhar o primeiro comboio.",
+      "missingWord": "levanto-me",
+      "options": [
+        "levanto-me",
+        "me levanto",
+        "levanta-se",
+        "levantamos"
+      ],
+      "correctAnswer": "levanto-me",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "In European Portuguese, the pronoun goes after the verb in a simple statement: 'levanto-me' (I get up). 'Me levanto' is Brazilian usage."
+    },
+    {
+      "id": "pt-u2-l2-q3",
+      "type": "scramble",
+      "prompt": "Put the words in order: ‘He goes to the factory by metro.’",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Ele",
+        "desloca-se",
+        "de",
+        "metro",
+        "para",
+        "a",
+        "fábrica."
+      ],
+      "correctTokens": [
+        "Ele",
+        "desloca-se",
+        "de",
+        "metro",
+        "para",
+        "a",
+        "fábrica."
+      ],
+      "pairs": [],
+      "explanation": "'Ele desloca-se de metro para a fábrica.' Transport takes 'de': de metro, de autocarro, de comboio."
+    },
+    {
+      "id": "pt-u2-l2-q4",
+      "type": "matching",
+      "prompt": "Match each shift with its hours:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Turno da manhã",
+          "english": "08:00–16:00"
+        },
+        {
+          "native": "Turno da tarde",
+          "english": "16:00–00:00"
+        },
+        {
+          "native": "Turno da noite",
+          "english": "00:00–08:00"
+        },
+        {
+          "native": "Pausa de almoço",
+          "english": "A 1–2 hour lunch break"
+        }
+      ],
+      "explanation": "Night work usually earns extra pay (subsídio noturno)."
+    },
+    {
+      "id": "pt-u2-l2-q5",
+      "type": "multiple_choice",
+      "prompt": "What do you call recording your arrival and departure at work?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Picar o ponto",
+        "Bater à porta",
+        "Assinar o contrato",
+        "Tirar a senha"
+      ],
+      "correctAnswer": "Picar o ponto",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Picar o ponto' = to clock in / out. 'Tirar a senha' is taking a queue ticket."
+    },
+    {
+      "id": "pt-u2-l2-q6",
+      "type": "audio_listen",
+      "prompt": "Listen to the supervisor. What is the lunch rule?",
+      "phrase": "Todos os trabalhadores têm direito a uma hora de pausa para refeição entre o meio-dia e as duas da tarde no refeitório da empresa.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "One hour for lunch between 12:00 and 14:00 in the canteen",
+        "Two hours for lunch between 12:00 and 14:00",
+        "One hour for lunch between 13:00 and 15:00",
+        "Thirty minutes for lunch at the workstation"
+      ],
+      "correctAnswer": "One hour for lunch between 12:00 and 14:00 in the canteen",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Uma hora de pausa para refeição entre o meio-dia e as duas da tarde no refeitório' = one hour for a meal between noon and 2 pm in the canteen."
+    },
+    {
+      "id": "pt-u2-l2-q7",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Os operários ___ no balneário antes de iniciarem o trabalho na linha.",
+      "missingWord": "fardam-se",
+      "options": [
+        "fardam-se",
+        "farda-se",
+        "fardamo-nos",
+        "fardar-se"
+      ],
+      "correctAnswer": "fardam-se",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Fardar-se' = to put on your uniform. With 'os operários' (they) the form is 'fardam-se'."
+    },
+    {
+      "id": "pt-u2-l2-q8",
+      "type": "matching",
+      "prompt": "Match each workplace area with what it is for:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Balneários",
+          "english": "Vestiários para troca de roupa e cacifos"
+        },
+        {
+          "native": "Refeitório",
+          "english": "Zona de alimentação equipada com micro-ondas"
+        },
+        {
+          "native": "Armazém",
+          "english": "Guarda e expedição de mercadorias"
+        },
+        {
+          "native": "Gabinete de RH",
+          "english": "Gestão de contratos e folhas de pagamento"
+        }
+      ],
+      "explanation": "'Balneário' = changing room; 'refeitório' = canteen; 'armazém' = warehouse; 'RH' = recursos humanos (HR)."
+    }
+  ]
+}

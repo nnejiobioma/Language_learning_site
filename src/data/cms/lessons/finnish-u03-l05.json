@@ -1,0 +1,236 @@
+{
+  "language": "finnish",
+  "unit": "fi-unit-3",
+  "order": 5,
+  "id": "fi-u3-review",
+  "title": "Unit 3 Review: Routines & Verb Types Checkpoint",
+  "description": "Checkpoint reviewing Finnish verb types 1–5, direct object rules (accusative vs partitive), hobbies, and apartment living.",
+  "xp": 50,
+  "questions": [
+    {
+      "id": "fi-u3-rev-q1",
+      "type": "multiple_choice",
+      "prompt": "To which verb type does 'syödä' (to eat) belong?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Verb Type 2 (-da/-dä)",
+        "Verb Type 1 (-a/-ä)",
+        "Verb Type 3 (-lla/-llä)",
+        "Verb Type 4 (-ata/-ätä)"
+      ],
+      "correctAnswer": "Verb Type 2 (-da/-dä)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Verb Type 2 verbs end in -da/-dä with stem drop: 'syödä' -> 'minä syön'."
+    },
+    {
+      "id": "fi-u3-rev-q2",
+      "type": "matching",
+      "prompt": "Match infinitives with their 'minä' (I) present forms:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Puhua",
+          "english": "Puhun (I speak)"
+        },
+        {
+          "native": "Juoda",
+          "english": "Juon (I drink)"
+        },
+        {
+          "native": "Tulla",
+          "english": "Tulen (I come)"
+        },
+        {
+          "native": "Herätä",
+          "english": "Herään (I wake up)"
+        }
+      ],
+      "explanation": "The minä form ends in -n: puhun, juon, tulen, herään."
+    },
+    {
+      "id": "fi-u3-rev-q3",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Luen illalla hyvän ___.",
+      "missingWord": "kirjan",
+      "options": [
+        "kirjan",
+        "kirjaa",
+        "kirja",
+        "kirjassa"
+      ],
+      "correctAnswer": "kirjan",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "A completed action on a countable direct object takes the genitive-accusative: 'Luen kirjan'."
+    },
+    {
+      "id": "fi-u3-rev-q4",
+      "type": "multiple_choice",
+      "prompt": "Why does 'En osta autoa' use the partitive 'autoa'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Direct objects in negative sentences MUST be partitive",
+        "Because auto is an expensive object",
+        "Because of vowel harmony",
+        "Because it's past tense"
+      ],
+      "correctAnswer": "Direct objects in negative sentences MUST be partitive",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "The direct object of ANY negative sentence is always in the partitive case."
+    },
+    {
+      "id": "fi-u3-rev-q5",
+      "type": "scramble",
+      "prompt": "Assemble: 'I wake up at seven o'clock'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Herään",
+        "kello",
+        "seitsemän",
+        "aamulla",
+        "illalla"
+      ],
+      "correctTokens": [
+        "Herään",
+        "kello",
+        "seitsemän",
+        "aamulla"
+      ],
+      "pairs": [],
+      "explanation": "'Herään kello seitsemän aamulla' means 'I wake up at seven in the morning'."
+    },
+    {
+      "id": "fi-u3-rev-q6",
+      "type": "audio_listen",
+      "prompt": "Listen to the statement and select what hobby it describes:",
+      "phrase": "Harrastan uintia",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "I do swimming",
+        "I play guitar",
+        "I do running",
+        "I read novels"
+      ],
+      "correctAnswer": "I do swimming",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Harrastaa' takes the partitive: 'Harrastan uintia' (I do swimming / My hobby is swimming)."
+    },
+    {
+      "id": "fi-u3-rev-q7",
+      "type": "matching",
+      "prompt": "Match Finnish hobbies with English:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Hiihdän talvella",
+          "english": "I ski in the winter"
+        },
+        {
+          "native": "Pelaan jalkapalloa",
+          "english": "I play football"
+        },
+        {
+          "native": "Käyn kuntosalilla",
+          "english": "I go to the gym"
+        },
+        {
+          "native": "Soitan pianoa",
+          "english": "I play the piano"
+        }
+      ],
+      "explanation": "Pelata and soittaa take the partitive: pelaan jalkapalloa, soitan pianoa."
+    },
+    {
+      "id": "fi-u3-rev-q8",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Kissa nukkuu sängyn ___.",
+      "missingWord": "alla",
+      "options": [
+        "alla",
+        "päällä",
+        "takana",
+        "edessä"
+      ],
+      "correctAnswer": "alla",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Sängyn alla' means 'under the bed'."
+    },
+    {
+      "id": "fi-u3-rev-q9",
+      "type": "multiple_choice",
+      "prompt": "What does 'Asun kerrostalossa kolmannessa kerroksessa' mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "I live in an apartment building on the 3rd floor",
+        "I live in a wooden detached house",
+        "I live on the ground floor with a garden",
+        "I rent a shared room"
+      ],
+      "correctAnswer": "I live in an apartment building on the 3rd floor",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Kerrostalossa' = apartment building; 'kolmannessa kerroksessa' = on the 3rd floor."
+    },
+    {
+      "id": "fi-u3-rev-q10",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'We eat dinner together on Sundays.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Syömme",
+        "päivällistä",
+        "yhdessä",
+        "sunnuntaisin."
+      ],
+      "correctTokens": [
+        "Syömme",
+        "päivällistä",
+        "yhdessä",
+        "sunnuntaisin."
+      ],
+      "pairs": [],
+      "explanation": "Sunnuntaisin = on Sundays (the -isin ending means 'every')."
+    }
+  ]
+}

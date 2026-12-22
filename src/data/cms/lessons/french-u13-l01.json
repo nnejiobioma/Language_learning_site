@@ -1,0 +1,186 @@
+{
+  "language": "french",
+  "unit": "fr-unit-13",
+  "order": 1,
+  "id": "fr-u13-l1",
+  "title": "Lesson 1: The Conditionnel Présent & Polite Requests",
+  "description": "Master polite formula ('Je voudrais', 'Pourriez-vous') and hypothetical 'Si' clauses (Si + Imparfait -> Conditionnel).",
+  "xp": 30,
+  "questions": [
+    {
+      "id": "fr-u13-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "What is the correct conditional formula for 'If I had time, I would travel around the world'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Si j'avais le temps, je ferais le tour du monde",
+        "Si j'ai le temps, je ferais",
+        "Si j'aurais le temps, je fais",
+        "Si j'avais le temps, j'ai fait"
+      ],
+      "correctAnswer": "Si j'avais le temps, je ferais le tour du monde",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "The rule is: Si + Imparfait ('avais') -> Conditionnel présent ('ferais')."
+    },
+    {
+      "id": "fr-u13-l1-q2",
+      "type": "matching",
+      "prompt": "Match polite Conditionnel requests with English:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Je voudrais un renseignement",
+          "english": "I would like some information"
+        },
+        {
+          "native": "Pourriez-vous m'aider ?",
+          "english": "Could you please help me?"
+        },
+        {
+          "native": "J'aimerais savoir si...",
+          "english": "I would like to know if..."
+        },
+        {
+          "native": "Il faudrait réserver",
+          "english": "One ought to / should reserve"
+        }
+      ],
+      "explanation": "The conditional softens requests: 'Je voudrais' sounds more polite than 'Je veux', 'Pourriez-vous' more polite than 'Pouvez-vous'."
+    },
+    {
+      "id": "fr-u13-l1-q3",
+      "type": "audio_listen",
+      "prompt": "What hypothetical dream does the speaker express?",
+      "phrase": "Si je gagnais à la loterie, j'achèterais une librairie à Paris.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Buying a bookstore in Paris if winning the lottery",
+        "Opening a bakery in Lyon",
+        "Buying an apartment in Marseille",
+        "Traveling without working"
+      ],
+      "correctAnswer": "Buying a bookstore in Paris if winning the lottery",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'J'achèterais une librairie à Paris' = I would buy a bookstore in Paris."
+    },
+    {
+      "id": "fr-u13-l1-q4",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Si tu ___ plus tôt, tu ne serais pas fatigué.",
+      "missingWord": "te couchais",
+      "options": [
+        "te couchais",
+        "te couches",
+        "t'es couché",
+        "te coucherais"
+      ],
+      "correctAnswer": "te couchais",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Si + imparfait → conditionnel: Si tu te couchais plus tôt, tu ne serais pas fatigué. Never use the conditional right after 'si'."
+    },
+    {
+      "id": "fr-u13-l1-q5",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'Could you send me the document before Friday?'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Pourriez-vous",
+        "m'envoyer",
+        "le",
+        "document",
+        "avant",
+        "vendredi",
+        "?"
+      ],
+      "correctTokens": [
+        "Pourriez-vous",
+        "m'envoyer",
+        "le",
+        "document",
+        "avant",
+        "vendredi",
+        "?"
+      ],
+      "pairs": [],
+      "explanation": "'Pourriez-vous' (conditional of pouvoir) is the polite way to ask for something."
+    },
+    {
+      "id": "fr-u13-l1-q6",
+      "type": "multiple_choice",
+      "prompt": "Which sentence expresses a regret?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "J'aurais dû partir plus tôt.",
+        "Je devrais partir plus tôt.",
+        "Je dois partir plus tôt.",
+        "Je partirai plus tôt."
+      ],
+      "correctAnswer": "J'aurais dû partir plus tôt.",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'J'aurais dû' (past conditional) = I should have. 'Je devrais' = I should (advice for now)."
+    },
+    {
+      "id": "fr-u13-l1-q7",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "À ta place, je ___ ce travail.",
+      "missingWord": "prendrais",
+      "options": [
+        "prendrais",
+        "prendrai",
+        "prends",
+        "prenais"
+      ],
+      "correctAnswer": "prendrais",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'À ta place' (if I were you) is followed by the conditional: je prendrais. Prendrai (future) and prendrais sound alike: watch the -s."
+    },
+    {
+      "id": "fr-u13-l1-q8",
+      "type": "audio_listen",
+      "prompt": "Listen. What does the speaker mean?",
+      "phrase": "Si j'avais su, je serais venu plus tôt.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "They regret not coming earlier",
+        "They will come earlier next time",
+        "They came earlier than planned",
+        "They did not want to come"
+      ],
+      "correctAnswer": "They regret not coming earlier",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Si + plus-que-parfait → past conditional: 'If I had known, I would have come earlier.' It expresses regret."
+    }
+  ]
+}

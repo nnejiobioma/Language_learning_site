@@ -1,0 +1,198 @@
+{
+  "language": "swedish",
+  "unit": "sv-unit-2",
+  "order": 3,
+  "id": "sv-u1-l7",
+  "title": "Lesson 2.3: Swedish Welfare Institutions & Lifelong Learning",
+  "description": "Försäkringskassan, föräldrapenning, VAB (vård av barn), SeQF-ramverket och s-passiv i institutionell text.",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "sv-u1-l7-q1",
+      "type": "multiple_choice",
+      "prompt": "Vad innebär begreppet 'VAB' (vård av sjukt barn) i det svenska välfärdssystemet?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Föräldrar kan stanna hemma med sjukt barn och få tillfällig föräldrapenning",
+        "Föräldrar får en extra semestervecka per år",
+        "Kommunen betalar för barnvakt när barnet är sjukt",
+        "Arbetsgivaren betalar full lön när barnet är sjukt"
+      ],
+      "correctAnswer": "Föräldrar kan stanna hemma med sjukt barn och få tillfällig föräldrapenning",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "VAB (vård av barn) ger föräldrar ca 80 % av inkomsten via Försäkringskassan vid barns sjukdom upp till 12 års ålder."
+    },
+    {
+      "id": "sv-u1-l7-q2",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Ansökan om föräldrapenning ___ enklast digitalt via Försäkringskassans e-tjänst med BankID.",
+      "missingWord": "lämnas",
+      "options": [
+        "lämnas",
+        "lämna",
+        "lämnat",
+        "lämnade"
+      ],
+      "correctAnswer": "lämnas",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "S-passiv i presens: 'ansökan lämnas' (the application is submitted)."
+    },
+    {
+      "id": "sv-u1-l7-q3",
+      "type": "scramble",
+      "prompt": "Ordna meningen om hur beslut fattas hos myndigheter:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Beslutet",
+        "skickas",
+        "till",
+        "din",
+        "digitala",
+        "brevlåda",
+        "Kivra."
+      ],
+      "correctTokens": [
+        "Beslutet",
+        "skickas",
+        "till",
+        "din",
+        "digitala",
+        "brevlåda",
+        "Kivra."
+      ],
+      "pairs": [],
+      "explanation": "Passiv konstruktion med s-passiv 'skickas' följt av prepositionellt objekt."
+    },
+    {
+      "id": "sv-u1-l7-q4",
+      "type": "matching",
+      "prompt": "Para ihop välfärdsförmånerna med deras målgrupp:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Barnbidrag",
+          "english": "Generellt månatligt bidrag till alla barn upp till 16 år"
+        },
+        {
+          "native": "Bostadsbidrag",
+          "english": "Behovsprövat stöd för barnfamiljer och unga med låg inkomst"
+        },
+        {
+          "native": "Föräldrapenning",
+          "english": "Ersättning i 480 dagar per barn för att vara hemma med spädbarn"
+        },
+        {
+          "native": "CSN (studiemedel)",
+          "english": "Statligt bidrag och fördelaktigt lån för högskole- och komvuxstudier"
+        }
+      ],
+      "explanation": "Barnbidraget går till alla barn under 16, bostadsbidraget är behovsprövat, föräldrapenningen gäller i 480 dagar per barn och CSN ger studiemedel."
+    },
+    {
+      "id": "sv-u1-l7-q5",
+      "type": "multiple_choice",
+      "prompt": "Vad är SeQF (Sveriges referensram för kvalifikationer)?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "En nationell skala i åtta nivåer, kopplad till EQF, som gör kvalifikationer jämförbara",
+        "Skolverkets betygsskala från A till F",
+        "Ett prov som krävs för svenskt medborgarskap",
+        "En databas över lediga utbildningsplatser"
+      ],
+      "correctAnswer": "En nationell skala i åtta nivåer, kopplad till EQF, som gör kvalifikationer jämförbara",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "SeQF speglar den europeiska EQF-modellen och placerar kvalifikationer på nivå 1–8, från grundläggande nivå till forskarexamen."
+    },
+    {
+      "id": "sv-u1-l7-q6",
+      "type": "audio_listen",
+      "prompt": "Lyssna på handläggaren från Försäkringskassan och identifiera beslutet:",
+      "phrase": "Ditt ärende har nu handlagts och beslutet är godkänt. Ersättningen för vård av barn kommer att betalas ut till ditt bankkonto den tjugofemte denna månad.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Ärendet är godkänt och pengarna betalas ut den 25:e",
+        "Ärendet är godkänt och pengarna betalas ut den 15:e",
+        "Ärendet behöver kompletteras med ett läkarintyg",
+        "Ansökan har avslagits"
+      ],
+      "correctAnswer": "Ärendet är godkänt och pengarna betalas ut den 25:e",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Handläggaren bekräftar att ärendet godkänts och att utbetalning sker den 25:e."
+    },
+    {
+      "id": "sv-u1-l7-q7",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Kvinnan, ___ barn var sjukt, ansökte om tillfällig föräldrapenning.",
+      "missingWord": "vars",
+      "options": [
+        "vars",
+        "som",
+        "där",
+        "vilket"
+      ],
+      "correctAnswer": "vars",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Genitivt relativpronomen: 'vars' (whose): 'kvinnan, vars barn...'."
+    },
+    {
+      "id": "sv-u1-l7-q8",
+      "type": "matching",
+      "prompt": "Koppla aktiva satser till deras s-passiva motsvarigheter:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Läkaren undersöker patienten.",
+          "english": "Patienten undersöks av läkaren."
+        },
+        {
+          "native": "Myndigheten fattade beslutet.",
+          "english": "Beslutet fattades av myndigheten."
+        },
+        {
+          "native": "Arbetsgivaren betalar lönen.",
+          "english": "Lönen betalas av arbetsgivaren."
+        },
+        {
+          "native": "Vi bygger ett nytt sjukhus.",
+          "english": "Ett nytt sjukhus byggs."
+        }
+      ],
+      "explanation": "S-passiv: objektet blir subjekt och verbet får -s: undersöker → undersöks, fattade → fattades. Den som utför handlingen kan anges med av … eller utelämnas."
+    }
+  ]
+}

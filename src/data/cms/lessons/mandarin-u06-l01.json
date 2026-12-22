@@ -1,0 +1,188 @@
+{
+  "language": "mandarin",
+  "unit": "zh-unit-6",
+  "order": 1,
+  "id": "zh-u6-l1",
+  "title": "Lesson 6.1: 文言虚词在现代书面语中的传承 (Classical Grammar Elements in Modern Prose)",
+  "description": "系统剖析'之、其、所、以、于'五大核心文言虚词在现代汉语政论社论、法律公文与学术著作中的保留与活用。",
+  "xp": 40,
+  "questions": [
+    {
+      "id": "zh-u6-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "在现代高阶书面语中，文言虚词'之'（如'发展之路'、'取之不尽'、'重中之重'）最主要扮演哪两种语法角色？",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "相当于'的'（发展之路），或作代词指人或事（取之不尽）",
+        "相当于'吗'",
+        "相当于'快一点'",
+        "相当于数字'十'"
+      ],
+      "correctAnswer": "相当于'的'（发展之路），或作代词指人或事（取之不尽）",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'之'最常见的两个用法：结构助词（无价之宝 = 无价的宝）和代词（求之不得 = 求它不得）。"
+    },
+    {
+      "id": "zh-u6-l1-q2",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "实践证明，该政策对于激发市场活力具有立竿见影 ___ 效。",
+      "missingWord": "之",
+      "options": [
+        "之",
+        "得",
+        "的",
+        "地"
+      ],
+      "correctAnswer": "之",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'立竿见影之效' = 立竿见影的效果。'之'相当于'的'。"
+    },
+    {
+      "id": "zh-u6-l1-q3",
+      "type": "scramble",
+      "prompt": "连词成句：'以人为本，以德治国。'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "以人为本，以德治国。",
+      "tokens": [
+        "以",
+        "人",
+        "为",
+        "本，",
+        "以",
+        "德",
+        "治",
+        "国。"
+      ],
+      "correctTokens": [
+        "以",
+        "人",
+        "为",
+        "本，",
+        "以",
+        "德",
+        "治",
+        "国。"
+      ],
+      "pairs": [],
+      "explanation": "'以……为……'= 把……当作……。以人为本：把人当作根本。"
+    },
+    {
+      "id": "zh-u6-l1-q4",
+      "type": "matching",
+      "prompt": "将文言虚词在现代书面语中的用法与实例进行匹配：",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "其 (Qí)",
+          "english": "Possessive pronoun: his/its (其重要性不言而喻)"
+        },
+        {
+          "native": "所 (Suǒ)",
+          "english": "Nominalizing marker: that which (众所周知 / 所面临的挑战)"
+        },
+        {
+          "native": "于 (Yú)",
+          "english": "Preposition: in/at/from/than (生于斯长于斯 / 苛政猛于虎)"
+        },
+        {
+          "native": "以 (Yǐ)",
+          "english": "Preposition / Conjunction: in order to (以此证明 / 严以律己)"
+        }
+      ],
+      "explanation": "现代书面语里常见的文言虚词：其（他的/它的）、所（所 + 动词 = 名词性短语）、于（在/从/比）、以（用/来）。"
+    },
+    {
+      "id": "zh-u6-l1-q5",
+      "type": "multiple_choice",
+      "prompt": "在高级书面语中，由'所'构成的'所 + 动词'结构（如'所见所闻'、'各尽所能'）整体在语法上相当于什么性质的短语？",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "名词性短语，指'……的东西'（所见 = 看见的东西）",
+        "形容词短语，只能作状语",
+        "副词短语",
+        "拟声词"
+      ],
+      "correctAnswer": "名词性短语，指'……的东西'（所见 = 看见的东西）",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'所 + 动词'变成名词：所见所闻 = 看见的和听见的。"
+    },
+    {
+      "id": "zh-u6-l1-q6",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "问渠那得清如许？为有源头活水 ___。",
+      "missingWord": "来",
+      "options": [
+        "来",
+        "去",
+        "流",
+        "在"
+      ],
+      "correctAnswer": "来",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "南宋朱熹经典名篇《观书有感》千古绝句：比喻只有不断汲取新知识，思想才能永葆常新清澈。"
+    },
+    {
+      "id": "zh-u6-l1-q7",
+      "type": "audio_listen",
+      "prompt": "听语音：林则徐这句著名自勉联所倡导的人格修养境界是什么？",
+      "phrase": "海纳百川，有容乃大；壁立千仞，无欲则刚。",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "胸怀宽广、包容一切，没有私欲就能正直坚强",
+        "要在海边修堤坝",
+        "人应该满足物质欲望",
+        "只有高山才伟大"
+      ],
+      "correctAnswer": "胸怀宽广、包容一切，没有私欲就能正直坚强",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'海纳百川，有容乃大；壁立千仞，无欲则刚'：宽容才能伟大，无私才能刚正。"
+    },
+    {
+      "id": "zh-u6-l1-q8",
+      "type": "multiple_choice",
+      "prompt": "现代汉语中由介词'于'构成的比喻句（如'重于泰山，轻于鸿毛'），这里的'于'相当于现代汉语的哪一个词？",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "相当于'比'",
+        "相当于'在'",
+        "相当于'给'",
+        "相当于'很'"
+      ],
+      "correctAnswer": "相当于'比'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'重于泰山'= 比泰山还重。'形容词 + 于 + 比较对象'表示比较。"
+    }
+  ]
+}

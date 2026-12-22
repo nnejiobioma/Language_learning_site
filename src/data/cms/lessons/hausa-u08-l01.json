@@ -1,0 +1,460 @@
+{
+  "language": "hausa",
+  "unit": "ha-unit-8",
+  "order": 1,
+  "id": "ha-u8-l1",
+  "title": "Lesson 1: Kasuwanci, Ciniki da Siyayya (Market & Bargaining)",
+  "description": "Navigate open-air markets, negotiate prices politely, purchase staples, and handle Nigerian currency.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "ha-u8-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "How do you ask 'How much is this?' in a Hausa market?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Nawa ne kudin wannan?",
+        "Ina kasuwa take?",
+        "Me kake so?",
+        "Wane ne wannan?"
+      ],
+      "correctAnswer": "Nawa ne kudin wannan?",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Nawa ne kudin wannan?' directly asks 'How much is the cost of this?'."
+    },
+    {
+      "id": "ha-u8-l1-q2",
+      "type": "matching",
+      "prompt": "Match market food items with English translations:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Shinkafa",
+          "english": "Rice"
+        },
+        {
+          "native": "Doya",
+          "english": "Yam"
+        },
+        {
+          "native": "Wake",
+          "english": "Beans"
+        },
+        {
+          "native": "Tumatir",
+          "english": "Tomatoes"
+        }
+      ],
+      "explanation": "shinkafa (rice), doya (yam), wake (beans), tumatir (tomatoes)."
+    },
+    {
+      "id": "ha-u8-l1-q3",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "When the price is too high and you want a discount, you say: 'Don Allah ___ min kudi'.",
+      "missingWord": "rage",
+      "options": [
+        "rage",
+        "kara",
+        "ba",
+        "karba"
+      ],
+      "correctAnswer": "rage",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Rage min kudi' means 'Reduce the price/money for me'."
+    },
+    {
+      "id": "ha-u8-l1-q4",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'This is too expensive.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Wannan",
+        "ya",
+        "yi",
+        "tsada",
+        "sosai"
+      ],
+      "correctTokens": [
+        "Wannan",
+        "ya",
+        "yi",
+        "tsada",
+        "sosai"
+      ],
+      "pairs": [],
+      "explanation": "Wannan = this, ya yi tsada = has become expensive, sosai = very."
+    },
+    {
+      "id": "ha-u8-l1-q5",
+      "type": "audio_listen",
+      "prompt": "Listen to the buyer. What offer is being made?",
+      "phrase": "Zan ba ka Naira dari biyar",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "I will give you 500 Naira",
+        "I will buy five tubers",
+        "Bring me 100 Naira change",
+        "I want to sell for 200 Naira"
+      ],
+      "correctAnswer": "I will give you 500 Naira",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Naira dari biyar' = 500 Naira ('dari' = 100, 'biyar' = 5)."
+    },
+    {
+      "id": "ha-u8-l1-q6",
+      "type": "multiple_choice",
+      "prompt": "What does 'Ciniki' mean in Hausa culture?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Bargaining / Trade transaction",
+        "Free gift giving",
+        "Stealing goods",
+        "Farming harvest"
+      ],
+      "correctAnswer": "Bargaining / Trade transaction",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ciniki' refers to trade, bargaining, or doing business."
+    },
+    {
+      "id": "ha-u8-l1-q7",
+      "type": "matching",
+      "prompt": "Match cooking ingredients sold at kasuwa:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Albasa",
+          "english": "Onion"
+        },
+        {
+          "native": "Barkono",
+          "english": "Pepper / chili"
+        },
+        {
+          "native": "Man ja",
+          "english": "Palm oil"
+        },
+        {
+          "native": "Gishiri",
+          "english": "Salt"
+        }
+      ],
+      "explanation": "albasa (onion), barkono (pepper), man ja (palm oil), gishiri (salt)."
+    },
+    {
+      "id": "ha-u8-l1-q8",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "The general Hausa word for 'money' is '___'.",
+      "missingWord": "Kudi",
+      "options": [
+        "Kudi",
+        "Kayan",
+        "Dukiya",
+        "Kasuwa"
+      ],
+      "correctAnswer": "Kudi",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Kudi' is money or currency."
+    },
+    {
+      "id": "ha-u8-l1-q9",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'I want to buy meat.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Ina",
+        "son",
+        "in",
+        "sayi",
+        "nama"
+      ],
+      "correctTokens": [
+        "Ina",
+        "son",
+        "in",
+        "sayi",
+        "nama"
+      ],
+      "pairs": [],
+      "explanation": "Ina son = I want, in sayi = that I buy, nama = meat."
+    },
+    {
+      "id": "ha-u8-l1-q10",
+      "type": "multiple_choice",
+      "prompt": "What does 'Mai shago' mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Shopkeeper / Store owner",
+        "Customer / Buyer",
+        "Night guard",
+        "Market porter"
+      ],
+      "correctAnswer": "Shopkeeper / Store owner",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Mai shago' translates to the owner/operator of a shop (shago)."
+    },
+    {
+      "id": "ha-u8-l1-q11",
+      "type": "audio_listen",
+      "prompt": "Listen to the customer. What are they requesting?",
+      "phrase": "Ina canjin kudi na?",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Where is my change (balance)?",
+        "Where is my shopping bag?",
+        "Do you accept card payment?",
+        "Where is the exit?"
+      ],
+      "correctAnswer": "Where is my change (balance)?",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Canji' means change/balance from a cash transaction."
+    },
+    {
+      "id": "ha-u8-l1-q12",
+      "type": "matching",
+      "prompt": "Match market roles and locations:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Kasuwa",
+          "english": "Marketplace"
+        },
+        {
+          "native": "Mai sayarwa",
+          "english": "Seller / vendor"
+        },
+        {
+          "native": "Mai saye",
+          "english": "Buyer / customer"
+        },
+        {
+          "native": "Dillali",
+          "english": "Broker / middleman"
+        }
+      ],
+      "explanation": "Mai = one who…: mai sayarwa (one who sells), mai saye (one who buys). Dillali = broker."
+    },
+    {
+      "id": "ha-u8-l1-q13",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "If an item is cheap and affordable, you say: 'Wannan yana da ___' (It is cheap).",
+      "missingWord": "sauki",
+      "options": [
+        "sauki",
+        "tsada",
+        "nauyi",
+        "haske"
+      ],
+      "correctAnswer": "sauki",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Sauki' means easiness or cheapness/affordability."
+    },
+    {
+      "id": "ha-u8-l1-q14",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'The market is full of people.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Kasuwa",
+        "tana",
+        "cike",
+        "da",
+        "mutane"
+      ],
+      "correctTokens": [
+        "Kasuwa",
+        "tana",
+        "cike",
+        "da",
+        "mutane"
+      ],
+      "pairs": [],
+      "explanation": "Kasuwa = market, tana cike da = is full of, mutane = people."
+    },
+    {
+      "id": "ha-u8-l1-q15",
+      "type": "multiple_choice",
+      "prompt": "What is a 'Mudu' in traditional markets across Northern Nigeria?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "A standardized grain bowl measuring unit",
+        "A large transport truck",
+        "A receipt booklet",
+        "A type of leather purse"
+      ],
+      "correctAnswer": "A standardized grain bowl measuring unit",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "A 'mudu' is a widespread dry-measure bowl used to sell grains like rice, millet, and beans."
+    },
+    {
+      "id": "ha-u8-l1-q16",
+      "type": "audio_listen",
+      "prompt": "Listen to the order. What is the customer buying?",
+      "phrase": "Bani mudu biyu na shinkafa",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Two mudu measures of rice",
+        "Two baskets of yams",
+        "Two cups of red oil",
+        "Two sacks of groundnuts"
+      ],
+      "correctAnswer": "Two mudu measures of rice",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Mudu biyu na shinkafa' = two mudu measures of rice."
+    },
+    {
+      "id": "ha-u8-l1-q17",
+      "type": "multiple_choice",
+      "prompt": "What does 'Aljihu' mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Pocket",
+        "Wallet",
+        "Basket",
+        "Umbrella"
+      ],
+      "correctAnswer": "Pocket",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Aljihu' is pocket (where one puts money or small belongings)."
+    },
+    {
+      "id": "ha-u8-l1-q18",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "When asking to weigh or measure something, you use the verb '___' (to measure/weigh).",
+      "missingWord": "auna",
+      "options": [
+        "auna",
+        "zuba",
+        "yankewa",
+        "dauka"
+      ],
+      "correctAnswer": "auna",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Auna' means to weigh or measure (volume/weight)."
+    },
+    {
+      "id": "ha-u8-l1-q19",
+      "type": "multiple_choice",
+      "prompt": "If a merchant says 'Babu riba', what does he claim?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "There is no profit in this price",
+        "There are no goods left",
+        "No customers today",
+        "I do not know you"
+      ],
+      "correctAnswer": "There is no profit in this price",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Riba' means profit; 'Babu riba' is a classic bargaining phrase meaning 'There is no profit left'."
+    },
+    {
+      "id": "ha-u8-l1-q20",
+      "type": "matching",
+      "prompt": "Match monetary denominations and terms:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Naira dubu daya",
+          "english": "One thousand Naira (₦1,000)"
+        },
+        {
+          "native": "Naira dari biyar",
+          "english": "Five hundred Naira (₦500)"
+        },
+        {
+          "native": "Bashi",
+          "english": "Credit / Debt"
+        },
+        {
+          "native": "Biya",
+          "english": "To pay"
+        }
+      ],
+      "explanation": "Naira dubu ɗaya (₦1,000), Naira ɗari biyar (₦500), bashi (credit/debt), biya (pay)."
+    }
+  ]
+}

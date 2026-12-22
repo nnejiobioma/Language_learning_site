@@ -1,0 +1,236 @@
+{
+  "language": "spanish",
+  "unit": "es-unit-9",
+  "order": 1,
+  "id": "es-u9-l1",
+  "title": "Lección 1: Pretérito Pluscuamperfecto (Había + Participio)",
+  "description": "Aprende a estructurar acciones anteriores a otro hecho pasado con el Pretérito Pluscuamperfecto y domina los participios irregulares.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "es-u9-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "¿Cómo se compone el Pretérito Pluscuamperfecto de indicativo?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Haber en imperfecto (había, habías...) + participio invariable",
+        "Haber en presente (he, has...) + participio",
+        "Haber en indefinido (hube, hubiste...) + participio",
+        "Verbo tener + infinitivo"
+      ],
+      "correctAnswer": "Haber en imperfecto (había, habías...) + participio invariable",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "El pluscuamperfecto se forma con el auxiliar 'haber' en pretérito imperfecto más el participio pasado (-ado/-ido)."
+    },
+    {
+      "id": "es-u9-l1-q2",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Cuando llegamos a la estación, el tren ya ___ salido.",
+      "missingWord": "había",
+      "options": [
+        "había",
+        "ha",
+        "hubo",
+        "habría"
+      ],
+      "correctAnswer": "había",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Acción anterior a otra acción pasada ('llegamos'): pluscuamperfecto 'había salido'."
+    },
+    {
+      "id": "es-u9-l1-q3",
+      "type": "scramble",
+      "prompt": "Ordena las palabras para expresar una acción anterior a un hecho pasado:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Nunca",
+        "había",
+        "visto",
+        "un",
+        "paisaje",
+        "tan",
+        "hermoso."
+      ],
+      "correctTokens": [
+        "Nunca",
+        "había",
+        "visto",
+        "un",
+        "paisaje",
+        "tan",
+        "hermoso."
+      ],
+      "pairs": [],
+      "explanation": "Estructura correcta: 'Nunca había visto...' indicando experiencia previa inédita."
+    },
+    {
+      "id": "es-u9-l1-q4",
+      "type": "matching",
+      "prompt": "Empareja los tiempos verbales del pasado con su función narrativa:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Pretérito Indefinido",
+          "english": "Acciones puntuales que avanzan la trama"
+        },
+        {
+          "native": "Pretérito Imperfecto",
+          "english": "Descripciones, causas y hábitos de fondo"
+        },
+        {
+          "native": "Pluscuamperfecto",
+          "english": "Acción anterior a otro momento del pasado"
+        },
+        {
+          "native": "Perfecto Compuesto",
+          "english": "Acciones conectadas con el presente (hoy, esta semana)"
+        }
+      ],
+      "explanation": "En un relato, el indefinido hace avanzar la acción ('llegó'), el imperfecto pinta el fondo ('llovía'), el pluscuamperfecto marca lo anterior ('ya había salido') y el perfecto compuesto conecta con el presente ('hoy he trabajado')."
+    },
+    {
+      "id": "es-u9-l1-q5",
+      "type": "multiple_choice",
+      "prompt": "¿Cuál es el participio irregular del verbo 'escribir'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Escrito",
+        "Escribido",
+        "Escribiente",
+        "Escriturado"
+      ],
+      "correctAnswer": "Escrito",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Escribir' tiene participio irregular: 'escrito'."
+    },
+    {
+      "id": "es-u9-l1-q6",
+      "type": "matching",
+      "prompt": "Empareja los participios irregulares con su infinitivo:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Abrir",
+          "english": "Abierto"
+        },
+        {
+          "native": "Romper",
+          "english": "Roto"
+        },
+        {
+          "native": "Volver",
+          "english": "Vuelto"
+        },
+        {
+          "native": "Morir",
+          "english": "Muerto"
+        }
+      ],
+      "explanation": "Estos participios son irregulares y hay que memorizarlos: abrir → abierto, romper → roto, volver → vuelto, morir → muerto. Nunca *abrido, *rompido, *volvido ni *morido."
+    },
+    {
+      "id": "es-u9-l1-q7",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Antes de mudarse a Madrid, Laura ya ___ vivido tres años en Bogotá.",
+      "missingWord": "había",
+      "options": [
+        "había",
+        "hubo",
+        "ha",
+        "habría"
+      ],
+      "correctAnswer": "había",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Experiencia anterior a la mudanza: 'había vivido'."
+    },
+    {
+      "id": "es-u9-l1-q8",
+      "type": "multiple_choice",
+      "prompt": "¿Cuál es la forma del pluscuamperfecto de 'decir' para 'Nosotros'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Habíamos dicho",
+        "Hemos dicho",
+        "Hubiéramos dicho",
+        "Habríamos dicho"
+      ],
+      "correctAnswer": "Habíamos dicho",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Conjugación: 'habíamos' + participio irregular 'dicho'."
+    },
+    {
+      "id": "es-u9-l1-q9",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "No pude comprar la entrada porque ya se ___ agotado.",
+      "missingWord": "habían",
+      "options": [
+        "habían",
+        "había",
+        "hubieron",
+        "han"
+      ],
+      "correctAnswer": "habían",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "El sujeto 'las entradas' es plural, por lo que el verbo auxiliar concuerda: 'se habían agotado'."
+    },
+    {
+      "id": "es-u9-l1-q10",
+      "type": "multiple_choice",
+      "prompt": "¿Por qué es erróneo decir: 'Cuando llegué, ellos habían salidos'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Porque el participio en los tiempos compuestos en español es invariable (termina en -o)",
+        "Porque falta la 'a'",
+        "Porque se debe usar gerundio",
+        "Porque 'llegué' debe ser futuro"
+      ],
+      "correctAnswer": "Porque el participio en los tiempos compuestos en español es invariable (termina en -o)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "En español, a diferencia de otras lenguas romances, el participio compuesto nunca concuerda en género ni número con el sujeto u objeto."
+    }
+  ]
+}

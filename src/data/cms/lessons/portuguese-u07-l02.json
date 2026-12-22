@@ -1,0 +1,200 @@
+{
+  "language": "portuguese",
+  "unit": "pt-unit-6",
+  "order": 2,
+  "id": "pt-u2-l12",
+  "title": "Lesson 6.2: A Lírica e o Modernismo",
+  "description": "Fernando Pessoa ortónimo e a heteronímia (Álvaro de Campos, Alberto Caeiro, Ricardo Reis). O Infinitivo Pessoal e a dor de pensar.",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "pt-u6-l2-q1",
+      "type": "multiple_choice",
+      "prompt": "Qual é o traço genial e ímpar da criação poética de Fernando Pessoa no Modernismo universal?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "A heteronímia: poetas inventados com biografia, estilo e filosofia próprios",
+        "O uso de pseudónimos para publicar em jornais",
+        "A escrita exclusiva em verso livre",
+        "A criação de um novo alfabeto poético"
+      ],
+      "correctAnswer": "A heteronímia: poetas inventados com biografia, estilo e filosofia próprios",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Ao contrário de simples pseudónimos, os heterónimos de Pessoa têm vida, estilo e visão do mundo próprios."
+    },
+    {
+      "id": "pt-u6-l2-q2",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "O poeta é um ___. Finge tão completamente que chega a fingir que é dor a dor que deveras sente.",
+      "missingWord": "fingidor",
+      "options": [
+        "fingidor",
+        "sonhador",
+        "lutador",
+        "viajante"
+      ],
+      "correctAnswer": "fingidor",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Célebre estrofe de 'Autopsicografia' de Fernando Pessoa ortónimo sobre a intelectualização das emoções na criação artística."
+    },
+    {
+      "id": "pt-u6-l2-q3",
+      "type": "scramble",
+      "prompt": "Ordene a famosa máxima bucólica e sensualista do heterónimo Alberto Caeiro:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "O",
+        "meu",
+        "olhar",
+        "é",
+        "nítido",
+        "como",
+        "um",
+        "girassol."
+      ],
+      "correctTokens": [
+        "O",
+        "meu",
+        "olhar",
+        "é",
+        "nítido",
+        "como",
+        "um",
+        "girassol."
+      ],
+      "pairs": [],
+      "explanation": "Alberto Caeiro, o mestre guardador de rebanhos, privilegia o ver e a comunhão imediata das sensações sem dor de pensar."
+    },
+    {
+      "id": "pt-u6-l2-q4",
+      "type": "matching",
+      "prompt": "Associe os heterónimos de Fernando Pessoa às suas matrizes estéticas nucleares:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Alberto Caeiro",
+          "english": "Mestre da Natureza, poeta das sensações puras ('O Guardador de Rebanhos')"
+        },
+        {
+          "native": "Ricardo Reis",
+          "english": "Neoclássico, latinista estóico e epicurista ('Carpe diem')"
+        },
+        {
+          "native": "Álvaro de Campos",
+          "english": "Engenheiro naval, futurista, cantor da máquina e melancolia decadente"
+        },
+        {
+          "native": "Bernardo Soares",
+          "english": "Ajudante de guarda-livros na Baixa de Lisboa, autor do 'Livro do Desassossego'"
+        }
+      ],
+      "explanation": "Caeiro é o mestre das sensações, Reis o clássico estoico, Campos o futurista angustiado e Bernardo Soares o semi-heterónimo do Livro do Desassossego."
+    },
+    {
+      "id": "pt-u6-l2-q5",
+      "type": "multiple_choice",
+      "prompt": "O que é o 'Infinitivo Pessoal' (ou infinitivo flexionado), uma das grandes especificidades sintáticas da língua portuguesa?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Um infinitivo que se conjuga com terminações de pessoa (para nós fazermos, por eles estarem)",
+        "Um infinitivo usado apenas depois de verbos modais",
+        "O gerúndio usado em vez do infinitivo",
+        "Um tempo verbal exclusivo da poesia"
+      ],
+      "correctAnswer": "Um infinitivo que se conjuga com terminações de pessoa (para nós fazermos, por eles estarem)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "O infinitivo pessoal (fazermos, estarem) é uma particularidade do português que indica quem faz a ação."
+    },
+    {
+      "id": "pt-u6-l2-q6",
+      "type": "audio_listen",
+      "prompt": "Ouça o início do magistral poema 'Tabacaria' de Álvaro de Campos:",
+      "phrase": "Não sou nada. Nunca serei nada. Não posso querer ser nada. À parte isso, tenho em mim todos os sonhos do mundo.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "A sensação de não ser nada, ao lado de ter em si todos os sonhos do mundo",
+        "A alegria de viver em harmonia com a natureza",
+        "O elogio da vida simples no campo",
+        "A saudade de um amor perdido"
+      ],
+      "correctAnswer": "A sensação de não ser nada, ao lado de ter em si todos os sonhos do mundo",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Não sou nada… tenho em mim todos os sonhos do mundo': o contraste entre o vazio exterior e a imensidão interior."
+    },
+    {
+      "id": "pt-u6-l2-q7",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "'Mensagem' (1934) foi o único livro em português que Fernando Pessoa publicou em ___.",
+      "missingWord": "vida",
+      "options": [
+        "vida",
+        "segredo",
+        "conjunto",
+        "anonimato"
+      ],
+      "correctAnswer": "vida",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Pessoa só publicou em vida um livro em português, 'Mensagem' (1934). Morreu em 1935; a maior parte da obra foi publicada depois."
+    },
+    {
+      "id": "pt-u6-l2-q8",
+      "type": "matching",
+      "prompt": "Associe os versos imortais aos respetivos autores e heterónimos:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Tudo vale a pena se a alma não é pequena.",
+          "english": "Fernando Pessoa (Mensagem)"
+        },
+        {
+          "native": "Para ser grande, sê inteiro: nada teu exagera ou exclui.",
+          "english": "Ricardo Reis"
+        },
+        {
+          "native": "Sentir tudo de todas as maneiras!",
+          "english": "Álvaro de Campos (Passagem das Horas)"
+        },
+        {
+          "native": "O Tejo é mais belo que o rio que corre pela minha aldeia...",
+          "english": "Alberto Caeiro"
+        }
+      ],
+      "explanation": "Mensagem ('Mar Português'), uma ode de Ricardo Reis, 'Passagem das Horas' de Álvaro de Campos e 'O Guardador de Rebanhos' de Alberto Caeiro."
+    }
+  ]
+}

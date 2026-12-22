@@ -1,0 +1,235 @@
+{
+  "language": "spanish",
+  "unit": "es-unit-5",
+  "order": 2,
+  "id": "es-u5-l2",
+  "title": "Lección 2: Anécdotas del Pasado, Hechos Históricos y Biografías",
+  "description": "Aprende a hilvanar anécdotas autobiográficas, narrar hitos históricos cronológicos y contrastar acciones en progreso.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "es-u5-l2-q1",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "En 1492, Cristóbal Colón ___ a América.",
+      "missingWord": "llegó",
+      "options": [
+        "llegó",
+        "llegaba",
+        "llega",
+        "llegará"
+      ],
+      "correctAnswer": "llegó",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'En 1492' is a specific, finished moment in history, so use the preterite: 'Colón llegó a América' = Columbus arrived in America."
+    },
+    {
+      "id": "es-u5-l2-q2",
+      "type": "scramble",
+      "prompt": "Put the words in order to make a sentence from a biography:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Frida",
+        "Kahlo",
+        "nació",
+        "en",
+        "México",
+        "en",
+        "1907."
+      ],
+      "correctTokens": [
+        "Frida",
+        "Kahlo",
+        "nació",
+        "en",
+        "México",
+        "en",
+        "1907."
+      ],
+      "pairs": [],
+      "explanation": "'Frida Kahlo nació en México en 1907.' = Frida Kahlo was born in Mexico in 1907. Life events use the preterite."
+    },
+    {
+      "id": "es-u5-l2-q3",
+      "type": "multiple_choice",
+      "prompt": "What is the imperfect of 'ir' (to go) for 'nosotros'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Íbamos",
+        "Fuimos",
+        "Ibamos",
+        "Vamos"
+      ],
+      "correctAnswer": "Íbamos",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Íbamos' = we used to go / we were going. Note the accent on the í. 'Fuimos' is the preterite (we went)."
+    },
+    {
+      "id": "es-u5-l2-q4",
+      "type": "audio_listen",
+      "prompt": "Listen to the sentence and choose the verb you hear:",
+      "phrase": "El año pasado viajé por primera vez a los Andes peruanos.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "viajé",
+        "viajaba",
+        "viajo",
+        "viajaré"
+      ],
+      "correctAnswer": "viajé",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'El año pasado viajé…' = Last year I travelled… 'El año pasado' marks a finished event, so the preterite is used."
+    },
+    {
+      "id": "es-u5-l2-q5",
+      "type": "multiple_choice",
+      "prompt": "Complete the sentence: 'Mientras mi madre ___ la cena, mi padre ___ del trabajo.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "cocinaba / llegó",
+        "cocinó / llegaba",
+        "cocina / llega",
+        "cocinaba / llegaba"
+      ],
+      "correctAnswer": "cocinaba / llegó",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'While my mother was cooking dinner, my father got home from work.' Background action → imperfect (cocinaba); the event → preterite (llegó)."
+    },
+    {
+      "id": "es-u5-l2-q6",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "El sábado pasado mis amigos y yo ___ al cine.",
+      "missingWord": "fuimos",
+      "options": [
+        "fuimos",
+        "íbamos",
+        "vamos",
+        "fueron"
+      ],
+      "correctAnswer": "fuimos",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Mis amigos y yo' = nosotros. The preterite of 'ir' for nosotros is 'fuimos': 'fuimos al cine' = we went to the cinema."
+    },
+    {
+      "id": "es-u5-l2-q7",
+      "type": "matching",
+      "prompt": "Match each subject with its imperfect form of 'ser' (to be):",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Yo",
+          "english": "era"
+        },
+        {
+          "native": "Tú",
+          "english": "eras"
+        },
+        {
+          "native": "Nosotros",
+          "english": "éramos"
+        },
+        {
+          "native": "Ellos",
+          "english": "eran"
+        }
+      ],
+      "explanation": "yo era (I was), tú eras (you were), nosotros éramos (we were), ellos eran (they were)."
+    },
+    {
+      "id": "es-u5-l2-q8",
+      "type": "multiple_choice",
+      "prompt": "What is the preterite of 'decir' (to say) for 'ellos'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Dijeron",
+        "Dijieron",
+        "Decían",
+        "Dirán"
+      ],
+      "correctAnswer": "Dijeron",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ellos dijeron' = they said. After a 'j' stem the ending is -eron, not -ieron."
+    },
+    {
+      "id": "es-u5-l2-q9",
+      "type": "scramble",
+      "prompt": "Put the words in order to describe yesterday's weather:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Ayer",
+        "hacía",
+        "mucho",
+        "frío",
+        "por",
+        "la",
+        "mañana."
+      ],
+      "correctTokens": [
+        "Ayer",
+        "hacía",
+        "mucho",
+        "frío",
+        "por",
+        "la",
+        "mañana."
+      ],
+      "pairs": [],
+      "explanation": "'Ayer hacía mucho frío por la mañana.' = Yesterday it was very cold in the morning. Weather as background uses the imperfect."
+    },
+    {
+      "id": "es-u5-l2-q10",
+      "type": "multiple_choice",
+      "prompt": "What does 'Conocí a Pedro en Madrid en 2020' mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "I met Pedro for the first time in Madrid in 2020",
+        "I had been friends with Pedro for years",
+        "I used to visit Pedro often",
+        "I didn't know who Pedro was"
+      ],
+      "correctAnswer": "I met Pedro for the first time in Madrid in 2020",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "In the preterite, 'conocer' means 'to meet for the first time'. In the imperfect ('conocía') it means 'to know'."
+    }
+  ]
+}

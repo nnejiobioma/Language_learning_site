@@ -1,0 +1,190 @@
+{
+  "language": "mandarin",
+  "unit": "zh-unit-6",
+  "order": 2,
+  "id": "zh-u6-l2",
+  "title": "Lesson 6.2: 人际语用潜规则：面子、人情与客套话 (Face, Guanxi & Modesty)",
+  "description": "破译中国高语境社交密码：'给面子/丢面子'、'人情往来'、推脱辞令与谦虚自贬/尊称敬语的微妙社交心理。",
+  "xp": 40,
+  "questions": [
+    {
+      "id": "zh-u6-l2-q1",
+      "type": "multiple_choice",
+      "prompt": "在中国高语境文化（High-context culture）中，当别人当面热情盛赞你的才华或外貌时，最得体谦逊的传统回应方式是？",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'哪里哪里，您过奖了。'",
+        "'是的，我确实很优秀。'",
+        "'谢谢，我也这么觉得。'",
+        "'你说得对，大家都这么说。'"
+      ],
+      "correctAnswer": "'哪里哪里，您过奖了。'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "听到夸奖，传统上要谦虚：'哪里哪里'、'您过奖了'。"
+    },
+    {
+      "id": "zh-u6-l2-q2",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "这次合作承蒙您的关照，这个人 ___ 我一定记在心里，日后必当重谢。",
+      "missingWord": "情",
+      "options": [
+        "情",
+        "面",
+        "心",
+        "意"
+      ],
+      "correctAnswer": "情",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'欠人情/欠一个人情'（Owing a favor of human relationship）是中国熟人社会社交网络互惠伦理的核心机制。"
+    },
+    {
+      "id": "zh-u6-l2-q3",
+      "type": "scramble",
+      "prompt": "连词成句：'这个想法原则上我们赞成，但还要再研究研究。'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "这个想法原则上我们赞成，但还要再研究研究。",
+      "tokens": [
+        "这个",
+        "想法",
+        "原则上",
+        "我们",
+        "赞成，",
+        "但",
+        "还要",
+        "再",
+        "研究研究。"
+      ],
+      "correctTokens": [
+        "这个",
+        "想法",
+        "原则上",
+        "我们",
+        "赞成，",
+        "但",
+        "还要",
+        "再",
+        "研究研究。"
+      ],
+      "pairs": [],
+      "explanation": "'原则上赞成，但还要研究研究'常是委婉的拒绝或推迟。"
+    },
+    {
+      "id": "zh-u6-l2-q4",
+      "type": "matching",
+      "prompt": "将下列'面子'相关的熟语与社交心理含义进行匹配：",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "给面子 (Gěi miànzi)",
+          "english": "Show respect / honor another person's social standing by attending/agreeing"
+        },
+        {
+          "native": "丢面子 / 丢脸 (Diū miànzi)",
+          "english": "Lose face / suffer public embarrassment and loss of prestige"
+        },
+        {
+          "native": "看在……的面子上 (Kàn zài miànzi shàng)",
+          "english": "Conceding or doing a favor for the sake of a mutual third party"
+        },
+        {
+          "native": "死要面子活受罪",
+          "english": "Stubbornly clinging to superficial vanity at great personal suffering"
+        }
+      ],
+      "explanation": "和'面子'有关的说法：给面子（尊重对方）、丢面子（丢脸）、看在……的面子上（为了第三方）、死要面子活受罪（为了面子吃苦）。"
+    },
+    {
+      "id": "zh-u6-l2-q5",
+      "type": "multiple_choice",
+      "prompt": "在商务饭局或拜访送礼时，受赠方初次推辞说'哎呀您太客气了，这怎么好意思，千万不能收'，根据中国传统'三辞三让'礼节，赠送方的正确得体应对是？",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "真诚地继续送，说只是一点心意，推让两三次后对方收下",
+        "马上把礼物收回来",
+        "生气地责怪对方",
+        "要求对方付钱"
+      ],
+      "correctAnswer": "真诚地继续送，说只是一点心意，推让两三次后对方收下",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "第一次推辞通常是客气，送礼的人应该再坚持一下。"
+    },
+    {
+      "id": "zh-u6-l2-q6",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "大家都在同一个圈子里共事，抬头不见低头见，做事情可千万别把路走 ___ 了。",
+      "missingWord": "绝",
+      "options": [
+        "绝",
+        "通",
+        "宽",
+        "慢"
+      ],
+      "correctAnswer": "绝",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'把路走绝'（Burn bridges / act without leaving any leeway）形容做事过绝不留退路。中国为人处世哲学强调'做事留一线，日后好相见'。"
+    },
+    {
+      "id": "zh-u6-l2-q7",
+      "type": "audio_listen",
+      "prompt": "听语音：说话人所说的'改天有空我做东'在日常人际交往中通常表示什么？",
+      "phrase": "王处长，改天有空我做东，咱们一定要聚一聚，尝尝我们老家的土特产！",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "一句客气话，具体时间还没定",
+        "今晚已经订好了饭店",
+        "要求对方下周一一定来",
+        "要对方付快递费"
+      ],
+      "correctAnswer": "一句客气话，具体时间还没定",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'改天有空我做东'表示友好，但时间要以后再约。"
+    },
+    {
+      "id": "zh-u6-l2-q8",
+      "type": "multiple_choice",
+      "prompt": "在传统书信和正式宴会请柬中，用来称呼对方家父和自己家父的专用谦敬辞对偶是？",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "称对方父亲'令尊'，称自己父亲'家父'",
+        "称对方父亲'家父'，称自己父亲'令尊'",
+        "都称'舍父'",
+        "都称'令尊'"
+      ],
+      "correctAnswer": "称对方父亲'令尊'，称自己父亲'家父'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'家'用于自己的长辈（家父、家母）；'令'用于对方的家人（令尊、令堂）。"
+    }
+  ]
+}

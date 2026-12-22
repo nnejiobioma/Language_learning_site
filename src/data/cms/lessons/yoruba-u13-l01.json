@@ -1,0 +1,470 @@
+{
+  "language": "yoruba",
+  "unit": "y-unit-13",
+  "order": 1,
+  "id": "y-u13-l1",
+  "title": "Lesson 1: Àṣà Ìkómọjáde, Ìgbéyàwó àti Ìjọba Ọba (Customs, Rites & Royal Institutions)",
+  "description": "Explore sacred naming rites and symbolic communion items, traditional marriage (Ìdána/Ìgbéyàwó), monarchical governance, and age groups.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "y-u13-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "On which day after birth is a newborn infant's traditional naming ceremony (Ìkómọjáde / Ìsọmọlórúkọ) customarily conducted for a boy in Yoruba culture?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "On the 9th day (ọjọ́ kẹsàn-án)",
+        "On the 7th day (for a girl)",
+        "On the 8th day (for twins)",
+        "On the 30th day"
+      ],
+      "correctAnswer": "On the 9th day (ọjọ́ kẹsàn-án)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Traditionally, boys were named on the 9th day, girls on the 7th day, and twins on the 8th day (though many modern families celebrate on the 8th day generally)."
+    },
+    {
+      "id": "y-u13-l1-q2",
+      "type": "matching",
+      "prompt": "Match symbolic items used in Yoruba baby naming (Ìkómọjáde) with their spiritual significances:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Oyin (Honey)",
+          "english": "Sweetness and joy free of bitterness throughout life"
+        },
+        {
+          "native": "Orógbó (Bitter kola)",
+          "english": "Longevity, endurance, and flourishing into old age"
+        },
+        {
+          "native": "Ataare (Alligator pepper)",
+          "english": "Fruitfulness, fecundity, and abundant offspring"
+        },
+        {
+          "native": "Omi (Pure water)",
+          "english": "Peace, purity, and freedom from enemies (nobody hates water)"
+        }
+      ],
+      "explanation": "Each naming-ceremony item stands for a wish for the child: sweetness (honey), long life (bitter kola), many children (alligator pepper)."
+    },
+    {
+      "id": "y-u13-l1-q3",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "The royal sovereign and monarch of an ancient Yoruba kingdom is designated as the '___'.",
+      "missingWord": "Ọba",
+      "options": [
+        "Ọba",
+        "Baálẹ̀",
+        "Ìjòyè",
+        "Ẹgbẹ́"
+      ],
+      "correctAnswer": "Ọba",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ọba' is the sacred king/monarch in Yoruba kingdoms (e.g. Ọọ̀ni of Ifẹ, Aláàfin of Ọ̀yọ́, Awùjalẹ̀ of Ìjẹ̀bú)."
+    },
+    {
+      "id": "y-u13-l1-q4",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'Your Majesty, may the crown stay long on your head and the shoes on your feet.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Káábíyèsí,",
+        "k’ádé",
+        "pẹ́",
+        "lórí,",
+        "kí",
+        "bàtà",
+        "pẹ́",
+        "lẹ́sẹ̀"
+      ],
+      "correctTokens": [
+        "Káábíyèsí,",
+        "k’ádé",
+        "pẹ́",
+        "lórí,",
+        "kí",
+        "bàtà",
+        "pẹ́",
+        "lẹ́sẹ̀"
+      ],
+      "pairs": [],
+      "explanation": "A traditional greeting to an ọba: long reign and long life."
+    },
+    {
+      "id": "y-u13-l1-q5",
+      "type": "audio_listen",
+      "prompt": "Listen to the custom description. What is 'Ìdána'?",
+      "phrase": "Ìdána jẹ́ apá pàtàkì nínú ìgbéyàwó Yorùbá",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "The traditional engagement and dowry presentation ceremony",
+        "The naming ceremony of a child",
+        "The coronation of a monarch",
+        "A funeral mourning feast"
+      ],
+      "correctAnswer": "The traditional engagement and dowry presentation ceremony",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ìdána' is the formal engagement ceremony where the groom's family presents traditional dowry gifts and yam tubers."
+    },
+    {
+      "id": "y-u13-l1-q6",
+      "type": "multiple_choice",
+      "prompt": "Who were the legendary Ọ̀yọ́ Mèsì in the ancient Ọ̀yọ́ Empire?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "The supreme Council of Kingmakers and constitutional council of state headed by the Baṣọ̀run",
+        "The palace drum players",
+        "A merchant guild in Lagos",
+        "The imperial army scouts"
+      ],
+      "correctAnswer": "The supreme Council of Kingmakers and constitutional council of state headed by the Baṣọ̀run",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "The Ọ̀yọ́ Mèsì were the seven noble kingmakers who checked royal power and maintained constitutional equilibrium in Ọ̀yọ́."
+    },
+    {
+      "id": "y-u13-l1-q7",
+      "type": "matching",
+      "prompt": "Match Yoruba traditional leadership offices:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Ọba",
+          "english": "Sovereign Crowned Monarch"
+        },
+        {
+          "native": "Baálẹ̀",
+          "english": "Village head / Ruler of an un-crowned town"
+        },
+        {
+          "native": "Ìjòyè",
+          "english": "Chieftain / Palace cabinet minister"
+        },
+        {
+          "native": "Ìyálójà",
+          "english": "Mother of the Market / Head of market women"
+        }
+      ],
+      "explanation": "ọba (king), baálẹ̀ (village head), ìjòyè (chief), ìyálọ́jà (leader of the market women)."
+    },
+    {
+      "id": "y-u13-l1-q8",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Names given to children based on the natural circumstances of their birth (like Ìdòwú, Táíwò, Kẹ́hìndé) are called 'Orúkọ ___'.",
+      "missingWord": "Àmútọ̀runwá",
+      "options": [
+        "Àmútọ̀runwá",
+        "Àbísọ",
+        "Oríkì",
+        "Ìnágijẹ"
+      ],
+      "correctAnswer": "Àmútọ̀runwá",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Orúkọ Àmútọ̀runwá' (names brought from heaven) are dictated by circumstantial birth (e.g. twins Táíwò and Kẹ́hìndé)."
+    },
+    {
+      "id": "y-u13-l1-q9",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'Taiwo is the first-born of the twins.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Táíwò",
+        "ni",
+        "àkọ́kọ́",
+        "nínú",
+        "àwọn",
+        "ìbejì"
+      ],
+      "correctTokens": [
+        "Táíwò",
+        "ni",
+        "àkọ́kọ́",
+        "nínú",
+        "àwọn",
+        "ìbejì"
+      ],
+      "pairs": [],
+      "explanation": "Táíwò = \"taste the world\" — the first twin to be born."
+    },
+    {
+      "id": "y-u13-l1-q10",
+      "type": "multiple_choice",
+      "prompt": "In Yoruba twin culture (Ìbejì), although Táíwò comes out of the womb first, why is Kẹ́hìndé considered the elder?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Tradition states Kẹ́hìndé sent Táíwò ahead as a scout to inspect the world before coming out",
+        "Because Kẹ́hìndé cries louder",
+        "Because Táíwò is always shorter",
+        "It is determined by a wrestling match"
+      ],
+      "correctAnswer": "Tradition states Kẹ́hìndé sent Táíwò ahead as a scout to inspect the world before coming out",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Yoruba philosophy teaches that Kẹ́hìndé sends Táíwò ahead ('tọ́ ayé wò': taste the world), establishing Kẹ́hìndé as the senior."
+    },
+    {
+      "id": "y-u13-l1-q11",
+      "type": "audio_listen",
+      "prompt": "Listen to the civic custom. What responsibility do youth age-grades (Ẹgbẹ́) carry out?",
+      "phrase": "Ẹgbẹ́ àwọn ọmọdé ni ń ṣe ìmọ́tótó ilú",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Youth age-grades perform civic sanitation and community town cleaning",
+        "Youth age-grades only attend weddings",
+        "Youth age-grades are not allowed outside",
+        "Youth age-grades crown the king"
+      ],
+      "correctAnswer": "Youth age-grades perform civic sanitation and community town cleaning",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Age-grades (Ẹgbẹ́) historically performed essential civic duties: defense, road building, and public sanitation."
+    },
+    {
+      "id": "y-u13-l1-q12",
+      "type": "matching",
+      "prompt": "Match royal regalia of a Yoruba Ọba:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Adé Adéwà (Adé Ilẹ̀kẹ̀)",
+          "english": "Beaded Crown with fringe veil shielding the royal face"
+        },
+        {
+          "native": "Ìrùkẹ̀rẹ̀",
+          "english": "Horse-tail flywhisk of majesty and blessing"
+        },
+        {
+          "native": "Ọ̀pá Àṣẹ",
+          "english": "Royal staff of sovereign authority"
+        },
+        {
+          "native": "Bàtà Ilẹ̀kẹ̀",
+          "english": "Beaded royal slippers / footwear"
+        }
+      ],
+      "explanation": "Royal items: the beaded crown, the horse-tail whisk, the staff of authority and beaded shoes."
+    },
+    {
+      "id": "y-u13-l1-q13",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Praise poetry celebrating family heritage and personal ancestral valor is termed '___'.",
+      "missingWord": "Oríkì",
+      "options": [
+        "Oríkì",
+        "Àlọ́",
+        "Ilu",
+        "Òwe"
+      ],
+      "correctAnswer": "Oríkì",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Oríkì' is panegyric praise poetry embodying ancestral history, traits, and pride."
+    },
+    {
+      "id": "y-u13-l1-q14",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'Aṣọ-òkè is the traditional cloth of the Yoruba.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Aṣọ",
+        "òkè",
+        "jẹ́",
+        "aṣọ",
+        "ìbílẹ̀",
+        "Yorùbá"
+      ],
+      "correctTokens": [
+        "Aṣọ",
+        "òkè",
+        "jẹ́",
+        "aṣọ",
+        "ìbílẹ̀",
+        "Yorùbá"
+      ],
+      "pairs": [],
+      "explanation": "Aṣọ òkè = handwoven cloth; ìbílẹ̀ = native, traditional."
+    },
+    {
+      "id": "y-u13-l1-q15",
+      "type": "multiple_choice",
+      "prompt": "What is 'Egúngún' in traditional Yoruba cultural heritage?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Ancestral masquerade festival commemorating departed forebears and communal blessings",
+        "A type of vegetable soup",
+        "A wedding ring",
+        "A hunting weapon"
+      ],
+      "correctAnswer": "Ancestral masquerade festival commemorating departed forebears and communal blessings",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Egúngún' is the sacred ancestral masquerade institution bridging ancestors (*ará ọ̀run*) with the living."
+    },
+    {
+      "id": "y-u13-l1-q16",
+      "type": "audio_listen",
+      "prompt": "Listen to the historical statement. Who is the Aláàfin of Ọ̀yọ́?",
+      "phrase": "Aláàfin Ọ̀yọ́ jẹ́ ọba aládé ní ilẹ̀ Yorùbá",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "A paramount crowned monarch of high prestige in Yorubaland",
+        "A modern civil court magistrate",
+        "A merchant guild leader in Epe",
+        "A traditional blacksmith"
+      ],
+      "correctAnswer": "A paramount crowned monarch of high prestige in Yorubaland",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "The Aláàfin of Ọ̀yọ́ is the imperial crowned sovereign of the historic Ọ̀yọ́ Kingdom."
+    },
+    {
+      "id": "y-u13-l1-q17",
+      "type": "multiple_choice",
+      "prompt": "What is an 'Orúkọ Ìnágijẹ'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "An affectionate nickname or sobriquet earned through prowess or behavior",
+        "A baptismal name",
+        "A secret family password",
+        "A surname"
+      ],
+      "correctAnswer": "An affectionate nickname or sobriquet earned through prowess or behavior",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Orúkọ Ìnágijẹ' is an earned nickname or alias reflecting notable habits, valor, or personality."
+    },
+    {
+      "id": "y-u13-l1-q18",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "The traditional textile hand-woven on indigenous looms for weddings and coronations is called 'Aṣọ-___'.",
+      "missingWord": "Òkè",
+      "options": [
+        "Òkè",
+        "Adirẹ",
+        "Ankara",
+        "Lace"
+      ],
+      "correctAnswer": "Òkè",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Aṣọ-Òkè' (e.g. Ẹtù, Sányán, Àlàárì) is the classic handwoven textile of prestige."
+    },
+    {
+      "id": "y-u13-l1-q19",
+      "type": "multiple_choice",
+      "prompt": "What do the bitter kola nuts (orógbó) presented during engagement and naming ceremonies symbolize?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Longevity and thriving into sweet old age",
+        "Wealth in currency",
+        "Speed in running",
+        "Agricultural fertility only"
+      ],
+      "correctAnswer": "Longevity and thriving into sweet old age",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Orógbó gbó k'ólógbó tó kú' — bitter kola symbolizes resilience and ripe old age."
+    },
+    {
+      "id": "y-u13-l1-q20",
+      "type": "matching",
+      "prompt": "Match varieties of prestigious Aṣọ-Òkè textiles:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Sányán",
+          "english": "Shimmering silk-cotton khaki textile (the king of Aṣọ-Òkè)"
+        },
+        {
+          "native": "Àlàárì",
+          "english": "Deep crimson / scarlet woven cloth"
+        },
+        {
+          "native": "Ẹtù",
+          "english": "Deep indigo blue/black cloth resembling guinea-fowl feathers"
+        },
+        {
+          "native": "Adirẹ",
+          "english": "Indigo-resist patterned dyed textile of Abeokuta"
+        }
+      ],
+      "explanation": "Three prestige aṣọ-òkè types: sányán (beige silk), àlàárì (red), ẹtù (dark blue). Àdìrẹ is a dyed cloth, not woven."
+    }
+  ]
+}

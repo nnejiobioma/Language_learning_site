@@ -1,0 +1,462 @@
+{
+  "language": "finnish",
+  "unit": "fi-unit-1",
+  "order": 6,
+  "id": "fi-u1-l3",
+  "title": "Lesson 6: Talking About People",
+  "description": "Describe family members, relationships, pronouns, and introduce friends and companions.",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "fi-l3-q1",
+      "type": "multiple_choice",
+      "prompt": "What does 'äiti' mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Mother",
+        "Father",
+        "Sister",
+        "Friend"
+      ],
+      "correctAnswer": "Mother",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Äiti' is mother; 'isä' is father."
+    },
+    {
+      "id": "fi-l3-q2",
+      "type": "matching",
+      "prompt": "Match the family and friend terms:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Veli",
+          "english": "Brother"
+        },
+        {
+          "native": "Sisko",
+          "english": "Sister"
+        },
+        {
+          "native": "Ystävä",
+          "english": "Friend"
+        },
+        {
+          "native": "Lapsi",
+          "english": "Child"
+        }
+      ],
+      "explanation": "veli (brother), sisko (sister), ystävä (friend), lapsi (child)."
+    },
+    {
+      "id": "fi-l3-q3",
+      "type": "scramble",
+      "prompt": "Assemble: 'He/She is my friend'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Hän",
+        "on",
+        "minun",
+        "ystäväni",
+        "talo"
+      ],
+      "correctTokens": [
+        "Hän",
+        "on",
+        "minun",
+        "ystäväni"
+      ],
+      "pairs": [],
+      "explanation": "Finnish 'hän' is gender-neutral and means both 'he' and 'she'."
+    },
+    {
+      "id": "fi-l3-q4",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Minä ___ opettaja.",
+      "missingWord": "olen",
+      "options": [
+        "olen",
+        "olet",
+        "on",
+        "ovat"
+      ],
+      "correctAnswer": "olen",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Minä olen opettaja' means 'I am a teacher'."
+    },
+    {
+      "id": "fi-l3-q5",
+      "type": "multiple_choice",
+      "prompt": "What does 'isä' mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Father",
+        "Uncle",
+        "Brother",
+        "Grandfather"
+      ],
+      "correctAnswer": "Father",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Isä' is father in Finnish."
+    },
+    {
+      "id": "fi-l3-q6",
+      "type": "matching",
+      "prompt": "Match relatives and people:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Isoisä",
+          "english": "Grandfather"
+        },
+        {
+          "native": "Isoäiti",
+          "english": "Grandmother"
+        },
+        {
+          "native": "Poika",
+          "english": "Boy / Son"
+        },
+        {
+          "native": "Tyttö",
+          "english": "Girl / Daughter"
+        }
+      ],
+      "explanation": "isoisä (grandfather), isoäiti (grandmother). Poika and tyttö mean both boy/son and girl/daughter."
+    },
+    {
+      "id": "fi-l3-q7",
+      "type": "audio_listen",
+      "prompt": "Listen to the word and select what it means:",
+      "phrase": "Ihminen",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Person / Human",
+        "Animal",
+        "Name",
+        "City"
+      ],
+      "correctAnswer": "Person / Human",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ihminen' means person or human being."
+    },
+    {
+      "id": "fi-l3-q8",
+      "type": "multiple_choice",
+      "prompt": "What is unique about the Finnish pronoun 'hän'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "It refers to both 'he' and 'she' with no gender distinction",
+        "It is only used for children",
+        "It only means 'they'",
+        "It is never spoken out loud"
+      ],
+      "correctAnswer": "It refers to both 'he' and 'she' with no gender distinction",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Finnish grammar has no grammatical gender: 'hän' serves for all people."
+    },
+    {
+      "id": "fi-l3-q9",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Sinä ___ minun ystäväni.",
+      "missingWord": "olet",
+      "options": [
+        "olet",
+        "olen",
+        "on",
+        "ovat"
+      ],
+      "correctAnswer": "olet",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Sinä olet' is the second person form ('You are my friend')."
+    },
+    {
+      "id": "fi-l3-q10",
+      "type": "scramble",
+      "prompt": "Assemble: 'Who is that woman?'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Kuka",
+        "tuo",
+        "nainen",
+        "on?",
+        "mies"
+      ],
+      "correctTokens": [
+        "Kuka",
+        "tuo",
+        "nainen",
+        "on?"
+      ],
+      "pairs": [],
+      "explanation": "'Kuka tuo nainen on?' means 'Who is that woman?'."
+    },
+    {
+      "id": "fi-l3-q11",
+      "type": "matching",
+      "prompt": "Match people categories:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Mies",
+          "english": "Man"
+        },
+        {
+          "native": "Nainen",
+          "english": "Woman"
+        },
+        {
+          "native": "Vauva",
+          "english": "Baby"
+        },
+        {
+          "native": "Perhe",
+          "english": "Family"
+        }
+      ],
+      "explanation": "mies (man), nainen (woman), vauva (baby), perhe (family)."
+    },
+    {
+      "id": "fi-l3-q12",
+      "type": "audio_listen",
+      "prompt": "Listen to the word and select what it means:",
+      "phrase": "Opiskelija",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Student",
+        "Teacher",
+        "Doctor",
+        "Engineer"
+      ],
+      "correctAnswer": "Student",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Opiskelija' means student."
+    },
+    {
+      "id": "fi-l3-q13",
+      "type": "multiple_choice",
+      "prompt": "What profession is 'lääkäri'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Doctor",
+        "Nurse",
+        "Chef",
+        "Pilot"
+      ],
+      "correctAnswer": "Doctor",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Lääkäri' means medical doctor."
+    },
+    {
+      "id": "fi-l3-q14",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "He ovat mukavia ___.",
+      "missingWord": "ihmisiä",
+      "options": [
+        "ihmisiä",
+        "taloja",
+        "kirjoja",
+        "autoja"
+      ],
+      "correctAnswer": "ihmisiä",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'He ovat mukavia ihmisiä' means 'They are nice people'."
+    },
+    {
+      "id": "fi-l3-q15",
+      "type": "scramble",
+      "prompt": "Assemble: 'I have two brothers'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Minulla",
+        "on",
+        "kaksi",
+        "veljeä",
+        "siskoa"
+      ],
+      "correctTokens": [
+        "Minulla",
+        "on",
+        "kaksi",
+        "veljeä"
+      ],
+      "pairs": [],
+      "explanation": "Numbers in Finnish require the partitive singular: 'kaksi veljeä'."
+    },
+    {
+      "id": "fi-l3-q16",
+      "type": "matching",
+      "prompt": "Match extended family words:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Serkku",
+          "english": "Cousin"
+        },
+        {
+          "native": "Täti",
+          "english": "Aunt"
+        },
+        {
+          "native": "Setä",
+          "english": "Uncle"
+        },
+        {
+          "native": "Naapuri",
+          "english": "Neighbour"
+        }
+      ],
+      "explanation": "serkku (cousin), täti (aunt), setä (uncle, father’s brother), naapuri (neighbour)."
+    },
+    {
+      "id": "fi-l3-q17",
+      "type": "audio_listen",
+      "prompt": "Listen to the word and select what it means:",
+      "phrase": "Kollega",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Colleague",
+        "Customer",
+        "Boss",
+        "Friend"
+      ],
+      "correctAnswer": "Colleague",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Kollega' means colleague/co-worker."
+    },
+    {
+      "id": "fi-l3-q18",
+      "type": "multiple_choice",
+      "prompt": "How do you say 'He/She is young'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Hän on nuori",
+        "Hän on vanha",
+        "Hän on iso",
+        "Hän on nopea"
+      ],
+      "correctAnswer": "Hän on nuori",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Nuori' means young."
+    },
+    {
+      "id": "fi-l3-q19",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Me olemme hyviä ___.",
+      "missingWord": "ystäviä",
+      "options": [
+        "ystäviä",
+        "ystävä",
+        "talot",
+        "koirat"
+      ],
+      "correctAnswer": "ystäviä",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Me olemme hyviä ystäviä' means 'We are good friends'."
+    },
+    {
+      "id": "fi-l3-q20",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'My father is at work today.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Isäni",
+        "on",
+        "tänään",
+        "töissä."
+      ],
+      "correctTokens": [
+        "Isäni",
+        "on",
+        "tänään",
+        "töissä."
+      ],
+      "pairs": [],
+      "explanation": "Isäni = my father (-ni = my). Töissä = at work."
+    }
+  ]
+}

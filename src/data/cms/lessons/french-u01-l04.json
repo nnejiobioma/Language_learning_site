@@ -1,0 +1,465 @@
+{
+  "language": "french",
+  "unit": "fr-unit-1",
+  "order": 4,
+  "id": "fr-u1-l4",
+  "title": "Lesson 4: Numbers 0 to 100 & Counting",
+  "description": "Learn French numbers from zero to one hundred, including the unique counting logic of 70, 80, and 90.",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "fr-u1-l4-q1",
+      "type": "matching",
+      "prompt": "Match French numbers 0 to 3 with their digits:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Zéro",
+          "english": "0"
+        },
+        {
+          "native": "Un",
+          "english": "1"
+        },
+        {
+          "native": "Deux",
+          "english": "2"
+        },
+        {
+          "native": "Trois",
+          "english": "3"
+        }
+      ],
+      "explanation": "Zéro, un, deux, trois: the building blocks of every number. Note that the s of trois is silent."
+    },
+    {
+      "id": "fr-u1-l4-q2",
+      "type": "matching",
+      "prompt": "Match French numbers 4 to 7 with digits:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Quatre",
+          "english": "4"
+        },
+        {
+          "native": "Cinq",
+          "english": "5"
+        },
+        {
+          "native": "Six",
+          "english": "6"
+        },
+        {
+          "native": "Sept",
+          "english": "7"
+        }
+      ],
+      "explanation": "Quatre, cinq, six, sept. The final consonants of cinq, six and sept are pronounced when the number stands alone."
+    },
+    {
+      "id": "fr-u1-l4-q3",
+      "type": "matching",
+      "prompt": "Match French numbers 8 to 10 and 20:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Huit",
+          "english": "8"
+        },
+        {
+          "native": "Neuf",
+          "english": "9"
+        },
+        {
+          "native": "Dix",
+          "english": "10"
+        },
+        {
+          "native": "Vingt",
+          "english": "20"
+        }
+      ],
+      "explanation": "Huit, neuf, dix, vingt. In 'vingt' the g and t are silent: say 'van'."
+    },
+    {
+      "id": "fr-u1-l4-q4",
+      "type": "audio_listen",
+      "prompt": "Listen to the number. What digit is 'Dix'?",
+      "phrase": "Dix",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "10",
+        "2",
+        "6",
+        "100"
+      ],
+      "correctAnswer": "10",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Dix' is the number 10."
+    },
+    {
+      "id": "fr-u1-l4-q5",
+      "type": "multiple_choice",
+      "prompt": "How is the number 70 ('soixante-dix') formed in standard French?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Sixty plus ten (60 + 10)",
+        "Seven times ten (7 × 10)",
+        "Fifty plus twenty (50 + 20)",
+        "Four twenties minus ten (4 × 20 − 10)"
+      ],
+      "correctAnswer": "Sixty plus ten (60 + 10)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Soixante-dix' literally calculates as 60 + 10 = 70!"
+    },
+    {
+      "id": "fr-u1-l4-q6",
+      "type": "multiple_choice",
+      "prompt": "How is the number 80 ('quatre-vingts') formed in French?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Four twenties (4 × 20)",
+        "Eight tens",
+        "One hundred minus twenty",
+        "Seventy plus ten"
+      ],
+      "correctAnswer": "Four twenties (4 × 20)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Quatre-vingts' is literally 'four twenties' (4 × 20 = 80)."
+    },
+    {
+      "id": "fr-u1-l4-q7",
+      "type": "multiple_choice",
+      "prompt": "What is the number 90 ('quatre-vingt-dix') in French?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "(4 × 20) + 10 = 90",
+        "9 × 10",
+        "100 - 10",
+        "80 + 20"
+      ],
+      "correctAnswer": "(4 × 20) + 10 = 90",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Quatre-vingt-dix' means four-twenties-ten: (4 × 20) + 10 = 90."
+    },
+    {
+      "id": "fr-u1-l4-q8",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Après quatre-vingt-dix-neuf (99), vient ___ (100).",
+      "missingWord": "cent",
+      "options": [
+        "cent",
+        "mille",
+        "zéro",
+        "dix"
+      ],
+      "correctAnswer": "cent",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Cent' is the French word for one hundred (100)."
+    },
+    {
+      "id": "fr-u1-l4-q9",
+      "type": "audio_listen",
+      "prompt": "Listen to the audio. Which number is 'Cinquante'?",
+      "phrase": "Cinquante",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "50",
+        "15",
+        "5",
+        "500"
+      ],
+      "correctAnswer": "50",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Cinquante' is fifty (50)."
+    },
+    {
+      "id": "fr-u1-l4-q10",
+      "type": "scramble",
+      "prompt": "Put the numbers in order from 1 to 5:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "un",
+        "deux",
+        "trois",
+        "quatre",
+        "cinq"
+      ],
+      "correctTokens": [
+        "un",
+        "deux",
+        "trois",
+        "quatre",
+        "cinq"
+      ],
+      "pairs": [],
+      "explanation": "Un, deux, trois, quatre, cinq. The final consonants of cinq are pronounced when the number stands alone."
+    },
+    {
+      "id": "fr-u1-l4-q11",
+      "type": "matching",
+      "prompt": "Match teens numbers (11 to 14):",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Onze",
+          "english": "11"
+        },
+        {
+          "native": "Douze",
+          "english": "12"
+        },
+        {
+          "native": "Treize",
+          "english": "13"
+        },
+        {
+          "native": "Quatorze",
+          "english": "14"
+        }
+      ],
+      "explanation": "11 to 16 have their own names: onze, douze, treize, quatorze, quinze, seize. From 17 you add: dix-sept."
+    },
+    {
+      "id": "fr-u1-l4-q12",
+      "type": "matching",
+      "prompt": "Match teens numbers (15 to 19):",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Quinze",
+          "english": "15"
+        },
+        {
+          "native": "Seize",
+          "english": "16"
+        },
+        {
+          "native": "Dix-sept",
+          "english": "17"
+        },
+        {
+          "native": "Dix-neuf",
+          "english": "19"
+        }
+      ],
+      "explanation": "Quinze and seize are single words; 17, 18 and 19 are built with dix-: dix-sept, dix-huit, dix-neuf."
+    },
+    {
+      "id": "fr-u1-l4-q13",
+      "type": "multiple_choice",
+      "prompt": "How is 21 written in French?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Vingt et un",
+        "Vingt-un",
+        "Vingt et deux",
+        "Un et vingt"
+      ],
+      "correctAnswer": "Vingt et un",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "21, 31, 41, 51, 61 and 71 use 'et': vingt et un. Since the 1990 spelling reform, 'vingt-et-un' with hyphens is also accepted."
+    },
+    {
+      "id": "fr-u1-l4-q14",
+      "type": "audio_listen",
+      "prompt": "Listen to the audio. What number is 'Quarante-deux'?",
+      "phrase": "Quarante-deux",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "42",
+        "24",
+        "14",
+        "40"
+      ],
+      "correctAnswer": "42",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Quarante-deux' is 42."
+    },
+    {
+      "id": "fr-u1-l4-q15",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Trente plus trente égale ___ (60).",
+      "missingWord": "soixante",
+      "options": [
+        "soixante",
+        "cinquante",
+        "soixante-dix",
+        "cent"
+      ],
+      "correctAnswer": "soixante",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "30 + 30 = 60 ('soixante')."
+    },
+    {
+      "id": "fr-u1-l4-q16",
+      "type": "multiple_choice",
+      "prompt": "How do you say 75 in France?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Soixante-quinze (60 + 15)",
+        "Septante-cinq",
+        "Soixante-cinq",
+        "Quatre-vingt-cinq"
+      ],
+      "correctAnswer": "Soixante-quinze (60 + 15)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "In France, 75 is 60 + 15 = 'soixante-quinze'. In Belgium and Switzerland people say 'septante-cinq'."
+    },
+    {
+      "id": "fr-u1-l4-q17",
+      "type": "audio_listen",
+      "prompt": "Listen to the number. What is 'Quatre-vingt-huit'?",
+      "phrase": "Quatre-vingt-huit",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "88",
+        "98",
+        "78",
+        "80"
+      ],
+      "correctAnswer": "88",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Quatre-vingt-huit' is 88 ((4 × 20) + 8)."
+    },
+    {
+      "id": "fr-u1-l4-q18",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Quatre-vingt-dix plus cinq égale ___ (95).",
+      "missingWord": "quatre-vingt-quinze",
+      "options": [
+        "quatre-vingt-quinze",
+        "quatre-vingt-cinq",
+        "soixante-quinze",
+        "cent"
+      ],
+      "correctAnswer": "quatre-vingt-quinze",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "90 + 5 = 95 ('quatre-vingt-quinze')."
+    },
+    {
+      "id": "fr-u1-l4-q19",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'My grandfather is 77 years old.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Mon",
+        "grand-père",
+        "a",
+        "soixante-dix-sept",
+        "ans."
+      ],
+      "correctTokens": [
+        "Mon",
+        "grand-père",
+        "a",
+        "soixante-dix-sept",
+        "ans."
+      ],
+      "pairs": [],
+      "explanation": "77 = soixante-dix-sept (60 + 17). Age uses 'avoir': 'Il a soixante-dix-sept ans.'"
+    },
+    {
+      "id": "fr-u1-l4-q20",
+      "type": "multiple_choice",
+      "prompt": "How are French telephone numbers (e.g. 06 12 34 56 78) typically read?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "In pairs: zéro six, douze, trente-quatre, cinquante-six, soixante-dix-huit",
+        "Digit by digit: zéro, six, un, deux, trois…",
+        "In groups of three: zéro-six-un, deux-trois-quatre…",
+        "As one large number"
+      ],
+      "correctAnswer": "In pairs: zéro six, douze, trente-quatre, cinquante-six, soixante-dix-huit",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "In France, phone numbers are almost universally read in two-digit blocks."
+    }
+  ]
+}

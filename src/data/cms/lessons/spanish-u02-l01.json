@@ -1,0 +1,247 @@
+{
+  "language": "spanish",
+  "unit": "es-unit-2",
+  "order": 1,
+  "id": "es-u2-l1",
+  "title": "Lección 1: La Hora, Días de la Semana y Verbos Reflexivos",
+  "description": "Aprende a decir la hora, los días de la semana y a conjugar verbos reflexivos como levantarse, ducharse y vestirse.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "es-u2-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "Which reflexive pronouns go with 'yo', 'tú', 'él/ella' and 'nosotros'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Me, te, se, nos",
+        "Mi, tu, su, nuestro",
+        "Lo, la, le, les",
+        "Yo, tú, él, nosotros"
+      ],
+      "correctAnswer": "Me, te, se, nos",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Reflexive pronouns: me, te, se, nos (and os, se). 'Me levanto' = I get up, literally 'I raise myself'."
+    },
+    {
+      "id": "es-u2-l1-q2",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Todas las mañanas yo ___ levanto a las siete.",
+      "missingWord": "me",
+      "options": [
+        "me",
+        "te",
+        "se",
+        "nos"
+      ],
+      "correctAnswer": "me",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "With 'yo' the reflexive pronoun is 'me': 'yo me levanto' = I get up."
+    },
+    {
+      "id": "es-u2-l1-q3",
+      "type": "matching",
+      "prompt": "Match each daily-routine verb with its meaning:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Ducharse",
+          "english": "To take a shower"
+        },
+        {
+          "native": "Peinarse",
+          "english": "To comb your hair"
+        },
+        {
+          "native": "Cepillarse los dientes",
+          "english": "To brush your teeth"
+        },
+        {
+          "native": "Acostarse",
+          "english": "To go to bed"
+        }
+      ],
+      "explanation": "All four are reflexive: the action is done to yourself. 'Me ducho, me peino, me cepillo los dientes, me acuesto.'"
+    },
+    {
+      "id": "es-u2-l1-q4",
+      "type": "scramble",
+      "prompt": "Put the words in order to tell the time:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Son",
+        "las",
+        "ocho",
+        "y",
+        "media",
+        "de",
+        "la",
+        "mañana."
+      ],
+      "correctTokens": [
+        "Son",
+        "las",
+        "ocho",
+        "y",
+        "media",
+        "de",
+        "la",
+        "mañana."
+      ],
+      "pairs": [],
+      "explanation": "'Son las ocho y media de la mañana.' = It's half past eight in the morning. Pattern: son las + hour + y + minutes."
+    },
+    {
+      "id": "es-u2-l1-q5",
+      "type": "multiple_choice",
+      "prompt": "How do you say 'It's one o'clock'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Es la una en punto",
+        "Son las una en punto",
+        "Son los una en punto",
+        "Está la una"
+      ],
+      "correctAnswer": "Es la una en punto",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "One o'clock is singular: 'Es la una'. Every other hour is plural: 'Son las dos, son las tres…'."
+    },
+    {
+      "id": "es-u2-l1-q6",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "¿A qué hora ___ acuestas habitualmente?",
+      "missingWord": "te",
+      "options": [
+        "te",
+        "se",
+        "me",
+        "le"
+      ],
+      "correctAnswer": "te",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "With 'tú' the reflexive pronoun is 'te': '¿A qué hora te acuestas?' = What time do you go to bed?"
+    },
+    {
+      "id": "es-u2-l1-q7",
+      "type": "matching",
+      "prompt": "Match each day of the week with its English name:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Lunes",
+          "english": "Monday"
+        },
+        {
+          "native": "Miércoles",
+          "english": "Wednesday"
+        },
+        {
+          "native": "Viernes",
+          "english": "Friday"
+        },
+        {
+          "native": "Domingo",
+          "english": "Sunday"
+        }
+      ],
+      "explanation": "The week starts on Monday in Spanish-speaking countries: lunes, martes, miércoles, jueves, viernes, sábado, domingo. Days are not capitalised."
+    },
+    {
+      "id": "es-u2-l1-q8",
+      "type": "scramble",
+      "prompt": "Put the words in order to describe a morning routine:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Primero",
+        "me",
+        "ducho",
+        "y",
+        "luego",
+        "desayuno."
+      ],
+      "correctTokens": [
+        "Primero",
+        "me",
+        "ducho",
+        "y",
+        "luego",
+        "desayuno."
+      ],
+      "pairs": [],
+      "explanation": "'Primero me ducho y luego desayuno.' = First I shower and then I have breakfast. 'Primero… luego…' = first… then…"
+    },
+    {
+      "id": "es-u2-l1-q9",
+      "type": "multiple_choice",
+      "prompt": "How do you say 'On Monday I have a meeting'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "El lunes tengo reunión",
+        "En lunes tengo reunión",
+        "A lunes tengo reunión",
+        "De lunes tengo reunión"
+      ],
+      "correctAnswer": "El lunes tengo reunión",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Spanish uses 'el' instead of 'on' with days: 'el lunes' = on Monday. For a habit, use 'los': 'los sábados descanso' = on Saturdays I rest."
+    },
+    {
+      "id": "es-u2-l1-q10",
+      "type": "audio_listen",
+      "prompt": "Listen to the announcement. What time does the train leave?",
+      "phrase": "El tren de cercanías con destino a Toledo saldrá a las cuatro menos cuarto.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "3:45",
+        "4:15",
+        "4:00",
+        "3:30"
+      ],
+      "correctAnswer": "3:45",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Las cuatro menos cuarto' = a quarter to four (3:45). 'Y cuarto' would be a quarter past."
+    }
+  ]
+}

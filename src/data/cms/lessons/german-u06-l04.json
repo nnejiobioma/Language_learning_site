@@ -1,0 +1,204 @@
+{
+  "language": "german",
+  "unit": "de-unit-6",
+  "order": 4,
+  "id": "de-u6-l4",
+  "title": "Lesson 6.4: Diskussion und Argumentation",
+  "description": "Die eigene Meinung fundiert vertreten, Einwände formulieren ('Einerseits... andererseits'), Redemittel für Besprechungen.",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "de-u6-l4-q1",
+      "type": "multiple_choice",
+      "prompt": "Mit welchem Redemittel leitet man die eigene Meinung im beruflichen Diskurs professionell ein?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Meiner Ansicht nach sollten wir diesen Schritt sorgfältig prüfen.",
+        "Nach meiner Ansicht wir sollten diesen Schritt prüfen.",
+        "Ich denke, dass wir sollten diesen Schritt prüfen.",
+        "Meiner Ansicht nach wir sollten diesen Schritt prüfen."
+      ],
+      "correctAnswer": "Meiner Ansicht nach sollten wir diesen Schritt sorgfältig prüfen.",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Nach 'Meiner Ansicht nach' folgt das Verb direkt (Position 2): 'sollten wir'. Im dass-Satz steht das Verb am Ende: '…, dass wir diesen Schritt prüfen sollten'."
+    },
+    {
+      "id": "de-u6-l4-q2",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Ich bin der ___, dass wir mit diesem Konzept Zeit und Ressourcen sparen.",
+      "missingWord": "Auffassung",
+      "options": [
+        "Auffassung",
+        "Standpunkt",
+        "Eindruck",
+        "Vorschlag"
+      ],
+      "correctAnswer": "Auffassung",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ich bin der Auffassung (Ansicht, Meinung), dass…' Mit den anderen Nomen sagt man es anders: 'Ich stehe auf dem Standpunkt', 'Ich habe den Eindruck', 'Ich mache den Vorschlag'."
+    },
+    {
+      "id": "de-u6-l4-q3",
+      "type": "matching",
+      "prompt": "Ordnen Sie die Argumentationsbausteine zu:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Zustimmung ausdrücken",
+          "english": "Da haben Sie vollkommen recht / Ich stimme Ihnen voll zu"
+        },
+        {
+          "native": "Höflich widersprechen",
+          "english": "Da bin ich anderer Meinung / Das sehe ich etwas anders"
+        },
+        {
+          "native": "Kompromiss vorschlagen",
+          "english": "Lassen Sie uns einen Mittelweg finden"
+        },
+        {
+          "native": "Nachfragen",
+          "english": "Könnten Sie diesen Punkt näher erläutern?"
+        }
+      ],
+      "explanation": "Zustimmen, widersprechen, Kompromisse vorschlagen und nachfragen: Mit diesen vier Bausteinen kommt man durch fast jede Besprechung."
+    },
+    {
+      "id": "de-u6-l4-q4",
+      "type": "scramble",
+      "prompt": "Bauen Sie das Pro-und-Kontra-Argument zusammen:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Einerseits",
+        "ist",
+        "die",
+        "Software",
+        "teuer,",
+        "andererseits",
+        "steigert",
+        "sie",
+        "unsere",
+        "Effizienz."
+      ],
+      "correctTokens": [
+        "Einerseits",
+        "ist",
+        "die",
+        "Software",
+        "teuer,",
+        "andererseits",
+        "steigert",
+        "sie",
+        "unsere",
+        "Effizienz."
+      ],
+      "pairs": [],
+      "explanation": "Doppelkonnektor 'einerseits... andererseits' zur Gegenüberstellung zweier Perspektiven."
+    },
+    {
+      "id": "de-u6-l4-q5",
+      "type": "multiple_choice",
+      "prompt": "Was bedeutet das verbindende Wort 'obwohl' in einer Argumentation?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Es leitet einen Gegengrund ein: etwas geschieht trotz eines Umstands",
+        "Es nennt den Grund für etwas",
+        "Es nennt eine Bedingung",
+        "Es nennt eine Folge"
+      ],
+      "correctAnswer": "Es leitet einen Gegengrund ein: etwas geschieht trotz eines Umstands",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Obwohl' signalisiert einen Gegengrund: 'Obwohl das Projekt herausfordernd ist, halten wir den Zeitplan ein'."
+    },
+    {
+      "id": "de-u6-l4-q6",
+      "type": "audio_listen",
+      "prompt": "Hören Sie den Projektleiter im Teammeeting. Welchen Vorschlag unterbreitet er?",
+      "phrase": "Um Überstunden zu vermeiden, schlage ich vor, die Aufgaben auf zwei Teams aufzuteilen.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Die Aufgaben auf zwei Teams aufteilen, um Überstunden zu vermeiden",
+        "Überstunden einplanen, um die Frist zu halten",
+        "Ein zusätzliches Team einstellen",
+        "Die Frist um zwei Wochen verschieben"
+      ],
+      "correctAnswer": "Die Aufgaben auf zwei Teams aufteilen, um Überstunden zu vermeiden",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Der Leiter schlägt vor: 'die Aufgaben auf zwei Teams aufzuteilen'."
+    },
+    {
+      "id": "de-u6-l4-q7",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Ich stimme Ihrem Vorschlag im Großen und Ganzen ___.",
+      "missingWord": "zu",
+      "options": [
+        "zu",
+        "ab",
+        "auf",
+        "an"
+      ],
+      "correctAnswer": "zu",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Das trennbare Verb 'zustimmen' verlangt die Partikel 'zu' am Satzende ('Ich stimme... zu')."
+    },
+    {
+      "id": "de-u6-l4-q8",
+      "type": "matching",
+      "prompt": "Ordnen Sie die Satzverbindungen ihren Funktionen zu:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "deshalb / daher",
+          "english": "Konsekutiv (Folge)"
+        },
+        {
+          "native": "trotzdem / dennoch",
+          "english": "Konzessiv (trotz des Einwands)"
+        },
+        {
+          "native": "außerdem / darüber hinaus",
+          "english": "Additiv (weitere Information ergänzen)"
+        },
+        {
+          "native": "stattdessen",
+          "english": "Substitutiv (Alternative wählen)"
+        }
+      ],
+      "explanation": "deshalb/daher = Folge, trotzdem/dennoch = Gegensatz, außerdem = Ergänzung, stattdessen = Alternative. Alle stehen auf Position 1 oder im Mittelfeld, danach folgt das Verb."
+    }
+  ]
+}

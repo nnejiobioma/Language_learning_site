@@ -1,0 +1,235 @@
+{
+  "language": "spanish",
+  "unit": "es-unit-6",
+  "order": 1,
+  "id": "es-u6-l1",
+  "title": "Lección 1: El Futuro Inmediato (Ir a + Infinitivo) y Marcadores Temporales",
+  "description": "Aprende a formular intenciones y planes firmes usando 'ir a + infinitivo' junto a conectores de tiempo futuro.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "es-u6-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "How do you form the near future ('going to…')?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'Ir' in the present + a + infinitive",
+        "'Ir' + gerund (-ando)",
+        "'Tener que' + infinitive",
+        "'Estar' + past participle"
+      ],
+      "correctAnswer": "'Ir' in the present + a + infinitive",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Voy a estudiar' = I'm going to study. Conjugate 'ir' (voy, vas, va, vamos, vais, van), add 'a', then the infinitive."
+    },
+    {
+      "id": "es-u6-l1-q2",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Este fin de semana nosotros ___ a descansar en el campo.",
+      "missingWord": "vamos",
+      "options": [
+        "vamos",
+        "va",
+        "van",
+        "voy"
+      ],
+      "correctAnswer": "vamos",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Nosotros vamos a descansar' = we're going to rest. 'Vamos' is the nosotros form of 'ir'."
+    },
+    {
+      "id": "es-u6-l1-q3",
+      "type": "scramble",
+      "prompt": "Put the words in order to say what you are going to do:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Mañana",
+        "voy",
+        "a",
+        "estudiar",
+        "para",
+        "el",
+        "examen."
+      ],
+      "correctTokens": [
+        "Mañana",
+        "voy",
+        "a",
+        "estudiar",
+        "para",
+        "el",
+        "examen."
+      ],
+      "pairs": [],
+      "explanation": "'Mañana voy a estudiar para el examen.' = Tomorrow I'm going to study for the exam."
+    },
+    {
+      "id": "es-u6-l1-q4",
+      "type": "matching",
+      "prompt": "Match each future time expression with its English meaning:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Pasado mañana",
+          "english": "The day after tomorrow"
+        },
+        {
+          "native": "El mes que viene",
+          "english": "Next month"
+        },
+        {
+          "native": "Dentro de dos semanas",
+          "english": "In two weeks"
+        },
+        {
+          "native": "Pronto",
+          "english": "Soon"
+        }
+      ],
+      "explanation": "pasado mañana = the day after tomorrow, el mes que viene = next month, dentro de dos semanas = in two weeks, pronto = soon."
+    },
+    {
+      "id": "es-u6-l1-q5",
+      "type": "multiple_choice",
+      "prompt": "Which sentence talks about a definite plan for the future?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "El próximo viernes voy a viajar a Sevilla.",
+        "Ayer viajé a Sevilla.",
+        "Viajaba a Sevilla frecuentemente.",
+        "Ojalá viaje a Sevilla."
+      ],
+      "correctAnswer": "El próximo viernes voy a viajar a Sevilla.",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'El próximo viernes voy a viajar a Sevilla.' = Next Friday I'm going to travel to Seville. The others are past ('viajé', 'viajaba') or a wish ('Ojalá…')."
+    },
+    {
+      "id": "es-u6-l1-q6",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "¿Qué vas a ___ después de clase?",
+      "missingWord": "hacer",
+      "options": [
+        "hacer",
+        "haces",
+        "hiciste",
+        "hecho"
+      ],
+      "correctAnswer": "hacer",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "After 'ir a' you always use the infinitive: '¿Qué vas a hacer?' = What are you going to do?"
+    },
+    {
+      "id": "es-u6-l1-q7",
+      "type": "multiple_choice",
+      "prompt": "How do you say 'I'm going to start (doing something)'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Voy a empezar a…",
+        "Dejé de…",
+        "Suelo…",
+        "Acabo de…"
+      ],
+      "correctAnswer": "Voy a empezar a…",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Voy a empezar a correr' = I'm going to start running. 'Dejé de' = I stopped, 'suelo' = I usually, 'acabo de' = I have just."
+    },
+    {
+      "id": "es-u6-l1-q8",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "El año que viene mi hermana va a ___ en la universidad.",
+      "missingWord": "ingresar",
+      "options": [
+        "ingresar",
+        "ingreso",
+        "ingresó",
+        "ingresaba"
+      ],
+      "correctAnswer": "ingresar",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "After 'va a' use the infinitive: 'va a ingresar en la universidad' = she's going to start university."
+    },
+    {
+      "id": "es-u6-l1-q9",
+      "type": "scramble",
+      "prompt": "Put the words in order to say what you are NOT going to do:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Nosotros",
+        "no",
+        "vamos",
+        "a",
+        "trabajar",
+        "el",
+        "domingo."
+      ],
+      "correctTokens": [
+        "Nosotros",
+        "no",
+        "vamos",
+        "a",
+        "trabajar",
+        "el",
+        "domingo."
+      ],
+      "pairs": [],
+      "explanation": "'Nosotros no vamos a trabajar el domingo.' = We aren't going to work on Sunday. 'No' goes before 'vamos'."
+    },
+    {
+      "id": "es-u6-l1-q10",
+      "type": "multiple_choice",
+      "prompt": "What does 'dentro de poco' mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Soon",
+        "A long time ago",
+        "Never",
+        "Right this second"
+      ],
+      "correctAnswer": "Soon",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Dentro de poco' = soon, shortly. It means the same as 'pronto'."
+    }
+  ]
+}

@@ -1,0 +1,435 @@
+{
+  "language": "pidgin",
+  "unit": "p-unit-5",
+  "order": 2,
+  "id": "p-u5-l2",
+  "title": "Lesson 2: Remote Past 'Bin' & Habitual 'Dey'",
+  "description": "Explore anteriority and remote past marked by 'Bin', past habits with 'Bin dey', and distinct present habitual usages.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "p-u5-l2-q1",
+      "type": "multiple_choice",
+      "prompt": "What auxiliary particle marks remote past or anteriority in Nigerian Pidgin?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'Bin' (e.g. 'I bin tell you say make you no go')",
+        "'Did' only",
+        "'Was' only",
+        "'Ago' only"
+      ],
+      "correctAnswer": "'Bin' (e.g. 'I bin tell you say make you no go')",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Bin' (derived from English 'been') marks anterior or remote past time relative to the moment of speaking."
+    },
+    {
+      "id": "p-u5-l2-q2",
+      "type": "multiple_choice",
+      "prompt": "What does 'I bin think say you dey Lagos' mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'I had previously thought you were in Lagos'",
+        "'I am thinking about traveling to Lagos'",
+        "'You must go to Lagos right now'",
+        "'Lagos is a big city'"
+      ],
+      "correctAnswer": "'I had previously thought you were in Lagos'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Bin think' sets the cognitive state firmly in past time."
+    },
+    {
+      "id": "p-u5-l2-q3",
+      "type": "multiple_choice",
+      "prompt": "How is the Past Continuous ('was/were doing') formed in Nigerian Pidgin?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "By combining 'bin' + 'dey' ('We bin dey sleep when rain start')",
+        "By adding '-ing' to the verb",
+        "By saying 'was dey'",
+        "By saying 'bin don'"
+      ],
+      "correctAnswer": "By combining 'bin' + 'dey' ('We bin dey sleep when rain start')",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Bin dey' pairs the remote past marker 'bin' with imperfective 'dey' to create past continuous aspect."
+    },
+    {
+      "id": "p-u5-l2-q4",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: 'I _____ (had) see that movie last year.'",
+      "phrase": "",
+      "sentence": "I ___ (had) see that movie last year.",
+      "missingWord": "bin",
+      "options": [
+        "bin",
+        "go",
+        "dey",
+        "never"
+      ],
+      "correctAnswer": "bin",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'I bin see' marks past occurrence."
+    },
+    {
+      "id": "p-u5-l2-q5",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: 'We _____ (were living) for Warri before we move go Abuja.'",
+      "phrase": "",
+      "sentence": "We ___ (were living) for Warri before we move go Abuja.",
+      "missingWord": "bin dey stay",
+      "options": [
+        "bin dey stay",
+        "go stay",
+        "don stay",
+        "never stay"
+      ],
+      "correctAnswer": "bin dey stay",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Bin dey stay' marks a past continuous habitual state."
+    },
+    {
+      "id": "p-u5-l2-q6",
+      "type": "multiple_choice",
+      "prompt": "What does the sentence 'Im bin don finish the exam before teacher talk' mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "He had already finished the exam before the teacher spoke (Past Perfect)",
+        "He will start the exam when the teacher speaks",
+        "He failed the examination",
+        "The teacher forgot the exam"
+      ],
+      "correctAnswer": "He had already finished the exam before the teacher spoke (Past Perfect)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Bin don' (past + completive) functions as the past perfect tense ('had done')."
+    },
+    {
+      "id": "p-u5-l2-q7",
+      "type": "multiple_choice",
+      "prompt": "In everyday narration, is simple past often expressed by bare verbs without 'bin' (e.g. 'I see am yesterday')?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Yes, stative or active verbs with past context words can express past without explicit 'bin'",
+        "No, a sentence without 'bin' is illegal in Pidgin",
+        "Only when singing songs",
+        "Never"
+      ],
+      "correctAnswer": "Yes, stative or active verbs with past context words can express past without explicit 'bin'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "NPE verbs are uninflected; temporal adverbials like 'yesterday' frequently locate bare verbs in the past."
+    },
+    {
+      "id": "p-u5-l2-q8",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: 'Where you _____ (were) when I call you?'",
+      "phrase": "",
+      "sentence": "Where you ___ (were) when I call you?",
+      "missingWord": "bin dey",
+      "options": [
+        "bin dey",
+        "dey go",
+        "go dey",
+        "never"
+      ],
+      "correctAnswer": "bin dey",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Where you bin dey?' = Where were you located?"
+    },
+    {
+      "id": "p-u5-l2-q9",
+      "type": "multiple_choice",
+      "prompt": "How do you negate past 'bin' in Pidgin ('I had not seen him')?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'I no bin see am'",
+        "'I bin not see am'",
+        "'I did not been see'",
+        "'No bin me see'"
+      ],
+      "correctAnswer": "'I no bin see am'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Negator 'no' precedes 'bin': 'I no bin see am' = I did not see him."
+    },
+    {
+      "id": "p-u5-l2-q10",
+      "type": "multiple_choice",
+      "prompt": "What does 'Old days wey we bin dey small' recall?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "The old days when we used to be little children",
+        "When we grow old in the future",
+        "A small house we built yesterday",
+        "A story about dwarfs"
+      ],
+      "correctAnswer": "The old days when we used to be little children",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'We bin dey small' = we were small/young (nostalgic reminiscence)."
+    },
+    {
+      "id": "p-u5-l2-q11",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: 'She _____ (did not) know wetin happen.'",
+      "phrase": "",
+      "sentence": "She ___ (did not) know wetin happen.",
+      "missingWord": "no bin",
+      "options": [
+        "no bin",
+        "never go",
+        "don no",
+        "go not"
+      ],
+      "correctAnswer": "no bin",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'No bin know' = did not know."
+    },
+    {
+      "id": "p-u5-l2-q12",
+      "type": "multiple_choice",
+      "prompt": "What does 'I bin dey wait for you since morning' emphasize?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Prolonged, patient waiting that persisted all morning",
+        "Waiting for five seconds only",
+        "Refusing to wait at all",
+        "Arriving in the evening"
+      ],
+      "correctAnswer": "Prolonged, patient waiting that persisted all morning",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Bin dey wait... since morning' captures past continuous duration."
+    },
+    {
+      "id": "p-u5-l2-q13",
+      "type": "multiple_choice",
+      "prompt": "Which sentence shows a habitual action in the present vs the past?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Present: 'I dey pray everyday'; Past: 'I bin dey pray everyday'",
+        "Both sentences are identical in time",
+        "Pidgin cannot express habitual action",
+        "'Everyday' only works for the future"
+      ],
+      "correctAnswer": "Present: 'I dey pray everyday'; Past: 'I bin dey pray everyday'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Dey' alone is present habitual; 'bin dey' sets the habit in past time."
+    },
+    {
+      "id": "p-u5-l2-q14",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: 'The elders _____ (had gathered) before the rain fall.'",
+      "phrase": "",
+      "sentence": "The elders ___ (had gathered) before the rain fall.",
+      "missingWord": "bin don gather",
+      "options": [
+        "bin don gather",
+        "go gather",
+        "never gather",
+        "dey gather"
+      ],
+      "correctAnswer": "bin don gather",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Past perfect: 'bin don gather' = had gathered."
+    },
+    {
+      "id": "p-u5-l2-q15",
+      "type": "scramble",
+      "prompt": "Arrange the words to say: 'I was thinking that you had traveled.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "say",
+        "you",
+        "travel",
+        "bin",
+        "I",
+        "dey",
+        "think"
+      ],
+      "correctTokens": [
+        "I",
+        "bin",
+        "dey",
+        "think",
+        "say",
+        "you",
+        "travel"
+      ],
+      "pairs": [],
+      "explanation": "'I bin dey think say you travel' marks continuous past deliberation."
+    },
+    {
+      "id": "p-u5-l2-q16",
+      "type": "scramble",
+      "prompt": "Arrange the words to say: 'We had already warned them before.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "dem",
+        "before",
+        "We",
+        "warn",
+        "don",
+        "bin"
+      ],
+      "correctTokens": [
+        "We",
+        "bin",
+        "don",
+        "warn",
+        "dem",
+        "before"
+      ],
+      "pairs": [],
+      "explanation": "'We bin don warn dem before' uses compound past perfect."
+    },
+    {
+      "id": "p-u5-l2-q17",
+      "type": "matching",
+      "prompt": "Match the temporal particle structure to its linguistic label:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Remote Past (came / had come)",
+          "english": "Bin come"
+        },
+        {
+          "native": "Past Continuous (was coming)",
+          "english": "Bin dey come"
+        },
+        {
+          "native": "Past Perfect (had arrived)",
+          "english": "Bin don come"
+        },
+        {
+          "native": "Negative Past (did not come)",
+          "english": "No bin come"
+        }
+      ],
+      "explanation": "Complete temporal past paradigm."
+    },
+    {
+      "id": "p-u5-l2-q18",
+      "type": "matching",
+      "prompt": "Match the Pidgin phrase with its English equivalent:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "I had told you earlier",
+          "english": "I bin tell you"
+        },
+        {
+          "native": "Where were you all this while?",
+          "english": "Where you bin dey?"
+        },
+        {
+          "native": "We were working previously",
+          "english": "We bin dey work"
+        },
+        {
+          "native": "He did not know then",
+          "english": "Im no bin sabi"
+        }
+      ],
+      "explanation": "Colloquial past tense expressions."
+    },
+    {
+      "id": "p-u5-l2-q19",
+      "type": "audio_listen",
+      "prompt": "Listen to the audio text: 'When we bin dey young, our papa bin dey carry us go farm.' What memory is shared?",
+      "phrase": "When we bin dey young, our papa bin dey carry us go farm.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "When we were young, our father used to take us to the farm",
+        "Our father refused to allow children on the farm",
+        "We bought a farm yesterday",
+        "The speaker never knew their father"
+      ],
+      "correctAnswer": "When we were young, our father used to take us to the farm",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'When we bin dey young...' describes a cherished childhood routine."
+    },
+    {
+      "id": "p-u5-l2-q20",
+      "type": "audio_listen",
+      "prompt": "Listen to the audio text: 'I no bin know say the road go bad like this.' What did the traveler not anticipate?",
+      "phrase": "I no bin know say the road go bad like this.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "I did not know the road would be this poor",
+        "The road is paved with smooth asphalt",
+        "The vehicle broke down in the garage",
+        "The trip was short and easy"
+      ],
+      "correctAnswer": "I did not know the road would be this poor",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'I no bin know say...' = I didn't know that..."
+    }
+  ]
+}

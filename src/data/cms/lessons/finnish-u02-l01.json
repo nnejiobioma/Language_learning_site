@@ -1,0 +1,124 @@
+{
+  "language": "finnish",
+  "unit": "fi-unit-2",
+  "order": 1,
+  "id": "fi-u2-l1",
+  "title": "Lesson 1: Partitive Singular (Partitiivi)",
+  "description": "Form and use the partitive case for indefinite amounts, food, beverages, and after numbers.",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "fi-u2-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "What is the partitive singular form of 'kahvi'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "kahvia",
+        "kahvin",
+        "kahvissa",
+        "kahville"
+      ],
+      "correctAnswer": "kahvia",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Nouns ending in a single vowel typically add '-a/-ä': 'kahvi' -> 'kahvia' ('Juon kahvia' = I drink coffee)."
+    },
+    {
+      "id": "fi-u2-l1-q2",
+      "type": "matching",
+      "prompt": "Match nominative nouns with their partitive forms:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Maito -> Maitoa",
+          "english": "Milk (partitive)"
+        },
+        {
+          "native": "Leipä -> Leipää",
+          "english": "Bread (partitive)"
+        },
+        {
+          "native": "Vesi -> Vettä",
+          "english": "Water (partitive)"
+        },
+        {
+          "native": "Tee -> Teetä",
+          "english": "Tea (partitive)"
+        }
+      ],
+      "explanation": "Partitive: add -a/-ä (maitoa, leipää) or -ta/-tä after a long vowel (teetä). Vesi is irregular: vettä."
+    },
+    {
+      "id": "fi-u2-l1-q3",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Pöydällä on kolme ___.",
+      "missingWord": "omenaa",
+      "options": [
+        "omenaa",
+        "omena",
+        "omenat",
+        "omenassa"
+      ],
+      "correctAnswer": "omenaa",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "All numbers greater than 1 require the partitive singular: 'kolme omenaa' (three apples)."
+    },
+    {
+      "id": "fi-u2-l1-q4",
+      "type": "scramble",
+      "prompt": "Assemble: 'I don't have money'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Minulla",
+        "ei",
+        "ole",
+        "rahaa",
+        "raha"
+      ],
+      "correctTokens": [
+        "Minulla",
+        "ei",
+        "ole",
+        "rahaa"
+      ],
+      "pairs": [],
+      "explanation": "Negative existence sentences require the partitive: 'Minulla ei ole rahaa'."
+    },
+    {
+      "id": "fi-u2-l1-q5",
+      "type": "audio_listen",
+      "prompt": "Listen to the phrase and select what it means:",
+      "phrase": "Haluaisin lasin vettä",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "I would like a glass of water",
+        "I would like a cup of tea",
+        "I want bread",
+        "Where is the water?"
+      ],
+      "correctAnswer": "I would like a glass of water",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Haluaisin lasin vettä' uses partitive 'vettä' for the quantity."
+    }
+  ]
+}

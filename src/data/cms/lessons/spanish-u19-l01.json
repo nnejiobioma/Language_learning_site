@@ -1,0 +1,275 @@
+{
+  "language": "spanish",
+  "unit": "es-unit-19",
+  "order": 1,
+  "id": "es-u19-l1",
+  "title": "Lección 1: Prosa Jurídica, Administrativa y Fórmulas Protocolarias",
+  "description": "Aprende el lenguaje de instancias oficiales ('el abajo firmante', 'expone/solicita'), latinismos forenses y tratamientos honoríficos.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "es-u19-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "¿Cuál es el significado de la fórmula administrativa 'El abajo firmante' o 'El que suscribe'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "La persona física o jurídica que firma y asume la autoría del documento",
+        "El secretario del tribunal",
+        "El destinatario del documento",
+        "El abogado que representa a la otra parte"
+      ],
+      "correctAnswer": "La persona física o jurídica que firma y asume la autoría del documento",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'El abajo firmante' o 'el suscrito' es la fórmula canónica de apertura en instancias y escritos administrativas."
+    },
+    {
+      "id": "es-u19-l1-q2",
+      "type": "scramble",
+      "prompt": "Ordena las partes tradicionales de una instancia administrativa formal:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "EXPONE:",
+        "Que",
+        "reúne",
+        "los",
+        "requisitos.",
+        "SOLICITA:",
+        "Ser",
+        "admitido",
+        "al",
+        "concurso."
+      ],
+      "correctTokens": [
+        "EXPONE:",
+        "Que",
+        "reúne",
+        "los",
+        "requisitos.",
+        "SOLICITA:",
+        "Ser",
+        "admitido",
+        "al",
+        "concurso."
+      ],
+      "pairs": [],
+      "explanation": "Estructura canónica bipartita obligatoria en la administración hispana: HECHOS (EXPONE) y PETICIÓN (SOLICITA)."
+    },
+    {
+      "id": "es-u19-l1-q3",
+      "type": "matching",
+      "prompt": "Empareja los latinismos jurídicos usuales en el español formal con su traducción:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "De facto",
+          "english": "De hecho o en la práctica, sin reconocimiento legal formal"
+        },
+        {
+          "native": "De iure",
+          "english": "De derecho, con plena validez jurídica legal"
+        },
+        {
+          "native": "Habeas corpus",
+          "english": "Derecho del detenido a comparecer de inmediato ante el juez"
+        },
+        {
+          "native": "In dubio pro reo",
+          "english": "Principio de que la duda beneficia siempre al acusado"
+        }
+      ],
+      "explanation": "Latinismos jurídicos: 'de facto' (en la práctica), 'de iure' (por derecho), 'habeas corpus' (derecho del detenido a ver a un juez) e 'in dubio pro reo' (en caso de duda, se favorece al acusado)."
+    },
+    {
+      "id": "es-u19-l1-q4",
+      "type": "multiple_choice",
+      "prompt": "¿Qué tiempo verbal arcaico se conserva casi exclusivamente en textos jurídicos y notariales (ej. 'El que cometiere delito...')?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Futuro de Subjuntivo (cantare, comiere, fuere)",
+        "Pretérito anterior (hube cantado)",
+        "Condicional compuesto",
+        "Imperfecto de indicativo"
+      ],
+      "correctAnswer": "Futuro de Subjuntivo (cantare, comiere, fuere)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "El futuro de subjuntivo desapareció del habla cotidiana, pero sobrevive en el Código Civil, la Constitución y los contratos mercantiles."
+    },
+    {
+      "id": "es-u19-l1-q5",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Las partes contratantes se comprometen a ___ estrictamente las cláusulas suscritas.",
+      "missingWord": "acatar",
+      "options": [
+        "acatar",
+        "romper",
+        "ignorar",
+        "desviar"
+      ],
+      "correctAnswer": "acatar",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Acatar' significa aceptar y cumplir formalmente una ley, orden o disposición contractual."
+    },
+    {
+      "id": "es-u19-l1-q6",
+      "type": "scramble",
+      "prompt": "Ordena las palabras para redactar el cierre protocolario de una solicitud oficial:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Es",
+        "justicia",
+        "que",
+        "pido",
+        "en",
+        "Madrid",
+        "a",
+        "doce",
+        "de",
+        "octubre."
+      ],
+      "correctTokens": [
+        "Es",
+        "justicia",
+        "que",
+        "pido",
+        "en",
+        "Madrid",
+        "a",
+        "doce",
+        "de",
+        "octubre."
+      ],
+      "pairs": [],
+      "explanation": "Fórmula procesal de cierre: 'Es justicia que pido en [lugar] a [fecha]'."
+    },
+    {
+      "id": "es-u19-l1-q7",
+      "type": "multiple_choice",
+      "prompt": "¿Cuál es el tratamiento honorífico protocolario tradicional que corresponde a los magistrados de tribunales superiores en el ámbito hispánico?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Ilustrísimo Señor / Excelentísimo Señor",
+        "Vuestra Majestad",
+        "Su Santidad",
+        "Magnífico Señor"
+      ],
+      "correctAnswer": "Ilustrísimo Señor / Excelentísimo Señor",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "En los protocolos administrativos hispanos, los cargos jurisdiccionales ostentan los tratamientos de Ilmo. Sr. o Excmo. Sr."
+    },
+    {
+      "id": "es-u19-l1-q8",
+      "type": "scramble",
+      "prompt": "Ordena las palabras para formular una cláusula de confidencialidad estricta:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Las",
+        "partes",
+        "guardarán",
+        "secreto",
+        "profesional",
+        "sobre",
+        "toda",
+        "información",
+        "sensible."
+      ],
+      "correctTokens": [
+        "Las",
+        "partes",
+        "guardarán",
+        "secreto",
+        "profesional",
+        "sobre",
+        "toda",
+        "información",
+        "sensible."
+      ],
+      "pairs": [],
+      "explanation": "Obligación de sigilo formal en contratos mercantiles."
+    },
+    {
+      "id": "es-u19-l1-q9",
+      "type": "scramble",
+      "prompt": "Ordena las palabras para redactar el encabezamiento de una carta protocolaria:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "A",
+        "la",
+        "atención",
+        "del",
+        "Excelentísimo",
+        "Señor",
+        "Rector",
+        "Magnífico:"
+      ],
+      "correctTokens": [
+        "A",
+        "la",
+        "atención",
+        "del",
+        "Excelentísimo",
+        "Señor",
+        "Rector",
+        "Magnífico:"
+      ],
+      "pairs": [],
+      "explanation": "Fórmula de tratamiento universitario solemne."
+    },
+    {
+      "id": "es-u19-l1-q10",
+      "type": "multiple_choice",
+      "prompt": "Identifica la fórmula canónica de salutación inicial en comunicaciones institucionales formales:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Distinguidos señores / Muy señores míos:",
+        "Queridos amigos:",
+        "Hola a todos y todas,",
+        "Buenos días, colegas:"
+      ],
+      "correctAnswer": "Distinguidos señores / Muy señores míos:",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Fórmula de respeto protocolario impersonal idónea para iniciar correspondencia institucional."
+    }
+  ]
+}

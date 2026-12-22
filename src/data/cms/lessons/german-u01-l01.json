@@ -1,0 +1,196 @@
+{
+  "language": "german",
+  "unit": "de-unit-1",
+  "order": 1,
+  "id": "de-u1-l1",
+  "title": "Lesson 1.1: Guten Tag!",
+  "description": "Greetings, formal 'Sie' and informal 'du', spelling and numbers 0–20.",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "de-u1-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "How do you greet someone formally in the morning?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Guten Morgen!",
+        "Gute Nacht!",
+        "Tschüss!",
+        "Mahlzeit!"
+      ],
+      "correctAnswer": "Guten Morgen!",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Guten Morgen!' = Good morning, used until about 11 am. 'Gute Nacht' is only said at bedtime, 'Tschüss' means bye, and 'Mahlzeit!' is a lunchtime greeting at work."
+    },
+    {
+      "id": "de-u1-l1-q2",
+      "type": "matching",
+      "prompt": "Match each pronoun with its form of 'sein' (to be):",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "ich",
+          "english": "bin"
+        },
+        {
+          "native": "du",
+          "english": "bist"
+        },
+        {
+          "native": "er / sie / es",
+          "english": "ist"
+        },
+        {
+          "native": "Sie (formell)",
+          "english": "sind"
+        }
+      ],
+      "explanation": "ich bin (I am), du bist (you are, informal), er/sie/es ist (he/she/it is), Sie sind (you are, formal)."
+    },
+    {
+      "id": "de-u1-l1-q3",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Guten Tag, wie ___ Sie? — Ich heiße Müller.",
+      "missingWord": "heißen",
+      "options": [
+        "heißen",
+        "heißt",
+        "heiße",
+        "heiß"
+      ],
+      "correctAnswer": "heißen",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "With formal 'Sie' the verb ends in -en: 'Wie heißen Sie?' = What is your name?"
+    },
+    {
+      "id": "de-u1-l1-q4",
+      "type": "scramble",
+      "prompt": "Put the words in order (the verb comes second):",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Ich",
+        "heiße",
+        "Lukas",
+        "und",
+        "lerne",
+        "Deutsch."
+      ],
+      "correctTokens": [
+        "Ich",
+        "heiße",
+        "Lukas",
+        "und",
+        "lerne",
+        "Deutsch."
+      ],
+      "pairs": [],
+      "explanation": "'Ich heiße Lukas und lerne Deutsch.' = My name is Lukas and I'm learning German. In a German main clause the verb is always in second position."
+    },
+    {
+      "id": "de-u1-l1-q5",
+      "type": "multiple_choice",
+      "prompt": "When do you use 'du' instead of 'Sie'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "With friends, family and children",
+        "At offices and job interviews",
+        "When meeting older people for the first time",
+        "With the police and officials"
+      ],
+      "correctAnswer": "With friends, family and children",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'du' is the informal 'you'. Use 'Sie' with strangers, at work and with officials until someone offers you 'du'."
+    },
+    {
+      "id": "de-u1-l1-q6",
+      "type": "audio_listen",
+      "prompt": "Listen to the greeting. When is it used?",
+      "phrase": "Guten Abend! Herzlich willkommen in Berlin.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "In the evening (from about 6 pm)",
+        "In the morning",
+        "At midday",
+        "At bedtime"
+      ],
+      "correctAnswer": "In the evening (from about 6 pm)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Guten Abend!' = Good evening, used from about 6 pm. At bedtime you say 'Gute Nacht'."
+    },
+    {
+      "id": "de-u1-l1-q7",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Wie ist die Zahl '12' auf Deutsch? — Das ist ___.",
+      "missingWord": "zwölf",
+      "options": [
+        "zwölf",
+        "zwanzig",
+        "zwei",
+        "zehn"
+      ],
+      "correctAnswer": "zwölf",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "12 = zwölf. Don’t confuse it with zwei (2), zehn (10) or zwanzig (20)."
+    },
+    {
+      "id": "de-u1-l1-q8",
+      "type": "matching",
+      "prompt": "Match each greeting with the goodbye that goes with it:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Guten Tag!",
+          "english": "Auf Wiedersehen!"
+        },
+        {
+          "native": "Hallo!",
+          "english": "Tschüss!"
+        },
+        {
+          "native": "Gute Nacht!",
+          "english": "Schlaf gut!"
+        },
+        {
+          "native": "Bis später!",
+          "english": "Bis dann!"
+        }
+      ],
+      "explanation": "Formal: Guten Tag! … Auf Wiedersehen! Informal: Hallo! … Tschüss! At bedtime: Gute Nacht! – Schlaf gut! (sleep well). Bis später! (see you later) – Bis dann! (see you then)."
+    }
+  ]
+}

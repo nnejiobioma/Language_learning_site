@@ -1,0 +1,182 @@
+{
+  "language": "japanese",
+  "unit": "ja-unit-5",
+  "order": 2,
+  "id": "ja-u5-l2",
+  "title": "Lesson 5.2: グラフ・図表の読み解きと統計分析 (Reading Charts & Statistical Trends)",
+  "description": "推移・増加・減少・横ばいなどの統計記述用語、EJU総合科目・現代社会のデータ読解。",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "ja-u5-l2-q1",
+      "type": "multiple_choice",
+      "prompt": "統計グラフの数値が変化せず一定のままである状態を表す日本語として最も適切なものはどれですか？",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "横ばい（よこばい）",
+        "急増（きゅうぞう）",
+        "激減（げきげん）",
+        "乱高下（らんこうげ）"
+      ],
+      "correctAnswer": "横ばい（よこばい）",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "「横ばい (leveling off / remaining flat)」は、数値の大きな増減が見られず一定水準を推移している状態を指す必須統計用語です。"
+    },
+    {
+      "id": "ja-u5-l2-q2",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "2010年以降、電子書籍の売上は ___ 増加を続けている。",
+      "missingWord": "一貫して",
+      "options": [
+        "一貫して",
+        "たまに",
+        "めったに",
+        "あいにく"
+      ],
+      "correctAnswer": "一貫して",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "「一貫して (consistently / throughout)」は、ある期間途切れずに同じ傾向が持続していることを述べる論理副詞です。"
+    },
+    {
+      "id": "ja-u5-l2-q3",
+      "type": "scramble",
+      "prompt": "単語を並べ替えて「A社は前年同期比で20パーセントの増益を達成した」という文を作ってください：",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "A社は",
+        "前年同期比で",
+        "20パーセントの",
+        "増益を",
+        "達成した。"
+      ],
+      "correctTokens": [
+        "A社は",
+        "前年同期比で",
+        "20パーセントの",
+        "増益を",
+        "達成した。"
+      ],
+      "pairs": [],
+      "explanation": "前年同期比＝去年の同じ時期と比べて。増益＝利益が増えること。"
+    },
+    {
+      "id": "ja-u5-l2-q4",
+      "type": "matching",
+      "prompt": "グラフ分析に必須の語彙と意味を結びつけてください：",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "過半数を占める（かはんすう）",
+          "english": "Accounting for the majority (>50%)"
+        },
+        {
+          "native": "ピークに達する",
+          "english": "Reaching the absolute peak / maximum"
+        },
+        {
+          "native": "減少傾向にある（げんしょうけいこう）",
+          "english": "Showing a downward trend"
+        },
+        {
+          "native": "二倍に跳ね上がる",
+          "english": "Surging / jumping up two-fold"
+        }
+      ],
+      "explanation": "グラフの説明でよく使う表現：過半数を占める、ピークに達する、減少傾向にある、二倍に跳ね上がる。"
+    },
+    {
+      "id": "ja-u5-l2-q5",
+      "type": "audio_listen",
+      "prompt": "統計音声の報告内容として正しいものを選んでください：",
+      "phrase": "ちょうさけっかによると、さんせいのわりあいは全体のろくわりをこえている。",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "賛成の割合が60%を超えている",
+        "賛成の割合が16%を超えている",
+        "反対の割合が60%を超えている",
+        "賛成と反対が同じ割合だ"
+      ],
+      "correctAnswer": "賛成の割合が60%を超えている",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "「六割」＝60%。"
+    },
+    {
+      "id": "ja-u5-l2-q6",
+      "type": "multiple_choice",
+      "prompt": "「円グラフ（Pie chart）」のデータを文章で客観的に説明する際、最も適した記述順序はどれですか？",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "割合の大きい順に述べ、最後に「その他」",
+        "割合の小さい順に述べる",
+        "五十音順に述べる",
+        "色の順に述べる"
+      ],
+      "correctAnswer": "割合の大きい順に述べ、最後に「その他」",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "円グラフは大きい項目から順に説明し、最後に「その他」をまとめます。"
+    },
+    {
+      "id": "ja-u5-l2-q7",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "高齢化率の上昇に伴い、社会保障費の負担は ___ 一途をたどっている。",
+      "missingWord": "増大の",
+      "options": [
+        "増大の",
+        "削減の",
+        "停止の",
+        "解決の"
+      ],
+      "correctAnswer": "増大の",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "「〜の一途をたどる (continuous uninterrupted trend in one direction)」は、悪化や増大などの一方向への推移を表す慣用コロケーションです。"
+    },
+    {
+      "id": "ja-u5-l2-q8",
+      "type": "audio_listen",
+      "prompt": "音声で分析されている社会的傾向は何ですか：",
+      "phrase": "このグラフから、わかもののテレビばなれがけんちょうであることがよみとれる。",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "若者のテレビ離れがはっきり進んでいる",
+        "若者がテレビをよく見ている",
+        "テレビの値段が上がっている",
+        "テレビ番組が増えている"
+      ],
+      "correctAnswer": "若者のテレビ離れがはっきり進んでいる",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "「テレビ離れ」＝テレビを見なくなること。「顕著」＝はっきりしている。"
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "language": "finnish",
+  "unit": "fi-unit-7",
+  "order": 1,
+  "id": "fi-u7-l1",
+  "title": "Lesson 1: Complex Clauses & Relative Pronouns (Joka vs Mikä)",
+  "description": "Form subordinate clauses using connectors (että, koska, vaikka, jotta) and declensions of 'joka'.",
+  "xp": 45,
+  "questions": [
+    {
+      "id": "fi-u7-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "When is 'joka' used instead of 'mikä' as a relative pronoun?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "When referring to a specific preceding noun",
+        "When referring to a whole preceding clause or sentence",
+        "Only in questions",
+        "Only in past tense"
+      ],
+      "correctAnswer": "When referring to a specific preceding noun",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Joka' refers to a specific preceding head noun; 'mikä' refers to an entire preceding statement or superlative."
+    },
+    {
+      "id": "fi-u7-l1-q2",
+      "type": "matching",
+      "prompt": "Match conjunctions with their meanings:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Koska",
+          "english": "Because / Since"
+        },
+        {
+          "native": "Vaikka",
+          "english": "Although / Even though"
+        },
+        {
+          "native": "Jotta",
+          "english": "In order that / So that"
+        },
+        {
+          "native": "Että",
+          "english": "That (conjunction)"
+        }
+      ],
+      "explanation": "koska (because), vaikka (although), jotta (so that), että (that)."
+    },
+    {
+      "id": "fi-u7-l1-q3",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Tämä on se kirja, ___ (which/that) luin eilen.",
+      "missingWord": "jonka",
+      "options": [
+        "jonka",
+        "joka",
+        "jossa",
+        "johon"
+      ],
+      "correctAnswer": "jonka",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Genitive/accusative of 'joka' is 'jonka' (the book that I read as a completed object)."
+    },
+    {
+      "id": "fi-u7-l1-q4",
+      "type": "scramble",
+      "prompt": "Assemble: 'Although it is cold, we go for a walk'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Vaikka",
+        "on",
+        "kylmä,",
+        "menemme",
+        "kävelylle",
+        "koska"
+      ],
+      "correctTokens": [
+        "Vaikka",
+        "on",
+        "kylmä,",
+        "menemme",
+        "kävelylle"
+      ],
+      "pairs": [],
+      "explanation": "'Vaikka on kylmä' starts a concessive clause."
+    },
+    {
+      "id": "fi-u7-l1-q5",
+      "type": "audio_listen",
+      "prompt": "Listen to the indirect speech and select what it means:",
+      "phrase": "Hän sanoi, että tulee huomenna",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "He/She said that they will come tomorrow",
+        "He/She asked if I will come",
+        "Nobody is coming tomorrow",
+        "I hope you come tomorrow"
+      ],
+      "correctAnswer": "He/She said that they will come tomorrow",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'että' introduces the indirect quotation."
+    }
+  ]
+}

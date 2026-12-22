@@ -1,0 +1,180 @@
+{
+  "language": "japanese",
+  "unit": "ja-unit-2",
+  "order": 3,
+  "id": "ja-u2-l3",
+  "title": "Lesson 2.3: た形（経験）と可能形（能力） (Ta-Form & Potential Form)",
+  "description": "Experiences with 〜たことがある, the potential form (can do), and listing actions with 〜たり〜たり.",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "ja-u2-l3-q1",
+      "type": "multiple_choice",
+      "prompt": "What are the 'can do' (potential) forms of 食べる and 行く?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "食べられる / 行ける",
+        "食べれる / 行かれる",
+        "食べられる / 行きできる",
+        "食べできる / 行ける"
+      ],
+      "correctAnswer": "食べられる / 行ける",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "る-verbs: る → られる (食べられる). う-verbs: change to the え-row + る (行く → 行ける)."
+    },
+    {
+      "id": "ja-u2-l3-q2",
+      "type": "fill_blank",
+      "prompt": "'Have you ever climbed Mount Fuji?' Choose the form.",
+      "phrase": "",
+      "sentence": "富士山に ___ ことがありますか？",
+      "missingWord": "登った",
+      "options": [
+        "登った",
+        "登る",
+        "登り",
+        "登って"
+      ],
+      "correctAnswer": "登った",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Ta-form + ことがある = have done (at some time): 登ったことがありますか？"
+    },
+    {
+      "id": "ja-u2-l3-q3",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'I can read a little kanji.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "私は",
+        "漢字が",
+        "少し",
+        "読めます。"
+      ],
+      "correctTokens": [
+        "私は",
+        "漢字が",
+        "少し",
+        "読めます。"
+      ],
+      "pairs": [],
+      "explanation": "With the potential form (読める = can read), the object usually takes が: 漢字が読めます."
+    },
+    {
+      "id": "ja-u2-l3-q4",
+      "type": "matching",
+      "prompt": "Match each 'can do' form with its dictionary form:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "話せる（はなせる）",
+          "english": "話す（Can speak）"
+        },
+        {
+          "native": "泳げる（およげる）",
+          "english": "泳ぐ（Can swim）"
+        },
+        {
+          "native": "来られる（こられる）",
+          "english": "来る（Can come）"
+        },
+        {
+          "native": "できる",
+          "english": "する（Can do）"
+        }
+      ],
+      "explanation": "話す → 話せる, 泳ぐ → 泳げる. Irregular: 来る → 来られる, する → できる."
+    },
+    {
+      "id": "ja-u2-l3-q5",
+      "type": "audio_listen",
+      "prompt": "Listen to the question. Choose a natural answer.",
+      "phrase": "なっとうをたべたことがありますか。",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "いいえ、一度もありません。",
+        "はい、明日食べます。",
+        "いいえ、食べたいです。",
+        "はい、食べています。"
+      ],
+      "correctAnswer": "いいえ、一度もありません。",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "納豆を食べたことがありますか？ = Have you ever eaten natto? 一度もありません = never."
+    },
+    {
+      "id": "ja-u2-l3-q6",
+      "type": "multiple_choice",
+      "prompt": "With a potential verb (日本語が話せる), what particle usually replaces を?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "が",
+        "に",
+        "で",
+        "へ"
+      ],
+      "correctAnswer": "が",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "日本語を話す (speak Japanese) → 日本語が話せる (can speak Japanese)."
+    },
+    {
+      "id": "ja-u2-l3-q7",
+      "type": "fill_blank",
+      "prompt": "'At weekends I do things like clean my room and do the laundry.' Choose the form.",
+      "phrase": "",
+      "sentence": "週末は部屋を掃除したり、洗濯を ___ します。",
+      "missingWord": "したり",
+      "options": [
+        "したり",
+        "して",
+        "する",
+        "した"
+      ],
+      "correctAnswer": "したり",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "〜たり〜たりする lists examples of things you do: 掃除したり洗濯をしたりします."
+    },
+    {
+      "id": "ja-u2-l3-q8",
+      "type": "audio_listen",
+      "prompt": "Listen. What form of the verb do you hear?",
+      "phrase": "あしたのパーティーにこられますか。",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "The potential (can) form of 来る",
+        "The causative (make someone) form of 来る",
+        "The command form of 帰る",
+        "The past form of 行く"
+      ],
+      "correctAnswer": "The potential (can) form of 来る",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "こられますか = can you come? 来る → 来られる (can come)."
+    }
+  ]
+}

@@ -1,0 +1,236 @@
+{
+  "language": "finnish",
+  "unit": "fi-unit-2",
+  "order": 5,
+  "id": "fi-u2-review",
+  "title": "Unit 2 Review: Essential Everyday Life Checkpoint",
+  "description": "Checkpoint reviewing the partitive singular, internal & external local cases, ordering food, and city navigation.",
+  "xp": 50,
+  "questions": [
+    {
+      "id": "fi-u2-rev-q1",
+      "type": "multiple_choice",
+      "prompt": "What is the partitive singular form of 'tee' (tea)?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "teetä",
+        "teen",
+        "teessä",
+        "teelle"
+      ],
+      "correctAnswer": "teetä",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Words ending in two vowels or diphthongs add '-ta/-tä': 'tee' -> 'teetä' (Juon teetä)."
+    },
+    {
+      "id": "fi-u2-rev-q2",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Ostin torilta viisi ___.",
+      "missingWord": "omenaa",
+      "options": [
+        "omenaa",
+        "omena",
+        "omenat",
+        "omenalla"
+      ],
+      "correctAnswer": "omenaa",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Numbers greater than 1 require the partitive singular: 'viisi omenaa'."
+    },
+    {
+      "id": "fi-u2-rev-q3",
+      "type": "matching",
+      "prompt": "Match local cases with their spatial meanings:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Talossa (Inessive)",
+          "english": "Inside the house"
+        },
+        {
+          "native": "Talosta (Elative)",
+          "english": "Out of the house"
+        },
+        {
+          "native": "Taloon (Illative)",
+          "english": "Into the house"
+        },
+        {
+          "native": "Torilla (Adessive)",
+          "english": "At the market square"
+        }
+      ],
+      "explanation": "Inside: talossa (in), talosta (out of), taloon (into). On a surface or open place: torilla (at the market)."
+    },
+    {
+      "id": "fi-u2-rev-q4",
+      "type": "multiple_choice",
+      "prompt": "How do you ask 'How much does this cost?' in Finnish?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Paljonko tämä maksaa?",
+        "Missä tämä on?",
+        "Mitä sinä teet?",
+        "Miksi tämä on kallis?"
+      ],
+      "correctAnswer": "Paljonko tämä maksaa?",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Paljonko tämä maksaa?' is the universal phrase for asking a price."
+    },
+    {
+      "id": "fi-u2-rev-q5",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'Could I have one cinnamon bun, please?'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Saisinko",
+        "yhden",
+        "korvapuustin,",
+        "kiitos?"
+      ],
+      "correctTokens": [
+        "Saisinko",
+        "yhden",
+        "korvapuustin,",
+        "kiitos?"
+      ],
+      "pairs": [],
+      "explanation": "Saisinko? = Could I have? (polite conditional). Korvapuusti is the Finnish cinnamon bun."
+    },
+    {
+      "id": "fi-u2-rev-q6",
+      "type": "audio_listen",
+      "prompt": "Listen to the phrase and select what it means:",
+      "phrase": "Lasku, kiitos",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "The bill / check, please",
+        "One coffee, please",
+        "Where is the bathroom?",
+        "Thank you very much"
+      ],
+      "correctAnswer": "The bill / check, please",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Lasku, kiitos' asks for the restaurant or cafe bill."
+    },
+    {
+      "id": "fi-u2-rev-q7",
+      "type": "multiple_choice",
+      "prompt": "What time is 'Kello on puoli viisi'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "4:30 (half past four)",
+        "5:30 (half past five)",
+        "5:00 (five o'clock)",
+        "4:15 (quarter past four)"
+      ],
+      "correctAnswer": "4:30 (half past four)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Puoli viisi' means halfway to five, which is 4:30."
+    },
+    {
+      "id": "fi-u2-rev-q8",
+      "type": "matching",
+      "prompt": "Match weather phrases with English:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Aurinko paistaa",
+          "english": "The sun is shining"
+        },
+        {
+          "native": "Sataa vettä",
+          "english": "It is raining"
+        },
+        {
+          "native": "Sataa lunta",
+          "english": "It is snowing"
+        },
+        {
+          "native": "On kova pakkanen",
+          "english": "It is severely freezing"
+        }
+      ],
+      "explanation": "Pakkanen = frost, below zero. Kova pakkanen = hard frost."
+    },
+    {
+      "id": "fi-u2-rev-q9",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Käänny risteyksestä ___ ja mene suoraan.",
+      "missingWord": "oikealle",
+      "options": [
+        "oikealle",
+        "oikea",
+        "oikeassa",
+        "oikealta"
+      ],
+      "correctAnswer": "oikealle",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Käänny oikealle' means 'turn to the right' (allative direction)."
+    },
+    {
+      "id": "fi-u2-rev-q10",
+      "type": "scramble",
+      "prompt": "Assemble: 'The supermarket is next to the train station'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Supermarketti",
+        "on",
+        "aseman",
+        "vieressä",
+        "talossa"
+      ],
+      "correctTokens": [
+        "Supermarketti",
+        "on",
+        "aseman",
+        "vieressä"
+      ],
+      "pairs": [],
+      "explanation": "'Aseman vieressä' uses the genitive case + postposition meaning 'next to the station'."
+    }
+  ]
+}

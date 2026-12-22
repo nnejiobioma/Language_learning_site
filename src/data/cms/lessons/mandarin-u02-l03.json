@@ -1,0 +1,186 @@
+{
+  "language": "mandarin",
+  "unit": "zh-unit-2",
+  "order": 3,
+  "id": "zh-u2-l3",
+  "title": "Lesson 2.3: 餐厅点餐与饮食文化 (Dining Out, Menu Ordering & Culture)",
+  "description": "Ordering with 来, the five flavours, saying what you can’t eat, and paying the bill.",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "zh-u2-l3-q1",
+      "type": "multiple_choice",
+      "prompt": "Which verb do people use to order dishes, as in '___ 一份宫保鸡丁'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "来 (lái)",
+        "做 (zuò)",
+        "去 (qù)",
+        "有 (yǒu)"
+      ],
+      "correctAnswer": "来 (lái)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "来一份… (bring one portion of…) is the natural way to order: 再来两碗米饭 = two more bowls of rice."
+    },
+    {
+      "id": "zh-u2-l3-q2",
+      "type": "fill_blank",
+      "prompt": "Choose 'don't' for a request.",
+      "phrase": "",
+      "sentence": "我不吃辣，请 ___ 放辣椒。",
+      "missingWord": "别",
+      "options": [
+        "别",
+        "没",
+        "有",
+        "也"
+      ],
+      "correctAnswer": "别",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "别 = don’t (a request or order): 别放辣椒 = don’t add chilli. 没 negates the past."
+    },
+    {
+      "id": "zh-u2-l3-q3",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'Waiter, please bring us the menu.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "服务员，请给我们拿一下菜单。",
+      "tokens": [
+        "服务员，",
+        "请",
+        "给",
+        "我们",
+        "拿",
+        "一下",
+        "菜单。"
+      ],
+      "correctTokens": [
+        "服务员，",
+        "请",
+        "给",
+        "我们",
+        "拿",
+        "一下",
+        "菜单。"
+      ],
+      "pairs": [],
+      "explanation": "请给我们… = please give us… 一下 softens the request."
+    },
+    {
+      "id": "zh-u2-l3-q4",
+      "type": "matching",
+      "prompt": "Match each flavour with its meaning:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "酸 (Suān)",
+          "english": "Sour (Vinegar / Lemon)"
+        },
+        {
+          "native": "甜 (Tián)",
+          "english": "Sweet (Sugar / Honey)"
+        },
+        {
+          "native": "苦 (Kǔ)",
+          "english": "Bitter (Bitter melon / Coffee)"
+        },
+        {
+          "native": "辣 (Là) / 咸 (Xián)",
+          "english": "Spicy / Salty"
+        }
+      ],
+      "explanation": "The five flavours of Chinese cooking: 酸 sour, 甜 sweet, 苦 bitter, 辣 spicy, 咸 salty."
+    },
+    {
+      "id": "zh-u2-l3-q5",
+      "type": "multiple_choice",
+      "prompt": "How do you ask for the bill in a restaurant?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "服务员，买单！",
+        "服务员，点菜！",
+        "服务员，打包！",
+        "服务员，加菜！"
+      ],
+      "correctAnswer": "服务员，买单！",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "买单 or 结账 = the bill, please. 点菜 = to order, 打包 = to take leftovers away, 加菜 = to add a dish."
+    },
+    {
+      "id": "zh-u2-l3-q6",
+      "type": "fill_blank",
+      "prompt": "Choose the word for 'full (after eating)'.",
+      "phrase": "",
+      "sentence": "菜很好吃，我们都吃 ___ 了！",
+      "missingWord": "饱",
+      "options": [
+        "饱",
+        "饿",
+        "累",
+        "忙"
+      ],
+      "correctAnswer": "饱",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "吃饱了 = I’m full. 饿 = hungry."
+    },
+    {
+      "id": "zh-u2-l3-q7",
+      "type": "audio_listen",
+      "prompt": "Listen. What is the speaker doing?",
+      "phrase": "服务员，这桌菜我来买单，千万别跟我抢！",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Insisting on paying for everyone",
+        "Asking to split the bill",
+        "Asking for the leftovers to take away",
+        "Complaining about a dish"
+      ],
+      "correctAnswer": "Insisting on paying for everyone",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "我来买单，别跟我抢 = I’ll pay, don’t fight me for it. Competing to pay is a common show of friendship in China."
+    },
+    {
+      "id": "zh-u2-l3-q8",
+      "type": "multiple_choice",
+      "prompt": "How do you say what you can’t eat?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "我吃素 / 我对海鲜过敏 / 我不吃牛肉",
+        "我不喜欢你做的饭",
+        "我是没有肉的人",
+        "我吃不了饭"
+      ],
+      "correctAnswer": "我吃素 / 我对海鲜过敏 / 我不吃牛肉",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "我吃素 = I’m vegetarian. 我对…过敏 = I’m allergic to… 我不吃… = I don’t eat…"
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "language": "finnish",
+  "unit": "fi-unit-10",
+  "order": 4,
+  "id": "fi-u10-l4",
+  "title": "Lesson 4: Native-Equivalent Cultural & Creative Mastery (C2)",
+  "description": "Analyze classical literature (Kalevala, Aleksis Kivi, Väinö Linna) and achieve effortless stylistic command.",
+  "xp": 60,
+  "questions": [
+    {
+      "id": "fi-u10-l4-q1",
+      "type": "multiple_choice",
+      "prompt": "Who wrote the foundational modern Finnish novel 'Seitsemän veljestä' (Seven Brothers)?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Aleksis Kivi",
+        "Mika Waltari",
+        "Väinö Linna",
+        "Tove Jansson"
+      ],
+      "correctAnswer": "Aleksis Kivi",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Aleksis Kivi published 'Seitsemän veljestä' in 1870, cementing Finnish as a literary language."
+    },
+    {
+      "id": "fi-u10-l4-q2",
+      "type": "matching",
+      "prompt": "Match Finnish literary masterpieces with their authors:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Kalevala",
+          "english": "Elias Lönnrot (national epic)"
+        },
+        {
+          "native": "Tuntematon sotilas",
+          "english": "Väinö Linna"
+        },
+        {
+          "native": "Sinuhe egyptiläinen",
+          "english": "Mika Waltari"
+        },
+        {
+          "native": "Muumit",
+          "english": "Tove Jansson (written in Swedish)"
+        }
+      ],
+      "explanation": "Four classics. Tove Jansson was a Finn who wrote the Moomin books in Swedish."
+    },
+    {
+      "id": "fi-u10-l4-q3",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "'Alussa olivat suo, kuokka ja ___' (Väinö Linna's legendary opening).",
+      "missingWord": "Jussi",
+      "options": [
+        "Jussi",
+        "Matti",
+        "Suomi",
+        "metsä"
+      ],
+      "correctAnswer": "Jussi",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "The iconic opening line of 'Täällä Pohjantähden alla': 'In the beginning there were the swamp, the hoe—and Jussi'."
+    },
+    {
+      "id": "fi-u10-l4-q4",
+      "type": "scramble",
+      "prompt": "Assemble: 'Language is the mirror of culture and people'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Kieli",
+        "on",
+        "kulttuurin",
+        "ja",
+        "kansan",
+        "peili"
+      ],
+      "correctTokens": [
+        "Kieli",
+        "on",
+        "kulttuurin",
+        "ja",
+        "kansan",
+        "peili"
+      ],
+      "pairs": [],
+      "explanation": "Literary philosophical synthesis: 'Kieli on kulttuurin ja kansan peili'."
+    },
+    {
+      "id": "fi-u10-l4-q5",
+      "type": "audio_listen",
+      "prompt": "Listen to the philosophical thought and select what it means:",
+      "phrase": "Onnellinen on se, joka osaa arvostaa hiljaisuutta",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Happy is the one who knows how to appreciate silence",
+        "Silence is golden in the forest",
+        "One must never remain silent",
+        "The happiest people live in Finland"
+      ],
+      "correctAnswer": "Happy is the one who knows how to appreciate silence",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Reflects the quintessential Finnish cultural valuation of peace and quiet."
+    }
+  ]
+}

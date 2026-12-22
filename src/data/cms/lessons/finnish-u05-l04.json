@@ -1,0 +1,123 @@
+{
+  "language": "finnish",
+  "unit": "fi-unit-5",
+  "order": 4,
+  "id": "fi-u5-l4",
+  "title": "Lesson 4: Career Experience, CV & Personality Traits",
+  "description": "Describe previous employment, career achievements, and professional character traits.",
+  "xp": 40,
+  "questions": [
+    {
+      "id": "fi-u5-l4-q1",
+      "type": "multiple_choice",
+      "prompt": "What does 'työkokemus' mean in Finnish?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Work experience",
+        "Job interview",
+        "Salary",
+        "Contract"
+      ],
+      "correctAnswer": "Work experience",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Työ' (work) + 'kokemus' (experience) = 'työkokemus'."
+    },
+    {
+      "id": "fi-u5-l4-q2",
+      "type": "matching",
+      "prompt": "Match professional character traits:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Tunnollinen",
+          "english": "Conscientious / Diligent"
+        },
+        {
+          "native": "Joustava",
+          "english": "Flexible"
+        },
+        {
+          "native": "Luotettava",
+          "english": "Reliable / Trustworthy"
+        },
+        {
+          "native": "Oma-aloitteinen",
+          "english": "Proactive / Self-starter"
+        }
+      ],
+      "explanation": "Words for a CV: tunnollinen (conscientious), joustava (flexible), luotettava (reliable), oma-aloitteinen (proactive)."
+    },
+    {
+      "id": "fi-u5-l4-q3",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Olen työskennellyt kolme vuotta ___ (as an engineer).",
+      "missingWord": "insinöörinä",
+      "options": [
+        "insinöörinä",
+        "insinööri",
+        "insinöörille",
+        "insinööriksi"
+      ],
+      "correctAnswer": "insinöörinä",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "The essive case '-na/-nä' denotes role/capacity: 'insinöörinä' (working as an engineer)."
+    },
+    {
+      "id": "fi-u5-l4-q4",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'I am used to working in a team.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Olen",
+        "tottunut",
+        "tekemään",
+        "tiimityötä."
+      ],
+      "correctTokens": [
+        "Olen",
+        "tottunut",
+        "tekemään",
+        "tiimityötä."
+      ],
+      "pairs": [],
+      "explanation": "Tottua + -maan infinitive: olen tottunut tekemään (I am used to doing)."
+    },
+    {
+      "id": "fi-u5-l4-q5",
+      "type": "audio_listen",
+      "prompt": "Listen to the cover letter phrase and select what it means:",
+      "phrase": "Odotan innolla uusia haasteita",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "I look forward to new challenges",
+        "I am tired of my current job",
+        "I have finished the project",
+        "When can I start?"
+      ],
+      "correctAnswer": "I look forward to new challenges",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Odotan innolla uusia haasteita' is a classic Finnish cover-letter sign-off."
+    }
+  ]
+}

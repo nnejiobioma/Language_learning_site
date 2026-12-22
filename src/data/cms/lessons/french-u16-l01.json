@@ -1,0 +1,190 @@
+{
+  "language": "french",
+  "unit": "fr-unit-16",
+  "order": 1,
+  "id": "fr-u16-l1",
+  "title": "Lesson 1: Formal Rhetoric & Debate Formulations",
+  "description": "Construct logical transitions (D'une part... d'autre part), nuanced concessions, and defend points of view diplomatically.",
+  "xp": 35,
+  "questions": [
+    {
+      "id": "fr-u16-l1-q1",
+      "type": "matching",
+      "prompt": "Match French rhetorical discourse connectors with English:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "D'une part... d'autre part",
+          "english": "On the one hand... on the other hand"
+        },
+        {
+          "native": "En ce qui concerne...",
+          "english": "As far as ... is concerned"
+        },
+        {
+          "native": "Je partage entièrement votre avis",
+          "english": "I entirely share your opinion"
+        },
+        {
+          "native": "Permettez-moi de nuancer ce point",
+          "english": "Allow me to nuance this point"
+        }
+      ],
+      "explanation": "'D'une part… d'autre part' balances two points. 'Permettez-moi de nuancer' is a polite way to partly disagree."
+    },
+    {
+      "id": "fr-u16-l1-q2",
+      "type": "audio_listen",
+      "prompt": "Listen to the debating speaker. How do they respond to the argument?",
+      "phrase": "Bien que votre argument soit pertinent, il convient de considérer les retombées économiques.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Acknowledge the argument's relevance while calling for economic consideration",
+        "Reject the point completely as irrelevant",
+        "Agree wholeheartedly with no reservations",
+        "Change the subject to cultural history"
+      ],
+      "correctAnswer": "Acknowledge the argument's relevance while calling for economic consideration",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Bien que votre argument soit pertinent...' introduces a classic concession."
+    },
+    {
+      "id": "fr-u16-l1-q3",
+      "type": "multiple_choice",
+      "prompt": "Which phrase concedes a point before disagreeing?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Certes…, mais…",
+        "Bref…",
+        "En plus…",
+        "D'abord…"
+      ],
+      "correctAnswer": "Certes…, mais…",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Certes' admits a point (certainly…), then 'mais' brings in your objection: Certes, c'est cher, mais c'est efficace."
+    },
+    {
+      "id": "fr-u16-l1-q4",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Je ne suis pas tout à fait ___ accord avec vous.",
+      "missingWord": "d'",
+      "options": [
+        "d'",
+        "en",
+        "à",
+        "de"
+      ],
+      "correctAnswer": "d'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "The expression is 'être d'accord avec quelqu'un'. 'Pas tout à fait' softens the disagreement."
+    },
+    {
+      "id": "fr-u16-l1-q5",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'It seems to me that this solution has several advantages.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Il",
+        "me",
+        "semble",
+        "que",
+        "cette",
+        "solution",
+        "présente",
+        "plusieurs",
+        "avantages."
+      ],
+      "correctTokens": [
+        "Il",
+        "me",
+        "semble",
+        "que",
+        "cette",
+        "solution",
+        "présente",
+        "plusieurs",
+        "avantages."
+      ],
+      "pairs": [],
+      "explanation": "'Il me semble que' is a soft way to give an opinion and takes the indicative."
+    },
+    {
+      "id": "fr-u16-l1-q6",
+      "type": "multiple_choice",
+      "prompt": "Which sentence gives an opinion in a formal debate?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "À mon avis, cette mesure est nécessaire.",
+        "Moi, je trouve ça nul.",
+        "C'est n'importe quoi.",
+        "Ouais, d'accord."
+      ],
+      "correctAnswer": "À mon avis, cette mesure est nécessaire.",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'À mon avis' is neutral and polite. The others are informal and would sound rude in a formal debate."
+    },
+    {
+      "id": "fr-u16-l1-q7",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "___ de nombreux avantages, ce projet comporte des risques.",
+      "missingWord": "Malgré",
+      "options": [
+        "Malgré",
+        "Bien que",
+        "Parce que",
+        "Donc"
+      ],
+      "correctAnswer": "Malgré",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Malgré' is followed by a noun (malgré de nombreux avantages). 'Bien que' needs a verb in the subjunctive."
+    },
+    {
+      "id": "fr-u16-l1-q8",
+      "type": "audio_listen",
+      "prompt": "Listen. How does the speaker respond?",
+      "phrase": "Je comprends votre point de vue ; cependant, les chiffres montrent le contraire.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Acknowledges the view but disagrees using figures",
+        "Agrees completely",
+        "Changes the subject",
+        "Rejects the view without giving reasons"
+      ],
+      "correctAnswer": "Acknowledges the view but disagrees using figures",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Je comprends votre point de vue' acknowledges; 'cependant, les chiffres montrent le contraire' disagrees with evidence."
+    }
+  ]
+}

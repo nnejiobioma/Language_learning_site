@@ -1,0 +1,184 @@
+{
+  "language": "mandarin",
+  "unit": "zh-unit-1",
+  "order": 2,
+  "id": "zh-u1-l2",
+  "title": "Lesson 1.2: 数字、日期与时间表达 (Numbers, Dates & Time Expressions)",
+  "description": "Numbers 1–100, dates (year → month → day), days of the week and telling the time.",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "zh-u1-l2-q1",
+      "type": "multiple_choice",
+      "prompt": "In what order do you say a date and time in Chinese?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "From biggest to smallest: year → month → day → time",
+        "From smallest to biggest: minute → hour → day → month → year",
+        "Day → month → year → time, as in British English",
+        "There is no fixed order"
+      ],
+      "correctAnswer": "From biggest to smallest: year → month → day → time",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "2026年10月19日上午九点 = 19 October 2026, 9 am. Chinese always goes from the largest unit to the smallest."
+    },
+    {
+      "id": "zh-u1-l2-q2",
+      "type": "fill_blank",
+      "prompt": "一刻 is a quarter of an hour. Which hour makes 8:45?",
+      "phrase": "",
+      "sentence": "现在是 ___ 点三刻。",
+      "missingWord": "八",
+      "options": [
+        "八",
+        "九",
+        "七",
+        "六"
+      ],
+      "correctAnswer": "八",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "三刻 = three quarters = 45 minutes, so 八点三刻 = 8:45."
+    },
+    {
+      "id": "zh-u1-l2-q3",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'Today is Wednesday; tomorrow is my birthday.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "今天星期三，明天是我的生日。",
+      "tokens": [
+        "今天",
+        "星期三，",
+        "明天",
+        "是",
+        "我的",
+        "生日。"
+      ],
+      "correctTokens": [
+        "今天",
+        "星期三，",
+        "明天",
+        "是",
+        "我的",
+        "生日。"
+      ],
+      "pairs": [],
+      "explanation": "Dates and days often need no verb: 今天星期三 = today (is) Wednesday. 我的生日 = my birthday."
+    },
+    {
+      "id": "zh-u1-l2-q4",
+      "type": "matching",
+      "prompt": "Match each time with its meaning:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "两点整 (Liǎng diǎn zhěng)",
+          "english": "2:00 sharp"
+        },
+        {
+          "native": "三点半 (Sān diǎn bàn)",
+          "english": "3:30"
+        },
+        {
+          "native": "差五分七点 (Chà wǔ fēn qī diǎn)",
+          "english": "6:55 (Five to seven)"
+        },
+        {
+          "native": "十二点一刻 (Shí'èr diǎn yí kè)",
+          "english": "12:15 (Quarter past twelve)"
+        }
+      ],
+      "explanation": "整 = exactly, 半 = half past, 一刻 = quarter past, 差五分七点 = five (minutes) short of seven, so 6:55."
+    },
+    {
+      "id": "zh-u1-l2-q5",
+      "type": "multiple_choice",
+      "prompt": "Which word for 'two' do you use in '2 o'clock'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "两 (liǎng): 两点",
+        "二 (èr): 二点",
+        "俩 (liǎ): 俩点",
+        "Either word, they’re the same"
+      ],
+      "correctAnswer": "两 (liǎng): 两点",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "两 is used before measure words and 点: 两点, 两个人. 二 is used in counting, phone numbers and ordinals (第二)."
+    },
+    {
+      "id": "zh-u1-l2-q6",
+      "type": "fill_blank",
+      "prompt": "Today is 19 October. What was yesterday?",
+      "phrase": "",
+      "sentence": "今天是十月十九号，昨天是十月 ___ 号。",
+      "missingWord": "十八",
+      "options": [
+        "十八",
+        "二十",
+        "十九",
+        "九"
+      ],
+      "correctAnswer": "十八",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "昨天 = yesterday, 今天 = today, 明天 = tomorrow. 号 is the spoken word for the date; 日 is used in writing."
+    },
+    {
+      "id": "zh-u1-l2-q7",
+      "type": "audio_listen",
+      "prompt": "Listen. When are they meeting?",
+      "phrase": "我们下午两点半在图书馆见面。",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "2:30 pm",
+        "2:30 am",
+        "3:30 pm",
+        "12:30 pm"
+      ],
+      "correctAnswer": "2:30 pm",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "下午两点半 = 2:30 pm. 上午 = morning, 中午 = noon, 下午 = afternoon."
+    },
+    {
+      "id": "zh-u1-l2-q8",
+      "type": "multiple_choice",
+      "prompt": "Monday to Saturday are 星期一 to 星期六. What is Sunday?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "星期天 or 星期日",
+        "星期七",
+        "星期零",
+        "周末"
+      ],
+      "correctAnswer": "星期天 or 星期日",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Sunday is 星期天 (spoken) or 星期日 (written). There is no 星期七. 周末 means the weekend."
+    }
+  ]
+}

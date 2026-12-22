@@ -1,0 +1,200 @@
+{
+  "language": "portuguese",
+  "unit": "pt-unit-3",
+  "order": 4,
+  "id": "pt-u1-l14",
+  "title": "Lesson 3.4: Resolução de Conflitos e Reclamações",
+  "description": "O Livro de Reclamações (físico e eletrónico), direitos do consumidor e do trabalhador. Presente do Conjuntivo (é necessário que, exijo que).",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "pt-u3-l4-q1",
+      "type": "multiple_choice",
+      "prompt": "Em Portugal, o que é o 'Livro de Reclamações' e onde é obrigatório existir?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Um formulário oficial, obrigatório em todos os estabelecimentos com atendimento ao público e também em formato eletrónico",
+        "Um formulário facultativo que só existe nas grandes superfícies",
+        "Um registo interno de sugestões que a empresa não tem de enviar a ninguém",
+        "Um livro que só existe nos serviços públicos"
+      ],
+      "correctAnswer": "Um formulário oficial, obrigatório em todos os estabelecimentos com atendimento ao público e também em formato eletrónico",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "O Livro de Reclamações é obrigatório (Decreto-Lei n.º 156/2005) e existe também em versão eletrónica. As queixas seguem para a entidade reguladora."
+    },
+    {
+      "id": "pt-u3-l4-q2",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "É indispensável que o gerente ___ a situação com a máxima brevidade.",
+      "missingWord": "resolva",
+      "options": [
+        "resolva",
+        "resolve",
+        "resolver",
+        "resolvido"
+      ],
+      "correctAnswer": "resolva",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Expressões impessoais de necessidade ('é indispensável que') exigem o Presente do Conjuntivo: 'ele resolva'."
+    },
+    {
+      "id": "pt-u3-l4-q3",
+      "type": "scramble",
+      "prompt": "Ordene os termos para exigir legalmente o formulário de reclamação:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Peço-lhe",
+        "que",
+        "me",
+        "entregue",
+        "o",
+        "Livro",
+        "de",
+        "Reclamações."
+      ],
+      "correctTokens": [
+        "Peço-lhe",
+        "que",
+        "me",
+        "entregue",
+        "o",
+        "Livro",
+        "de",
+        "Reclamações."
+      ],
+      "pairs": [],
+      "explanation": "Frase formal com verbo no conjuntivo após 'peço-lhe que'."
+    },
+    {
+      "id": "pt-u3-l4-q4",
+      "type": "matching",
+      "prompt": "Associe os organismos de fiscalização às suas áreas de intervenção:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "ASAE",
+          "english": "Segurança alimentar e fiscalização económica comercial"
+        },
+        {
+          "native": "ACT",
+          "english": "Autoridade para as Condições do Trabalho (direitos laborais)"
+        },
+        {
+          "native": "ANACOM",
+          "english": "Regulação do setor das telecomunicações e correios"
+        },
+        {
+          "native": "ERS",
+          "english": "Entidade Reguladora da Saúde (hospitais e clínicas)"
+        }
+      ],
+      "explanation": "Cada setor tem o seu regulador: ASAE (comércio e restauração), ACT (trabalho), ANACOM (telecomunicações e correios), ERS (saúde)."
+    },
+    {
+      "id": "pt-u3-l4-q5",
+      "type": "multiple_choice",
+      "prompt": "O que deve fazer o consumidor caso um comerciante se recuse ilegalmente a fornecer o Livro de Reclamações?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Chamar a PSP ou a GNR para registar a recusa",
+        "Desistir, porque o comerciante pode recusar",
+        "Escrever a reclamação numa folha qualquer e deixá-la na loja",
+        "Esperar 30 dias e pedir de novo"
+      ],
+      "correctAnswer": "Chamar a PSP ou a GNR para registar a recusa",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Recusar o Livro de Reclamações é uma contraordenação. O consumidor pode chamar a autoridade policial para tomar nota da recusa."
+    },
+    {
+      "id": "pt-u3-l4-q6",
+      "type": "audio_listen",
+      "prompt": "Ouça a resposta da entidade reguladora após a receção da queixa:",
+      "phrase": "Exmo. Senhor: informamos que a sua reclamação no Livro Eletrónico foi remetida ao operador económico para resposta no prazo de quinze dias úteis.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "A reclamação foi enviada à empresa, que tem 15 dias úteis para responder",
+        "A reclamação foi enviada à empresa, que tem 30 dias úteis para responder",
+        "A reclamação foi arquivada por falta de provas",
+        "O reclamante tem de confirmar a queixa presencialmente"
+      ],
+      "correctAnswer": "A reclamação foi enviada à empresa, que tem 15 dias úteis para responder",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Remetida ao operador económico para resposta no prazo de quinze dias úteis' = a empresa tem 15 dias úteis para responder."
+    },
+    {
+      "id": "pt-u3-l4-q7",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Exijo que a empresa me ___ o valor cobrado indevidamente na fatura.",
+      "missingWord": "restitua",
+      "options": [
+        "restitua",
+        "restitui",
+        "restituir",
+        "restituído"
+      ],
+      "correctAnswer": "restitua",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Verbo exigir seguido de que pede o Presente do Conjuntivo: 'que a empresa me restitua'."
+    },
+    {
+      "id": "pt-u3-l4-q8",
+      "type": "matching",
+      "prompt": "Conecte as fórmulas do Conjuntivo às suas funções pragmáticas:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "É necessário que compreenda",
+          "english": "Expressão impessoal de necessidade urgente"
+        },
+        {
+          "native": "Duvido que cumpram o prazo",
+          "english": "Expressão de dúvida e incerteza"
+        },
+        {
+          "native": "Espero que tudo se resolva",
+          "english": "Expressão de desejo e expectativa positiva"
+        },
+        {
+          "native": "Embora seja difícil",
+          "english": "Concessão através de oração subordinada concessiva"
+        }
+      ],
+      "explanation": "O conjuntivo aparece depois de expressões de necessidade ('é necessário que'), dúvida ('duvido que'), desejo ('espero que') e concessão ('embora')."
+    }
+  ]
+}

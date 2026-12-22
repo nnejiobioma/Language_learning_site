@@ -1,0 +1,126 @@
+{
+  "language": "finnish",
+  "unit": "fi-unit-5",
+  "order": 3,
+  "id": "fi-u5-l3",
+  "title": "Lesson 3: Comparing Things (Komparatiivi & Superlatiivi)",
+  "description": "Form comparatives (-mpi) and superlatives (-in) to evaluate and contrast people and items.",
+  "xp": 40,
+  "questions": [
+    {
+      "id": "fi-u5-l3-q1",
+      "type": "multiple_choice",
+      "prompt": "What is the comparative form of 'nopea' (fast)?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "nopeampi",
+        "nopein",
+        "nopeasti",
+        "nopean"
+      ],
+      "correctAnswer": "nopeampi",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Comparatives add '-mpi': 'nopea' -> 'nopeampi' (faster)."
+    },
+    {
+      "id": "fi-u5-l3-q2",
+      "type": "matching",
+      "prompt": "Match irregular comparison degrees:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Hyvä",
+          "english": "Good"
+        },
+        {
+          "native": "Parempi",
+          "english": "Better"
+        },
+        {
+          "native": "Paras",
+          "english": "Best"
+        },
+        {
+          "native": "Suurin",
+          "english": "Biggest / Largest"
+        }
+      ],
+      "explanation": "Hyvä – parempi – paras is irregular. Most adjectives take -mpi and -in: suuri – suurempi – suurin."
+    },
+    {
+      "id": "fi-u5-l3-q3",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Tämä talvi on paljon ___ (kylmä) kuin viime talvi.",
+      "missingWord": "kylmempi",
+      "options": [
+        "kylmempi",
+        "kylmin",
+        "kylmää",
+        "kylmä"
+      ],
+      "correctAnswer": "kylmempi",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Comparative comparison with 'kuin' (than): 'kylmempi kuin' (colder than)."
+    },
+    {
+      "id": "fi-u5-l3-q4",
+      "type": "scramble",
+      "prompt": "Assemble: 'Helsinki is the biggest city in Finland'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Helsinki",
+        "on",
+        "Suomen",
+        "suurin",
+        "kaupunki",
+        "pienin"
+      ],
+      "correctTokens": [
+        "Helsinki",
+        "on",
+        "Suomen",
+        "suurin",
+        "kaupunki"
+      ],
+      "pairs": [],
+      "explanation": "'Suurin' is the superlative form of 'suuri' (big)."
+    },
+    {
+      "id": "fi-u5-l3-q5",
+      "type": "audio_listen",
+      "prompt": "Listen to the evaluation and select what it means:",
+      "phrase": "Tämä vaihtoehto on huomattavasti halvempi",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "This option is considerably cheaper",
+        "This option is more expensive",
+        "Both options are equal",
+        "This is the best option"
+      ],
+      "correctAnswer": "This option is considerably cheaper",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Halvempi' is comparative cheap."
+    }
+  ]
+}

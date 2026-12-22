@@ -1,0 +1,456 @@
+{
+  "language": "igbo",
+  "unit": "ig-unit-4",
+  "order": 1,
+  "id": "ig-u4-l1",
+  "title": "Lesson 1: Ezinụlọ, Ụlọ na Klas (Family, Home & School)",
+  "description": "Master immediate and extended kinship terms in Igbo, rooms of the homestead, and common educational objects.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "ig-u4-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "What is the Igbo word for 'Mother'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Nne",
+        "Nna",
+        "Nwa",
+        "Nwanne"
+      ],
+      "correctAnswer": "Nne",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Nne' is mother; 'Nna' is father."
+    },
+    {
+      "id": "ig-u4-l1-q2",
+      "type": "matching",
+      "prompt": "Match immediate family members in Igbo:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Nna",
+          "english": "Father"
+        },
+        {
+          "native": "Nne",
+          "english": "Mother"
+        },
+        {
+          "native": "Nwa",
+          "english": "Child"
+        },
+        {
+          "native": "Nwanne",
+          "english": "Sibling (brother or sister)"
+        }
+      ],
+      "explanation": "nna (father), nne (mother), nwa (child), nwanne (sibling, literally \"child of mother\")."
+    },
+    {
+      "id": "ig-u4-l1-q3",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "To specifically identify a brother, you say: 'Nwanne ___' (sibling male).",
+      "missingWord": "nwoke",
+      "options": [
+        "nwoke",
+        "nwanyị",
+        "nne",
+        "nna"
+      ],
+      "correctAnswer": "nwoke",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Nwanne nwoke' means male sibling (brother)."
+    },
+    {
+      "id": "ig-u4-l1-q4",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'My mother is cooking food.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Nne",
+        "m",
+        "na-esi",
+        "nri"
+      ],
+      "correctTokens": [
+        "Nne",
+        "m",
+        "na-esi",
+        "nri"
+      ],
+      "pairs": [],
+      "explanation": "Nne m = my mother, na-esi = is cooking, nri = food."
+    },
+    {
+      "id": "ig-u4-l1-q5",
+      "type": "audio_listen",
+      "prompt": "Listen to the family phrase. Who are being referred to?",
+      "phrase": "Nna ochie na nne ochie",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Grandfather and grandmother",
+        "Uncle and aunt",
+        "Father and mother",
+        "Brother and sister"
+      ],
+      "correctAnswer": "Grandfather and grandmother",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Nna ochie' = grandfather; 'Nne ochie' = grandmother."
+    },
+    {
+      "id": "ig-u4-l1-q6",
+      "type": "multiple_choice",
+      "prompt": "What is a 'Tebụl' in the home or classroom?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Table",
+        "Chair",
+        "Bed",
+        "Window"
+      ],
+      "correctAnswer": "Table",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Tebụl' is the Igbo loan-adaptation for table."
+    },
+    {
+      "id": "ig-u4-l1-q7",
+      "type": "matching",
+      "prompt": "Match classroom objects with English words:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Akwụkwọ",
+          "english": "Book / Paper"
+        },
+        {
+          "native": "Oche",
+          "english": "Chair / Seat"
+        },
+        {
+          "native": "Mkpịsịodee",
+          "english": "Pen / Pencil (writing stick)"
+        },
+        {
+          "native": "Mbadamba ojii",
+          "english": "Blackboard / Chalkboard"
+        }
+      ],
+      "explanation": "akwụkwọ (book), oche (chair), mkpịsịodee (pen), mbadamba ojii (blackboard)."
+    },
+    {
+      "id": "ig-u4-l1-q8",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "The Igbo word for 'House' or 'Building' is '___'.",
+      "missingWord": "Ụlọ",
+      "options": [
+        "Ụlọ",
+        "Obodo",
+        "Ala",
+        "Ilo"
+      ],
+      "correctAnswer": "Ụlọ",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ụlọ' means house, home, or building."
+    },
+    {
+      "id": "ig-u4-l1-q9",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'Please open the door.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Biko",
+        "mepee",
+        "ọnụ",
+        "ụzọ"
+      ],
+      "correctTokens": [
+        "Biko",
+        "mepee",
+        "ọnụ",
+        "ụzọ"
+      ],
+      "pairs": [],
+      "explanation": "Biko = please, mepee = open, ọnụ ụzọ = door (mouth of the way)."
+    },
+    {
+      "id": "ig-u4-l1-q10",
+      "type": "multiple_choice",
+      "prompt": "What is 'Windo' in a room?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Window",
+        "Roof",
+        "Floor",
+        "Door"
+      ],
+      "correctAnswer": "Window",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Windo' is window."
+    },
+    {
+      "id": "ig-u4-l1-q11",
+      "type": "audio_listen",
+      "prompt": "Listen to the sentence. What does it describe?",
+      "phrase": "Ụlọ akwụkwọ anyị mara mma",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Our school is beautiful",
+        "Our classroom is very big",
+        "My teacher is kind",
+        "Our books are clean"
+      ],
+      "correctAnswer": "Our school is beautiful",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ụlọ akwụkwọ' = school; 'anyị' = our; 'mara mma' = is beautiful."
+    },
+    {
+      "id": "ig-u4-l1-q12",
+      "type": "matching",
+      "prompt": "Match homestead areas in Igbo:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Ilo",
+          "english": "Front yard / Village square"
+        },
+        {
+          "native": "Ọba ji",
+          "english": "Yam barn"
+        },
+        {
+          "native": "Ụlọ nri",
+          "english": "Kitchen / Cooking room"
+        },
+        {
+          "native": "Ime ụlọ",
+          "english": "Bedroom / Interior room"
+        }
+      ],
+      "explanation": "ilo (compound square), ọba ji (yam barn), ụlọ nri (kitchen), ime ụlọ (inner room)."
+    },
+    {
+      "id": "ig-u4-l1-q13",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "A teacher in Igbo is termed 'Onye ___' (one who teaches).",
+      "missingWord": "nkụzi",
+      "options": [
+        "nkụzi",
+        "ọrụ",
+        "ahịa",
+        "egwu"
+      ],
+      "correctAnswer": "nkụzi",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Onye nkụzi' is a teacher / instructor."
+    },
+    {
+      "id": "ig-u4-l1-q14",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'My sister is studying.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Nwanne",
+        "m",
+        "nwanyị",
+        "na-amụ",
+        "akwụkwọ"
+      ],
+      "correctTokens": [
+        "Nwanne",
+        "m",
+        "nwanyị",
+        "na-amụ",
+        "akwụkwọ"
+      ],
+      "pairs": [],
+      "explanation": "Nwanne m nwanyị = my sister (female sibling), na-amụ akwụkwọ = is studying."
+    },
+    {
+      "id": "ig-u4-l1-q15",
+      "type": "multiple_choice",
+      "prompt": "What does 'Ezinụlọ' mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Family",
+        "Friendship",
+        "Village",
+        "Market"
+      ],
+      "correctAnswer": "Family",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ezinụlọ' means family / household."
+    },
+    {
+      "id": "ig-u4-l1-q16",
+      "type": "audio_listen",
+      "prompt": "Listen to the sentence. What did the father buy?",
+      "phrase": "Nna m zụrụ m oche ọhụrụ",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "A new chair",
+        "A new book",
+        "A new table",
+        "A new bicycle"
+      ],
+      "correctAnswer": "A new chair",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Oche ọhụrụ' = new chair."
+    },
+    {
+      "id": "ig-u4-l1-q17",
+      "type": "multiple_choice",
+      "prompt": "What is 'Di na nwunye'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Husband and wife",
+        "Brother and sister",
+        "Mother and daughter",
+        "Father and son"
+      ],
+      "correctAnswer": "Husband and wife",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Di' = husband, 'nwunye' = wife; 'Di na nwunye' = husband and wife."
+    },
+    {
+      "id": "ig-u4-l1-q18",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "To say 'friend' in Igbo, you use the word '___'.",
+      "missingWord": "Enyi",
+      "options": [
+        "Enyi",
+        "Ọgọ",
+        "Nwa",
+        "Onye"
+      ],
+      "correctAnswer": "Enyi",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Enyi' means friend (or elephant, differentiated by context and tone)."
+    },
+    {
+      "id": "ig-u4-l1-q19",
+      "type": "multiple_choice",
+      "prompt": "What is 'Ụmụntakịrị' in the village or school?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Little children / Young ones",
+        "Elders",
+        "Traditional chiefs",
+        "Hunters"
+      ],
+      "correctAnswer": "Little children / Young ones",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ụmụntakịrị' refers to small children."
+    },
+    {
+      "id": "ig-u4-l1-q20",
+      "type": "matching",
+      "prompt": "Match extended kinship terms:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Ọgọ nwoke",
+          "english": "Son-in-law / Father-in-law (male in-law)"
+        },
+        {
+          "native": "Ọgọ nwanyị",
+          "english": "Daughter-in-law / Mother-in-law"
+        },
+        {
+          "native": "Nwadiana",
+          "english": "Maternal grandchild / Nephew"
+        },
+        {
+          "native": "Ada",
+          "english": "First-born daughter"
+        }
+      ],
+      "explanation": "ọgọ (in-law), nwadiana (child of a daughter of the family), ada (first daughter)."
+    }
+  ]
+}

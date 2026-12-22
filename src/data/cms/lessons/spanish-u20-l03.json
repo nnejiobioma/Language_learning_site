@@ -1,0 +1,265 @@
+{
+  "language": "spanish",
+  "unit": "es-unit-20",
+  "order": 3,
+  "id": "es-u20-l3",
+  "title": "Lección 3: Grandes textos en español (Cervantes, Manrique, García Márquez y Lorca)",
+  "description": "Lee y reconoce fragmentos célebres de la literatura en español y las figuras que los hacen memorables.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "es-u20-l3-q1",
+      "type": "multiple_choice",
+      "prompt": "¿Cuál es la célebre frase con la que da comienzo 'Don Quijote de la Mancha' de Miguel de Cervantes (1605)?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "En un lugar de la Mancha, de cuyo nombre no quiero acordarme...",
+        "Muchos años después, frente al pelotón de fusilamiento...",
+        "Canta, oh musa, la cólera del pélida Aquiles...",
+        "En el principio creó Dios los cielos y la tierra..."
+      ],
+      "correctAnswer": "En un lugar de la Mancha, de cuyo nombre no quiero acordarme...",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Es el arranque cumbre de la literatura universal en español que inaugura la novela moderna polifónica."
+    },
+    {
+      "id": "es-u20-l3-q2",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "En 'Cien años de soledad', la ciudad imaginaria fundada por la estirpe Buendía recibe el nombre de ___.",
+      "missingWord": "Macondo",
+      "options": [
+        "Macondo",
+        "Comala",
+        "Santa María",
+        "Vetusta"
+      ],
+      "correctAnswer": "Macondo",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Macondo es el mítico territorio alegórico del Realismo Mágico creado por Gabriel García Márquez."
+    },
+    {
+      "id": "es-u20-l3-q3",
+      "type": "scramble",
+      "prompt": "Ordena las palabras del célebre arranque de 'Cien años de soledad':",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Muchos",
+        "años",
+        "después,",
+        "frente",
+        "al",
+        "pelotón",
+        "de",
+        "fusilamiento..."
+      ],
+      "correctTokens": [
+        "Muchos",
+        "años",
+        "después,",
+        "frente",
+        "al",
+        "pelotón",
+        "de",
+        "fusilamiento..."
+      ],
+      "pairs": [],
+      "explanation": "El arranque maestro de prolepsis narrativa más celebrado de la narrativa hispanoamericana."
+    },
+    {
+      "id": "es-u20-l3-q4",
+      "type": "audio_listen",
+      "prompt": "Escucha el poema lírico y selecciona la metáfora nuclear de la composición:",
+      "phrase": "Nuestras vidas son los ríos que van a dar en la mar, que es el morir.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "La vida entendida como un río que desemboca inexorablemente en la muerte",
+        "El mar como símbolo de la libertad y la aventura",
+        "El río como imagen del paso de las estaciones",
+        "La vida como un camino lleno de obstáculos"
+      ],
+      "correctAnswer": "La vida entendida como un río que desemboca inexorablemente en la muerte",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Versos inmortales de Jorge Manrique en las 'Coplas a la muerte de su padre' (siglo XV)."
+    },
+    {
+      "id": "es-u20-l3-q5",
+      "type": "matching",
+      "prompt": "Empareja las obras cumbres con sus autores fundamentales:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Don Quijote de la Mancha",
+          "english": "Miguel de Cervantes"
+        },
+        {
+          "native": "Cien años de soledad",
+          "english": "Gabriel García Márquez"
+        },
+        {
+          "native": "El Aleph y Ficciones",
+          "english": "Jorge Luis Borges"
+        },
+        {
+          "native": "Poeta en Nueva York",
+          "english": "Federico García Lorca"
+        }
+      ],
+      "explanation": "Obras clave: el Quijote (Cervantes, 1605), Cien años de soledad (García Márquez, 1967), Ficciones y El Aleph (Borges, años 40) y Poeta en Nueva York (García Lorca, publicado en 1940)."
+    },
+    {
+      "id": "es-u20-l3-q6",
+      "type": "multiple_choice",
+      "prompt": "¿Qué rasgo caracteriza fundamentalmente al 'Realismo Mágico' hispanoamericano?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "La integración de elementos sobrenaturales o inverosímiles con absoluta naturalidad en la realidad cotidiana",
+        "La descripción científica exacta y fría de experimentos",
+        "La crítica social mediante la sátira y la caricatura",
+        "La narración en verso de hazañas heroicas"
+      ],
+      "correctAnswer": "La integración de elementos sobrenaturales o inverosímiles con absoluta naturalidad en la realidad cotidiana",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "En el Realismo Mágico lo insólito y portentoso se percibe y narra sin asombro por los personajes y el narrador."
+    },
+    {
+      "id": "es-u20-l3-q7",
+      "type": "scramble",
+      "prompt": "Ordena los versos de Federico García Lorca en 'Romancero Gitano':",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Verde",
+        "que",
+        "te",
+        "quiero",
+        "verde.",
+        "Verde",
+        "viento.",
+        "Verdes",
+        "ramas."
+      ],
+      "correctTokens": [
+        "Verde",
+        "que",
+        "te",
+        "quiero",
+        "verde.",
+        "Verde",
+        "viento.",
+        "Verdes",
+        "ramas."
+      ],
+      "pairs": [],
+      "explanation": "Comienzo del legendario 'Romance Sonámbulo' lorquiano impregnado de simbolismo vanguardista."
+    },
+    {
+      "id": "es-u20-l3-q8",
+      "type": "multiple_choice",
+      "prompt": "¿Qué representa la figura de Sancho Panza en dialéctica con Don Quijote?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "El apego a la realidad empírica, el sentido común y la sabiduría popular frente al idealismo trascendente",
+        "Un enemigo que intenta destruir al caballero andante",
+        "Un caballero rival que compite por el amor de Dulcinea",
+        "El narrador omnisciente de la historia"
+      ],
+      "correctAnswer": "El apego a la realidad empírica, el sentido común y la sabiduría popular frente al idealismo trascendente",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "La 'quijotización' de Sancho y la 'sanchificación' de Don Quijote constituyen uno de los diálogos humanos más ricos de la historia de la literatura."
+    },
+    {
+      "id": "es-u20-l3-q9",
+      "type": "matching",
+      "prompt": "Empareja las figuras poéticas avanzadas con su definición filológica:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Sinestesia",
+          "english": "Cruce de impresiones sensoriales distintas ('dulce fragancia dorada')"
+        },
+        {
+          "native": "Encabalgamiento",
+          "english": "Desajuste entre la pausa versal y la sintaxis gramatical"
+        },
+        {
+          "native": "Metonimia",
+          "english": "Designar una realidad con el nombre de otra contigua"
+        },
+        {
+          "native": "Anáfora",
+          "english": "Repetición intencionada de palabras al inicio de verso o frase"
+        }
+      ],
+      "explanation": "Sinestesia: mezclar sentidos ('dulce fragancia dorada'). Encabalgamiento: la frase continúa en el verso siguiente. Metonimia: nombrar algo por otra cosa cercana ('leer a Cervantes'). Anáfora: repetir palabras al inicio de versos."
+    },
+    {
+      "id": "es-u20-l3-q10",
+      "type": "matching",
+      "prompt": "Empareja los Premios Nobel de Literatura en lengua española con su nacionalidad:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Gabriela Mistral",
+          "english": "Chile (Primera escritora latinoamericana galardonada)"
+        },
+        {
+          "native": "Octavio Paz",
+          "english": "México (El laberinto de la soledad)"
+        },
+        {
+          "native": "Mario Vargas Llosa",
+          "english": "Perú / España (La fiesta del Chivo)"
+        },
+        {
+          "native": "Vicente Aleixandre",
+          "english": "España (Generación del 27)"
+        }
+      ],
+      "explanation": "Gabriela Mistral (Chile, 1945) fue la primera latinoamericana premiada; Octavio Paz (México, 1990); Mario Vargas Llosa (Perú, 2010; también nacionalidad española); Vicente Aleixandre (España, 1977)."
+    }
+  ]
+}

@@ -1,0 +1,251 @@
+{
+  "language": "spanish",
+  "unit": "es-unit-2",
+  "order": 3,
+  "id": "es-u2-l3",
+  "title": "Lección 3: Las comidas del día (ir, hacer y tener)",
+  "description": "Habla del desayuno, la comida y la cena, y usa los verbos irregulares 'ir', 'hacer' y 'tener' en presente.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "es-u2-l3-q1",
+      "type": "matching",
+      "prompt": "Match each meal with its English name:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "El desayuno",
+          "english": "Breakfast"
+        },
+        {
+          "native": "La comida",
+          "english": "Lunch"
+        },
+        {
+          "native": "La merienda",
+          "english": "Afternoon snack"
+        },
+        {
+          "native": "La cena",
+          "english": "Dinner"
+        }
+      ],
+      "explanation": "In Spain lunch ('la comida' or 'el almuerzo') is usually around 2–3 pm and dinner around 9–10 pm."
+    },
+    {
+      "id": "es-u2-l3-q2",
+      "type": "multiple_choice",
+      "prompt": "What is the 'yo' form of 'hacer' (to do/make)?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Hago",
+        "Hazo",
+        "Haco",
+        "Hace"
+      ],
+      "correctAnswer": "Hago",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Hacer' is irregular only in the 'yo' form: hago, haces, hace, hacemos, hacéis, hacen."
+    },
+    {
+      "id": "es-u2-l3-q3",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Los domingos yo ___ al mercado con mi madre.",
+      "missingWord": "voy",
+      "options": [
+        "voy",
+        "vas",
+        "va",
+        "ir"
+      ],
+      "correctAnswer": "voy",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ir' (to go) is irregular: voy, vas, va, vamos, vais, van. 'Voy al mercado' = I go to the market."
+    },
+    {
+      "id": "es-u2-l3-q4",
+      "type": "multiple_choice",
+      "prompt": "How do you say 'I'm hungry'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Tengo hambre",
+        "Estoy hambre",
+        "Soy hambre",
+        "Hago hambre"
+      ],
+      "correctAnswer": "Tengo hambre",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Spanish says 'I have hunger': 'Tengo hambre'. Also 'tengo sed' (thirsty), 'tengo frío' (cold), 'tengo sueño' (sleepy)."
+    },
+    {
+      "id": "es-u2-l3-q5",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Mis hijos ___ los deberes después de cenar.",
+      "missingWord": "hacen",
+      "options": [
+        "hacen",
+        "hacemos",
+        "hace",
+        "hago"
+      ],
+      "correctAnswer": "hacen",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Mis hijos' = ellos, so 'hacen': 'Mis hijos hacen los deberes' = My children do their homework."
+    },
+    {
+      "id": "es-u2-l3-q6",
+      "type": "scramble",
+      "prompt": "Put the words in order to describe your breakfast:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Para",
+        "desayunar",
+        "tomo",
+        "café",
+        "con",
+        "leche",
+        "y",
+        "pan."
+      ],
+      "correctTokens": [
+        "Para",
+        "desayunar",
+        "tomo",
+        "café",
+        "con",
+        "leche",
+        "y",
+        "pan."
+      ],
+      "pairs": [],
+      "explanation": "'Para desayunar tomo café con leche y pan.' = For breakfast I have milky coffee and bread. 'Tomar' is often used for food and drink."
+    },
+    {
+      "id": "es-u2-l3-q7",
+      "type": "audio_listen",
+      "prompt": "Listen. What does Elena have for dinner?",
+      "phrase": "Normalmente ceno a las nueve: una ensalada y un poco de pescado.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "A salad and some fish",
+        "Soup and bread",
+        "Chicken and rice",
+        "Fruit and yogurt"
+      ],
+      "correctAnswer": "A salad and some fish",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Elena says 'una ensalada y un poco de pescado' = a salad and a little fish. 'Cenar' = to have dinner."
+    },
+    {
+      "id": "es-u2-l3-q8",
+      "type": "matching",
+      "prompt": "Match each 'tener' expression with its meaning:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Tener hambre",
+          "english": "To be hungry"
+        },
+        {
+          "native": "Tener sed",
+          "english": "To be thirsty"
+        },
+        {
+          "native": "Tener sueño",
+          "english": "To be sleepy"
+        },
+        {
+          "native": "Tener frío",
+          "english": "To be cold"
+        }
+      ],
+      "explanation": "Where English uses 'to be', Spanish often uses 'tener': 'Tengo sed' = I'm thirsty."
+    },
+    {
+      "id": "es-u2-l3-q9",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "¿Adónde ___ tú después de clase?",
+      "missingWord": "vas",
+      "options": [
+        "vas",
+        "va",
+        "voy",
+        "vais"
+      ],
+      "correctAnswer": "vas",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Tú vas' = you go. '¿Adónde vas?' = Where are you going?"
+    },
+    {
+      "id": "es-u2-l3-q10",
+      "type": "scramble",
+      "prompt": "Put the words in order to say what you do on Saturdays:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Los",
+        "sábados",
+        "hago",
+        "la",
+        "compra",
+        "por",
+        "la",
+        "mañana."
+      ],
+      "correctTokens": [
+        "Los",
+        "sábados",
+        "hago",
+        "la",
+        "compra",
+        "por",
+        "la",
+        "mañana."
+      ],
+      "pairs": [],
+      "explanation": "'Los sábados hago la compra por la mañana.' = On Saturdays I do the shopping in the morning."
+    }
+  ]
+}

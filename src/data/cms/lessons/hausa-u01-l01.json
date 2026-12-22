@@ -1,0 +1,453 @@
+{
+  "language": "hausa",
+  "unit": "ha-unit-1",
+  "order": 1,
+  "id": "ha-u1-l1",
+  "title": "Lesson 1: Boko Orthography, Hook Letters & Tonal System",
+  "description": "Master standard Hausa Latin (Boko) characters, unique hooked consonants, and short vs. long vowel distinctions.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "ha-u1-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "Which of these is one of the special hooked letters of the Hausa Boko alphabet?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Ɗ (hooked D)",
+        "Z",
+        "M",
+        "T"
+      ],
+      "correctAnswer": "Ɗ (hooked D)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Hausa adds hooked letters that Arabic and English lack: ɓ, ɗ, ƙ and ʼy. Z, M and T are ordinary letters."
+    },
+    {
+      "id": "ha-u1-l1-q2",
+      "type": "matching",
+      "prompt": "Match the Hausa hooked letter with its phonetic description:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Ɓ / ɓ",
+          "english": "Voiced bilabial implosive"
+        },
+        {
+          "native": "Ɗ / ɗ",
+          "english": "Voiced alveolar implosive"
+        },
+        {
+          "native": "Ƙ / ƙ",
+          "english": "Velar ejective consonant"
+        },
+        {
+          "native": "ʼY / ʼy",
+          "english": "Glottalized palatal approximant"
+        }
+      ],
+      "explanation": "ɓ and ɗ are implosives (air drawn inward), ƙ is an ejective (a popped k), and ʼy is a glottalised y."
+    },
+    {
+      "id": "ha-u1-l1-q3",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Hausa uses tone to tell words apart: gàrī (low-high) means town, while gárī (high-high) means ___.",
+      "missingWord": "flour",
+      "options": [
+        "flour",
+        "rain",
+        "horse",
+        "market"
+      ],
+      "correctAnswer": "flour",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "gàrī (town) and gárī (flour) are spelled the same in everyday writing; only the tones differ."
+    },
+    {
+      "id": "ha-u1-l1-q4",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'Hausa letters are easy to learn.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Haruffan",
+        "Hausa",
+        "suna",
+        "da",
+        "sauƙin",
+        "koyo"
+      ],
+      "correctTokens": [
+        "Haruffan",
+        "Hausa",
+        "suna",
+        "da",
+        "sauƙin",
+        "koyo"
+      ],
+      "pairs": [],
+      "explanation": "Haruffan Hausa = Hausa letters, suna da = have, sauƙin koyo = ease of learning."
+    },
+    {
+      "id": "ha-u1-l1-q5",
+      "type": "audio_listen",
+      "prompt": "Listen to the word with the hooked consonant 'Ɓ'. What does 'Ɓarawo' mean?",
+      "phrase": "Ɓarawo",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Thief",
+        "Friend",
+        "Teacher",
+        "Doctor"
+      ],
+      "correctAnswer": "Thief",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ɓarawo' (thief/robber) begins with the voiced bilabial implosive Ɓ."
+    },
+    {
+      "id": "ha-u1-l1-q6",
+      "type": "multiple_choice",
+      "prompt": "How many primary vowels exist in standard Hausa phonology?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "5 vowels (a, e, i, o, u)",
+        "3 vowels",
+        "7 vowels",
+        "10 vowels"
+      ],
+      "correctAnswer": "5 vowels (a, e, i, o, u)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Hausa has 5 basic vowel qualities (a, e, i, o, u), each occurring in phonemic short and long variants."
+    },
+    {
+      "id": "ha-u1-l1-q7",
+      "type": "multiple_choice",
+      "prompt": "What is the Hausa term for the Latin script used to write modern Hausa?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Boko",
+        "Ajami",
+        "Naskh",
+        "Tifinagh"
+      ],
+      "correctAnswer": "Boko",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Boko' refers to the Latin orthography officially adopted for Hausa in the early 20th century."
+    },
+    {
+      "id": "ha-u1-l1-q8",
+      "type": "matching",
+      "prompt": "Match the Hausa linguistic terms with their English meanings:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Bakake",
+          "english": "Consonants"
+        },
+        {
+          "native": "Wasula",
+          "english": "Vowels"
+        },
+        {
+          "native": "Haruffa",
+          "english": "Letters / Alphabet"
+        },
+        {
+          "native": "Kalami",
+          "english": "Speech / Utterance"
+        }
+      ],
+      "explanation": "baƙaƙe (consonants), wasula (vowels), haruffa (letters), kalami (speech)."
+    },
+    {
+      "id": "ha-u1-l1-q9",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "The word 'ɗa' (with hooked ɗ) means ___ in Hausa.",
+      "missingWord": "son / child",
+      "options": [
+        "son / child",
+        "water",
+        "fire",
+        "house"
+      ],
+      "correctAnswer": "son / child",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ɗa' means son or child, distinct from plain 'da' which functions as the preposition 'with / and'."
+    },
+    {
+      "id": "ha-u1-l1-q10",
+      "type": "multiple_choice",
+      "prompt": "Which tones are systematically present in Hausa speech work?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "High tone, Low tone, and Falling tone",
+        "High tone and Click tone only",
+        "Monotone pitch without pitch contrasts",
+        "Rising tone only"
+      ],
+      "correctAnswer": "High tone, Low tone, and Falling tone",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Hausa is a tonal language utilizing High (á), Low (à), and Falling (â) tones that distinguish word meanings and grammatical aspects."
+    },
+    {
+      "id": "ha-u1-l1-q11",
+      "type": "multiple_choice",
+      "prompt": "The hooked letter 'ƙ' is an ejective k. What does 'ƙofa' mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Door",
+        "Window",
+        "Wall",
+        "Road"
+      ],
+      "correctAnswer": "Door",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Ƙofa = door. Window is taga, wall is bango, road is hanya."
+    },
+    {
+      "id": "ha-u1-l1-q12",
+      "type": "matching",
+      "prompt": "Match the Hausa word with its hooked initial letter:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Ɗaki",
+          "english": "Room"
+        },
+        {
+          "native": "Ƙasa",
+          "english": "Earth / Country / Down"
+        },
+        {
+          "native": "Ɓauna",
+          "english": "Bush cow / Buffalo"
+        },
+        {
+          "native": "ʼYar uwa",
+          "english": "Sister / Female relative"
+        }
+      ],
+      "explanation": "Each word starts with a hooked letter: ɗaki (room), ƙasa (earth), ɓauna (buffalo), ʼyar uwa (sister)."
+    },
+    {
+      "id": "ha-u1-l1-q13",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "The word 'ʼyaʼya', written with the hooked ʼy, means ___.",
+      "missingWord": "children / fruits",
+      "options": [
+        "children / fruits",
+        "houses",
+        "kings",
+        "rivers"
+      ],
+      "correctAnswer": "children / fruits",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Yaʼya is the plural of ɗa (child) and is also used for fruits or offspring of a plant."
+    },
+    {
+      "id": "ha-u1-l1-q14",
+      "type": "multiple_choice",
+      "prompt": "In Hausa phonology, diphthongs include which of the following pairs?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "ai and au",
+        "oi and ui",
+        "ei and eu",
+        "ae and ao"
+      ],
+      "correctAnswer": "ai and au",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Standard Hausa features two primary diphthongs: 'ai' (as in 'kai' - head) and 'au' (as in 'sau' - times/footprint)."
+    },
+    {
+      "id": "ha-u1-l1-q15",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'You are my best friend.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Kai",
+        "ne",
+        "babban",
+        "abokina"
+      ],
+      "correctTokens": [
+        "Kai",
+        "ne",
+        "babban",
+        "abokina"
+      ],
+      "pairs": [],
+      "explanation": "Kai = you (to a man), ne = is, babban = big/best, abokina = my friend."
+    },
+    {
+      "id": "ha-u1-l1-q16",
+      "type": "audio_listen",
+      "prompt": "Listen to the phrase. What does 'Manya da ƙanana' mean?",
+      "phrase": "Manya da ƙanana",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Old and young (Great and small)",
+        "Rich and poor",
+        "Near and far",
+        "Day and night"
+      ],
+      "correctAnswer": "Old and young (Great and small)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Manya' (adults/great ones) and 'ƙanana' (little ones/children) is a common inclusive social phrase."
+    },
+    {
+      "id": "ha-u1-l1-q17",
+      "type": "multiple_choice",
+      "prompt": "Which pair demonstrates that tone alone changes meaning in Hausa?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "fárī (white) vs fàrī (drought)",
+        "motà vs kekè",
+        "gida vs ɗaki",
+        "boko vs ajami"
+      ],
+      "correctAnswer": "fárī (white) vs fàrī (drought)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "fárī (high-high) means white; fàrī (low-high) means drought. The letters are the same, only the tone changes."
+    },
+    {
+      "id": "ha-u1-l1-q18",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "When writing long vowels in standard educational linguistic transcription, the vowel is written ___.",
+      "missingWord": "double (e.g., aa, ee)",
+      "options": [
+        "double (e.g., aa, ee)",
+        "with a question mark",
+        "capitalized",
+        "italicized"
+      ],
+      "correctAnswer": "double (e.g., aa, ee)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "In linguistic texts, vowel length is marked by doubling the letter (aa, ee, ii, oo, uu) or using a macron (ā)."
+    },
+    {
+      "id": "ha-u1-l1-q19",
+      "type": "multiple_choice",
+      "prompt": "What sound does the apostrophe (hamza) represent in words like 'aʼa' (no)?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "A glottal stop",
+        "A nasalized hiss",
+        "A silent vowel",
+        "A rolling R"
+      ],
+      "correctAnswer": "A glottal stop",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "The apostrophe represents the glottal stop (hamza), a distinct consonant produced by closing the vocal cords."
+    },
+    {
+      "id": "ha-u1-l1-q20",
+      "type": "matching",
+      "prompt": "Match each Hausa sound feature with an example word:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Hooked ɗ",
+          "english": "ɗaki (room)"
+        },
+        {
+          "native": "Diphthong ai",
+          "english": "kai (head)"
+        },
+        {
+          "native": "Diphthong au",
+          "english": "sauri (speed)"
+        },
+        {
+          "native": "Glottal stop ʼ",
+          "english": "aʼa (no)"
+        }
+      ],
+      "explanation": "ɗaki starts with hooked ɗ; kai has ai; sauri has au; the apostrophe in aʼa marks a glottal stop."
+    }
+  ]
+}

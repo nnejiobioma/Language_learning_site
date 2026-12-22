@@ -1,0 +1,196 @@
+{
+  "language": "german",
+  "unit": "de-unit-3",
+  "order": 3,
+  "id": "de-u3-l3",
+  "title": "Lesson 3.3: Unterwegs mit Bus und Bahn",
+  "description": "Buying tickets, reading timetables, platforms, delays and asking the way.",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "de-u3-l3-q1",
+      "type": "multiple_choice",
+      "prompt": "What does 'ÖPNV' mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Local public transport (bus, tram, U-Bahn, S-Bahn)",
+        "Long-distance trains (ICE, IC)",
+        "The motorway network",
+        "Taxis and car sharing"
+      ],
+      "correctAnswer": "Local public transport (bus, tram, U-Bahn, S-Bahn)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "ÖPNV = Öffentlicher Personennahverkehr, local public transport."
+    },
+    {
+      "id": "de-u3-l3-q2",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Der Zug nach München fährt heute von ___ 4 ab.",
+      "missingWord": "Gleis",
+      "options": [
+        "Gleis",
+        "Straße",
+        "Flugplatz",
+        "Hafen"
+      ],
+      "correctAnswer": "Gleis",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'das Gleis' = the platform/track: 'Der Zug fährt von Gleis 4 ab.'"
+    },
+    {
+      "id": "de-u3-l3-q3",
+      "type": "matching",
+      "prompt": "Match each ticket with what it is for:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Einzelfahrschein",
+          "english": "One journey in one direction"
+        },
+        {
+          "native": "Tageskarte",
+          "english": "Unlimited journeys for one day"
+        },
+        {
+          "native": "Monatskarte",
+          "english": "Local travel for a whole month"
+        },
+        {
+          "native": "Deutschlandticket",
+          "english": "Local and regional transport all over Germany"
+        }
+      ],
+      "explanation": "The Deutschlandticket is a monthly subscription for local and regional transport across Germany; it is not valid on ICE or IC trains."
+    },
+    {
+      "id": "de-u3-l3-q4",
+      "type": "scramble",
+      "prompt": "Put the words in order to ask the way to the main station:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Entschuldigung,",
+        "wie",
+        "komme",
+        "ich",
+        "zum",
+        "Hauptbahnhof?"
+      ],
+      "correctTokens": [
+        "Entschuldigung,",
+        "wie",
+        "komme",
+        "ich",
+        "zum",
+        "Hauptbahnhof?"
+      ],
+      "pairs": [],
+      "explanation": "'Entschuldigung, wie komme ich zum Hauptbahnhof?' = Excuse me, how do I get to the main station? zum = zu dem."
+    },
+    {
+      "id": "de-u3-l3-q5",
+      "type": "multiple_choice",
+      "prompt": "What must you do with many paper tickets before you travel?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Stamp (validate) them in the machine",
+        "Sign them on the back",
+        "Show them to the driver after the journey",
+        "Nothing: paper tickets are always valid"
+      ],
+      "correctAnswer": "Stamp (validate) them in the machine",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Many paper tickets must be stamped ('entwerten') before travel; otherwise they count as invalid and you can be fined for 'Schwarzfahren' (fare dodging)."
+    },
+    {
+      "id": "de-u3-l3-q6",
+      "type": "audio_listen",
+      "prompt": "Listen to the station announcement. Why is the ICE late?",
+      "phrase": "Information zu ICE 574 nach Hamburg: Wegen einer Signalstörung verzögert sich die Abfahrt um circa zwanzig Minuten.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "A signal fault (about 20 minutes late)",
+        "A signal fault (about 40 minutes late)",
+        "Construction work (about 20 minutes late)",
+        "Heavy snow (train cancelled)"
+      ],
+      "correctAnswer": "A signal fault (about 20 minutes late)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Wegen einer Signalstörung verzögert sich die Abfahrt um circa zwanzig Minuten' = Because of a signal fault, departure is delayed by about twenty minutes."
+    },
+    {
+      "id": "de-u3-l3-q7",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Muss ich in Hannover ___ oder fährt der Zug direkt durch?",
+      "missingWord": "umsteigen",
+      "options": [
+        "umsteigen",
+        "aufstehen",
+        "einkaufen",
+        "kochen"
+      ],
+      "correctAnswer": "umsteigen",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'umsteigen' = to change (trains or buses): 'Muss ich umsteigen?' = Do I have to change?"
+    },
+    {
+      "id": "de-u3-l3-q8",
+      "type": "matching",
+      "prompt": "Match each direction with its English meaning:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "geradeaus",
+          "english": "Straight ahead"
+        },
+        {
+          "native": "nach links",
+          "english": "To the left"
+        },
+        {
+          "native": "nach rechts",
+          "english": "To the right"
+        },
+        {
+          "native": "gegenüber",
+          "english": "Opposite / across from"
+        }
+      ],
+      "explanation": "'Gehen Sie geradeaus und dann nach links.' = Go straight ahead and then left."
+    }
+  ]
+}

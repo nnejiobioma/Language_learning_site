@@ -1,0 +1,204 @@
+{
+  "language": "swedish",
+  "unit": "sv-unit-6",
+  "order": 1,
+  "id": "sv-u2-l9",
+  "title": "Lesson 6.1: Rhetorical Masterclass & Public Address",
+  "description": "Partesläran (intellectio till actio), talets klassiska disposition (exordium, narratio, peroratio) och stilfigurer (anafor, antites, trikolon).",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "sv-u6-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "Vilken är den korrekta ordningsföljden i den klassiska retoriska arbetsprocessen (partesläran)?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Intellectio, Inventio, Dispositio, Elocutio, Memoria, Actio",
+        "Actio, Memoria, Elocutio, Dispositio, Inventio, Intellectio",
+        "Inventio, Actio, Dispositio, Intellectio, Elocutio, Memoria",
+        "Exordium, Narratio, Propositio, Argumentatio, Peroratio"
+      ],
+      "correctAnswer": "Intellectio, Inventio, Dispositio, Elocutio, Memoria, Actio",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Parteslärans sex steg: Förstå uppgiften (intellectio), samla material (inventio), strukturera (dispositio), formulera (elocutio), lära in (memoria) och framföra (actio)."
+    },
+    {
+      "id": "sv-u6-l1-q2",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Den inledande delen av ett tal som syftar till att göra publiken välvilligt inställd kallas enligt klassisk retorik för ___.",
+      "missingWord": "exordium",
+      "options": [
+        "exordium",
+        "narratio",
+        "peroratio",
+        "refutatio"
+      ],
+      "correctAnswer": "exordium",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Exordium (inledningen) fångar åhörarnas uppmärksamhet och bygger upp talarens trovärdighet (captatio benevolentiae)."
+    },
+    {
+      "id": "sv-u6-l1-q3",
+      "type": "scramble",
+      "prompt": "Ordna den klassiska taldispositionens huvudsteg:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Inled",
+        "med",
+        "exordium,",
+        "redogör",
+        "i",
+        "narratio",
+        "och",
+        "avsluta",
+        "med",
+        "peroratio."
+      ],
+      "correctTokens": [
+        "Inled",
+        "med",
+        "exordium,",
+        "redogör",
+        "i",
+        "narratio",
+        "och",
+        "avsluta",
+        "med",
+        "peroratio."
+      ],
+      "pairs": [],
+      "explanation": "Från inledning (exordium) genom bakgrund (narratio) till kraftfull avslutning (peroratio)."
+    },
+    {
+      "id": "sv-u6-l1-q4",
+      "type": "matching",
+      "prompt": "Para ihop retoriska stilfigurer med deras definitioner:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Anafor",
+          "english": "Upprepning av samma ord i början av flera satser i rad"
+        },
+        {
+          "native": "Antites",
+          "english": "Två motsatta begrepp ställs mot varandra för kontrastverkan"
+        },
+        {
+          "native": "Trikolon (Tretal)",
+          "english": "En rytmisk uppräkning av tre element ('tro, hopp och kärlek')"
+        },
+        {
+          "native": "Allitteration",
+          "english": "Bokstavsrim där flera ord i följd börjar på samma konsonant"
+        }
+      ],
+      "explanation": "Anafor upprepar början, antites ställer motsatser mot varandra, trikolon räknar upp tre led och allitteration upprepar begynnelseljud."
+    },
+    {
+      "id": "sv-u6-l1-q5",
+      "type": "multiple_choice",
+      "prompt": "Vilken retorisk stilfigur exemplifieras av citatet: 'Det krävs mod att tala, men det krävs också mod att lyssna'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Antites kombinerad med anafor",
+        "Hyperbel",
+        "Allitteration",
+        "Retorisk fråga"
+      ],
+      "correctAnswer": "Antites kombinerad med anafor",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Att tala vs att lyssna ställs i motsats (antites) med upprepad struktur ('det krävs mod...')."
+    },
+    {
+      "id": "sv-u6-l1-q6",
+      "type": "audio_listen",
+      "prompt": "Lyssna och avgör vilken retorisk fas talaren befinner sig i:",
+      "phrase": "Låt oss därför gemensamt lova varandra i dag: vi ska inte tveka, vi ska inte ge upp, vi ska bygga en framtid där varje röst räknas!",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Peroratio: avslutningen med känslomässig appell och tretal",
+        "Exordium: inledningen som väcker publikens välvilja",
+        "Narratio: bakgrundsberättelsen",
+        "Refutatio: bemötandet av motargument"
+      ],
+      "correctAnswer": "Peroratio: avslutningen med känslomässig appell och tretal",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Talaren håller sitt slutord (peroratio) med trikolon ('inte tveka, inte ge upp, bygga en framtid') för att mana publiken till handling."
+    },
+    {
+      "id": "sv-u6-l1-q7",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Kroppsspråk, blick, röstläge och pauser under framförandet hör till retorikens sista steg: ___.",
+      "missingWord": "actio",
+      "options": [
+        "actio",
+        "memoria",
+        "inventio",
+        "elocutio"
+      ],
+      "correctAnswer": "actio",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Actio (pronuntiatio) är den fysiska framställningen och rösthanteringen inför publik."
+    },
+    {
+      "id": "sv-u6-l1-q8",
+      "type": "matching",
+      "prompt": "Para ihop retoriska taltyper enligt genreläran:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Genus demonstrativum (Hyllningstal)",
+          "english": "Tal som hyllar eller klandrar vid högtider (bröllop, begravning, jubileum)"
+        },
+        {
+          "native": "Genus deliberativum (Politiskt tal)",
+          "english": "Tal som råder eller avråder inför framtida beslut i riksdag eller debatt"
+        },
+        {
+          "native": "Genus iudiciale (Juridiskt tal)",
+          "english": "Försvars- eller anklagelsetal i domstol om vad som skett i det förflutna"
+        },
+        {
+          "native": "Docere, movere, delectare",
+          "english": "Retorikens tre mål: Att undervisa, beröra och behaga åhörarna"
+        }
+      ],
+      "explanation": "Hyllningstalet hör till högtider, det politiska talet gäller framtida beslut och det juridiska talet det som har hänt. Docere, movere, delectare är talets tre mål."
+    }
+  ]
+}

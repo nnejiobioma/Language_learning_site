@@ -1,0 +1,204 @@
+{
+  "language": "french",
+  "unit": "fr-unit-7",
+  "order": 1,
+  "id": "fr-u7-l1",
+  "title": "Lesson 1: The Imparfait (Formation & Habits)",
+  "description": "Form the imperfect tense (-ais, -ais, -ait, -ions, -iez, -aient) to express past habits and ongoing states.",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "fr-u7-l1-q1",
+      "type": "matching",
+      "prompt": "Match the Imparfait endings with subject pronouns:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Je / Tu",
+          "english": "-ais"
+        },
+        {
+          "native": "Il / Elle / On",
+          "english": "-ait"
+        },
+        {
+          "native": "Nous",
+          "english": "-ions"
+        },
+        {
+          "native": "Vous",
+          "english": "-iez"
+        }
+      ],
+      "explanation": "The imparfait endings are the same for every verb: -ais, -ais, -ait, -ions, -iez, -aient. Je/tu/il endings all sound the same."
+    },
+    {
+      "id": "fr-u7-l1-q2",
+      "type": "multiple_choice",
+      "prompt": "How do you say 'When I was little, I lived in the countryside'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Quand j'étais petit, j'habitais à la campagne",
+        "Quand je suis petit, j'ai habité",
+        "Quand je serai petit, j'habite",
+        "Quand j'ai été petit, je vis"
+      ],
+      "correctAnswer": "Quand j'étais petit, j'habitais à la campagne",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "The Imparfait ('étais', 'habitais') describes continuous states and habits in the past."
+    },
+    {
+      "id": "fr-u7-l1-q3",
+      "type": "audio_listen",
+      "prompt": "Listen to the childhood memory. What did they do every summer?",
+      "phrase": "Chaque été, nous allions à la plage avec nos grands-parents.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Went to the beach with grandparents",
+        "Stayed in Paris for summer school",
+        "Traveled across Europe by train",
+        "Played video games at home"
+      ],
+      "correctAnswer": "Went to the beach with grandparents",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Nous allions à la plage' expresses a habitual summer tradition."
+    },
+    {
+      "id": "fr-u7-l1-q4",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Mon grand-père ___ (aimer) lire le journal chaque matin.",
+      "missingWord": "aimait",
+      "options": [
+        "aimait",
+        "aimé",
+        "aime",
+        "aimera"
+      ],
+      "correctAnswer": "aimait",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Imparfait for 'il' (mon grand-père) is 'aimait'."
+    },
+    {
+      "id": "fr-u7-l1-q5",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'When I was a child, I played in the park every day.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Quand",
+        "j'étais",
+        "enfant,",
+        "je",
+        "jouais",
+        "au",
+        "parc",
+        "tous",
+        "les",
+        "jours."
+      ],
+      "correctTokens": [
+        "Quand",
+        "j'étais",
+        "enfant,",
+        "je",
+        "jouais",
+        "au",
+        "parc",
+        "tous",
+        "les",
+        "jours."
+      ],
+      "pairs": [],
+      "explanation": "The imparfait describes past habits: 'je jouais tous les jours'. 'Étais' is the imparfait of être."
+    },
+    {
+      "id": "fr-u7-l1-q6",
+      "type": "multiple_choice",
+      "prompt": "How is the imparfait stem formed?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "From the 'nous' form of the present, minus -ons (nous finissons → finiss-)",
+        "From the infinitive (finir → finir-)",
+        "From the past participle (fini → fini-)",
+        "From the 'je' form of the present (je finis → fini-)"
+      ],
+      "correctAnswer": "From the 'nous' form of the present, minus -ons (nous finissons → finiss-)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Take the 'nous' form of the present and remove -ons: nous finissons → je finissais. The only exception is être (ét-)."
+    },
+    {
+      "id": "fr-u7-l1-q7",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Nous ___ à Lyon quand j'avais dix ans.",
+      "missingWord": "habitions",
+      "options": [
+        "habitions",
+        "habitons",
+        "habitiez",
+        "habiterons"
+      ],
+      "correctAnswer": "habitions",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Nous + imparfait ending -ions: nous habitions. 'Habitiez' is the vous form."
+    },
+    {
+      "id": "fr-u7-l1-q8",
+      "type": "matching",
+      "prompt": "Match each pronoun with the imparfait of 'être':",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "j'",
+          "english": "étais"
+        },
+        {
+          "native": "il",
+          "english": "était"
+        },
+        {
+          "native": "nous",
+          "english": "étions"
+        },
+        {
+          "native": "vous",
+          "english": "étiez"
+        }
+      ],
+      "explanation": "Être has an irregular stem (ét-) but regular endings: j'étais, tu étais, il était, nous étions, vous étiez, ils étaient."
+    }
+  ]
+}

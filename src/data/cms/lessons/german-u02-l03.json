@@ -1,0 +1,196 @@
+{
+  "language": "german",
+  "unit": "de-unit-2",
+  "order": 3,
+  "id": "de-u2-l3",
+  "title": "Lesson 2.3: Im Kaufhaus",
+  "description": "Clothes, colours and sizes, trying things on and talking to shop assistants.",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "de-u2-l3-q1",
+      "type": "multiple_choice",
+      "prompt": "Where do you try on clothes in a department store?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "In der Umkleidekabine",
+        "An der Kasse",
+        "Auf dem Parkplatz",
+        "Im Lager"
+      ],
+      "correctAnswer": "In der Umkleidekabine",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'die Umkleidekabine' = the fitting room. 'die Kasse' = the till."
+    },
+    {
+      "id": "de-u2-l3-q2",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Haben Sie dieses Hemd auch in ___ M?",
+      "missingWord": "Größe",
+      "options": [
+        "Größe",
+        "Farbe",
+        "Kilogramm",
+        "Kasse"
+      ],
+      "correctAnswer": "Größe",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'die Größe' = size: 'Haben Sie das auch in Größe M?' = Do you have this in size M too?"
+    },
+    {
+      "id": "de-u2-l3-q3",
+      "type": "matching",
+      "prompt": "Match each item of clothing with its article:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Hose",
+          "english": "die"
+        },
+        {
+          "native": "Mantel",
+          "english": "der"
+        },
+        {
+          "native": "T-Shirt",
+          "english": "das"
+        },
+        {
+          "native": "Schuhe",
+          "english": "die (Plural)"
+        }
+      ],
+      "explanation": "die Hose (trousers), der Mantel (coat), das T-Shirt, die Schuhe (shoes, plural)."
+    },
+    {
+      "id": "de-u2-l3-q4",
+      "type": "scramble",
+      "prompt": "Put the words in order to say the trousers fit well:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Die",
+        "Hose",
+        "passt",
+        "mir",
+        "sehr",
+        "gut."
+      ],
+      "correctTokens": [
+        "Die",
+        "Hose",
+        "passt",
+        "mir",
+        "sehr",
+        "gut."
+      ],
+      "pairs": [],
+      "explanation": "'Die Hose passt mir sehr gut.' = The trousers fit me very well. 'passen' takes the dative: 'mir' (me)."
+    },
+    {
+      "id": "de-u2-l3-q5",
+      "type": "multiple_choice",
+      "prompt": "What does it mean if a jacket is 'zu eng'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "It’s too tight",
+        "It’s too loose",
+        "It’s too long",
+        "It’s too expensive"
+      ],
+      "correctAnswer": "It’s too tight",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'zu eng' = too tight. The opposite is 'zu weit' (too loose)."
+    },
+    {
+      "id": "de-u2-l3-q6",
+      "type": "audio_listen",
+      "prompt": "Listen to the shop assistant. What does he want?",
+      "phrase": "Kann ich Ihnen behilflich sein oder suchen Sie etwas Bestimmtes?",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "To offer his help",
+        "To ask the customer to pay",
+        "To tell the customer the shop is closing",
+        "To recommend a different size"
+      ],
+      "correctAnswer": "To offer his help",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Kann ich Ihnen behilflich sein?' = Can I help you?"
+    },
+    {
+      "id": "de-u2-l3-q7",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Ich suche eine Jacke in der ___ Blau oder Schwarz.",
+      "missingWord": "Farbe",
+      "options": [
+        "Farbe",
+        "Größe",
+        "Zahl",
+        "Währung"
+      ],
+      "correctAnswer": "Farbe",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'die Farbe' = colour: 'in der Farbe Blau' = in blue."
+    },
+    {
+      "id": "de-u2-l3-q8",
+      "type": "matching",
+      "prompt": "Match each adjective with its opposite:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "hell",
+          "english": "dunkel"
+        },
+        {
+          "native": "teuer",
+          "english": "billig / günstig"
+        },
+        {
+          "native": "groß",
+          "english": "klein"
+        },
+        {
+          "native": "weit",
+          "english": "eng"
+        }
+      ],
+      "explanation": "hell (light) ↔ dunkel (dark), teuer (expensive) ↔ billig/günstig (cheap), groß (big) ↔ klein (small), weit (loose) ↔ eng (tight)."
+    }
+  ]
+}

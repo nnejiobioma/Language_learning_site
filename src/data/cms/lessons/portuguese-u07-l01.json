@@ -1,0 +1,208 @@
+{
+  "language": "portuguese",
+  "unit": "pt-unit-6",
+  "order": 1,
+  "id": "pt-u2-l11",
+  "title": "Lesson 6.1: A Épica Camoniana",
+  "description": "Decodificação textual de estrofes de 'Os Lusíadas' de Luís de Camões. Oitava rima, inversões sintáticas (hipérbato) e mitologia clássica.",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "pt-u6-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "Qual é a estrutura estrófica e métrica imutável de 'Os Lusíadas' (1572) de Luís Vaz de Camões?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Oitavas de versos decassílabos com rima ABABABCC (oitava rima)",
+        "Quadras em redondilha maior com rima ABAB",
+        "Sonetos de versos alexandrinos",
+        "Tercetos decassílabos com rima encadeada"
+      ],
+      "correctAnswer": "Oitavas de versos decassílabos com rima ABABABCC (oitava rima)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Os Lusíadas' tem 1102 estrofes em oitava rima (oito decassílabos, ABABABCC), divididas em 10 cantos."
+    },
+    {
+      "id": "pt-u6-l1-q2",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "As armas e os barões assinalados, que da ocidental praia ___...",
+      "missingWord": "lusitana",
+      "options": [
+        "lusitana",
+        "romana",
+        "grega",
+        "hispânica"
+      ],
+      "correctAnswer": "lusitana",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Primeiro verso imortal do Canto I de 'Os Lusíadas': 'As armas e os barões assinalados, / Que da ocidental praia lusitana...'."
+    },
+    {
+      "id": "pt-u6-l1-q3",
+      "type": "scramble",
+      "prompt": "Ordene o célebre hipérbato camoniano sobre o herói coletivo português:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Cessem",
+        "do",
+        "sábio",
+        "Grego",
+        "e",
+        "do",
+        "Troiano",
+        "as",
+        "navegações",
+        "grandes",
+        "que",
+        "fizeram."
+      ],
+      "correctTokens": [
+        "Cessem",
+        "do",
+        "sábio",
+        "Grego",
+        "e",
+        "do",
+        "Troiano",
+        "as",
+        "navegações",
+        "grandes",
+        "que",
+        "fizeram."
+      ],
+      "pairs": [],
+      "explanation": "Canto I, estância 3: Camões diz que os feitos de Ulisses (o Grego) e Eneias (o Troiano) devem ser esquecidos perante os dos portugueses. A ordem invertida das palavras é um hipérbato."
+    },
+    {
+      "id": "pt-u6-l1-q4",
+      "type": "matching",
+      "prompt": "Associe os episódios emblemáticos de 'Os Lusíadas' ao seu significado simbólico no poema:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "O Gigante Adamastor (Canto V)",
+          "english": "A superação do Cabo das Tormentas e dos limites do desconhecido"
+        },
+        {
+          "native": "Inês de Castro (Canto III)",
+          "english": "O lirismo trágico e o amor que depois de ser morta foi rainha"
+        },
+        {
+          "native": "O Velho do Restelo (Canto IV)",
+          "english": "A voz profética e prudente contra a desmedida cobiça imperial"
+        },
+        {
+          "native": "A Ilha dos Amores (Canto IX)",
+          "english": "A apoteose e divinização mitológica dos navegadores heróis"
+        }
+      ],
+      "explanation": "Cada episódio tem um sentido: Adamastor (vencer o medo), Inês de Castro (o amor trágico), Velho do Restelo (a crítica à cobiça), Ilha dos Amores (o prémio dos heróis)."
+    },
+    {
+      "id": "pt-u6-l1-q5",
+      "type": "multiple_choice",
+      "prompt": "O que é a figura de estilo do 'hipérbato', tão frequente na sintaxe camoniana?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "A inversão da ordem normal das palavras na frase",
+        "A repetição de sons consonantes no verso",
+        "A comparação com a palavra ‘como’",
+        "O exagero intencional da realidade"
+      ],
+      "correctAnswer": "A inversão da ordem normal das palavras na frase",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "O hipérbato inverte a ordem direta das palavras, à maneira do latim. Repetição de sons = aliteração; comparação = símile; exagero = hipérbole."
+    },
+    {
+      "id": "pt-u6-l1-q6",
+      "type": "audio_listen",
+      "prompt": "Ouça a declamação das palavras do Velho do Restelo e identifique o seu aviso:",
+      "phrase": "Ó glória de mandar, ó vã cobiça desta vaidade a quem chamamos Fama! A que novos desastres determinas de levar estes reinos e esta gente?",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Uma crítica à ambição e à sede de fama que levam o reino a novos desastres",
+        "Um elogio à coragem dos navegadores",
+        "Um lamento pela morte de Inês de Castro",
+        "Uma invocação às ninfas do Tejo"
+      ],
+      "correctAnswer": "Uma crítica à ambição e à sede de fama que levam o reino a novos desastres",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "O Velho do Restelo (Canto IV) critica a 'vã cobiça' e a 'glória de mandar' que arrastam o reino para a desgraça."
+    },
+    {
+      "id": "pt-u6-l1-q7",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "No plano mitológico de Os Lusíadas, a deusa romana ___ protege os navegadores portugueses contra as ciladas de Baco.",
+      "missingWord": "Vénus",
+      "options": [
+        "Vénus",
+        "Minerva",
+        "Juno",
+        "Diana"
+      ],
+      "correctAnswer": "Vénus",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Vénus defende os portugueses no Consílio dos Deuses do Olimpo pela sua semelhança com a valentia e língua dos romanos."
+    },
+    {
+      "id": "pt-u6-l1-q8",
+      "type": "matching",
+      "prompt": "Ligue os quatro planos narrativos estruturais da epopeia de Camões:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Plano da Viagem",
+          "english": "A travessia marítima de Vasco da Gama de Lisboa a Calecute"
+        },
+        {
+          "native": "Plano da História de Portugal",
+          "english": "As narrativas dos reis e batalhas contadas ao Rei de Melinde"
+        },
+        {
+          "native": "Plano dos Deuses / Mitológico",
+          "english": "O conflito olímpico entre Baco (opositor) e Vénus e Marte (protetores)"
+        },
+        {
+          "native": "Plano do Poeta / Considerações",
+          "english": "As lamentações de Camões no final dos cantos sobre a pátria e a ingratidão"
+        }
+      ],
+      "explanation": "Os quatro planos de 'Os Lusíadas' entrelaçam-se: a viagem, a história de Portugal, os deuses e as reflexões do poeta."
+    }
+  ]
+}

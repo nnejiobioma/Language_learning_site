@@ -1,0 +1,464 @@
+{
+  "language": "yoruba",
+  "unit": "y-unit-9",
+  "order": 1,
+  "id": "y-u9-l1",
+  "title": "Lesson 1: Àsìkò Ìṣẹ̀lẹ̀, Ọ̀rọ̀-Àsopọ̀ àti Ìbámu (Tenses, Negation & Conjunctions)",
+  "description": "Master past perfective marker (ti), progressive aspect (ń), future tense (yóò / màá), negatives (kò, kì í), and connectors.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "y-u9-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "Which particle indicates completed / perfective action ('has done / already') in Yoruba?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Ti",
+        "Ń",
+        "Yóò",
+        "Kò"
+      ],
+      "correctAnswer": "Ti",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ti' indicates completed past/perfective aspect (e.g. 'Mo ti jẹun' = I have eaten)."
+    },
+    {
+      "id": "y-u9-l1-q2",
+      "type": "matching",
+      "prompt": "Match Yoruba aspect markers with English grammatical functions:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Ti (Mo ti lọ)",
+          "english": "Perfective past: I have gone"
+        },
+        {
+          "native": "Ń (Mo ń lọ)",
+          "english": "Present progressive: I am going"
+        },
+        {
+          "native": "Yóò / Á (Mo yóò lọ)",
+          "english": "Future: I will go"
+        },
+        {
+          "native": "Kò (Kò lọ)",
+          "english": "Negative: Did not go / Does not go"
+        }
+      ],
+      "explanation": "ti = completed (has), ń = ongoing (is), yóò/á = future (will), kò = not."
+    },
+    {
+      "id": "y-u9-l1-q3",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "To express the future ('We will go tomorrow'), Yoruba uses 'yóò': 'A ___ lọ lọ́la'.",
+      "missingWord": "yóò",
+      "options": [
+        "yóò",
+        "ti",
+        "ń",
+        "kò"
+      ],
+      "correctAnswer": "yóò",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Yóò' marks future tense: 'A yóò lọ lọ́la' = We will go tomorrow."
+    },
+    {
+      "id": "y-u9-l1-q4",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'They have arrived home.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Wọ́n",
+        "ti",
+        "dé",
+        "sí",
+        "ilé"
+      ],
+      "correctTokens": [
+        "Wọ́n",
+        "ti",
+        "dé",
+        "sí",
+        "ilé"
+      ],
+      "pairs": [],
+      "explanation": "Wọ́n = they, ti dé = have arrived, sí ilé = home."
+    },
+    {
+      "id": "y-u9-l1-q5",
+      "type": "audio_listen",
+      "prompt": "Listen to the complex statement. What does the conjunction 'ṣùgbọ́n' express?",
+      "phrase": "Mo ń kàwé ṣùgbọ́n arákùnrin mi ń sùn",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Contrast / 'But'",
+        "Addition / 'And'",
+        "Reason / 'Because'",
+        "Condition / 'If'"
+      ],
+      "correctAnswer": "Contrast / 'But'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ṣùgbọ́n' means 'but' and introduces a contrasting clause."
+    },
+    {
+      "id": "y-u9-l1-q6",
+      "type": "multiple_choice",
+      "prompt": "Which conjunction means 'because / since' in Yoruba?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Nítorí / Nítorí pé",
+        "Ṣùgbọ́n",
+        "Àti",
+        "Kí tó"
+      ],
+      "correctAnswer": "Nítorí / Nítorí pé",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Nítorí pé' means 'because' or 'for the reason that'."
+    },
+    {
+      "id": "y-u9-l1-q7",
+      "type": "matching",
+      "prompt": "Match coordinating and subordinating conjunctions in Yoruba:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Àti",
+          "english": "And (joining nouns/phrases)"
+        },
+        {
+          "native": "Ṣùgbọ́n",
+          "english": "But / However"
+        },
+        {
+          "native": "Nítorí pé",
+          "english": "Because / Since"
+        },
+        {
+          "native": "Kí tó",
+          "english": "Before"
+        }
+      ],
+      "explanation": "àti (and), ṣùgbọ́n (but), nítorí pé (because), kí … tó (before)."
+    },
+    {
+      "id": "y-u9-l1-q8",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "The negative marker used to negate past and present indicative statements is '___' ('Kò lọ' = He did not go).",
+      "missingWord": "Kò",
+      "options": [
+        "Kò",
+        "Má",
+        "Ti",
+        "Ń"
+      ],
+      "correctAnswer": "Kò",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Kò' negates indicative statements: 'Kò wá' = He did not come."
+    },
+    {
+      "id": "y-u9-l1-q9",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'I will come to your house tomorrow.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Màá",
+        "wá",
+        "sí",
+        "ilé",
+        "rẹ",
+        "lọ́la"
+      ],
+      "correctTokens": [
+        "Màá",
+        "wá",
+        "sí",
+        "ilé",
+        "rẹ",
+        "lọ́la"
+      ],
+      "pairs": [],
+      "explanation": "Màá = I will, wá sí ilé rẹ = come to your house, lọ́la = tomorrow."
+    },
+    {
+      "id": "y-u9-l1-q10",
+      "type": "multiple_choice",
+      "prompt": "What does the negative habitual marker 'kì í' mean in 'Kì í purọ́'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "He/She does not customarily lie (Habitual negative)",
+        "He lied yesterday",
+        "He will lie tomorrow",
+        "Stop lying right now"
+      ],
+      "correctAnswer": "He/She does not customarily lie (Habitual negative)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Kì í' expresses habitual negation (does not habitually/customarily do)."
+    },
+    {
+      "id": "y-u9-l1-q11",
+      "type": "audio_listen",
+      "prompt": "Listen to the negative relative statement. What does it mean?",
+      "phrase": "Kò sí ẹni tí kò mọ̀ ọ́",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "There is no one who does not know him/her (Everyone knows him/her)",
+        "Nobody knows where he went",
+        "He knows nobody in this town",
+        "We do not know the answer"
+      ],
+      "correctAnswer": "There is no one who does not know him/her (Everyone knows him/her)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Kò sí ẹni tí...' = There is no person that does not know him/her."
+    },
+    {
+      "id": "y-u9-l1-q12",
+      "type": "matching",
+      "prompt": "Match negative particles in Yoruba:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Kò",
+          "english": "General indicative negation (did not / does not)"
+        },
+        {
+          "native": "Kì í",
+          "english": "Habitual negation (does not usually)"
+        },
+        {
+          "native": "Má",
+          "english": "Negative imperative (Do not!)"
+        },
+        {
+          "native": "Kọ́",
+          "english": "Nominal negation (It is not / Not this)"
+        }
+      ],
+      "explanation": "kò (not), kì í (not usually), má (don’t!), kọ́ (it is not)."
+    },
+    {
+      "id": "y-u9-l1-q13",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "To say 'After we ate, we slept', Yoruba uses: '___ tí a jẹun tán, a sùn'.",
+      "missingWord": "Lẹ́yìn",
+      "options": [
+        "Lẹ́yìn",
+        "Kí",
+        "Nítorí",
+        "Ṣùgbọ́n"
+      ],
+      "correctAnswer": "Lẹ́yìn",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Lẹ́yìn tí...' means 'After...'."
+    },
+    {
+      "id": "y-u9-l1-q14",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'This matter is not a lie.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Ọ̀rọ̀",
+        "yìí",
+        "kì",
+        "í",
+        "ṣe",
+        "irọ́"
+      ],
+      "correctTokens": [
+        "Ọ̀rọ̀",
+        "yìí",
+        "kì",
+        "í",
+        "ṣe",
+        "irọ́"
+      ],
+      "pairs": [],
+      "explanation": "Kì í ṣe = is not; irọ́ = lie."
+    },
+    {
+      "id": "y-u9-l1-q15",
+      "type": "multiple_choice",
+      "prompt": "What is the meaning of 'Títí di ìsinsìnyí'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Until now / Up to this present moment",
+        "Long ago",
+        "Tomorrow morning",
+        "Never again"
+      ],
+      "correctAnswer": "Until now / Up to this present moment",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Títí di ìsinsìnyí' means 'until now / up to the present'."
+    },
+    {
+      "id": "y-u9-l1-q16",
+      "type": "audio_listen",
+      "prompt": "Listen to the narrative sequence. What happened when we reached the market?",
+      "phrase": "Nígbà tí a dé ọjà, ó ti ti ilẹ̀kùn",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "When we arrived at the market, he had already shut the door",
+        "Before we went to market, it rained",
+        "The market was open all night",
+        "We could not find the market"
+      ],
+      "correctAnswer": "When we arrived at the market, he had already shut the door",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Nígbà tí a dé...' = When we arrived; 'ó ti ti...' = he had already shut."
+    },
+    {
+      "id": "y-u9-l1-q17",
+      "type": "multiple_choice",
+      "prompt": "How is 'I will learn' contracted casually from 'Èmi yóò kọ́'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Màá kọ́",
+        "Mo ti kọ́",
+        "Mo ń kọ́",
+        "Kò kọ́"
+      ],
+      "correctAnswer": "Màá kọ́",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Èmi yóò' colloquially contracts into 'Màá' ('Màá kọ́' = I will learn)."
+    },
+    {
+      "id": "y-u9-l1-q18",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Ó wá, ó ___ jẹun.",
+      "missingWord": "sì",
+      "options": [
+        "sì",
+        "ti",
+        "kò",
+        "má"
+      ],
+      "correctAnswer": "sì",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Sì links a second action: ó wá, ó sì jẹun = he came and (then) ate."
+    },
+    {
+      "id": "y-u9-l1-q19",
+      "type": "multiple_choice",
+      "prompt": "What does 'Bí ó tilẹ̀ jẹ́ pé' introduce in complex sentences?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Concession (Even though / Although)",
+        "Reason (Because)",
+        "Time (Before)",
+        "Place (Where)"
+      ],
+      "correctAnswer": "Concession (Even though / Although)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Bí ó tilẹ̀ jẹ́ pé' means 'Even though / Although'."
+    },
+    {
+      "id": "y-u9-l1-q20",
+      "type": "matching",
+      "prompt": "Match temporal connectors with English definitions:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Lẹ́yìn náà",
+          "english": "After that / Afterwards"
+        },
+        {
+          "native": "Nígbà tí",
+          "english": "When / While"
+        },
+        {
+          "native": "Kí ó tó di pé",
+          "english": "Before that time / Prior to"
+        },
+        {
+          "native": "Nígbẹ̀yìn-gbẹ́yín",
+          "english": "Eventually / In the long run"
+        }
+      ],
+      "explanation": "lẹ́yìn náà (after that), nígbà tí (when), kí ó tó di pé (before), nígbẹ̀yìn-gbẹ́yín (eventually)."
+    }
+  ]
+}

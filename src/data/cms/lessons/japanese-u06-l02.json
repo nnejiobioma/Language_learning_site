@@ -1,0 +1,180 @@
+{
+  "language": "japanese",
+  "unit": "ja-unit-6",
+  "order": 2,
+  "id": "ja-u6-l2",
+  "title": "Lesson 6.2: 伝統的なことわざと人生訓 (Proverbs & Cultural Mindset)",
+  "description": "日本人の精神風土を反映したことわざ（猿も木から落ちる・能ある鷹は爪を隠す・七転び八起き）。",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "ja-u6-l2-q1",
+      "type": "multiple_choice",
+      "prompt": "「その道の名人や熟練者であっても、時には失敗することがある」という意味のことわざはどれですか？",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "猿も木から落ちる（さるもきからおちる）",
+        "犬も歩けば棒に当たる",
+        "猫に小判",
+        "馬の耳に念仏"
+      ],
+      "correctAnswer": "猿も木から落ちる（さるもきからおちる）",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "木登りの名人である猿でも落ちることがあるように、どんな達人でも過ちを犯すことがある（弘法にも筆の誤り、河童の川流れと同義）。"
+    },
+    {
+      "id": "ja-u6-l2-q2",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "本当に実力のある人は、みだりに才能を見せびらかしたり自慢したりしないことを「能ある鷹は ___ を隠す」という。",
+      "missingWord": "爪",
+      "options": [
+        "爪",
+        "羽",
+        "目",
+        "足"
+      ],
+      "correctAnswer": "爪",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "「能ある鷹は爪を隠す (Nō aru taka wa tsume o kakusu)」は、真の有能な人物は謙虚であり、普段は実力を誇示しないという美徳を表します。"
+    },
+    {
+      "id": "ja-u6-l2-q3",
+      "type": "scramble",
+      "prompt": "ことわざを並べて「些細なものでも積み重なれば大きな成果になる」という文を作ってください：",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "塵も",
+        "積もれば",
+        "山と",
+        "なる。"
+      ],
+      "correctTokens": [
+        "塵も",
+        "積もれば",
+        "山と",
+        "なる。"
+      ],
+      "pairs": [],
+      "explanation": "「塵も積もれば山となる (Chiri mo tsumoreba yama to naru)」は、日々の小さな努力の継続の重要性を教えることわざです。"
+    },
+    {
+      "id": "ja-u6-l2-q4",
+      "type": "matching",
+      "prompt": "日本の伝統的なことわざと教訓を結びつけてください：",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "石の上にも三年",
+          "english": "Patience and perseverance lead to success over time"
+        },
+        {
+          "native": "七転び八起き",
+          "english": "Resilience: Fall seven times, stand up eight"
+        },
+        {
+          "native": "急がば回れ",
+          "english": "Haste makes waste; take the safer, proven route"
+        },
+        {
+          "native": "郷に入っては郷に従え",
+          "english": "When in Rome, do as the Romans do"
+        }
+      ],
+      "explanation": "石の上にも三年（忍耐）、七転び八起き（何度でも立ち上がる）、急がば回れ（確実な道を）、郷に入っては郷に従え（その土地のやり方に従う）。"
+    },
+    {
+      "id": "ja-u6-l2-q5",
+      "type": "audio_listen",
+      "prompt": "音声の話し手が相手を励ましている言葉の核心は何ですか：",
+      "phrase": "しっぱいしてもあきらめないで。ななころびやおきだよ。",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "何度失敗してもあきらめずに挑戦しよう",
+        "もうあきらめよう",
+        "失敗は七回までなら大丈夫だ",
+        "少し休んだほうがいい"
+      ],
+      "correctAnswer": "何度失敗してもあきらめずに挑戦しよう",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "「七転び八起き」＝何度転んでも起き上がる。"
+    },
+    {
+      "id": "ja-u6-l2-q6",
+      "type": "multiple_choice",
+      "prompt": "「井の中の蛙大海を知らず（いのなかのかわずたいかいをしらず）」が戒めている人間の態度とは何ですか？",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "狭い世界しか知らずに、自分が一番だと思っていること",
+        "泳ぎの練習をしないこと",
+        "海外旅行をしないこと",
+        "一人でいるのが好きなこと"
+      ],
+      "correctAnswer": "狭い世界しか知らずに、自分が一番だと思っていること",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "井戸の中の蛙は広い海を知らない＝視野が狭いこと。"
+    },
+    {
+      "id": "ja-u6-l2-q7",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "焦って近道をしようとして迷うよりは、___ の精神で安全な本道を進むべきだ。",
+      "missingWord": "急がば回れ",
+      "options": [
+        "急がば回れ",
+        "焼け石に水",
+        "後の祭り",
+        "二の足を踏む"
+      ],
+      "correctAnswer": "急がば回れ",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "急いでいる時こそ危険な近道より確実な遠回りを選ぶべきだという教訓が「急がば回れ (Isogaba maware)」です。"
+    },
+    {
+      "id": "ja-u6-l2-q8",
+      "type": "audio_listen",
+      "prompt": "音声の発話者が決意している行動姿勢として正しいものを選んでください：",
+      "phrase": "いしのうえにもさんねんというから、まずはまいにちこつこつつづけてみよう。",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "「石の上にも三年」と考えて、毎日こつこつ続ける",
+        "三年間休む",
+        "すぐに結果が出なければやめる",
+        "三日で終わらせる"
+      ],
+      "correctAnswer": "「石の上にも三年」と考えて、毎日こつこつ続ける",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "「石の上にも三年」＝辛くても続ければ報われる。"
+    }
+  ]
+}

@@ -1,0 +1,198 @@
+{
+  "language": "german",
+  "unit": "de-unit-4",
+  "order": 2,
+  "id": "de-u4-l2",
+  "title": "Lesson 4.2: Krankmeldung und Apotheke",
+  "description": "Calling in sick, the sick note for your employer, and medicines at the pharmacy.",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "de-u4-l2-q1",
+      "type": "multiple_choice",
+      "prompt": "What is an 'AU-Bescheinigung'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "A doctor’s sick note for your employer",
+        "A holiday request form",
+        "A certificate of your qualifications",
+        "Proof of health insurance"
+      ],
+      "correctAnswer": "A doctor’s sick note for your employer",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "AU = Arbeitsunfähigkeit (unfit for work). Today it is usually sent electronically (eAU), but you must still tell your employer you're ill."
+    },
+    {
+      "id": "de-u4-l2-q2",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Guten Morgen Chef, ich bin leider krank und kann heute nicht zur Arbeit ___.",
+      "missingWord": "kommen",
+      "options": [
+        "kommen",
+        "reisen",
+        "schlafen",
+        "zahlen"
+      ],
+      "correctAnswer": "kommen",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ich kann heute nicht zur Arbeit kommen' = I can't come to work today."
+    },
+    {
+      "id": "de-u4-l2-q3",
+      "type": "matching",
+      "prompt": "Match the pharmacy words with their English meaning:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "das Rezept",
+          "english": "Prescription"
+        },
+        {
+          "native": "die Packungsbeilage",
+          "english": "Package leaflet"
+        },
+        {
+          "native": "die Notdienst-Apotheke",
+          "english": "Pharmacy open at night and on holidays"
+        },
+        {
+          "native": "die Schmerztablette",
+          "english": "Painkiller"
+        }
+      ],
+      "explanation": "'das Rezept' also means 'recipe'. The leaflet tells you the dose and side effects ('Nebenwirkungen')."
+    },
+    {
+      "id": "de-u4-l2-q4",
+      "type": "scramble",
+      "prompt": "Put the pharmacist's advice in order:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Nehmen",
+        "Sie",
+        "die",
+        "Tropfen",
+        "vor",
+        "dem",
+        "Essen."
+      ],
+      "correctTokens": [
+        "Nehmen",
+        "Sie",
+        "die",
+        "Tropfen",
+        "vor",
+        "dem",
+        "Essen."
+      ],
+      "pairs": [],
+      "explanation": "'Nehmen Sie die Tropfen vor dem Essen.' = Take the drops before meals."
+    },
+    {
+      "id": "de-u4-l2-q5",
+      "type": "multiple_choice",
+      "prompt": "What is the difference between an 'Apotheke' and a 'Drogerie'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "An Apotheke sells medicines; a Drogerie sells cosmetics and toiletries",
+        "A Drogerie also sells prescription medicines",
+        "An Apotheke is only open at night",
+        "There is no difference"
+      ],
+      "correctAnswer": "An Apotheke sells medicines; a Drogerie sells cosmetics and toiletries",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Medicines, even many without a prescription, are sold only in an Apotheke. A Drogerie (like dm or Rossmann) sells cosmetics, toiletries and household goods."
+    },
+    {
+      "id": "de-u4-l2-q6",
+      "type": "audio_listen",
+      "prompt": "Listen to the pharmacist. How often should the medicine be taken?",
+      "phrase": "Nehmen Sie bitte morgens und abends jeweils eine Tablette mit ausreichend Wasser.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Twice a day (morning and evening)",
+        "Once a day in the morning",
+        "Three times a day with meals",
+        "Only in the evening"
+      ],
+      "correctAnswer": "Twice a day (morning and evening)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'morgens und abends jeweils eine Tablette' = one tablet in the morning and one in the evening."
+    },
+    {
+      "id": "de-u4-l2-q7",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Für dieses Antibiotikum brauchen Sie ein ___ vom Arzt.",
+      "missingWord": "Rezept",
+      "options": [
+        "Rezept",
+        "Geldstück",
+        "Foto",
+        "Telefon"
+      ],
+      "correctAnswer": "Rezept",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'das Rezept' = prescription. Antibiotics are only sold with a prescription."
+    },
+    {
+      "id": "de-u4-l2-q8",
+      "type": "matching",
+      "prompt": "Match each verb with how you use it:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "gurgeln",
+          "english": "With camomile tea for a sore throat"
+        },
+        {
+          "native": "einnehmen",
+          "english": "Tablets with a glass of water"
+        },
+        {
+          "native": "inhalieren",
+          "english": "Hot steam for a blocked nose"
+        },
+        {
+          "native": "auftragen",
+          "english": "Cream thinly on the skin"
+        }
+      ],
+      "explanation": "gurgeln = to gargle, einnehmen = to take (medicine), inhalieren = to inhale, auftragen = to apply."
+    }
+  ]
+}

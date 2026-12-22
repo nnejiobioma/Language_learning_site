@@ -1,0 +1,202 @@
+{
+  "language": "german",
+  "unit": "de-unit-9",
+  "order": 2,
+  "id": "de-u9-l2",
+  "title": "Lesson 9.2: Wissenschaftliche Arbeiten zitieren (Konjunktiv I)",
+  "description": "Indirekte Rede im Konjunktiv I zur neutralen Wiedergabe von Theorien und Thesen anderer Autoren, Quellenangaben nach APA/Harvard.",
+  "xp": 30,
+  "questions": [
+    {
+      "id": "de-u9-l2-q1",
+      "type": "multiple_choice",
+      "prompt": "Welche Funktion erfüllt der 'Konjunktiv I' in der wissenschaftlichen Literatur?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Er gibt fremde Aussagen neutral in der indirekten Rede wieder",
+        "Er drückt Zweifel an der zitierten Aussage aus",
+        "Er kennzeichnet Hypothesen des Autors selbst",
+        "Er ersetzt in Fachtexten das Präteritum"
+      ],
+      "correctAnswer": "Er gibt fremde Aussagen neutral in der indirekten Rede wieder",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Im wissenschaftlichen Diskurs dient der Konjunktiv I der exakten Trennung zwischen eigenen Thesen und referierter Literatur."
+    },
+    {
+      "id": "de-u9-l2-q2",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Der Autor postuliert, die globale Erwärmung ___ irreversible Folgen für die Biodiversität (Konjunktiv I von haben).",
+      "missingWord": "habe",
+      "options": [
+        "habe",
+        "hat",
+        "hätte",
+        "gehabt"
+      ],
+      "correctAnswer": "habe",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Die 3. Person Singular im Konjunktiv I lautet 'er/sie/es habe' (Stamm + -e)."
+    },
+    {
+      "id": "de-u9-l2-q3",
+      "type": "matching",
+      "prompt": "Ordnen Sie den Indikativ der 3. Person der Konjunktiv-I-Form zu:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "er ist (Indikativ)",
+          "english": "er sei (Konjunktiv I)"
+        },
+        {
+          "native": "er hat (Indikativ)",
+          "english": "er habe (Konjunktiv I)"
+        },
+        {
+          "native": "er weiß (Indikativ)",
+          "english": "er wisse (Konjunktiv I)"
+        },
+        {
+          "native": "sie können (Plural Indikativ)",
+          "english": "sie könnten (Ersatzform Konjunktiv II, da Konjunktiv I = Indikativ)"
+        }
+      ],
+      "explanation": "Konjunktiv I: Stamm + -e (er habe, er wisse); sein ist unregelmäßig (er sei). Ist die Form gleich dem Indikativ (sie können), nimmt man den Konjunktiv II (sie könnten)."
+    },
+    {
+      "id": "de-u9-l2-q4",
+      "type": "scramble",
+      "prompt": "Bauen Sie das indirekte Zitat zusammen:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Laut",
+        "Müller",
+        "sei",
+        "der",
+        "gefundene",
+        "Effekt",
+        "statistisch",
+        "hochgradig",
+        "signifikant."
+      ],
+      "correctTokens": [
+        "Laut",
+        "Müller",
+        "sei",
+        "der",
+        "gefundene",
+        "Effekt",
+        "statistisch",
+        "hochgradig",
+        "signifikant."
+      ],
+      "pairs": [],
+      "explanation": "Quellenverweis 'Laut Müller...' mit Konjunktiv I ('sei... signifikant')."
+    },
+    {
+      "id": "de-u9-l2-q5",
+      "type": "multiple_choice",
+      "prompt": "Wann weicht man in der indirekten Rede vom Konjunktiv I auf den Konjunktiv II (oder die 'würde'-Form) aus?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Wenn der Konjunktiv I mit dem Indikativ identisch ist",
+        "Wenn man der zitierten Person nicht glaubt",
+        "Immer in der 3. Person Singular",
+        "Wenn die Aussage in der Vergangenheit liegt"
+      ],
+      "correctAnswer": "Wenn der Konjunktiv I mit dem Indikativ identisch ist",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Bei Formengleichheit zwischen Konjunktiv I und Indikativ (v. a. 1. Pers. Sg. und 3. Pers. Pl.) greift man zur eindeutigen Unterscheidung auf den Konjunktiv II zurück."
+    },
+    {
+      "id": "de-u9-l2-q6",
+      "type": "audio_listen",
+      "prompt": "Hören Sie das Kolloquiumsreferat. Wie referiert die Referentin die Ansicht von Professor Weber?",
+      "phrase": "Weber vertritt die Auffassung, dass die bisherigen Rechenmodelle die soziokulturellen Variablen unzureichend abbildeten.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Bisherige Modelle bilden soziokulturelle Variablen unzureichend ab",
+        "Bisherige Modelle bilden soziokulturelle Variablen gut ab",
+        "Bisherige Modelle überschätzen ökonomische Variablen",
+        "Soziokulturelle Variablen sind für die Modelle unwichtig"
+      ],
+      "correctAnswer": "Bisherige Modelle bilden soziokulturelle Variablen unzureichend ab",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Die Referentin zitiert Weber mit Konjunktiv: 'die bisherigen Rechenmodelle... unzureichend abbildeten'."
+    },
+    {
+      "id": "de-u9-l2-q7",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Schmidt hebt hervor, dass die Implementierung neuer Algorithmen unverzichtbar ___ (sein, Konjunktiv I).",
+      "missingWord": "sei",
+      "options": [
+        "sei",
+        "wäre",
+        "ist",
+        "gewesen"
+      ],
+      "correctAnswer": "sei",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Konjunktiv I von sein (3. Person Sg.): '...unverzichtbar sei'."
+    },
+    {
+      "id": "de-u9-l2-q8",
+      "type": "matching",
+      "prompt": "Ordnen Sie die Zitationsverben ihren Konnotationen zu:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "konstatieren",
+          "english": "Nüchtern und objektiv feststellen"
+        },
+        {
+          "native": "plädieren für (+ Akk)",
+          "english": "Sich nachdrücklich für eine These einsetzen"
+        },
+        {
+          "native": "in Abrede stellen",
+          "english": "Die Existenz oder Richtigkeit einer Behauptung bestreiten"
+        },
+        {
+          "native": "mutmaßen",
+          "english": "Vorsichtig vermuten ohne endgültigen Beweis"
+        }
+      ],
+      "explanation": "Die Wahl des Zitationsverbs zeigt, wie man die Quelle einordnet: konstatieren (neutral), plädieren (engagiert), in Abrede stellen (bestreiten), mutmaßen (vorsichtig)."
+    }
+  ]
+}

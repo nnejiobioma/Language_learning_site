@@ -1,0 +1,195 @@
+{
+  "language": "french",
+  "unit": "fr-unit-7",
+  "order": 2,
+  "id": "fr-u7-l2",
+  "title": "Lesson 2: Passé Composé vs Imparfait",
+  "description": "Master the subtle contrast between background descriptions (Imparfait) and completed interrupting actions (Passé Composé).",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "fr-u7-l2-q1",
+      "type": "multiple_choice",
+      "prompt": "In the sentence: 'Je dormais quand le téléphone a sonné', which verb is the background state?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Je dormais (Imparfait)",
+        "Le téléphone a sonné (Passé Composé)",
+        "Both are background states",
+        "Neither"
+      ],
+      "correctAnswer": "Je dormais (Imparfait)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "The ongoing background action is in the Imparfait ('dormais'), while the sudden interruption is in Passé Composé ('a sonné')."
+    },
+    {
+      "id": "fr-u7-l2-q2",
+      "type": "scramble",
+      "prompt": "Assemble: 'Il pleuvait quand je suis sorti'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Il",
+        "pleuvait",
+        "quand",
+        "je",
+        "suis",
+        "sorti"
+      ],
+      "correctTokens": [
+        "Il",
+        "pleuvait",
+        "quand",
+        "je",
+        "suis",
+        "sorti"
+      ],
+      "pairs": [],
+      "explanation": "'Il pleuvait quand je suis sorti' = 'It was raining when I went out'."
+    },
+    {
+      "id": "fr-u7-l2-q3",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Je ___ la télé quand tu as appelé.",
+      "missingWord": "regardais",
+      "options": [
+        "regardais",
+        "ai regardé",
+        "regarde",
+        "regarderai"
+      ],
+      "correctAnswer": "regardais",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "The ongoing background action is in the imparfait (je regardais); the action that interrupts it is in the passé composé (tu as appelé)."
+    },
+    {
+      "id": "fr-u7-l2-q4",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Soudain, la porte ___ .",
+      "missingWord": "s'est ouverte",
+      "options": [
+        "s'est ouverte",
+        "s'ouvrait",
+        "s'ouvre",
+        "s'ouvrira"
+      ],
+      "correctAnswer": "s'est ouverte",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Soudain' signals a sudden, completed event, so use the passé composé: la porte s'est ouverte."
+    },
+    {
+      "id": "fr-u7-l2-q5",
+      "type": "multiple_choice",
+      "prompt": "Which tense describes the weather and the setting in a story?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "The imparfait",
+        "The passé composé",
+        "The futur simple",
+        "The conditionnel"
+      ],
+      "correctAnswer": "The imparfait",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Descriptions and background (il faisait beau, la maison était grande) use the imparfait; events that move the story on use the passé composé."
+    },
+    {
+      "id": "fr-u7-l2-q6",
+      "type": "matching",
+      "prompt": "Match each time expression with the tense it usually triggers:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Soudain…",
+          "english": "A sudden event (passé composé)"
+        },
+        {
+          "native": "D'habitude…",
+          "english": "A habit (imparfait)"
+        },
+        {
+          "native": "Il faisait beau et…",
+          "english": "A description (imparfait)"
+        },
+        {
+          "native": "Trois fois…",
+          "english": "A completed, counted action (passé composé)"
+        }
+      ],
+      "explanation": "Habits and descriptions → imparfait. Single, sudden or counted events → passé composé."
+    },
+    {
+      "id": "fr-u7-l2-q7",
+      "type": "audio_listen",
+      "prompt": "Listen. What was happening when the speaker arrived?",
+      "phrase": "Quand je suis arrivé, il pleuvait et tout le monde attendait dehors.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "It was raining and everyone was waiting outside",
+        "It started raining and everyone went inside",
+        "It was sunny and everyone was waiting outside",
+        "It was raining and everyone had left"
+      ],
+      "correctAnswer": "It was raining and everyone was waiting outside",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Il pleuvait' and 'tout le monde attendait' (imparfait) describe the scene when the speaker arrived (passé composé)."
+    },
+    {
+      "id": "fr-u7-l2-q8",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'She was reading while the children were sleeping.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Elle",
+        "lisait",
+        "pendant",
+        "que",
+        "les",
+        "enfants",
+        "dormaient."
+      ],
+      "correctTokens": [
+        "Elle",
+        "lisait",
+        "pendant",
+        "que",
+        "les",
+        "enfants",
+        "dormaient."
+      ],
+      "pairs": [],
+      "explanation": "Two actions in progress at the same time both take the imparfait. 'Pendant que' = while."
+    }
+  ]
+}

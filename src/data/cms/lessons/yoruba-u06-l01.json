@@ -1,0 +1,456 @@
+{
+  "language": "yoruba",
+  "unit": "y-unit-6",
+  "order": 1,
+  "id": "y-u6-l1",
+  "title": "Lesson 1: Ọ̀rọ̀-Arọ́pò-Orúkọ àti Ti-ẹnikọ̀ọ̀kan (Pronouns & Ownership)",
+  "description": "Master emphatic and clitic pronouns, honorific pronouns of respect (Ẹ / Wọ́n for elders), and possessive forms.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "y-u6-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "What is the 1st person plural subject pronoun ('We / us') in Yoruba?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Àwa / A",
+        "Èmi / Mo",
+        "Àwọn / Wọ́n",
+        "Ẹyin / Ẹ"
+      ],
+      "correctAnswer": "Àwa / A",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Àwa' is the emphatic pronoun, and 'A' is the clitic subject pronoun for 'we/us'."
+    },
+    {
+      "id": "y-u6-l1-q2",
+      "type": "matching",
+      "prompt": "Match Yoruba emphatic pronouns with their short clitic subject forms:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Èmi",
+          "english": "Mo (I)"
+        },
+        {
+          "native": "Ìwọ",
+          "english": "O (You singular)"
+        },
+        {
+          "native": "Òun",
+          "english": "Ó (He / She / It)"
+        },
+        {
+          "native": "Àwọn",
+          "english": "Wọ́n (They)"
+        }
+      ],
+      "explanation": "Long forms (èmi, ìwọ, òun, àwọn) are used for emphasis; short forms (mo, o, ó, wọ́n) are the usual subjects."
+    },
+    {
+      "id": "y-u6-l1-q3",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "To say 'This book is mine', you say: 'Ìwé yìí jẹ́ ___'.",
+      "missingWord": "tèmi",
+      "options": [
+        "tèmi",
+        "tìrẹ",
+        "tirẹ̀",
+        "tiwa"
+      ],
+      "correctAnswer": "tèmi",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Tèmi' (ti + èmi) means 'mine'."
+    },
+    {
+      "id": "y-u6-l1-q4",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'We are new students.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Àwa",
+        "ni",
+        "akẹ́kọ̀ọ́",
+        "tuntun."
+      ],
+      "correctTokens": [
+        "Àwa",
+        "ni",
+        "akẹ́kọ̀ọ́",
+        "tuntun."
+      ],
+      "pairs": [],
+      "explanation": "Àwa ni = it is we who are; akẹ́kọ̀ọ́ = student; tuntun = new."
+    },
+    {
+      "id": "y-u6-l1-q5",
+      "type": "audio_listen",
+      "prompt": "Listen to the statement. What does 'Ilé yìí jẹ́ tiwa' mean?",
+      "phrase": "Ilé yìí jẹ́ tiwa",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "This house is ours",
+        "This house is yours",
+        "This house is theirs",
+        "Whose house is this?"
+      ],
+      "correctAnswer": "This house is ours",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Tiwa' means 'ours'; 'Ilé yìí jẹ́ tiwa' = This house is ours."
+    },
+    {
+      "id": "y-u6-l1-q6",
+      "type": "multiple_choice",
+      "prompt": "How does one respectfully refer to a single elder in the 3rd person ('He/She is resting')?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Wọ́n ń sinmi (Using 3rd person plural 'Wọ́n' as an honorific of respect)",
+        "Ó ń sinmi (Using singular ó)",
+        "Mo ń sinmi",
+        "O ń sinmi"
+      ],
+      "correctAnswer": "Wọ́n ń sinmi (Using 3rd person plural 'Wọ́n' as an honorific of respect)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "In Yoruba culture, 'Wọ́n' is strictly used to refer to a senior or respected person in the third person."
+    },
+    {
+      "id": "y-u6-l1-q7",
+      "type": "matching",
+      "prompt": "Match possessive qualifiers in Yoruba:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Tèmi",
+          "english": "Mine"
+        },
+        {
+          "native": "Tìrẹ",
+          "english": "Yours (singular casual)"
+        },
+        {
+          "native": "Tirẹ̀",
+          "english": "His / hers"
+        },
+        {
+          "native": "Tiyín",
+          "english": "Yours (plural / honorific)"
+        }
+      ],
+      "explanation": "Possessives start with ti-: tèmi (mine), tìrẹ (yours), tirẹ̀ (his/hers), tiyín (yours, plural or respectful)."
+    },
+    {
+      "id": "y-u6-l1-q8",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "When asking 'Whose is this?', you ask: 'Ti ___ ni èyí?'.",
+      "missingWord": "ta",
+      "options": [
+        "ta",
+        "kí",
+        "ibo",
+        "èwo"
+      ],
+      "correctAnswer": "ta",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ti ta' means 'whose' (literally: of whom); 'ta ni' = who."
+    },
+    {
+      "id": "y-u6-l1-q9",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'They are going to the market.' (also used respectfully for one elder)",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Wọ́n",
+        "ń",
+        "lọ",
+        "sí",
+        "ọjà"
+      ],
+      "correctTokens": [
+        "Wọ́n",
+        "ń",
+        "lọ",
+        "sí",
+        "ọjà"
+      ],
+      "pairs": [],
+      "explanation": "Wọ́n = they, also used for one elder out of respect. Lọ sí ọjà = go to market."
+    },
+    {
+      "id": "y-u6-l1-q10",
+      "type": "multiple_choice",
+      "prompt": "Which pair shows the casual 'you' vs the respectful/plural 'you'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Ìwọ / O (Casual) and Ẹyin / Ẹ (Respectful)",
+        "Èmi and Àwa",
+        "Òun and Wọ́n",
+        "Mi and Rẹ"
+      ],
+      "correctAnswer": "Ìwọ / O (Casual) and Ẹyin / Ẹ (Respectful)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Yoruba strictly differentiates between casual singular 'O/Ìwọ' and honorific/plural 'Ẹ/Ẹyin'."
+    },
+    {
+      "id": "y-u6-l1-q11",
+      "type": "audio_listen",
+      "prompt": "Listen to the question. What does 'Ta ni ó pè mí?' ask?",
+      "phrase": "Ta ni ó pè mí?",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Who called me?",
+        "Who saw you?",
+        "Where are you coming from?",
+        "Why are they laughing?"
+      ],
+      "correctAnswer": "Who called me?",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ta ni' = who; 'ó pè mí' = called me."
+    },
+    {
+      "id": "y-u6-l1-q12",
+      "type": "matching",
+      "prompt": "Match demonstrative qualifiers with English translations:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Èyí",
+          "english": "This / This one"
+        },
+        {
+          "native": "Ìyẹn",
+          "english": "That / That one"
+        },
+        {
+          "native": "Àwọn wọ̀nyí",
+          "english": "These ones"
+        },
+        {
+          "native": "Àwọn wọ̀nyẹn",
+          "english": "Those ones"
+        }
+      ],
+      "explanation": "èyí (this), ìyẹn (that), àwọn wọ̀nyí (these), àwọn wọ̀nyẹn (those)."
+    },
+    {
+      "id": "y-u6-l1-q13",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "To say 'my mother', you attach the possessive pronoun: 'Ìyá ___'.",
+      "missingWord": "mi",
+      "options": [
+        "mi",
+        "rẹ",
+        "rẹ̀",
+        "wa"
+      ],
+      "correctAnswer": "mi",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ìyá mi' means my mother."
+    },
+    {
+      "id": "y-u6-l1-q14",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'He/She is my friend.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Òun",
+        "ni",
+        "ọ̀rẹ́",
+        "mi"
+      ],
+      "correctTokens": [
+        "Òun",
+        "ni",
+        "ọ̀rẹ́",
+        "mi"
+      ],
+      "pairs": [],
+      "explanation": "Òun ni = it is he/she, ọ̀rẹ́ mi = my friend."
+    },
+    {
+      "id": "y-u6-l1-q15",
+      "type": "multiple_choice",
+      "prompt": "What does 'Gbogbo wa' mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "All of us",
+        "Only them",
+        "You alone",
+        "Nobody"
+      ],
+      "correctAnswer": "All of us",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Gbogbo wa' translates to 'All of us'."
+    },
+    {
+      "id": "y-u6-l1-q16",
+      "type": "audio_listen",
+      "prompt": "Listen to the statement. What does 'Owó yìí jẹ́ tiwọn' mean?",
+      "phrase": "Owó yìí jẹ́ tiwọn",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "This money is theirs",
+        "This money is mine",
+        "Bring your money",
+        "Count the money"
+      ],
+      "correctAnswer": "This money is theirs",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Tiwọn' = theirs; 'Owó yìí jẹ́ tiwọn' = This money is theirs."
+    },
+    {
+      "id": "y-u6-l1-q17",
+      "type": "multiple_choice",
+      "prompt": "How do you say 'himself / herself' in reflexive Yoruba?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Ara rẹ̀",
+        "Ara mi",
+        "Ara rẹ",
+        "Ara wa"
+      ],
+      "correctAnswer": "Ara rẹ̀",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ara rẹ̀' (ara = body/self) means himself/herself."
+    },
+    {
+      "id": "y-u6-l1-q18",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "The reflexive expression for 'myself' in Yoruba is 'Ara ___'.",
+      "missingWord": "mi",
+      "options": [
+        "mi",
+        "rẹ",
+        "rẹ̀",
+        "wọn"
+      ],
+      "correctAnswer": "mi",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ara mi' means myself."
+    },
+    {
+      "id": "y-u6-l1-q19",
+      "type": "multiple_choice",
+      "prompt": "What does 'Kí ni o fẹ́?' ask casually?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "What do you want?",
+        "Where are you going?",
+        "Who is calling?",
+        "When will you arrive?"
+      ],
+      "correctAnswer": "What do you want?",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Kí ni' = what; 'o fẹ́' = you want."
+    },
+    {
+      "id": "y-u6-l1-q20",
+      "type": "matching",
+      "prompt": "Match interrogative pronouns in Yoruba:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Ta ni?",
+          "english": "Who?"
+        },
+        {
+          "native": "Kí ni?",
+          "english": "What?"
+        },
+        {
+          "native": "Níbo ni?",
+          "english": "Where?"
+        },
+        {
+          "native": "Èló ni?",
+          "english": "How much?"
+        }
+      ],
+      "explanation": "ta ni? (who), kí ni? (what), níbo ni? (where), èló ni? (how much)."
+    }
+  ]
+}

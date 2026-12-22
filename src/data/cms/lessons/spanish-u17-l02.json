@@ -1,0 +1,276 @@
+{
+  "language": "spanish",
+  "unit": "es-unit-17",
+  "order": 2,
+  "id": "es-u17-l2",
+  "title": "Lección 2: Léxico Regional Comparado y Norma Culta Policéntrica",
+  "description": "Aprende las diferencias léxicas panhispánicas (guagua, colectivo, camión), indigenismos universales y el papel de la ASALE.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "es-u17-l2-q1",
+      "type": "matching",
+      "prompt": "Empareja el léxico regional para referirse al 'autobús público':",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "España",
+          "english": "Autobús"
+        },
+        {
+          "native": "México",
+          "english": "Camión"
+        },
+        {
+          "native": "Argentina",
+          "english": "Colectivo"
+        },
+        {
+          "native": "Cuba y Canarias",
+          "english": "Guagua"
+        }
+      ],
+      "explanation": "El autobús urbano cambia de nombre según el país: autobús en España, camión en México, colectivo en Argentina y guagua en Cuba y Canarias."
+    },
+    {
+      "id": "es-u17-l2-q2",
+      "type": "scramble",
+      "prompt": "Ordena las palabras para formular una expresión con léxico mexicano:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Esa",
+        "película",
+        "estuvo",
+        "muy",
+        "padre",
+        "y",
+        "divertida."
+      ],
+      "correctTokens": [
+        "Esa",
+        "película",
+        "estuvo",
+        "muy",
+        "padre",
+        "y",
+        "divertida."
+      ],
+      "pairs": [],
+      "explanation": "En México, 'estar padre' significa ser excelente o genial."
+    },
+    {
+      "id": "es-u17-l2-q3",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "En gran parte de Hispanoamérica, para la segunda persona plural nunca se usa 'vosotros', sino '___'.",
+      "missingWord": "ustedes",
+      "options": [
+        "ustedes",
+        "vos",
+        "ellos",
+        "nosotros"
+      ],
+      "correctAnswer": "ustedes",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ustedes' sustituye íntegramente a 'vosotros' en América, Canarias y parte de Andalucía, tanto formal como informalmente."
+    },
+    {
+      "id": "es-u17-l2-q4",
+      "type": "matching",
+      "prompt": "Empareja los términos para 'dinero' en distintas jergas hispanas:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "España",
+          "english": "Pasta / Pasta gansa"
+        },
+        {
+          "native": "México",
+          "english": "Lana / Varos"
+        },
+        {
+          "native": "Argentina",
+          "english": "Guita / Mango"
+        },
+        {
+          "native": "Chile",
+          "english": "Plata / Lucas"
+        }
+      ],
+      "explanation": "Palabras coloquiales para 'dinero': pasta (España), lana (México), guita (Argentina) y plata o lucas (Chile). 'Plata' se usa en casi toda Hispanoamérica."
+    },
+    {
+      "id": "es-u17-l2-q5",
+      "type": "scramble",
+      "prompt": "Ordena las palabras de esta frase con la forma arcaica 'vide' (= vi), que aún se oye en algunas zonas rurales:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Ayer",
+        "vide",
+        "a",
+        "tu",
+        "hermano",
+        "en",
+        "la",
+        "feria."
+      ],
+      "correctTokens": [
+        "Ayer",
+        "vide",
+        "a",
+        "tu",
+        "hermano",
+        "en",
+        "la",
+        "feria."
+      ],
+      "pairs": [],
+      "explanation": "'Vide' es la forma antigua de 'vi' (pretérito de 'ver'). Se conserva en el habla rural de algunas zonas de España y América, como 'truje' por 'traje'."
+    },
+    {
+      "id": "es-u17-l2-q6",
+      "type": "multiple_choice",
+      "prompt": "¿Qué institución coordina la política lingüística panhispánica junto a las 23 academias de la lengua en todo el mundo?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "La ASALE (Asociación de Academias de la Lengua Española)",
+        "El Instituto Cervantes",
+        "La Real Academia Española en solitario",
+        "La UNESCO únicamente"
+      ],
+      "correctAnswer": "La ASALE (Asociación de Academias de la Lengua Española)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "La ASALE congrega a la RAE y a todas las academias hispanoamericanas, filipina y ecuatoguineana en pie de igualdad."
+    },
+    {
+      "id": "es-u17-l2-q7",
+      "type": "matching",
+      "prompt": "Empareja los indigenismos incorporados al léxico español universal con su lengua de origen:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Náhuatl",
+          "english": "Tomate, chocolate, aguacate"
+        },
+        {
+          "native": "Taíno",
+          "english": "Canoa, huracán, colibrí, maíz"
+        },
+        {
+          "native": "Quechua",
+          "english": "Cóndor, llama, papa, pampa"
+        },
+        {
+          "native": "Guaraní",
+          "english": "Jaguar, tapioca, maraca"
+        }
+      ],
+      "explanation": "Muchas palabras españolas vienen de lenguas indígenas: del náhuatl (tomate, chocolate), del taíno (canoa, huracán), del quechua (cóndor, papa) y del guaraní (jaguar, tapioca)."
+    },
+    {
+      "id": "es-u17-l2-q8",
+      "type": "scramble",
+      "prompt": "Ordena las palabras para explicar el concepto de norma culta policéntrica:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "El",
+        "español",
+        "posee",
+        "una",
+        "norma",
+        "culta",
+        "policéntrica",
+        "y",
+        "plural."
+      ],
+      "correctTokens": [
+        "El",
+        "español",
+        "posee",
+        "una",
+        "norma",
+        "culta",
+        "policéntrica",
+        "y",
+        "plural."
+      ],
+      "pairs": [],
+      "explanation": "Principio lingüístico moderno panhispánico."
+    },
+    {
+      "id": "es-u17-l2-q9",
+      "type": "multiple_choice",
+      "prompt": "¿Qué significa el término 'lunfardo' en el contexto sociocultural rioplatense?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Una jerga popular originada en los barrios y orillas de Buenos Aires y Montevideo vinculada al tango",
+        "Un tipo de danza folclórica andina",
+        "Una jerga juvenil surgida en internet",
+        "El dialecto de las zonas rurales de la Patagonia"
+      ],
+      "correctAnswer": "Una jerga popular originada en los barrios y orillas de Buenos Aires y Montevideo vinculada al tango",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "El lunfardo nutrió el argot popular, la literatura y las letras inmortales del tango."
+    },
+    {
+      "id": "es-u17-l2-q10",
+      "type": "multiple_choice",
+      "prompt": "Si un amigo chileno te dice 'Al tiro voy', ¿qué está indicando?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Que va de inmediato o al instante",
+        "Que irá cuando tenga tiempo",
+        "Que no tiene ganas de ir",
+        "Que llegará mañana"
+      ],
+      "correctAnswer": "Que va de inmediato o al instante",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Al tiro' es el modismo chileno por excelencia para decir 'inmediatamente / enseguida'."
+    }
+  ]
+}

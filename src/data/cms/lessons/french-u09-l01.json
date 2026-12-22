@@ -1,0 +1,200 @@
+{
+  "language": "french",
+  "unit": "fr-unit-9",
+  "order": 1,
+  "id": "fr-u9-l1",
+  "title": "Lesson 1: Parts of the Body & Expressing Pain",
+  "description": "Master body parts and express discomfort using the essential structure 'avoir mal à'.",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "fr-u9-l1-q1",
+      "type": "matching",
+      "prompt": "Match parts of the body with English:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "La tête",
+          "english": "Head"
+        },
+        {
+          "native": "Le dos",
+          "english": "Back"
+        },
+        {
+          "native": "Le ventre / L'estomac",
+          "english": "Stomach / Belly"
+        },
+        {
+          "native": "Les yeux et les dents",
+          "english": "Eyes and teeth"
+        }
+      ],
+      "explanation": "'Les yeux' is the irregular plural of 'l'œil'. Body parts take le/la/les: J'ai mal au dos, à la tête, aux yeux."
+    },
+    {
+      "id": "fr-u9-l1-q2",
+      "type": "multiple_choice",
+      "prompt": "How do you say 'I have a headache' in French?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "J'ai mal à la tête",
+        "Je suis mal tête",
+        "J'ai douleur de tête",
+        "Ma tête est malade"
+      ],
+      "correctAnswer": "J'ai mal à la tête",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "The French structure is 'avoir mal à + [part of the body]': 'J'ai mal à la tête'."
+    },
+    {
+      "id": "fr-u9-l1-q3",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "J'ai trop mangé, j'ai mal au ___.",
+      "missingWord": "ventre",
+      "options": [
+        "ventre",
+        "bras",
+        "pied",
+        "nez"
+      ],
+      "correctAnswer": "ventre",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'J'ai mal au ventre' means 'I have a stomach ache'."
+    },
+    {
+      "id": "fr-u9-l1-q4",
+      "type": "audio_listen",
+      "prompt": "What symptoms does the doctor mention?",
+      "phrase": "Vous avez de la fièvre et une toux sèche. Prenez ce médicament.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Fever and a dry cough",
+        "Broken leg and sprain",
+        "Sore eyes and allergy",
+        "Ear ache only"
+      ],
+      "correctAnswer": "Fever and a dry cough",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'De la fièvre et une toux sèche' = fever and a dry cough."
+    },
+    {
+      "id": "fr-u9-l1-q5",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'I've had a sore throat for two days.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "J'ai",
+        "mal",
+        "à",
+        "la",
+        "gorge",
+        "depuis",
+        "deux",
+        "jours."
+      ],
+      "correctTokens": [
+        "J'ai",
+        "mal",
+        "à",
+        "la",
+        "gorge",
+        "depuis",
+        "deux",
+        "jours."
+      ],
+      "pairs": [],
+      "explanation": "French uses the present with 'depuis' for something that started in the past and is still going on: j'ai mal… depuis deux jours."
+    },
+    {
+      "id": "fr-u9-l1-q6",
+      "type": "multiple_choice",
+      "prompt": "Which is correct for 'My feet hurt'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "J'ai mal aux pieds.",
+        "J'ai mal à les pieds.",
+        "J'ai mal au pieds.",
+        "J'ai mal des pieds."
+      ],
+      "correctAnswer": "J'ai mal aux pieds.",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "à + les always becomes 'aux': j'ai mal aux pieds. à + le becomes 'au': j'ai mal au dos."
+    },
+    {
+      "id": "fr-u9-l1-q7",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Si vous avez de la fièvre, prenez rendez-vous chez le ___.",
+      "missingWord": "médecin",
+      "options": [
+        "médecin",
+        "pharmacie",
+        "hôpital",
+        "ordonnance"
+      ],
+      "correctAnswer": "médecin",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Chez' is used with people: chez le médecin (at the doctor's). You go 'à la pharmacie' and 'à l'hôpital'."
+    },
+    {
+      "id": "fr-u9-l1-q8",
+      "type": "matching",
+      "prompt": "Match the health words with their English meaning:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "un rhume",
+          "english": "A cold"
+        },
+        {
+          "native": "la fièvre",
+          "english": "A fever"
+        },
+        {
+          "native": "une ordonnance",
+          "english": "A prescription"
+        },
+        {
+          "native": "les urgences",
+          "english": "The emergency department"
+        }
+      ],
+      "explanation": "In an emergency in France, call 15 (ambulance) or 112. 'Les urgences' is the hospital's emergency department."
+    }
+  ]
+}

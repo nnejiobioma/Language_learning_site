@@ -1,0 +1,264 @@
+{
+  "language": "spanish",
+  "unit": "es-unit-9",
+  "order": 2,
+  "id": "es-u9-l2",
+  "title": "Lección 2: Relatos Autobiográficos y Combinación Avanzada del Pasado",
+  "description": "Aprende a narrar memorias complejas, marcar hitos biográficos y alternar con precisión los cuatro tiempos del pasado.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "es-u9-l2-q1",
+      "type": "multiple_choice",
+      "prompt": "En un relato autobiográfico, ¿qué conector temporal marca un cambio de rumbo?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "A partir de aquel momento",
+        "Mientras tanto",
+        "Todos los días",
+        "Al principio de todo"
+      ],
+      "correctAnswer": "A partir de aquel momento",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'A partir de aquel momento' introduce un punto de inflexión en la cronología biográfica."
+    },
+    {
+      "id": "es-u9-l2-q2",
+      "type": "scramble",
+      "prompt": "Ordena las palabras para relatar una anécdota imprevista:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Cuando",
+        "abrí",
+        "la",
+        "maleta,",
+        "me",
+        "di",
+        "cuenta",
+        "del",
+        "error."
+      ],
+      "correctTokens": [
+        "Cuando",
+        "abrí",
+        "la",
+        "maleta,",
+        "me",
+        "di",
+        "cuenta",
+        "del",
+        "error."
+      ],
+      "pairs": [],
+      "explanation": "Locución verbal 'darse cuenta de': percatarse de algo."
+    },
+    {
+      "id": "es-u9-l2-q3",
+      "type": "audio_listen",
+      "prompt": "Escucha el testimonio del autor y selecciona su profesión en el pasado:",
+      "phrase": "Antes de publicar mi primera novela, yo ya había trabajado durante una década como periodista de investigación.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Periodista de investigación",
+        "Piloto de aviación",
+        "Profesor de música",
+        "Médico cirujano"
+      ],
+      "correctAnswer": "Periodista de investigación",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "El autor declara: 'yo ya había trabajado durante una década como periodista de investigación'."
+    },
+    {
+      "id": "es-u9-l2-q4",
+      "type": "matching",
+      "prompt": "Empareja los marcadores de correlación temporal:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Ya",
+          "english": "Indica acción consumada con anterioridad"
+        },
+        {
+          "native": "Todavía no",
+          "english": "Indica acción pendiente en ese punto"
+        },
+        {
+          "native": "Al cabo de",
+          "english": "Transcurso de un período posterior"
+        },
+        {
+          "native": "Poco antes de",
+          "english": "Inmediata anterioridad"
+        }
+      ],
+      "explanation": "'Ya' indica que algo había ocurrido antes ('ya había comido'); 'todavía no', que aún estaba pendiente; 'al cabo de', el paso de un tiempo después ('al cabo de dos años'); 'poco antes de', algo inmediatamente anterior."
+    },
+    {
+      "id": "es-u9-l2-q5",
+      "type": "multiple_choice",
+      "prompt": "¿Qué matiz aporta 'Ya lo sabía' frente a 'Lo supe ayer'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'Ya lo sabía' expresa conocimiento continuo previo; 'Lo supe ayer' el momento exacto en que me enteré",
+        "'Ya lo sabía' indica el momento exacto en que me enteré; 'Lo supe ayer' un conocimiento previo",
+        "Ambas significan exactamente lo mismo",
+        "'Lo supe ayer' expresa una costumbre del pasado"
+      ],
+      "correctAnswer": "'Ya lo sabía' expresa conocimiento continuo previo; 'Lo supe ayer' el momento exacto en que me enteré",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Saber en imperfecto denota estado mental mantenido; en indefinido significa 'enterarse' o adquirir la información."
+    },
+    {
+      "id": "es-u9-l2-q6",
+      "type": "scramble",
+      "prompt": "Ordena las palabras para estructurar un relato autobiográfico:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "A",
+        "los",
+        "veinte",
+        "años",
+        "decidió",
+        "emigrar",
+        "a",
+        "Canadá."
+      ],
+      "correctTokens": [
+        "A",
+        "los",
+        "veinte",
+        "años",
+        "decidió",
+        "emigrar",
+        "a",
+        "Canadá."
+      ],
+      "pairs": [],
+      "explanation": "Estructura canónica de biografía: 'A los [edad] + verbo en indefinido'."
+    },
+    {
+      "id": "es-u9-l2-q7",
+      "type": "fill_blank",
+      "prompt": "Cuando empezó el curso, ¿ustedes ya ___ leído esta novela de realismo mágico?",
+      "phrase": "",
+      "sentence": "¿Ustedes ya ___ leído esta novela de realismo mágico?",
+      "missingWord": "habían",
+      "options": [
+        "habían",
+        "habíais",
+        "han",
+        "habrás"
+      ],
+      "correctAnswer": "habían",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Acción anterior a otro momento del pasado ('cuando empezó el curso'): pluscuamperfecto. Con 'ustedes' el verbo va en 3ª persona del plural: 'habían leído'."
+    },
+    {
+      "id": "es-u9-l2-q8",
+      "type": "multiple_choice",
+      "prompt": "¿Cuál es el participio irregular de 'resolver'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Resuelto",
+        "Resolvido",
+        "Resoluto",
+        "Resolvente"
+      ],
+      "correctAnswer": "Resuelto",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "El participio irregular de resolver es 'resuelto'."
+    },
+    {
+      "id": "es-u9-l2-q9",
+      "type": "matching",
+      "prompt": "Empareja los hitos biográficos con el vocabulario correspondiente:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Terminar los estudios",
+          "english": "Graduarse / Licenciarse"
+        },
+        {
+          "native": "Dejar de trabajar por vejez",
+          "english": "Jubilarse"
+        },
+        {
+          "native": "Crear una sociedad o negocio",
+          "english": "Fundar o emprender"
+        },
+        {
+          "native": "Obtener un premio",
+          "english": "Ser galardonado"
+        }
+      ],
+      "explanation": "Vocabulario biográfico: graduarse o licenciarse (terminar la carrera), jubilarse (dejar de trabajar por edad), fundar o emprender (crear un negocio), ser galardonado (recibir un premio)."
+    },
+    {
+      "id": "es-u9-l2-q10",
+      "type": "scramble",
+      "prompt": "Ordena las palabras para expresar una preparación completada antes de viajar:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Nosotros",
+        "ya",
+        "habíamos",
+        "preparado",
+        "todo",
+        "el",
+        "equipaje."
+      ],
+      "correctTokens": [
+        "Nosotros",
+        "ya",
+        "habíamos",
+        "preparado",
+        "todo",
+        "el",
+        "equipaje."
+      ],
+      "pairs": [],
+      "explanation": "Uso del adverbio 'ya' intercalado o previo al pluscuamperfecto."
+    }
+  ]
+}

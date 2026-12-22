@@ -1,0 +1,245 @@
+{
+  "language": "spanish",
+  "unit": "es-unit-5",
+  "order": 3,
+  "id": "es-u5-l3",
+  "title": "Lección 3: El pretérito perfecto (hoy, esta semana, ya, todavía no)",
+  "description": "Cuenta lo que has hecho hoy o esta semana con 'haber' + participio: he comido, has viajado.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "es-u5-l3-q1",
+      "type": "multiple_choice",
+      "prompt": "How do you form the present perfect ('I have eaten')?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'Haber' in the present + past participle (he comido)",
+        "'Ser' + past participle",
+        "'Tener' + past participle",
+        "'Estar' + gerund"
+      ],
+      "correctAnswer": "'Haber' in the present + past participle (he comido)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Present perfect = he/has/ha/hemos/habéis/han + participle (-ado/-ido): 'He comido' = I have eaten."
+    },
+    {
+      "id": "es-u5-l3-q2",
+      "type": "matching",
+      "prompt": "Match each subject with its form of 'haber':",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Yo",
+          "english": "he"
+        },
+        {
+          "native": "Tú",
+          "english": "has"
+        },
+        {
+          "native": "Él / Ella",
+          "english": "ha"
+        },
+        {
+          "native": "Nosotros",
+          "english": "hemos"
+        }
+      ],
+      "explanation": "'Haber' only works as a helper verb here: he, has, ha, hemos, habéis, han + participle."
+    },
+    {
+      "id": "es-u5-l3-q3",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Esta mañana yo ___ desayunado muy tarde.",
+      "missingWord": "he",
+      "options": [
+        "he",
+        "ha",
+        "has",
+        "hemos"
+      ],
+      "correctAnswer": "he",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "With 'yo' the helper is 'he': 'Yo he desayunado' = I have had breakfast."
+    },
+    {
+      "id": "es-u5-l3-q4",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "¿Has ___ alguna vez a México?",
+      "missingWord": "viajado",
+      "options": [
+        "viajado",
+        "viajando",
+        "viajar",
+        "viajó"
+      ],
+      "correctAnswer": "viajado",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "The participle of an -ar verb ends in -ado: viajar → viajado. '¿Has viajado alguna vez…?' = Have you ever travelled…?"
+    },
+    {
+      "id": "es-u5-l3-q5",
+      "type": "multiple_choice",
+      "prompt": "What is the past participle of 'hacer'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Hecho",
+        "Hacido",
+        "Hizo",
+        "Haciendo"
+      ],
+      "correctAnswer": "Hecho",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Hacer' has an irregular participle: 'hecho'. '¿Qué has hecho hoy?' = What have you done today?"
+    },
+    {
+      "id": "es-u5-l3-q6",
+      "type": "scramble",
+      "prompt": "Put the words in order to say what you haven't done yet:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Todavía",
+        "no",
+        "he",
+        "terminado",
+        "los",
+        "deberes."
+      ],
+      "correctTokens": [
+        "Todavía",
+        "no",
+        "he",
+        "terminado",
+        "los",
+        "deberes."
+      ],
+      "pairs": [],
+      "explanation": "'Todavía no he terminado los deberes.' = I haven't finished my homework yet. 'Todavía no' = not yet; 'ya' = already."
+    },
+    {
+      "id": "es-u5-l3-q7",
+      "type": "matching",
+      "prompt": "Match each verb with its irregular past participle:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Ver",
+          "english": "visto"
+        },
+        {
+          "native": "Decir",
+          "english": "dicho"
+        },
+        {
+          "native": "Escribir",
+          "english": "escrito"
+        },
+        {
+          "native": "Poner",
+          "english": "puesto"
+        }
+      ],
+      "explanation": "These participles must be learned: ver → visto (seen), decir → dicho (said), escribir → escrito (written), poner → puesto (put)."
+    },
+    {
+      "id": "es-u5-l3-q8",
+      "type": "multiple_choice",
+      "prompt": "In Spain, which time expression usually goes with the present perfect?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Esta semana",
+        "Ayer",
+        "El año pasado",
+        "En 2010"
+      ],
+      "correctAnswer": "Esta semana",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "In Spain the present perfect is used for time that includes now: 'esta semana he trabajado mucho'. 'Ayer' and 'el año pasado' take the preterite. Much of Latin America uses the preterite in both cases."
+    },
+    {
+      "id": "es-u5-l3-q9",
+      "type": "audio_listen",
+      "prompt": "Listen. What has Marta done today?",
+      "phrase": "Hoy he trabajado mucho: he escrito tres informes y he hablado con cinco clientes.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Written three reports and talked to five clients",
+        "Written five reports and talked to three clients",
+        "Read three reports and visited five clients",
+        "Taken the day off"
+      ],
+      "correctAnswer": "Written three reports and talked to five clients",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Marta says 'he escrito tres informes y he hablado con cinco clientes' = I've written three reports and talked to five clients."
+    },
+    {
+      "id": "es-u5-l3-q10",
+      "type": "scramble",
+      "prompt": "Put the words in order to ask about someone's day at work:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "¿Qué",
+        "has",
+        "hecho",
+        "hoy",
+        "en",
+        "el",
+        "trabajo?"
+      ],
+      "correctTokens": [
+        "¿Qué",
+        "has",
+        "hecho",
+        "hoy",
+        "en",
+        "el",
+        "trabajo?"
+      ],
+      "pairs": [],
+      "explanation": "'¿Qué has hecho hoy en el trabajo?' = What have you done at work today?"
+    }
+  ]
+}

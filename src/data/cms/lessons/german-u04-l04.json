@@ -1,0 +1,198 @@
+{
+  "language": "german",
+  "unit": "de-unit-4",
+  "order": 4,
+  "id": "de-u4-l4",
+  "title": "Lesson 4.4: Stellenausschreibungen",
+  "description": "Reading job adverts: full-time, part-time, Minijob, deadlines and requirements.",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "de-u4-l4-q1",
+      "type": "multiple_choice",
+      "prompt": "In a job advert, what does 'Vollzeit (40 Std./Woche)' mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "A full-time job of 40 hours a week",
+        "A part-time job of 40 hours a month",
+        "A weekend job",
+        "A temporary summer job"
+      ],
+      "correctAnswer": "A full-time job of 40 hours a week",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Vollzeit' = full-time, usually 38–40 hours a week. Part-time is 'Teilzeit'."
+    },
+    {
+      "id": "de-u4-l4-q2",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Wir suchen ab sofort eine motivierte Fachkraft in ___ (20 Stunden pro Woche).",
+      "missingWord": "Teilzeit",
+      "options": [
+        "Teilzeit",
+        "Vollzeit",
+        "Nachtschicht",
+        "Rente"
+      ],
+      "correctAnswer": "Teilzeit",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "20 hours a week is 'Teilzeit' (part-time). Full-time is 'Vollzeit'."
+    },
+    {
+      "id": "de-u4-l4-q3",
+      "type": "matching",
+      "prompt": "Match the job-advert terms with their English meaning:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "m/w/d",
+          "english": "Male/female/diverse (open to all genders)"
+        },
+        {
+          "native": "ab sofort",
+          "english": "Starting immediately"
+        },
+        {
+          "native": "unbefristet",
+          "english": "Permanent (no end date)"
+        },
+        {
+          "native": "Berufserfahrung",
+          "english": "Work experience"
+        }
+      ],
+      "explanation": "German job adverts always add 'm/w/d' after the job title, e.g. 'Verkäufer (m/w/d)'."
+    },
+    {
+      "id": "de-u4-l4-q4",
+      "type": "scramble",
+      "prompt": "Put the words in order (from a job advert):",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Bitte",
+        "senden",
+        "Sie",
+        "Ihre",
+        "Bewerbungsunterlagen",
+        "per",
+        "E-Mail."
+      ],
+      "correctTokens": [
+        "Bitte",
+        "senden",
+        "Sie",
+        "Ihre",
+        "Bewerbungsunterlagen",
+        "per",
+        "E-Mail."
+      ],
+      "pairs": [],
+      "explanation": "'Bitte senden Sie Ihre Bewerbungsunterlagen per E-Mail.' = Please send your application documents by email."
+    },
+    {
+      "id": "de-u4-l4-q5",
+      "type": "multiple_choice",
+      "prompt": "What is a 'Minijob' in Germany?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "A job with low monthly earnings up to a legal limit, with reduced tax and contributions",
+        "Any part-time job of up to 20 hours a week",
+        "A short internship during your studies",
+        "A job that lasts less than three months"
+      ],
+      "correctAnswer": "A job with low monthly earnings up to a legal limit, with reduced tax and contributions",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "The Minijob limit is linked to the minimum wage and rises with it (603 € a month in 2026). What counts is the pay, not a fixed number of hours."
+    },
+    {
+      "id": "de-u4-l4-q6",
+      "type": "audio_listen",
+      "prompt": "Listen to the radio job advert. What is required?",
+      "phrase": "Wir suchen Servicemitarbeiter. Voraussetzung sind gute Deutschkenntnisse auf B1-Niveau und Teamfähigkeit.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Good German at B1 level and teamwork",
+        "Good German at B2 level and teamwork",
+        "Good English at B1 level",
+        "Experience in a restaurant"
+      ],
+      "correctAnswer": "Good German at B1 level and teamwork",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Voraussetzung sind gute Deutschkenntnisse auf B1-Niveau und Teamfähigkeit' = Requirements are good German at B1 level and the ability to work in a team."
+    },
+    {
+      "id": "de-u4-l4-q7",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Schicken Sie Ihre Unterlagen bis zum 31. Oktober. Dann endet die ___.",
+      "missingWord": "Bewerbungsfrist",
+      "options": [
+        "Bewerbungsfrist",
+        "Probezeit",
+        "Mittagspause",
+        "Sprechstunde"
+      ],
+      "correctAnswer": "Bewerbungsfrist",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'die Bewerbungsfrist' = the application deadline ('die Frist' = deadline)."
+    },
+    {
+      "id": "de-u4-l4-q8",
+      "type": "matching",
+      "prompt": "Match each job requirement with its meaning:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Zuverlässigkeit",
+          "english": "Reliability: punctual and careful"
+        },
+        {
+          "native": "Belastbarkeit",
+          "english": "Staying calm under pressure"
+        },
+        {
+          "native": "Flexibilität",
+          "english": "Willing to change working hours"
+        },
+        {
+          "native": "Schichtbereitschaft",
+          "english": "Willing to work shifts"
+        }
+      ],
+      "explanation": "These words appear in almost every German job advert under ‘Ihr Profil’ (what we expect from you)."
+    }
+  ]
+}

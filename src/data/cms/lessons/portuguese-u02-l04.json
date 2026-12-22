@@ -1,0 +1,200 @@
+{
+  "language": "portuguese",
+  "unit": "pt-unit-1",
+  "order": 4,
+  "id": "pt-u1-l4",
+  "title": "Lesson 1.4: Direitos Cívicos e Deveres Fiscais",
+  "description": "Your first tax return (IRS), ordinal and cardinal numbers and the tax calendar.",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "pt-u1-l4-q1",
+      "type": "multiple_choice",
+      "prompt": "When do you file your yearly tax return (IRS) online in Portugal?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Between 1 April and 30 June",
+        "Between 1 January and 31 March",
+        "Between 1 July and 30 September",
+        "At any time of the year"
+      ],
+      "correctAnswer": "Between 1 April and 30 June",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "The IRS season runs from 1 April to 30 June each year, on the Portal das Finanças."
+    },
+    {
+      "id": "pt-u1-l4-q2",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Para deduzir despesas de saúde e educação no IRS, é obrigatório pedir fatura com o seu ___.",
+      "missingWord": "NIF",
+      "options": [
+        "NIF",
+        "NISS",
+        "IBAN",
+        "E-mail"
+      ],
+      "correctAnswer": "NIF",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Always ask for an invoice 'com NIF' (with your tax number). Then health, education and other costs count towards tax deductions."
+    },
+    {
+      "id": "pt-u1-l4-q3",
+      "type": "scramble",
+      "prompt": "Put the words in order: ‘Mr Pereira is third in the queue.’",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "O",
+        "senhor",
+        "Pereira",
+        "é",
+        "o",
+        "terceiro",
+        "da",
+        "fila."
+      ],
+      "correctTokens": [
+        "O",
+        "senhor",
+        "Pereira",
+        "é",
+        "o",
+        "terceiro",
+        "da",
+        "fila."
+      ],
+      "pairs": [],
+      "explanation": "'O senhor Pereira é o terceiro da fila.' Ordinals: primeiro, segundo, terceiro, quarto, quinto."
+    },
+    {
+      "id": "pt-u1-l4-q4",
+      "type": "matching",
+      "prompt": "Match each number with how it is written:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "50",
+          "english": "Cinquenta"
+        },
+        {
+          "native": "100",
+          "english": "Cem"
+        },
+        {
+          "native": "500",
+          "english": "Quinhentos"
+        },
+        {
+          "native": "1000",
+          "english": "Mil"
+        }
+      ],
+      "explanation": "50 = cinquenta, 100 = cem (but 101 = cento e um), 500 = quinhentos, 1000 = mil."
+    },
+    {
+      "id": "pt-u1-l4-q5",
+      "type": "multiple_choice",
+      "prompt": "What is 'IRS Automático'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "A tax return already filled in by the tax office for many employees",
+        "A tax you pay for owning a car",
+        "An automatic discount at motorway tolls",
+        "A tax refund paid in cash at an ATM"
+      ],
+      "correctAnswer": "A tax return already filled in by the tax office for many employees",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "For many employees, the tax office pre-fills the return with your income and deductions. You only check and confirm it."
+    },
+    {
+      "id": "pt-u1-l4-q6",
+      "type": "audio_listen",
+      "prompt": "Listen to the notice. What is the deadline?",
+      "phrase": "Atenção: o prazo limite para confirmação das faturas pendentes no portal e-Fatura termina no dia vinte e cinco de fevereiro.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "25 February",
+        "15 February",
+        "25 March",
+        "5 February"
+      ],
+      "correctAnswer": "25 February",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Termina no dia vinte e cinco de fevereiro' = ends on 25 February. Check your invoices on the e-Fatura portal before then."
+    },
+    {
+      "id": "pt-u1-l4-q7",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "O mês de ___ é o quarto mês do ano civil.",
+      "missingWord": "abril",
+      "options": [
+        "abril",
+        "março",
+        "maio",
+        "fevereiro"
+      ],
+      "correctAnswer": "abril",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "January, February, March, April: abril is the fourth month. Months are written with a small letter in Portuguese."
+    },
+    {
+      "id": "pt-u1-l4-q8",
+      "type": "matching",
+      "prompt": "Match each tax deduction category with the costs it covers:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Saúde",
+          "english": "Doctor visits and prescribed medicines"
+        },
+        {
+          "native": "Educação",
+          "english": "School books, fees and nurseries"
+        },
+        {
+          "native": "Habitação",
+          "english": "Rent and home-loan interest"
+        },
+        {
+          "native": "Despesas gerais familiares",
+          "english": "Most everyday purchases with your NIF"
+        }
+      ],
+      "explanation": "Invoices with your NIF are sorted into these categories on e-Fatura. Health, education and housing give the biggest deductions."
+    }
+  ]
+}

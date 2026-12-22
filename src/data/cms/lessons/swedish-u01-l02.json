@@ -1,0 +1,198 @@
+{
+  "language": "swedish",
+  "unit": "sv-unit-1",
+  "order": 2,
+  "id": "sv-u1-l2",
+  "title": "Lesson 1.2: Hemma (At Home)",
+  "description": "Rooms and furniture, renting a flat, telling the time, and the verb-second (V2) rule.",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "sv-u1-l2-q1",
+      "type": "multiple_choice",
+      "prompt": "What is the V2 rule in Swedish?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "The verb is always the second element in a statement, even after a time or place word",
+        "Every sentence needs two verbs",
+        "The verb always comes last",
+        "The subject is always the second word"
+      ],
+      "correctAnswer": "The verb is always the second element in a statement, even after a time or place word",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Idag vaknar jag tidigt = Today wake I early. After idag (1), the verb (2) comes before jag. Never 'Idag jag vaknar'."
+    },
+    {
+      "id": "sv-u1-l2-q2",
+      "type": "fill_blank",
+      "prompt": "'It's a quarter to seven (06:45).' Choose the word.",
+      "phrase": "",
+      "sentence": "Klockan är kvart ___ sju.",
+      "missingWord": "i",
+      "options": [
+        "i",
+        "över",
+        "halv",
+        "efter"
+      ],
+      "correctAnswer": "i",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Kvart i sju' = quarter to seven. 'Kvart över sju' = quarter past seven."
+    },
+    {
+      "id": "sv-u1-l2-q3",
+      "type": "scramble",
+      "prompt": "Put the words in order, starting with the time: 'In the morning I drink a cup of coffee.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "På",
+        "morgonen",
+        "dricker",
+        "jag",
+        "en",
+        "kopp",
+        "kaffe."
+      ],
+      "correctTokens": [
+        "På",
+        "morgonen",
+        "dricker",
+        "jag",
+        "en",
+        "kopp",
+        "kaffe."
+      ],
+      "pairs": [],
+      "explanation": "På morgonen (1) dricker (2) jag. The time phrase comes first, so the verb comes before the subject."
+    },
+    {
+      "id": "sv-u1-l2-q4",
+      "type": "matching",
+      "prompt": "Match each room with what you find there:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Kök",
+          "english": "Fridge, freezer and cooker"
+        },
+        {
+          "native": "Vardagsrum",
+          "english": "Sofa, coffee table and bookcase"
+        },
+        {
+          "native": "Badrum",
+          "english": "Shower, washbasin and toilet"
+        },
+        {
+          "native": "Sovrum",
+          "english": "Double bed and wardrobe"
+        }
+      ],
+      "explanation": "kök (kitchen), vardagsrum (living room), badrum (bathroom), sovrum (bedroom)."
+    },
+    {
+      "id": "sv-u1-l2-q5",
+      "type": "multiple_choice",
+      "prompt": "What does renting 'i andra hand' (second-hand) mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Renting from someone who has the main contract or owns the flat",
+        "The flat has two doors",
+        "The contract lasts two months",
+        "The flat has been renovated"
+      ],
+      "correctAnswer": "Renting from someone who has the main contract or owns the flat",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "A second-hand contract is with the main tenant, not the landlord, and the landlord must approve it. It is usually time-limited."
+    },
+    {
+      "id": "sv-u1-l2-q6",
+      "type": "audio_listen",
+      "prompt": "Listen to the message. When is your laundry time?",
+      "phrase": "Hej! Du har bokat tvättstugan i källaren på torsdag mellan klockan sju och elva på förmiddagen.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Thursday 7–11 am",
+        "Thursday 7–11 pm",
+        "Tuesday 7–11 am",
+        "Thursday 11 am–7 pm"
+      ],
+      "correctAnswer": "Thursday 7–11 am",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'På torsdag mellan klockan sju och elva på förmiddagen' = Thursday, 7 to 11 in the morning. Booking the shared laundry room (tvättstuga) is very Swedish!"
+    },
+    {
+      "id": "sv-u1-l2-q7",
+      "type": "fill_blank",
+      "prompt": "'The rent must be paid by the last weekday of the month.' Choose the form.",
+      "phrase": "",
+      "sentence": "Hyran ska ___ senast den sista vardagen i månaden.",
+      "missingWord": "betalas",
+      "options": [
+        "betalas",
+        "betala",
+        "betalade",
+        "betalat"
+      ],
+      "correctAnswer": "betalas",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Add -s to make the passive: betala (pay) → betalas (be paid). After ska, use the infinitive: ska betalas."
+    },
+    {
+      "id": "sv-u1-l2-q8",
+      "type": "matching",
+      "prompt": "Match each time with the clock:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Halv åtta",
+          "english": "07:30"
+        },
+        {
+          "native": "Tio över fyra",
+          "english": "16:10"
+        },
+        {
+          "native": "Fem i halv två",
+          "english": "13:25"
+        },
+        {
+          "native": "Kvart över nio",
+          "english": "09:15"
+        }
+      ],
+      "explanation": "Halv åtta = half (an hour before) eight = 07:30. Careful: English 'half eight' means 8:30, Swedish 'halv åtta' means 7:30."
+    }
+  ]
+}

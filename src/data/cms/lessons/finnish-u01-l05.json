@@ -1,0 +1,413 @@
+{
+  "language": "finnish",
+  "unit": "fi-unit-1",
+  "order": 5,
+  "id": "fi-u1-l04b-colors",
+  "title": "Lesson 5: Colours (Värit)",
+  "description": "Learn primary and secondary colors in Finnish (punainen, sininen, keltainen, vihreä, valkoinen, musta...) and how to describe objects by color.",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "fi-colors-q1",
+      "type": "multiple_choice",
+      "prompt": "What does the Finnish color word 'punainen' mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Red",
+        "Blue",
+        "Green",
+        "Yellow"
+      ],
+      "correctAnswer": "Red",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Punainen' means red in Finnish."
+    },
+    {
+      "id": "fi-colors-q2",
+      "type": "matching",
+      "prompt": "Match the primary Finnish colors with English:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Punainen",
+          "english": "Red"
+        },
+        {
+          "native": "Sininen",
+          "english": "Blue"
+        },
+        {
+          "native": "Keltainen",
+          "english": "Yellow"
+        },
+        {
+          "native": "Vihreä",
+          "english": "Green"
+        }
+      ],
+      "explanation": "punainen (red), sininen (blue), keltainen (yellow), vihreä (green)."
+    },
+    {
+      "id": "fi-colors-q3",
+      "type": "audio_listen",
+      "prompt": "Listen to the word. What color did you hear?",
+      "phrase": "Sininen",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Blue",
+        "Red",
+        "Black",
+        "White"
+      ],
+      "correctAnswer": "Blue",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Sininen' means blue. Finland's flag has a blue cross (siniristilippu)."
+    },
+    {
+      "id": "fi-colors-q4",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Taivas on ___.",
+      "missingWord": "sininen",
+      "options": [
+        "sininen",
+        "punainen",
+        "musta",
+        "vihreä"
+      ],
+      "correctAnswer": "sininen",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Taivas on sininen' means 'The sky is blue'."
+    },
+    {
+      "id": "fi-colors-q5",
+      "type": "matching",
+      "prompt": "Match monochrome and neutral colors:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Valkoinen",
+          "english": "White"
+        },
+        {
+          "native": "Musta",
+          "english": "Black"
+        },
+        {
+          "native": "Harmaa",
+          "english": "Gray"
+        },
+        {
+          "native": "Ruskea",
+          "english": "Brown"
+        }
+      ],
+      "explanation": "valkoinen (white), musta (black), harmaa (grey), ruskea (brown)."
+    },
+    {
+      "id": "fi-colors-q6",
+      "type": "multiple_choice",
+      "prompt": "How do you say 'black' in Finnish?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Musta",
+        "Valkoinen",
+        "Oranssi",
+        "Vihreä"
+      ],
+      "correctAnswer": "Musta",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Musta' is black in Finnish (e.g. 'musta kissa' = black cat)."
+    },
+    {
+      "id": "fi-colors-q7",
+      "type": "audio_listen",
+      "prompt": "Listen to the audio. What color is 'Valkoinen'?",
+      "phrase": "Valkoinen",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "White",
+        "Yellow",
+        "Gray",
+        "Brown"
+      ],
+      "correctAnswer": "White",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Valkoinen' means white. Lumi on valkoista (Snow is white)."
+    },
+    {
+      "id": "fi-colors-q8",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Aurinko on ___.",
+      "missingWord": "keltainen",
+      "options": [
+        "keltainen",
+        "ruskea",
+        "musta",
+        "sininen"
+      ],
+      "correctAnswer": "keltainen",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Aurinko on keltainen' means 'The sun is yellow'."
+    },
+    {
+      "id": "fi-colors-q9",
+      "type": "matching",
+      "prompt": "Match secondary colors and shades:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Oranssi",
+          "english": "Orange"
+        },
+        {
+          "native": "Violetti",
+          "english": "Purple / Violet"
+        },
+        {
+          "native": "Vaaleanpunainen",
+          "english": "Pink"
+        },
+        {
+          "native": "Kirjava",
+          "english": "Multicolored / Patterned"
+        }
+      ],
+      "explanation": "oranssi (orange), violetti (purple), vaaleanpunainen (pink, literally light red), kirjava (multicoloured)."
+    },
+    {
+      "id": "fi-colors-q10",
+      "type": "multiple_choice",
+      "prompt": "How is 'pink' constructed literally in Finnish ('vaaleanpunainen')?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Light red ('vaalea' + 'punainen')",
+        "Rose flower",
+        "Soft white",
+        "Baby red"
+      ],
+      "correctAnswer": "Light red ('vaalea' + 'punainen')",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Vaaleanpunainen' is literally 'light-red'. In casual Finnish, people also use 'pinkki'."
+    },
+    {
+      "id": "fi-colors-q11",
+      "type": "audio_listen",
+      "prompt": "Listen to the word. What color is 'Vihreä'?",
+      "phrase": "Vihreä",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Green",
+        "Yellow",
+        "Orange",
+        "Pink"
+      ],
+      "correctAnswer": "Green",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Vihreä' means green. Metsä on vihreä (The forest is green)."
+    },
+    {
+      "id": "fi-colors-q12",
+      "type": "scramble",
+      "prompt": "Arrange the words to ask: 'What color is the car?'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Minkä",
+        "värinen",
+        "auto",
+        "on"
+      ],
+      "correctTokens": [
+        "Minkä",
+        "värinen",
+        "auto",
+        "on"
+      ],
+      "pairs": [],
+      "explanation": "'Minkä värinen auto on?' means 'What color is the car?'."
+    },
+    {
+      "id": "fi-colors-q13",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Porkkana on ___.",
+      "missingWord": "oranssi",
+      "options": [
+        "oranssi",
+        "sininen",
+        "valkoinen",
+        "musta"
+      ],
+      "correctAnswer": "oranssi",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Porkkana on oranssi' means 'The carrot is orange'."
+    },
+    {
+      "id": "fi-colors-q14",
+      "type": "matching",
+      "prompt": "Match shades and color questions:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Minkä värinen se on?",
+          "english": "What color is it?"
+        },
+        {
+          "native": "Vaaleansininen",
+          "english": "Light blue"
+        },
+        {
+          "native": "Tummansininen",
+          "english": "Dark blue"
+        },
+        {
+          "native": "Kultainen ja hopeinen",
+          "english": "Golden and silver"
+        }
+      ],
+      "explanation": "Vaalea- = light, tumma- = dark: vaaleansininen (light blue), tummansininen (dark blue)."
+    },
+    {
+      "id": "fi-colors-q15",
+      "type": "audio_listen",
+      "prompt": "Listen to the word. Which color is 'Punainen'?",
+      "phrase": "Punainen",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Red",
+        "Purple",
+        "Pink",
+        "Orange"
+      ],
+      "correctAnswer": "Red",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Punainen' means red."
+    },
+    {
+      "id": "fi-colors-q16",
+      "type": "multiple_choice",
+      "prompt": "Which two colors make up the Finnish national flag (Suomen lippu)?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Sininen ja valkoinen (Blue and white)",
+        "Keltainen ja sininen (Yellow and blue)",
+        "Punainen ja valkoinen (Red and white)",
+        "Musta ja punainen (Black and red)"
+      ],
+      "correctAnswer": "Sininen ja valkoinen (Blue and white)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "The Finnish flag features a blue cross on a white field (sininen risti valkoisella pohjalla)."
+    },
+    {
+      "id": "fi-colors-q17",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Lumi on ___.",
+      "missingWord": "valkoinen",
+      "options": [
+        "valkoinen",
+        "musta",
+        "punainen",
+        "vihreä"
+      ],
+      "correctAnswer": "valkoinen",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Lumi (snow) on valkoinen (white)."
+    },
+    {
+      "id": "fi-colors-q18",
+      "type": "scramble",
+      "prompt": "Arrange the sentence: 'The house is white and red'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Talo",
+        "on",
+        "valkoinen",
+        "ja",
+        "punainen"
+      ],
+      "correctTokens": [
+        "Talo",
+        "on",
+        "valkoinen",
+        "ja",
+        "punainen"
+      ],
+      "pairs": [],
+      "explanation": "'Talo on valkoinen ja punainen' means 'The house is white and red'."
+    }
+  ]
+}

@@ -1,0 +1,247 @@
+{
+  "language": "spanish",
+  "unit": "es-unit-7",
+  "order": 1,
+  "id": "es-u7-l1",
+  "title": "Lección 1: Partes del Cuerpo, Síntomas y el Verbo 'Doler'",
+  "description": "Aprende el vocabulario anatómico y expresa dolores y malestares con las estructuras 'me duele / me duelen' y 'sentirse'.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "es-u7-l1-q1",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Me ___ mucho la cabeza hoy.",
+      "missingWord": "duele",
+      "options": [
+        "duele",
+        "duelen",
+        "dolor",
+        "doler"
+      ],
+      "correctAnswer": "duele",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Doler' (to hurt) works like 'gustar'. 'La cabeza' is singular, so: 'Me duele la cabeza' = my head hurts / I have a headache."
+    },
+    {
+      "id": "es-u7-l1-q2",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Después de correr me ___ las piernas.",
+      "missingWord": "duelen",
+      "options": [
+        "duelen",
+        "duele",
+        "dolieron",
+        "duelo"
+      ],
+      "correctAnswer": "duelen",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Las piernas' is plural, so: 'me duelen las piernas' = my legs hurt."
+    },
+    {
+      "id": "es-u7-l1-q3",
+      "type": "matching",
+      "prompt": "Match the body parts with their English names:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "La garganta",
+          "english": "Throat"
+        },
+        {
+          "native": "La espalda",
+          "english": "Back"
+        },
+        {
+          "native": "El estómago",
+          "english": "Stomach"
+        },
+        {
+          "native": "El tobillo",
+          "english": "Ankle"
+        }
+      ],
+      "explanation": "la garganta = throat, la espalda = back, el estómago = stomach, el tobillo = ankle."
+    },
+    {
+      "id": "es-u7-l1-q4",
+      "type": "multiple_choice",
+      "prompt": "Someone says 'Tengo tos y fiebre alta de 39 grados'. What do they probably have?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "The flu",
+        "Sunburn",
+        "A broken foot",
+        "Toothache"
+      ],
+      "correctAnswer": "The flu",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Tengo tos y fiebre' = I have a cough and a fever, classic flu symptoms ('la gripe')."
+    },
+    {
+      "id": "es-u7-l1-q5",
+      "type": "scramble",
+      "prompt": "Put the words in order to say you feel unwell:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Me",
+        "siento",
+        "mareado",
+        "y",
+        "tengo",
+        "náuseas."
+      ],
+      "correctTokens": [
+        "Me",
+        "siento",
+        "mareado",
+        "y",
+        "tengo",
+        "náuseas."
+      ],
+      "pairs": [],
+      "explanation": "'Me siento mareado y tengo náuseas.' = I feel dizzy and I feel sick. 'Sentirse' (to feel) + adjective; 'tener' + symptom."
+    },
+    {
+      "id": "es-u7-l1-q6",
+      "type": "matching",
+      "prompt": "Match each problem with a remedy:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Me duele la cabeza",
+          "english": "Tomar un analgésico"
+        },
+        {
+          "native": "Tengo un corte pequeño",
+          "english": "Poner una tirita"
+        },
+        {
+          "native": "Tengo la piel seca",
+          "english": "Aplicar crema"
+        },
+        {
+          "native": "Tengo el tobillo hinchado",
+          "english": "Poner hielo"
+        }
+      ],
+      "explanation": "Headache → take a painkiller. Small cut → put on a plaster (una tirita). Dry skin → apply cream. Swollen ankle → put ice on it."
+    },
+    {
+      "id": "es-u7-l1-q7",
+      "type": "scramble",
+      "prompt": "Put the words in order to make a doctor’s appointment:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Quisiera",
+        "pedir",
+        "cita",
+        "con",
+        "el",
+        "médico",
+        "de",
+        "cabecera."
+      ],
+      "correctTokens": [
+        "Quisiera",
+        "pedir",
+        "cita",
+        "con",
+        "el",
+        "médico",
+        "de",
+        "cabecera."
+      ],
+      "pairs": [],
+      "explanation": "'Quisiera pedir cita con el médico de cabecera.' = I'd like to make an appointment with my GP. 'Pedir cita' = to make an appointment."
+    },
+    {
+      "id": "es-u7-l1-q8",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Por favor, doctor, ¿me puede dar una ___ para la farmacia?",
+      "missingWord": "receta",
+      "options": [
+        "receta",
+        "factura",
+        "carta",
+        "cuenta"
+      ],
+      "correctAnswer": "receta",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Una receta' = a prescription (it also means a recipe). 'Una factura' is an invoice, 'una cuenta' a bill."
+    },
+    {
+      "id": "es-u7-l1-q9",
+      "type": "multiple_choice",
+      "prompt": "Which phrase gives general advice that applies to everyone?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Hay que + infinitive ('Hay que dormir 8 horas')",
+        "Yo tuve que + infinitive",
+        "Nosotros quisimos",
+        "Había una vez"
+      ],
+      "correctAnswer": "Hay que + infinitive ('Hay que dormir 8 horas')",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Hay que dormir ocho horas' = You have to / one should sleep eight hours. 'Hay que' doesn't refer to any particular person."
+    },
+    {
+      "id": "es-u7-l1-q10",
+      "type": "audio_listen",
+      "prompt": "Listen to the doctor's advice. What should the patient do?",
+      "phrase": "Guarda reposo en cama durante tres días y bebe mucha agua.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Rest in bed and drink water",
+        "Go back to work tomorrow",
+        "Take a hot bath and rest",
+        "Drink coffee to stay awake"
+      ],
+      "correctAnswer": "Rest in bed and drink water",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "The doctor says 'Guarda reposo en cama durante tres días y bebe mucha agua' = Stay in bed for three days and drink lots of water."
+    }
+  ]
+}

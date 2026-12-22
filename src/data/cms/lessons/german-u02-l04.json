@@ -1,0 +1,194 @@
+{
+  "language": "german",
+  "unit": "de-unit-2",
+  "order": 4,
+  "id": "de-u2-l4",
+  "title": "Lesson 2.4: Öffnungszeiten und Kassenbelege",
+  "description": "Opening hours, shop signs, receipts and paying by cash or card.",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "de-u2-l4-q1",
+      "type": "multiple_choice",
+      "prompt": "A shop door says 'Mo–Fr 08:00–20:00 Uhr, Sa 08:00–18:00 Uhr'. What is it?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "The shop’s opening hours on weekdays and Saturday",
+        "The times when deliveries arrive",
+        "The opening hours on Saturday and Sunday",
+        "The times of the next sale"
+      ],
+      "correctAnswer": "The shop’s opening hours on weekdays and Saturday",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Öffnungszeiten' = opening hours. Mo–Fr = Monday to Friday, Sa = Saturday."
+    },
+    {
+      "id": "de-u2-l4-q2",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Zahlen Sie ___ oder mit Karte?",
+      "missingWord": "bar",
+      "options": [
+        "bar",
+        "schnell",
+        "laut",
+        "frei"
+      ],
+      "correctAnswer": "bar",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'bar zahlen' = to pay cash: 'Zahlen Sie bar oder mit Karte?' = Cash or card?"
+    },
+    {
+      "id": "de-u2-l4-q3",
+      "type": "matching",
+      "prompt": "Match the checkout words with their English meaning:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "der Kassenbon",
+          "english": "Receipt"
+        },
+        {
+          "native": "das Rückgeld",
+          "english": "Change"
+        },
+        {
+          "native": "die EC-Karte / Girocard",
+          "english": "Debit card"
+        },
+        {
+          "native": "die Mehrwertsteuer (MwSt.)",
+          "english": "VAT (sales tax)"
+        }
+      ],
+      "explanation": "'Brauchen Sie den Kassenbon?' = Do you need the receipt?"
+    },
+    {
+      "id": "de-u2-l4-q4",
+      "type": "scramble",
+      "prompt": "Put the words in order to make the cashier's question:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Möchten",
+        "Sie",
+        "den",
+        "Kassenbon",
+        "mitnehmen?"
+      ],
+      "correctTokens": [
+        "Möchten",
+        "Sie",
+        "den",
+        "Kassenbon",
+        "mitnehmen?"
+      ],
+      "pairs": [],
+      "explanation": "'Möchten Sie den Kassenbon mitnehmen?' = Would you like to take the receipt? 'mitnehmen' is a separable verb; with 'möchten' it stays together at the end."
+    },
+    {
+      "id": "de-u2-l4-q5",
+      "type": "multiple_choice",
+      "prompt": "Are supermarkets in Germany usually open on Sundays?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "No, shops close on Sundays (except at some stations, airports and petrol stations)",
+        "Yes, but only in the morning",
+        "Yes, all shops are open every day",
+        "Only in December"
+      ],
+      "correctAnswer": "No, shops close on Sundays (except at some stations, airports and petrol stations)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Sunday is a legal rest day, so normal shops and supermarkets are closed. Bakeries may open for a few hours."
+    },
+    {
+      "id": "de-u2-l4-q6",
+      "type": "audio_listen",
+      "prompt": "Listen to the supermarket announcement. When does it close?",
+      "phrase": "Sehr geehrte Kundinnen und Kunden, unser Markt schließt in fünfzehn Minuten. Bitte begeben Sie sich zu den Kassen.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "In 15 minutes",
+        "In 50 minutes",
+        "In half an hour",
+        "At 8 pm"
+      ],
+      "correctAnswer": "In 15 minutes",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'unser Markt schließt in fünfzehn Minuten' = our shop closes in fifteen minutes."
+    },
+    {
+      "id": "de-u2-l4-q7",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Wenn Sie einen Artikel umtauschen möchten, bringen Sie bitte den ___ mit.",
+      "missingWord": "Kassenbeleg",
+      "options": [
+        "Kassenbeleg",
+        "Führerschein",
+        "Schlüssel",
+        "Spiegel"
+      ],
+      "correctAnswer": "Kassenbeleg",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'der Kassenbeleg' (receipt) proves you bought something; you need it to exchange ('umtauschen') an item."
+    },
+    {
+      "id": "de-u2-l4-q8",
+      "type": "matching",
+      "prompt": "Match each day of the week with its English name:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Montag",
+          "english": "Monday"
+        },
+        {
+          "native": "Mittwoch",
+          "english": "Wednesday"
+        },
+        {
+          "native": "Freitag",
+          "english": "Friday"
+        },
+        {
+          "native": "Sonntag",
+          "english": "Sunday"
+        }
+      ],
+      "explanation": "Montag, Dienstag, Mittwoch, Donnerstag, Freitag, Samstag, Sonntag. 'am Montag' = on Monday."
+    }
+  ]
+}

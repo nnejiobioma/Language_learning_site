@@ -1,0 +1,123 @@
+{
+  "language": "finnish",
+  "unit": "fi-unit-6",
+  "order": 3,
+  "id": "fi-u6-l3",
+  "title": "Lesson 3: Workplace Meetings & Expressing Opinions",
+  "description": "Contribute to office discussions, state opinions politely, and agree or disagree constructively.",
+  "xp": 45,
+  "questions": [
+    {
+      "id": "fi-u6-l3-q1",
+      "type": "multiple_choice",
+      "prompt": "How do you start an opinion with 'In my opinion' in Finnish?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Minun mielestäni...",
+        "Minun mielestä...",
+        "Olen mieltä...",
+        "Minulle mieli..."
+      ],
+      "correctAnswer": "Minun mielestäni...",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Minun mielestäni...' (or 'Mielestäni...') is the standard polite opener for opinions."
+    },
+    {
+      "id": "fi-u6-l3-q2",
+      "type": "matching",
+      "prompt": "Match meeting phrases:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Olen samaa mieltä",
+          "english": "I agree / I am of the same opinion"
+        },
+        {
+          "native": "Olen eri mieltä",
+          "english": "I disagree / I am of a different opinion"
+        },
+        {
+          "native": "Haluaisin lisätä, että...",
+          "english": "I would like to add that..."
+        },
+        {
+          "native": "Mitä mieltä olet?",
+          "english": "What is your opinion?"
+        }
+      ],
+      "explanation": "Olen samaa mieltä (I agree), olen eri mieltä (I disagree), haluaisin lisätä (I’d like to add), mitä mieltä olet? (what do you think?)."
+    },
+    {
+      "id": "fi-u6-l3-q3",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Mielestäni tämä on erittäin ___ ehdotus.",
+      "missingWord": "hyvä",
+      "options": [
+        "hyvä",
+        "hyvää",
+        "hyvän",
+        "hyvässä"
+      ],
+      "correctAnswer": "hyvä",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Before a noun in the nominative (ehdotus), the adjective is also nominative: hyvä ehdotus."
+    },
+    {
+      "id": "fi-u6-l3-q4",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'Can we agree on the new schedule?'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Voimmeko",
+        "sopia",
+        "uudesta",
+        "aikataulusta?"
+      ],
+      "correctTokens": [
+        "Voimmeko",
+        "sopia",
+        "uudesta",
+        "aikataulusta?"
+      ],
+      "pairs": [],
+      "explanation": "Sopia + elative (-sta): sopia aikataulusta = agree on the schedule."
+    },
+    {
+      "id": "fi-u6-l3-q5",
+      "type": "audio_listen",
+      "prompt": "Listen to the meeting comment and select what it means:",
+      "phrase": "Tämä on tärkeä huomio",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "This is an important point/observation",
+        "We disagree completely",
+        "The meeting is over",
+        "Please take notes"
+      ],
+      "correctAnswer": "This is an important point/observation",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Tärkeä huomio' acknowledges an insightful contribution."
+    }
+  ]
+}

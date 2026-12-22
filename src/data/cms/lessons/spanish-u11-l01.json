@@ -1,0 +1,225 @@
+{
+  "language": "spanish",
+  "unit": "es-unit-11",
+  "order": 1,
+  "id": "es-u11-l1",
+  "title": "Lección 1: Verbos de Voluntad, Influencia y Subjuntivo",
+  "description": "Aprende la regla de cambio de sujeto con verbos de influencia y deseo (quiero que estudies vs quiero estudiar; te pido que escuches).",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "es-u11-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "Cuando el sujeto de la oración principal y el de la subordinada son DIFERENTES con verbos de deseo (ej. querer), ¿qué estructura se usa?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Verbo de deseo + que + Subjuntivo (Quiero que vengas)",
+        "Verbo de deseo + Infinitivo (Quiero venir)",
+        "Verbo de deseo + Indicativo (Quiero que vienes)",
+        "Verbo de deseo + Gerundio (Quiero viniendo)"
+      ],
+      "correctAnswer": "Verbo de deseo + que + Subjuntivo (Quiero que vengas)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Cuando hay cambio de sujeto (Yo quiero / Tú vienes), se conecta obligatoriamente con 'que + subjuntivo'."
+    },
+    {
+      "id": "es-u11-l1-q2",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Mis padres quieren que yo ___ medicina.",
+      "missingWord": "estudie",
+      "options": [
+        "estudie",
+        "estudio",
+        "estudiar",
+        "estudié"
+      ],
+      "correctAnswer": "estudie",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Sujetos distintos (mis padres / yo) rige presente de subjuntivo: 'estudie'."
+    },
+    {
+      "id": "es-u11-l1-q3",
+      "type": "multiple_choice",
+      "prompt": "¿Cuál es la forma correcta si los dos sujetos son IDÉNTICOS: 'Yo quiero (yo) ir al concierto'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Quiero ir al concierto (Infinitivo)",
+        "Quiero que vaya al concierto",
+        "Quiero que voy al concierto",
+        "Quiero yendo al concierto"
+      ],
+      "correctAnswer": "Quiero ir al concierto (Infinitivo)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Con correferencia de sujetos (el mismo sujeto realiza ambas acciones), se emplea infinitivo directamente sin 'que'."
+    },
+    {
+      "id": "es-u11-l1-q4",
+      "type": "multiple_choice",
+      "prompt": "¿Cuál es el presente de subjuntivo de 'pedir' para 'tú'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Pidas",
+        "Pedes",
+        "Pides",
+        "Pidiéres"
+      ],
+      "correctAnswer": "Pidas",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "El verbo de cambio vocálico pedir (e -> i) mantiene el cambio en subjuntivo: 'pidas'."
+    },
+    {
+      "id": "es-u11-l1-q5",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Te aconsejo que ___ con calma antes de tomar una decisión.",
+      "missingWord": "pienses",
+      "options": [
+        "pienses",
+        "piensas",
+        "pensar",
+        "pensaste"
+      ],
+      "correctAnswer": "pienses",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Verbo de influencia ('aconsejar que') rige subjuntivo: 'pienses'."
+    },
+    {
+      "id": "es-u11-l1-q6",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "El profesor nos exige que ___ puntuales a clase.",
+      "missingWord": "seamos",
+      "options": [
+        "seamos",
+        "somos",
+        "seremos",
+        "siendo"
+      ],
+      "correctAnswer": "seamos",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Verbo de mandato/exigencia ('exigir que') + subjuntivo de ser para nosotros: 'seamos'."
+    },
+    {
+      "id": "es-u11-l1-q7",
+      "type": "matching",
+      "prompt": "Empareja los verbos de influencia con su significado:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Prohibir que",
+          "english": "Impedir una acción por norma"
+        },
+        {
+          "native": "Recomendar que",
+          "english": "Sugerir una opción favorable"
+        },
+        {
+          "native": "Permitir que",
+          "english": "Autorizar una acción"
+        },
+        {
+          "native": "Rogar que",
+          "english": "Pedir con vehemencia o súplica"
+        }
+      ],
+      "explanation": "Prohibir (no dejar), recomendar (aconsejar), permitir (dejar) y rogar (pedir con insistencia) son verbos de influencia: con sujetos distintos llevan 'que' + subjuntivo ('Te ruego que vengas')."
+    },
+    {
+      "id": "es-u11-l1-q8",
+      "type": "multiple_choice",
+      "prompt": "¿Cuál es el presente de subjuntivo de 'dormir' para 'nosotros'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Durmamos",
+        "Dormamos",
+        "Duermamos",
+        "Durmemos"
+      ],
+      "correctAnswer": "Durmamos",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Los verbos en -ir con diptongación (o -> ue) hacen cambio a 'u' en la 1ª persona plural de subjuntivo: 'durmamos'."
+    },
+    {
+      "id": "es-u11-l1-q9",
+      "type": "multiple_choice",
+      "prompt": "Identifica la opción gramaticalmente correcta:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Te pido que me escuches atentamente.",
+        "Te pido que me escuchas atentamente.",
+        "Te pido me escuchar atentamente.",
+        "Te pido que me escucharás atentamente."
+      ],
+      "correctAnswer": "Te pido que me escuches atentamente.",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Petición a otro interlocutor: 'pedir que + presente de subjuntivo (escuches)'."
+    },
+    {
+      "id": "es-u11-l1-q10",
+      "type": "matching",
+      "prompt": "Empareja los desencadenantes de emoción con su régimen:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Me alegro de que",
+          "english": "Alegría (+ subjuntivo)"
+        },
+        {
+          "native": "Siento mucho que",
+          "english": "Lamento / Tristeza (+ subjuntivo)"
+        },
+        {
+          "native": "Me da miedo que",
+          "english": "Temor (+ subjuntivo)"
+        },
+        {
+          "native": "Me molesta que",
+          "english": "Enfado / Irritación (+ subjuntivo)"
+        }
+      ],
+      "explanation": "Los verbos de sentimiento llevan subjuntivo cuando el sujeto cambia: 'Me alegro de que estés aquí', 'Siento que no puedas venir', 'Me da miedo que se pierda', 'Me molesta que grites'."
+    }
+  ]
+}

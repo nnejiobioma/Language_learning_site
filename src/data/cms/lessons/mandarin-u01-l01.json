@@ -1,0 +1,180 @@
+{
+  "language": "mandarin",
+  "unit": "zh-unit-1",
+  "order": 1,
+  "id": "zh-u1-l1",
+  "title": "Lesson 1.1: 汉语拼音声调与礼貌问候 (Pinyin Tones & Polite Greetings)",
+  "description": "The four tones, tone changes (nǐ hǎo → ní hǎo, bù → bú) and everyday greetings: 你好, 您好, 谢谢.",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "zh-u1-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "Two third tones in a row (like 你好 nǐ hǎo): how is the first one pronounced?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "As a rising second tone: 'ní hǎo'",
+        "As a high flat first tone: 'nī hǎo'",
+        "As a falling fourth tone: 'nì hǎo'",
+        "It stays a full third tone"
+      ],
+      "correctAnswer": "As a rising second tone: 'ní hǎo'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "When two third tones meet, the first becomes a rising second tone. 你好 is written nǐ hǎo but said ní hǎo."
+    },
+    {
+      "id": "zh-u1-l1-q2",
+      "type": "fill_blank",
+      "prompt": "You greet your teacher. Choose the polite word for 'you'.",
+      "phrase": "",
+      "sentence": "老师，早上好！___ 辛苦了！",
+      "missingWord": "您",
+      "options": [
+        "您",
+        "你",
+        "他",
+        "我"
+      ],
+      "correctAnswer": "您",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "您 (nín) is the polite 'you' for teachers, elders and customers. 你 (nǐ) is for friends and people your age."
+    },
+    {
+      "id": "zh-u1-l1-q3",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'Nice to meet you.' (Hěn gāoxìng rènshi nǐ)",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "很高兴认识你。",
+      "tokens": [
+        "很",
+        "高兴",
+        "认识",
+        "你。"
+      ],
+      "correctTokens": [
+        "很",
+        "高兴",
+        "认识",
+        "你。"
+      ],
+      "pairs": [],
+      "explanation": "很高兴认识你 = very + happy + to meet + you. Say it when you meet someone for the first time."
+    },
+    {
+      "id": "zh-u1-l1-q4",
+      "type": "matching",
+      "prompt": "Match each polite phrase with its meaning:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "谢谢 (Xièxie)",
+          "english": "Thank you"
+        },
+        {
+          "native": "不客气 (Bú kèqi)",
+          "english": "You're welcome"
+        },
+        {
+          "native": "对不起 (Duìbuqǐ)",
+          "english": "I am sorry"
+        },
+        {
+          "native": "没关系 (Méi guānxi)",
+          "english": "It doesn't matter / That's okay"
+        }
+      ],
+      "explanation": "谢谢 (thank you) is answered with 不客气 (you’re welcome). 对不起 (sorry) is answered with 没关系 (that’s OK)."
+    },
+    {
+      "id": "zh-u1-l1-q5",
+      "type": "multiple_choice",
+      "prompt": "Which description of the four tones is right?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "1st high and flat, 2nd rising, 3rd dipping then rising, 4th falling",
+        "1st falling, 2nd rising, 3rd high and flat, 4th dipping",
+        "1st rising, 2nd falling, 3rd flat, 4th dipping",
+        "All four tones are flat; only the vowel changes"
+      ],
+      "correctAnswer": "1st high and flat, 2nd rising, 3rd dipping then rising, 4th falling",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Tones change meaning: mā 妈 (mother), má 麻 (hemp), mǎ 马 (horse), mà 骂 (to scold)."
+    },
+    {
+      "id": "zh-u1-l1-q6",
+      "type": "fill_blank",
+      "prompt": "Someone says 对不起 (sorry) to you. What do you answer?",
+      "phrase": "",
+      "sentence": "— 对不起！ — ___。",
+      "missingWord": "没关系",
+      "options": [
+        "没关系",
+        "不客气",
+        "谢谢",
+        "再见"
+      ],
+      "correctAnswer": "没关系",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "没关系 (méi guānxi) = that's OK. Don't mix it up with 不客气 (you're welcome), the answer to 谢谢."
+    },
+    {
+      "id": "zh-u1-l1-q7",
+      "type": "audio_listen",
+      "prompt": "Listen. When will they meet again?",
+      "phrase": "再见，明天见！",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Tomorrow",
+        "Next week",
+        "Tonight",
+        "In a little while"
+      ],
+      "correctAnswer": "Tomorrow",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "明天见 (míngtiān jiàn) = see you tomorrow. Also: 一会儿见 (see you soon), 下周见 (see you next week)."
+    },
+    {
+      "id": "zh-u1-l1-q8",
+      "type": "multiple_choice",
+      "prompt": "How is 不 (bù) pronounced before a fourth-tone word, as in 不客气 or 不是?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "It becomes rising: 'bú'",
+        "It becomes flat: 'bū'",
+        "It becomes dipping: 'bǔ'",
+        "It stays falling: 'bù'"
+      ],
+      "correctAnswer": "It becomes rising: 'bú'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "不 is normally bù, but before another fourth tone it changes to bú: bú shì (不是), bú kèqi (不客气)."
+    }
+  ]
+}

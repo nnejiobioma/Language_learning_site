@@ -1,0 +1,285 @@
+{
+  "language": "spanish",
+  "unit": "es-unit-15",
+  "order": 2,
+  "id": "es-u15-l2",
+  "title": "Lección 2: Crítica Estética, Cine, Literatura y Conectores de Cohesión",
+  "description": "Aprende el lenguaje de crítica cinematográfica y literaria, figuras estilísticas y el uso de conectores discursivos de alto nivel.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "es-u15-l2-q1",
+      "type": "scramble",
+      "prompt": "Ordena las palabras para redactar una crítica cinematográfica:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "La",
+        "película",
+        "destaca",
+        "por",
+        "su",
+        "fotografía",
+        "y",
+        "banda",
+        "sonora."
+      ],
+      "correctTokens": [
+        "La",
+        "película",
+        "destaca",
+        "por",
+        "su",
+        "fotografía",
+        "y",
+        "banda",
+        "sonora."
+      ],
+      "pairs": [],
+      "explanation": "Régimen verbal: 'destacar por + motivo o cualidad'."
+    },
+    {
+      "id": "es-u15-l2-q2",
+      "type": "multiple_choice",
+      "prompt": "¿A qué movimiento artístico pertenece la obra 'Guernica' de Pablo Picasso?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Cubismo",
+        "Romanticismo",
+        "Impresionismo",
+        "Barroco"
+      ],
+      "correctAnswer": "Cubismo",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Picasso sintetizó elementos del cubismo y el expresionismo dramático en su célebre lienzo de denuncia de 1937."
+    },
+    {
+      "id": "es-u15-l2-q3",
+      "type": "matching",
+      "prompt": "Empareja los grandes autores en español con su corriente o época literaria:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Miguel de Cervantes",
+          "english": "Siglo de Oro (Barroco / Renacimiento)"
+        },
+        {
+          "native": "Gabriel García Márquez",
+          "english": "Realismo Mágico / Boom Latinoamericano"
+        },
+        {
+          "native": "Federico García Lorca",
+          "english": "Generación del 27 (Vanguardias y tradición lírica)"
+        },
+        {
+          "native": "Benito Pérez Galdós",
+          "english": "Realismo y naturalismo decimonónico"
+        }
+      ],
+      "explanation": "Cervantes pertenece al Siglo de Oro; García Márquez, al realismo mágico y el Boom; García Lorca, a la Generación del 27; Pérez Galdós, al realismo del siglo XIX."
+    },
+    {
+      "id": "es-u15-l2-q4",
+      "type": "scramble",
+      "prompt": "Ordena las palabras con un conector discursivo de consecuencia formal:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "El",
+        "guion",
+        "es",
+        "brillante;",
+        "por",
+        "consiguiente,",
+        "obtendrá",
+        "el",
+        "galardón."
+      ],
+      "correctTokens": [
+        "El",
+        "guion",
+        "es",
+        "brillante;",
+        "por",
+        "consiguiente,",
+        "obtendrá",
+        "el",
+        "galardón."
+      ],
+      "pairs": [],
+      "explanation": "'Por consiguiente' es un conector consecutivo de registro culto."
+    },
+    {
+      "id": "es-u15-l2-q5",
+      "type": "audio_listen",
+      "prompt": "Escucha el comentario estético y señala la valoración del crítico:",
+      "phrase": "El uso del claroscuro en esta pintura barroca logra una atmósfera envolvente de una tensión sobrecogedora.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Elogia la maestría técnica del claroscuro y la atmósfera",
+        "Critica la falta de color y luz en el cuadro",
+        "Opina que la obra carece de técnica",
+        "Considera que la atmósfera resulta fría y distante"
+      ],
+      "correctAnswer": "Elogia la maestría técnica del claroscuro y la atmósfera",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "El crítico resalta la 'atmósfera envolvente de una tensión sobrecogedora' lograda mediante el claroscuro."
+    },
+    {
+      "id": "es-u15-l2-q6",
+      "type": "scramble",
+      "prompt": "Ordena las palabras para articular un conector de reformulación explicativa:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Es",
+        "una",
+        "alegoría;",
+        "es",
+        "decir,",
+        "representa",
+        "una",
+        "idea",
+        "abstracta."
+      ],
+      "correctTokens": [
+        "Es",
+        "una",
+        "alegoría;",
+        "es",
+        "decir,",
+        "representa",
+        "una",
+        "idea",
+        "abstracta."
+      ],
+      "pairs": [],
+      "explanation": "'Es decir' introduce la explicación o paráfrasis conceptual."
+    },
+    {
+      "id": "es-u15-l2-q7",
+      "type": "multiple_choice",
+      "prompt": "¿Qué figura literaria consiste en atribuir cualidades humanas a objetos inanimados o animales?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Personificación o prosopopeya",
+        "Hipérbole",
+        "Metáfora pura",
+        "Oxímoron"
+      ],
+      "correctAnswer": "Personificación o prosopopeya",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "La prosopopeya o personificación dota de rasgos anímicos o humanos a elementos naturales o abstractos."
+    },
+    {
+      "id": "es-u15-l2-q8",
+      "type": "matching",
+      "prompt": "Empareja los conectores opositivos y concesivos según su registro:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "A pesar de que",
+          "english": "Conector concesivo común"
+        },
+        {
+          "native": "Pese a sus esfuerzos",
+          "english": "Concesión de registro elevado"
+        },
+        {
+          "native": "No obstante,",
+          "english": "Adversativo formal sinónimo de sin embargo"
+        },
+        {
+          "native": "Por el contrario,",
+          "english": "Contraste polar antagónico"
+        }
+      ],
+      "explanation": "'A pesar de que' es el conector concesivo más común; 'pese a' es más formal; 'no obstante' equivale a 'sin embargo'; 'por el contrario' presenta la idea opuesta."
+    },
+    {
+      "id": "es-u15-l2-q9",
+      "type": "scramble",
+      "prompt": "Ordena las palabras para calificar el desenlace de una novela dramática:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "El",
+        "desenlace",
+        "trágico",
+        "conmovió",
+        "profundamente",
+        "a",
+        "todos",
+        "los",
+        "lectores."
+      ],
+      "correctTokens": [
+        "El",
+        "desenlace",
+        "trágico",
+        "conmovió",
+        "profundamente",
+        "a",
+        "todos",
+        "los",
+        "lectores."
+      ],
+      "pairs": [],
+      "explanation": "Estructura canónica de análisis de recepción estética."
+    },
+    {
+      "id": "es-u15-l2-q10",
+      "type": "multiple_choice",
+      "prompt": "¿Qué significa 'leer entre líneas' en el análisis literario?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Descubrir el sentido implícito o subyacente que no está escrito explícitamente",
+        "Leer saltándose una línea de cada dos",
+        "Leer solo el resumen de la obra",
+        "Interpretar el texto de forma literal"
+      ],
+      "correctAnswer": "Descubrir el sentido implícito o subyacente que no está escrito explícitamente",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Leer entre líneas' alude a la interpretación de la ironía, el subtexto y las intenciones veladas del creador."
+    }
+  ]
+}

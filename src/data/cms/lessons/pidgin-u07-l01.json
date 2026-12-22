@@ -1,0 +1,439 @@
+{
+  "language": "pidgin",
+  "unit": "p-unit-7",
+  "order": 1,
+  "id": "p-u7-l1",
+  "title": "Lesson 1: Relative Marker Wey & Topic Fronting",
+  "description": "Master the all-purpose relative clause marker 'Wey' ('who', 'which', 'that') and syntactic topic fronting with the focus cleft particle 'Na'.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "p-u7-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "What is the universal relative pronoun/marker ('who', 'whom', 'which', 'that') in Nigerian Pidgin?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'Wey' (e.g. 'The man wey come', 'The food wey I cook')",
+        "'Who' only",
+        "'Which' only",
+        "'That' only"
+      ],
+      "correctAnswer": "'Wey' (e.g. 'The man wey come', 'The food wey I cook')",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Wey' is the universal relative clause linker across all human and non-human antecedents."
+    },
+    {
+      "id": "p-u7-l1-q2",
+      "type": "multiple_choice",
+      "prompt": "How do you say 'A phone that is cheap and easy to use'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Phone wey cheap and easy to use",
+        "Phone that is cheaply easy",
+        "Phone which use easy",
+        "The cheapest phone"
+      ],
+      "correctAnswer": "Phone wey cheap and easy to use",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Wey introduces the description. Adjectives act like verbs, so no 'is' is needed: phone wey cheap."
+    },
+    {
+      "id": "p-u7-l1-q3",
+      "type": "multiple_choice",
+      "prompt": "What syntactic function does 'Na' perform when placed at the beginning of a sentence ('Na me do am')?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Focus cleft marker highlighting the emphasized constituent ('It was I who did it')",
+        "A negative particle meaning 'No'",
+        "An adverb of distance",
+        "A future marker"
+      ],
+      "correctAnswer": "Focus cleft marker highlighting the emphasized constituent ('It was I who did it')",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Na' introduces focused constituents in cleft sentences to emphasize agency or thematic priority."
+    },
+    {
+      "id": "p-u7-l1-q4",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: 'The man _____ (who) help us yesterday don travel.'",
+      "phrase": "",
+      "sentence": "The man ___ (who) help us yesterday don travel.",
+      "missingWord": "wey",
+      "options": [
+        "wey",
+        "who",
+        "which",
+        "dat"
+      ],
+      "correctAnswer": "wey",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Wey' connects the head noun 'man' to the relative clause."
+    },
+    {
+      "id": "p-u7-l1-q5",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: '_____ (It was) my mother cook this delicious food.'",
+      "phrase": "",
+      "sentence": "___ (It was) my mother cook this delicious food.",
+      "missingWord": "Na",
+      "options": [
+        "Na",
+        "Be",
+        "No",
+        "Dey"
+      ],
+      "correctAnswer": "Na",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Focus fronting: 'Na my mother cook...' gives honor and emphasis to the mother."
+    },
+    {
+      "id": "p-u7-l1-q6",
+      "type": "multiple_choice",
+      "prompt": "What does 'Film wey dem shoot for Lagos' mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "A film that was shot in Lagos",
+        "A film about shooting in Lagos",
+        "People who watch films in Lagos",
+        "A Lagos cinema"
+      ],
+      "correctAnswer": "A film that was shot in Lagos",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Wey dem shoot = that they shot. Dem + verb is often used where English uses the passive."
+    },
+    {
+      "id": "p-u7-l1-q7",
+      "type": "multiple_choice",
+      "prompt": "How do you translate: 'The house that burned down has been rebuilt'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'The house wey burn don build back'",
+        "'House that fire eat is built'",
+        "'Burned house built again'",
+        "'House wey dey burn back'"
+      ],
+      "correctAnswer": "'The house wey burn don build back'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'House wey burn' utilizes 'wey' to introduce the relative event."
+    },
+    {
+      "id": "p-u7-l1-q8",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: 'Find the place _____ (where) we de do our training.'",
+      "phrase": "",
+      "sentence": "Find the place ___ (where) we de do our training.",
+      "missingWord": "wey",
+      "options": [
+        "wey",
+        "wia",
+        "which",
+        "dat"
+      ],
+      "correctAnswer": "wey",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Relative particle 'wey': 'Find the place wey we de do our training'."
+    },
+    {
+      "id": "p-u7-l1-q9",
+      "type": "multiple_choice",
+      "prompt": "What does 'Na so!' mean when responding to someone's accurate observation?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'Exactly so! / That is precisely the truth!'",
+        "'Never in this world!'",
+        "'Speak in English!'",
+        "'Where are you going?'"
+      ],
+      "correctAnswer": "'Exactly so! / That is precisely the truth!'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Na so!' affirms agreement and validation of truth."
+    },
+    {
+      "id": "p-u7-l1-q10",
+      "type": "multiple_choice",
+      "prompt": "In 'Na Tunde cook the rice and na im wash the plates', what do the two 'na' do?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "They put the focus on Tunde as the person who did both jobs",
+        "They make the sentence a question",
+        "They mark the past tense",
+        "They are just repeated by mistake"
+      ],
+      "correctAnswer": "They put the focus on Tunde as the person who did both jobs",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Na + noun at the start puts that person in focus: it was Tunde who cooked, and it was him who washed."
+    },
+    {
+      "id": "p-u7-l1-q11",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: 'The money _____ (that) you give me don finish.'",
+      "phrase": "",
+      "sentence": "The money ___ (that) you give me don finish.",
+      "missingWord": "wey",
+      "options": [
+        "wey",
+        "who",
+        "which",
+        "what"
+      ],
+      "correctAnswer": "wey",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Money wey you give me' uses 'wey' for inanimate relative clause."
+    },
+    {
+      "id": "p-u7-l1-q12",
+      "type": "multiple_choice",
+      "prompt": "What does 'Na lie!' express in dialogue?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'That is untrue! / That is a complete falsehood!'",
+        "'Please lie down on the bed'",
+        "'Tell me more lies'",
+        "'The bed is soft'"
+      ],
+      "correctAnswer": "'That is untrue! / That is a complete falsehood!'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Na lie!' directly refutes a claim as untruthful."
+    },
+    {
+      "id": "p-u7-l1-q13",
+      "type": "multiple_choice",
+      "prompt": "Can 'wey' refer to human beings, inanimate objects, and abstract concepts alike?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Yes, 'wey' is completely invariant across all noun classes",
+        "No, it is only for animals",
+        "No, human beings must use 'who-man'",
+        "Only on formal occasions"
+      ],
+      "correctAnswer": "Yes, 'wey' is completely invariant across all noun classes",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Wey' is the invariant relative marker in Nigerian Pidgin (West Africa)."
+    },
+    {
+      "id": "p-u7-l1-q14",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: '_____ (It is) peace we want for our country.'",
+      "phrase": "",
+      "sentence": "___ (It is) peace we want for our country.",
+      "missingWord": "Na",
+      "options": [
+        "Na",
+        "Be",
+        "No",
+        "Dey"
+      ],
+      "correctAnswer": "Na",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Topic fronting: 'Na peace we want...' prioritizes peace over other desires."
+    },
+    {
+      "id": "p-u7-l1-q15",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'The phone that is cheap and easy to use.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "The",
+        "phone",
+        "wey",
+        "cheap",
+        "and",
+        "easy",
+        "to",
+        "use"
+      ],
+      "correctTokens": [
+        "The",
+        "phone",
+        "wey",
+        "cheap",
+        "and",
+        "easy",
+        "to",
+        "use"
+      ],
+      "pairs": [],
+      "explanation": "Wey links the noun to its description."
+    },
+    {
+      "id": "p-u7-l1-q16",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'It was my sister who cooked all the food.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Na",
+        "my",
+        "sister",
+        "cook",
+        "all",
+        "the",
+        "food"
+      ],
+      "correctTokens": [
+        "Na",
+        "my",
+        "sister",
+        "cook",
+        "all",
+        "the",
+        "food"
+      ],
+      "pairs": [],
+      "explanation": "Na + noun at the start = focus: it was my sister (not someone else)."
+    },
+    {
+      "id": "p-u7-l1-q17",
+      "type": "matching",
+      "prompt": "Match the relative phrase to its English translation:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Things that we wrote",
+          "english": "Things wey we write"
+        },
+        {
+          "native": "A person who knows the way",
+          "english": "Man wey sabi road"
+        },
+        {
+          "native": "Food that is delicious",
+          "english": "Food wey sweet"
+        },
+        {
+          "native": "The place where we assemble",
+          "english": "Place wey we dey meet"
+        }
+      ],
+      "explanation": "Versatile syntactic roles of the relative marker 'wey'."
+    },
+    {
+      "id": "p-u7-l1-q18",
+      "type": "matching",
+      "prompt": "Match the focus 'Na' expression to its conversational role:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Emphatic agreement / That's right",
+          "english": "Na so!"
+        },
+        {
+          "native": "Confirming factual truth",
+          "english": "Na true"
+        },
+        {
+          "native": "Self-identification / Claiming agency",
+          "english": "Na me"
+        },
+        {
+          "native": "Interrogative focus: What is it?",
+          "english": "Na wetin?"
+        }
+      ],
+      "explanation": "Everyday pragmatic uses of the cleft marker 'Na'."
+    },
+    {
+      "id": "p-u7-l1-q19",
+      "type": "audio_listen",
+      "prompt": "Listen to the audio text: 'Check the video wey them do about Jesus life.' What video should be checked?",
+      "phrase": "Check the video wey them do about Jesus life.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "The video produced about Jesus' life",
+        "A sports game about basketball",
+        "A political debate in the city",
+        "A comedy show at the stadium"
+      ],
+      "correctAnswer": "The video produced about Jesus' life",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'The video wey them do about Jesus life' describes the biographical video."
+    },
+    {
+      "id": "p-u7-l1-q20",
+      "type": "audio_listen",
+      "prompt": "Listen to the audio text: 'Na only one person wey fit solve this matter, and na the king.' Who can resolve the problem?",
+      "phrase": "Na only one person wey fit solve this matter, and na the king.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Only the king can solve the matter",
+        "Nobody in the whole village can help",
+        "The soldiers solved the issue yesterday",
+        "The matter does not need solving"
+      ],
+      "correctAnswer": "Only the king can solve the matter",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Na only one person... and na the king' applies dual focus clefting."
+    }
+  ]
+}

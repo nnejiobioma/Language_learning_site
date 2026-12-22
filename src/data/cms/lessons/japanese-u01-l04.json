@@ -1,0 +1,182 @@
+{
+  "language": "japanese",
+  "unit": "ja-unit-1",
+  "order": 4,
+  "id": "ja-u1-l4",
+  "title": "Lesson 1.4: JLPT N5 文字・語彙・文法 総合試験対策 (JLPT N5 Comprehensive Review)",
+  "description": "Review at JLPT N5 level: basic kanji readings, particles and short conversations.",
+  "xp": 30,
+  "questions": [
+    {
+      "id": "ja-u1-l4-q1",
+      "type": "multiple_choice",
+      "prompt": "How do you read 友だち (friend)?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "ともだち",
+        "こもだち",
+        "ゆうだち",
+        "まえだち"
+      ],
+      "correctAnswer": "ともだち",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "友 is read とも here: 友だち / 友達 = ともだち."
+    },
+    {
+      "id": "ja-u1-l4-q2",
+      "type": "fill_blank",
+      "prompt": "'On Sunday I didn't go anywhere.' Choose the particle.",
+      "phrase": "",
+      "sentence": "日曜日はどこ ___ 行きませんでした。",
+      "missingWord": "にも",
+      "options": [
+        "にも",
+        "でも",
+        "をも",
+        "には"
+      ],
+      "correctAnswer": "にも",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Question word + に/へ + も + negative = not anywhere: どこにも行きませんでした. (どこへも is also correct.)"
+    },
+    {
+      "id": "ja-u1-l4-q3",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'Mr Tanaka can speak English well.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "田中さんは",
+        "英語を",
+        "上手に",
+        "話すことが",
+        "できます。"
+      ],
+      "correctTokens": [
+        "田中さんは",
+        "英語を",
+        "上手に",
+        "話すことが",
+        "できます。"
+      ],
+      "pairs": [],
+      "explanation": "Dictionary form + ことができます = can do: 話すことができます (can speak)."
+    },
+    {
+      "id": "ja-u1-l4-q4",
+      "type": "matching",
+      "prompt": "Match each kanji with its meaning:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "日（ひ・び・か）",
+          "english": "Sun / Day"
+        },
+        {
+          "native": "月（つき・げつ・がつ）",
+          "english": "Moon / Month"
+        },
+        {
+          "native": "水（みず・すい）",
+          "english": "Water"
+        },
+        {
+          "native": "火（ひ・か）",
+          "english": "Fire"
+        }
+      ],
+      "explanation": "Four of the first kanji you learn: 日 (sun, day), 月 (moon, month), 水 (water), 火 (fire)."
+    },
+    {
+      "id": "ja-u1-l4-q5",
+      "type": "audio_listen",
+      "prompt": "Listen. What is the speaker doing?",
+      "phrase": "きょうのてんきはとてもいいですね。",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Saying the weather is lovely today and inviting you to agree",
+        "Giving tomorrow’s weather forecast",
+        "Complaining it was cold yesterday",
+        "Apologising for forgetting an umbrella"
+      ],
+      "correctAnswer": "Saying the weather is lovely today and inviting you to agree",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "ね at the end asks the listener to agree: いい天気ですね = Nice weather, isn’t it?"
+    },
+    {
+      "id": "ja-u1-l4-q6",
+      "type": "multiple_choice",
+      "prompt": "Word-order puzzle. Put 上, に, 本, が in the gaps. Which word goes in the ★ gap? 机の（　）（★）（　）（　）あります。",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "に",
+        "上",
+        "本",
+        "が"
+      ],
+      "correctAnswer": "に",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "机の上に本があります = there is a book on the desk. The order is 上・に・本・が, so ★ = に. (For people and animals, use います instead of あります.)"
+    },
+    {
+      "id": "ja-u1-l4-q7",
+      "type": "fill_blank",
+      "prompt": "'Mr Yamada reads the paper, then goes to work.' Choose the form before から.",
+      "phrase": "",
+      "sentence": "山田さんは毎朝、新聞を ___ から、会社へ行きます。",
+      "missingWord": "読んで",
+      "options": [
+        "読んで",
+        "読む",
+        "読んだ",
+        "読みます"
+      ],
+      "correctAnswer": "読んで",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Te-form + から = after doing: 読んでから = after reading."
+    },
+    {
+      "id": "ja-u1-l4-q8",
+      "type": "audio_listen",
+      "prompt": "Listen to the question. Choose the best answer.",
+      "phrase": "きのう、どこでばんごはんをたべましたか。",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "駅前のレストランで食べました。",
+        "魚を食べました。",
+        "七時半に食べました。",
+        "友達と食べました。"
+      ],
+      "correctAnswer": "駅前のレストランで食べました。",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "どこで (where) asks for a place, so the answer is 駅前のレストランで (at the restaurant by the station)."
+    }
+  ]
+}

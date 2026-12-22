@@ -1,0 +1,451 @@
+{
+  "language": "french",
+  "unit": "fr-unit-1",
+  "order": 2,
+  "id": "fr-u1-l2",
+  "title": "Lesson 2: Salutations & Courtesies",
+  "description": "Master essential greetings, polite requests, and daily social etiquette in France.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "fr-u1-l2-q1",
+      "type": "multiple_choice",
+      "prompt": "What is the universal French greeting used throughout the day?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Bonjour",
+        "Bonsoir",
+        "Bonne nuit",
+        "Au revoir"
+      ],
+      "correctAnswer": "Bonjour",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Bonjour' (Good day / Hello) is the fundamental polite greeting in France."
+    },
+    {
+      "id": "fr-u1-l2-q2",
+      "type": "matching",
+      "prompt": "Match French greetings with their English meanings:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Bonjour",
+          "english": "Hello / Good morning"
+        },
+        {
+          "native": "Bonsoir",
+          "english": "Good evening"
+        },
+        {
+          "native": "Bonne nuit",
+          "english": "Good night (before sleep)"
+        },
+        {
+          "native": "Salut",
+          "english": "Hi / Bye (informal with friends)"
+        }
+      ],
+      "explanation": "'Bonjour' works all day; switch to 'Bonsoir' in the evening. 'Bonne nuit' is only for bedtime, and 'Salut' is for friends."
+    },
+    {
+      "id": "fr-u1-l2-q3",
+      "type": "audio_listen",
+      "prompt": "Listen to the phrase. What does it mean?",
+      "phrase": "S'il vous plaît",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Please (formal/polite)",
+        "Thank you very much",
+        "Excuse me",
+        "You're welcome"
+      ],
+      "correctAnswer": "Please (formal/polite)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'S'il vous plaît' is the polite form of 'Please'."
+    },
+    {
+      "id": "fr-u1-l2-q4",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Merci beaucoup ! — De ___ !",
+      "missingWord": "rien",
+      "options": [
+        "rien",
+        "bonjour",
+        "salut",
+        "plaisir"
+      ],
+      "correctAnswer": "rien",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'De rien' is the most common way to say 'You're welcome' in French."
+    },
+    {
+      "id": "fr-u1-l2-q5",
+      "type": "matching",
+      "prompt": "Match French courtesies with English:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Merci beaucoup",
+          "english": "Thank you very much"
+        },
+        {
+          "native": "De rien",
+          "english": "You're welcome"
+        },
+        {
+          "native": "Pardon / Excusez-moi",
+          "english": "Excuse me / Sorry"
+        },
+        {
+          "native": "À bientôt",
+          "english": "See you soon"
+        }
+      ],
+      "explanation": "'Merci' is answered with 'De rien' (or more politely 'Je vous en prie'). 'Pardon' and 'Excusez-moi' both get attention or apologise."
+    },
+    {
+      "id": "fr-u1-l2-q6",
+      "type": "multiple_choice",
+      "prompt": "How do you politely ask 'How are you?' to an adult stranger or professor?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Comment allez-vous ?",
+        "Ça va ?",
+        "Comment vas-tu ?",
+        "Quoi de neuf ?"
+      ],
+      "correctAnswer": "Comment allez-vous ?",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Comment allez-vous ?' uses the formal 'vous' to show respect."
+    },
+    {
+      "id": "fr-u1-l2-q7",
+      "type": "audio_listen",
+      "prompt": "What does this response express?",
+      "phrase": "Ça va bien, merci !",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "I'm doing well, thank you!",
+        "I am very tired",
+        "No, I disagree",
+        "Where are you going?"
+      ],
+      "correctAnswer": "I'm doing well, thank you!",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ça va bien, merci !' means 'I am doing well, thank you!'."
+    },
+    {
+      "id": "fr-u1-l2-q8",
+      "type": "scramble",
+      "prompt": "Put together: 'Very good, thank you, and you?'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Très",
+        "bien,",
+        "merci,",
+        "et",
+        "vous ?"
+      ],
+      "correctTokens": [
+        "Très",
+        "bien,",
+        "merci,",
+        "et",
+        "vous ?"
+      ],
+      "pairs": [],
+      "explanation": "'Très bien, merci, et vous ?' is a polite reply."
+    },
+    {
+      "id": "fr-u1-l2-q9",
+      "type": "multiple_choice",
+      "prompt": "When parting from someone in the afternoon, which wish is most appropriate?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Bonne journée !",
+        "Bonne nuit !",
+        "Bon appétit !",
+        "Joyeux Noël !"
+      ],
+      "correctAnswer": "Bonne journée !",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Bonne journée !' means 'Have a good day!'."
+    },
+    {
+      "id": "fr-u1-l2-q10",
+      "type": "audio_listen",
+      "prompt": "Listen to the farewell phrase. What does it mean?",
+      "phrase": "Au revoir et à bientôt !",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Goodbye and see you soon!",
+        "Good evening and welcome!",
+        "Excuse me please!",
+        "Hello my friend!"
+      ],
+      "correctAnswer": "Goodbye and see you soon!",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Au revoir et à bientôt !' translates to 'Goodbye and see you soon!'."
+    },
+    {
+      "id": "fr-u1-l2-q11",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Passez une excellente ___ ! (Have a great evening!)",
+      "missingWord": "soirée",
+      "options": [
+        "soirée",
+        "nuit",
+        "matin",
+        "semaine"
+      ],
+      "correctAnswer": "soirée",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Bonne soirée' or 'une excellente soirée' wishes a good evening."
+    },
+    {
+      "id": "fr-u1-l2-q12",
+      "type": "multiple_choice",
+      "prompt": "What is the difference between 'Tu' and 'Vous' in French?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'Tu' is informal (friends, children, family); 'Vous' is polite/formal or plural",
+        "'Tu' is only for women; 'Vous' is for men",
+        "'Tu' is used in the morning; 'Vous' at night",
+        "They are completely interchangeable in all contexts"
+      ],
+      "correctAnswer": "'Tu' is informal (friends, children, family); 'Vous' is polite/formal or plural",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Using 'vous' with strangers, elders, and professionals shows essential respect (vouvoiement)."
+    },
+    {
+      "id": "fr-u1-l2-q13",
+      "type": "matching",
+      "prompt": "Match the farewell expressions:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "À plus tard",
+          "english": "See you later"
+        },
+        {
+          "native": "À demain",
+          "english": "See you tomorrow"
+        },
+        {
+          "native": "À tout à l'heure",
+          "english": "See you in a little while"
+        },
+        {
+          "native": "Bon week-end",
+          "english": "Have a good weekend"
+        }
+      ],
+      "explanation": "'À' + a time word makes a goodbye: à demain (tomorrow), à plus tard (later), à tout à l'heure (in a little while)."
+    },
+    {
+      "id": "fr-u1-l2-q14",
+      "type": "audio_listen",
+      "prompt": "Listen to the phrase. In what context is 'Je vous en prie' used?",
+      "phrase": "Je vous en prie",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "As a courteous formal response to 'Merci' (You're welcome)",
+        "To order food in a restaurant",
+        "To apologize for spilling water",
+        "To ask what time it is"
+      ],
+      "correctAnswer": "As a courteous formal response to 'Merci' (You're welcome)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Je vous en prie' (formal) or 'Je t'en prie' (informal) is a refined way to say 'You are very welcome'."
+    },
+    {
+      "id": "fr-u1-l2-q15",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Pardon madame, ___ -moi de vous déranger.",
+      "missingWord": "excusez",
+      "options": [
+        "excusez",
+        "merci",
+        "bonjour",
+        "salut"
+      ],
+      "correctAnswer": "excusez",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Excusez-moi' means 'Excuse me'."
+    },
+    {
+      "id": "fr-u1-l2-q16",
+      "type": "scramble",
+      "prompt": "Assemble: 'S'il vous plaît, monsieur'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "S'il",
+        "vous",
+        "plaît,",
+        "monsieur"
+      ],
+      "correctTokens": [
+        "S'il",
+        "vous",
+        "plaît,",
+        "monsieur"
+      ],
+      "pairs": [],
+      "explanation": "'S'il vous plaît, monsieur' means 'Please, sir'."
+    },
+    {
+      "id": "fr-u1-l2-q17",
+      "type": "multiple_choice",
+      "prompt": "What is the traditional French physical greeting among friends and relatives called?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "La bise (kisses on the cheek)",
+        "Une poignée de main (a handshake)",
+        "Une accolade (a hug)",
+        "Un signe de tête (a nod)"
+      ],
+      "correctAnswer": "La bise (kisses on the cheek)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Friends and family greet each other with 'la bise'. In professional situations, a handshake is normal."
+    },
+    {
+      "id": "fr-u1-l2-q18",
+      "type": "audio_listen",
+      "prompt": "How is 'Comment vas-tu ?' used compared to 'Comment allez-vous ?'?",
+      "phrase": "Comment vas-tu ?",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "It is informal, addressed to a friend or child",
+        "It is formal, addressed to a boss",
+        "It is plural, addressed to a group",
+        "It is used only in emails"
+      ],
+      "correctAnswer": "It is informal, addressed to a friend or child",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Comment vas-tu ?' uses the informal pronoun 'tu'."
+    },
+    {
+      "id": "fr-u1-l2-q19",
+      "type": "matching",
+      "prompt": "Match the polite social titles:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Monsieur (M.)",
+          "english": "Mister / Sir"
+        },
+        {
+          "native": "Madame (Mme)",
+          "english": "Madam / Mrs."
+        },
+        {
+          "native": "Mademoiselle (Mlle)",
+          "english": "Miss (young woman)"
+        },
+        {
+          "native": "Docteur (Dr)",
+          "english": "Doctor"
+        }
+      ],
+      "explanation": "Use 'Monsieur' and 'Madame' with strangers, even without a name: 'Bonjour, Madame.' 'Mademoiselle' is now rare on official forms."
+    },
+    {
+      "id": "fr-u1-l2-q20",
+      "type": "multiple_choice",
+      "prompt": "When someone says 'Merci beaucoup', which of the following is NOT an appropriate reply?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Au revoir !",
+        "De rien.",
+        "Je vous en prie.",
+        "Il n'y a pas de quoi."
+      ],
+      "correctAnswer": "Au revoir !",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Au revoir' means goodbye, whereas 'De rien', 'Je vous en prie', and 'Il n'y a pas de quoi' all mean you're welcome."
+    }
+  ]
+}

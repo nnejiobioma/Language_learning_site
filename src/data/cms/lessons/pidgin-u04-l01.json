@@ -1,0 +1,431 @@
+{
+  "language": "pidgin",
+  "unit": "p-unit-4",
+  "order": 1,
+  "id": "p-u4-l1",
+  "title": "Lesson 1: Directional Serial Verbs (Take... Come/Go)",
+  "description": "Master multi-verb serial sequences expressing transfer and movement: Take... Come ('bring'), Carry... Go ('take away'), and Run... Enter ('run into').",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "p-u4-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "What is a Serial Verb Construction (SVC) in Nigerian Pidgin?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Two or more verbs chained together in a single clause under one subject without conjunctions",
+        "A sentence with multiple commas and exclamation marks",
+        "A list of irregular Latin verbs",
+        "A verb followed by five adverbs"
+      ],
+      "correctAnswer": "Two or more verbs chained together in a single clause under one subject without conjunctions",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Inherited from West African languages (Niger-Congo substrate), SVCs combine verbs like 'take', 'come', 'go', and 'give' into a single conceptual predicate."
+    },
+    {
+      "id": "p-u4-l1-q2",
+      "type": "multiple_choice",
+      "prompt": "How do you say 'Bring that book here' using an SVC with 'take' and 'come'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'Take dat book come' or 'Take dat book come give me'",
+        "'Bring book to here please'",
+        "'Carrying book to me'",
+        "'Take and come the book'"
+      ],
+      "correctAnswer": "'Take dat book come' or 'Take dat book come give me'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Take [object] come' is the classic SVC structure replacing the single English verb 'bring'."
+    },
+    {
+      "id": "p-u4-l1-q3",
+      "type": "multiple_choice",
+      "prompt": "What does 'Carry am go' mean in everyday Pidgin?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'Take it away' / 'Remove it to another location'",
+        "'Bring it here immediately'",
+        "'Drop it on the ground'",
+        "'Look at it carefully'"
+      ],
+      "correctAnswer": "'Take it away' / 'Remove it to another location'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Carry [object] go' denotes movement away from the speaker ('take away')."
+    },
+    {
+      "id": "p-u4-l1-q4",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: '_____ (Take) the water come make I drink.'",
+      "phrase": "",
+      "sentence": "___ (Take) the water come make I drink.",
+      "missingWord": "Take",
+      "options": [
+        "Take",
+        "Bring",
+        "Hold",
+        "Fling"
+      ],
+      "correctAnswer": "Take",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Take [item] come' introduces the object in a directional SVC."
+    },
+    {
+      "id": "p-u4-l1-q5",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: 'The boy run _____ (enter) inside the room.'",
+      "phrase": "",
+      "sentence": "The boy run ___ (enter) inside the room.",
+      "missingWord": "enter",
+      "options": [
+        "enter",
+        "go-to",
+        "in",
+        "reach"
+      ],
+      "correctAnswer": "enter",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Run enter' chains the manner of motion ('run') with entry ('enter')."
+    },
+    {
+      "id": "p-u4-l1-q6",
+      "type": "multiple_choice",
+      "prompt": "How does standard media Pidgin translate 'See how this video makes the story of Jesus real to us'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'See how this video take make the story about Jesus life dey real to us'",
+        "'Look as video make Jesus real'",
+        "'Video doing Jesus life real'",
+        "'See the television story of Jesus'"
+      ],
+      "correctAnswer": "'See how this video take make the story about Jesus life dey real to us'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Standard media Pidgin: 'See how this sweet video take make the story about Jesus Christ life dey real to us' ('take make' = instrumental causation)."
+    },
+    {
+      "id": "p-u4-l1-q7",
+      "type": "multiple_choice",
+      "prompt": "What does the SVC 'E fly pass over the fence' signify?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "It flew completely over the fence",
+        "It stopped before the fence",
+        "It broke the fence down",
+        "It perched on the fence"
+      ],
+      "correctAnswer": "It flew completely over the fence",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Fly pass' combines manner ('fly') with spatial traversal ('pass')."
+    },
+    {
+      "id": "p-u4-l1-q8",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: 'Pack all these plate _____ (go) kitchen.'",
+      "phrase": "",
+      "sentence": "Pack all these plate ___ (go) kitchen.",
+      "missingWord": "go",
+      "options": [
+        "go",
+        "to",
+        "at",
+        "reach"
+      ],
+      "correctAnswer": "go",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Pack [items] go [place]' combines collecting with directional movement."
+    },
+    {
+      "id": "p-u4-l1-q9",
+      "type": "multiple_choice",
+      "prompt": "In the sentence 'E climb tree fall down', how many verbs form the serial event?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Three verbs ('climb', 'fall', 'down/drop')",
+        "Only one verb",
+        "Two adjectives and a noun",
+        "No verbs at all"
+      ],
+      "correctAnswer": "Three verbs ('climb', 'fall', 'down/drop')",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "A classic narrative SVC depicting climbing followed immediately by falling."
+    },
+    {
+      "id": "p-u4-l1-q10",
+      "type": "multiple_choice",
+      "prompt": "How do you translate 'He escaped by running into the bush'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'Im run enter bush'",
+        "'He ran inside bush'",
+        "'He runned to the bush'",
+        "'Bush ran him'"
+      ],
+      "correctAnswer": "'Im run enter bush'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Run enter' is the standard directional serial compound."
+    },
+    {
+      "id": "p-u4-l1-q11",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: 'Carry the heavy load _____ (come) house.'",
+      "phrase": "",
+      "sentence": "Carry the heavy load ___ (come) house.",
+      "missingWord": "come",
+      "options": [
+        "come",
+        "reach",
+        "towards",
+        "at"
+      ],
+      "correctAnswer": "come",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Carry [object] come' indicates transporting something toward the speaker."
+    },
+    {
+      "id": "p-u4-l1-q12",
+      "type": "multiple_choice",
+      "prompt": "Can you put the English conjunction 'and' between verbs in an authentic SVC?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "No, true serial verbs occur without 'and' ('Take am come', not 'Take am and come')",
+        "Yes, 'and' must always be inserted between every word",
+        "Only when speaking to older people",
+        "Yes, but only in questions"
+      ],
+      "correctAnswer": "No, true serial verbs occur without 'and' ('Take am come', not 'Take am and come')",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Serial verbs directly juxtapose bare verb stems without coordinating conjunctions."
+    },
+    {
+      "id": "p-u4-l1-q13",
+      "type": "multiple_choice",
+      "prompt": "What does 'Wetin make you do am?' mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'What caused / made you do it?'",
+        "'Where did you do it?'",
+        "'Who helped you do it?'",
+        "'When will you do it?'"
+      ],
+      "correctAnswer": "'What caused / made you do it?'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Make you do am' is a causative SVC sequence."
+    },
+    {
+      "id": "p-u4-l1-q14",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: 'Na your word _____ (caused) me happy.'",
+      "phrase": "",
+      "sentence": "Na your word ___ (caused) me happy.",
+      "missingWord": "take make",
+      "options": [
+        "take make",
+        "bring make",
+        "send make",
+        "carry do"
+      ],
+      "correctAnswer": "take make",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Take make' is the standard instrumental-causative SVC in Nigerian Pidgin (West Africa)."
+    },
+    {
+      "id": "p-u4-l1-q15",
+      "type": "scramble",
+      "prompt": "Arrange the words to say: 'Take that chair and bring it here for me.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "me",
+        "chair",
+        "come",
+        "dat",
+        "Take",
+        "give"
+      ],
+      "correctTokens": [
+        "Take",
+        "dat",
+        "chair",
+        "come",
+        "give",
+        "me"
+      ],
+      "pairs": [],
+      "explanation": "Quintessential triple-verb SVC: 'Take... come... give me'."
+    },
+    {
+      "id": "p-u4-l1-q16",
+      "type": "scramble",
+      "prompt": "Arrange the words to say: 'The dog ran and entered the kitchen.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "kitchen",
+        "The",
+        "enter",
+        "run",
+        "dog"
+      ],
+      "correctTokens": [
+        "The",
+        "dog",
+        "run",
+        "enter",
+        "kitchen"
+      ],
+      "pairs": [],
+      "explanation": "'The dog run enter kitchen' links motion and direction serially."
+    },
+    {
+      "id": "p-u4-l1-q17",
+      "type": "matching",
+      "prompt": "Match the serial verb construction with its English meaning:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Bring it here",
+          "english": "Take am come"
+        },
+        {
+          "native": "Take it away",
+          "english": "Carry am go"
+        },
+        {
+          "native": "Dash inside",
+          "english": "Run enter"
+        },
+        {
+          "native": "Leap across",
+          "english": "Jump cross"
+        }
+      ],
+      "explanation": "Core directional serial verb pairs."
+    },
+    {
+      "id": "p-u4-l1-q18",
+      "type": "matching",
+      "prompt": "Match the SVC sentence to its communicative goal:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Hand me the reading book",
+          "english": "Take book come give me"
+        },
+        {
+          "native": "Dispose of the trash",
+          "english": "Carry dirt throway"
+        },
+        {
+          "native": "Ascend to the ceiling",
+          "english": "Climb ladder reach roof"
+        },
+        {
+          "native": "Travel by vehicle to trade",
+          "english": "Drive motor go market"
+        }
+      ],
+      "explanation": "Complex task serialization in everyday life."
+    },
+    {
+      "id": "p-u4-l1-q19",
+      "type": "audio_listen",
+      "prompt": "Listen to the audio text: 'Take that cup of water come give your grandmama.' What instruction is given?",
+      "phrase": "Take that cup of water come give your grandmama.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Bring that cup of water to your grandmother",
+        "Drink the water before grandmother arrives",
+        "Pour the water on the floor outside",
+        "Sell the cup at the market"
+      ],
+      "correctAnswer": "Bring that cup of water to your grandmother",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Take... come give...' instructs transferring the item to grandmother."
+    },
+    {
+      "id": "p-u4-l1-q20",
+      "type": "audio_listen",
+      "prompt": "Listen to the audio text: 'The thief run commot jump enter bus.' How did the thief escape?",
+      "phrase": "The thief run commot jump enter bus.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Ran out, leaped, and boarded a bus",
+        "Walked calmly into a store",
+        "Sat down on the roadside",
+        "Drove away in a private car"
+      ],
+      "correctAnswer": "Ran out, leaped, and boarded a bus",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Chained motion SVC: 'run commot' (ran out) + 'jump enter bus' (leaped into a bus)."
+    }
+  ]
+}

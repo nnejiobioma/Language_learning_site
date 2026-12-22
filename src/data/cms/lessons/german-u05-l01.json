@@ -1,0 +1,204 @@
+{
+  "language": "german",
+  "unit": "de-unit-5",
+  "order": 1,
+  "id": "de-u5-l1",
+  "title": "Lesson 5.1: Termine auf dem Amt (Anmeldung & Ausländerbehörde)",
+  "description": "Wohnsitz anmelden beim Bürgeramt, Meldebestätigung, Aufenthaltstitel verlängern, Missverständnisse aufklären.",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "de-u5-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "Was ist die gesetzliche 'Wohnsitzanmeldung' in Deutschland?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Die Pflicht, sich innerhalb von zwei Wochen nach dem Umzug beim Bürgeramt anzumelden",
+        "Die Pflicht, sich innerhalb von drei Monaten beim Finanzamt anzumelden",
+        "Ein freiwilliger Eintrag ins Wählerverzeichnis",
+        "Die Anmeldung des Strom- und Gasanschlusses bei den Stadtwerken"
+      ],
+      "correctAnswer": "Die Pflicht, sich innerhalb von zwei Wochen nach dem Umzug beim Bürgeramt anzumelden",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Nach dem Bundesmeldegesetz muss sich jeder Bürger innerhalb von 14 Tagen nach Bezug einer neuen Wohnung beim örtlichen Bürgeramt/Einwohnermeldeamt anmelden."
+    },
+    {
+      "id": "de-u5-l1-q2",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Für die Anmeldung beim Bürgeramt benötigen Sie die ___ vom Vermieter.",
+      "missingWord": "Wohnungsgeberbestätigung",
+      "options": [
+        "Wohnungsgeberbestätigung",
+        "Gehaltsabrechnung",
+        "Steuererklärung",
+        "Geburtsurkunde"
+      ],
+      "correctAnswer": "Wohnungsgeberbestätigung",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Die 'Wohnungsgeberbestätigung' (Vermieterbescheinigung) ist das amtliche Formular, in dem der Vermieter den Einzug schriftlich bestätigt."
+    },
+    {
+      "id": "de-u5-l1-q3",
+      "type": "matching",
+      "prompt": "Ordnen Sie die Nebensatz-Konjunktionen ihren Bedeutungen zu:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "weil",
+          "english": "Kausal (Grund: 'weil ich einen Termin habe')"
+        },
+        {
+          "native": "obwohl",
+          "english": "Konzessiv (Gegengrund: 'obwohl es regnet')"
+        },
+        {
+          "native": "wenn",
+          "english": "Konditional / Temporal (Bedingung: 'wenn Sie Zeit haben')"
+        },
+        {
+          "native": "dass",
+          "english": "Inhaltssatz (Aussage: 'Ich weiß, dass...')"
+        }
+      ],
+      "explanation": "weil nennt einen Grund, obwohl einen Gegengrund, wenn eine Bedingung oder Zeit, dass leitet einen Inhaltssatz ein. In allen vier Nebensätzen steht das konjugierte Verb am Ende."
+    },
+    {
+      "id": "de-u5-l1-q4",
+      "type": "scramble",
+      "prompt": "Bauen Sie den Nebensatz mit 'weil' (finites Verb ganz am Ende!):",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Ich",
+        "gehe",
+        "zum",
+        "Amt,",
+        "weil",
+        "ich",
+        "meinen",
+        "Pass",
+        "verlängern",
+        "muss."
+      ],
+      "correctTokens": [
+        "Ich",
+        "gehe",
+        "zum",
+        "Amt,",
+        "weil",
+        "ich",
+        "meinen",
+        "Pass",
+        "verlängern",
+        "muss."
+      ],
+      "pairs": [],
+      "explanation": "In untergeordneten Nebensätzen mit 'weil' rückt das konjugierte Verb ('muss') an die allerletzte Satzstelle."
+    },
+    {
+      "id": "de-u5-l1-q5",
+      "type": "multiple_choice",
+      "prompt": "Wo steht das finite (konjugierte) Verb in einem deutschen Nebensatz mit 'dass' oder 'obwohl'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Ganz am Ende des Nebensatzes",
+        "Auf Position 2 wie im Hauptsatz",
+        "Direkt nach der Konjunktion",
+        "Direkt nach dem Subjekt"
+      ],
+      "correctAnswer": "Ganz am Ende des Nebensatzes",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Subordinierende Konjunktionen (weil, dass, obwohl, wenn, als) verbannen das konjugierte Verb ans Satzende (Verbletztstellung)."
+    },
+    {
+      "id": "de-u5-l1-q6",
+      "type": "audio_listen",
+      "prompt": "Hören Sie die Sachbearbeiterin bei der Ausländerbehörde. Welche Unterlage fehlt?",
+      "phrase": "Ihr Antrag ist fast vollständig, aber uns fehlt noch der aktuelle Gehaltsnachweis Ihres Arbeitgebers.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Der aktuelle Gehaltsnachweis des Arbeitgebers",
+        "Der Arbeitsvertrag",
+        "Ein aktuelles biometrisches Passfoto",
+        "Die Meldebescheinigung"
+      ],
+      "correctAnswer": "Der aktuelle Gehaltsnachweis des Arbeitgebers",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Die Beamtin sagt deutlich: 'uns fehlt noch der aktuelle Gehaltsnachweis'."
+    },
+    {
+      "id": "de-u5-l1-q7",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Könnten Sie mir das bitte erklären? Ich habe diesen Bescheid nicht ganz ___.",
+      "missingWord": "verstanden",
+      "options": [
+        "verstanden",
+        "bezahlt",
+        "abgeschickt",
+        "unterschrieben"
+      ],
+      "correctAnswer": "verstanden",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ich habe diesen Bescheid nicht ganz verstanden' passt zur Bitte 'Könnten Sie mir das bitte erklären?'."
+    },
+    {
+      "id": "de-u5-l1-q8",
+      "type": "matching",
+      "prompt": "Ordnen Sie die amtlichen Dokumente ihren Behörden zu:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Meldebescheinigung",
+          "english": "Bürgeramt / Einwohnermeldeamt"
+        },
+        {
+          "native": "Elektronischer Aufenthaltstitel (eAT)",
+          "english": "Ausländerbehörde"
+        },
+        {
+          "native": "Steuererklärung",
+          "english": "Finanzamt"
+        },
+        {
+          "native": "Bürgergeld-Bescheid",
+          "english": "Jobcenter"
+        }
+      ],
+      "explanation": "Die Steuer-Identifikationsnummer vergibt übrigens nicht das Finanzamt, sondern das Bundeszentralamt für Steuern; sie kommt nach der ersten Anmeldung automatisch per Post."
+    }
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "language": "swedish",
+  "unit": "sv-unit-2",
+  "order": 4,
+  "id": "sv-u1-l8",
+  "title": "Lesson 2.4: SFI Course D Standard National Examination",
+  "description": "Nationella provet i SFI Kurs D (SeQF 3 / CEFR B1). Formell skriftlig produktion (reklamation, insändare, argumenterande brev) och muntlig interaktion.",
+  "xp": 30,
+  "questions": [
+    {
+      "id": "sv-u1-l8-q1",
+      "type": "multiple_choice",
+      "prompt": "Vilken texttyp är vanligast på Skrivdelen i nationella provet för SFI Kurs D?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Ett formellt brev (reklamation, ansökan) eller en argumenterande insändare",
+        "En personlig dagboksanteckning",
+        "En sammanfattning av en skönlitterär bok",
+        "En dikt eller berättelse"
+      ],
+      "correctAnswer": "Ett formellt brev (reklamation, ansökan) eller en argumenterande insändare",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Kurs D prövar förmågan att argumentera, motivera sin åsikt och anpassa språket till mottagaren i formella sammanhang."
+    },
+    {
+      "id": "sv-u1-l8-q2",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Jag skriver till er för att ___ på en felaktig faktura som jag mottog i fredags.",
+      "missingWord": "reklamera",
+      "options": [
+        "reklamera",
+        "reklamerade",
+        "reklamation",
+        "reklamerar"
+      ],
+      "correctAnswer": "reklamera",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Efter preposition + att ('för att') står verbet i infinitiv: 'för att reklamera'."
+    },
+    {
+      "id": "sv-u1-l8-q3",
+      "type": "scramble",
+      "prompt": "Ordna den formella inledningen på en insändare till tidningen:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Jag",
+        "anser",
+        "att",
+        "busstrafiken",
+        "i",
+        "kommunen",
+        "måste",
+        "förbättras."
+      ],
+      "correctTokens": [
+        "Jag",
+        "anser",
+        "att",
+        "busstrafiken",
+        "i",
+        "kommunen",
+        "måste",
+        "förbättras."
+      ],
+      "pairs": [],
+      "explanation": "'Jag anser att...' är en utmärkt tesformulering i en argumenterande text."
+    },
+    {
+      "id": "sv-u1-l8-q4",
+      "type": "matching",
+      "prompt": "Para ihop argumenterande textbindare med deras funktion:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "För det första / För det andra",
+          "english": "Strukturerar och ordnar argument i nummerföljd"
+        },
+        {
+          "native": "Dessutom / Ytterligare en aspekt är",
+          "english": "Lägger till ytterligare ett stödjande argument"
+        },
+        {
+          "native": "Å ena sidan... å andra sidan",
+          "english": "Belyser en fråga från två kontrasterande perspektiv"
+        },
+        {
+          "native": "Sammanfattningsvis vill jag betona",
+          "english": "Avrundar och förstärker huvudtesen i slutsatsen"
+        }
+      ],
+      "explanation": "För det första/andra ordnar argumenten, dessutom lägger till, å ena sidan … å andra sidan väger perspektiv mot varandra och sammanfattningsvis avrundar texten."
+    },
+    {
+      "id": "sv-u1-l8-q5",
+      "type": "multiple_choice",
+      "prompt": "Hur bedöms den muntliga delen (delprov Tala) i SFI Kurs D?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Eleven samtalar i par eller grupp om ett givet ämne; flyt, ordförråd och samspel bedöms",
+        "Eleven håller ett förberett tal på tio minuter",
+        "Eleven läser en text högt och bedöms på uttalet",
+        "Eleven svarar skriftligt på frågor om ett samtal"
+      ],
+      "correctAnswer": "Eleven samtalar i par eller grupp om ett givet ämne; flyt, ordförråd och samspel bedöms",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Skolverkets bedömningsmatris betonar förmågan att föra samtalet framåt, ställa följdfrågor och motivera ståndpunkter."
+    },
+    {
+      "id": "sv-u1-l8-q6",
+      "type": "audio_listen",
+      "prompt": "Lyssna på provledarens instruktion och notera skrivtiden:",
+      "phrase": "Välkomna till delprov Skriva i SFI Kurs D. Ni har sammanlagt två timmar på er att läsa instruktionen, skriva ert textutkast och renskriva den slutliga texten.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Två timmar för att läsa, skriva utkast och renskriva",
+        "En timme för att läsa och skriva",
+        "Två timmar enbart för renskrivning",
+        "Tre timmar inklusive paus"
+      ],
+      "correctAnswer": "Två timmar för att läsa, skriva utkast och renskriva",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Provledaren anger den officiella provtiden på 2 timmar."
+    },
+    {
+      "id": "sv-u1-l8-q7",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Avslutningsvis vill jag be er att ___ felet snarast möjligt.",
+      "missingWord": "åtgärda",
+      "options": [
+        "åtgärda",
+        "åtgärdade",
+        "åtgärdat",
+        "åtgärder"
+      ],
+      "correctAnswer": "åtgärda",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Infinitiv efter 'att': 'att åtgärda felet' (to rectify the error)."
+    },
+    {
+      "id": "sv-u1-l8-q8",
+      "type": "matching",
+      "prompt": "Koppla bedömningskriterierna från Skolverkets matris till deras innebörd:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Kommunikativ funktion",
+          "english": "Passar texten till syftet och mottagaren?"
+        },
+        {
+          "native": "Textbindning och struktur",
+          "english": "Hänger styckena ihop logiskt med sambandsord?"
+        },
+        {
+          "native": "Ordförråd och fraser",
+          "english": "Används ett varierat och precist ordförråd?"
+        },
+        {
+          "native": "Grammatisk korrekthet",
+          "english": "Följs ordföljdsregler, böjningar och tempus?"
+        }
+      ],
+      "explanation": "Matrisen bedömer om texten passar syfte och mottagare, hänger ihop, har ett varierat ordförråd och är grammatiskt korrekt."
+    }
+  ]
+}

@@ -1,0 +1,437 @@
+{
+  "language": "pidgin",
+  "unit": "p-unit-3",
+  "order": 2,
+  "id": "p-u3-l2",
+  "title": "Lesson 2: Possession & Belonging (Get, For, Im)",
+  "description": "Express ownership and possession using the verb 'Get' (to possess), prepositions 'For', possessive pronouns, and 'Own'.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "p-u3-l2-q1",
+      "type": "multiple_choice",
+      "prompt": "How does Nigerian Pidgin express 'to have' or 'to possess'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Using the verb 'get' ('I get money', 'We get Bible')",
+        "Using the verb 'hold' only",
+        "Using 'have-gotten'",
+        "Using 'is with'"
+      ],
+      "correctAnswer": "Using the verb 'get' ('I get money', 'We get Bible')",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Get' is the standard verb of possession (e.g. standard media: 'For this website, we de get Bible, we still get different-different book')."
+    },
+    {
+      "id": "p-u3-l2-q2",
+      "type": "multiple_choice",
+      "prompt": "How do you say 'This car belongs to me' or 'This is my own car'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'Na my own car be dis' or 'Dis car na my own'",
+        "'This car is owning me'",
+        "'I am the car's ownering'",
+        "'Car mine this'"
+      ],
+      "correctAnswer": "'Na my own car be dis' or 'Dis car na my own'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Na my own' or possessive 'my own [noun]' asserts exclusive ownership."
+    },
+    {
+      "id": "p-u3-l2-q3",
+      "type": "multiple_choice",
+      "prompt": "How is 'his book' or 'her book' expressed in Nigerian Pidgin?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'Im book' or 'E book'",
+        "'His-her book'",
+        "'Book of him'",
+        "'Its book'"
+      ],
+      "correctAnswer": "'Im book' or 'E book'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Pre-nominal 'Im' or 'E' functions as the gender-neutral possessive determiner."
+    },
+    {
+      "id": "p-u3-l2-q4",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: 'We still _____ (have) different-different book for study.'",
+      "phrase": "",
+      "sentence": "We still ___ (have) different-different book for study.",
+      "missingWord": "get",
+      "options": [
+        "get",
+        "hold",
+        "take",
+        "carry"
+      ],
+      "correctAnswer": "get",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Standard media Pidgin: 'we still get different-different book and you fit use-am for study'."
+    },
+    {
+      "id": "p-u3-l2-q5",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: 'Dat house na for _____ (him/her).'",
+      "phrase": "",
+      "sentence": "Dat house na for ___ (him/her).",
+      "missingWord": "im",
+      "options": [
+        "im",
+        "am",
+        "he",
+        "dem-own"
+      ],
+      "correctAnswer": "im",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Na for im' = It belongs to him/her."
+    },
+    {
+      "id": "p-u3-l2-q6",
+      "type": "multiple_choice",
+      "prompt": "What does 'I no get wahala' mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'I have no problems / I have no trouble'",
+        "'I am causing trouble'",
+        "'I bought trouble at the market'",
+        "'Trouble has arrived'"
+      ],
+      "correctAnswer": "'I have no problems / I have no trouble'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'No get wahala' = do not have any trouble."
+    },
+    {
+      "id": "p-u3-l2-q7",
+      "type": "multiple_choice",
+      "prompt": "How do you say 'Whose book is this?' in Nigerian Pidgin?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'Who get this book?' or 'Na who get this book?'",
+        "'Whose this book is?'",
+        "'Book of whom?'",
+        "'Who be the book?'"
+      ],
+      "correctAnswer": "'Who get this book?' or 'Na who get this book?'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Who get [object]?' literally translates 'Who possesses / owns [object]?'."
+    },
+    {
+      "id": "p-u3-l2-q8",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: 'Na _____ (who) get this motor wey park here?'",
+      "phrase": "",
+      "sentence": "Na ___ (who) get this motor wey park here?",
+      "missingWord": "who",
+      "options": [
+        "who",
+        "wetin",
+        "wia",
+        "which"
+      ],
+      "correctAnswer": "who",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Na who get...' asks 'Who owns...'."
+    },
+    {
+      "id": "p-u3-l2-q9",
+      "type": "multiple_choice",
+      "prompt": "How do you express 'our meetings' in standard Pidgin?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'Our meeting' or 'Our meeting dem'",
+        "'Us meeting'",
+        "'We own meeting'",
+        "'Meeting of us'"
+      ],
+      "correctAnswer": "'Our meeting' or 'Our meeting dem'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Standard community Pidgin: 'Learn about wetin we de do for our meetings'."
+    },
+    {
+      "id": "p-u3-l2-q10",
+      "type": "multiple_choice",
+      "prompt": "What does 'Mind your own business' translate to in common Pidgin idiom?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'Face your own work' or 'Face your lane'",
+        "'Look your eye'",
+        "'Chop your business'",
+        "'Carry your feet go'"
+      ],
+      "correctAnswer": "'Face your own work' or 'Face your lane'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Face your lane' or 'face your own work' means mind your personal affairs."
+    },
+    {
+      "id": "p-u3-l2-q11",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: 'Every person get _____ (their own) talent.'",
+      "phrase": "",
+      "sentence": "Every person get ___ (their own) talent.",
+      "missingWord": "im own",
+      "options": [
+        "im own",
+        "dem own",
+        "its",
+        "am own"
+      ],
+      "correctAnswer": "im own",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Im own' refers to an individual's personal possession."
+    },
+    {
+      "id": "p-u3-l2-q12",
+      "type": "multiple_choice",
+      "prompt": "What does 'E get sense' mean when describing a person?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "He/She is intelligent, wise, and sensible",
+        "He has five sensory organs",
+        "He has lost his way",
+        "He is very stubborn"
+      ],
+      "correctAnswer": "He/She is intelligent, wise, and sensible",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Get sense' is high praise denoting intellect, common sense, and prudence."
+    },
+    {
+      "id": "p-u3-l2-q13",
+      "type": "multiple_choice",
+      "prompt": "How do you say 'Their house is big'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Dem house big",
+        "House of dem big",
+        "Dem is house big",
+        "Big house dem"
+      ],
+      "correctAnswer": "Dem house big",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Dem before a noun = their: dem house (their house). Adjectives work like verbs, so no 'is' is needed: dem house big."
+    },
+    {
+      "id": "p-u3-l2-q14",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: 'Check the different parts wey this phone ___.' (has)",
+      "phrase": "",
+      "sentence": "Check the different parts wey this phone ___.",
+      "missingWord": "get",
+      "options": [
+        "get",
+        "hold",
+        "take",
+        "sabi"
+      ],
+      "correctAnswer": "get",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Get' = to have: wey this phone get = that this phone has."
+    },
+    {
+      "id": "p-u3-l2-q15",
+      "type": "scramble",
+      "prompt": "Arrange the words to say: 'Who owns all this money on the table?'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "get",
+        "money",
+        "Na",
+        "table?",
+        "all",
+        "dis",
+        "who",
+        "for"
+      ],
+      "correctTokens": [
+        "Na",
+        "who",
+        "get",
+        "all",
+        "dis",
+        "money",
+        "for",
+        "table?"
+      ],
+      "pairs": [],
+      "explanation": "'Na who get all dis money for table?' forms the natural possessive inquiry."
+    },
+    {
+      "id": "p-u3-l2-q16",
+      "type": "scramble",
+      "prompt": "Arrange the words to say: 'This house belongs to our family.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "for",
+        "our",
+        "house",
+        "na",
+        "Dis",
+        "family"
+      ],
+      "correctTokens": [
+        "Dis",
+        "house",
+        "na",
+        "for",
+        "our",
+        "family"
+      ],
+      "pairs": [],
+      "explanation": "'Dis house na for our family' establishes possessive attribution."
+    },
+    {
+      "id": "p-u3-l2-q17",
+      "type": "matching",
+      "prompt": "Match the possessive construction with its meaning:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "It is mine",
+          "english": "Na my own"
+        },
+        {
+          "native": "It is yours",
+          "english": "Na your own"
+        },
+        {
+          "native": "It is his / hers",
+          "english": "Na im own"
+        },
+        {
+          "native": "It is ours",
+          "english": "Na our own"
+        }
+      ],
+      "explanation": "Independent possessive pronoun forms using 'own'."
+    },
+    {
+      "id": "p-u3-l2-q18",
+      "type": "matching",
+      "prompt": "Match the 'get' idiom to its English translation:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Be wise and prudent",
+          "english": "Get sense"
+        },
+        {
+          "native": "Be persuasive / talkative",
+          "english": "Get mouth"
+        },
+        {
+          "native": "Be lucky / fortunate",
+          "english": "Get head"
+        },
+        {
+          "native": "Have prestige / high status",
+          "english": "Get level"
+        }
+      ],
+      "explanation": "Somatic and social idioms formed with the verb 'get'."
+    },
+    {
+      "id": "p-u3-l2-q19",
+      "type": "audio_listen",
+      "prompt": "Listen: 'For this market, we get rice and we still get beans.' What does the market have?",
+      "phrase": "For this market, we get rice and we still get beans.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Rice and beans",
+        "Only rice",
+        "Rice, but no more beans",
+        "Beans, but no rice"
+      ],
+      "correctAnswer": "Rice and beans",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Still = also: we still get beans = we also have beans."
+    },
+    {
+      "id": "p-u3-l2-q20",
+      "type": "audio_listen",
+      "prompt": "Listen to the audio text: 'That big motor na my brother own.' Whose car is it?",
+      "phrase": "That big motor na my brother own.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "It belongs to the speaker's brother",
+        "It belongs to the taxi company",
+        "The speaker found it on the road",
+        "It belongs to the village chief"
+      ],
+      "correctAnswer": "It belongs to the speaker's brother",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Na my brother own' = It is my brother's property."
+    }
+  ]
+}

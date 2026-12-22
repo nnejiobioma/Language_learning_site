@@ -1,0 +1,202 @@
+{
+  "language": "portuguese",
+  "unit": "pt-unit-5",
+  "order": 5,
+  "id": "pt-u2-l10",
+  "title": "Lesson 5.5: Teste Temático (Review)",
+  "description": "Revisão: um pequeno ensaio expositivo sobre um marco histórico ou ambiental.",
+  "xp": 30,
+  "questions": [
+    {
+      "id": "pt-u5-l5-q1",
+      "type": "multiple_choice",
+      "prompt": "Qual é a estrutura canónica tripartida exigida para uma dissertação ou ensaio expositivo no 3.º Ciclo em Portugal?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Introdução (tema e tese), desenvolvimento (argumentos e exemplos) e conclusão (síntese)",
+        "Introdução (argumentos), desenvolvimento (tese) e conclusão (exemplos)",
+        "Apenas desenvolvimento e conclusão",
+        "Tese, antítese e opinião pessoal sem conclusão"
+      ],
+      "correctAnswer": "Introdução (tema e tese), desenvolvimento (argumentos e exemplos) e conclusão (síntese)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "A estrutura clássica de introdução, desenvolvimento e conclusão é a exigida nos testes e exames."
+    },
+    {
+      "id": "pt-u5-l5-q2",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Na introdução do ensaio, o aluno deve formular com clareza a ___ que irá defender com argumentos ao longo do texto.",
+      "missingWord": "tese",
+      "options": [
+        "tese",
+        "conclusão",
+        "citação",
+        "síntese"
+      ],
+      "correctAnswer": "tese",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "A tese é o ponto de vista que o aluno anuncia na introdução e defende ao longo do texto."
+    },
+    {
+      "id": "pt-u5-l5-q3",
+      "type": "scramble",
+      "prompt": "Ordene a frase de transição para a conclusão analítica:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Em",
+        "suma,",
+        "a",
+        "transição",
+        "energética",
+        "é",
+        "um",
+        "dever",
+        "geracional."
+      ],
+      "correctTokens": [
+        "Em",
+        "suma,",
+        "a",
+        "transição",
+        "energética",
+        "é",
+        "um",
+        "dever",
+        "geracional."
+      ],
+      "pairs": [],
+      "explanation": "'Em suma' é um articulador conclusivo de excelência para sintetizar ensaios temáticos."
+    },
+    {
+      "id": "pt-u5-l5-q4",
+      "type": "matching",
+      "prompt": "Associe as funções dos parágrafos à estrutura do ensaio temático:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Parágrafo 1 (Introdução)",
+          "english": "Contextualização histórica e anúncio da tese"
+        },
+        {
+          "native": "Parágrafo 2 (Argumento 1)",
+          "english": "Apresentação da causa ambiental e dados científicos"
+        },
+        {
+          "native": "Parágrafo 3 (Argumento 2)",
+          "english": "Reflexão sobre as consequências sociais e económicas"
+        },
+        {
+          "native": "Parágrafo 4 (Conclusão)",
+          "english": "Recapitulação crítica e perspetiva de futuro"
+        }
+      ],
+      "explanation": "Um ensaio de quatro parágrafos: contexto e tese, primeiro argumento, segundo argumento, conclusão."
+    },
+    {
+      "id": "pt-u5-l5-q5",
+      "type": "multiple_choice",
+      "prompt": "Para enriquecer o estilo ensaístico num teste formal, o que se deve evitar rigorosamente?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Calão, repetições ('coisa', 'fazer') e abreviaturas ('pq', 'tbm')",
+        "Conectores e sinónimos variados",
+        "Parágrafos bem delimitados",
+        "Vocabulário técnico do tema"
+      ],
+      "correctAnswer": "Calão, repetições ('coisa', 'fazer') e abreviaturas ('pq', 'tbm')",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Num texto formal penalizam-se a linguagem coloquial, as repetições e as abreviaturas das mensagens."
+    },
+    {
+      "id": "pt-u5-l5-q6",
+      "type": "audio_listen",
+      "prompt": "Ouça as instruções da prova e assinale o limite de palavras:",
+      "phrase": "Atenção aos critérios de classificação: a extensão do texto deve situar-se entre cento e quarenta e duzentas palavras. Desvios aos limites de palavras implicam penalizações na nota global.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Entre 140 e 200 palavras",
+        "Entre 120 e 180 palavras",
+        "Entre 200 e 300 palavras",
+        "Pelo menos 140 palavras, sem limite máximo"
+      ],
+      "correctAnswer": "Entre 140 e 200 palavras",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Entre cento e quarenta e duzentas palavras': fora destes limites, a nota é penalizada."
+    },
+    {
+      "id": "pt-u5-l5-q7",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "O aluno utilizou ___ de citação entre aspas para integrar a frase célebre do historiador no seu texto.",
+      "missingWord": "marcas",
+      "options": [
+        "marcas",
+        "regras",
+        "normas",
+        "frases"
+      ],
+      "correctAnswer": "marcas",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "As aspas são marcas gráficas de citação: mostram que as palavras são de outra pessoa."
+    },
+    {
+      "id": "pt-u5-l5-q8",
+      "type": "matching",
+      "prompt": "Ligue os conectores discursivos à sua função na redação do ensaio:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Primeiramente / Em primeiro lugar",
+          "english": "Ordenação do primeiro argumento de peso"
+        },
+        {
+          "native": "Além disso / Acresce que",
+          "english": "Adição cumulativa de um novo dado analítico"
+        },
+        {
+          "native": "Por conseguinte / Deste modo",
+          "english": "Dedução lógica de uma consequência necessária"
+        },
+        {
+          "native": "Em conclusão / Por último",
+          "english": "Remate final e fecho do raciocínio global"
+        }
+      ],
+      "explanation": "Os conectores organizam o ensaio: ordenar (em primeiro lugar), acrescentar (além disso), concluir uma consequência (por conseguinte) e fechar (em conclusão)."
+    }
+  ]
+}

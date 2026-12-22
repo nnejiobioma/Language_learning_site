@@ -1,0 +1,243 @@
+{
+  "language": "spanish",
+  "unit": "es-unit-8",
+  "order": 2,
+  "id": "es-u8-l2",
+  "title": "Lección 2: Tiendas de Ropa, Restaurantes y Reservas Hoteleras",
+  "description": "Aprende el lenguaje de probadores, tallas, pagos en efectivo/tarjeta, pedidos en restaurantes y reservas de alojamiento.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "es-u8-l2-q1",
+      "type": "multiple_choice",
+      "prompt": "In a clothes shop, how do you ask if they have your size?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "¿Tiene este pantalón en la talla 40?",
+        "¿Tiene este pantalón en el número 40?",
+        "¿Cuánto cuesta este pantalón?",
+        "¿Puedo pagar con tarjeta?"
+      ],
+      "correctAnswer": "¿Tiene este pantalón en la talla 40?",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "For clothes, size is 'la talla'. For shoes it's 'el número'. The other questions ask about price and paying."
+    },
+    {
+      "id": "es-u8-l2-q2",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "¿Dónde están los ___ para probarme esta chaqueta?",
+      "missingWord": "probadores",
+      "options": [
+        "probadores",
+        "mostradores",
+        "cajeros",
+        "escaparates"
+      ],
+      "correctAnswer": "probadores",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Los probadores' = the fitting rooms. 'Probarse' = to try on: '¿Puedo probármelo?' = Can I try it on?"
+    },
+    {
+      "id": "es-u8-l2-q3",
+      "type": "matching",
+      "prompt": "Match the hotel words with their English meaning:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Habitación individual",
+          "english": "Single room"
+        },
+        {
+          "native": "Media pensión",
+          "english": "Half board"
+        },
+        {
+          "native": "Pensión completa",
+          "english": "Full board"
+        },
+        {
+          "native": "Dejar la habitación",
+          "english": "To check out"
+        }
+      ],
+      "explanation": "Half board = breakfast and one other meal; full board = all three meals."
+    },
+    {
+      "id": "es-u8-l2-q4",
+      "type": "scramble",
+      "prompt": "Put the words in order to ask for the bill in a restaurant:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Camarero,",
+        "¿nos",
+        "trae",
+        "la",
+        "cuenta,",
+        "por",
+        "favor?"
+      ],
+      "correctTokens": [
+        "Camarero,",
+        "¿nos",
+        "trae",
+        "la",
+        "cuenta,",
+        "por",
+        "favor?"
+      ],
+      "pairs": [],
+      "explanation": "'Camarero, ¿nos trae la cuenta, por favor?' = Waiter, could you bring us the bill, please?"
+    },
+    {
+      "id": "es-u8-l2-q5",
+      "type": "audio_listen",
+      "prompt": "Listen at the hotel reception. What kind of room did the guest book?",
+      "phrase": "Buenas tardes, tenemos una reserva para una habitación doble con vistas al mar.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "A double room with a sea view",
+        "A single room with a sea view",
+        "A double room facing the courtyard",
+        "A twin room with a balcony"
+      ],
+      "correctAnswer": "A double room with a sea view",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "The guest says 'una habitación doble con vistas al mar' = a double room with a sea view."
+    },
+    {
+      "id": "es-u8-l2-q6",
+      "type": "multiple_choice",
+      "prompt": "What do you call the season when shops cut their prices?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Las rebajas",
+        "Las propinas",
+        "Las ofertas de trabajo",
+        "Las facturas"
+      ],
+      "correctAnswer": "Las rebajas",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Las rebajas' = the sales, usually in January and July in Spain. 'Propinas' are tips, 'facturas' are invoices."
+    },
+    {
+      "id": "es-u8-l2-q7",
+      "type": "matching",
+      "prompt": "Match each way of paying with its Spanish expression:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "With notes and coins",
+          "english": "Pagar en efectivo"
+        },
+        {
+          "native": "With a bank card",
+          "english": "Pagar con tarjeta"
+        },
+        {
+          "native": "In monthly payments",
+          "english": "Pagar a plazos"
+        },
+        {
+          "native": "Extra money for the waiter",
+          "english": "Dejar propina"
+        }
+      ],
+      "explanation": "'¿Efectivo o tarjeta?' = Cash or card? is one of the most common questions at a till."
+    },
+    {
+      "id": "es-u8-l2-q8",
+      "type": "scramble",
+      "prompt": "Put the words in order to ask how much something costs:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "¿Cuánto",
+        "cuestan",
+        "estos",
+        "zapatos",
+        "negros?"
+      ],
+      "correctTokens": [
+        "¿Cuánto",
+        "cuestan",
+        "estos",
+        "zapatos",
+        "negros?"
+      ],
+      "pairs": [],
+      "explanation": "'¿Cuánto cuestan estos zapatos negros?' = How much are these black shoes? Plural things take 'cuestan'."
+    },
+    {
+      "id": "es-u8-l2-q9",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Esta falda me queda muy estrecha; necesito una talla más ___.",
+      "missingWord": "grande",
+      "options": [
+        "grande",
+        "pequeña",
+        "cara",
+        "vieja"
+      ],
+      "correctAnswer": "grande",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Me queda muy estrecha' = it's too tight on me, so you need a bigger size: 'una talla más grande'."
+    },
+    {
+      "id": "es-u8-l2-q10",
+      "type": "multiple_choice",
+      "prompt": "In a restaurant you ask '¿Qué nos recomienda de primero?' (What do you recommend as a starter?). What does the waiter say?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Les recomiendo la sopa de marisco de la casa.",
+        "Les recomiendo el flan de postre.",
+        "Aquí tienen la cuenta.",
+        "Lo siento, la cocina está cerrada."
+      ],
+      "correctAnswer": "Les recomiendo la sopa de marisco de la casa.",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Les recomiendo la sopa de marisco' = I recommend the house seafood soup. 'De primero' means the first course, so a dessert ('de postre') doesn't answer the question."
+    }
+  ]
+}

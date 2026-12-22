@@ -1,0 +1,188 @@
+{
+  "language": "french",
+  "unit": "fr-unit-18",
+  "order": 1,
+  "id": "fr-u18-l1",
+  "title": "Lesson 1: Complex Concessions & The Passive Voice",
+  "description": "Utilize 'bien que + subjonctif', 'malgré + nom', 'en revanche', and journalistic passive constructions.",
+  "xp": 35,
+  "questions": [
+    {
+      "id": "fr-u18-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "Which conjunction of opposition takes the Subjonctif mood?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Bien que (although)",
+        "Pourtant (yet)",
+        "Cependant (however)",
+        "Malgré (despite)"
+      ],
+      "correctAnswer": "Bien que (although)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Bien que' always requires the Subjonctif: 'Bien qu'il fasse froid, nous marchons'."
+    },
+    {
+      "id": "fr-u18-l1-q2",
+      "type": "matching",
+      "prompt": "Match French connectors with their precise logical functions:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "En effet",
+          "english": "Indeed / In fact (confirmation)"
+        },
+        {
+          "native": "Néanmoins / Toutefois",
+          "english": "Nevertheless (nuanced contrast)"
+        },
+        {
+          "native": "Par conséquent",
+          "english": "Consequently / Therefore (result)"
+        },
+        {
+          "native": "Malgré ses efforts",
+          "english": "Despite his/her efforts (preposition + noun)"
+        }
+      ],
+      "explanation": "'Néanmoins' and 'toutefois' contrast, 'par conséquent' gives a result, 'en effet' confirms. 'Malgré' is followed by a noun, not a clause."
+    },
+    {
+      "id": "fr-u18-l1-q3",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Bien qu'il ___ tard, nous continuons la réunion.",
+      "missingWord": "soit",
+      "options": [
+        "soit",
+        "est",
+        "sera",
+        "était"
+      ],
+      "correctAnswer": "soit",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Bien que' (although) always takes the subjunctive: bien qu'il soit tard."
+    },
+    {
+      "id": "fr-u18-l1-q4",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "___ la pluie, le match a eu lieu.",
+      "missingWord": "Malgré",
+      "options": [
+        "Malgré",
+        "Bien que",
+        "Pourtant",
+        "Car"
+      ],
+      "correctAnswer": "Malgré",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Malgré' + noun = despite. 'Bien que' would need a verb: bien qu'il pleuve."
+    },
+    {
+      "id": "fr-u18-l1-q5",
+      "type": "multiple_choice",
+      "prompt": "Turn into the passive: 'Le maire a inauguré le musée.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Le musée a été inauguré par le maire.",
+        "Le musée est inauguré par le maire.",
+        "Le musée a inauguré le maire.",
+        "Le musée était inauguré du maire."
+      ],
+      "correctAnswer": "Le musée a été inauguré par le maire.",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Passive = être (in the same tense as the active verb) + participle: a inauguré → a été inauguré. The agent is introduced by 'par'."
+    },
+    {
+      "id": "fr-u18-l1-q6",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'This novel has been translated into twenty languages.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Ce",
+        "roman",
+        "a",
+        "été",
+        "traduit",
+        "en",
+        "vingt",
+        "langues."
+      ],
+      "correctTokens": [
+        "Ce",
+        "roman",
+        "a",
+        "été",
+        "traduit",
+        "en",
+        "vingt",
+        "langues."
+      ],
+      "pairs": [],
+      "explanation": "Passive in the passé composé: a été + participle (traduit), which agrees with the subject."
+    },
+    {
+      "id": "fr-u18-l1-q7",
+      "type": "audio_listen",
+      "prompt": "Listen. What does 'en revanche' show here?",
+      "phrase": "Le projet est intéressant ; en revanche, il coûte très cher.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "A contrast",
+        "A consequence",
+        "A cause",
+        "An example"
+      ],
+      "correctAnswer": "A contrast",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'En revanche' = on the other hand. It contrasts two sides of the same thing."
+    },
+    {
+      "id": "fr-u18-l1-q8",
+      "type": "multiple_choice",
+      "prompt": "Which connector means 'consequently'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Par conséquent",
+        "En revanche",
+        "Néanmoins",
+        "En effet"
+      ],
+      "correctAnswer": "Par conséquent",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Par conséquent' introduces a result. 'En revanche' and 'néanmoins' contrast; 'en effet' confirms."
+    }
+  ]
+}

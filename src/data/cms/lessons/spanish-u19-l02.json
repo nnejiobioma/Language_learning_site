@@ -1,0 +1,249 @@
+{
+  "language": "spanish",
+  "unit": "es-unit-19",
+  "order": 2,
+  "id": "es-u19-l2",
+  "title": "Lección 2: Escritos formales de la vida diaria (reclamaciones, solicitudes y correos)",
+  "description": "Redacta reclamaciones, solicitudes y correos formales con el tono, las fórmulas y la cortesía adecuados.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "es-u19-l2-q1",
+      "type": "multiple_choice",
+      "prompt": "¿Qué fórmula es la más adecuada para iniciar un correo formal a una empresa?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Estimados señores:",
+        "Querida empresa:",
+        "Hola, ¿qué tal?",
+        "Buenas, chicos:"
+      ],
+      "correctAnswer": "Estimados señores:",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Estimados señores:' (o 'Estimado/a + nombre:') es el saludo formal estándar. En español el saludo va seguido de dos puntos, no de coma."
+    },
+    {
+      "id": "es-u19-l2-q2",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Les ruego que me ___ el importe íntegro a la mayor brevedad.",
+      "missingWord": "reembolsen",
+      "options": [
+        "reembolsen",
+        "reembolsan",
+        "reembolsarán",
+        "reembolsaran"
+      ],
+      "correctAnswer": "reembolsen",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Rogar que' es un verbo de petición y exige subjuntivo: 'Les ruego que me reembolsen…'. El presente de subjuntivo va con un verbo principal en presente."
+    },
+    {
+      "id": "es-u19-l2-q3",
+      "type": "matching",
+      "prompt": "Empareja cada expresión informal con su equivalente formal:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Te escribo por…",
+          "english": "Me dirijo a ustedes para…"
+        },
+        {
+          "native": "Lo antes posible",
+          "english": "A la mayor brevedad"
+        },
+        {
+          "native": "Te mando el archivo",
+          "english": "Le adjunto el documento"
+        },
+        {
+          "native": "Un abrazo",
+          "english": "Atentamente"
+        }
+      ],
+      "explanation": "En un escrito formal se usa usted/ustedes y fórmulas fijas: dirigirse a, a la mayor brevedad, adjuntar, atentamente."
+    },
+    {
+      "id": "es-u19-l2-q4",
+      "type": "scramble",
+      "prompt": "Ordena las palabras para justificar una reclamación:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "El",
+        "producto",
+        "llegó",
+        "dañado",
+        "y",
+        "fuera",
+        "del",
+        "plazo",
+        "acordado."
+      ],
+      "correctTokens": [
+        "El",
+        "producto",
+        "llegó",
+        "dañado",
+        "y",
+        "fuera",
+        "del",
+        "plazo",
+        "acordado."
+      ],
+      "pairs": [],
+      "explanation": "Una reclamación eficaz expone hechos concretos y comprobables: qué ocurrió y qué se incumplió (el estado del producto y el plazo)."
+    },
+    {
+      "id": "es-u19-l2-q5",
+      "type": "multiple_choice",
+      "prompt": "En una reclamación formal, ¿qué tono es el más eficaz?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Firme y objetivo, con hechos, fechas y una petición concreta",
+        "Emotivo, para mostrar lo enfadado que estás",
+        "Irónico, para dejar en evidencia a la empresa",
+        "Muy breve y sin datos, para no extenderse"
+      ],
+      "correctAnswer": "Firme y objetivo, con hechos, fechas y una petición concreta",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Los hechos, las fechas, los números de pedido y una petición clara dan fuerza a la reclamación. La ironía o el enfado restan credibilidad."
+    },
+    {
+      "id": "es-u19-l2-q6",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Quedo a la ___ de su respuesta.",
+      "missingWord": "espera",
+      "options": [
+        "espera",
+        "esperanza",
+        "esperando",
+        "espero"
+      ],
+      "correctAnswer": "espera",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Quedo a la espera de su respuesta' es una fórmula fija de cierre: indica que esperas una contestación."
+    },
+    {
+      "id": "es-u19-l2-q7",
+      "type": "audio_listen",
+      "prompt": "Escucha el mensaje y señala qué solicita la clienta:",
+      "phrase": "Buenos días. Llamo porque me han cobrado dos veces la factura de marzo y quisiera que me devolvieran uno de los cargos.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "La devolución de un cobro duplicado",
+        "Un descuento en la próxima factura",
+        "La anulación del contrato",
+        "Una copia de la factura de marzo"
+      ],
+      "correctAnswer": "La devolución de un cobro duplicado",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "La clienta explica que le han cobrado dos veces y pide 'que me devolvieran uno de los cargos': quiere recuperar el cobro duplicado."
+    },
+    {
+      "id": "es-u19-l2-q8",
+      "type": "matching",
+      "prompt": "Empareja cada tipo de escrito con su propósito:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Solicitud",
+          "english": "Pedir algo a una institución o empresa"
+        },
+        {
+          "native": "Reclamación",
+          "english": "Exponer un problema y exigir una solución"
+        },
+        {
+          "native": "Carta de presentación",
+          "english": "Ofrecerse para un puesto de trabajo"
+        },
+        {
+          "native": "Carta de recomendación",
+          "english": "Avalar las cualidades de otra persona"
+        }
+      ],
+      "explanation": "Cada escrito tiene su estructura: la solicitud pide, la reclamación exige, la carta de presentación ofrece y la de recomendación avala."
+    },
+    {
+      "id": "es-u19-l2-q9",
+      "type": "multiple_choice",
+      "prompt": "¿Cuál es la forma más cortés de pedir algo por escrito?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Le agradecería que me enviara la información.",
+        "Envíeme la información.",
+        "Quiero que me envíe la información ya.",
+        "Tiene que enviarme la información."
+      ],
+      "correctAnswer": "Le agradecería que me enviara la información.",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "El condicional ('agradecería') seguido de imperfecto de subjuntivo ('enviara') suaviza la petición. El imperativo o 'tiene que' suenan exigentes."
+    },
+    {
+      "id": "es-u19-l2-q10",
+      "type": "scramble",
+      "prompt": "Ordena las palabras para cerrar un correo formal:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Sin",
+        "otro",
+        "particular,",
+        "les",
+        "saluda",
+        "atentamente."
+      ],
+      "correctTokens": [
+        "Sin",
+        "otro",
+        "particular,",
+        "les",
+        "saluda",
+        "atentamente."
+      ],
+      "pairs": [],
+      "explanation": "'Sin otro particular' indica que no hay nada más que añadir; 'les saluda atentamente' es la despedida formal habitual."
+    }
+  ]
+}

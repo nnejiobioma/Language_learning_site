@@ -1,0 +1,460 @@
+{
+  "language": "french",
+  "unit": "fr-unit-3",
+  "order": 1,
+  "id": "fr-u3-l1",
+  "title": "Lesson 1: Telling Time in French",
+  "description": "Ask for and tell the time using the 12-hour and 24-hour official clock, fractions (et quart, et demie), and parts of the day.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "fr-u3-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "How do you ask 'What time is it?' in standard French?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Quelle heure est-il ?",
+        "Quel temps fait-il ?",
+        "Combien d'heures avez-vous ?",
+        "Où est l'heure ?"
+      ],
+      "correctAnswer": "Quelle heure est-il ?",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Quelle heure est-il ?' (or casually 'Il est quelle heure ?') means 'What time is it?'."
+    },
+    {
+      "id": "fr-u3-l1-q2",
+      "type": "audio_listen",
+      "prompt": "Listen to the audio. What time is it?",
+      "phrase": "Il est huit heures.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "8:00 (It is eight o'clock)",
+        "7:00",
+        "18:00",
+        "8:30"
+      ],
+      "correctAnswer": "8:00 (It is eight o'clock)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Huit heures' means 8 o'clock."
+    },
+    {
+      "id": "fr-u3-l1-q3",
+      "type": "matching",
+      "prompt": "Match French time fractions with English:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "et quart",
+          "english": "quarter past (:15)"
+        },
+        {
+          "native": "et demie",
+          "english": "half past (:30)"
+        },
+        {
+          "native": "moins le quart",
+          "english": "quarter to (:45)"
+        },
+        {
+          "native": "pile",
+          "english": "on the dot / sharp"
+        }
+      ],
+      "explanation": "et quart = :15, et demie = :30, moins le quart = :45. 'Pile' means exactly: 'à huit heures pile'."
+    },
+    {
+      "id": "fr-u3-l1-q4",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Il est midi ___ (12:30).",
+      "missingWord": "et demi",
+      "options": [
+        "et demi",
+        "et quart",
+        "moins vingt",
+        "pile"
+      ],
+      "correctAnswer": "et demi",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "With 'midi' (masculine), half past is 'midi et demi' (12:30 PM)."
+    },
+    {
+      "id": "fr-u3-l1-q5",
+      "type": "multiple_choice",
+      "prompt": "How do you say 12:00 noon vs 12:00 midnight in French?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Midi (noon) and Minuit (midnight)",
+        "Douze heures and Zéro heure",
+        "Matin and Soir",
+        "Jour and Nuit"
+      ],
+      "correctAnswer": "Midi (noon) and Minuit (midnight)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Il est midi' = 12:00 PM; 'Il est minuit' = 12:00 AM."
+    },
+    {
+      "id": "fr-u3-l1-q6",
+      "type": "audio_listen",
+      "prompt": "Listen to the time. What clock time is stated?",
+      "phrase": "Il est dix heures moins le quart.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "9:45 (A quarter to ten)",
+        "10:15",
+        "10:45",
+        "9:15"
+      ],
+      "correctAnswer": "9:45 (A quarter to ten)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Dix heures moins le quart' = 10 hours minus a quarter = 9:45."
+    },
+    {
+      "id": "fr-u3-l1-q7",
+      "type": "scramble",
+      "prompt": "Assemble: 'Il est sept heures et quart'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Il",
+        "est",
+        "sept",
+        "heures",
+        "et",
+        "quart"
+      ],
+      "correctTokens": [
+        "Il",
+        "est",
+        "sept",
+        "heures",
+        "et",
+        "quart"
+      ],
+      "pairs": [],
+      "explanation": "'Il est sept heures et quart' means 'It is 7:15'."
+    },
+    {
+      "id": "fr-u3-l1-q8",
+      "type": "multiple_choice",
+      "prompt": "In train stations, airports, and official schedules in France, which clock system is universally used?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "The 24-hour clock (14h30, 19h15)",
+        "The 12-hour clock with du matin / du soir",
+        "The 12-hour clock with AM / PM",
+        "Both, chosen by each company"
+      ],
+      "correctAnswer": "The 24-hour clock (14h30, 19h15)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "France uses the 24-hour military clock for all transport, television schedules, and official notices."
+    },
+    {
+      "id": "fr-u3-l1-q9",
+      "type": "matching",
+      "prompt": "Match 24-hour official times to their standard readings:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "14h00",
+          "english": "Quatorze heures (2:00 PM)"
+        },
+        {
+          "native": "16h30",
+          "english": "Seize heures trente (4:30 PM)"
+        },
+        {
+          "native": "20h00",
+          "english": "Vingt heures (8:00 PM - news time)"
+        },
+        {
+          "native": "22h15",
+          "english": "Vingt-deux heures quinze (10:15 PM)"
+        }
+      ],
+      "explanation": "With the 24-hour clock you say the minutes as a number: 16h30 = seize heures trente, not 'et demie'."
+    },
+    {
+      "id": "fr-u3-l1-q10",
+      "type": "audio_listen",
+      "prompt": "What time does the train depart?",
+      "phrase": "Le train part à dix-huit heures quarante.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "18:40 (6:40 PM)",
+        "16:40",
+        "18:14",
+        "8:40 AM"
+      ],
+      "correctAnswer": "18:40 (6:40 PM)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Dix-huit heures quarante' is 18:40."
+    },
+    {
+      "id": "fr-u3-l1-q11",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Le cours commence ___ neuf heures du matin.",
+      "missingWord": "à",
+      "options": [
+        "à",
+        "en",
+        "de",
+        "pour"
+      ],
+      "correctAnswer": "à",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "At a specific time takes the preposition 'à': 'à neuf heures'."
+    },
+    {
+      "id": "fr-u3-l1-q12",
+      "type": "matching",
+      "prompt": "Match parts of the day:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "du matin",
+          "english": "in the morning (AM)"
+        },
+        {
+          "native": "de l'après-midi",
+          "english": "in the afternoon"
+        },
+        {
+          "native": "du soir",
+          "english": "in the evening"
+        },
+        {
+          "native": "de la nuit",
+          "english": "at night"
+        }
+      ],
+      "explanation": "Add these after the hour with the 12-hour clock: huit heures du matin (8 am), trois heures de l'après-midi, huit heures du soir."
+    },
+    {
+      "id": "fr-u3-l1-q13",
+      "type": "scramble",
+      "prompt": "Assemble: 'À quelle heure ouvrez-vous ?'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "À",
+        "quelle",
+        "heure",
+        "ouvrez-vous",
+        "?"
+      ],
+      "correctTokens": [
+        "À",
+        "quelle",
+        "heure",
+        "ouvrez-vous",
+        "?"
+      ],
+      "pairs": [],
+      "explanation": "'À quelle heure ouvrez-vous ?' asks 'What time do you open?'."
+    },
+    {
+      "id": "fr-u3-l1-q14",
+      "type": "multiple_choice",
+      "prompt": "Why does 'une heure' NOT have an 's' at the end, while 'deux heures' does?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Because 'une heure' is singular and 'deux heures' is plural",
+        "Because 'heure' is masculine after 'une'",
+        "Because the s is silent anyway",
+        "Because only times after noon take an s"
+      ],
+      "correctAnswer": "Because 'une heure' is singular and 'deux heures' is plural",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Il est une heure' (singular); 'Il est deux heures' (plural with 's')."
+    },
+    {
+      "id": "fr-u3-l1-q15",
+      "type": "audio_listen",
+      "prompt": "Listen to the phrase. What does 'presque' mean?",
+      "phrase": "Il est presque six heures.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Almost (It is almost 6:00)",
+        "Exactly",
+        "Never",
+        "Already past"
+      ],
+      "correctAnswer": "Almost (It is almost 6:00)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Presque' means almost / nearly."
+    },
+    {
+      "id": "fr-u3-l1-q16",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Il est trois heures moins ___ (2:50).",
+      "missingWord": "dix",
+      "options": [
+        "dix",
+        "cinq",
+        "vingt",
+        "quart"
+      ],
+      "correctAnswer": "dix",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "3 hours minus 10 minutes = 2:50 ('trois heures moins dix')."
+    },
+    {
+      "id": "fr-u3-l1-q17",
+      "type": "multiple_choice",
+      "prompt": "How do you say 'It's time to go' in colloquial French?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "C'est l'heure d'y aller !",
+        "C'est le temps d'aller !",
+        "Il est temps aller !",
+        "C'est l'heure pour aller !"
+      ],
+      "correctAnswer": "C'est l'heure d'y aller !",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'C'est l'heure d'y aller !' or 'Il est temps d'y aller !' = It's time to go! 'Le temps' means time in general or the weather, not a clock time."
+    },
+    {
+      "id": "fr-u3-l1-q18",
+      "type": "matching",
+      "prompt": "Match duration words with English:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Une minute",
+          "english": "A minute"
+        },
+        {
+          "native": "Une seconde",
+          "english": "A second"
+        },
+        {
+          "native": "Une demi-heure",
+          "english": "Half an hour (30 mins)"
+        },
+        {
+          "native": "Deux heures",
+          "english": "Two hours"
+        }
+      ],
+      "explanation": "'Une demi-heure' (half an hour) has a hyphen and no -e on demi; 'une heure et demie' has -e."
+    },
+    {
+      "id": "fr-u3-l1-q19",
+      "type": "audio_listen",
+      "prompt": "When will the speaker arrive?",
+      "phrase": "Je serai là dans une demi-heure.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "In half an hour (30 minutes)",
+        "In one hour",
+        "Tomorrow",
+        "In two minutes"
+      ],
+      "correctAnswer": "In half an hour (30 minutes)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Une demi-heure' means half an hour."
+    },
+    {
+      "id": "fr-u3-l1-q20",
+      "type": "scramble",
+      "prompt": "Assemble: 'Il est minuit pile'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Il",
+        "est",
+        "minuit",
+        "pile"
+      ],
+      "correctTokens": [
+        "Il",
+        "est",
+        "minuit",
+        "pile"
+      ],
+      "pairs": [],
+      "explanation": "'Il est minuit pile' means 'It is midnight on the dot'."
+    }
+  ]
+}

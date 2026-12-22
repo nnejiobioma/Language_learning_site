@@ -1,0 +1,188 @@
+{
+  "language": "french",
+  "unit": "fr-unit-6",
+  "order": 1,
+  "id": "fr-u6-l1",
+  "title": "Lesson 1: Passé Composé with 'Avoir'",
+  "description": "Form the compound past with auxiliary 'avoir' and regular/irregular past participles (-é, -i, -u).",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "fr-u6-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "How is the Passé Composé structured for most French verbs?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Auxiliary 'avoir' (present tense) + Past Participle",
+        "Verb in infinitive + 'hier'",
+        "Auxiliary 'être' + future stem",
+        "Verb root + '-ait'"
+      ],
+      "correctAnswer": "Auxiliary 'avoir' (present tense) + Past Participle",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Most French verbs take 'avoir' as auxiliary: 'J'ai mangé' (I ate / I have eaten)."
+    },
+    {
+      "id": "fr-u6-l1-q2",
+      "type": "matching",
+      "prompt": "Match each verb with its past participle:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "parler",
+          "english": "parlé"
+        },
+        {
+          "native": "finir",
+          "english": "fini"
+        },
+        {
+          "native": "prendre",
+          "english": "pris"
+        },
+        {
+          "native": "faire",
+          "english": "fait"
+        }
+      ],
+      "explanation": "Regular verbs: -er → -é, -ir → -i. Many common verbs are irregular and must be learned: pris, fait, vu, eu, été."
+    },
+    {
+      "id": "fr-u6-l1-q3",
+      "type": "audio_listen",
+      "prompt": "What activity did the speaker do yesterday evening?",
+      "phrase": "Hier soir, j'ai regardé un film magnifique avec mes amis.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Watched a magnificent movie with friends",
+        "Read a book alone at home",
+        "Played football in the park",
+        "Cooked dinner for family"
+      ],
+      "correctAnswer": "Watched a magnificent movie with friends",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'J'ai regardé un film magnifique' = 'I watched a magnificent movie'."
+    },
+    {
+      "id": "fr-u6-l1-q4",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Nous ___ mangé dans un excellent restaurant parisien.",
+      "missingWord": "avons",
+      "options": [
+        "avons",
+        "sommes",
+        "ont",
+        "avez"
+      ],
+      "correctAnswer": "avons",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "The auxiliary with 'nous' is 'avons': 'Nous avons mangé'."
+    },
+    {
+      "id": "fr-u6-l1-q5",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'Yesterday, we visited the Louvre museum.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Hier,",
+        "nous",
+        "avons",
+        "visité",
+        "le",
+        "musée",
+        "du",
+        "Louvre."
+      ],
+      "correctTokens": [
+        "Hier,",
+        "nous",
+        "avons",
+        "visité",
+        "le",
+        "musée",
+        "du",
+        "Louvre."
+      ],
+      "pairs": [],
+      "explanation": "Passé composé = avoir (present) + past participle: nous avons visité. Time words like 'hier' usually come first or last."
+    },
+    {
+      "id": "fr-u6-l1-q6",
+      "type": "multiple_choice",
+      "prompt": "What is the past participle of 'voir' (to see)?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "vu",
+        "voyé",
+        "vi",
+        "voit"
+      ],
+      "correctAnswer": "vu",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Voir' is irregular: j'ai vu. Other common irregular participles: lu (lire), bu (boire), eu (avoir), été (être)."
+    },
+    {
+      "id": "fr-u6-l1-q7",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Tu ___ fini tes devoirs ?",
+      "missingWord": "as",
+      "options": [
+        "as",
+        "es",
+        "a",
+        "avez"
+      ],
+      "correctAnswer": "as",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Finir' uses avoir. With 'tu' the auxiliary is 'as': Tu as fini ?"
+    },
+    {
+      "id": "fr-u6-l1-q8",
+      "type": "audio_listen",
+      "prompt": "Listen. What did the speaker do on Saturday?",
+      "phrase": "Samedi, j'ai fait les courses et j'ai lu un roman.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Went shopping and read a novel",
+        "Went shopping and wrote a novel",
+        "Cooked and read a newspaper",
+        "Went to the cinema and read a novel"
+      ],
+      "correctAnswer": "Went shopping and read a novel",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'J'ai fait les courses' = I did the shopping; 'j'ai lu un roman' = I read a novel (lu = past participle of lire)."
+    }
+  ]
+}

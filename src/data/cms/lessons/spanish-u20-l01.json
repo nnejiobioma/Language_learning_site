@@ -1,0 +1,232 @@
+{
+  "language": "spanish",
+  "unit": "es-unit-20",
+  "order": 1,
+  "id": "es-u20-l1",
+  "title": "Lección 1: Modismos y expresiones idiomáticas",
+  "description": "Comprende y usa con naturalidad modismos frecuentes del español: meter la pata, ser pan comido, tomar el pelo…",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "es-u20-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "¿Qué significa 'meter la pata'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Equivocarse o decir algo inoportuno",
+        "Caminar con dificultad",
+        "Entrometerse en asuntos ajenos",
+        "Trabajar muchísimo"
+      ],
+      "correctAnswer": "Equivocarse o decir algo inoportuno",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Meter la pata' = cometer un error o una indiscreción. Entrometerse sería 'meter las narices'."
+    },
+    {
+      "id": "es-u20-l1-q2",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "No te preocupes por el examen: para ti va a ser pan ___.",
+      "missingWord": "comido",
+      "options": [
+        "comido",
+        "cocido",
+        "duro",
+        "tostado"
+      ],
+      "correctAnswer": "comido",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ser pan comido' = ser muy fácil. Equivale al inglés 'a piece of cake'."
+    },
+    {
+      "id": "es-u20-l1-q3",
+      "type": "matching",
+      "prompt": "Empareja cada modismo con su significado:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Estar en las nubes",
+          "english": "Estar distraído"
+        },
+        {
+          "native": "Tomar el pelo",
+          "english": "Burlarse de alguien"
+        },
+        {
+          "native": "Costar un ojo de la cara",
+          "english": "Ser carísimo"
+        },
+        {
+          "native": "Echar una mano",
+          "english": "Ayudar"
+        }
+      ],
+      "explanation": "Ej.: 'No me tomes el pelo', 'Este piso cuesta un ojo de la cara', '¿Me echas una mano con la mudanza?'"
+    },
+    {
+      "id": "es-u20-l1-q4",
+      "type": "multiple_choice",
+      "prompt": "Si alguien 'no tiene pelos en la lengua', es una persona…",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "que dice lo que piensa sin rodeos",
+        "que habla muy poco",
+        "que miente con frecuencia",
+        "que habla muy deprisa"
+      ],
+      "correctAnswer": "que dice lo que piensa sin rodeos",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'No tener pelos en la lengua' = hablar con total franqueza, aunque resulte incómodo."
+    },
+    {
+      "id": "es-u20-l1-q5",
+      "type": "scramble",
+      "prompt": "Ordena las palabras para formar el refrán:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Al",
+        "mal",
+        "tiempo,",
+        "buena",
+        "cara."
+      ],
+      "correctTokens": [
+        "Al",
+        "mal",
+        "tiempo,",
+        "buena",
+        "cara."
+      ],
+      "pairs": [],
+      "explanation": "'Al mal tiempo, buena cara' = hay que afrontar las dificultades con optimismo."
+    },
+    {
+      "id": "es-u20-l1-q6",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Llevaba meses ahorrando y, para la boda, tiró la casa por la ___.",
+      "missingWord": "ventana",
+      "options": [
+        "ventana",
+        "puerta",
+        "borda",
+        "calle"
+      ],
+      "correctAnswer": "ventana",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Tirar la casa por la ventana' = gastar sin medida en una ocasión especial. 'Echar por la borda' significa desperdiciar una oportunidad."
+    },
+    {
+      "id": "es-u20-l1-q7",
+      "type": "audio_listen",
+      "prompt": "Escucha y elige qué quiere decir el hablante:",
+      "phrase": "Con este jefe hay que andarse con pies de plomo: cualquier error le molesta.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Que hay que actuar con mucha cautela",
+        "Que hay que trabajar más deprisa",
+        "Que el jefe es muy lento",
+        "Que conviene evitar al jefe"
+      ],
+      "correctAnswer": "Que hay que actuar con mucha cautela",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Andarse con pies de plomo' = actuar con mucha prudencia para no cometer errores."
+    },
+    {
+      "id": "es-u20-l1-q8",
+      "type": "matching",
+      "prompt": "Empareja cada expresión española con su equivalente en inglés:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Ser pan comido",
+          "english": "A piece of cake"
+        },
+        {
+          "native": "Llover a cántaros",
+          "english": "To rain cats and dogs"
+        },
+        {
+          "native": "Ponerse las pilas",
+          "english": "To get your act together"
+        },
+        {
+          "native": "Dar en el clavo",
+          "english": "To hit the nail on the head"
+        }
+      ],
+      "explanation": "Los modismos rara vez se traducen palabra por palabra: hay que buscar la expresión equivalente en la otra lengua."
+    },
+    {
+      "id": "es-u20-l1-q9",
+      "type": "multiple_choice",
+      "prompt": "¿Cuál de estas frases usa correctamente 'dar en el clavo'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Con tu análisis has dado en el clavo: ese era el problema.",
+        "Me di en el clavo y me hice daño en el pie.",
+        "Dio en el clavo y por eso suspendió el examen.",
+        "Vamos a dar en el clavo mañana a las diez."
+      ],
+      "correctAnswer": "Con tu análisis has dado en el clavo: ese era el problema.",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Dar en el clavo' = acertar plenamente. Solo la primera frase lo usa con ese sentido."
+    },
+    {
+      "id": "es-u20-l1-q10",
+      "type": "multiple_choice",
+      "prompt": "¿Qué significa 'hacer la vista gorda'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Fingir que no se ha visto algo",
+        "Mirar algo con mucha atención",
+        "Juzgar a alguien por su aspecto",
+        "No reconocer a un conocido"
+      ],
+      "correctAnswer": "Fingir que no se ha visto algo",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Hacer la vista gorda' = tolerar algo indebido fingiendo no haberlo notado: 'El árbitro hizo la vista gorda'."
+    }
+  ]
+}

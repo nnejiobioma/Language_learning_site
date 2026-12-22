@@ -1,0 +1,194 @@
+{
+  "language": "french",
+  "unit": "fr-unit-1",
+  "order": 1,
+  "id": "fr-u1-l1",
+  "title": "Lesson 1: French Alphabet, Accents & Sounds",
+  "description": "Master the French alphabet, essential accents (é, è, ê, ç), and key pronunciation secrets like silent final letters.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "fr-u1-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "How is the acute accent (l'accent aigu: 'é') pronounced in French?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Like 'ay' in 'say' / closed 'e'",
+        "Like 'e' in 'bed'",
+        "Like 'ee' in 'see'",
+        "It is completely silent"
+      ],
+      "correctAnswer": "Like 'ay' in 'say' / closed 'e'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "The accent aigu ('é') produces a crisp, closed sound like 'ay' in English (e.g. 'café', 'été')."
+    },
+    {
+      "id": "fr-u1-l1-q2",
+      "type": "matching",
+      "prompt": "Match the French accents with their names:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "é (café)",
+          "english": "Accent aigu"
+        },
+        {
+          "native": "è (père)",
+          "english": "Accent grave"
+        },
+        {
+          "native": "ê (fête)",
+          "english": "Accent circonflexe"
+        },
+        {
+          "native": "ç (français)",
+          "english": "Cédille (makes 'c' sound like 's')"
+        }
+      ],
+      "explanation": "French has four marks on letters: the acute (é), grave (è), circumflex (ê) and the cedilla (ç). They change the sound, so they are part of the spelling."
+    },
+    {
+      "id": "fr-u1-l1-q3",
+      "type": "audio_listen",
+      "prompt": "Listen to the word 'Français'. Why does the 'c' have a cedilla (ç)?",
+      "phrase": "Français",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "To make the 'c' sound like a soft 's' before 'a'",
+        "To make the 'c' sound like 'k'",
+        "To indicate a silent letter",
+        "To show the word is plural"
+      ],
+      "correctAnswer": "To make the 'c' sound like a soft 's' before 'a'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "The cédille ('ç') softens the letter 'C' to an 'S' sound in front of A, O, or U."
+    },
+    {
+      "id": "fr-u1-l1-q4",
+      "type": "multiple_choice",
+      "prompt": "In general, what happens to final consonants (like -d, -s, -t, -x) in French words?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "They are usually silent",
+        "They are always pronounced",
+        "They are pronounced only in plural words",
+        "They are pronounced only at the end of a sentence"
+      ],
+      "correctAnswer": "They are usually silent",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "In French, final consonants like 's' in 'Paris' or 't' in 'chat' are usually silent unless liaison occurs."
+    },
+    {
+      "id": "fr-u1-l1-q5",
+      "type": "audio_listen",
+      "prompt": "Listen to the pronunciation of 'Paris'. How is it pronounced?",
+      "phrase": "Paris",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Pah-ree (silent 's')",
+        "Pah-reess (loud 's')",
+        "Pay-riss",
+        "Pahr-eye"
+      ],
+      "correctAnswer": "Pah-ree (silent 's')",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "The final 's' in 'Paris' is silent: pronounced 'Pah-ree'."
+    },
+    {
+      "id": "fr-u1-l1-q6",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Le mot 'garçon' prend une ___ sous le c.",
+      "missingWord": "cédille",
+      "options": [
+        "cédille",
+        "apostrophe",
+        "virgule",
+        "accent"
+      ],
+      "correctAnswer": "cédille",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Garçon' takes a cédille (ç) so it is pronounced 'gar-sohn' instead of 'gar-kohn'."
+    },
+    {
+      "id": "fr-u1-l1-q7",
+      "type": "matching",
+      "prompt": "Match French vowel combinations with their sounds:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "ou (vous)",
+          "english": "Pronounced 'oo' as in 'soup'"
+        },
+        {
+          "native": "eau / au (beau)",
+          "english": "Pronounced 'oh' as in 'boat'"
+        },
+        {
+          "native": "oi (moi)",
+          "english": "Pronounced 'wah'"
+        },
+        {
+          "native": "ai (mais)",
+          "english": "Pronounced 'eh' as in 'bed'"
+        }
+      ],
+      "explanation": "These letter groups always make one sound: vous, beau, moi, mais. Learning them makes reading aloud much easier."
+    },
+    {
+      "id": "fr-u1-l1-q8",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'We are learning the French alphabet today.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Nous",
+        "apprenons",
+        "l'alphabet",
+        "français",
+        "aujourd'hui."
+      ],
+      "correctTokens": [
+        "Nous",
+        "apprenons",
+        "l'alphabet",
+        "français",
+        "aujourd'hui."
+      ],
+      "pairs": [],
+      "explanation": "'Nous apprenons l'alphabet français aujourd'hui.' In French the adjective of nationality usually comes after the noun: l'alphabet français."
+    }
+  ]
+}

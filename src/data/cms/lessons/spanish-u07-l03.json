@@ -1,0 +1,255 @@
+{
+  "language": "spanish",
+  "unit": "es-unit-7",
+  "order": 3,
+  "id": "es-u7-l3",
+  "title": "Lección 3: Ahora mismo (estar + gerundio) y obligaciones",
+  "description": "Di lo que está pasando ahora con 'estar' + gerundio y expresa obligaciones con 'tener que' y 'deber'.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "es-u7-l3-q1",
+      "type": "multiple_choice",
+      "prompt": "How do you say 'I am reading' (right now)?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Estoy leyendo",
+        "Soy leyendo",
+        "Estoy leer",
+        "Estoy leído"
+      ],
+      "correctAnswer": "Estoy leyendo",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Actions happening now use 'estar' + gerund (-ando/-iendo): 'Estoy leyendo' = I'm reading."
+    },
+    {
+      "id": "es-u7-l3-q2",
+      "type": "matching",
+      "prompt": "Match each verb with its gerund (-ing form):",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Hablar",
+          "english": "hablando"
+        },
+        {
+          "native": "Comer",
+          "english": "comiendo"
+        },
+        {
+          "native": "Escribir",
+          "english": "escribiendo"
+        },
+        {
+          "native": "Leer",
+          "english": "leyendo"
+        }
+      ],
+      "explanation": "-ar verbs → -ando; -er/-ir verbs → -iendo. Between two vowels the i becomes y: leer → leyendo."
+    },
+    {
+      "id": "es-u7-l3-q3",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "No puedo hablar ahora, estoy ___ la cena.",
+      "missingWord": "preparando",
+      "options": [
+        "preparando",
+        "preparar",
+        "preparado",
+        "preparo"
+      ],
+      "correctAnswer": "preparando",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Estoy preparando la cena' = I'm making dinner. After 'estar', use the gerund."
+    },
+    {
+      "id": "es-u7-l3-q4",
+      "type": "multiple_choice",
+      "prompt": "What is the gerund of 'dormir' (to sleep)?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Durmiendo",
+        "Dormiendo",
+        "Duermiendo",
+        "Dormido"
+      ],
+      "correctAnswer": "Durmiendo",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Some -ir verbs change their stem vowel in the gerund: dormir → durmiendo, pedir → pidiendo. 'Dormido' means 'asleep'."
+    },
+    {
+      "id": "es-u7-l3-q5",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Para curarte, ___ que descansar mucho.",
+      "missingWord": "tienes",
+      "options": [
+        "tienes",
+        "debes",
+        "eres",
+        "estás"
+      ],
+      "correctAnswer": "tienes",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Tener que + infinitive' = to have to: 'Tienes que descansar'. 'Deber' never takes 'que': 'Debes descansar'."
+    },
+    {
+      "id": "es-u7-l3-q6",
+      "type": "multiple_choice",
+      "prompt": "Which sentence gives advice correctly?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Debes beber más agua.",
+        "Debes que beber más agua.",
+        "Tienes beber más agua.",
+        "Tienes de beber más agua."
+      ],
+      "correctAnswer": "Debes beber más agua.",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Debes beber más agua' = You should drink more water. Use 'deber + infinitive' or 'tener que + infinitive'."
+    },
+    {
+      "id": "es-u7-l3-q7",
+      "type": "scramble",
+      "prompt": "Put the words in order to say what your friends are doing:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Mis",
+        "amigos",
+        "están",
+        "jugando",
+        "al",
+        "fútbol",
+        "en",
+        "el",
+        "parque."
+      ],
+      "correctTokens": [
+        "Mis",
+        "amigos",
+        "están",
+        "jugando",
+        "al",
+        "fútbol",
+        "en",
+        "el",
+        "parque."
+      ],
+      "pairs": [],
+      "explanation": "'Mis amigos están jugando al fútbol en el parque.' = My friends are playing football in the park."
+    },
+    {
+      "id": "es-u7-l3-q8",
+      "type": "audio_listen",
+      "prompt": "Listen. What is Pablo doing right now?",
+      "phrase": "Ahora no puedo salir, estoy estudiando para el examen de mañana.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Studying for an exam",
+        "Taking an exam",
+        "Going out with friends",
+        "Sleeping"
+      ],
+      "correctAnswer": "Studying for an exam",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Pablo says 'estoy estudiando para el examen de mañana' = I'm studying for tomorrow's exam."
+    },
+    {
+      "id": "es-u7-l3-q9",
+      "type": "matching",
+      "prompt": "Match each obligation phrase with its English meaning:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Tengo que trabajar",
+          "english": "I have to work"
+        },
+        {
+          "native": "Debo estudiar",
+          "english": "I should study"
+        },
+        {
+          "native": "Hay que reciclar",
+          "english": "People have to recycle"
+        },
+        {
+          "native": "No tienes que venir",
+          "english": "You don't have to come"
+        }
+      ],
+      "explanation": "'Hay que' is impersonal (for everyone). 'No tener que' means 'not have to', not 'must not'."
+    },
+    {
+      "id": "es-u7-l3-q10",
+      "type": "scramble",
+      "prompt": "Put the words in order to say what you have to do today:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Hoy",
+        "tengo",
+        "que",
+        "ir",
+        "al",
+        "médico",
+        "a",
+        "las",
+        "cinco."
+      ],
+      "correctTokens": [
+        "Hoy",
+        "tengo",
+        "que",
+        "ir",
+        "al",
+        "médico",
+        "a",
+        "las",
+        "cinco."
+      ],
+      "pairs": [],
+      "explanation": "'Hoy tengo que ir al médico a las cinco.' = Today I have to go to the doctor's at five."
+    }
+  ]
+}

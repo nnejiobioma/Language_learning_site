@@ -1,0 +1,194 @@
+{
+  "language": "german",
+  "unit": "de-unit-1",
+  "order": 3,
+  "id": "de-u1-l3",
+  "title": "Lesson 1.3: Formulare und Behörden",
+  "description": "Filling in forms: first name, surname, marital status, date of birth and address.",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "de-u1-l3-q1",
+      "type": "multiple_choice",
+      "prompt": "On a German form, what does 'Familienstand' ask for?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Whether you are single, married, divorced or widowed",
+        "How many children you have",
+        "Your parents’ names",
+        "Your family’s home town"
+      ],
+      "correctAnswer": "Whether you are single, married, divorced or widowed",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Familienstand' = marital status: ledig (single), verheiratet (married), geschieden (divorced), verwitwet (widowed)."
+    },
+    {
+      "id": "de-u1-l3-q2",
+      "type": "matching",
+      "prompt": "Match the form fields with their English meaning:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Vorname",
+          "english": "First name"
+        },
+        {
+          "native": "Familienname / Nachname",
+          "english": "Surname"
+        },
+        {
+          "native": "Geburtsort",
+          "english": "Place of birth"
+        },
+        {
+          "native": "Staatsangehörigkeit",
+          "english": "Nationality"
+        }
+      ],
+      "explanation": "Forms also ask for 'Geburtsdatum' (date of birth) and 'Anschrift' (address)."
+    },
+    {
+      "id": "de-u1-l3-q3",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Bitte tragen Sie Ihre ___ ein: Postleitzahl, Ort und Straße.",
+      "missingWord": "Adresse",
+      "options": [
+        "Adresse",
+        "Unterschrift",
+        "Nationalität",
+        "Sprache"
+      ],
+      "correctAnswer": "Adresse",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'die Adresse' = address: street, postcode and town. 'die Unterschrift' = signature."
+    },
+    {
+      "id": "de-u1-l3-q4",
+      "type": "scramble",
+      "prompt": "Put the yes/no question in order (the verb comes first):",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Sind",
+        "Sie",
+        "in",
+        "Deutschland",
+        "gemeldet?"
+      ],
+      "correctTokens": [
+        "Sind",
+        "Sie",
+        "in",
+        "Deutschland",
+        "gemeldet?"
+      ],
+      "pairs": [],
+      "explanation": "'Sind Sie in Deutschland gemeldet?' = Are you registered in Germany? In yes/no questions the verb comes first."
+    },
+    {
+      "id": "de-u1-l3-q5",
+      "type": "multiple_choice",
+      "prompt": "Which abbreviation means 'postcode' in a German address?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "PLZ",
+        "PKW",
+        "AG",
+        "GmbH"
+      ],
+      "correctAnswer": "PLZ",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "PLZ = Postleitzahl, the five-digit postcode (e.g. 10115 Berlin). PKW = car; AG and GmbH are types of company."
+    },
+    {
+      "id": "de-u1-l3-q6",
+      "type": "audio_listen",
+      "prompt": "Listen to the announcement at the citizens' office. Which number is called?",
+      "phrase": "Nummer siebenundvierzig bitte an Schalter drei.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Nummer 47 an Schalter 3",
+        "Nummer 74 an Schalter 3",
+        "Nummer 37 an Schalter 4",
+        "Nummer 40 an Schalter 7"
+      ],
+      "correctAnswer": "Nummer 47 an Schalter 3",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Siebenundvierzig' = 47. In German the units come before the tens: sieben-und-vierzig, 'seven and forty'."
+    },
+    {
+      "id": "de-u1-l3-q7",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Am Ende des Antragsformulars fehlt noch Ihre ___.",
+      "missingWord": "Unterschrift",
+      "options": [
+        "Unterschrift",
+        "Farbe",
+        "Briefmarke",
+        "Rechnung"
+      ],
+      "correctAnswer": "Unterschrift",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'die Unterschrift' = signature. Official forms are only valid once they are signed."
+    },
+    {
+      "id": "de-u1-l3-q8",
+      "type": "matching",
+      "prompt": "Match each marital status with its English meaning:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "ledig",
+          "english": "Single"
+        },
+        {
+          "native": "verheiratet",
+          "english": "Married"
+        },
+        {
+          "native": "geschieden",
+          "english": "Divorced"
+        },
+        {
+          "native": "verwitwet",
+          "english": "Widowed"
+        }
+      ],
+      "explanation": "These are the four answers to 'Familienstand' on a form."
+    }
+  ]
+}

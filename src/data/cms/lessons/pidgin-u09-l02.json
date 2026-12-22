@@ -1,0 +1,433 @@
+{
+  "language": "pidgin",
+  "unit": "p-unit-9",
+  "order": 2,
+  "id": "p-u9-l2",
+  "title": "Lesson 2: Passive Voice Inversion & Enclitic Pronominal -am",
+  "description": "Master syntactic active voice inversion (substituting English passive constructions) and the precise orthographic rules of enclitic '-am'.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "p-u9-l2-q1",
+      "type": "multiple_choice",
+      "prompt": "How does Nigerian Pidgin syntactically render English passive sentences like 'The bread was eaten by them'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Active subject inversion using 'dem' and completive 'don' ('Dem don chop the bread')",
+        "Direct translation with 'was' and '-ed' ('The bread was chopped by dem')",
+        "Placing 'bread' as subject and adding 'by them'",
+        "Pidgin cannot express passive events"
+      ],
+      "correctAnswer": "Active subject inversion using 'dem' and completive 'don' ('Dem don chop the bread')",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "NPE avoids morphological passive inflection by inverting the clause into an active construction using third-person plural 'Dem' as the agent."
+    },
+    {
+      "id": "p-u9-l2-q2",
+      "type": "multiple_choice",
+      "prompt": "How do you translate: 'The thief was arrested yesterday'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'Dem arrest the tief yesterday' (Active impersonal inversion)",
+        "'The thief was arrested yesterday'",
+        "'Tief arrested himself'",
+        "'Arresting tief happened'"
+      ],
+      "correctAnswer": "'Dem arrest the tief yesterday' (Active impersonal inversion)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Impersonal active 'Dem [verb]' is the standard rendering for English agentless passives."
+    },
+    {
+      "id": "p-u9-l2-q3",
+      "type": "multiple_choice",
+      "prompt": "In broadcast attribution, how is 'As it was said by the governor' rendered?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'As governor talk-am'",
+        "'As it was spoken by governor'",
+        "'Governor speech was made'",
+        "'Talked by governor'"
+      ],
+      "correctAnswer": "'As governor talk-am'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Broadcast attribution: 'As governor talk-am' (As the governor said it)."
+    },
+    {
+      "id": "p-u9-l2-q4",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: 'My money _____ (was stolen) inside the bus.'",
+      "phrase": "",
+      "sentence": "My money ___ (was stolen) inside the bus.",
+      "missingWord": "Dem don tief",
+      "options": [
+        "Dem don tief",
+        "Was tiefed",
+        "Tief don steal",
+        "Dem is stealing"
+      ],
+      "correctAnswer": "Dem don tief",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Dem don tief my money' is the active voice equivalent of 'My money was stolen'."
+    },
+    {
+      "id": "p-u9-l2-q5",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: 'You fit gain from-_____ (it) if you study well.'",
+      "phrase": "",
+      "sentence": "You fit gain from-___ (it) if you study well.",
+      "missingWord": "am",
+      "options": [
+        "am",
+        "it",
+        "im",
+        "dem"
+      ],
+      "correctAnswer": "am",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Standard media text: 'gain from-am' attaches '-am' as object of preposition."
+    },
+    {
+      "id": "p-u9-l2-q6",
+      "type": "multiple_choice",
+      "prompt": "How is 'The road was repaired last month' expressed?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'Dem repair the road last month'",
+        "'Road was repaired by road people'",
+        "'Road repair itself'",
+        "'Repairing road is finished'"
+      ],
+      "correctAnswer": "'Dem repair the road last month'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Dem repair the road' represents active inversion of the passive."
+    },
+    {
+      "id": "p-u9-l2-q7",
+      "type": "multiple_choice",
+      "prompt": "Can the enclitic pronoun '-am' be attached to prepositions as well as verbs?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Yes! As in 'from-am' (from it/him), 'with-am' (with it), 'give-am' (give it)",
+        "No, it can only attach to nouns",
+        "No, it can only attach to adjectives",
+        "Only on Sundays"
+      ],
+      "correctAnswer": "Yes! As in 'from-am' (from it/him), 'with-am' (with it), 'give-am' (give it)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Standard Pidgin demonstrates enclitic attachment to prepositions ('gain from-am', 'study with-am')."
+    },
+    {
+      "id": "p-u9-l2-q8",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: 'If you see the brochure, take-_____ (it) home.'",
+      "phrase": "",
+      "sentence": "If you see the brochure, take-___ (it) home.",
+      "missingWord": "am",
+      "options": [
+        "am",
+        "it",
+        "im",
+        "dem"
+      ],
+      "correctAnswer": "am",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Take-am' represents transitive verb + direct object pronoun."
+    },
+    {
+      "id": "p-u9-l2-q9",
+      "type": "multiple_choice",
+      "prompt": "What does 'Dem don sign the new law' translate?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'The new law has been signed / enacted'",
+        "'They refused to sign the law'",
+        "'Laws are forbidden'",
+        "'Sign a signature on the paper'"
+      ],
+      "correctAnswer": "'The new law has been signed / enacted'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Standard journalistic translation for passive enactment of legislation."
+    },
+    {
+      "id": "p-u9-l2-q10",
+      "type": "multiple_choice",
+      "prompt": "In the sentence 'Dem born am for Port Harcourt', what does it mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'He/She was born in Port Harcourt'",
+        "'Port Harcourt gave birth to many children'",
+        "'They are traveling to Port Harcourt'",
+        "'A baby was lost in Port Harcourt'"
+      ],
+      "correctAnswer": "'He/She was born in Port Harcourt'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Dem born am' is the universal NPE passive inversion for 'He/she was born'."
+    },
+    {
+      "id": "p-u9-l2-q11",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: 'Where _____ (were you born)?'",
+      "phrase": "",
+      "sentence": "Where ___ (were you born)?",
+      "missingWord": "dem born you",
+      "options": [
+        "dem born you",
+        "were you borned",
+        "you was born",
+        "you borned"
+      ],
+      "correctAnswer": "dem born you",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Where dem born you?' = Where were you born?"
+    },
+    {
+      "id": "p-u9-l2-q12",
+      "type": "multiple_choice",
+      "prompt": "How is 'The truth will be known' rendered naturally in Pidgin?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'People go know the truth' or 'Truth go open'",
+        "'Truth will be knowed'",
+        "'Knowing of truth shall occur'",
+        "'Truth is knowing'"
+      ],
+      "correctAnswer": "'People go know the truth' or 'Truth go open'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Active agentive expression: 'Truth go open' or 'People go know the truth'."
+    },
+    {
+      "id": "p-u9-l2-q13",
+      "type": "multiple_choice",
+      "prompt": "Why does Nigerian Pidgin prefer active inversion over formal passive forms?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Because Niger-Congo substrate grammar favors direct agency and dynamic event structure over passive nominalization",
+        "Because speakers do not like passive verbs",
+        "Because of a decree by the Ministry of Education",
+        "To save ink when printing"
+      ],
+      "correctAnswer": "Because Niger-Congo substrate grammar favors direct agency and dynamic event structure over passive nominalization",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "West African syntax conceptualizes events as active agentive dynamics."
+    },
+    {
+      "id": "p-u9-l2-q14",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: 'I hear the sound and I follow-_____ (it).' ",
+      "phrase": "",
+      "sentence": "I hear the sound and I follow-___ (it).",
+      "missingWord": "am",
+      "options": [
+        "am",
+        "it",
+        "im",
+        "dem"
+      ],
+      "correctAnswer": "am",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Follow-am' = followed it."
+    },
+    {
+      "id": "p-u9-l2-q15",
+      "type": "scramble",
+      "prompt": "Arrange the words to say: 'He was born in Lagos in 1995.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "for",
+        "1995",
+        "born",
+        "Dem",
+        "am",
+        "Lagos",
+        "for"
+      ],
+      "correctTokens": [
+        "Dem",
+        "born",
+        "am",
+        "for",
+        "Lagos",
+        "for",
+        "1995"
+      ],
+      "pairs": [],
+      "explanation": "Standard passive inversion: 'Dem born am for Lagos for 1995'."
+    },
+    {
+      "id": "p-u9-l2-q16",
+      "type": "scramble",
+      "prompt": "Arrange the words to say: 'The good news as the commissioner spoke it.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "commissioner",
+        "news",
+        "talk-am",
+        "Good",
+        "as"
+      ],
+      "correctTokens": [
+        "Good",
+        "news",
+        "as",
+        "commissioner",
+        "talk-am"
+      ],
+      "pairs": [],
+      "explanation": "Broadcast phrasing: 'Good news as commissioner talk-am'."
+    },
+    {
+      "id": "p-u9-l2-q17",
+      "type": "matching",
+      "prompt": "Match the English passive clause to its natural Pidgin active inversion:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Dem arrest am",
+          "english": "He was arrested"
+        },
+        {
+          "native": "Dem born am here",
+          "english": "She was born here"
+        },
+        {
+          "native": "Dem tief the motor",
+          "english": "The car was stolen"
+        },
+        {
+          "native": "Dem construct the road",
+          "english": "The road was built"
+        }
+      ],
+      "explanation": "Systematic transformation from English passive to NPE active inversion."
+    },
+    {
+      "id": "p-u9-l2-q18",
+      "type": "matching",
+      "prompt": "Match the verb/preposition + enclitic '-am' to its meaning:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Benefit from it",
+          "english": "Gain from-am"
+        },
+        {
+          "native": "Learn using it",
+          "english": "Study with-am"
+        },
+        {
+          "native": "View it attentively",
+          "english": "Watch-am"
+        },
+        {
+          "native": "Grasp / retain it",
+          "english": "Hold-am"
+        }
+      ],
+      "explanation": "Enclitic pronominal suffix patterns in Nigerian Pidgin (West Africa) literature."
+    },
+    {
+      "id": "p-u9-l2-q19",
+      "type": "audio_listen",
+      "prompt": "Listen to the audio text: 'Dem don build new hospital for our town.' What community improvement took place?",
+      "phrase": "Dem don build new hospital for our town.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "A new hospital was constructed in our town",
+        "The old hospital was closed down",
+        "Doctors went on strike",
+        "A new marketplace was opened"
+      ],
+      "correctAnswer": "A new hospital was constructed in our town",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Dem don build new hospital...' represents the passive 'A new hospital has been built'."
+    },
+    {
+      "id": "p-u9-l2-q20",
+      "type": "audio_listen",
+      "prompt": "Listen to the audio text: 'Read this document and you go gain plenty things from-am.' What is the promised outcome of reading?",
+      "phrase": "Read this document and you go gain plenty things from-am.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "You will gain much valuable benefit from it",
+        "You will lose your reading eyeglasses",
+        "The document is difficult to comprehend",
+        "You must pay money for the document"
+      ],
+      "correctAnswer": "You will gain much valuable benefit from it",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Standard media Pidgin: 'gain plenty things from-am' (gain much from it)."
+    }
+  ]
+}

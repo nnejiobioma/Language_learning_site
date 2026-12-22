@@ -1,0 +1,462 @@
+{
+  "language": "yoruba",
+  "unit": "y-unit-8",
+  "order": 1,
+  "id": "y-u8-l1",
+  "title": "Lesson 1: Ìnáwó, Ọjà àti Ìbánisọ̀rọ̀ Ìṣòwò (Market Commerce & Bargaining)",
+  "description": "Navigate traditional open-air markets (ọjà), negotiate polite discounts, purchase provisions (iṣu, gàrí, epo), and calculate currency.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "y-u8-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "How do you ask 'How much is it?' in a Yoruba marketplace?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Èló ni?",
+        "Báwo ni?",
+        "Níbo ni?",
+        "Ta ni?"
+      ],
+      "correctAnswer": "Èló ni?",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Èló ni?' (or 'Èló ni owó rẹ̀?') directly asks 'How much is it?'."
+    },
+    {
+      "id": "y-u8-l1-q2",
+      "type": "matching",
+      "prompt": "Match common Yoruba market food items with English translations:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Iṣu",
+          "english": "Yam"
+        },
+        {
+          "native": "Gàrí",
+          "english": "Processed cassava flakes"
+        },
+        {
+          "native": "Ẹran",
+          "english": "Meat / Beef"
+        },
+        {
+          "native": "Ẹja",
+          "english": "Fish"
+        }
+      ],
+      "explanation": "iṣu (yam), gàrí (cassava flakes), ẹran (meat), ẹja (fish)."
+    },
+    {
+      "id": "y-u8-l1-q3",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "When asking the seller to reduce the price, you say: 'Ẹ dákun, ẹ dín owó rẹ̀ ___' (Please reduce the price).",
+      "missingWord": "kù",
+      "options": [
+        "kù",
+        "pọ̀",
+        "wá",
+        "lọ"
+      ],
+      "correctAnswer": "kù",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Dín... kù' is the phrasal verb meaning reduce/discount."
+    },
+    {
+      "id": "y-u8-l1-q4",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'Please, it is too expensive.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Ẹ",
+        "dákun,",
+        "ó",
+        "wọ́n",
+        "jù."
+      ],
+      "correctTokens": [
+        "Ẹ",
+        "dákun,",
+        "ó",
+        "wọ́n",
+        "jù."
+      ],
+      "pairs": [],
+      "explanation": "Ẹ dákun = please, ó wọ́n = it is expensive, jù = too much."
+    },
+    {
+      "id": "y-u8-l1-q5",
+      "type": "audio_listen",
+      "prompt": "Listen to the customer's request. What do they want to buy?",
+      "phrase": "Mo fẹ́ ra iṣu mẹ́ta",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "I want to buy three yams",
+        "I want to sell five fishes",
+        "Give me a cup of rice",
+        "Where is the yam seller?"
+      ],
+      "correctAnswer": "I want to buy three yams",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Iṣu mẹ́ta' = three yams; 'Mo fẹ́ ra' = I want to buy."
+    },
+    {
+      "id": "y-u8-l1-q6",
+      "type": "multiple_choice",
+      "prompt": "What was the pre-colonial currency shell used in Yoruba markets called?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Owó ẹyọ (Cowries)",
+        "Owó fadaka",
+        "Kọ́bọ̀",
+        "Naira"
+      ],
+      "correctAnswer": "Owó ẹyọ (Cowries)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Owó ẹyọ' (cowry shells) was the historical currency of commerce in Yorubaland."
+    },
+    {
+      "id": "y-u8-l1-q7",
+      "type": "matching",
+      "prompt": "Match market condiments and ingredients in Yoruba:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Epo pupa",
+          "english": "Red palm oil"
+        },
+        {
+          "native": "Ata",
+          "english": "Pepper"
+        },
+        {
+          "native": "Àlùbọ́sà",
+          "english": "Onion"
+        },
+        {
+          "native": "Iyọ̀",
+          "english": "Salt"
+        }
+      ],
+      "explanation": "epo pupa (palm oil), ata (pepper), àlùbọ́sà (onion), iyọ̀ (salt)."
+    },
+    {
+      "id": "y-u8-l1-q8",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "The Yoruba word for 'Money' is '___'.",
+      "missingWord": "Owó",
+      "options": [
+        "Owó",
+        "Ọjà",
+        "Ọ̀rọ̀",
+        "Oúnjẹ"
+      ],
+      "correctAnswer": "Owó",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Owó' means money."
+    },
+    {
+      "id": "y-u8-l1-q9",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'The market is full of people.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Ọjà",
+        "kún",
+        "fún",
+        "ènìyàn"
+      ],
+      "correctTokens": [
+        "Ọjà",
+        "kún",
+        "fún",
+        "ènìyàn"
+      ],
+      "pairs": [],
+      "explanation": "Ọjà = market, kún fún = is full of, ènìyàn = people."
+    },
+    {
+      "id": "y-u8-l1-q10",
+      "type": "multiple_choice",
+      "prompt": "What does 'Oníbàárà' mean in market commerce?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Customer / Client",
+        "Shopkeeper",
+        "Market security",
+        "Porter"
+      ],
+      "correctAnswer": "Customer / Client",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Oníbàárà' is the customer or client."
+    },
+    {
+      "id": "y-u8-l1-q11",
+      "type": "audio_listen",
+      "prompt": "Listen to the customer. What are they demanding?",
+      "phrase": "Ẹ fún mi ní ṣẹ́ǹjì mi",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Give me my balance / change",
+        "Bring more meat",
+        "Pack my goods",
+        "Take your money"
+      ],
+      "correctAnswer": "Give me my balance / change",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Ṣẹ́ǹjì (from English \"change\") = the money given back after paying."
+    },
+    {
+      "id": "y-u8-l1-q12",
+      "type": "matching",
+      "prompt": "Match commercial roles and actions in Yoruba:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Rà",
+          "english": "To buy / purchase"
+        },
+        {
+          "native": "Tà",
+          "english": "To sell"
+        },
+        {
+          "native": "Sanwó",
+          "english": "To pay money"
+        },
+        {
+          "native": "Èrè",
+          "english": "Profit / Gain"
+        }
+      ],
+      "explanation": "rà (buy), tà (sell), sanwó (pay), èrè (profit)."
+    },
+    {
+      "id": "y-u8-l1-q13",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "When something costs too much, you say: 'Ó ___ jù.'",
+      "missingWord": "wọ́n",
+      "options": [
+        "wọ́n",
+        "pọ̀",
+        "dúdú",
+        "tóbi"
+      ],
+      "correctAnswer": "wọ́n",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Ó wọ́n jù = it is too expensive. A common opening line for bargaining."
+    },
+    {
+      "id": "y-u8-l1-q14",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'I will give you one thousand naira.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Màá",
+        "fún",
+        "ọ",
+        "ní",
+        "ẹgbẹ̀rún",
+        "kan",
+        "Naira"
+      ],
+      "correctTokens": [
+        "Màá",
+        "fún",
+        "ọ",
+        "ní",
+        "ẹgbẹ̀rún",
+        "kan",
+        "Naira"
+      ],
+      "pairs": [],
+      "explanation": "Màá = I will, fún ọ = give you, ẹgbẹ̀rún kan = one thousand."
+    },
+    {
+      "id": "y-u8-l1-q15",
+      "type": "multiple_choice",
+      "prompt": "What is 'Èló ni wàá tà á?'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "How much will you sell it for?",
+        "Where did you buy it?",
+        "Who sold this to you?",
+        "When did you bring it?"
+      ],
+      "correctAnswer": "How much will you sell it for?",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Èló ni wàá tà á?' means 'How much will you sell it for?'."
+    },
+    {
+      "id": "y-u8-l1-q16",
+      "type": "audio_listen",
+      "prompt": "Listen to the amount. How much is 'Ẹgbẹ̀rún kan Naira'?",
+      "phrase": "Ẹgbẹ̀rún kan Naira",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "1,000 Naira",
+        "100 Naira",
+        "10,000 Naira",
+        "500 Naira"
+      ],
+      "correctAnswer": "1,000 Naira",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ẹgbẹ̀rún kan' = one thousand (1,000)."
+    },
+    {
+      "id": "y-u8-l1-q17",
+      "type": "multiple_choice",
+      "prompt": "What does 'Gbèsè' mean in commercial life?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Debt / Financial liability",
+        "Huge profit",
+        "Free gift",
+        "Stolen goods"
+      ],
+      "correctAnswer": "Debt / Financial liability",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Gbèsè' means debt."
+    },
+    {
+      "id": "y-u8-l1-q18",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Three hundred naira is 'Ọ̀ọ́dúnrún' or 'Ọgọ́rùn-ún ___ Naira'.",
+      "missingWord": "mẹ́ta",
+      "options": [
+        "mẹ́ta",
+        "márùn-ún",
+        "méjì",
+        "mẹ́rin"
+      ],
+      "correctAnswer": "mẹ́ta",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Ọ̀ọ́dúnrún = 300, or simply \"a hundred three times\" (ọgọ́rùn-ún mẹ́ta). Five hundred is ẹ̀ẹ́dẹ́gbẹ̀ta."
+    },
+    {
+      "id": "y-u8-l1-q19",
+      "type": "multiple_choice",
+      "prompt": "If a merchant says 'Kò sí èrè ńbẹ̀', what are they claiming?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "There is no profit margin in this offered price",
+        "I have no goods left",
+        "I will close the shop",
+        "I don't know you"
+      ],
+      "correctAnswer": "There is no profit margin in this offered price",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Èrè' = profit; 'Kò sí èrè ńbẹ̀' = There is no profit in that price."
+    },
+    {
+      "id": "y-u8-l1-q20",
+      "type": "matching",
+      "prompt": "Match monetary figures in Yoruba:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Ọgọ́rùn-ún",
+          "english": "100"
+        },
+        {
+          "native": "Ẹgbẹ̀rún",
+          "english": "1,000"
+        },
+        {
+          "native": "Àádọ́ta Naira",
+          "english": "50 Naira"
+        },
+        {
+          "native": "Mílíọ̀nù",
+          "english": "Million"
+        }
+      ],
+      "explanation": "ọgọ́rùn-ún (100), ẹgbẹ̀rún (1,000), àádọ́ta (50), mílíọ̀nù (million, from English)."
+    }
+  ]
+}

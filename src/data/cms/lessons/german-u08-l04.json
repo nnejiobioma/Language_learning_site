@@ -1,0 +1,208 @@
+{
+  "language": "german",
+  "unit": "de-unit-8",
+  "order": 4,
+  "id": "de-u8-l4",
+  "title": "Lesson 8.4: Abschlussprüfung B2 (telc / Goethe B2)",
+  "description": "Prüfungsformate telc B2 & Goethe-Zertifikat B2: Textsynthese, Diskussionsführung, Stellungnahme und Lese-Hör-Strategien.",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "de-u8-l4-q1",
+      "type": "multiple_choice",
+      "prompt": "Welche Prüfungsbereiche umfasst die offizielle Goethe- bzw. telc-B2-Prüfung?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Lesen, Hören, Schreiben und Sprechen",
+        "Lesen, Hören und Schreiben (Sprechen ist freiwillig)",
+        "Grammatik, Wortschatz und Schreiben",
+        "Nur Lesen und Sprechen"
+      ],
+      "correctAnswer": "Lesen, Hören, Schreiben und Sprechen",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Die GER-Prüfungen auf B2-Niveau testen alle 4 Grundkompetenzen (Lesen, Hören, Schreiben, Sprechen)."
+    },
+    {
+      "id": "de-u8-l4-q2",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Im schriftlichen Teil der B2-Prüfung verfassen Sie eine strukturierte ___, beispielsweise zu flexiblen Arbeitszeitmodellen.",
+      "missingWord": "Stellungnahme",
+      "options": [
+        "Stellungnahme",
+        "Rechnung",
+        "Postkarte",
+        "Zeichnung"
+      ],
+      "correctAnswer": "Stellungnahme",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Eine 'Stellungnahme' ist ein argumentativer Text mit eigener begründeter Position zu einem gesellschaftlichen Thema."
+    },
+    {
+      "id": "de-u8-l4-q3",
+      "type": "matching",
+      "prompt": "Ordnen Sie die Lesestrategien für Prüfungen zu:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Kursorisches / Globales Lesen (Skimming)",
+          "english": "Den Hauptgedanken des Textes erfassen"
+        },
+        {
+          "native": "Selektives Lesen (Scanning)",
+          "english": "Gezielt nach konkreten Informationen (Zahlen, Namen) suchen"
+        },
+        {
+          "native": "Detailliertes Lesen",
+          "english": "Gründliches Verstehen aller Argumente und Nuancen"
+        },
+        {
+          "native": "Ausschlussverfahren",
+          "english": "Eindeutig falsche Distraktoren bei Multiple-Choice streichen"
+        }
+      ],
+      "explanation": "Erst überfliegen (global), dann gezielt suchen (selektiv), schwierige Stellen genau lesen (detailliert) und bei Multiple-Choice falsche Antworten streichen."
+    },
+    {
+      "id": "de-u8-l4-q4",
+      "type": "scramble",
+      "prompt": "Bauen Sie die Prüfungs-Überleitung für die mündliche Diskussion zusammen:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Nachdem",
+        "wir",
+        "die",
+        "Vorteile",
+        "betrachtet",
+        "haben,",
+        "sollten",
+        "wir",
+        "auch",
+        "die",
+        "Risiken",
+        "abwägen."
+      ],
+      "correctTokens": [
+        "Nachdem",
+        "wir",
+        "die",
+        "Vorteile",
+        "betrachtet",
+        "haben,",
+        "sollten",
+        "wir",
+        "auch",
+        "die",
+        "Risiken",
+        "abwägen."
+      ],
+      "pairs": [],
+      "explanation": "Elegante Überleitung mit Temporalsatz ('Nachdem... haben') im mündlichen B2-Diskurs."
+    },
+    {
+      "id": "de-u8-l4-q5",
+      "type": "multiple_choice",
+      "prompt": "Was ist in der mündlichen Paarprüfung B2 besonders wichtig bei der Interaktion?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Auf den Partner eingehen, nachfragen und das Gespräch gemeinsam weiterführen",
+        "Möglichst lange allein sprechen, um viel zu zeigen",
+        "Dem Partner immer zustimmen, um Konflikte zu vermeiden",
+        "Nur auf die Fragen der Prüfer antworten"
+      ],
+      "correctAnswer": "Auf den Partner eingehen, nachfragen und das Gespräch gemeinsam weiterführen",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Die Prüfer bewerten die 'Interaktionsfähigkeit': Aktives Zuhören, Anknüpfen an Vorredner und dialogische Lösungsfindung."
+    },
+    {
+      "id": "de-u8-l4-q6",
+      "type": "audio_listen",
+      "prompt": "Hören Sie die Aufgabenstellung der Prüferin. Worüber soll der Prüfling sprechen?",
+      "phrase": "Wählen Sie eines der beiden Themen: Präsentieren Sie die Vor- und Nachteile von Homeoffice und schildern Sie eigene Erfahrungen.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Vor- und Nachteile von Homeoffice mit eigenen Erfahrungen",
+        "Nur die Vorteile von Homeoffice",
+        "Vor- und Nachteile von Teilzeitarbeit",
+        "Eigene Erfahrungen mit Dienstreisen"
+      ],
+      "correctAnswer": "Vor- und Nachteile von Homeoffice mit eigenen Erfahrungen",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Die Prüferin stellt die Aufgabe: 'Vor- und Nachteile von Homeoffice und schildern Sie eigene Erfahrungen'."
+    },
+    {
+      "id": "de-u8-l4-q7",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Zusammenfassend lässt sich festhalten, ___ die Digitalisierung sowohl Chancen als auch Herausforderungen mit sich bringt.",
+      "missingWord": "dass",
+      "options": [
+        "dass",
+        "weil",
+        "ob",
+        "wann"
+      ],
+      "correctAnswer": "dass",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Fazit-Formel am Ende der Stellungnahme: 'Zusammenfassend lässt sich festhalten, dass...'."
+    },
+    {
+      "id": "de-u8-l4-q8",
+      "type": "matching",
+      "prompt": "Ordnen Sie die Bewertungskriterien der B2-Prüfung zu:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Aufgabenerfüllung & Textaufbau",
+          "english": "Alle Leitpunkte sinnvoll und kohärent bearbeitet"
+        },
+        {
+          "native": "Wortschatzspektrum",
+          "english": "Angemessener Fach- und B2-Wortschatz ohne ständige Wiederholungen"
+        },
+        {
+          "native": "Grammatische Korrektheit",
+          "english": "Sichere Beherrschung von Kasus, Verbstellung und Konnektoren"
+        },
+        {
+          "native": "Aussprache & Intonation",
+          "english": "Klare, flüssige und verständliche Artikulation"
+        }
+      ],
+      "explanation": "Die Prüfer bewerten Inhalt und Aufbau, Wortschatz, Grammatik und beim Sprechen die Aussprache. Viele kleine Fehler kosten weniger Punkte als eine unvollständige Aufgabe."
+    }
+  ]
+}

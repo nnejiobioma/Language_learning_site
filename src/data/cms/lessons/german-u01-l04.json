@@ -1,0 +1,196 @@
+{
+  "language": "german",
+  "unit": "de-unit-1",
+  "order": 4,
+  "id": "de-u1-l4",
+  "title": "Lesson 1.4: Telefonieren & Kontaktdaten",
+  "description": "Phone numbers, email addresses, spelling names and polite requests with 'möchte'.",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "de-u1-l4-q1",
+      "type": "multiple_choice",
+      "prompt": "How do you say '@' in a German email address?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "ät (at)",
+        "Punkt",
+        "Klammer",
+        "Strich"
+      ],
+      "correctAnswer": "ät (at)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'@' is pronounced 'ät', like English 'at'. A dot is 'Punkt'."
+    },
+    {
+      "id": "de-u1-l4-q2",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Können Sie Ihren Nachnamen bitte ___? — Ja, M-Ü-L-L-E-R.",
+      "missingWord": "buchstabieren",
+      "options": [
+        "buchstabieren",
+        "vergessen",
+        "bezahlen",
+        "wohnen"
+      ],
+      "correctAnswer": "buchstabieren",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'buchstabieren' = to spell: 'Können Sie das bitte buchstabieren?' = Could you spell that, please?"
+    },
+    {
+      "id": "de-u1-l4-q3",
+      "type": "matching",
+      "prompt": "Match each symbol with its German name:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": ".",
+          "english": "Punkt"
+        },
+        {
+          "native": "-",
+          "english": "Bindestrich"
+        },
+        {
+          "native": "_",
+          "english": "Unterstrich"
+        },
+        {
+          "native": "/",
+          "english": "Schrägstrich"
+        }
+      ],
+      "explanation": ". = Punkt (dot), - = Bindestrich (hyphen), _ = Unterstrich (underscore), / = Schrägstrich (slash)."
+    },
+    {
+      "id": "de-u1-l4-q4",
+      "type": "scramble",
+      "prompt": "Put the words in order to ask politely for someone on the phone:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Ich",
+        "möchte",
+        "bitte",
+        "Herrn",
+        "Weber",
+        "sprechen."
+      ],
+      "correctTokens": [
+        "Ich",
+        "möchte",
+        "bitte",
+        "Herrn",
+        "Weber",
+        "sprechen."
+      ],
+      "pairs": [],
+      "explanation": "'Ich möchte bitte Herrn Weber sprechen.' = I'd like to speak to Mr Weber, please. With 'möchte', the second verb goes to the end."
+    },
+    {
+      "id": "de-u1-l4-q5",
+      "type": "multiple_choice",
+      "prompt": "How do Germans usually answer the phone?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "With their surname: 'Schmidt, guten Tag!'",
+        "With just 'Hallo?'",
+        "With 'Wer ist da?' (Who's there?)",
+        "With their first name: 'Hier ist Anna.'"
+      ],
+      "correctAnswer": "With their surname: 'Schmidt, guten Tag!'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Germans usually answer with their surname and a greeting: 'Schmidt, guten Tag!'"
+    },
+    {
+      "id": "de-u1-l4-q6",
+      "type": "audio_listen",
+      "prompt": "Listen to the voicemail. Which mobile number is given?",
+      "phrase": "Meine Handynummer lautet: null eins sieben zwei, drei vier fünf sechs sieben.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "0172 34567",
+        "0172 35467",
+        "0173 24567",
+        "0171 34567"
+      ],
+      "correctAnswer": "0172 34567",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'null eins sieben zwei, drei vier fünf sechs sieben' = 0172 34567."
+    },
+    {
+      "id": "de-u1-l4-q7",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Können Sie das bitte noch einmal ___? Ich habe es nicht verstanden.",
+      "missingWord": "wiederholen",
+      "options": [
+        "wiederholen",
+        "kaufen",
+        "trinken",
+        "reisen"
+      ],
+      "correctAnswer": "wiederholen",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'wiederholen' = to repeat: 'Können Sie das bitte noch einmal wiederholen?' = Could you repeat that, please?"
+    },
+    {
+      "id": "de-u1-l4-q8",
+      "type": "matching",
+      "prompt": "Match each phone phrase with its English meaning:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Einen Moment bitte.",
+          "english": "Just a moment please."
+        },
+        {
+          "native": "Auf Wiederhören!",
+          "english": "Goodbye (on the phone)!"
+        },
+        {
+          "native": "Ich verbinde Sie.",
+          "english": "I will transfer your call."
+        },
+        {
+          "native": "Falsch verbunden.",
+          "english": "Wrong number."
+        }
+      ],
+      "explanation": "'Auf Wiederhören!' is the phone version of 'Auf Wiedersehen' (literally 'until we hear each other again')."
+    }
+  ]
+}

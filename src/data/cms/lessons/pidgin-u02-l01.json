@@ -1,0 +1,439 @@
+{
+  "language": "pidgin",
+  "unit": "p-unit-2",
+  "order": 1,
+  "id": "p-u2-l1",
+  "title": "Lesson 1: Stative vs Dynamic Dey",
+  "description": "Distinguish between stative 'dey' (location/existence) and dynamic 'dey' (ongoing progressive actions).",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "p-u2-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "In the sentence 'I dey fine', what function does 'dey' perform?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Stative verb expressing condition/well-being ('I am fine')",
+        "Progressive aspect meaning 'I am fining'",
+        "Future marker meaning 'I will be fine'",
+        "Past marker meaning 'I was fine'"
+      ],
+      "correctAnswer": "Stative verb expressing condition/well-being ('I am fine')",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "When followed by an adjective or state, 'dey' functions as a stative copula denoting state or condition."
+    },
+    {
+      "id": "p-u2-l1-q2",
+      "type": "multiple_choice",
+      "prompt": "In the sentence 'I dey read Bible', what function does 'dey' perform?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Dynamic auxiliary marking continuous/progressive action ('I am reading the Bible')",
+        "Stative verb of location",
+        "Completed action marker",
+        "Negative imperative"
+      ],
+      "correctAnswer": "Dynamic auxiliary marking continuous/progressive action ('I am reading the Bible')",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "When placed before an active verb, 'dey' (or 'de' in standard literary orthography) marks ongoing continuous aspect."
+    },
+    {
+      "id": "p-u2-l1-q3",
+      "type": "multiple_choice",
+      "prompt": "How is 'Moses is at the bush that has fire' expressed in literary Nigerian Pidgin?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'Moses dey the bush wey fire dey'",
+        "'Moses was inside bush of fire'",
+        "'Moses go bush fire'",
+        "'Fire catch Moses inside forest'"
+      ],
+      "correctAnswer": "'Moses dey the bush wey fire dey'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Literary Pidgin title: 'Moses dey the bush wey fire dey' demonstrates both locative 'dey' and relative 'wey'."
+    },
+    {
+      "id": "p-u2-l1-q4",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: 'My brother _____ (is) for house now.'",
+      "phrase": "",
+      "sentence": "My brother ___ (is) for house now.",
+      "missingWord": "dey",
+      "options": [
+        "dey",
+        "don",
+        "go",
+        "bin"
+      ],
+      "correctAnswer": "dey",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Locative 'dey' indicates presence in a place ('dey for house')."
+    },
+    {
+      "id": "p-u2-l1-q5",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: 'We _____ (are reading) different-different book.'",
+      "phrase": "",
+      "sentence": "We ___ (are reading) different-different book.",
+      "missingWord": "de read",
+      "options": [
+        "de read",
+        "don read",
+        "go read",
+        "bin read"
+      ],
+      "correctAnswer": "de read",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Standard orthography uses 'de read' (or 'dey read') for the progressive action."
+    },
+    {
+      "id": "p-u2-l1-q6",
+      "type": "multiple_choice",
+      "prompt": "What does 'Wetin you dey do?' mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "What are you doing right now?",
+        "What did you do yesterday?",
+        "What will you do tomorrow?",
+        "Where are you going?"
+      ],
+      "correctAnswer": "What are you doing right now?",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Wetin you dey do?' inquires about present ongoing activity."
+    },
+    {
+      "id": "p-u2-l1-q7",
+      "type": "multiple_choice",
+      "prompt": "How do you say 'Water is inside the cup' in Nigerian Pidgin?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'Water dey inside the cup'",
+        "'Water has cup'",
+        "'Water is cupside'",
+        "'Cup dey water'"
+      ],
+      "correctAnswer": "'Water dey inside the cup'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Dey inside' marks the spatial locative relationship."
+    },
+    {
+      "id": "p-u2-l1-q8",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: 'The food _____ (is) sweet well-well.'",
+      "phrase": "",
+      "sentence": "The food ___ (is) sweet well-well.",
+      "missingWord": "dey",
+      "options": [
+        "dey",
+        "don",
+        "go",
+        "make"
+      ],
+      "correctAnswer": "dey",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Dey sweet' expresses the present stative taste sensation."
+    },
+    {
+      "id": "p-u2-l1-q9",
+      "type": "multiple_choice",
+      "prompt": "How does Pidgin express habitual action (e.g. 'He always comes every day')?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'Im dey come everyday' (habitual 'dey')",
+        "'Im don come everyday'",
+        "'Im will come everyday'",
+        "'Im for come everyday'"
+      ],
+      "correctAnswer": "'Im dey come everyday' (habitual 'dey')",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "In addition to progressive aspect, 'dey' marks habitual occurrences when paired with time adverbs."
+    },
+    {
+      "id": "p-u2-l1-q10",
+      "type": "multiple_choice",
+      "prompt": "How do you negate stative or dynamic 'dey'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Place 'no' before 'dey' ('I no dey sleep')",
+        "Add 'not' at the end of the sentence",
+        "Change 'dey' to 'dey-not'",
+        "Remove the subject pronoun"
+      ],
+      "correctAnswer": "Place 'no' before 'dey' ('I no dey sleep')",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "The universal negator 'no' precedes 'dey': 'I no dey...' = 'I am not...'."
+    },
+    {
+      "id": "p-u2-l1-q11",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: 'I _____ (am not) fear anything.'",
+      "phrase": "",
+      "sentence": "I ___ (am not) fear anything.",
+      "missingWord": "no dey",
+      "options": [
+        "no dey",
+        "never dey",
+        "don no",
+        "go not"
+      ],
+      "correctAnswer": "no dey",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'I no dey fear' = 'I am not afraid / I do not fear'."
+    },
+    {
+      "id": "p-u2-l1-q12",
+      "type": "multiple_choice",
+      "prompt": "In 'Which new thing dey?', what does 'dey' mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Exists / is available ('What new thing is there?')",
+        "Walking slowly",
+        "Ending soon",
+        "Sleeping soundly"
+      ],
+      "correctAnswer": "Exists / is available ('What new thing is there?')",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Dey' here asserts existence (broadcast news section: 'Which New Thing Dey?')."
+    },
+    {
+      "id": "p-u2-l1-q13",
+      "type": "multiple_choice",
+      "prompt": "How do you say 'Peace is in this home'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'Peace dey this house'",
+        "'House has peaceful'",
+        "'Peace don house'",
+        "'Dey peace house'"
+      ],
+      "correctAnswer": "'Peace dey this house'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Locative/existential 'dey': 'Peace dey this house'."
+    },
+    {
+      "id": "p-u2-l1-q14",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: 'We ___ happy say una come.' (are)",
+      "phrase": "",
+      "sentence": "We ___ happy say una come.",
+      "missingWord": "dey",
+      "options": [
+        "dey",
+        "don",
+        "for",
+        "go"
+      ],
+      "correctAnswer": "dey",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Dey' + adjective describes a present state: we dey happy = we are happy. Say = that."
+    },
+    {
+      "id": "p-u2-l1-q15",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'One man is inside the bus reading a newspaper.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "One",
+        "man",
+        "dey",
+        "inside",
+        "bus",
+        "dey",
+        "read",
+        "newspaper"
+      ],
+      "correctTokens": [
+        "One",
+        "man",
+        "dey",
+        "inside",
+        "bus",
+        "dey",
+        "read",
+        "newspaper"
+      ],
+      "pairs": [],
+      "explanation": "First dey = location (inside bus), second dey = action in progress (dey read)."
+    },
+    {
+      "id": "p-u2-l1-q16",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'We are learning good things every day.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "We",
+        "dey",
+        "learn",
+        "better",
+        "tings",
+        "every",
+        "day"
+      ],
+      "correctTokens": [
+        "We",
+        "dey",
+        "learn",
+        "better",
+        "tings",
+        "every",
+        "day"
+      ],
+      "pairs": [],
+      "explanation": "Dey + verb = an ongoing or habitual action: we dey learn."
+    },
+    {
+      "id": "p-u2-l1-q17",
+      "type": "matching",
+      "prompt": "Match each sentence with the correct syntactic function of 'dey':",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Locative (being in a place)",
+          "english": "I dey house"
+        },
+        {
+          "native": "Progressive (action in progress)",
+          "english": "I dey chop rice"
+        },
+        {
+          "native": "Stative (physical condition)",
+          "english": "E dey sick"
+        },
+        {
+          "native": "Habitual negative (general truth)",
+          "english": "I no dey lie"
+        }
+      ],
+      "explanation": "Four core linguistic dimensions of the particle 'dey'."
+    },
+    {
+      "id": "p-u2-l1-q18",
+      "type": "matching",
+      "prompt": "Match the Pidgin phrase with its English meaning:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "What's happening?",
+          "english": "Wetin dey sup?"
+        },
+        {
+          "native": "I am strong and sound",
+          "english": "I dey kampe"
+        },
+        {
+          "native": "It is functional / working",
+          "english": "E dey work"
+        },
+        {
+          "native": "The sun is shining",
+          "english": "Sun dey shine"
+        }
+      ],
+      "explanation": "Idiomatic uses of 'dey' in daily conversation."
+    },
+    {
+      "id": "p-u2-l1-q19",
+      "type": "audio_listen",
+      "prompt": "Listen: 'Quarrel wey dey make people fight no fit bring peace.' What does the speaker mean?",
+      "phrase": "Quarrel wey dey make people fight no fit bring peace.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Arguments that make people fight cannot bring peace",
+        "Fighting is the only way to get peace",
+        "People should argue more to find peace",
+        "Peace always comes after a quarrel"
+      ],
+      "correctAnswer": "Arguments that make people fight cannot bring peace",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Wey = that/which, no fit = cannot."
+    },
+    {
+      "id": "p-u2-l1-q20",
+      "type": "audio_listen",
+      "prompt": "Listen: 'Two teachers dey talk to one man wey dey farm.' What is happening?",
+      "phrase": "Two teachers dey talk to one man wey dey farm.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Two teachers are speaking to a farmer",
+        "Two men are buying farm produce",
+        "A man is planting rice alone in the night",
+        "The workers are harvesting cassava"
+      ],
+      "correctAnswer": "Two teachers are speaking to a farmer",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Dey talk = are talking. Man wey dey farm = a man who farms (a farmer)."
+    }
+  ]
+}

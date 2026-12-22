@@ -1,0 +1,182 @@
+{
+  "language": "japanese",
+  "unit": "ja-unit-4",
+  "order": 1,
+  "id": "ja-u4-l1",
+  "title": "Lesson 4.1: 受身・使役・使役受身の習得 (Passive, Causative & Causative-Passive)",
+  "description": "直接受身と迷惑受身（被害）、使役（〜せる／〜させる）、使役受身（強制・不本意な動作）。",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "ja-u4-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "「雨に降られて、服がびしょ濡れになった」という文で使われている「迷惑受身（被害受身）」の特徴は何ですか？",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "自動詞「降る」を受身にして、被害や迷惑を受けたことを表す",
+        "雨を降らせる使役",
+        "天気への尊敬語",
+        "雨が降る可能性の否定"
+      ],
+      "correctAnswer": "自動詞「降る」を受身にして、被害や迷惑を受けたことを表す",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "迷惑受身：雨に降られた、子どもに泣かれた。話し手が困ったことを表します。"
+    },
+    {
+      "id": "ja-u4-l1-q2",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "子供の時、母に毎日二時間ピアノを練習 ___ 。",
+      "missingWord": "させられました",
+      "options": [
+        "させられました",
+        "させました",
+        "されました",
+        "してくれました"
+      ],
+      "correctAnswer": "させられました",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "自分の意志に反して誰かから強制的に行動させられたことを表すのは「使役受身（〜させられる／させられました）」です。"
+    },
+    {
+      "id": "ja-u4-l1-q3",
+      "type": "scramble",
+      "prompt": "単語を並べ替えて「先生に作文を褒められて、とても嬉しかったです」という受身の文を作ってください：",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "先生に",
+        "作文を",
+        "褒められて、",
+        "とても",
+        "嬉しかったです。"
+      ],
+      "correctTokens": [
+        "先生に",
+        "作文を",
+        "褒められて、",
+        "とても",
+        "嬉しかったです。"
+      ],
+      "pairs": [],
+      "explanation": "受身：先生に（する人）作文を褒められた（された）。"
+    },
+    {
+      "id": "ja-u4-l1-q4",
+      "type": "matching",
+      "prompt": "動詞の活用形と意味のカテゴリを結びつけてください：",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "書かせる",
+          "english": "使役 (Make/let write)"
+        },
+        {
+          "native": "書かれる",
+          "english": "受身 (Be written / suffered)"
+        },
+        {
+          "native": "書かせられる / 書かされる",
+          "english": "使役受身 (Be forced to write)"
+        },
+        {
+          "native": "書ける",
+          "english": "可能 (Can write)"
+        }
+      ],
+      "explanation": "書かせる（使役）、書かれる（受身）、書かせられる／書かされる（使役受身）、書ける（可能）。"
+    },
+    {
+      "id": "ja-u4-l1-q5",
+      "type": "audio_listen",
+      "prompt": "音声で話者が述べている状況として正しいものを選んでください：",
+      "phrase": "ぶちょうに、あしたのかいぎのプレゼンをまかされました。",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "部長から明日の会議のプレゼンを任された",
+        "自分が部長にプレゼンを頼んだ",
+        "プレゼンが延期になった",
+        "プレゼンを断った"
+      ],
+      "correctAnswer": "部長から明日の会議のプレゼンを任された",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "「任される」＝任せるの受身：部長に任されました。"
+    },
+    {
+      "id": "ja-u4-l1-q6",
+      "type": "multiple_choice",
+      "prompt": "五段動詞「行く」の使役受身の短縮形（促音・撥音型など）として日常でよく用いられる形はどれですか？",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "行かされる (ikasaseru → ikasareru)",
+        "行かられる",
+        "行かせられるのみ",
+        "行きさせられる"
+      ],
+      "correctAnswer": "行かされる (ikasaseru → ikasareru)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "五段動詞（「す」で終わる動詞を除く）では、「〜せられる」が縮約されて「〜される」（例：行かされる、飲まされる、待たされる）が一般的に使われます。"
+    },
+    {
+      "id": "ja-u4-l1-q7",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "本日は体調が優れないため、早く ___ いただけないでしょうか。",
+      "missingWord": "帰らせて",
+      "options": [
+        "帰らせて",
+        "帰って",
+        "帰られて",
+        "帰れば"
+      ],
+      "correctAnswer": "帰らせて",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "「使役て形＋いただく（帰らせていただく）」は、自分が帰ることを相手に許可してもらう謙虚で丁寧な依頼表現です。"
+    },
+    {
+      "id": "ja-u4-l1-q8",
+      "type": "audio_listen",
+      "prompt": "発話者の禁煙の経緯として正しいものを選んでください：",
+      "phrase": "つまにタバコをやめさせられました。",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "妻に言われて、（あまり望まずに）タバコをやめた",
+        "妻がタバコをやめた",
+        "自分から進んでタバコをやめた",
+        "妻にタバコを勧めた"
+      ],
+      "correctAnswer": "妻に言われて、（あまり望まずに）タバコをやめた",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "使役受身「やめさせられる」：自分の意志ではなく、やめるようにさせられた。"
+    }
+  ]
+}

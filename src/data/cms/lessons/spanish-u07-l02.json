@@ -1,0 +1,222 @@
+{
+  "language": "spanish",
+  "unit": "es-unit-7",
+  "order": 2,
+  "id": "es-u7-l2",
+  "title": "Lección 2: Consejos Saludables y el Imperativo Afirmativo (Tú y Vosotros)",
+  "description": "Domina las formas regulares e irregulares del imperativo afirmativo (habla, come, haz, pon, sal) y la colocación de pronombres enclíticos.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "es-u7-l2-q1",
+      "type": "multiple_choice",
+      "prompt": "What is the 'tú' command form of 'beber' (to drink)?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Bebe",
+        "Bebas",
+        "Bebes",
+        "Beba"
+      ],
+      "correctAnswer": "Bebe",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'¡Bebe!' = Drink! The regular tú command looks like the él/ella present form: bebe, habla, escribe."
+    },
+    {
+      "id": "es-u7-l2-q2",
+      "type": "multiple_choice",
+      "prompt": "How do you make a regular command for 'vosotros'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Change the final -r of the infinitive to -d (hablar → hablad)",
+        "Add -en to the infinitive",
+        "Use the present subjunctive",
+        "Drop the first vowel"
+      ],
+      "correctAnswer": "Change the final -r of the infinitive to -d (hablar → hablad)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "For vosotros (you all, in Spain) swap -r for -d: comer → comed, vivir → vivid."
+    },
+    {
+      "id": "es-u7-l2-q3",
+      "type": "scramble",
+      "prompt": "Put the words in order to give medical advice:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Toma",
+        "este",
+        "medicamento",
+        "cada",
+        "ocho",
+        "horas."
+      ],
+      "correctTokens": [
+        "Toma",
+        "este",
+        "medicamento",
+        "cada",
+        "ocho",
+        "horas."
+      ],
+      "pairs": [],
+      "explanation": "'Toma este medicamento cada ocho horas.' = Take this medicine every eight hours. 'Toma' is the tú command of 'tomar'."
+    },
+    {
+      "id": "es-u7-l2-q4",
+      "type": "multiple_choice",
+      "prompt": "What is the irregular 'tú' command of 'hacer' (to do/make)?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Haz",
+        "Hace",
+        "Hagas",
+        "Haga"
+      ],
+      "correctAnswer": "Haz",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'¡Haz!' = Do! / Make! 'Haz los deberes' = Do your homework."
+    },
+    {
+      "id": "es-u7-l2-q5",
+      "type": "matching",
+      "prompt": "Match each verb with its irregular 'tú' command:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Poner",
+          "english": "Pon"
+        },
+        {
+          "native": "Salir",
+          "english": "Sal"
+        },
+        {
+          "native": "Tener",
+          "english": "Ten"
+        },
+        {
+          "native": "Venir",
+          "english": "Ven"
+        }
+      ],
+      "explanation": "poner → pon (put), salir → sal (go out), tener → ten (have), venir → ven (come)."
+    },
+    {
+      "id": "es-u7-l2-q6",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Para estar en forma, ___ deporte regularmente.",
+      "missingWord": "haz",
+      "options": [
+        "haz",
+        "haces",
+        "haga",
+        "haciendo"
+      ],
+      "correctAnswer": "haz",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Para estar en forma, haz deporte' = To stay fit, do sport. 'Haz' is the irregular tú command of 'hacer'."
+    },
+    {
+      "id": "es-u7-l2-q7",
+      "type": "multiple_choice",
+      "prompt": "In a positive command, where do pronouns like 'te' or 'lo' go?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Joined to the end of the verb ('lávate')",
+        "Always before the verb ('te lava')",
+        "In the middle of the verb",
+        "You can't use pronouns with commands"
+      ],
+      "correctAnswer": "Joined to the end of the verb ('lávate')",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "In positive commands the pronoun is attached: lávate (wash yourself), cómelo (eat it), escúchame (listen to me). An accent is often added to keep the stress."
+    },
+    {
+      "id": "es-u7-l2-q8",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Hijos, ___ las manos antes de comer.",
+      "missingWord": "lavaos",
+      "options": [
+        "lavaos",
+        "lavad",
+        "laváis",
+        "lavas"
+      ],
+      "correctAnswer": "lavaos",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Lavad' + 'os' drops the d: 'lavaos las manos' = wash your hands (vosotros). In Latin America, with 'ustedes', you'd say 'lávense las manos'."
+    },
+    {
+      "id": "es-u7-l2-q9",
+      "type": "multiple_choice",
+      "prompt": "What is the 'tú' command of 'ir' (to go)?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Ve",
+        "Va",
+        "Vaya",
+        "Vete"
+      ],
+      "correctAnswer": "Ve",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'¡Ve!' = Go! You'll also hear '¡Vete!' (go away), from 'irse'."
+    },
+    {
+      "id": "es-u7-l2-q10",
+      "type": "multiple_choice",
+      "prompt": "What is the 'tú' command of 'decir' (to say/tell)?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Di",
+        "Dice",
+        "Diga",
+        "Dices"
+      ],
+      "correctAnswer": "Di",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'¡Di!' = Say! / Tell! 'Dime la verdad' = Tell me the truth."
+    }
+  ]
+}

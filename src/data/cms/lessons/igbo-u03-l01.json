@@ -1,0 +1,456 @@
+{
+  "language": "igbo",
+  "unit": "ig-unit-3",
+  "order": 1,
+  "id": "ig-u3-l1",
+  "title": "Lesson 1: Ọnụọgụgụ 1-50, Agba Dị Iche Iche na Ụbọchị (Numbers & Colors)",
+  "description": "Master counting in Igbo from 1 to 50, standard base-ten mathematics, primary colors (ọcha, oji, uhie), and weekly calendar names.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "ig-u3-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "What is the number 'five' (5) in Igbo?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Ise",
+        "Atọ",
+        "Isii",
+        "Anọ"
+      ],
+      "correctAnswer": "Ise",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "1=Otu, 2=Abụọ, 3=Atọ, 4=Anọ, 5=Ise."
+    },
+    {
+      "id": "ig-u3-l1-q2",
+      "type": "matching",
+      "prompt": "Match Igbo numerals 1 to 4 with their numeric digits:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Otu",
+          "english": "1 (One)"
+        },
+        {
+          "native": "Abụọ",
+          "english": "2 (Two)"
+        },
+        {
+          "native": "Atọ",
+          "english": "3 (Three)"
+        },
+        {
+          "native": "Anọ",
+          "english": "4 (Four)"
+        }
+      ],
+      "explanation": "otu (1), abụọ (2), atọ (3), anọ (4)."
+    },
+    {
+      "id": "ig-u3-l1-q3",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Ten in Igbo is 'Iri'. Twenty (20) is constructed as 'Iri ___' (ten times two).",
+      "missingWord": "abụọ",
+      "options": [
+        "abụọ",
+        "atọ",
+        "anọ",
+        "ise"
+      ],
+      "correctAnswer": "abụọ",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Iri abụọ' literally means two tens (20)."
+    },
+    {
+      "id": "ig-u3-l1-q4",
+      "type": "scramble",
+      "prompt": "Put the words in order: '6, 7, 8, 9, 10'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Isii,",
+        "asaa,",
+        "asatọ,",
+        "itoolu,",
+        "iri"
+      ],
+      "correctTokens": [
+        "Isii,",
+        "asaa,",
+        "asatọ,",
+        "itoolu,",
+        "iri"
+      ],
+      "pairs": [],
+      "explanation": "isii (6), asaa (7), asatọ (8), itoolu (9), iri (10)."
+    },
+    {
+      "id": "ig-u3-l1-q5",
+      "type": "audio_listen",
+      "prompt": "Listen to the color word. What color is 'Uhie'?",
+      "phrase": "Uhie",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Red",
+        "White",
+        "Black",
+        "Green"
+      ],
+      "correctAnswer": "Red",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Uhie' is red (also associated with camwood cosmetic dye)."
+    },
+    {
+      "id": "ig-u3-l1-q6",
+      "type": "multiple_choice",
+      "prompt": "What is the Igbo color for 'White'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Ọcha",
+        "Oji",
+        "Edo",
+        "Akwụkwọ ndụ"
+      ],
+      "correctAnswer": "Ọcha",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ọcha' is white (symbol of purity and peace)."
+    },
+    {
+      "id": "ig-u3-l1-q7",
+      "type": "matching",
+      "prompt": "Match Igbo colors with their English equivalents:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Ọcha",
+          "english": "White"
+        },
+        {
+          "native": "Oji",
+          "english": "Black / Dark"
+        },
+        {
+          "native": "Uhie",
+          "english": "Red"
+        },
+        {
+          "native": "Akwụkwọ ndụ",
+          "english": "Green (leaf of life)"
+        }
+      ],
+      "explanation": "ọcha (white), oji (black), uhie (red), akwụkwọ ndụ (green, \"living leaf\")."
+    },
+    {
+      "id": "ig-u3-l1-q8",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "To say 'fifteen' (15) in Igbo, you say: 'Iri na ___'.",
+      "missingWord": "ise",
+      "options": [
+        "ise",
+        "anọ",
+        "isii",
+        "atọ"
+      ],
+      "correctAnswer": "ise",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Iri na ise' means ten and five (15)."
+    },
+    {
+      "id": "ig-u3-l1-q9",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'My shirt is white.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Uwe",
+        "m",
+        "dị",
+        "ọcha"
+      ],
+      "correctTokens": [
+        "Uwe",
+        "m",
+        "dị",
+        "ọcha"
+      ],
+      "pairs": [],
+      "explanation": "Uwe m = my shirt/clothes, dị ọcha = is white."
+    },
+    {
+      "id": "ig-u3-l1-q10",
+      "type": "multiple_choice",
+      "prompt": "What is 'Fifty' (50) in Igbo?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Iri ise",
+        "Iri anọ",
+        "Iri atọ",
+        "Iri isii"
+      ],
+      "correctAnswer": "Iri ise",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Iri ise' = 10 × 5 = 50."
+    },
+    {
+      "id": "ig-u3-l1-q11",
+      "type": "audio_listen",
+      "prompt": "Listen to the number. What numeral is 'Iri atọ na ise'?",
+      "phrase": "Iri atọ na ise",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "35",
+        "53",
+        "25",
+        "45"
+      ],
+      "correctAnswer": "35",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Iri atọ' (30) + 'na ise' (5) = 35."
+    },
+    {
+      "id": "ig-u3-l1-q12",
+      "type": "matching",
+      "prompt": "Match tens in Igbo with numeric values:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Iri",
+          "english": "10"
+        },
+        {
+          "native": "Iri abụọ",
+          "english": "20"
+        },
+        {
+          "native": "Iri atọ",
+          "english": "30"
+        },
+        {
+          "native": "Iri anọ",
+          "english": "40"
+        }
+      ],
+      "explanation": "Tens are \"ten times\": iri abụọ (20), iri atọ (30), iri anọ (40)."
+    },
+    {
+      "id": "ig-u3-l1-q13",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "The color yellow in standard Igbo is often referred to as '___'.",
+      "missingWord": "Edo",
+      "options": [
+        "Edo",
+        "Oji",
+        "Ọcha",
+        "Uhie"
+      ],
+      "correctAnswer": "Edo",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Edo' is yellow."
+    },
+    {
+      "id": "ig-u3-l1-q14",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'I have four books.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Enwere",
+        "m",
+        "akwụkwọ",
+        "anọ"
+      ],
+      "correctTokens": [
+        "Enwere",
+        "m",
+        "akwụkwọ",
+        "anọ"
+      ],
+      "pairs": [],
+      "explanation": "Enwere m = I have, akwụkwọ anọ = four books (the number follows the noun)."
+    },
+    {
+      "id": "ig-u3-l1-q15",
+      "type": "multiple_choice",
+      "prompt": "What is Sunday in the modern Igbo seven-day week?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Ụbọchị Sọnde / Ụbọchị Ụka",
+        "Mọnde",
+        "Satọde",
+        "Fraịde"
+      ],
+      "correctAnswer": "Ụbọchị Sọnde / Ụbọchị Ụka",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Sunday is called 'Ụbọchị Sọnde' or 'Ụbọchị Ụka' (Church/worship day)."
+    },
+    {
+      "id": "ig-u3-l1-q16",
+      "type": "audio_listen",
+      "prompt": "Listen to the educational term. What does 'Ọnụọgụgụ' mean?",
+      "phrase": "Ọnụọgụgụ",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Numbers / Arithmetic / Numerals",
+        "Letters of alphabet",
+        "Stories",
+        "Songs"
+      ],
+      "correctAnswer": "Numbers / Arithmetic / Numerals",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ọnụọgụgụ' is the Igbo word for counting, numbers, and numerals."
+    },
+    {
+      "id": "ig-u3-l1-q17",
+      "type": "multiple_choice",
+      "prompt": "How do you say 'seven' in Igbo?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Asaa",
+        "Isii",
+        "Asatọ",
+        "Itoolu"
+      ],
+      "correctAnswer": "Asaa",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Asaa' is seven; 'isii' is six; 'asatọ' is eight."
+    },
+    {
+      "id": "ig-u3-l1-q18",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "The number 9 in Igbo is known as 'Iteghịte' or '___'.",
+      "missingWord": "Itoolu",
+      "options": [
+        "Itoolu",
+        "Isii",
+        "Asatọ",
+        "Iri"
+      ],
+      "correctAnswer": "Itoolu",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Itoolu' or 'Iteghete' is nine."
+    },
+    {
+      "id": "ig-u3-l1-q19",
+      "type": "multiple_choice",
+      "prompt": "What does 'Iri anọ na asatọ' represent in figures?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "48",
+        "84",
+        "38",
+        "58"
+      ],
+      "correctAnswer": "48",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Iri anọ' (40) + 'na asatọ' (8) = 48."
+    },
+    {
+      "id": "ig-u3-l1-q20",
+      "type": "matching",
+      "prompt": "Match calendar and measurement terms:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Ụbọchị",
+          "english": "Day"
+        },
+        {
+          "native": "Izu",
+          "english": "Week"
+        },
+        {
+          "native": "Ọnwa",
+          "english": "Month / Moon"
+        },
+        {
+          "native": "Afọ",
+          "english": "Year"
+        }
+      ],
+      "explanation": "ụbọchị (day), izu (week), ọnwa (month, also moon), afọ (year)."
+    }
+  ]
+}

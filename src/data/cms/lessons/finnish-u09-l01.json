@@ -1,0 +1,123 @@
+{
+  "language": "finnish",
+  "unit": "fi-unit-9",
+  "order": 1,
+  "id": "fi-u9-l1",
+  "title": "Lesson 1: Rare Finnish Cases (Abessiivi, Komitatiivi, Instruktiivi)",
+  "description": "Master marginal literary cases: Abessive (-tta, without), Comitative (-ine, with), Instructive (-in, by means of).",
+  "xp": 50,
+  "questions": [
+    {
+      "id": "fi-u9-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "What does the abessive case (-tta/-ttä) express?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Without something (lack / absence)",
+        "Together with",
+        "Inside",
+        "Towards"
+      ],
+      "correctAnswer": "Without something (lack / absence)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Abessive means 'without': 'rahatta' = without money; 'syyttä' = without reason."
+    },
+    {
+      "id": "fi-u9-l1-q2",
+      "type": "matching",
+      "prompt": "Match rare Finnish cases with examples:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Rahatta (Abessiivi)",
+          "english": "Without money (-tta)"
+        },
+        {
+          "native": "Lapsineen (Komitatiivi)",
+          "english": "With his/her children (-ine + px)"
+        },
+        {
+          "native": "Omin silmin (Instruktiivi)",
+          "english": "With one's own eyes (-in)"
+        },
+        {
+          "native": "Päättäväisin mielin (Instruktiivi)",
+          "english": "With determined minds (-in)"
+        }
+      ],
+      "explanation": "Abessive -tta = without (rahatta), comitative -ine = together with (lapsineen), instructive -in = by means of (omin silmin)."
+    },
+    {
+      "id": "fi-u9-l1-q3",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Näin tapahtuman omin ___ (eyes, instructive).",
+      "missingWord": "silmin",
+      "options": [
+        "silmin",
+        "silmillä",
+        "silmissä",
+        "silmät"
+      ],
+      "correctAnswer": "silmin",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Instructive plural '-in': 'omin silmin' (with my own eyes)."
+    },
+    {
+      "id": "fi-u9-l1-q4",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'The president arrived with his spouse.' (comitative)",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Presidentti",
+        "saapui",
+        "juhlaan",
+        "puolisoineen."
+      ],
+      "correctTokens": [
+        "Presidentti",
+        "saapui",
+        "juhlaan",
+        "puolisoineen."
+      ],
+      "pairs": [],
+      "explanation": "Comitative -ine + possessive suffix: puolisoineen = with his/her spouse."
+    },
+    {
+      "id": "fi-u9-l1-q5",
+      "type": "audio_listen",
+      "prompt": "Listen to the idiom and select what it means:",
+      "phrase": "Hän joutui lähtemään tyhjin käsin",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "He/She had to leave empty-handed",
+        "He/She left quickly",
+        "He/She brought many gifts",
+        "He/She forgot their keys"
+      ],
+      "correctAnswer": "He/She had to leave empty-handed",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Tyhjin käsin' = empty-handed (instructive case)."
+    }
+  ]
+}

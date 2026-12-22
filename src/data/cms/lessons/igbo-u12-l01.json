@@ -1,0 +1,468 @@
+{
+  "language": "igbo",
+  "unit": "ig-unit-12",
+  "order": 1,
+  "id": "ig-u12-l1",
+  "title": "Lesson 1: Edemede Dị Iche Iche na Akwụkwọ Ozi (Essay Writing & Epistolary Arts)",
+  "description": "Master formal business letters, narrative and argumentative essays, structure (mbido, isi, mmechi), and persuasive rhetoric.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "ig-u12-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "What is an argumentative / debate essay called in Igbo language curriculum?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Edemede arụmụka",
+        "Edemede akụkọ",
+        "Edemede nkọwa",
+        "Edemede uri"
+      ],
+      "correctAnswer": "Edemede arụmụka",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Edemede arụmụka' (or edemede arụmarụ) is an argumentative or debate essay."
+    },
+    {
+      "id": "ig-u12-l1-q2",
+      "type": "matching",
+      "prompt": "Match Igbo essay types with their definitions:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Edemede akụkọ",
+          "english": "Narrative essay (storytelling / events)"
+        },
+        {
+          "native": "Edemede nkọwa",
+          "english": "Expository essay (explaining a process/phenomenon)"
+        },
+        {
+          "native": "Edemede arụmụka",
+          "english": "Argumentative / Persuasive debate essay"
+        },
+        {
+          "native": "Edemede nkọwasị",
+          "english": "Descriptive essay (vivid imagery of person/place)"
+        }
+      ],
+      "explanation": "Edemede (essay) types: akụkọ (narrative), nkọwa (expository), arụmụka (argumentative)."
+    },
+    {
+      "id": "ig-u12-l1-q3",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "The introductory paragraph of an essay is called '___' in Igbo literary writing.",
+      "missingWord": "Mbido",
+      "options": [
+        "Mbido",
+        "Mmechi",
+        "Isiokwu",
+        "Akụkọ"
+      ],
+      "correctAnswer": "Mbido",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Mbido' (the beginning) is the introductory paragraph of an essay."
+    },
+    {
+      "id": "ig-u12-l1-q4",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'The benefits of farming to our community'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Uru",
+        "Ọrụ",
+        "Ugbo",
+        "Bara",
+        "n'Obodo",
+        "Anyị"
+      ],
+      "correctTokens": [
+        "Uru",
+        "Ọrụ",
+        "Ugbo",
+        "Bara",
+        "n'Obodo",
+        "Anyị"
+      ],
+      "pairs": [],
+      "explanation": "Uru = benefit; ọrụ ugbo = farming; obodo anyị = our community."
+    },
+    {
+      "id": "ig-u12-l1-q5",
+      "type": "audio_listen",
+      "prompt": "Listen to the informal letter salutation. Who is being addressed?",
+      "phrase": "Ezi enyi m na-akwanyere m ùgwù",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "My dear friend whom I hold in high respect",
+        "The village king",
+        "My school principal",
+        "My younger brother"
+      ],
+      "correctAnswer": "My dear friend whom I hold in high respect",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ezi enyi m...' is a warm, polite salutation used in informal letters to friends."
+    },
+    {
+      "id": "ig-u12-l1-q6",
+      "type": "multiple_choice",
+      "prompt": "How many addresses does an official / formal business letter (akwụkwọ ozi azụmahịa) contain in Igbo conventions?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Two addresses (Sender's top right, Recipient's top left)",
+        "Only one address",
+        "Three addresses",
+        "No address at all"
+      ],
+      "correctAnswer": "Two addresses (Sender's top right, Recipient's top left)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Formal letters feature two addresses: the writer's address on the top right, and the receiver's address on the top left."
+    },
+    {
+      "id": "ig-u12-l1-q7",
+      "type": "matching",
+      "prompt": "Match components of an Igbo formal letter:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Adreesị onye na-ede akwụkwọ",
+          "english": "Sender's address (top right corner)"
+        },
+        {
+          "native": "Ụbọchị ọnwa",
+          "english": "Date"
+        },
+        {
+          "native": "Isiokwu akwụkwọ ozi",
+          "english": "Letter subject / Title (capitalized/underlined)"
+        },
+        {
+          "native": "Mmechi na mbinyeaka",
+          "english": "Valediction closing and signature"
+        }
+      ],
+      "explanation": "A formal letter has the sender’s address, the date, a subject line, and a close with signature."
+    },
+    {
+      "id": "ig-u12-l1-q8",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "A formal letter signoff equivalent to 'Yours faithfully' is: 'Nke gị nke na-erubere gị ___' (Yours obediently).",
+      "missingWord": "isi",
+      "options": [
+        "isi",
+        "aka",
+        "anya",
+        "ụkwụ"
+      ],
+      "correctAnswer": "isi",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Na-erubere gị isi' literally means 'submitting/obedient to you' (Yours faithfully/obediently)."
+    },
+    {
+      "id": "ig-u12-l1-q9",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'Girls’ education is very important.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Mmụta",
+        "akwụkwọ",
+        "ụmụ",
+        "nwaanyị",
+        "dị",
+        "oke",
+        "mkpa"
+      ],
+      "correctTokens": [
+        "Mmụta",
+        "akwụkwọ",
+        "ụmụ",
+        "nwaanyị",
+        "dị",
+        "oke",
+        "mkpa"
+      ],
+      "pairs": [],
+      "explanation": "Mmụta akwụkwọ = education; ụmụ nwaanyị = girls/women; dị oke mkpa = is very important."
+    },
+    {
+      "id": "ig-u12-l1-q10",
+      "type": "multiple_choice",
+      "prompt": "What is the concluding paragraph of an essay called in Igbo?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Mmechi",
+        "Mbido",
+        "Isi edemede",
+        "Ihe ngosi"
+      ],
+      "correctAnswer": "Mmechi",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Mmechi' (closing/conclusion) summarizes and wraps up the essay arguments."
+    },
+    {
+      "id": "ig-u12-l1-q11",
+      "type": "audio_listen",
+      "prompt": "Listen to the concluding plea. What is the writer urging?",
+      "phrase": "N'ikpeazụ, a na m agba gọọmenti ume ka ha wuo ụlọ ọgwụ",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "In conclusion, I urge the government to build a hospital",
+        "The government should build more markets",
+        "Doctors should travel abroad",
+        "Citizens should pay higher taxes"
+      ],
+      "correctAnswer": "In conclusion, I urge the government to build a hospital",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'A na m agba gọọmenti ume...' = I urge the government to build a hospital (ụlọ ọgwụ)."
+    },
+    {
+      "id": "ig-u12-l1-q12",
+      "type": "matching",
+      "prompt": "Match contemporary essay topics in Igbo:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Nchekwa gburugburu ebe obibi",
+          "english": "Environmental protection and ecological conservation"
+        },
+        {
+          "native": "Nsogbu enweghị ọrụ n'etiti ndị ntorobịa",
+          "english": "Youth unemployment challenges and solutions"
+        },
+        {
+          "native": "Uru teknụzụ bara n'oge ugbu a",
+          "english": "The vital benefits of modern technology"
+        },
+        {
+          "native": "Ịdị n'otu nke obodo anyị",
+          "english": "Unity and peacebuilding in our homeland"
+        }
+      ],
+      "explanation": "Common essay topics: the environment, youth unemployment and technology."
+    },
+    {
+      "id": "ig-u12-l1-q13",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "The core body of an essay between introduction and conclusion is known as '___ edemede'.",
+      "missingWord": "Isi",
+      "options": [
+        "Isi",
+        "Ọnụ",
+        "Ụkwụ",
+        "Aka"
+      ],
+      "correctAnswer": "Isi",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Isi edemede' denotes the body paragraphs carrying the main substantive points."
+    },
+    {
+      "id": "ig-u12-l1-q14",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'Letter of application for a job'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Akwụkwọ",
+        "Ozi",
+        "Maka",
+        "Ntinye",
+        "Akwụkwọ",
+        "Ọrụ"
+      ],
+      "correctTokens": [
+        "Akwụkwọ",
+        "Ozi",
+        "Maka",
+        "Ntinye",
+        "Akwụkwọ",
+        "Ọrụ"
+      ],
+      "pairs": [],
+      "explanation": "Akwụkwọ ozi = letter; ntinye akwụkwọ = application; ọrụ = work."
+    },
+    {
+      "id": "ig-u12-l1-q15",
+      "type": "multiple_choice",
+      "prompt": "What is an informal letter written to a family member called in Igbo?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Akwụkwọ ozi nkeonwe / enyi",
+        "Akwụkwọ ozi azụmahịa",
+        "Akwụkwọ ozi ọrụ",
+        "Iwu"
+      ],
+      "correctAnswer": "Akwụkwọ ozi nkeonwe / enyi",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Akwụkwọ ozi nkeonwe' or 'akwụkwọ ozi enyi' is a personal/informal letter."
+    },
+    {
+      "id": "ig-u12-l1-q16",
+      "type": "audio_listen",
+      "prompt": "Listen to the letter opening. What is the writer's stated purpose?",
+      "phrase": "Ana m ede akwụkwọ ozi a iji gwa gị banyere ezumike m",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "I am writing this letter to tell you about my holiday / vacation",
+        "I am demanding a refund of my debt",
+        "I am informing you of my wedding date",
+        "I cannot visit you next month"
+      ],
+      "correctAnswer": "I am writing this letter to tell you about my holiday / vacation",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ezumike' means holiday / vacation / rest."
+    },
+    {
+      "id": "ig-u12-l1-q17",
+      "type": "multiple_choice",
+      "prompt": "In a formal debate (arụmụka), what is the speaker who opposes the motion called?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Onye na-emegide arụmụka",
+        "Onye na-akwado arụmụka",
+        "Onyeisi oche",
+        "Onyeikpe"
+      ],
+      "correctAnswer": "Onye na-emegide arụmụka",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Onye na-emegide arụmụka' is the opponent/opposer of the debate motion."
+    },
+    {
+      "id": "ig-u12-l1-q18",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "When opening a speech at a formal gathering, one addresses the chairman: 'Onyeisi ___ na ndị ọbịa' (Mr. Chairman and esteemed guests).",
+      "missingWord": "oche",
+      "options": [
+        "oche",
+        "ụlọ",
+        "akwụkwọ",
+        "ahịa"
+      ],
+      "correctAnswer": "oche",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Onyeisi oche' literally means 'head of the chair' (Chairman)."
+    },
+    {
+      "id": "ig-u12-l1-q19",
+      "type": "multiple_choice",
+      "prompt": "What rhetorical function does 'Nke a na-egosi na...' serve in an expository essay?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Presenting evidence: 'This demonstrates/shows that...'",
+        "Expressing total doubt",
+        "Apologizing to the reader",
+        "Ending the paragraph without explanation"
+      ],
+      "correctAnswer": "Presenting evidence: 'This demonstrates/shows that...'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Nke a na-egosi na...' connects empirical evidence with the thesis statement."
+    },
+    {
+      "id": "ig-u12-l1-q20",
+      "type": "matching",
+      "prompt": "Match stylistic debate expressions:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "A na m akwado arụmụka a",
+          "english": "I stand firmly in support of this motion"
+        },
+        {
+          "native": "Ndị ọkaikpe a na-akwanyere ùgwù",
+          "english": "Respected and honorable panel of judges"
+        },
+        {
+          "native": "Onye na-edebe oge",
+          "english": "Accurate timekeeper"
+        },
+        {
+          "native": "Ọhaneze nọ ebe a",
+          "english": "The entire distinguished audience gathered here"
+        }
+      ],
+      "explanation": "Set phrases for a debate: supporting the motion, addressing the judges and the timekeeper."
+    }
+  ]
+}

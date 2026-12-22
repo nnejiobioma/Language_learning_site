@@ -1,0 +1,464 @@
+{
+  "language": "finnish",
+  "unit": "fi-unit-1",
+  "order": 11,
+  "id": "fi-u1-l9",
+  "title": "Lesson 11: The Present Tense",
+  "description": "Master Finnish present tense verb endings across all pronouns, question forms, and negatives.",
+  "xp": 30,
+  "questions": [
+    {
+      "id": "fi-l9-q1",
+      "type": "multiple_choice",
+      "prompt": "How do you say 'We speak' in present tense?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Me puhumme",
+        "Me puhun",
+        "Me puhuu",
+        "Me puhuvat"
+      ],
+      "correctAnswer": "Me puhumme",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "The 1st person plural ('me') takes the personal ending '-mme': 'Me puhumme'."
+    },
+    {
+      "id": "fi-l9-q2",
+      "type": "matching",
+      "prompt": "Match present tense forms of 'olla' (to be):",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Minä olen",
+          "english": "I am"
+        },
+        {
+          "native": "Sinä olet",
+          "english": "You are"
+        },
+        {
+          "native": "Hän on",
+          "english": "He / She is"
+        },
+        {
+          "native": "He ovat",
+          "english": "They are"
+        }
+      ],
+      "explanation": "olla: minä olen, sinä olet, hän on, he ovat."
+    },
+    {
+      "id": "fi-l9-q3",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Hän ___ suomea.",
+      "missingWord": "puhuu",
+      "options": [
+        "puhuu",
+        "puhun",
+        "puhut",
+        "puhumme"
+      ],
+      "correctAnswer": "puhuu",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Third person singular lengthens the vowel: 'Hän puhuu suomea'."
+    },
+    {
+      "id": "fi-l9-q4",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'We live in Finland now.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Me",
+        "asumme",
+        "nyt",
+        "Suomessa."
+      ],
+      "correctTokens": [
+        "Me",
+        "asumme",
+        "nyt",
+        "Suomessa."
+      ],
+      "pairs": [],
+      "explanation": "Asua → me asumme. Suomessa = in Finland."
+    },
+    {
+      "id": "fi-l9-q5",
+      "type": "multiple_choice",
+      "prompt": "What does 'He syövät' mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "They eat",
+        "We eat",
+        "You eat",
+        "He eats"
+      ],
+      "correctAnswer": "They eat",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "The 3rd person plural ending is '-vat/-vät': 'He syövät' = 'They eat'."
+    },
+    {
+      "id": "fi-l9-q6",
+      "type": "matching",
+      "prompt": "Match verb conjugations for 'lukea' (to read):",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Minä luen",
+          "english": "I read"
+        },
+        {
+          "native": "Sinä luet",
+          "english": "You read"
+        },
+        {
+          "native": "Hän lukee",
+          "english": "He/She reads"
+        },
+        {
+          "native": "Me luemme",
+          "english": "We read"
+        }
+      ],
+      "explanation": "lukea: luen, luet, lukee, luemme. The k disappears in the weak forms (luen) but stays in lukee."
+    },
+    {
+      "id": "fi-l9-q7",
+      "type": "audio_listen",
+      "prompt": "Listen to the phrase and select what it means:",
+      "phrase": "En puhu",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "I do not speak",
+        "You do not speak",
+        "He does not speak",
+        "We do not speak"
+      ],
+      "correctAnswer": "I do not speak",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "In Finnish, negation is a verb: 'En puhu' = 'I do not speak'."
+    },
+    {
+      "id": "fi-l9-q8",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Sinä ___ hyvää suomea.",
+      "missingWord": "puhut",
+      "options": [
+        "puhut",
+        "puhun",
+        "puhuu",
+        "puhutte"
+      ],
+      "correctAnswer": "puhut",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "The second person singular takes ending '-t': 'Sinä puhut'."
+    },
+    {
+      "id": "fi-l9-q9",
+      "type": "multiple_choice",
+      "prompt": "Which word represents 'they do not' in Finnish?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Eivät",
+        "Emme",
+        "Ette",
+        "Ei"
+      ],
+      "correctAnswer": "Eivät",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Negative verb forms: en, et, ei, emme, ette, eivät."
+    },
+    {
+      "id": "fi-l9-q10",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'Do you speak English or Finnish?'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Puhutko",
+        "sinä",
+        "englantia",
+        "vai",
+        "suomea?"
+      ],
+      "correctTokens": [
+        "Puhutko",
+        "sinä",
+        "englantia",
+        "vai",
+        "suomea?"
+      ],
+      "pairs": [],
+      "explanation": "Vai = or (in questions). Both languages take the partitive."
+    },
+    {
+      "id": "fi-l9-q11",
+      "type": "matching",
+      "prompt": "Match negative present forms of 'tietää' (to know):",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "En tiedä",
+          "english": "I don't know"
+        },
+        {
+          "native": "Et tiedä",
+          "english": "You don't know"
+        },
+        {
+          "native": "Ei tiedä",
+          "english": "He/She doesn't know"
+        },
+        {
+          "native": "Emme tiedä",
+          "english": "We don't know"
+        }
+      ],
+      "explanation": "Negative: en/et/ei/emme + the stem tiedä."
+    },
+    {
+      "id": "fi-l9-q12",
+      "type": "audio_listen",
+      "prompt": "Listen to the question and select what it means:",
+      "phrase": "Missä sinä asut?",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Where do you live?",
+        "Where are you going?",
+        "Who are you?",
+        "What do you do?"
+      ],
+      "correctAnswer": "Where do you live?",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Missä sinä asut?' means 'Where do you live?'."
+    },
+    {
+      "id": "fi-l9-q13",
+      "type": "multiple_choice",
+      "prompt": "What does 'Te opiskelette' mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "You (plural/polite) study",
+        "They study",
+        "We study",
+        "I study"
+      ],
+      "correctAnswer": "You (plural/polite) study",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'-tte' is the 2nd person plural personal ending."
+    },
+    {
+      "id": "fi-l9-q14",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "He ___ paljon vettä.",
+      "missingWord": "juovat",
+      "options": [
+        "juovat",
+        "juo",
+        "juomme",
+        "juotte"
+      ],
+      "correctAnswer": "juovat",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'He juovat paljon vettä' means 'They drink a lot of water'."
+    },
+    {
+      "id": "fi-l9-q15",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'I am going home now, bye!'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Menen",
+        "nyt",
+        "kotiin,",
+        "hei",
+        "hei!"
+      ],
+      "correctTokens": [
+        "Menen",
+        "nyt",
+        "kotiin,",
+        "hei",
+        "hei!"
+      ],
+      "pairs": [],
+      "explanation": "Kotiin = (to) home. Hei hei = bye bye."
+    },
+    {
+      "id": "fi-l9-q16",
+      "type": "matching",
+      "prompt": "Match forms of 'tulla' (to come):",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Minä tulen",
+          "english": "I come"
+        },
+        {
+          "native": "Sinä tulet",
+          "english": "You come"
+        },
+        {
+          "native": "Me tulemme",
+          "english": "We come"
+        },
+        {
+          "native": "He tulevat",
+          "english": "They come"
+        }
+      ],
+      "explanation": "tulla: tulen, tulet, tulemme, tulevat."
+    },
+    {
+      "id": "fi-l9-q17",
+      "type": "audio_listen",
+      "prompt": "Listen to the phrase and select what it means:",
+      "phrase": "Hän nukkuu",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "He/She is sleeping",
+        "He/She is eating",
+        "He/She is reading",
+        "He/She is working"
+      ],
+      "correctAnswer": "He/She is sleeping",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Hän nukkuu' means 'He/She is sleeping'."
+    },
+    {
+      "id": "fi-l9-q18",
+      "type": "multiple_choice",
+      "prompt": "What does 'Ette ymmärrä' mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "You (plural) do not understand",
+        "We do not understand",
+        "They do not understand",
+        "I do not understand"
+      ],
+      "correctAnswer": "You (plural) do not understand",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ette ymmärrä' addresses plural you in negative form."
+    },
+    {
+      "id": "fi-l9-q19",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Me ___ uutta kieltä.",
+      "missingWord": "opimme",
+      "options": [
+        "opimme",
+        "opin",
+        "oppii",
+        "opitte"
+      ],
+      "correctAnswer": "opimme",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Me opimme uutta kieltä' means 'We are learning a new language'."
+    },
+    {
+      "id": "fi-l9-q20",
+      "type": "scramble",
+      "prompt": "Assemble: 'Today is a beautiful day'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Tänään",
+        "on",
+        "kaunis",
+        "päivä",
+        "yö"
+      ],
+      "correctTokens": [
+        "Tänään",
+        "on",
+        "kaunis",
+        "päivä"
+      ],
+      "pairs": [],
+      "explanation": "'Tänään on kaunis päivä' means 'Today is a beautiful day'."
+    }
+  ]
+}

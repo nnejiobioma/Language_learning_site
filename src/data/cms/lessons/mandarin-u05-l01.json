@@ -1,0 +1,184 @@
+{
+  "language": "mandarin",
+  "unit": "zh-unit-5",
+  "order": 1,
+  "id": "zh-u5-l1",
+  "title": "Lesson 5.1: 数字经济与科技转型 (Digital Economy & Tech Transformation)",
+  "description": "掌握移动互联、人工智能、产业升级、大数据及当代中国科技经济高频政经术语与图表分析表达。",
+  "xp": 35,
+  "questions": [
+    {
+      "id": "zh-u5-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "在现代中国经贸报道中，'实体经济与数字技术深度融合'这一表述的核心内涵是？",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "用大数据、人工智能等技术让传统行业升级",
+        "关闭所有实体工厂",
+        "只用现金在实体店交易",
+        "只开发更多手机游戏"
+      ],
+      "correctAnswer": "用大数据、人工智能等技术让传统行业升级",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'数实融合'指数字技术和实体经济结合，推动传统行业升级。"
+    },
+    {
+      "id": "zh-u5-l1-q2",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "科技创新的核心在于突破关键核心技术的'卡脖子'瓶颈，实现高水平自立自 ___。",
+      "missingWord": "强",
+      "options": [
+        "强",
+        "高",
+        "立",
+        "信"
+      ],
+      "correctAnswer": "强",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'自立自强'（self-reliance）是新闻报道里的常用说法。"
+    },
+    {
+      "id": "zh-u5-l1-q3",
+      "type": "scramble",
+      "prompt": "连词成句：将词语排列成'移动支付的普及极大降低了社会交易成本'：",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "移动支付的普及极大降低了社会交易成本。",
+      "tokens": [
+        "移动支付的",
+        "普及",
+        "极大",
+        "降低了",
+        "社会",
+        "交易成本。"
+      ],
+      "correctTokens": [
+        "移动支付的",
+        "普及",
+        "极大",
+        "降低了",
+        "社会",
+        "交易成本。"
+      ],
+      "pairs": [],
+      "explanation": "主语（移动支付的普及）+ 状语（极大）+ 谓语（降低了）+ 宾语（社会交易成本）。"
+    },
+    {
+      "id": "zh-u5-l1-q4",
+      "type": "matching",
+      "prompt": "将当代科技经济术语与对应的行业范畴进行匹配：",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "算力基础设施 (Suànlì jǐchǔ shèshī)",
+          "english": "Computing power & Cloud data centers"
+        },
+        {
+          "native": "新质生产力 (Xīnzhì shēngchǎnlì)",
+          "english": "New quality productive forces (Innovation-driven)"
+        },
+        {
+          "native": "供应链韧性 (Gōngyìngliàn rènxìng)",
+          "english": "Supply chain resilience & security"
+        },
+        {
+          "native": "普惠金融 (Pǔhuì jǐnróng)",
+          "english": "Inclusive finance for small businesses"
+        }
+      ],
+      "explanation": "这些是经济新闻中的高频词：算力（computing power）、新质生产力、供应链韧性（resilience）、普惠金融（inclusive finance）。"
+    },
+    {
+      "id": "zh-u5-l1-q5",
+      "type": "multiple_choice",
+      "prompt": "在学术与经贸报道中，描述统计数据增长趋势时，'同比'与'环比'的精确统计学区别是？",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'同比'和去年同期比；'环比'和上一个周期（上个月、上个季度）比",
+        "'同比'和同行业比；'环比'和全球比",
+        "两者意思一样",
+        "'同比'看数量；'环比'看金额"
+      ],
+      "correctAnswer": "'同比'和去年同期比；'环比'和上一个周期（上个月、上个季度）比",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "同比增长 15% = year-on-year；环比增长 2% = month-on-month (or quarter-on-quarter)."
+    },
+    {
+      "id": "zh-u5-l1-q6",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "电商平台通过算法推荐精准 ___ 消费者的潜在需求。",
+      "missingWord": "匹配",
+      "options": [
+        "匹配",
+        "对比",
+        "反对",
+        "拒绝"
+      ],
+      "correctAnswer": "匹配",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'精准匹配'（Accurately match / align）是现代商业科技报告的高频动宾搭档。"
+    },
+    {
+      "id": "zh-u5-l1-q7",
+      "type": "audio_listen",
+      "prompt": "听语音：新能源汽车行业在全球保持领先的关键竞争优势是什么？",
+      "phrase": "我国新能源汽车产销量已连续多年位居全球首位，技术创新与完善的产业链成为出海的核心驱动力。",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "技术创新和完善的产业链",
+        "从国外进口电池",
+        "国内市场太小",
+        "生产成本低"
+      ],
+      "correctAnswer": "技术创新和完善的产业链",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'技术创新与完善的产业链成为出海的核心驱动力'。"
+    },
+    {
+      "id": "zh-u5-l1-q8",
+      "type": "multiple_choice",
+      "prompt": "动词'赋能'在当下中文商业科技文本中被极高频使用，它的核心含义最贴近于？",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "给予能力和技术支持（empower）",
+        "收取能源费用",
+        "停止供电",
+        "没收资产"
+      ],
+      "correctAnswer": "给予能力和技术支持（empower）",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'赋能'= to empower：数字技术为传统行业赋能。"
+    }
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "language": "swedish",
+  "unit": "sv-unit-5",
+  "order": 3,
+  "id": "sv-u2-l7",
+  "title": "Lesson 5.3: Literary Reading & Analytical Decoding",
+  "description": "Litterär analys av svensk ungdomslitteratur (Khemiri, Kadefors, Lindgren). Bildspråk: metaforer, liknelser, tema och motiv.",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "sv-u5-l3-q1",
+      "type": "multiple_choice",
+      "prompt": "Vad skiljer en liknelse från en metafor i litterär analys?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "En liknelse har ett jämförelseord ('som', 'likt'), en metafor saknar det",
+        "En metafor har ett jämförelseord ('som'), en liknelse saknar det",
+        "En liknelse överdriver, en metafor besjälar",
+        "En liknelse används i prosa, en metafor i lyrik"
+      ],
+      "correctAnswer": "En liknelse har ett jämförelseord ('som', 'likt'), en metafor saknar det",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Exempel på liknelse: 'Han slogs som ett lejon'. Exempel på metafor: 'Han var ett lejon i striden' (direkt överföring utan jämförelseord)."
+    },
+    {
+      "id": "sv-u5-l3-q2",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Uttrycket 'Hennes ord var kalla knivar som skar genom rummet' är en litterär ___.",
+      "missingWord": "metafor",
+      "options": [
+        "metafor",
+        "liknelse",
+        "allitteration",
+        "hyperbel"
+      ],
+      "correctAnswer": "metafor",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Här likställs orden direkt med knivar utan ordet 'som' mellan ord och kniv, vilket utgör en metafor."
+    },
+    {
+      "id": "sv-u5-l3-q3",
+      "type": "scramble",
+      "prompt": "Ordna den litteraturanalytiska metoden:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Analysera",
+        "karaktärens",
+        "inre",
+        "utveckling",
+        "och",
+        "berättelsens",
+        "övergripande",
+        "budskap."
+      ],
+      "correctTokens": [
+        "Analysera",
+        "karaktärens",
+        "inre",
+        "utveckling",
+        "och",
+        "berättelsens",
+        "övergripande",
+        "budskap."
+      ],
+      "pairs": [],
+      "explanation": "I årskurs 9 analyserar eleven hur karaktärerna utvecklas och hur författaren gestaltar underliggande teman."
+    },
+    {
+      "id": "sv-u5-l3-q4",
+      "type": "matching",
+      "prompt": "Koppla stilfigurerna till deras svenska definition och exempel:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Liknelse",
+          "english": "'Snabb som vinden' — bildspråk med jämförelseordet 'som'"
+        },
+        {
+          "native": "Metafor",
+          "english": "'Du är min sol' — bildspråk där ett begrepp överförs direkt utan 'som'"
+        },
+        {
+          "native": "Besjälning",
+          "english": "'Skogen suckade djupt' — döda ting ges mänskliga egenskaper"
+        },
+        {
+          "native": "Hyperbel",
+          "english": "'Jag dör av hunger' — en medveten och kraftig överdrift"
+        }
+      ],
+      "explanation": "Liknelsen jämför med 'som', metaforen sätter likhetstecken, besjälning ger ting mänskliga egenskaper och hyperbeln överdriver."
+    },
+    {
+      "id": "sv-u5-l3-q5",
+      "type": "multiple_choice",
+      "prompt": "Vad är skillnaden mellan ett litterärt 'tema' och ett 'motiv'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Temat är verkets övergripande idé; motivet är en konkret, återkommande situation",
+        "Motivet är verkets övergripande idé; temat är en konkret situation",
+        "Temat är handlingen; motivet är miljön",
+        "Temat är berättarperspektivet; motivet är huvudpersonen"
+      ],
+      "correctAnswer": "Temat är verkets övergripande idé; motivet är en konkret, återkommande situation",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Ett tema är abstrakt och allmängiltigt (kärlek, förräderi, mod), medan motiv är de konkreta situationer och element som bygger upp temat."
+    },
+    {
+      "id": "sv-u5-l3-q6",
+      "type": "audio_listen",
+      "prompt": "Lyssna och identifiera vilket verk och tema som presenteras:",
+      "phrase": "I Jonas Hassen Khemiris hyllade debutroman 'Ett öga rött' gestaltas Halims sökande efter identitet och makt över språket i ett segregerat Stockholm.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'Ett öga rött' av Jonas Hassen Khemiri: identitet och språk",
+        "'Ett öga rött' av Jonas Hassen Khemiri: vänskap och fotboll",
+        "'Montecore' av Jonas Hassen Khemiri: identitet och språk",
+        "'Vinterviken' av Mats Wahl: kärlek och klass"
+      ],
+      "correctAnswer": "'Ett öga rött' av Jonas Hassen Khemiri: identitet och språk",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Ljudklippet nämner 'Ett öga rött' av Jonas Hassen Khemiri och belyser Halims sökande efter identitet och språk."
+    },
+    {
+      "id": "sv-u5-l3-q7",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "När en skribent inte skriver ut allt rakt på sak utan låter läsaren förstå genom antydningar, kallas det att läsa mellan ___.",
+      "missingWord": "raderna",
+      "options": [
+        "raderna",
+        "sidorna",
+        "böckerna",
+        "bokstäverna"
+      ],
+      "correctAnswer": "raderna",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Att 'läsa mellan raderna' innebär att göra inferenser och tolka det som antyds snarare än det som står bokstavligt utskrivet."
+    },
+    {
+      "id": "sv-u5-l3-q8",
+      "type": "matching",
+      "prompt": "Para ihop svenska författare med deras teman:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Jonas Hassen Khemiri",
+          "english": "Språklig lek, förortens verklighet och identitetskris ('Ett öga rött')"
+        },
+        {
+          "native": "Sara Kadefors",
+          "english": "Klasskillnader, fördomar och ung förälskelse ('Sandor slash Ida')"
+        },
+        {
+          "native": "Astrid Lindgren",
+          "english": "Mod, syskonskap, död och frihetskamp ('Bröderna Lejonhjärta')"
+        },
+        {
+          "native": "Mats Wahl",
+          "english": "Tonårskonflikter, rasism och kärlek i Stockholmsmiljö ('Vinterviken')"
+        }
+      ],
+      "explanation": "Khemiri skriver om språk och identitet, Kadefors om klass och fördomar, Lindgren om mod och död, Wahl om tonårskonflikter och rasism."
+    }
+  ]
+}

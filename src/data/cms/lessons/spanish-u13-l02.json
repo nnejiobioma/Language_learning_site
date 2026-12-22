@@ -1,0 +1,253 @@
+{
+  "language": "spanish",
+  "unit": "es-unit-13",
+  "order": 2,
+  "id": "es-u13-l2",
+  "title": "Lección 2: Estilo Indirecto en Pasado, Currículum y Entrevistas",
+  "description": "Aprende los cambios temporales del estilo indirecto al reportar declaraciones y domina las fórmulas protocolarias de entrevistas y cartas de motivación.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "es-u13-l2-q1",
+      "type": "matching",
+      "prompt": "Empareja los cambios verbales al pasar de estilo directo al indirecto en pasado:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Presente de indicativo",
+          "english": "Pretérito Imperfecto"
+        },
+        {
+          "native": "Pretérito Indefinido",
+          "english": "Pretérito Pluscuamperfecto"
+        },
+        {
+          "native": "Futuro Simple",
+          "english": "Condicional Simple"
+        },
+        {
+          "native": "Presente de Subjuntivo",
+          "english": "Imperfecto de Subjuntivo"
+        }
+      ],
+      "explanation": "En estilo indirecto con verbo introductor en pasado, los tiempos retroceden: 'tengo' → 'tenía', 'tuve' → 'había tenido', 'tendré' → 'tendría', 'que venga' → 'que viniera'."
+    },
+    {
+      "id": "es-u13-l2-q2",
+      "type": "multiple_choice",
+      "prompt": "Si el candidato dijo: 'Tengo cinco años de experiencia', ¿cómo se traslada al estilo indirecto tras 'El candidato afirmó que...'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "tenía cinco años de experiencia",
+        "tendrá cinco años de experiencia",
+        "tenga cinco años de experiencia",
+        "hubo tenido cinco años de experiencia"
+      ],
+      "correctAnswer": "tenía cinco años de experiencia",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "El presente de indicativo ('tengo') pasa a pretérito imperfecto ('tenía') cuando el verbo principal introductorio está en pasado."
+    },
+    {
+      "id": "es-u13-l2-q3",
+      "type": "scramble",
+      "prompt": "Ordena las palabras para formular una respuesta en una entrevista de trabajo:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Poseo",
+        "una",
+        "amplia",
+        "experiencia",
+        "en",
+        "la",
+        "gestión",
+        "de",
+        "equipos."
+      ],
+      "correctTokens": [
+        "Poseo",
+        "una",
+        "amplia",
+        "experiencia",
+        "en",
+        "la",
+        "gestión",
+        "de",
+        "equipos."
+      ],
+      "pairs": [],
+      "explanation": "Registro profesional elevado con el verbo 'poseer'."
+    },
+    {
+      "id": "es-u13-l2-q4",
+      "type": "audio_listen",
+      "prompt": "Escucha la declaración del director y selecciona la resolución comunicada:",
+      "phrase": "El director general anunció que la compañía abrirá una nueva sede operativa en Buenos Aires durante el primer trimestre.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Apertura de una nueva sede en Buenos Aires",
+        "Cierre inmediato de todas las filiales",
+        "Despido de la mitad de la plantilla",
+        "Cancelación de inversiones en Sudamérica"
+      ],
+      "correctAnswer": "Apertura de una nueva sede en Buenos Aires",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "El audio comunica la apertura de una sede operativa en Buenos Aires."
+    },
+    {
+      "id": "es-u13-l2-q5",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Durante la pandemia, la empresa implementó el ___ para garantizar la seguridad de la plantilla.",
+      "missingWord": "teletrabajo",
+      "options": [
+        "teletrabajo",
+        "desempleo",
+        "ascenso",
+        "recorte"
+      ],
+      "correctAnswer": "teletrabajo",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Teletrabajo' es el término estándar para el trabajo a distancia."
+    },
+    {
+      "id": "es-u13-l2-q6",
+      "type": "multiple_choice",
+      "prompt": "Transforma al estilo indirecto: La directora dijo: 'Envíenme el balance contable antes de las cinco'.",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "La directora nos pidió que le enviáramos el balance contable antes de las cinco.",
+        "La directora dijo que nos enviaba el balance contable.",
+        "La directora dijo enviarme el balance.",
+        "La directora pidió que enviaremos el balance."
+      ],
+      "correctAnswer": "La directora nos pidió que le enviáramos el balance contable antes de las cinco.",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Una orden en imperativo se traslada al estilo indirecto mediante 'pedir/ordenar que' + imperfecto de subjuntivo ('enviáramos')."
+    },
+    {
+      "id": "es-u13-l2-q7",
+      "type": "matching",
+      "prompt": "Empareja los tipos de contrato laboral con su naturaleza jurídica:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Contrato indefinido",
+          "english": "Sin fecha de finalización predeterminada"
+        },
+        {
+          "native": "Contrato temporal",
+          "english": "Vinculado a un proyecto de duración determinada"
+        },
+        {
+          "native": "Contrato en prácticas",
+          "english": "Orientado a titulados recién graduados"
+        },
+        {
+          "native": "Jornada a tiempo parcial",
+          "english": "Menos horas que la jornada completa estándar"
+        }
+      ],
+      "explanation": "Un contrato indefinido no tiene fecha de fin; uno temporal dura un tiempo fijado; el de prácticas es para recién titulados; la jornada parcial tiene menos horas que la completa."
+    },
+    {
+      "id": "es-u13-l2-q8",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "El jefe me preguntó si yo ___ hablar con el cliente ayer por la tarde.",
+      "missingWord": "había podido",
+      "options": [
+        "había podido",
+        "pude",
+        "puedo",
+        "podré"
+      ],
+      "correctAnswer": "había podido",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Pregunta indirecta en pasado sobre una acción anterior ('pudo' -> 'había podido')."
+    },
+    {
+      "id": "es-u13-l2-q9",
+      "type": "scramble",
+      "prompt": "Ordena las palabras para destacar un logro profesional en el CV:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Lideré",
+        "la",
+        "expansión",
+        "comercial",
+        "hacia",
+        "los",
+        "mercados",
+        "emergentes."
+      ],
+      "correctTokens": [
+        "Lideré",
+        "la",
+        "expansión",
+        "comercial",
+        "hacia",
+        "los",
+        "mercados",
+        "emergentes."
+      ],
+      "pairs": [],
+      "explanation": "Verbo de acción en primera persona del pasado: 'Lideré la expansión...'."
+    },
+    {
+      "id": "es-u13-l2-q10",
+      "type": "multiple_choice",
+      "prompt": "En una carta de presentación formal, ¿cuál es la despedida más adecuada para un responsable de selección?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Quedo a su entera disposición para cualquier aclaración. Atentamente,",
+        "Un abrazo y nos vemos el lunes,",
+        "Quedo a tu disposición para lo que necesites. Besos,",
+        "Hasta la próxima vez,"
+      ],
+      "correctAnswer": "Quedo a su entera disposición para cualquier aclaración. Atentamente,",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Fórmula de registro formal y protocolario para el cierre de cartas de candidatura."
+    }
+  ]
+}

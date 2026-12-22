@@ -1,0 +1,196 @@
+{
+  "language": "german",
+  "unit": "de-unit-3",
+  "order": 1,
+  "id": "de-u3-l1",
+  "title": "Lesson 3.1: Wohnungssuche",
+  "description": "Reading flat adverts: abbreviations (2-ZKB, EG, OG), rent with and without bills, deposits.",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "de-u3-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "In a flat advert, what does '2-ZKB' mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "2 rooms, kitchen, bathroom",
+        "2 rooms, cellar, balcony",
+        "2 bedrooms, kitchen, balcony",
+        "2 floors, kitchen, bathroom"
+      ],
+      "correctAnswer": "2 rooms, kitchen, bathroom",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'2-ZKB' = 2 Zimmer, Küche, Bad. Bedrooms and the living room count as 'Zimmer'; the kitchen and bathroom are extra."
+    },
+    {
+      "id": "de-u3-l1-q2",
+      "type": "matching",
+      "prompt": "Match the rent words with their English meaning:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Kaltmiete",
+          "english": "Rent without heating and bills"
+        },
+        {
+          "native": "Warmmiete",
+          "english": "Rent including heating and bills"
+        },
+        {
+          "native": "Kaution",
+          "english": "Deposit (up to 3 months’ rent)"
+        },
+        {
+          "native": "Nebenkosten",
+          "english": "Extra costs: water, rubbish, heating"
+        }
+      ],
+      "explanation": "Always check whether an advert gives the Kaltmiete or the Warmmiete; the difference can be large."
+    },
+    {
+      "id": "de-u3-l1-q3",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Die Wohnung befindet sich im 2. ___ (Obergeschoss) und hat einen Balkon.",
+      "missingWord": "Stock",
+      "options": [
+        "Stock",
+        "Garten",
+        "Keller",
+        "Dach"
+      ],
+      "correctAnswer": "Stock",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'im 2. Stock' = on the 2nd floor (also '2. OG', Obergeschoss). The ground floor is 'das Erdgeschoss'."
+    },
+    {
+      "id": "de-u3-l1-q4",
+      "type": "scramble",
+      "prompt": "Put the words in order to ask when you can view the flat:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Wann",
+        "kann",
+        "ich",
+        "die",
+        "Wohnung",
+        "besichtigen?"
+      ],
+      "correctTokens": [
+        "Wann",
+        "kann",
+        "ich",
+        "die",
+        "Wohnung",
+        "besichtigen?"
+      ],
+      "pairs": [],
+      "explanation": "'Wann kann ich die Wohnung besichtigen?' = When can I view the flat? 'kann' is second, the infinitive 'besichtigen' goes to the end."
+    },
+    {
+      "id": "de-u3-l1-q5",
+      "type": "multiple_choice",
+      "prompt": "What does 'EG' mean in a property advert?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Erdgeschoss (Parterre)",
+        "Erstes Geschoss",
+        "Eigentümergemeinschaft",
+        "Eckgarten"
+      ],
+      "correctAnswer": "Erdgeschoss (Parterre)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "EG = Erdgeschoss, the ground floor. '1. OG' is the first floor."
+    },
+    {
+      "id": "de-u3-l1-q6",
+      "type": "audio_listen",
+      "prompt": "Listen to the landlady. How much is the rent including bills (Warmmiete)?",
+      "phrase": "Guten Tag, die Kaltmiete beträgt sechshundert Euro und die Warmmiete achthundert Euro im Monat.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "800 Euro",
+        "600 Euro",
+        "1.400 Euro",
+        "200 Euro"
+      ],
+      "correctAnswer": "800 Euro",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "She says 'die Kaltmiete beträgt sechshundert Euro und die Warmmiete achthundert Euro' = 600 € without bills, 800 € with bills."
+    },
+    {
+      "id": "de-u3-l1-q7",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Vor dem Einzug unterschreiben Mieter und Vermieter das ___.",
+      "missingWord": "Übergabeprotokoll",
+      "options": [
+        "Übergabeprotokoll",
+        "Arbeitszeugnis",
+        "Rezept",
+        "Kassenbon"
+      ],
+      "correctAnswer": "Übergabeprotokoll",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "The 'Übergabeprotokoll' (handover report) records the state of the flat and the meter readings when you move in."
+    },
+    {
+      "id": "de-u3-l1-q8",
+      "type": "matching",
+      "prompt": "Match each room with what you do there:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "die Küche",
+          "english": "You cook here"
+        },
+        {
+          "native": "das Schlafzimmer",
+          "english": "You sleep here"
+        },
+        {
+          "native": "das Badezimmer",
+          "english": "You shower here"
+        },
+        {
+          "native": "der Keller",
+          "english": "You store things here"
+        }
+      ],
+      "explanation": "'Hier kocht man' = you cook here. 'man' = one/you, used for things people in general do."
+    }
+  ]
+}

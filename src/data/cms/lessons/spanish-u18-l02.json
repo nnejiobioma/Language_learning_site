@@ -1,0 +1,265 @@
+{
+  "language": "spanish",
+  "unit": "es-unit-18",
+  "order": 2,
+  "id": "es-u18-l2",
+  "title": "Lección 2: Concordancia Negativa, Figuras Retóricas y Ensayo de Opinión",
+  "description": "Aprende las reglas de doble negación estricta (no vino nadie vs nadie vino), oxímoron, paralelismos y argumentación ensayística.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "es-u18-l2-q1",
+      "type": "multiple_choice",
+      "prompt": "En la norma culta del español, ¿cómo funciona la 'doble negación'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Si el elemento negativo (nada, nadie, nunca) va DESPUÉS del verbo, es OBLIGATORIO que el verbo vaya precedido por 'no' ('No vino nadie')",
+        "Dos negaciones siempre se cancelan y afirman la frase",
+        "Está prohibida en cualquier circunstancia",
+        "Solo se usa en poesía medieval"
+      ],
+      "correctAnswer": "Si el elemento negativo (nada, nadie, nunca) va DESPUÉS del verbo, es OBLIGATORIO que el verbo vaya precedido por 'no' ('No vino nadie')",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "El español es una lengua de concordancia negativa obligatoria: 'No vi a nadie' (correcto); pero si va antes: 'Nadie vino' (sin 'no')."
+    },
+    {
+      "id": "es-u18-l2-q2",
+      "type": "matching",
+      "prompt": "Empareja las estrategias retóricas con su propósito argumentativo:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Interrogación retórica",
+          "english": "Provocar la reflexión del lector sin esperar respuesta"
+        },
+        {
+          "native": "Ironía sutil",
+          "english": "Dar a entender lo contrario de lo que se dice formalmente"
+        },
+        {
+          "native": "Antítesis conceptual",
+          "english": "Contraponer dos ideas antagónicas para resaltar un contraste"
+        },
+        {
+          "native": "Gradación o clímax",
+          "english": "Escala progresiva de intensidad en los argumentos"
+        }
+      ],
+      "explanation": "La interrogación retórica busca que el lector reflexione; la ironía dice lo contrario de lo que se quiere decir; la antítesis enfrenta ideas opuestas; la gradación ordena los argumentos de menor a mayor intensidad."
+    },
+    {
+      "id": "es-u18-l2-q3",
+      "type": "matching",
+      "prompt": "Empareja los operadores discursivos de distanciamiento y matización:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Hasta cierto punto",
+          "english": "Limitación cuantitativa de la afirmación"
+        },
+        {
+          "native": "Por así decirlo",
+          "english": "Atenuación metafórica de un término atrevido"
+        },
+        {
+          "native": "Con debida cautela",
+          "english": "Prevención frente a interpretaciones apresuradas"
+        },
+        {
+          "native": "En rigor de verdad",
+          "english": "Exigencia de máxima precisión objetiva"
+        }
+      ],
+      "explanation": "Estos operadores matizan lo que se dice: 'hasta cierto punto' limita la afirmación, 'por así decirlo' suaviza una expresión, 'con la debida cautela' previene malentendidos y 'en rigor' exige precisión."
+    },
+    {
+      "id": "es-u18-l2-q4",
+      "type": "scramble",
+      "prompt": "Ordena las palabras para formular un juicio enfático con 'nadie':",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Nadie",
+        "en",
+        "su",
+        "sano",
+        "juicio",
+        "apoyaría",
+        "semejante",
+        "despropósito."
+      ],
+      "correctTokens": [
+        "Nadie",
+        "en",
+        "su",
+        "sano",
+        "juicio",
+        "apoyaría",
+        "semejante",
+        "despropósito."
+      ],
+      "pairs": [],
+      "explanation": "Estructura contundente de juicio crítico descalificador."
+    },
+    {
+      "id": "es-u18-l2-q5",
+      "type": "multiple_choice",
+      "prompt": "Identifica la opción gramaticalmente correcta respecto al uso de 'nadie':",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Nadie sabía nada del asunto.",
+        "No nadie sabía nada del asunto.",
+        "Nadie no sabía nada del asunto.",
+        "Sabía nadie nada del asunto."
+      ],
+      "correctAnswer": "Nadie sabía nada del asunto.",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Cuando el pronombre indefinido negativo encabeza la oración antepuesto al verbo, no admite la partícula 'no'."
+    },
+    {
+      "id": "es-u18-l2-q6",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Lejos de amedrentarse, el periodista continuó ___ sobre la trama corrupta.",
+      "missingWord": "indagando",
+      "options": [
+        "indagando",
+        "indagado",
+        "indagar",
+        "indague"
+      ],
+      "correctAnswer": "indagando",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Perífrasis de continuidad aspectual: 'continuar + gerundio (indagando)'."
+    },
+    {
+      "id": "es-u18-l2-q7",
+      "type": "scramble",
+      "prompt": "Ordena los elementos para expresar una contraposición valorativa formal:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Mientras",
+        "unos",
+        "clamaban",
+        "justicia,",
+        "otros",
+        "guardaban",
+        "un",
+        "silencio",
+        "cómplice."
+      ],
+      "correctTokens": [
+        "Mientras",
+        "unos",
+        "clamaban",
+        "justicia,",
+        "otros",
+        "guardaban",
+        "un",
+        "silencio",
+        "cómplice."
+      ],
+      "pairs": [],
+      "explanation": "Conector de contraste distributivo 'Mientras unos... otros'."
+    },
+    {
+      "id": "es-u18-l2-q8",
+      "type": "multiple_choice",
+      "prompt": "¿Qué figura retórica se aprecia en: 'Es un secreto a voces'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Oxímoron o paradoja",
+        "Metonimia",
+        "Eufemismo",
+        "Pleonasmo"
+      ],
+      "correctAnswer": "Oxímoron o paradoja",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Un oxímoron combina dos palabras de significado opuesto (secreto / a voces) para crear un nuevo sentido expresivo."
+    },
+    {
+      "id": "es-u18-l2-q9",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Cuanto más se dilate la reforma, tanto ___ será el descontento de la ciudadanía.",
+      "missingWord": "mayor",
+      "options": [
+        "mayor",
+        "mejor",
+        "menos",
+        "pequeño"
+      ],
+      "correctAnswer": "mayor",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Estructura proporcional correlativa: 'Cuanto más... tanto mayor'."
+    },
+    {
+      "id": "es-u18-l2-q10",
+      "type": "matching",
+      "prompt": "Empareja los recursos de elocuencia y estilo en prosa culta:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Hipérbaton",
+          "english": "Alteración premeditada del orden sintáctico habitual"
+        },
+        {
+          "native": "Pleonasmo",
+          "english": "Uso de palabras redundantes para intensificar la expresión"
+        },
+        {
+          "native": "Asíndeton",
+          "english": "Supresión de conjunciones para dar dinamismo al texto"
+        },
+        {
+          "native": "Polisíndeton",
+          "english": "Repetición insistente de nexos para marcar gravedad"
+        }
+      ],
+      "explanation": "El hipérbaton altera el orden normal de la frase; el pleonasmo añade palabras redundantes ('lo vi con mis propios ojos'); el asíndeton suprime conjunciones; el polisíndeton las repite ('y… y… y')."
+    }
+  ]
+}

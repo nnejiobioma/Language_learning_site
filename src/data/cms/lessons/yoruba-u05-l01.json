@@ -1,0 +1,454 @@
+{
+  "language": "yoruba",
+  "unit": "y-unit-5",
+  "order": 1,
+  "id": "y-u5-l1",
+  "title": "Lesson 1: Àwọn Ọ̀rọ̀-Ìṣe Gbogbogbò àti Ìkọ́lé Gbólóhùn (Verbs & SVO Sentences)",
+  "description": "Master essential action verbs, construct canonical SVO sentences, issue polite imperatives, and conjugate basic actions.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "y-u5-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "What is the Yoruba root verb for 'to come'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Wá",
+        "Lọ",
+        "Jẹ",
+        "Sùn"
+      ],
+      "correctAnswer": "Wá",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Wá' means come; 'Lọ' means go."
+    },
+    {
+      "id": "y-u5-l1-q2",
+      "type": "matching",
+      "prompt": "Match essential Yoruba action verbs with English meanings:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Wá",
+          "english": "To come"
+        },
+        {
+          "native": "Lọ",
+          "english": "To go"
+        },
+        {
+          "native": "Jẹ",
+          "english": "To eat"
+        },
+        {
+          "native": "Mu",
+          "english": "To drink"
+        }
+      ],
+      "explanation": "wá (come), lọ (go), jẹ (eat), mu (drink)."
+    },
+    {
+      "id": "y-u5-l1-q3",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "To command someone politely 'Come here!', you say: '___ síbí!'.",
+      "missingWord": "Wá",
+      "options": [
+        "Wá",
+        "Lọ",
+        "Jẹ",
+        "Sùn"
+      ],
+      "correctAnswer": "Wá",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Wá síbí' means 'Come here!'."
+    },
+    {
+      "id": "y-u5-l1-q4",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'Ade is eating food.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Adé",
+        "ń",
+        "jẹ",
+        "oúnjẹ"
+      ],
+      "correctTokens": [
+        "Adé",
+        "ń",
+        "jẹ",
+        "oúnjẹ"
+      ],
+      "pairs": [],
+      "explanation": "Subject (Adé) + ń (is doing) + verb (jẹ) + object (oúnjẹ)."
+    },
+    {
+      "id": "y-u5-l1-q5",
+      "type": "audio_listen",
+      "prompt": "Listen to the command. What does 'Lọ sí ilé rẹ' mean?",
+      "phrase": "Lọ sí ilé rẹ",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Go to your house",
+        "Come inside the classroom",
+        "Sit down quietly",
+        "Open your book"
+      ],
+      "correctAnswer": "Go to your house",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Lọ' = go; 'sí ilé rẹ' = to your house."
+    },
+    {
+      "id": "y-u5-l1-q6",
+      "type": "multiple_choice",
+      "prompt": "Which particle marks continuous ongoing action (progressive aspect) in Yoruba (e.g. 'ń kàwé')?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "ń",
+        "ti",
+        "yóò",
+        "kò"
+      ],
+      "correctAnswer": "ń",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "The nasal prefix 'ń' marks present progressive/continuous action ('ń jẹ' = eating, 'ń lọ' = going)."
+    },
+    {
+      "id": "y-u5-l1-q7",
+      "type": "matching",
+      "prompt": "Match school and study verbs in Yoruba:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Kà",
+          "english": "To read / count"
+        },
+        {
+          "native": "Kọ",
+          "english": "To write"
+        },
+        {
+          "native": "Kọ́",
+          "english": "To learn / teach"
+        },
+        {
+          "native": "Gbọ́",
+          "english": "To hear / understand"
+        }
+      ],
+      "explanation": "Tones matter: kọ (write) and kọ́ (learn/teach) differ only in tone."
+    },
+    {
+      "id": "y-u5-l1-q8",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "To say 'I am drinking water', you say: 'Mo ń mu ___'.",
+      "missingWord": "omi",
+      "options": [
+        "omi",
+        "oúnjẹ",
+        "iná",
+        "ìwé"
+      ],
+      "correctAnswer": "omi",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Omi' is water; 'Mo ń mu omi' = I am drinking water."
+    },
+    {
+      "id": "y-u5-l1-q9",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'Bola is writing a letter.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Bọ́lá",
+        "ń",
+        "kọ",
+        "lẹ́tà"
+      ],
+      "correctTokens": [
+        "Bọ́lá",
+        "ń",
+        "kọ",
+        "lẹ́tà"
+      ],
+      "pairs": [],
+      "explanation": "Bọ́lá + ń + kọ (write) + lẹ́tà (letter)."
+    },
+    {
+      "id": "y-u5-l1-q10",
+      "type": "multiple_choice",
+      "prompt": "What is the canonical word order of a simple declarative sentence in Yoruba?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Subject - Verb - Object (SVO)",
+        "Verb - Subject - Object (VSO)",
+        "Object - Verb - Subject (OVS)",
+        "Subject - Object - Verb (SOV)"
+      ],
+      "correctAnswer": "Subject - Verb - Object (SVO)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Yoruba strictly follows Subject - Verb - Object (SVO) sentence structure."
+    },
+    {
+      "id": "y-u5-l1-q11",
+      "type": "audio_listen",
+      "prompt": "Listen to the classroom instruction. What does it command?",
+      "phrase": "Jókòó sórí àga kí o sì dákẹ́",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Sit on the chair and be quiet",
+        "Stand up and sing a song",
+        "Run outside to play",
+        "Write on the chalkboard"
+      ],
+      "correctAnswer": "Sit on the chair and be quiet",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Jókòó sórí àga' = sit on the chair; 'kí o sì dákẹ́' = and keep quiet."
+    },
+    {
+      "id": "y-u5-l1-q12",
+      "type": "matching",
+      "prompt": "Match bodily movement verbs in Yoruba:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Dìde",
+          "english": "To stand up / rise"
+        },
+        {
+          "native": "Jókòó",
+          "english": "To sit down"
+        },
+        {
+          "native": "Sáré",
+          "english": "To run"
+        },
+        {
+          "native": "Rìn",
+          "english": "To walk"
+        }
+      ],
+      "explanation": "dìde (stand up), jókòó (sit down), sáré (run), rìn (walk)."
+    },
+    {
+      "id": "y-u5-l1-q13",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "To form a negative command ('Do not do it!'), Yoruba uses the particle 'Má': 'Má ___!'.",
+      "missingWord": "ṣe e",
+      "options": [
+        "ṣe e",
+        "wá",
+        "lọ",
+        "jẹ"
+      ],
+      "correctAnswer": "ṣe e",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Má ṣe e' means 'Do not do it!'."
+    },
+    {
+      "id": "y-u5-l1-q14",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'Close that door.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Ti",
+        "ilẹ̀kùn",
+        "yẹn",
+        "pa"
+      ],
+      "correctTokens": [
+        "Ti",
+        "ilẹ̀kùn",
+        "yẹn",
+        "pa"
+      ],
+      "pairs": [],
+      "explanation": "Ti … pa = shut: ti ilẹ̀kùn yẹn pa = close that door."
+    },
+    {
+      "id": "y-u5-l1-q15",
+      "type": "multiple_choice",
+      "prompt": "What does 'Sùn' mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "To sleep",
+        "To jump",
+        "To laugh",
+        "To cry"
+      ],
+      "correctAnswer": "To sleep",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Sùn' is the verb to sleep."
+    },
+    {
+      "id": "y-u5-l1-q16",
+      "type": "audio_listen",
+      "prompt": "Listen to the statement. What are we doing?",
+      "phrase": "A ń kọ́ èdè Yorùbá",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "We are learning the Yoruba language",
+        "We are speaking English",
+        "We are dancing at a wedding",
+        "We are cooking lunch"
+      ],
+      "correctAnswer": "We are learning the Yoruba language",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'A ń kọ́' = we are learning; 'èdè Yorùbá' = Yoruba language."
+    },
+    {
+      "id": "y-u5-l1-q17",
+      "type": "multiple_choice",
+      "prompt": "What is 'Ran mi lọ́wọ́'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Help me / Assist me (lend me a hand)",
+        "Shake my hand",
+        "Look at my face",
+        "Follow me home"
+      ],
+      "correctAnswer": "Help me / Assist me (lend me a hand)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ran mi lọ́wọ́' (from ràn... lọ́wọ́) means 'help me'."
+    },
+    {
+      "id": "y-u5-l1-q18",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "To ask people to listen, you say: 'Ẹ fi ___ sílẹ̀!'",
+      "missingWord": "etí",
+      "options": [
+        "etí",
+        "ojú",
+        "ẹsẹ",
+        "ọwọ́"
+      ],
+      "correctAnswer": "etí",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Ẹ fetí sílẹ̀ (put your ear down) = listen carefully."
+    },
+    {
+      "id": "y-u5-l1-q19",
+      "type": "multiple_choice",
+      "prompt": "What does 'Àwọn ọmọdé ń gbá bọ́ọ̀lù' mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "The children are playing football",
+        "The children are crying",
+        "The children are sleeping",
+        "The children are eating"
+      ],
+      "correctAnswer": "The children are playing football",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Gbá bọ́ọ̀lù' means to play/kick football."
+    },
+    {
+      "id": "y-u5-l1-q20",
+      "type": "matching",
+      "prompt": "Match sensory perception verbs in Yoruba:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Rí",
+          "english": "To see"
+        },
+        {
+          "native": "Gbọ́",
+          "english": "To hear / smell / perceive"
+        },
+        {
+          "native": "Fọwọ́kan",
+          "english": "To touch with hands"
+        },
+        {
+          "native": "Tọ́wò",
+          "english": "To taste"
+        }
+      ],
+      "explanation": "rí (see), gbọ́ (hear, also smell or understand), fọwọ́kàn (touch), tọ́wò (taste)."
+    }
+  ]
+}

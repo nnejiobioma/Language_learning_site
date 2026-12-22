@@ -1,0 +1,249 @@
+{
+  "language": "spanish",
+  "unit": "es-unit-13",
+  "order": 1,
+  "id": "es-u13-l1",
+  "title": "Lección 1: Pasiva Refleja y Pasiva Perifrástica en Entornos Laborales",
+  "description": "Domina las estructuras pasivas en español: pasiva refleja concordada (se buscan) y pasiva perifrástica con complemento agente (por).",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "es-u13-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "¿Cuál es la estructura de la pasiva refleja en español?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Se + verbo en 3ª persona (singular/plural) + sujeto paciente concordado",
+        "Verbo ser + gerundio",
+        "Haber + participio pasivo",
+        "Se + pronombre de objeto directo"
+      ],
+      "correctAnswer": "Se + verbo en 3ª persona (singular/plural) + sujeto paciente concordado",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "La pasiva refleja se forma con la partícula 'se' seguida de un verbo en 3ª persona singular o plural según concuerde con el sujeto paciente: 'Se venden pisos'."
+    },
+    {
+      "id": "es-u13-l1-q2",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "En nuestra empresa se ___ ingenieros de software con experiencia.",
+      "missingWord": "necesitan",
+      "options": [
+        "necesitan",
+        "necesita",
+        "necesitando",
+        "necesitar"
+      ],
+      "correctAnswer": "necesitan",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ingenieros de software' es un sujeto paciente plural, por lo que el verbo debe concordar en plural: 'se necesitan'."
+    },
+    {
+      "id": "es-u13-l1-q3",
+      "type": "scramble",
+      "prompt": "Ordena las palabras para redactar un anuncio laboral formal:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Se",
+        "requiere",
+        "disponibilidad",
+        "para",
+        "viajar",
+        "al",
+        "extranjero."
+      ],
+      "correctTokens": [
+        "Se",
+        "requiere",
+        "disponibilidad",
+        "para",
+        "viajar",
+        "al",
+        "extranjero."
+      ],
+      "pairs": [],
+      "explanation": "Estructura impersonal / pasiva refleja común en ofertas de empleo."
+    },
+    {
+      "id": "es-u13-l1-q4",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "El informe de auditoría fue ___ por un comité externo independiente.",
+      "missingWord": "redactado",
+      "options": [
+        "redactado",
+        "redactada",
+        "redactando",
+        "redactar"
+      ],
+      "correctAnswer": "redactado",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "En la pasiva perifrástica (ser + participio), el participio concuerda en género y número con el sujeto paciente masculino singular ('el informe fue redactado')."
+    },
+    {
+      "id": "es-u13-l1-q5",
+      "type": "multiple_choice",
+      "prompt": "¿Cuál es el sujeto agente en: 'El nuevo convenio fue ratificado por el sindicato de trabajadores'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "El sindicato de trabajadores (introducido por 'por')",
+        "El nuevo convenio",
+        "Fue ratificado",
+        "No hay sujeto"
+      ],
+      "correctAnswer": "El sindicato de trabajadores (introducido por 'por')",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "En las oraciones pasivas perifrásticas, el complemento agente que realiza la acción va introducido por la preposición 'por'."
+    },
+    {
+      "id": "es-u13-l1-q6",
+      "type": "scramble",
+      "prompt": "Ordena los elementos para indicar una pasiva refleja en un entorno de conferencias:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Se",
+        "celebraron",
+        "las",
+        "jornadas",
+        "empresariales",
+        "con",
+        "gran",
+        "éxito."
+      ],
+      "correctTokens": [
+        "Se",
+        "celebraron",
+        "las",
+        "jornadas",
+        "empresariales",
+        "con",
+        "gran",
+        "éxito."
+      ],
+      "pairs": [],
+      "explanation": "Concordancia obligada plural: se celebraron + las jornadas empresariales."
+    },
+    {
+      "id": "es-u13-l1-q7",
+      "type": "multiple_choice",
+      "prompt": "¿Cuál es la diferencia entre pasiva refleja ('Se firmó el acuerdo') y pasiva perifrástica ('El acuerdo fue firmado')?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "La pasiva refleja es la más habitual y natural en el español hablado y escrito ordinario; la perifrástica es más formal y de registro periodístico/jurídico",
+        "Significan cosas opuestas",
+        "La pasiva refleja solo se usa en el futuro",
+        "La perifrástica no lleva verbo ser"
+      ],
+      "correctAnswer": "La pasiva refleja es la más habitual y natural en el español hablado y escrito ordinario; la perifrástica es más formal y de registro periodístico/jurídico",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "La lengua española prefiere abrumadoramente las construcciones con 'se' frente a la pasiva con ser, que suena más forzada si no es en textos periodísticos o notariales."
+    },
+    {
+      "id": "es-u13-l1-q8",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Las actas de la junta directiva ___ archivadas bajo estricta confidencialidad.",
+      "missingWord": "fueron",
+      "options": [
+        "fueron",
+        "estuvieron",
+        "hubieron",
+        "habían"
+      ],
+      "correctAnswer": "fueron",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Pasiva perifrástica puntual de evento oficial concluido: 'fueron archivadas'."
+    },
+    {
+      "id": "es-u13-l1-q9",
+      "type": "matching",
+      "prompt": "Empareja los departamentos corporativos con su función:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Recursos Humanos",
+          "english": "Contratación, nóminas y bienestar del personal"
+        },
+        {
+          "native": "I+D",
+          "english": "Innovación científica y diseño de productos"
+        },
+        {
+          "native": "Finanzas",
+          "english": "Gestión de presupuestos, balance y liquidez"
+        },
+        {
+          "native": "Marketing",
+          "english": "Estrategias de marca, publicidad y posicionamiento"
+        }
+      ],
+      "explanation": "Recursos Humanos se ocupa del personal y las nóminas; I+D (Investigación y Desarrollo), de la innovación; Finanzas, del dinero y los presupuestos; Marketing, de la marca y la publicidad."
+    },
+    {
+      "id": "es-u13-l1-q10",
+      "type": "matching",
+      "prompt": "Empareja el léxico de recursos humanos y empleo con su definición:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Puesto vacante",
+          "english": "Empleo libre disponible para contratación"
+        },
+        {
+          "native": "Indemnización",
+          "english": "Compensación económica al cesar el contrato"
+        },
+        {
+          "native": "Período de prueba",
+          "english": "Fase inicial evaluativa antes de la fijeza"
+        },
+        {
+          "native": "La nómina",
+          "english": "Documento oficial del salario devengado"
+        }
+      ],
+      "explanation": "Un puesto vacante está libre; la indemnización compensa el fin de un contrato; el período de prueba es la fase inicial antes de hacerte fijo; la nómina es el documento del sueldo mensual."
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "language": "finnish",
+  "unit": "fi-unit-8",
+  "order": 1,
+  "id": "fi-u8-l1",
+  "title": "Lesson 1: The Finnish Nominal Style (Substantiivityyli)",
+  "description": "Transform verbal actions into formal noun chains typical of legal and academic bureaucracy.",
+  "xp": 50,
+  "questions": [
+    {
+      "id": "fi-u8-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "What noun is formed from the verb 'osallistua' (to participate)?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Osallistuminen",
+        "Osallisuus",
+        "Osallinen",
+        "Osallistus"
+      ],
+      "correctAnswer": "Osallistuminen",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Verb action nouns in Finnish are formed with the '-minen' suffix: osallistua -> osallistuminen."
+    },
+    {
+      "id": "fi-u8-l1-q2",
+      "type": "matching",
+      "prompt": "Match verbs with their formal action nouns (-minen):",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Kehittää -> Kehittäminen",
+          "english": "To develop -> Development"
+        },
+        {
+          "native": "Soveltaa -> Soveltaminen",
+          "english": "To apply -> Application"
+        },
+        {
+          "native": "Arvioida -> Arvioiminen",
+          "english": "To evaluate -> Evaluation"
+        },
+        {
+          "native": "Toteuttaa -> Toteuttaminen",
+          "english": "To implement -> Implementation"
+        }
+      ],
+      "explanation": "Formal style turns verbs into -minen nouns: kehittää → kehittäminen (developing)."
+    },
+    {
+      "id": "fi-u8-l1-q3",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Hankkeen ___ (toteuttaa) aloitetaan ensi kuussa.",
+      "missingWord": "toteuttaminen",
+      "options": [
+        "toteuttaminen",
+        "toteuttaa",
+        "toteutus",
+        "toteutettu"
+      ],
+      "correctAnswer": "toteuttaminen",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Action noun: 'Hankkeen toteuttaminen aloitetaan...' (The implementation of the project begins...)."
+    },
+    {
+      "id": "fi-u8-l1-q4",
+      "type": "scramble",
+      "prompt": "Assemble: 'Increasing efficiency is necessary'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Tehokkuuden",
+        "lisääminen",
+        "on",
+        "välttämätöntä",
+        "pieni"
+      ],
+      "correctTokens": [
+        "Tehokkuuden",
+        "lisääminen",
+        "on",
+        "välttämätöntä"
+      ],
+      "pairs": [],
+      "explanation": "Genitive modifier + -minen subject: 'Tehokkuuden lisääminen'."
+    },
+    {
+      "id": "fi-u8-l1-q5",
+      "type": "audio_listen",
+      "prompt": "Listen to the research goal and select what it means:",
+      "phrase": "Tutkimuksen tavoitteena on tulosten analysointi",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "The objective of the research is the analysis of the results",
+        "The research has concluded",
+        "The results are published",
+        "The research lacks funding"
+      ],
+      "correctAnswer": "The objective of the research is the analysis of the results",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Tavoitteena on...' is typical academic nominal style."
+    }
+  ]
+}

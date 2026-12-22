@@ -1,0 +1,123 @@
+{
+  "language": "finnish",
+  "unit": "fi-unit-2",
+  "order": 2,
+  "id": "fi-u2-l2",
+  "title": "Lesson 2: Local Cases (Missä, Mistä, Mihin)",
+  "description": "Master Finnish internal location cases: Inessive (-ssa), Elative (-sta), and Illative (-Vn/-hVn).",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "fi-u2-l2-q1",
+      "type": "multiple_choice",
+      "prompt": "Which case ending answers the question 'Missä?' (Where / inside)?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "-ssa / -ssä (Inessive)",
+        "-sta / -stä (Elative)",
+        "-Vn (Illative)",
+        "-lle (Allative)"
+      ],
+      "correctAnswer": "-ssa / -ssä (Inessive)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Inessive (-ssa/-ssä) means 'in/at' (e.g., 'talossa' = in the house)."
+    },
+    {
+      "id": "fi-u2-l2-q2",
+      "type": "matching",
+      "prompt": "Match local cases with their question meaning:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Missä? (Koulussa)",
+          "english": "Where? (At school)"
+        },
+        {
+          "native": "Mistä? (Koulusta)",
+          "english": "From where? (From school)"
+        },
+        {
+          "native": "Mihin? (Kouluun)",
+          "english": "To where? (Into school)"
+        },
+        {
+          "native": "Millä? (Bussilla)",
+          "english": "By what? (By bus)"
+        }
+      ],
+      "explanation": "Missä? = where (in), mistä? = from where, mihin? = to where, millä? = by what (means)."
+    },
+    {
+      "id": "fi-u2-l2-q3",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Tulen huomenna ___ (from Helsinki).",
+      "missingWord": "Helsingistä",
+      "options": [
+        "Helsingistä",
+        "Helsingissä",
+        "Helsinkiin",
+        "Helsingille"
+      ],
+      "correctAnswer": "Helsingistä",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "The elative ending '-sta/-stä' means 'from inside/out of': 'Helsingistä'."
+    },
+    {
+      "id": "fi-u2-l2-q4",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'I am going to the library now to read.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Menen",
+        "nyt",
+        "kirjastoon",
+        "lukemaan."
+      ],
+      "correctTokens": [
+        "Menen",
+        "nyt",
+        "kirjastoon",
+        "lukemaan."
+      ],
+      "pairs": [],
+      "explanation": "Illative = into: kirjasto → kirjastoon (lengthen the vowel + n)."
+    },
+    {
+      "id": "fi-u2-l2-q5",
+      "type": "audio_listen",
+      "prompt": "Listen to the phrase and select what it means:",
+      "phrase": "Olen nyt kaupassa",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "I am now in the shop",
+        "I am going to the shop",
+        "I came from the shop",
+        "The shop is closed"
+      ],
+      "correctAnswer": "I am now in the shop",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Kaupassa' is inessive (-ssa): 'I am in the shop'."
+    }
+  ]
+}

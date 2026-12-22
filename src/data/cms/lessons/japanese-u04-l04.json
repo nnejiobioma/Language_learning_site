@@ -1,0 +1,180 @@
+{
+  "language": "japanese",
+  "unit": "ja-unit-4",
+  "order": 4,
+  "id": "ja-u4-l4",
+  "title": "Lesson 4.4: JLPT N2 総合読解と統合理解 (Integrated Reading & Synthesis)",
+  "description": "複数文書の照合問題（社内通達・顧客からの問い合わせ）、筆者の真の主張把握、1000字漢字の定着。",
+  "xp": 30,
+  "questions": [
+    {
+      "id": "ja-u4-l4-q1",
+      "type": "multiple_choice",
+      "prompt": "【N2論説文読解】『効率性ばかりを追求する現代社会において、一見無駄に見える余白の時間こそが創造性を育むのではないだろうか。』筆者が最も主張したいことはどれですか？",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "効率性の追求だけでなく、無駄に見える時間や心のゆとりが創造性には不可欠であるということ",
+        "現代社会では効率性をこれ以上高めることは不可能であるということ",
+        "すべての仕事を完全に無駄にすべきであるということ",
+        "余白の時間は直ちに削減すべきであるということ"
+      ],
+      "correctAnswer": "効率性の追求だけでなく、無駄に見える時間や心のゆとりが創造性には不可欠であるということ",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "修辞疑問「〜ではないだろうか（＝〜だと強く思う）」を用いて、余白の時間（ゆとり）が創造性に不可欠であるという自説を主張しています。"
+    },
+    {
+      "id": "ja-u4-l4-q2",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "科学技術の発展は生活を豊かにした ___ 、新たな環境破壊という課題をもたらした。",
+      "missingWord": "反面",
+      "options": [
+        "反面",
+        "途端に",
+        "次第で",
+        "末に"
+      ],
+      "correctAnswer": "反面",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "物事の一面と正反対のもう一面を対比させて提示する接続表現は「〜反面 (on the other hand / while at the same time)」です。"
+    },
+    {
+      "id": "ja-u4-l4-q3",
+      "type": "scramble",
+      "prompt": "単語を並べ替えて「どんなに困難であっても、最後までやり遂げるべきだ」という文を作ってください：",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "どんなに",
+        "困難であっても、",
+        "最後まで",
+        "やり遂げるべきだ。"
+      ],
+      "correctTokens": [
+        "どんなに",
+        "困難であっても、",
+        "最後まで",
+        "やり遂げるべきだ。"
+      ],
+      "pairs": [],
+      "explanation": "〜べきだ＝そうするのが当然だ。どんなに〜ても＝no matter how…"
+    },
+    {
+      "id": "ja-u4-l4-q4",
+      "type": "matching",
+      "prompt": "N2読解で頻出する抽象概念語と意味を結びつけてください：",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "画一的（かくいつてき）",
+          "english": "Uniform / Lacking individuality"
+        },
+        {
+          "native": "多角化（たかくか）",
+          "english": "Diversification into multiple fields"
+        },
+        {
+          "native": "潜在的（せんざいてき）",
+          "english": "Latent / Hidden beneath the surface"
+        },
+        {
+          "native": "客観性（きゃっかんせい）",
+          "english": "Objectivity grounded in empirical facts"
+        }
+      ],
+      "explanation": "論説文によく出る抽象語：画一的、多角化、潜在的、客観性。"
+    },
+    {
+      "id": "ja-u4-l4-q5",
+      "type": "audio_listen",
+      "prompt": "公式アナウンスが伝えている主旨として正しいものを選んでください：",
+      "phrase": "とうしゃのしょうひんをごあいこいただき、こころよりおんれいもうしあげます。",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "商品を使い続けてくれていることへの感謝",
+        "商品のリコールの知らせ",
+        "値上げの知らせ",
+        "営業時間の変更の案内"
+      ],
+      "correctAnswer": "商品を使い続けてくれていることへの感謝",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "「ご愛顧いただき、心より御礼申し上げます」＝いつも利用してくれてありがとう。"
+    },
+    {
+      "id": "ja-u4-l4-q6",
+      "type": "multiple_choice",
+      "prompt": "「〜ざるを得ない」という文型の表す心情・意味として正しいものはどれですか？",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "自分の本意ではないが、状況や論理から判断してそうするより他ない（やむを得ず〜する）",
+        "自ら進んで喜んで行動する",
+        "絶対にやってはならないという強い戒め",
+        "過去の習慣を懐かしむ感情"
+      ],
+      "correctAnswer": "自分の本意ではないが、状況や論理から判断してそうするより他ない（やむを得ず〜する）",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "「動詞ない形語幹＋ざるを得ない (cannot avoid doing / compelled to do)」は、不本意ながらも状況的にそうせざるを得ない心理を表します。"
+    },
+    {
+      "id": "ja-u4-l4-q7",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "幾度もの議論を重ねた ___ 、ついに新プロジェクトの実行計画が採択された。",
+      "missingWord": "末に",
+      "options": [
+        "末に",
+        "きりに",
+        "最中に",
+        "ばかりに"
+      ],
+      "correctAnswer": "末に",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "「名詞＋の / 動詞た形＋末に（すえに - after a long struggle/process）」は、長い過程や苦労の果てにようやく最終結果に至ったことを表します。"
+    },
+    {
+      "id": "ja-u4-l4-q8",
+      "type": "audio_listen",
+      "prompt": "ビジネスメールや音声連絡で指示されている内容として正しいものを選んでください：",
+      "phrase": "しょうさいはてんぷファイルをごらんください。",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "詳しいことは添付ファイルを見てほしい",
+        "添付ファイルを削除してほしい",
+        "電話で確認してほしい",
+        "書類をファックスしてほしい"
+      ],
+      "correctAnswer": "詳しいことは添付ファイルを見てほしい",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "「詳細は添付ファイルをご覧ください」。"
+    }
+  ]
+}

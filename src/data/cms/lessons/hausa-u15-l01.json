@@ -1,0 +1,468 @@
+{
+  "language": "hausa",
+  "unit": "ha-unit-15",
+  "order": 1,
+  "id": "ha-u15-l1",
+  "title": "Lesson 1: Fassara, Harshen Watsa Labarai da Karuruwan Hausa (Translation & Dialectology)",
+  "description": "Master media journalism translation, constitutional/legal terms, idiomatic nuances, and dialectal variations (Kano, Sokoto, Katsina, Zaria).",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "ha-u15-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "Which Hausa dialect serves as the standard linguistic benchmark for official broadcasting, orthography, and education?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Kananci (Kano dialect)",
+        "Sakkwatanci (Sokoto dialect)",
+        "Katsinanci (Katsina dialect)",
+        "Zazzaganci (Zaria dialect)"
+      ],
+      "correctAnswer": "Kananci (Kano dialect)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Kananci (the Kano dialect) is widely adopted as standard Hausa (Hausar boko) for national media, curricula, and literature."
+    },
+    {
+      "id": "ha-u15-l1-q2",
+      "type": "matching",
+      "prompt": "Match the Hausa dialect names with their home cities:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Kananci",
+          "english": "Kano"
+        },
+        {
+          "native": "Sakkwatanci",
+          "english": "Sokoto"
+        },
+        {
+          "native": "Katsinanci",
+          "english": "Katsina"
+        },
+        {
+          "native": "Zazzaganci",
+          "english": "Zaria"
+        }
+      ],
+      "explanation": "Dialect names add -nci to the city name. Kananci (Kano) is the basis of standard Hausa."
+    },
+    {
+      "id": "ha-u15-l1-q3",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "In journalistic broadcasting, the United Nations is translated as 'Majalisar Dinkin ___'.",
+      "missingWord": "Duniya",
+      "options": [
+        "Duniya",
+        "Kasa",
+        "Gari",
+        "Afirka"
+      ],
+      "correctAnswer": "Duniya",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Majalisar Dinkin Duniya' literally translates to 'The council that sews the world together' (The United Nations)."
+    },
+    {
+      "id": "ha-u15-l1-q4",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'The government launched a new education programme.' (headline)",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Gwamnati",
+        "ta",
+        "kaddamar",
+        "da",
+        "sabon",
+        "shirin",
+        "ilimi"
+      ],
+      "correctTokens": [
+        "Gwamnati",
+        "ta",
+        "kaddamar",
+        "da",
+        "sabon",
+        "shirin",
+        "ilimi"
+      ],
+      "pairs": [],
+      "explanation": "Gwamnati = government, ta ƙaddamar da = launched, sabon shirin ilimi = a new education programme."
+    },
+    {
+      "id": "ha-u15-l1-q5",
+      "type": "audio_listen",
+      "prompt": "Listen to the famous radio intro. What station is broadcasting?",
+      "phrase": "Watsa labarai daga sashen Hausa na BBC a birnin Landan",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "BBC Hausa Service broadcasting from London",
+        "Radio France Internationale broadcasting from Paris",
+        "Voice of America broadcasting from Washington",
+        "Deutsche Welle broadcasting from Bonn"
+      ],
+      "correctAnswer": "BBC Hausa Service broadcasting from London",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Watsa labarai daga sashen Hausa na BBC a birnin Landan' is the iconic sign-on of the BBC Hausa service."
+    },
+    {
+      "id": "ha-u15-l1-q6",
+      "type": "multiple_choice",
+      "prompt": "What is the standard translation for 'Constitution' in Nigerian political governance?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Kundin Tsarin Mulki",
+        "Takardar Gwamna",
+        "Dokar Daji",
+        "Shari'ar Kasuwa"
+      ],
+      "correctAnswer": "Kundin Tsarin Mulki",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Kundin Tsarin Mulki' (literally: The tome of the structure of governance) is the Constitution."
+    },
+    {
+      "id": "ha-u15-l1-q7",
+      "type": "matching",
+      "prompt": "Match technical democratic and legal terms in Hausa:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Kundin Tsarin Mulki",
+          "english": "National Constitution"
+        },
+        {
+          "native": "Kotu ta koli",
+          "english": "Supreme Court"
+        },
+        {
+          "native": "Majalisar Dokoki",
+          "english": "Legislative Assembly / Parliament"
+        },
+        {
+          "native": "Zaben fid-da-gwani",
+          "english": "Primary elections"
+        }
+      ],
+      "explanation": "kundin tsarin mulki (constitution), kotun ƙoli (supreme court), majalisar dokoki (legislature), zaɓen fid da gwani (primary election)."
+    },
+    {
+      "id": "ha-u15-l1-q8",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "In health reporting, an epidemic or outbreak of disease is called '___'.",
+      "missingWord": "annoba",
+      "options": [
+        "annoba",
+        "ciwon kai",
+        "zazzaɓi",
+        "sanyi"
+      ],
+      "correctAnswer": "annoba",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Annoba = epidemic / plague. Ciwon kai is headache, zazzaɓi fever, sanyi cold."
+    },
+    {
+      "id": "ha-u15-l1-q9",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'The new President was sworn in.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "An",
+        "rantsar",
+        "da",
+        "sabon",
+        "shugaban",
+        "kasa"
+      ],
+      "correctTokens": [
+        "An",
+        "rantsar",
+        "da",
+        "sabon",
+        "shugaban",
+        "kasa"
+      ],
+      "pairs": [],
+      "explanation": "An rantsar da = was sworn in, sabon = new, shugaban ƙasa = president."
+    },
+    {
+      "id": "ha-u15-l1-q10",
+      "type": "multiple_choice",
+      "prompt": "What does the idiom 'Cizon yatsa' signify in emotional expression?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Regret / Remorse",
+        "Physical injury",
+        "Eating voraciously",
+        "Signing a contract"
+      ],
+      "correctAnswer": "Regret / Remorse",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Cizon yatsa' (biting one's finger) is a deep idiom meaning remorse or bitter regret."
+    },
+    {
+      "id": "ha-u15-l1-q11",
+      "type": "audio_listen",
+      "prompt": "Listen to the financial report. What trend is reported?",
+      "phrase": "Bisa dukkan alamu, tattalin arzikin duniya na farfadowa",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "By all indications, the global economy is recovering",
+        "The world economy has collapsed completely",
+        "Inflation has doubled overnight",
+        "Stock markets have closed worldwide"
+      ],
+      "correctAnswer": "By all indications, the global economy is recovering",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Farfadowa' means reviving / recovering from adversity or illness."
+    },
+    {
+      "id": "ha-u15-l1-q12",
+      "type": "matching",
+      "prompt": "Match advanced economic and financial vocabulary:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Hauhawar farashi",
+          "english": "Inflation (Rising cost of goods and services)"
+        },
+        {
+          "native": "Kudin shiga",
+          "english": "Revenue / Inward earnings"
+        },
+        {
+          "native": "Kasuwar hannun jari",
+          "english": "Stock exchange / Capital market"
+        },
+        {
+          "native": "Kudin musaya",
+          "english": "Foreign exchange rate"
+        }
+      ],
+      "explanation": "hauhawar farashi (inflation), kuɗin shiga (revenue), kasuwar hannun jari (stock market), kuɗin musaya (foreign exchange)."
+    },
+    {
+      "id": "ha-u15-l1-q13",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "The idiom 'Kulle baki' means to 'remain silent', while 'Budadden baki' means to speak with ___.",
+      "missingWord": "freedom / frankness",
+      "options": [
+        "freedom / frankness",
+        "anger",
+        "laughter",
+        "fear"
+      ],
+      "correctAnswer": "freedom / frankness",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Bude baki' signifies opening one's speech candidly and courageously."
+    },
+    {
+      "id": "ha-u15-l1-q14",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'The fish sees the one pulling the net.' (proverb)",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Kifi",
+        "na",
+        "ganin",
+        "mai",
+        "jawo",
+        "raga"
+      ],
+      "correctTokens": [
+        "Kifi",
+        "na",
+        "ganin",
+        "mai",
+        "jawo",
+        "raga"
+      ],
+      "pairs": [],
+      "explanation": "Kifi = fish, na ganin = sees, mai jawo raga = the one pulling the net: the weak often see more than the strong think."
+    },
+    {
+      "id": "ha-u15-l1-q15",
+      "type": "multiple_choice",
+      "prompt": "In Sokoto speech (Sakkwatanci), 'yana' (he is …ing) is often said as ___.",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "shina",
+        "zai",
+        "ya",
+        "yakan"
+      ],
+      "correctAnswer": "shina",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Sakkwatanci uses 'shina' where standard Hausa says 'yana'."
+    },
+    {
+      "id": "ha-u15-l1-q16",
+      "type": "audio_listen",
+      "prompt": "Listen to the policy maxim. What are described as the bedrock of progress?",
+      "phrase": "Tsaro da zaman lafiya sune ginshikin ci gaba",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Security and peaceful coexistence are the pillars of progress",
+        "Building roads is the only duty of state",
+        "Money and silver surpass all wisdom",
+        "Soldiers should manage every market"
+      ],
+      "correctAnswer": "Security and peaceful coexistence are the pillars of progress",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ginshiki' = pillar / cornerstone; 'Tsaro da zaman lafiya' = security and peace."
+    },
+    {
+      "id": "ha-u15-l1-q17",
+      "type": "multiple_choice",
+      "prompt": "What is the translation for 'Artificial Intelligence' (AI) in modern tech terminology?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Ƙirƙirarriyar Basira",
+        "Hasken Wuta",
+        "Wayar Salula",
+        "Saurin Karatu"
+      ],
+      "correctAnswer": "Ƙirƙirarriyar Basira",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Hausa media use ƙirƙirarriyar basira (created intelligence) for AI. Wayar salula = mobile phone."
+    },
+    {
+      "id": "ha-u15-l1-q18",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "When translating between English and Hausa, translating word-for-word without cultural context is called 'Fassaran kalma-da-___'.",
+      "missingWord": "kalma",
+      "options": [
+        "kalma",
+        "jumla",
+        "rubutu",
+        "baki"
+      ],
+      "correctAnswer": "kalma",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Fassara kalma-da-kalma' (word-for-word / literal translation) often distorts idiomatic meaning."
+    },
+    {
+      "id": "ha-u15-l1-q19",
+      "type": "multiple_choice",
+      "prompt": "In diplomatic protocol, what is an 'Ambassador' called in Hausa?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Jakada",
+        "Gwamna",
+        "Mai Unguwa",
+        "Kwamishina"
+      ],
+      "correctAnswer": "Jakada",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Jakada' is an envoy, delegate, or diplomatic ambassador."
+    },
+    {
+      "id": "ha-u15-l1-q20",
+      "type": "matching",
+      "prompt": "Match deep idioms (Karin magana mai zurfi) with metaphorical meanings:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Kafa ta ɗauki kafa",
+          "english": "Fleeing in utter panic / Running for dear life"
+        },
+        {
+          "native": "Jan kunne",
+          "english": "Stern warning / Admonition (pulling the ear)"
+        },
+        {
+          "native": "Zuba ido",
+          "english": "Waiting with watchful patience / Observing closely"
+        },
+        {
+          "native": "Sauke nauyi",
+          "english": "Discharging an onerous civic or parental duty"
+        }
+      ],
+      "explanation": "ƙafa ta ɗauki ƙafa (run for one’s life), jan kunne (warning), zuba ido (watch and wait)."
+    }
+  ]
+}

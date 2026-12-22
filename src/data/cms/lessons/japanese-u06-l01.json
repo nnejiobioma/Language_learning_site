@@ -1,0 +1,180 @@
+{
+  "language": "japanese",
+  "unit": "ja-unit-6",
+  "order": 1,
+  "id": "ja-u6-l1",
+  "title": "Lesson 6.1: 四字熟語（よじじゅくご）の知恵と修辞 (Four-Character Idioms)",
+  "description": "日本人の思考体系と教養の象徴（一期一会、以心伝心、十人十色、臨機応変、日進月歩）。",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "ja-u6-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "茶道の祖・千利休の精神に由来し、「生涯に一度限りの出会いとして、誠心誠意もてなす」という意味の四字熟語はどれですか？",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "一期一会（いちごいちえ）",
+        "以心伝心（いしんでんしん）",
+        "十人十色（じゅうにんといろ）",
+        "一喜一憂（いっきいちゆう）"
+      ],
+      "correctAnswer": "一期一会（いちごいちえ）",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "「一期一会 (Ichigo ichie)」は茶道の一期（一生）に一度の出会いを大切にする心得であり、日本のおもてなし文化の根幹にある哲学です。"
+    },
+    {
+      "id": "ja-u6-l1-q2",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "言葉で細かく説明しなくても、心と心で互いの気持ちが通じ合うことを「___」という。",
+      "missingWord": "以心伝心",
+      "options": [
+        "以心伝心",
+        "臥薪嘗胆",
+        "四面楚歌",
+        "自画自賛"
+      ],
+      "correctAnswer": "以心伝心",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "「以心伝心 (Ishin denshin - telepathy / tacit understanding)」は禅宗の言葉で、言葉を用いずとも互いに通じ合う境地を指します。"
+    },
+    {
+      "id": "ja-u6-l1-q3",
+      "type": "scramble",
+      "prompt": "並べ替えて「人によって好みや考え方は違う」という意味の文を作ってください：",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "人の",
+        "好みは",
+        "十人十色",
+        "だ。"
+      ],
+      "correctTokens": [
+        "人の",
+        "好みは",
+        "十人十色",
+        "だ。"
+      ],
+      "pairs": [],
+      "explanation": "「十人十色」＝十人いれば十の色がある。人それぞれ違うこと。"
+    },
+    {
+      "id": "ja-u6-l1-q4",
+      "type": "matching",
+      "prompt": "代表的な四字熟語と現代での使われ方を結びつけてください：",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "臨機応変（りんきおうへん）",
+          "english": "Flexible adaptation to changing circumstances"
+        },
+        {
+          "native": "日進月歩（にっしんげっぽ）",
+          "english": "Rapid, steady daily progress (in tech/science)"
+        },
+        {
+          "native": "試行錯誤（しこうさくご）",
+          "english": "Trial and error through repeated experiments"
+        },
+        {
+          "native": "一石二鳥（いっせきにちょう）",
+          "english": "Killing two birds with one stone (dual benefit)"
+        }
+      ],
+      "explanation": "仕事でよく使う四字熟語：臨機応変、日進月歩、試行錯誤、一石二鳥。"
+    },
+    {
+      "id": "ja-u6-l1-q5",
+      "type": "audio_listen",
+      "prompt": "音声でプロジェクトの成功要因として挙げられている能力は何ですか：",
+      "phrase": "このプロジェクトは、りんきおうへんなたいおうがカギをにぎっています。",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "状況に合わせて柔軟に対応する力",
+        "マニュアルを守る力",
+        "計画を細かく立てる力",
+        "一人で全部やる力"
+      ],
+      "correctAnswer": "状況に合わせて柔軟に対応する力",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "「臨機応変」＝その場の変化に合わせて適切に対応すること。"
+    },
+    {
+      "id": "ja-u6-l1-q6",
+      "type": "multiple_choice",
+      "prompt": "「油断大敵（ゆだんたいてき）」という四字熟語の戒めは何ですか？",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "気を緩めると大きな失敗につながる",
+        "油ものは体に悪い",
+        "強い敵とは戦うべきではない",
+        "時間を無駄にしてはいけない"
+      ],
+      "correctAnswer": "気を緩めると大きな失敗につながる",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "「油断大敵」＝油断（注意を怠ること）が一番の敵。"
+    },
+    {
+      "id": "ja-u6-l1-q7",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "科学技術の世界は ___ であり、昨日までの常識が瞬く間に塗り替えられる。",
+      "missingWord": "日進月歩",
+      "options": [
+        "日進月歩",
+        "自暴自棄",
+        "危機一髪",
+        "馬耳東風"
+      ],
+      "correctAnswer": "日進月歩",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "日々絶え間なく急速に進歩していく様子を「日進月歩 (Nisshin geppo)」と表現します。"
+    },
+    {
+      "id": "ja-u6-l1-q8",
+      "type": "audio_listen",
+      "prompt": "音声の発話者が表明している心情として最も適切なものを選んでください：",
+      "phrase": "いちごいちえのであいをたいせつにしたいですね。",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "今日の出会いを一生に一度のものとして大切にしたい",
+        "もう二度と会いたくない",
+        "来週また会える",
+        "出会いは偶然にすぎない"
+      ],
+      "correctAnswer": "今日の出会いを一生に一度のものとして大切にしたい",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "「一期一会」＝一生に一度の出会い。"
+    }
+  ]
+}

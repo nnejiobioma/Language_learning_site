@@ -145,6 +145,215 @@
       CMS.registerWidget('autoid', AutoIdControl, function (props) {
         return h('span', null, props.value || '');
       });
+
+      // ---- Lessons --------------------------------------------------------
+      var LANGUAGE_NAMES = {
+        spanish: 'Spanish', french: 'French', german: 'German', japanese: 'Japanese',
+        mandarin: 'Mandarin', pidgin: 'Nigerian Pidgin', yoruba: 'Yoruba', portuguese: 'Portuguese',
+        swedish: 'Swedish', finnish: 'Finnish', igbo: 'Igbo', hausa: 'Hausa'
+      };
+      var NO_SPACES = { japanese: true, mandarin: true };
+
+      // Every course's units, from one API call (refreshed at most once a minute).
+      var unitsPromise = null;
+      var unitsLoadedAt = 0;
+      var unitIndex = {}; // unit id -> { language, label }
+      function loadUnits() {
+        if (!unitsPromise || Date.now() - unitsLoadedAt > 60000) {
+          unitsLoadedAt = Date.now();
+          unitsPromise = fetch('/api/decap', {
+            method: 'POST',
+            credentials: 'same-origin',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ action: 'listUnits', params: {} })
+          })
+            .then(function (r) { if (!r.ok) throw new Error(String(r.status)); return r.json(); })
+            .then(function (courses) {
+              var index = {};
+              courses.forEach(function (c) {
+                c.units.forEach(function (u, i) {
+                  index[u.id] = { language: c.id, label: c.title + ' · Unit ' + (i + 1) + ' · ' + (u.title || u.id) };
+                });
+              });
+              unitIndex = index;
+              return courses;
+            })
+            .catch(function (e) { unitsPromise = null; throw e; });
+        }
+        return unitsPromise;
+      }
+
+      // "unitpicker": one dropdown of every course's units, grouped by
+      // language. Saves the unit's id; the lesson's language is filled in from
+      // it when the lesson is saved (see preSave below).
+      var UnitPickerControl = createClass({
+        getInitialState: function () { return { courses: null, failed: false }; },
+        componentDidMount: function () {
+          var self = this;
+          loadUnits().then(
+            function (courses) { self.setState({ courses: courses }); },
+            function () { self.setState({ failed: true }); }
+          );
+        },
+        render: function () {
+          var props = this.props;
+          var value = props.value || '';
+          if (this.state.failed) {
+            return h('input', {
+              id: props.forID, className: props.classNameWrapper, value: value,
+              placeholder: 'Unit id, e.g. es-unit-1 (the list of units could not be loaded)',
+              onChange: function (e) { props.onChange(e.target.value); }
+            });
+          }
+          if (!this.state.courses) {
+            return h('div', { id: props.forID, className: props.classNameWrapper }, 'Loading units…');
+          }
+          var groups = [h('option', { key: '', value: '' }, '— Choose a course and unit —')];
+          if (value && !unitIndex[value]) groups.push(h('option', { key: value, value: value }, value + ' (unit not found)'));
+          this.state.courses.forEach(function (c) {
+            groups.push(h('optgroup', { key: c.id, label: c.title }, c.units.map(function (u, i) {
+              return h('option', { key: u.id, value: u.id }, c.title + ' · Unit ' + (i + 1) + ' · ' + (u.title || u.id) + (u.level ? '  (' + u.level + ')' : ''));
+            })));
+          });
+          return h('select', {
+            id: props.forID, className: props.classNameWrapper, value: value,
+            style: { cursor: 'pointer' },
+            onChange: function (e) { props.onChange(e.target.value); }
+          }, groups);
+        }
+      });
+      CMS.registerWidget('unitpicker', UnitPickerControl, function (props) {
+        return h('span', null, props.value || '');
+      });
+
+      // Preview: each question roughly as learners see it, with warnings for
+      // mistakes that would make a question impossible to get right.
+      CMS.registerPreviewStyle([
+        'body{font-family:"Plus Jakarta Sans",-apple-system,"Segoe UI",sans-serif;background:#f8fafc;color:#0f172a;margin:0;padding:20px;}',
+        '.lp-head{margin-bottom:18px}.lp-kicker{font-size:12px;font-weight:700;color:#059669;text-transform:uppercase;letter-spacing:.04em}',
+        '.lp-head h1{font-size:22px;margin:4px 0 6px}.lp-head p{margin:0;color:#475569;font-size:14px}',
+        '.lp-q{background:#fff;border:1px solid #e2e8f0;border-radius:14px;padding:14px 16px;margin-bottom:12px}',
+        '.lp-type{display:inline-block;font-size:11px;font-weight:700;color:#475569;background:#f1f5f9;border-radius:999px;padding:2px 9px;margin-bottom:8px}',
+        '.lp-num{color:#94a3b8;font-size:12px;float:right}',
+        '.lp-prompt{font-weight:700;font-size:15px;margin:0 0 8px}',
+        '.lp-sentence{font-size:16px;margin:4px 0 10px}.lp-blank{display:inline-block;min-width:60px;border-bottom:2px solid #059669;color:#059669;font-weight:700;text-align:center;padding:0 4px}',
+        '.lp-hear{background:#ecfdf5;border-radius:10px;padding:8px 10px;margin:0 0 10px;font-size:15px}',
+        '.lp-opts{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0}',
+        '.lp-opt{border:1.5px solid #cbd5e1;border-radius:10px;padding:6px 12px;font-size:14px;background:#fff}',
+        '.lp-opt.ok{border-color:#059669;background:#ecfdf5;color:#065f46;font-weight:700}',
+        '.lp-label{font-size:12px;color:#64748b;margin:8px 0 2px}',
+        '.lp-pairs{border-collapse:collapse;font-size:14px}.lp-pairs td{border:1px solid #e2e8f0;padding:5px 10px}',
+        '.lp-expl{font-size:13px;color:#475569;background:#f8fafc;border-radius:8px;padding:6px 10px;margin-top:8px}',
+        '.lp-warn{font-size:13px;color:#9a3412;background:#fff7ed;border:1px solid #fed7aa;border-radius:8px;padding:6px 10px;margin-top:8px}',
+        '.lp-empty{color:#64748b;font-size:14px}'
+      ].join('\n'), { raw: true });
+
+      var TYPE_NAMES = {
+        multiple_choice: 'Multiple choice', fill_blank: 'Fill in the blank', audio_listen: 'Listening',
+        scramble: 'Build the sentence', matching: 'Match the pairs'
+      };
+
+      function list(v) { return Array.isArray(v) ? v.filter(function (x) { return x !== null && x !== undefined && String(x).trim() !== ''; }) : []; }
+
+      function optionChips(options, correct) {
+        return h('div', { className: 'lp-opts' }, options.map(function (o, i) {
+          var ok = o === correct;
+          return h('span', { key: i, className: 'lp-opt' + (ok ? ' ok' : '') }, (ok ? '✓ ' : '') + o);
+        }));
+      }
+
+      function questionCard(q, n, lang) {
+        q = q || {};
+        var warns = [];
+        var body = [];
+        var options = list(q.options);
+        var needsChoice = q.type === 'multiple_choice' || q.type === 'fill_blank' || q.type === 'audio_listen';
+        if (q.prompt) body.push(h('p', { key: 'p', className: 'lp-prompt' }, q.prompt));
+        if (q.type === 'audio_listen') {
+          body.push(h('div', { key: 'hear', className: 'lp-hear' }, '🔊 Learners hear: ', h('strong', null, q.phrase || '—')));
+          if (!q.phrase) warns.push('Add the sentence that is read aloud.');
+        }
+        if (q.type === 'fill_blank') {
+          var sentence = String(q.sentence || '');
+          var parts = sentence.split('___');
+          if (parts.length < 2) warns.push('Write ___ (three underscores) where the missing word goes.');
+          if (parts.length > 2) warns.push('Use only one ___ blank: learners can only fill one word.');
+          body.push(h('div', { key: 's', className: 'lp-sentence' }, parts.length >= 2
+            ? [parts[0], h('span', { key: 'b', className: 'lp-blank' }, q.correctAnswer || '?'), parts.slice(1).join('___')]
+            : sentence || '—'));
+        }
+        if (needsChoice) {
+          body.push(optionChips(options, q.correctAnswer));
+          if (options.length < 2) warns.push('Add at least two answers to choose from.');
+          if (!q.correctAnswer) warns.push('Fill in the correct answer.');
+          else if (options.indexOf(q.correctAnswer) === -1) warns.push('The correct answer "' + q.correctAnswer + '" is not in the list of answers, so nobody can get this right. Check the spelling, spaces and capitals.');
+          var seen = {};
+          options.forEach(function (o) { if (seen[o]) warns.push('"' + o + '" is in the list twice.'); seen[o] = true; });
+        }
+        if (q.type === 'scramble') {
+          var correct = list(q.correctTokens);
+          var tiles = list(q.tokens);
+          body.push(h('div', { key: 'l1', className: 'lp-label' }, 'Correct sentence'));
+          body.push(h('div', { key: 'c', className: 'lp-sentence' }, h('strong', null, correct.join(NO_SPACES[lang] ? '' : ' ') || '—')));
+          body.push(h('div', { key: 'l2', className: 'lp-label' }, 'Word tiles (shuffled for learners)'));
+          body.push(h('div', { key: 't', className: 'lp-opts' }, tiles.map(function (t, i) { return h('span', { key: i, className: 'lp-opt' }, t); })));
+          if (!correct.length) warns.push('Add the words of the correct sentence, in order.');
+          var pool = tiles.slice();
+          var missing = [];
+          correct.forEach(function (w) { var i = pool.indexOf(w); if (i === -1) missing.push(w); else pool.splice(i, 1); });
+          if (missing.length) warns.push('These words are missing from the tiles, so the sentence can\'t be built: ' + missing.join(', '));
+        }
+        if (q.type === 'matching') {
+          var pairs = Array.isArray(q.pairs) ? q.pairs : [];
+          body.push(h('table', { key: 'm', className: 'lp-pairs' }, h('tbody', null, pairs.map(function (p, i) {
+            return h('tr', { key: i }, h('td', null, (p && p.native) || '—'), h('td', null, '↔'), h('td', null, (p && p.english) || '—'));
+          }))));
+          if (pairs.length < 2) warns.push('Add at least two pairs.');
+          if (pairs.some(function (p) { return !p || !p.native || !p.english; })) warns.push('Every pair needs both sides filled in.');
+          var left = {};
+          pairs.forEach(function (p) { if (p && p.native) { if (left[p.native]) warns.push('"' + p.native + '" appears twice on the left.'); left[p.native] = true; } });
+        }
+        if (!TYPE_NAMES[q.type]) warns.push('Unknown question type "' + (q.type || '') + '".');
+        if (q.explanation) body.push(h('div', { key: 'e', className: 'lp-expl' }, '💡 ' + q.explanation));
+        warns.forEach(function (w, i) { body.push(h('div', { key: 'w' + i, className: 'lp-warn' }, '⚠️ ' + w)); });
+        return h('div', { key: n, className: 'lp-q' },
+          h('span', { className: 'lp-num' }, 'Question ' + n),
+          h('span', { className: 'lp-type' }, TYPE_NAMES[q.type] || 'Question'),
+          body);
+      }
+
+      var LessonPreview = createClass({
+        render: function () {
+          var d = this.props.entry.getIn(['data']);
+          d = d && d.toJS ? d.toJS() : {};
+          var qs = Array.isArray(d.questions) ? d.questions : [];
+          var unit = unitIndex[d.unit];
+          var lang = d.language || (unit && unit.language);
+          return h('div', null,
+            h('div', { className: 'lp-head' },
+              h('div', { className: 'lp-kicker' }, (unit ? unit.label : (LANGUAGE_NAMES[lang] || 'Choose a course and unit')) + ' · ' + qs.length + ' question' + (qs.length === 1 ? '' : 's') + ' · ' + (d.xp || 0) + ' XP'),
+              h('h1', null, d.title || 'Untitled lesson'),
+              d.description ? h('p', null, d.description) : null),
+            qs.length
+              ? qs.map(function (q, i) { return questionCard(q, i + 1, lang); })
+              : h('p', { className: 'lp-empty' }, 'No questions yet. Use “Add question” on the left.'));
+        }
+      });
+      CMS.registerPreviewTemplate('lessons', LessonPreview);
+
+      // A lesson's language always follows its unit.
+      CMS.registerEventListener({
+        name: 'preSave',
+        handler: function (args) {
+          var entry = args.entry;
+          if (!entry || entry.get('collection') !== 'lessons') return;
+          var data = entry.get('data');
+          return loadUnits().then(function () {
+            var u = unitIndex[data.get('unit')];
+            return u ? data.set('language', u.language) : data;
+          }, function () { return data; });
+        }
+      });
     })();
   </script>
 </body>

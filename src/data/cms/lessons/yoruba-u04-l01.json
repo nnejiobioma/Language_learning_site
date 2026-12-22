@@ -1,0 +1,458 @@
+{
+  "language": "yoruba",
+  "unit": "y-unit-4",
+  "order": 1,
+  "id": "y-u4-l1",
+  "title": "Lesson 1: Àwọn Ẹbí, Ilé àti Ohun Èlò Ilé (Family, Kinship & Homestead)",
+  "description": "Master Yoruba immediate kinship terms, seniority distinctions (ẹ̀gbọ́n vs. àbúrò), and parts of the home.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "y-u4-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "What is the Yoruba word for 'Father'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Bàbá",
+        "Ìyá",
+        "Ẹ̀gbọ́n",
+        "Àbúrò"
+      ],
+      "correctAnswer": "Bàbá",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Bàbá' is father; 'Ìyá' is mother."
+    },
+    {
+      "id": "y-u4-l1-q2",
+      "type": "matching",
+      "prompt": "Match immediate family members in Yoruba:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Bàbá",
+          "english": "Father"
+        },
+        {
+          "native": "Ìyá",
+          "english": "Mother"
+        },
+        {
+          "native": "Ẹ̀gbọ́n",
+          "english": "Elder sibling (brother or sister)"
+        },
+        {
+          "native": "Àbúrò",
+          "english": "Younger sibling"
+        }
+      ],
+      "explanation": "Ẹ̀gbọ́n and àbúrò mean older and younger sibling, for brothers and sisters alike."
+    },
+    {
+      "id": "y-u4-l1-q3",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "To specifically identify an older brother, you say: 'Ẹ̀gbọ́n ___' (senior male).",
+      "missingWord": "ọkùnrin",
+      "options": [
+        "ọkùnrin",
+        "obìnrin",
+        "ọmọ",
+        "bàbá"
+      ],
+      "correctAnswer": "ọkùnrin",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ọkùnrin' means male; 'Ẹ̀gbọ́n ọkùnrin' = elder brother."
+    },
+    {
+      "id": "y-u4-l1-q4",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'My mother is cooking food.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Ìyá",
+        "mi",
+        "ń",
+        "dáná",
+        "oúnjẹ"
+      ],
+      "correctTokens": [
+        "Ìyá",
+        "mi",
+        "ń",
+        "dáná",
+        "oúnjẹ"
+      ],
+      "pairs": [],
+      "explanation": "Ìyá mi = my mother, ń = is (doing), dáná oúnjẹ = cook food."
+    },
+    {
+      "id": "y-u4-l1-q5",
+      "type": "audio_listen",
+      "prompt": "Listen to the family phrase. Who are being described?",
+      "phrase": "Bàbá àgbà àti Ìyá àgbà",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Grandfather and grandmother",
+        "Uncle and aunt",
+        "Father and mother",
+        "Brother and sister"
+      ],
+      "correctAnswer": "Grandfather and grandmother",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Bàbá àgbà' = grandfather; 'Ìyá àgbà' = grandmother."
+    },
+    {
+      "id": "y-u4-l1-q6",
+      "type": "multiple_choice",
+      "prompt": "What is an 'Àga' in the house?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Chair",
+        "Table",
+        "Bed",
+        "Door"
+      ],
+      "correctAnswer": "Chair",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Àga' is a chair; 'Tábìlì' is a table."
+    },
+    {
+      "id": "y-u4-l1-q7",
+      "type": "matching",
+      "prompt": "Match parts of the home with English words:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Ilẹ̀kùn",
+          "english": "Door"
+        },
+        {
+          "native": "Fèrèsé",
+          "english": "Window"
+        },
+        {
+          "native": "Yàrá",
+          "english": "Room / Bedroom"
+        },
+        {
+          "native": "Ilé ìdáná",
+          "english": "Kitchen"
+        }
+      ],
+      "explanation": "ilẹ̀kùn (door), fèrèsé (window), yàrá (room), ilé ìdáná (kitchen, literally \"house of cooking\")."
+    },
+    {
+      "id": "y-u4-l1-q8",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "A book or written paper in Yoruba is termed '___'.",
+      "missingWord": "Ìwé",
+      "options": [
+        "Ìwé",
+        "Àga",
+        "Ilé",
+        "Oúnjẹ"
+      ],
+      "correctAnswer": "Ìwé",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ìwé' means book, letter, or document."
+    },
+    {
+      "id": "y-u4-l1-q9",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'Please open that door.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Jọ̀ọ́",
+        "ṣí",
+        "ilẹ̀kùn",
+        "yẹn."
+      ],
+      "correctTokens": [
+        "Jọ̀ọ́",
+        "ṣí",
+        "ilẹ̀kùn",
+        "yẹn."
+      ],
+      "pairs": [],
+      "explanation": "Jọ̀ọ́ = please, ṣí = open, ilẹ̀kùn = door, yẹn = that."
+    },
+    {
+      "id": "y-u4-l1-q10",
+      "type": "multiple_choice",
+      "prompt": "What does 'Ọmọbìnrin' mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Daughter / Female child",
+        "Son",
+        "Mother",
+        "Aunt"
+      ],
+      "correctAnswer": "Daughter / Female child",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ọmọ' (child) + 'obìnrin' (female) = 'Ọmọbìnrin' (daughter)."
+    },
+    {
+      "id": "y-u4-l1-q11",
+      "type": "audio_listen",
+      "prompt": "Listen to the description. What is said about the house?",
+      "phrase": "Ilé wa tóbí púpọ̀",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Our house is very big",
+        "Our house is painted blue",
+        "Our house is far away",
+        "Our house has two doors"
+      ],
+      "correctAnswer": "Our house is very big",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ilé wa' = our house; 'tóbí púpọ̀' = is very big."
+    },
+    {
+      "id": "y-u4-l1-q12",
+      "type": "matching",
+      "prompt": "Match extended family terms in Yoruba:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Ọkọ",
+          "english": "Husband"
+        },
+        {
+          "native": "Aya / Ìyàwó",
+          "english": "Wife"
+        },
+        {
+          "native": "Ànàmọ́ / Àna",
+          "english": "In-law"
+        },
+        {
+          "native": "Ọ̀rẹ́",
+          "english": "Friend"
+        }
+      ],
+      "explanation": "ọkọ (husband), aya/ìyàwó (wife), àna (in-law), ọ̀rẹ́ (friend)."
+    },
+    {
+      "id": "y-u4-l1-q13",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "The head of the family compound or lineage is known as the '___' (Bàbá ilé).",
+      "missingWord": "Baálé",
+      "options": [
+        "Baálé",
+        "Ọba",
+        "Ọmọ",
+        "Àbúrò"
+      ],
+      "correctAnswer": "Baálé",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Baálé' (Bàbá ilé) is the patriarch and head of the household."
+    },
+    {
+      "id": "y-u4-l1-q14",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'My younger sibling is reading.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Àbúrò",
+        "mi",
+        "ń",
+        "ka",
+        "ìwé."
+      ],
+      "correctTokens": [
+        "Àbúrò",
+        "mi",
+        "ń",
+        "ka",
+        "ìwé."
+      ],
+      "pairs": [],
+      "explanation": "Ka ìwé = read (a book); in speech it often shortens to kàwé."
+    },
+    {
+      "id": "y-u4-l1-q15",
+      "type": "multiple_choice",
+      "prompt": "Why does Yoruba culture distinguish between 'Ẹ̀gbọ́n' (elder) and 'Àbúrò' (junior) instead of a generic 'brother/sister'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Seniority (ọjọ́ orí) dictates speech register, respect, and family obligations",
+        "Because brothers don't speak to sisters",
+        "Because they live in different rooms",
+        "It has no cultural significance"
+      ],
+      "correctAnswer": "Seniority (ọjọ́ orí) dictates speech register, respect, and family obligations",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Age seniority strictly shapes Yoruba social hierarchy and respectful address."
+    },
+    {
+      "id": "y-u4-l1-q16",
+      "type": "audio_listen",
+      "prompt": "Listen to the statement. What did my father buy?",
+      "phrase": "Bàbá mi ra tábìlì tuntun",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "A new table",
+        "A new car",
+        "A new book",
+        "A new house"
+      ],
+      "correctAnswer": "A new table",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Tábìlì tuntun' = a new table."
+    },
+    {
+      "id": "y-u4-l1-q17",
+      "type": "multiple_choice",
+      "prompt": "What is 'Àgbàlá' in a traditional compound?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Courtyard / Backyard compound",
+        "Living room",
+        "Attic",
+        "Roof"
+      ],
+      "correctAnswer": "Courtyard / Backyard compound",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Àgbàlá' is the courtyard or open compound area."
+    },
+    {
+      "id": "y-u4-l1-q18",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "The bed on which one sleeps in the bedroom is called '___'.",
+      "missingWord": "Ibùsùn",
+      "options": [
+        "Ibùsùn",
+        "Àga",
+        "Tábìlì",
+        "Ilẹ̀kùn"
+      ],
+      "correctAnswer": "Ibùsùn",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Ibùsùn = a place to sleep (ibi + sùn). Bẹ́ẹ̀dì, from English, is also used."
+    },
+    {
+      "id": "y-u4-l1-q19",
+      "type": "multiple_choice",
+      "prompt": "What does 'Ọmọkùnrin' mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Son / Boy",
+        "Daughter",
+        "Uncle",
+        "Father"
+      ],
+      "correctAnswer": "Son / Boy",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ọmọkùnrin' is a boy or son."
+    },
+    {
+      "id": "y-u4-l1-q20",
+      "type": "matching",
+      "prompt": "Match classroom and learning objects in Yoruba:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Ìwé",
+          "english": "Book"
+        },
+        {
+          "native": "Kálàmù / Tégídì",
+          "english": "Pen / Pencil"
+        },
+        {
+          "native": "Pátákó",
+          "english": "Writing board / Chalkboard"
+        },
+        {
+          "native": "Olùkọ́",
+          "english": "Teacher / Instructor"
+        }
+      ],
+      "explanation": "ìwé (book), kálàmù (pen), pátákó (board), olùkọ́ (teacher)."
+    }
+  ]
+}

@@ -1,0 +1,238 @@
+{
+  "language": "finnish",
+  "unit": "fi-unit-4",
+  "order": 5,
+  "id": "fi-u4-review",
+  "title": "Unit 4 Review: Errands, Services & Modals Checkpoint",
+  "description": "Checkpoint reviewing negative past tense, necessity modal verbs (täytyy/pitää), doctor visits, and public transportation.",
+  "xp": 50,
+  "questions": [
+    {
+      "id": "fi-u4-rev-q1",
+      "type": "multiple_choice",
+      "prompt": "How do you form the negative past tense for 'minä' with 'ostaa'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "En ostanut",
+        "En ostin",
+        "En ostaa",
+        "En ostaisi"
+      ],
+      "correctAnswer": "En ostanut",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Negative past singular uses negative verb + past active participle (-nut/-nyt): 'En ostanut'."
+    },
+    {
+      "id": "fi-u4-rev-q2",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "He eivät ___ eilen kurssille.",
+      "missingWord": "tulleet",
+      "options": [
+        "tulleet",
+        "tullut",
+        "tulivat",
+        "tule"
+      ],
+      "correctAnswer": "tulleet",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Plural negative past takes -neet/-eet: 'He eivät tulleet' (They did not come)."
+    },
+    {
+      "id": "fi-u4-rev-q3",
+      "type": "matching",
+      "prompt": "Match necessity constructions with their English meanings:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Minun täytyy lähteä",
+          "english": "I must leave"
+        },
+        {
+          "native": "Sinun pitää levätä",
+          "english": "You need to rest"
+        },
+        {
+          "native": "Hänen täytyy opiskella",
+          "english": "He/She has to study"
+        },
+        {
+          "native": "Meidän täytyy odottaa",
+          "english": "We must wait"
+        }
+      ],
+      "explanation": "Genitive subject + täytyy/pitää + infinitive: minun täytyy lähteä."
+    },
+    {
+      "id": "fi-u4-rev-q4",
+      "type": "multiple_choice",
+      "prompt": "In necessity sentences (täytyy / pitää), what case is the person who has the obligation?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Genitive case (minun, sinun, Matin)",
+        "Nominative case (minä, sinä, Matti)",
+        "Partitive case (minua, sinua)",
+        "Inessive case (minussa)"
+      ],
+      "correctAnswer": "Genitive case (minun, sinun, Matin)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Necessity verbs require a genitive subject: 'Minun täytyy' (literally: 'Of me it is necessary')."
+    },
+    {
+      "id": "fi-u4-rev-q5",
+      "type": "scramble",
+      "prompt": "Assemble: 'I have a high fever'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Minulla",
+        "on",
+        "korkea",
+        "kuume",
+        "kipua"
+      ],
+      "correctTokens": [
+        "Minulla",
+        "on",
+        "korkea",
+        "kuume"
+      ],
+      "pairs": [],
+      "explanation": "'Minulla on korkea kuume' means 'I have a high fever'."
+    },
+    {
+      "id": "fi-u4-rev-q6",
+      "type": "audio_listen",
+      "prompt": "Listen to the healthcare inquiry and select what it means:",
+      "phrase": "Haluaisin varata ajan lääkärille",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "I would like to book a doctor's appointment",
+        "I need to buy cough medicine",
+        "Where is the emergency room?",
+        "The clinic is closed today"
+      ],
+      "correctAnswer": "I would like to book a doctor's appointment",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Varata ajan lääkärille' means to book an appointment with a doctor."
+    },
+    {
+      "id": "fi-u4-rev-q7",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Haluaisin ostaa yhden menolipun ___.",
+      "missingWord": "Tampereelle",
+      "options": [
+        "Tampereelle",
+        "Tampereella",
+        "Tampereelta",
+        "Tampere"
+      ],
+      "correctAnswer": "Tampereelle",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Destination for cities often takes the allative case (-lle): 'menolippu Tampereelle'."
+    },
+    {
+      "id": "fi-u4-rev-q8",
+      "type": "matching",
+      "prompt": "Match transport and transit terms with English:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Laituri kolme",
+          "english": "Platform three"
+        },
+        {
+          "native": "Aikataulu",
+          "english": "Timetable / Schedule"
+        },
+        {
+          "native": "Vaihtoyhteys",
+          "english": "Connecting transfer"
+        },
+        {
+          "native": "Myöhässä",
+          "english": "Delayed / Late"
+        }
+      ],
+      "explanation": "Laituri (platform), aikataulu (timetable), vaihtoyhteys (connection), myöhässä (delayed)."
+    },
+    {
+      "id": "fi-u4-rev-q9",
+      "type": "multiple_choice",
+      "prompt": "What does 'Tarvitsen kuitin' mean at a customer service desk?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "I need a receipt",
+        "I need cash",
+        "I need a stamp",
+        "I need a bag"
+      ],
+      "correctAnswer": "I need a receipt",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Kuitti' is the receipt; 'Tarvitsen kuitin' = I need a receipt."
+    },
+    {
+      "id": "fi-u4-rev-q10",
+      "type": "scramble",
+      "prompt": "Assemble: 'The train departs in ten minutes'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Juna",
+        "lähtee",
+        "kymmenen",
+        "minuutin",
+        "kuluttua"
+      ],
+      "correctTokens": [
+        "Juna",
+        "lähtee",
+        "kymmenen",
+        "minuutin",
+        "kuluttua"
+      ],
+      "pairs": [],
+      "explanation": "'Kymmenen minuutin kuluttua' is the idiomatic expression for 'in ten minutes'."
+    }
+  ]
+}

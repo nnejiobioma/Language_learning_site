@@ -1,0 +1,234 @@
+{
+  "language": "spanish",
+  "unit": "es-unit-5",
+  "order": 1,
+  "id": "es-u5-l1",
+  "title": "Lección 1: Pretérito Indefinido vs. Pretérito Imperfecto",
+  "description": "Domina la distinción entre acciones puntuales concluidas (indefinido) y descripciones, estados o hábitos pasados (imperfecto).",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "es-u5-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "What is the preterite (simple past) of 'hablar' for 'yo'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Hablé",
+        "Hablaba",
+        "Hablo",
+        "Hablaré"
+      ],
+      "correctAnswer": "Hablé",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Yo hablé' = I spoke. Regular -ar verbs end in -é for 'yo' in the preterite. 'Hablaba' is the imperfect (I used to speak)."
+    },
+    {
+      "id": "es-u5-l1-q2",
+      "type": "multiple_choice",
+      "prompt": "Which past tense describes habits, things you used to do ('Cuando era niño, siempre…')?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "The imperfect (hablaba)",
+        "The preterite (hablé)",
+        "The present subjunctive (hable)",
+        "The simple future (hablaré)"
+      ],
+      "correctAnswer": "The imperfect (hablaba)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "The imperfect is for habits, descriptions and ongoing states in the past: 'Cuando era niño, siempre jugaba en la calle' = When I was a child, I always played in the street."
+    },
+    {
+      "id": "es-u5-l1-q3",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Ayer a las siete de la tarde ___ una fuerte tormenta.",
+      "missingWord": "empezó",
+      "options": [
+        "empezó",
+        "empezaba",
+        "empieza",
+        "empezado"
+      ],
+      "correctAnswer": "empezó",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ayer a las siete' is a finished event at a specific moment, so use the preterite: 'empezó una tormenta' = a storm started."
+    },
+    {
+      "id": "es-u5-l1-q4",
+      "type": "matching",
+      "prompt": "Match each sentence with the reason for its past tense:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Ayer comí paella.",
+          "english": "A finished event (preterite)"
+        },
+        {
+          "native": "De niño comía paella.",
+          "english": "A past habit (imperfect)"
+        },
+        {
+          "native": "De repente sonó el teléfono.",
+          "english": "A sudden event (preterite)"
+        },
+        {
+          "native": "Mientras comía, llovía.",
+          "english": "Background, at the same time (imperfect)"
+        }
+      ],
+      "explanation": "Finished or sudden events (ayer = yesterday, de repente = suddenly) take the preterite. Habits and background (de niño = as a child, mientras = while) take the imperfect."
+    },
+    {
+      "id": "es-u5-l1-q5",
+      "type": "multiple_choice",
+      "prompt": "Only three verbs are irregular in the imperfect. Which ones?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Ser, ir, ver",
+        "Tener, estar, hacer",
+        "Poder, poner, saber",
+        "Decir, querer, venir"
+      ],
+      "correctAnswer": "Ser, ir, ver",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "ser → era, ir → iba, ver → veía. Every other verb is regular in the imperfect."
+    },
+    {
+      "id": "es-u5-l1-q6",
+      "type": "scramble",
+      "prompt": "Put the words in order: one action was interrupted by another.",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Yo",
+        "dormía",
+        "cuando",
+        "sonó",
+        "el",
+        "teléfono."
+      ],
+      "correctTokens": [
+        "Yo",
+        "dormía",
+        "cuando",
+        "sonó",
+        "el",
+        "teléfono."
+      ],
+      "pairs": [],
+      "explanation": "'Yo dormía cuando sonó el teléfono.' = I was sleeping when the phone rang. The ongoing action is imperfect, the interruption is preterite."
+    },
+    {
+      "id": "es-u5-l1-q7",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Cuando nosotros éramos jóvenes, ___ mucho en bicicleta.",
+      "missingWord": "montábamos",
+      "options": [
+        "montábamos",
+        "montamos",
+        "montaremos",
+        "montan"
+      ],
+      "correctAnswer": "montábamos",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Cuando éramos jóvenes' describes a period of habits, so use the imperfect: 'montábamos en bicicleta' = we used to ride bikes."
+    },
+    {
+      "id": "es-u5-l1-q8",
+      "type": "multiple_choice",
+      "prompt": "What is the preterite of 'hacer' (to do/make) for 'él/ella'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Hizo",
+        "Hizó",
+        "Hacía",
+        "Hicieron"
+      ],
+      "correctAnswer": "Hizo",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Él hizo' = he did. The c changes to z to keep the same sound, and there is no accent."
+    },
+    {
+      "id": "es-u5-l1-q9",
+      "type": "matching",
+      "prompt": "Match each irregular verb with its preterite stem:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Tener",
+          "english": "tuv-"
+        },
+        {
+          "native": "Estar",
+          "english": "estuv-"
+        },
+        {
+          "native": "Poner",
+          "english": "pus-"
+        },
+        {
+          "native": "Saber",
+          "english": "sup-"
+        }
+      ],
+      "explanation": "tener → tuve, estar → estuve, poner → puse, saber → supe. These stems take the endings -e, -iste, -o, -imos…"
+    },
+    {
+      "id": "es-u5-l1-q10",
+      "type": "multiple_choice",
+      "prompt": "In 'La casa era blanca y tenía dos pisos', why is the imperfect used?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Because it describes how something was in the past",
+        "Because the action started yesterday",
+        "Because it's a polite request",
+        "Because it's a hypothetical doubt"
+      ],
+      "correctAnswer": "Because it describes how something was in the past",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Descriptions of people, places and things in the past use the imperfect: 'The house was white and had two floors.'"
+    }
+  ]
+}

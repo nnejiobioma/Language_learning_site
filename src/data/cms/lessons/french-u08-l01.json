@@ -1,0 +1,204 @@
+{
+  "language": "french",
+  "unit": "fr-unit-8",
+  "order": 1,
+  "id": "fr-u8-l1",
+  "title": "Lesson 1: Booking Train & Flight Tickets",
+  "description": "Book tickets at the station (SNCF) or airport: round-trip, departure time, seat class, and platform.",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "fr-u8-l1-q1",
+      "type": "matching",
+      "prompt": "Match French travel booking terms with English:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Un aller-retour",
+          "english": "A round-trip ticket"
+        },
+        {
+          "native": "Un aller simple",
+          "english": "A one-way ticket"
+        },
+        {
+          "native": "Le quai de départ",
+          "english": "Departure platform"
+        },
+        {
+          "native": "La correspondance",
+          "english": "Connection / Transfer"
+        }
+      ],
+      "explanation": "'Un aller simple' is one way; 'un aller-retour' is a return. 'La correspondance' is a change of train."
+    },
+    {
+      "id": "fr-u8-l1-q2",
+      "type": "audio_listen",
+      "prompt": "Listen to the train announcement. Where and when does the train depart?",
+      "phrase": "Le train à destination de Lyon partira voie C à quatorze heures.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Track C at 2:00 PM (14h) for Lyon",
+        "Track B at 4:00 PM for Marseille",
+        "Track A at 1:00 PM for Paris",
+        "Delayed until 6:00 PM"
+      ],
+      "correctAnswer": "Track C at 2:00 PM (14h) for Lyon",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Voie C à quatorze heures' = Track C at 14:00 (2:00 PM)."
+    },
+    {
+      "id": "fr-u8-l1-q3",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Je voudrais réserver un billet en seconde ___.",
+      "missingWord": "classe",
+      "options": [
+        "classe",
+        "voiture",
+        "gare",
+        "voie"
+      ],
+      "correctAnswer": "classe",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'En seconde classe' means in second class."
+    },
+    {
+      "id": "fr-u8-l1-q4",
+      "type": "multiple_choice",
+      "prompt": "How do you ask for a return ticket to Lyon?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Un aller-retour pour Lyon, s'il vous plaît.",
+        "Un aller simple pour Lyon, s'il vous plaît.",
+        "Un retour-aller pour Lyon, s'il vous plaît.",
+        "Un billet de Lyon, s'il vous plaît."
+      ],
+      "correctAnswer": "Un aller-retour pour Lyon, s'il vous plaît.",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Un aller-retour' = a return ticket; 'un aller simple' is one way. 'Pour Lyon' = to Lyon."
+    },
+    {
+      "id": "fr-u8-l1-q5",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'What time does the next train to Marseille leave?'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "À",
+        "quelle",
+        "heure",
+        "part",
+        "le",
+        "prochain",
+        "train",
+        "pour",
+        "Marseille",
+        "?"
+      ],
+      "correctTokens": [
+        "À",
+        "quelle",
+        "heure",
+        "part",
+        "le",
+        "prochain",
+        "train",
+        "pour",
+        "Marseille",
+        "?"
+      ],
+      "pairs": [],
+      "explanation": "In questions with a question word, French often puts the verb before a long subject: 'À quelle heure part le train ?'"
+    },
+    {
+      "id": "fr-u8-l1-q6",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Si vous avez un billet papier, n'oubliez pas de le ___ avant de monter dans le train.",
+      "missingWord": "composter",
+      "options": [
+        "composter",
+        "compter",
+        "comparer",
+        "commander"
+      ],
+      "correctAnswer": "composter",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Composter' = to validate a paper ticket in the machine on the platform. E-tickets on your phone don't need it."
+    },
+    {
+      "id": "fr-u8-l1-q7",
+      "type": "audio_listen",
+      "prompt": "Listen to the announcement. What happened to the flight to Rome?",
+      "phrase": "Le vol AF 1234 à destination de Rome est retardé de quarante-cinq minutes.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "It is delayed by 45 minutes",
+        "It is delayed by 15 minutes",
+        "It is cancelled",
+        "It leaves 45 minutes early"
+      ],
+      "correctAnswer": "It is delayed by 45 minutes",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Retardé de quarante-cinq minutes' = delayed by 45 minutes. A cancelled flight is 'annulé'."
+    },
+    {
+      "id": "fr-u8-l1-q8",
+      "type": "matching",
+      "prompt": "Match the air-travel words with their English meaning:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "un vol direct",
+          "english": "A direct flight"
+        },
+        {
+          "native": "une escale",
+          "english": "A stopover"
+        },
+        {
+          "native": "l'embarquement",
+          "english": "Boarding"
+        },
+        {
+          "native": "la carte d'embarquement",
+          "english": "Boarding pass"
+        }
+      ],
+      "explanation": "'Embarquer' = to board. At the airport you hear: 'L'embarquement commencera à 14 h.'"
+    }
+  ]
+}

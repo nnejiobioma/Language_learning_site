@@ -1,0 +1,186 @@
+{
+  "language": "mandarin",
+  "unit": "zh-unit-4",
+  "order": 2,
+  "id": "zh-u4-l2",
+  "title": "Lesson 4.2: 被动式'被'字句与被动语态 (The Passive 'Bei' Construction)",
+  "description": "掌握被动句结构（受事主语 + 被/叫/让 + 施事 + 动词 + 其他成分）、不幸/损害语用色彩及现代中性被动态的发展。",
+  "xp": 30,
+  "questions": [
+    {
+      "id": "zh-u4-l2-q1",
+      "type": "multiple_choice",
+      "prompt": "传统汉语被动式'被'字句在情感语用色彩上最显著的历史特征是什么？",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "多用于不如意或受损害的事情",
+        "多用于高兴的事情",
+        "没有任何感情色彩",
+        "只用于古代汉语"
+      ],
+      "correctAnswer": "多用于不如意或受损害的事情",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "传统的被字句多表示不好的事：自行车被偷了、杯子被打碎了。现代汉语里也有中性用法。"
+    },
+    {
+      "id": "zh-u4-l2-q2",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "放在桌子上的那块蛋糕 ___ 弟弟吃光了。",
+      "missingWord": "被",
+      "options": [
+        "被",
+        "把",
+        "比",
+        "向"
+      ],
+      "correctAnswer": "被",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'蛋糕（受事）+ 被 + 弟弟（施事）+ 吃光了（动词+补语）'构成标准被字句。"
+    },
+    {
+      "id": "zh-u4-l2-q3",
+      "type": "scramble",
+      "prompt": "连词成句：将词块排列成'他的手机在地铁里被小偷偷走了'：",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "他的手机在地铁里被小偷偷走了。",
+      "tokens": [
+        "他的",
+        "手机",
+        "在",
+        "地铁里",
+        "被",
+        "小偷",
+        "偷走了。"
+      ],
+      "correctTokens": [
+        "他的",
+        "手机",
+        "在",
+        "地铁里",
+        "被",
+        "小偷",
+        "偷走了。"
+      ],
+      "pairs": [],
+      "explanation": "主语（他的手机）+ 地点 + 被 + 施事（小偷）+ 动词 + 补语（偷走了）。"
+    },
+    {
+      "id": "zh-u4-l2-q4",
+      "type": "matching",
+      "prompt": "将下列不同语体的被动介词与其使用场合进行匹配：",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "被 (Bèi)",
+          "english": "Universal standard / Formal & Written (书籍被借走了)"
+        },
+        {
+          "native": "叫 (Jiào) / 让 (Ràng)",
+          "english": "Spoken colloquial — agent cannot be omitted (叫狗给咬了)"
+        },
+        {
+          "native": "由 (Yóu)",
+          "english": "Institutional assignment / responsibility (由专家委员会评审)"
+        },
+        {
+          "native": "为……所…… (Wéi... suǒ...)",
+          "english": "Classical / High written register (为大家所熟知)"
+        }
+      ],
+      "explanation": "被（最通用）、叫/让（口语，后面一定要有施事）、由（说明负责的人）、为……所……（书面语）。"
+    },
+    {
+      "id": "zh-u4-l2-q5",
+      "type": "multiple_choice",
+      "prompt": "在口语被动句中使用介词'让'或'叫'时，与'被'字句相比有一条强制性的语法约束是什么？",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'叫/让'后面一定要说出施事者：叫雨淋湿了",
+        "'叫/让'后面不能有施事者",
+        "'叫/让'不能跟动词",
+        "'叫/让'只能用在问句里"
+      ],
+      "correctAnswer": "'叫/让'后面一定要说出施事者：叫雨淋湿了",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'被'后面可以不说施事（手机被偷了）；'叫/让'后面必须有：叫人偷了。"
+    },
+    {
+      "id": "zh-u4-l2-q6",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "这篇文章写得太深刻了，深深地 ___ 广大读者所喜爱。",
+      "missingWord": "为",
+      "options": [
+        "为",
+        "把",
+        "跟",
+        "在"
+      ],
+      "correctAnswer": "为",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'为……所……'（Wéi... suǒ...）是书面语高阶被动固定格式（如'为人所知'、'为读者所喜爱'）。"
+    },
+    {
+      "id": "zh-u4-l2-q7",
+      "type": "audio_listen",
+      "prompt": "听语音：城市绿化方案在市政委员会获得了怎样的审批结果？",
+      "phrase": "这个极富创意的城市绿化方案最终被市政规划委员会一致通过了。",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "被市政规划委员会一致通过",
+        "被委员会否决",
+        "需要下半年再讨论",
+        "委员会意见不一致"
+      ],
+      "correctAnswer": "被市政规划委员会一致通过",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'最终被市政规划委员会一致通过了'。"
+    },
+    {
+      "id": "zh-u4-l2-q8",
+      "type": "multiple_choice",
+      "prompt": "对于不需要突出施事者、客观事实显而易见的情境，汉语通常使用什么语法结构而不是'被'字句？",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "意义被动句（不用'被'）：信寄了、衣服洗干净了",
+        "倒装疑问句",
+        "一定要用'把'字句",
+        "在句首加'着'"
+      ],
+      "correctAnswer": "意义被动句（不用'被'）：信寄了、衣服洗干净了",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "东西自己不会做动作时，直接把它当主语就行：作业写好了、饭做完了。"
+    }
+  ]
+}

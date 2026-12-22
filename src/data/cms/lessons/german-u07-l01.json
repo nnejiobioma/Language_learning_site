@@ -1,0 +1,202 @@
+{
+  "language": "german",
+  "unit": "de-unit-7",
+  "order": 1,
+  "id": "de-u7-l1",
+  "title": "Lesson 7.1: Reklamation und Beschwerdemanagement",
+  "description": "Schriftliche Mängelrügen verfassen, Lieferverzögerungen anmahnen, Fristsetzungen und Kulanzlösungen im Kundenservice.",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "de-u7-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "Was versteht man im deutschen Handelsrecht unter einer 'Mängelrüge'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Die rechtzeitige Anzeige von Mängeln an gelieferter Ware",
+        "Eine Mahnung wegen verspäteter Zahlung",
+        "Die Kündigung eines Liefervertrags",
+        "Eine Bewertung des Lieferanten im Internet"
+      ],
+      "correctAnswer": "Die rechtzeitige Anzeige von Mängeln an gelieferter Ware",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Mit der Mängelrüge (§ 377 HGB) zeigt der Käufer unverzüglich Mängel der gelieferten Ware an, um Gewährleistungsansprüche zu wahren."
+    },
+    {
+      "id": "de-u7-l1-q2",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Wir setzen Ihnen zur Nacherfüllung eine ___ bis zum 25. Oktober.",
+      "missingWord": "Frist",
+      "options": [
+        "Frist",
+        "Pause",
+        "Grenze",
+        "Dauer"
+      ],
+      "correctAnswer": "Frist",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Im Reklamationsrecht setzt man dem Vertragspartner eine angemessene 'Frist' zur Nachbesserung oder Nachlieferung."
+    },
+    {
+      "id": "de-u7-l1-q3",
+      "type": "matching",
+      "prompt": "Ordnen Sie die zweiteiligen Konnektoren ihren Verwendungen zu:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "sowohl... als auch",
+          "english": "Positive Verdoppelung (beides trifft zu)"
+        },
+        {
+          "native": "weder... noch",
+          "english": "Doppelte Verneinung (keines von beiden trifft zu)"
+        },
+        {
+          "native": "zwar... aber",
+          "english": "Konzessiver Gegensatz (Zugeben, aber einschränken)"
+        },
+        {
+          "native": "nicht nur... sondern auch",
+          "english": "Gesteigerte Ergänzung"
+        }
+      ],
+      "explanation": "sowohl… als auch = beides, weder… noch = keins von beiden, zwar… aber = Einräumung mit Einschränkung, nicht nur… sondern auch = Steigerung."
+    },
+    {
+      "id": "de-u7-l1-q4",
+      "type": "scramble",
+      "prompt": "Bauen Sie den Reklamationssatz zusammen:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Die",
+        "Ware",
+        "entspricht",
+        "weder",
+        "unseren",
+        "Qualitätsstandards",
+        "noch",
+        "der",
+        "Auftragsbestätigung."
+      ],
+      "correctTokens": [
+        "Die",
+        "Ware",
+        "entspricht",
+        "weder",
+        "unseren",
+        "Qualitätsstandards",
+        "noch",
+        "der",
+        "Auftragsbestätigung."
+      ],
+      "pairs": [],
+      "explanation": "Einsatz von 'weder... noch' zur doppelten Beanstandung von Qualitätsstandard und Auftragsbestätigung."
+    },
+    {
+      "id": "de-u7-l1-q5",
+      "type": "multiple_choice",
+      "prompt": "Was bedeutet das Wort 'Kulanz' im Beschwerdemanagement?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Ein freiwilliges Entgegenkommen über die gesetzliche Pflicht hinaus",
+        "Die gesetzliche Gewährleistung von zwei Jahren",
+        "Eine vertraglich vereinbarte Garantie",
+        "Ein Rabatt bei Zahlung innerhalb von 14 Tagen"
+      ],
+      "correctAnswer": "Ein freiwilliges Entgegenkommen über die gesetzliche Pflicht hinaus",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Aus Kulanz' handelt ein Unternehmen, wenn es dem Kunden kundenfreundlich entgegenkommt, ohne rechtlich dazu gezwungen zu sein."
+    },
+    {
+      "id": "de-u7-l1-q6",
+      "type": "audio_listen",
+      "prompt": "Hören Sie die Antwort des Kundendienstleiters. Welche Lösung bietet er an?",
+      "phrase": "Wir bedauern die Unannehmlichkeiten zutiefst und werden Ihnen unverzüglich eine kostenfreie Ersatzlieferung per Express zukommen lassen.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Eine kostenlose Ersatzlieferung per Express",
+        "Eine Gutschrift über den halben Kaufpreis",
+        "Eine Reparatur durch den Kundendienst vor Ort",
+        "Die Rückerstattung des vollen Kaufpreises"
+      ],
+      "correctAnswer": "Eine kostenlose Ersatzlieferung per Express",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Der Kundendienstleiter kündigt an: 'eine kostenfreie Ersatzlieferung per Express zukommen lassen'."
+    },
+    {
+      "id": "de-u7-l1-q7",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Sollte die Nachbesserung fehlschlagen, behalten wir uns den Rücktritt vom ___ vor.",
+      "missingWord": "Vertrag",
+      "options": [
+        "Vertrag",
+        "Angebot",
+        "Antrag",
+        "Rabatt"
+      ],
+      "correctAnswer": "Vertrag",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Die feste Wendung lautet 'Rücktritt vom (Kauf-)Vertrag'. Ein Angebot oder einen Antrag zieht man zurück."
+    },
+    {
+      "id": "de-u7-l1-q8",
+      "type": "matching",
+      "prompt": "Ordnen Sie die Lücken der richtigen Adjektivendung zu:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "ein neu___ Kollege (Nominativ)",
+          "english": "-er"
+        },
+        {
+          "native": "ein groß___ Lager (Nominativ)",
+          "english": "-es"
+        },
+        {
+          "native": "die wichtig___ Kundin (Nominativ)",
+          "english": "-e"
+        },
+        {
+          "native": "mit dem alt___ Vertrag (Dativ)",
+          "english": "-en"
+        }
+      ],
+      "explanation": "Nach 'ein' zeigt das Adjektiv das Genus: neuer Kollege, großes Lager. Nach 'der/die/das' im Nominativ Singular endet es auf -e, im Dativ immer auf -en."
+    }
+  ]
+}

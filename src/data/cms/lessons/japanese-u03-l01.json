@@ -1,0 +1,180 @@
+{
+  "language": "japanese",
+  "unit": "ja-unit-3",
+  "order": 1,
+  "id": "ja-u3-l1",
+  "title": "Lesson 3.1: 自動詞と他動詞の完全攻略 (Transitive vs. Intransitive Verbs)",
+  "description": "自他動詞の対応ペア、助詞「が」と「を」の峻別、〜てある（意図的結果）と〜ている（状態継続）。",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "ja-u3-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "「ドアが（　）」と「ドアを（　）」の括弧に入る正しい動詞ペアはどれですか？",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "ドアが開く（自動詞） / ドアを開ける（他動詞）",
+        "ドアを開ける（自動詞） / ドアが開く（他動詞）",
+        "ドアが閉める（自動詞） / ドアを閉まる（他動詞）",
+        "ドアが消す（自動詞） / ドアを消える（他動詞）"
+      ],
+      "correctAnswer": "ドアが開く（自動詞） / ドアを開ける（他動詞）",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "主語自体の自然な変化・状態を表す自動詞には「が」がつき（ドアが開く）、人の意志による動作が及ぶ他動詞には「を」がつきます（ドアを開ける）。"
+    },
+    {
+      "id": "ja-u3-l1-q2",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "壁に来月のカレンダーが ___ あります。",
+      "missingWord": "掛けて",
+      "options": [
+        "掛けて",
+        "掛かって",
+        "掛ける",
+        "掛かる"
+      ],
+      "correctAnswer": "掛けて",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "誰かが意図的に行った行為の結果の状態が残っていることを表す文型は【他動詞て形＋ある】です（掛ける [他動詞] → 掛けてある）。"
+    },
+    {
+      "id": "ja-u3-l1-q3",
+      "type": "scramble",
+      "prompt": "単語を並べ替えて「電気が消えていますから、留守のようです」という文を作ってください：",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "電気が",
+        "消えていますから、",
+        "留守の",
+        "ようです。"
+      ],
+      "correctTokens": [
+        "電気が",
+        "消えていますから、",
+        "留守の",
+        "ようです。"
+      ],
+      "pairs": [],
+      "explanation": "自動詞のて形＋いる（消えている）は今の状態を表します。〜ようです＝〜らしい（推量）。"
+    },
+    {
+      "id": "ja-u3-l1-q4",
+      "type": "matching",
+      "prompt": "自動詞と他動詞の代表的な対照ペアを結びつけてください：",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "壊れる（こわれる）[自動詞]",
+          "english": "壊す（こわす）[他動詞]"
+        },
+        {
+          "native": "落ちる（おちる）[自動詞]",
+          "english": "落とす（おとす）[他動詞]"
+        },
+        {
+          "native": "消える（きえる）[自動詞]",
+          "english": "消す（けす）[他動詞]"
+        },
+        {
+          "native": "止まる（とまる）[自動詞]",
+          "english": "止める（とめる）[他動詞]"
+        }
+      ],
+      "explanation": "自動詞は「が」（ドアが開く）、他動詞は「を」（ドアを開ける）をとります。ペアで覚えましょう：壊れる／壊す、落ちる／落とす、消える／消す、止まる／止める。"
+    },
+    {
+      "id": "ja-u3-l1-q5",
+      "type": "audio_listen",
+      "prompt": "音声の描写している状況として正しいものを選んでください：",
+      "phrase": "エアコンがついていますから、へやがすずしいですね。",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "エアコンがついているので、部屋が涼しい",
+        "エアコンが壊れていて、部屋が暑い",
+        "エアコンを消したので、部屋が暑い",
+        "窓が開いているので、部屋が寒い"
+      ],
+      "correctAnswer": "エアコンがついているので、部屋が涼しい",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "「ついています」＝スイッチが入った状態が続いている。だから部屋が涼しい。"
+    },
+    {
+      "id": "ja-u3-l1-q6",
+      "type": "multiple_choice",
+      "prompt": "「〜てしまう」が表す2つの主なニュアンスとして適切な組み合わせはどれですか？",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "完了（すっかり〜した）と、残念な気持ち・後悔",
+        "丁寧な依頼と、未来の仮定",
+        "受身と、尊敬",
+        "可能と、義務"
+      ],
+      "correctAnswer": "完了（すっかり〜した）と、残念な気持ち・後悔",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "宿題をやってしまった（完了）／財布を落としてしまった（後悔）。"
+    },
+    {
+      "id": "ja-u3-l1-q7",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "旅行の前に、ホテルの予約を ___ おきます。",
+      "missingWord": "して",
+      "options": [
+        "して",
+        "する",
+        "した",
+        "しない"
+      ],
+      "correctAnswer": "して",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "将来の目的のための事前準備を表す文型は【動詞て形＋おく】です（予約をしておきます）。"
+    },
+    {
+      "id": "ja-u3-l1-q8",
+      "type": "audio_listen",
+      "prompt": "音声の発話者が行った行動とその目的として正しいものを選んでください：",
+      "phrase": "たいせつなしょるいなので、つくえのひきだしにいれておきました。",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "大切な書類なので、あらかじめ引き出しに入れておいた",
+        "書類を捨ててしまった",
+        "書類が見つからない",
+        "書類を同僚に渡した"
+      ],
+      "correctAnswer": "大切な書類なので、あらかじめ引き出しに入れておいた",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "〜ておく＝前もって準備する：引き出しに入れておきました。"
+    }
+  ]
+}

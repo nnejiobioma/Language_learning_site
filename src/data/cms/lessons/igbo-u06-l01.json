@@ -1,0 +1,454 @@
+{
+  "language": "igbo",
+  "unit": "ig-unit-6",
+  "order": 1,
+  "id": "ig-u6-l1",
+  "title": "Lesson 1: Nnọchiaha Ndị Dị Iche Iche na Enwene (Pronouns & Ownership)",
+  "description": "Master subject and object pronouns, clitic prefixing, and expressing ownership with nkem, nke gị, and nke anyị.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "ig-u6-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "What is the 1st person plural pronoun ('We / us') in standard Igbo?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Anyị",
+        "Unu",
+        "Ha",
+        "Ya"
+      ],
+      "correctAnswer": "Anyị",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Anyị' means 'we' or 'us'. 'Unu' is plural 'you', and 'Ha' is 'they/them'."
+    },
+    {
+      "id": "ig-u6-l1-q2",
+      "type": "matching",
+      "prompt": "Match Igbo personal pronouns with English translations:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Mu / M",
+          "english": "I / me"
+        },
+        {
+          "native": "Gị",
+          "english": "You (singular)"
+        },
+        {
+          "native": "Ya",
+          "english": "He / she / him / her"
+        },
+        {
+          "native": "Ha",
+          "english": "They / them"
+        }
+      ],
+      "explanation": "m (I/me), gị (you), ya (he/she/him/her), ha (they/them)."
+    },
+    {
+      "id": "ig-u6-l1-q3",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "To say 'This book is mine', you say: 'Akwụkwọ a bụ ___'.",
+      "missingWord": "nkem",
+      "options": [
+        "nkem",
+        "nke gị",
+        "nke ya",
+        "nke ha"
+      ],
+      "correctAnswer": "nkem",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Nkem' (nke + m) means 'mine'."
+    },
+    {
+      "id": "ig-u6-l1-q4",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'All of you are students.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Unu",
+        "niile",
+        "bụ",
+        "ụmụakwụkwọ"
+      ],
+      "correctTokens": [
+        "Unu",
+        "niile",
+        "bụ",
+        "ụmụakwụkwọ"
+      ],
+      "pairs": [],
+      "explanation": "Unu = you (plural), niile = all, bụ = are, ụmụakwụkwọ = students."
+    },
+    {
+      "id": "ig-u6-l1-q5",
+      "type": "audio_listen",
+      "prompt": "Listen to the statement. What does 'Ụlọ a bụ nke anyị' mean?",
+      "phrase": "Ụlọ a bụ nke anyị",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "This house is ours",
+        "This house is yours",
+        "This house is theirs",
+        "Whose house is this?"
+      ],
+      "correctAnswer": "This house is ours",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Nke anyị' means 'ours'; 'Ụlọ a bụ nke anyị' = This house is ours."
+    },
+    {
+      "id": "ig-u6-l1-q6",
+      "type": "multiple_choice",
+      "prompt": "How do you say 'your father' in Igbo using the possessive suffix?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Nna gị",
+        "Nna m",
+        "Nna ya",
+        "Nna anyị"
+      ],
+      "correctAnswer": "Nna gị",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Nna gị' means your father (gị = your)."
+    },
+    {
+      "id": "ig-u6-l1-q7",
+      "type": "matching",
+      "prompt": "Match possessive qualifiers (enwene):",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Nke gị",
+          "english": "Yours (singular)"
+        },
+        {
+          "native": "Nke ya",
+          "english": "His / hers"
+        },
+        {
+          "native": "Nke unu",
+          "english": "Yours (plural)"
+        },
+        {
+          "native": "Nke ha",
+          "english": "Theirs"
+        }
+      ],
+      "explanation": "Nke + pronoun = possession: nke gị (yours), nke ya (his/hers), nke unu (yours, plural), nke ha (theirs)."
+    },
+    {
+      "id": "ig-u6-l1-q8",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "When asking 'Whose is this?', you ask: 'Nke ___ ka ọ bụ?'.",
+      "missingWord": "onye",
+      "options": [
+        "onye",
+        "ebe",
+        "gịnị",
+        "olee"
+      ],
+      "correctAnswer": "onye",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Nke onye' means 'whose' (literally: of who); 'onye' = person/who."
+    },
+    {
+      "id": "ig-u6-l1-q9",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'They are going to the market today.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Ha",
+        "na-aga",
+        "ahịa",
+        "taa"
+      ],
+      "correctTokens": [
+        "Ha",
+        "na-aga",
+        "ahịa",
+        "taa"
+      ],
+      "pairs": [],
+      "explanation": "Ha = they, na-aga = are going, ahịa = market, taa = today."
+    },
+    {
+      "id": "ig-u6-l1-q10",
+      "type": "multiple_choice",
+      "prompt": "Which pair shows 3rd person singular subject clitic pronouns according to vowel harmony?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Ọ and O (ọ na-aga / o na-eje)",
+        "M and Anyị",
+        "Gị and Unu",
+        "Ha and Mu"
+      ],
+      "correctAnswer": "Ọ and O (ọ na-aga / o na-eje)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "The he/she pronoun follows vowel harmony: ọ before a, ị, ọ, ụ verbs (ọ na-aga) and o before e, i, o, u verbs (o na-eje)."
+    },
+    {
+      "id": "ig-u6-l1-q11",
+      "type": "audio_listen",
+      "prompt": "Listen to the question. What does 'Onye kpọrọ m?' ask?",
+      "phrase": "Onye kpọrọ m?",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Who called me?",
+        "Who saw you?",
+        "Where are you going?",
+        "Why are they here?"
+      ],
+      "correctAnswer": "Who called me?",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Onye' = who; 'kpọrọ' = called; 'm' = me: 'Who called me?'."
+    },
+    {
+      "id": "ig-u6-l1-q12",
+      "type": "matching",
+      "prompt": "Match demonstrative qualifiers with English meanings:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Nke a",
+          "english": "This one"
+        },
+        {
+          "native": "Nke ahụ",
+          "english": "That one"
+        },
+        {
+          "native": "Ndị a",
+          "english": "These ones"
+        },
+        {
+          "native": "Ndị ahụ",
+          "english": "Those ones"
+        }
+      ],
+      "explanation": "nke a (this one), nke ahụ (that one), ndị a (these), ndị ahụ (those)."
+    },
+    {
+      "id": "ig-u6-l1-q13",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "To say 'my mother', you attach the first-person possessive clitic: 'Nne ___'.",
+      "missingWord": "m",
+      "options": [
+        "m",
+        "gị",
+        "ya",
+        "ha"
+      ],
+      "correctAnswer": "m",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Nne m' is my mother."
+    },
+    {
+      "id": "ig-u6-l1-q14",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'He/She is my friend.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Ọ",
+        "bụ",
+        "enyi",
+        "m"
+      ],
+      "correctTokens": [
+        "Ọ",
+        "bụ",
+        "enyi",
+        "m"
+      ],
+      "pairs": [],
+      "explanation": "Ọ bụ = he/she is, enyi m = my friend."
+    },
+    {
+      "id": "ig-u6-l1-q15",
+      "type": "multiple_choice",
+      "prompt": "What does 'Anyị niile' mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "All of us / We all",
+        "Only them",
+        "You and me alone",
+        "Nobody"
+      ],
+      "correctAnswer": "All of us / We all",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Niile' = all; 'Anyị niile' = All of us."
+    },
+    {
+      "id": "ig-u6-l1-q16",
+      "type": "audio_listen",
+      "prompt": "Listen to the phrase. What does 'Ego a bụ nke ha' mean?",
+      "phrase": "Ego a bụ nke ha",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "This money is theirs",
+        "This money is mine",
+        "Bring their money here",
+        "Count your money"
+      ],
+      "correctAnswer": "This money is theirs",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ego a' = this money; 'bụ nke ha' = is theirs."
+    },
+    {
+      "id": "ig-u6-l1-q17",
+      "type": "multiple_choice",
+      "prompt": "How do you say 'himself / herself' in reflexive Igbo?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Onwe ya",
+        "Onwe m",
+        "Onwe gị",
+        "Onwe anyị"
+      ],
+      "correctAnswer": "Onwe ya",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Onwe ya' means himself/herself (onwe = self)."
+    },
+    {
+      "id": "ig-u6-l1-q18",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "The reflexive expression for 'myself' in Igbo is 'Onwe ___'.",
+      "missingWord": "m",
+      "options": [
+        "m",
+        "gị",
+        "ya",
+        "ha"
+      ],
+      "correctAnswer": "m",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Onwe m' means myself."
+    },
+    {
+      "id": "ig-u6-l1-q19",
+      "type": "multiple_choice",
+      "prompt": "What does 'Gịnị ka ị chọrọ?' ask?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "What do you want?",
+        "Where are you going?",
+        "Who is speaking?",
+        "When will you come?"
+      ],
+      "correctAnswer": "What do you want?",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Gịnị' = what; 'ka ị chọrọ' = that you want."
+    },
+    {
+      "id": "ig-u6-l1-q20",
+      "type": "matching",
+      "prompt": "Match interrogative pronouns with English definitions:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Onye?",
+          "english": "Who?"
+        },
+        {
+          "native": "Gịnị?",
+          "english": "What?"
+        },
+        {
+          "native": "Ebee?",
+          "english": "Where?"
+        },
+        {
+          "native": "Ole / Olee?",
+          "english": "Which / How many?"
+        }
+      ],
+      "explanation": "onye? (who), gịnị? (what), ebee? (where), olee? (which)."
+    }
+  ]
+}

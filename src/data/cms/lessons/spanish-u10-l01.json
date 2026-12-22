@@ -1,0 +1,225 @@
+{
+  "language": "spanish",
+  "unit": "es-unit-10",
+  "order": 1,
+  "id": "es-u10-l1",
+  "title": "Lección 1: Presente de Subjuntivo para Opinión y Certeza",
+  "description": "Aprende cuándo usar indicativo (creo que, pienso que) y cuándo se activa el subjuntivo (no creo que, dudo que) en la expresión de opiniones.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "es-u10-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "¿Qué modo verbal exige la matriz afirmativa 'Creo que...'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Indicativo",
+        "Subjuntivo",
+        "Imperativo",
+        "Condicional obligatorio"
+      ],
+      "correctAnswer": "Indicativo",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Las matrices de pensamiento o afirmación en afirmativo (creo que, pienso que, opino que) rigen indicativo."
+    },
+    {
+      "id": "es-u10-l1-q2",
+      "type": "multiple_choice",
+      "prompt": "¿Qué modo verbal exige la matriz negativa 'No creo que...'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Subjuntivo",
+        "Indicativo",
+        "Infinitivo solo",
+        "Futuro de indicativo"
+      ],
+      "correctAnswer": "Subjuntivo",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "La negación de verbos de entendimiento u opinión (no creo que, no pienso que) introduce duda sobre la realidad y exige subjuntivo."
+    },
+    {
+      "id": "es-u10-l1-q3",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "No creo que Juan ___ razón en esta discusión.",
+      "missingWord": "tenga",
+      "options": [
+        "tenga",
+        "tiene",
+        "tendrá",
+        "tenía"
+      ],
+      "correctAnswer": "tenga",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Con 'No creo que' se usa el presente de subjuntivo: 'tenga'."
+    },
+    {
+      "id": "es-u10-l1-q4",
+      "type": "matching",
+      "prompt": "Empareja las matrices con el modo que seleccionan:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Pienso que...",
+          "english": "Indicativo (certeza / afirmación)"
+        },
+        {
+          "native": "No pienso que...",
+          "english": "Subjuntivo (negación de opinión)"
+        },
+        {
+          "native": "Es verdad que...",
+          "english": "Indicativo (hecho constatado)"
+        },
+        {
+          "native": "No es verdad que...",
+          "english": "Subjuntivo (falsedad o duda)"
+        }
+      ],
+      "explanation": "Las expresiones de opinión o certeza en afirmativo van con indicativo ('Pienso que es verdad'). Al negarlas, expresan duda y piden subjuntivo ('No pienso que sea verdad')."
+    },
+    {
+      "id": "es-u10-l1-q5",
+      "type": "multiple_choice",
+      "prompt": "¿Cómo se conjuga el presente de subjuntivo de los verbos en -AR (ej. hablar)?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Con la vocal temática contraria -E (hable, hables, hable, hablemos, habléis, hablen)",
+        "Con la vocal temática -A (hablo, hablas, habla)",
+        "Con la desinencia -IR",
+        "Igual que el pretérito indefinido"
+      ],
+      "correctAnswer": "Con la vocal temática contraria -E (hable, hables, hable, hablemos, habléis, hablen)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "En subjuntivo los verbos en -ar adoptan la vocal temática contraria (-e-), y los verbos en -er/-ir adoptan (-a-)."
+    },
+    {
+      "id": "es-u10-l1-q6",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Dudo mucho que el proyecto se ___ a tiempo.",
+      "missingWord": "termine",
+      "options": [
+        "termine",
+        "termina",
+        "terminó",
+        "terminará"
+      ],
+      "correctAnswer": "termine",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "El verbo 'dudar que' expresa incertidumbre y siempre rige subjuntivo ('termine')."
+    },
+    {
+      "id": "es-u10-l1-q7",
+      "type": "matching",
+      "prompt": "Empareja los verbos irregulares con su primera persona de presente de subjuntivo:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Ser",
+          "english": "sea"
+        },
+        {
+          "native": "Ir",
+          "english": "vaya"
+        },
+        {
+          "native": "Saber",
+          "english": "sepa"
+        },
+        {
+          "native": "Haber",
+          "english": "haya"
+        }
+      ],
+      "explanation": "Ser, ir, saber y haber no forman el subjuntivo a partir de la 1ª persona del presente: sea, vaya, sepa, haya. Ej.: 'Espero que haya suerte'."
+    },
+    {
+      "id": "es-u10-l1-q8",
+      "type": "multiple_choice",
+      "prompt": "¿Cuál es el presente de subjuntivo de 'tener' para 'nosotros'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Tengamos",
+        "Tenemos",
+        "Teniéramos",
+        "Tengáis"
+      ],
+      "correctAnswer": "Tengamos",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "A partir de la 1ª persona del presente (yo tengo) se forma el subjuntivo: teng- + amos = 'tengamos'."
+    },
+    {
+      "id": "es-u10-l1-q9",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "No está claro que esa política económica ___ eficaz.",
+      "missingWord": "sea",
+      "options": [
+        "sea",
+        "es",
+        "fue",
+        "será"
+      ],
+      "correctAnswer": "sea",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'No está claro que' niega la evidencia y por tanto rige subjuntivo ('sea')."
+    },
+    {
+      "id": "es-u10-l1-q10",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "A mí me parece que la medida ___ justa para todos.",
+      "missingWord": "es",
+      "options": [
+        "es",
+        "sea",
+        "fuera",
+        "sería"
+      ],
+      "correctAnswer": "es",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Me parece que...' es afirmativo y rige indicativo ('es')."
+    }
+  ]
+}

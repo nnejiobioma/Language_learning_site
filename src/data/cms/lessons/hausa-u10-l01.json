@@ -1,0 +1,458 @@
+{
+  "language": "hausa",
+  "unit": "ha-unit-10",
+  "order": 1,
+  "id": "ha-u10-l1",
+  "title": "Lesson 1: Tatsuniyoyin Gizo da Hikimar Karin Magana (Spider Tales & Proverbs)",
+  "description": "Explore indigenous storytelling formulas (Ga ta nan ga ta nanku), moral allegories, and timeless Hausa philosophical proverbs.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "ha-u10-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "Who is the legendary trickster spider at the center of Hausa oral folktales (Tatsuniyoyi)?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Gizo",
+        "Koki",
+        "Dila",
+        "Zaki"
+      ],
+      "correctAnswer": "Gizo",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Gizo is the famous sly trickster spider in Hausa folklore, known for his cunning wit and comical greed."
+    },
+    {
+      "id": "ha-u10-l1-q2",
+      "type": "matching",
+      "prompt": "Match characters in Hausa folktales with their typical traits:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Gizo",
+          "english": "Cunning trickster spider"
+        },
+        {
+          "native": "Koki",
+          "english": "Gizo's patient long-suffering wife"
+        },
+        {
+          "native": "Zaki",
+          "english": "King of the beasts (Lion)"
+        },
+        {
+          "native": "Dila",
+          "english": "Wily jackal / fox"
+        }
+      ],
+      "explanation": "Gizo the spider is the trickster, Koki his wife; zaki (lion) and dila (jackal) are common animal characters."
+    },
+    {
+      "id": "ha-u10-l1-q3",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "A Hausa storyteller opens with 'Ga ta nan, ga ta nanku!', and the audience replies: 'Ta zo mu ___!'",
+      "missingWord": "ji ta",
+      "options": [
+        "ji ta",
+        "gani",
+        "koma",
+        "tafi"
+      ],
+      "correctAnswer": "ji ta",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ta zo mu ji ta' = let it come so we may hear it."
+    },
+    {
+      "id": "ha-u10-l1-q4",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'Patience is the remedy for life in this world.' (proverb)",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Haƙuri",
+        "maganin",
+        "zaman",
+        "duniya"
+      ],
+      "correctTokens": [
+        "Haƙuri",
+        "maganin",
+        "zaman",
+        "duniya"
+      ],
+      "pairs": [],
+      "explanation": "Haƙuri = patience, maganin = the cure of, zaman duniya = living in the world."
+    },
+    {
+      "id": "ha-u10-l1-q5",
+      "type": "audio_listen",
+      "prompt": "Listen to the famous Hausa proverb. What does it teach about life?",
+      "phrase": "Kowa ya tuna bara, bai ji daɗin bana ba",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Whoever dwells on last year will not enjoy this year",
+        "Only farmers remember the dry season",
+        "Last year’s harvest is always better",
+        "Every year brings the same troubles"
+      ],
+      "correctAnswer": "Whoever dwells on last year will not enjoy this year",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Bara = last year, bana = this year: living in the past spoils the present."
+    },
+    {
+      "id": "ha-u10-l1-q6",
+      "type": "multiple_choice",
+      "prompt": "What does the proverb 'Kaza mai 'ya'ya ba ta raba kwana da dusa' mean metaphorically?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "A mother with children never rests from striving to provide",
+        "Chickens enjoy eating grain at night",
+        "Rich people should share with neighbors",
+        "Do not count your chickens before they hatch"
+      ],
+      "correctAnswer": "A mother with children never rests from striving to provide",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "The hen with chicks never sleeps away from bran/feed—a devoted caregiver never stops working for dependants."
+    },
+    {
+      "id": "ha-u10-l1-q7",
+      "type": "matching",
+      "prompt": "Match profound Hausa proverbs with their English meanings:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Zaman lafiya ya fi zama dan sarki",
+          "english": "Peaceful living is better than being a prince"
+        },
+        {
+          "native": "Ilimi garkuwar dan Adam",
+          "english": "Education / Knowledge is the shield of humanity"
+        },
+        {
+          "native": "Kada ka yanke kauna",
+          "english": "Never sever hope (Never despair)"
+        },
+        {
+          "native": "Aiki da ilimi",
+          "english": "Action guided by knowledge"
+        }
+      ],
+      "explanation": "Peace is worth more than royalty; knowledge protects people; never give up hope; the fourth line is a further well-known saying."
+    },
+    {
+      "id": "ha-u10-l1-q8",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "A Hausa folktale traditionally ends with the formula '___ kan kusu.'",
+      "missingWord": "Kurunkus",
+      "options": [
+        "Kurunkus",
+        "Ga ta nan",
+        "Ta zo mu ji ta",
+        "Kacici-kacici"
+      ],
+      "correctAnswer": "Kurunkus",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Kurunkus, kan kusu' closes a tatsuniya. 'Ga ta nan' opens one, and 'Kacici-kacici' introduces a riddle."
+    },
+    {
+      "id": "ha-u10-l1-q9",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'Gizo deceived the lion.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Gizo",
+        "ya",
+        "yaudari",
+        "zaki"
+      ],
+      "correctTokens": [
+        "Gizo",
+        "ya",
+        "yaudari",
+        "zaki"
+      ],
+      "pairs": [],
+      "explanation": "Gizo = the spider, ya yaudari = deceived, zaki = the lion."
+    },
+    {
+      "id": "ha-u10-l1-q10",
+      "type": "multiple_choice",
+      "prompt": "What moral lesson does Gizo's character typically convey in Hausa folklore?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Greed, arrogance, and dishonesty ultimately bring shame and defeat",
+        "Strength is always better than intelligence",
+        "Spiders are holy animals",
+        "Only kings should rule the forest"
+      ],
+      "correctAnswer": "Greed, arrogance, and dishonesty ultimately bring shame and defeat",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Though clever, Gizo's unbridled greed (kwadayi) always catches up with him, teaching children modesty and honesty."
+    },
+    {
+      "id": "ha-u10-l1-q11",
+      "type": "audio_listen",
+      "prompt": "Listen to the proverb. What does it teach?",
+      "phrase": "Komai nisan jifa, ƙasa zai faɗo",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Everything eventually comes to an end",
+        "Throw stones only at the ground",
+        "Strong arms win every contest",
+        "Never travel far from home"
+      ],
+      "correctAnswer": "Everything eventually comes to an end",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Komai nisan jifa, ƙasa zai faɗo = however far a stone is thrown, it falls back to earth."
+    },
+    {
+      "id": "ha-u10-l1-q12",
+      "type": "matching",
+      "prompt": "Match literary folklore genres in Hausa culture:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Tatsuniya",
+          "english": "Folktale / Fable / Fairy tale"
+        },
+        {
+          "native": "Karin magana",
+          "english": "Proverb / Wise adage"
+        },
+        {
+          "native": "Kacici-kacici",
+          "english": "Riddle / Brainteaser"
+        },
+        {
+          "native": "Hikaya",
+          "english": "Legend / Historical myth"
+        }
+      ],
+      "explanation": "tatsuniya (folktale), karin magana (proverb), kacici-kacici (riddle), hikaya (story / legend)."
+    },
+    {
+      "id": "ha-u10-l1-q13",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "A riddle that asks listeners to guess the answer is called '___' in Hausa.",
+      "missingWord": "kacici-kacici",
+      "options": [
+        "kacici-kacici",
+        "tatsuniya",
+        "karin magana",
+        "waƙa"
+      ],
+      "correctAnswer": "kacici-kacici",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Kacici-kacici = riddle; tatsuniya is a folktale, karin magana a proverb, waƙa a song or poem."
+    },
+    {
+      "id": "ha-u10-l1-q14",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'Every living soul will taste death.' (saying)",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Duk",
+        "mai",
+        "rai",
+        "zai",
+        "dandani",
+        "mutuwa"
+      ],
+      "correctTokens": [
+        "Duk",
+        "mai",
+        "rai",
+        "zai",
+        "dandani",
+        "mutuwa"
+      ],
+      "pairs": [],
+      "explanation": "Duk mai rai = everyone with life, zai ɗanɗani = will taste, mutuwa = death."
+    },
+    {
+      "id": "ha-u10-l1-q15",
+      "type": "multiple_choice",
+      "prompt": "What does the proverb 'Gani ya kori ji' emphasize?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Seeing dispels hearing (Seeing is believing)",
+        "Listening is better than watching",
+        "Blindness is cured by patience",
+        "Never believe what you touch"
+      ],
+      "correctAnswer": "Seeing dispels hearing (Seeing is believing)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Gani ya kori ji' literally means 'Seeing chases away hearing'—firsthand observation supersedes hearsay."
+    },
+    {
+      "id": "ha-u10-l1-q16",
+      "type": "audio_listen",
+      "prompt": "Listen to the proverb. What principle does it express?",
+      "phrase": "Bakin da ya ci gishiri, zai sha ruwa",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Actions inevitably carry repercussions (Cause and effect)",
+        "Too much salt spoils soup",
+        "Water is the best medicine",
+        "Always wash your mouth before eating"
+      ],
+      "correctAnswer": "Actions inevitably carry repercussions (Cause and effect)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'The mouth that eats salt will inevitably drink water'—you must bear the natural consequences of what you do."
+    },
+    {
+      "id": "ha-u10-l1-q17",
+      "type": "multiple_choice",
+      "prompt": "In Hausa riddles, what is: 'Wani abu a sama yana gudu ba kafa' (Something up in the sky running without legs)?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Gajimare (cloud)",
+        "Tsuntsu (bird)",
+        "Jirgin sama (airplane)",
+        "Rana (sun)"
+      ],
+      "correctAnswer": "Gajimare (cloud)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Gajimare = cloud: it moves across the sky with no legs. (Gira means eyebrow.)"
+    },
+    {
+      "id": "ha-u10-l1-q18",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Complete the proverb: 'Wanda bai san gari ba, yana kiran babba da ___'.",
+      "missingWord": "yaro",
+      "options": [
+        "yaro",
+        "dattijo",
+        "sarki",
+        "aboki"
+      ],
+      "correctAnswer": "yaro",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Wanda bai san gari ba, yana kiran babba da yaro' (A stranger in town mistakenly addresses an elder as a child)."
+    },
+    {
+      "id": "ha-u10-l1-q19",
+      "type": "multiple_choice",
+      "prompt": "What does 'Hikima' mean in Hausa philosophy?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Wisdom / Deep intellect",
+        "Wealth / Coins",
+        "Physical power",
+        "Speed in running"
+      ],
+      "correctAnswer": "Wisdom / Deep intellect",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Hikima' is wisdom, sagacity, and philosophical discernment."
+    },
+    {
+      "id": "ha-u10-l1-q20",
+      "type": "matching",
+      "prompt": "Match moral virtues celebrated in Hausa oral literature:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Kunya",
+          "english": "Modesty, decency and respect"
+        },
+        {
+          "native": "Karamci",
+          "english": "Generosity and hospitality to guests"
+        },
+        {
+          "native": "Gaskiya",
+          "english": "Truthfulness and integrity"
+        },
+        {
+          "native": "Amana",
+          "english": "Trust and inviolable fidelity"
+        }
+      ],
+      "explanation": "kunya (modesty), karamci (generosity), gaskiya (truthfulness), amana (trustworthiness)."
+    }
+  ]
+}

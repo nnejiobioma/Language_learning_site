@@ -1,0 +1,460 @@
+{
+  "language": "finnish",
+  "unit": "fi-unit-1",
+  "order": 4,
+  "id": "fi-u1-l2",
+  "title": "Lesson 4: Common Phrases",
+  "description": "Master polite greetings, courtesies, introductions, questions, and daily social phrases.",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "fi-l2-q1",
+      "type": "multiple_choice",
+      "prompt": "How do you say 'My name is Anna' in Finnish?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Minun nimeni on Anna",
+        "Mitä kuuluu Anna",
+        "Kiitos Anna",
+        "Anna on hyvä"
+      ],
+      "correctAnswer": "Minun nimeni on Anna",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Minun nimeni on...' means 'My name is...'."
+    },
+    {
+      "id": "fi-l2-q2",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'Excuse me, do you speak English?'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Anteeksi,",
+        "puhutko",
+        "sinä",
+        "englantia?"
+      ],
+      "correctTokens": [
+        "Anteeksi,",
+        "puhutko",
+        "sinä",
+        "englantia?"
+      ],
+      "pairs": [],
+      "explanation": "The question ending -ko/-kö goes on the verb: puhut → puhutko? Languages take the partitive: englantia."
+    },
+    {
+      "id": "fi-l2-q3",
+      "type": "audio_listen",
+      "prompt": "Listen to the word and select what it means:",
+      "phrase": "Anteeksi",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Excuse me / Sorry",
+        "Thank you very much",
+        "Good night",
+        "Goodbye"
+      ],
+      "correctAnswer": "Excuse me / Sorry",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Anteeksi' is used for apologies and to politely get someone's attention."
+    },
+    {
+      "id": "fi-l2-q4",
+      "type": "matching",
+      "prompt": "Match the Finnish greetings and courtesies:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Hyvää huomenta",
+          "english": "Good morning"
+        },
+        {
+          "native": "Hyvää yötä",
+          "english": "Good night"
+        },
+        {
+          "native": "En ymmärrä",
+          "english": "I don't understand"
+        },
+        {
+          "native": "Ole hyvä",
+          "english": "You're welcome"
+        }
+      ],
+      "explanation": "Hyvää huomenta (good morning), hyvää yötä (good night), en ymmärrä (I don’t understand), ole hyvä (you’re welcome)."
+    },
+    {
+      "id": "fi-l2-q5",
+      "type": "multiple_choice",
+      "prompt": "What does 'Mitä kuuluu?' mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "How are you?",
+        "Where are you?",
+        "Who is that?",
+        "What is this?"
+      ],
+      "correctAnswer": "How are you?",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Mitä kuuluu?' literally translates to 'What is heard?' and means 'How are you?'."
+    },
+    {
+      "id": "fi-l2-q6",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Kiitos, minulle kuuluu ___.",
+      "missingWord": "hyvää",
+      "options": [
+        "hyvää",
+        "huono",
+        "kyllä",
+        "näkemiin"
+      ],
+      "correctAnswer": "hyvää",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Minulle kuuluu hyvää' means 'I am doing well'."
+    },
+    {
+      "id": "fi-l2-q7",
+      "type": "audio_listen",
+      "prompt": "Listen to the word and select what it means:",
+      "phrase": "Näkemiin",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Goodbye",
+        "Good morning",
+        "Hello",
+        "Please"
+      ],
+      "correctAnswer": "Goodbye",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Näkemiin' is the polite standard way to say goodbye."
+    },
+    {
+      "id": "fi-l2-q8",
+      "type": "matching",
+      "prompt": "Match common Finnish conversational responses:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Kiitos paljon",
+          "english": "Thank you very much"
+        },
+        {
+          "native": "Ei se mitään",
+          "english": "No problem / Never mind"
+        },
+        {
+          "native": "Nähdään huomenna",
+          "english": "See you tomorrow"
+        },
+        {
+          "native": "Totta kai",
+          "english": "Of course / Absolutely"
+        }
+      ],
+      "explanation": "Kiitos paljon (thanks a lot), ei se mitään (never mind), nähdään huomenna (see you tomorrow), totta kai (of course)."
+    },
+    {
+      "id": "fi-l2-q9",
+      "type": "multiple_choice",
+      "prompt": "How do you say 'Nice to meet you'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Hauska tutustua",
+        "Hyvää iltaa",
+        "Mitä kuuluu",
+        "Ole hyvä"
+      ],
+      "correctAnswer": "Hauska tutustua",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Hauska tutustua' means 'Nice to meet you'."
+    },
+    {
+      "id": "fi-l2-q10",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'Excuse me, how much does this cost?'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Anteeksi,",
+        "paljonko",
+        "tämä",
+        "maksaa?"
+      ],
+      "correctTokens": [
+        "Anteeksi,",
+        "paljonko",
+        "tämä",
+        "maksaa?"
+      ],
+      "pairs": [],
+      "explanation": "'Paljonko tämä maksaa?' = How much does this cost? (Not 'Mitä', which means 'what'.)"
+    },
+    {
+      "id": "fi-l2-q11",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Anteeksi, missä on ___?",
+      "missingWord": "vessa",
+      "options": [
+        "vessa",
+        "leipä",
+        "kyllä",
+        "päivä"
+      ],
+      "correctAnswer": "vessa",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Missä on vessa?' means 'Where is the restroom?'."
+    },
+    {
+      "id": "fi-l2-q12",
+      "type": "audio_listen",
+      "prompt": "Listen to the phrase and select what it means:",
+      "phrase": "Kyllä kiitos",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Yes please",
+        "No thank you",
+        "You are welcome",
+        "Goodbye"
+      ],
+      "correctAnswer": "Yes please",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Kyllä kiitos' means 'Yes please'."
+    },
+    {
+      "id": "fi-l2-q13",
+      "type": "multiple_choice",
+      "prompt": "How do you say 'No thank you'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Ei kiitos",
+        "Kyllä kiitos",
+        "Ole hyvä",
+        "Anteeksi"
+      ],
+      "correctAnswer": "Ei kiitos",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ei kiitos' politely declines an offer."
+    },
+    {
+      "id": "fi-l2-q14",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'Good day to everyone, welcome!'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Hyvää",
+        "päivää",
+        "kaikille,",
+        "tervetuloa!"
+      ],
+      "correctTokens": [
+        "Hyvää",
+        "päivää",
+        "kaikille,",
+        "tervetuloa!"
+      ],
+      "pairs": [],
+      "explanation": "Kaikille = to everyone (allative -lle). Tervetuloa = welcome."
+    },
+    {
+      "id": "fi-l2-q15",
+      "type": "matching",
+      "prompt": "Match friendly social phrases:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Moi moi",
+          "english": "Bye bye"
+        },
+        {
+          "native": "Tervetuloa",
+          "english": "Welcome"
+        },
+        {
+          "native": "Onnea",
+          "english": "Congratulations / Good luck"
+        },
+        {
+          "native": "Olkaa hyvä",
+          "english": "Here you go (Polite/Plural)"
+        }
+      ],
+      "explanation": "Moi moi (bye bye), tervetuloa (welcome), onnea (congratulations), olkaa hyvä (here you are, polite)."
+    },
+    {
+      "id": "fi-l2-q16",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Voitko auttaa ___?",
+      "missingWord": "minua",
+      "options": [
+        "minua",
+        "talo",
+        "leipä",
+        "auto"
+      ],
+      "correctAnswer": "minua",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Voitko auttaa minua?' means 'Can you help me?'."
+    },
+    {
+      "id": "fi-l2-q17",
+      "type": "audio_listen",
+      "prompt": "Listen to the phrase and select what it means:",
+      "phrase": "Hyvää iltaa",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Good evening",
+        "Good morning",
+        "Good night",
+        "Good luck"
+      ],
+      "correctAnswer": "Good evening",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Hyvää iltaa' is said in the evening."
+    },
+    {
+      "id": "fi-l2-q18",
+      "type": "multiple_choice",
+      "prompt": "How do you ask 'What time is it?'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Paljonko kello on?",
+        "Mitä kuuluu?",
+        "Kuka sinä olet?",
+        "Missä asut?"
+      ],
+      "correctAnswer": "Paljonko kello on?",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Paljonko kello on?' asks what the time is."
+    },
+    {
+      "id": "fi-l2-q19",
+      "type": "scramble",
+      "prompt": "Assemble: 'I do not speak Finnish well'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "En",
+        "puhu",
+        "suomea",
+        "hyvin",
+        "paljon"
+      ],
+      "correctTokens": [
+        "En",
+        "puhu",
+        "suomea",
+        "hyvin"
+      ],
+      "pairs": [],
+      "explanation": "'En puhu suomea hyvin' means 'I do not speak Finnish well'."
+    },
+    {
+      "id": "fi-l2-q20",
+      "type": "matching",
+      "prompt": "Match celebration and travel wishes:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Hyvää ruokahalua",
+          "english": "Bon appetit"
+        },
+        {
+          "native": "Kippis",
+          "english": "Cheers"
+        },
+        {
+          "native": "Hyvää matkaa",
+          "english": "Have a nice trip"
+        },
+        {
+          "native": "Kaikkea hyvää",
+          "english": "All the best"
+        }
+      ],
+      "explanation": "Hyvää ruokahalua (enjoy your meal), kippis (cheers), hyvää matkaa (have a good trip), kaikkea hyvää (all the best)."
+    }
+  ]
+}

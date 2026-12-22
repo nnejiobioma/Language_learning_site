@@ -1,0 +1,188 @@
+{
+  "language": "mandarin",
+  "unit": "zh-unit-4",
+  "order": 3,
+  "id": "zh-u4-l3",
+  "title": "Lesson 4.3: 结构助词'的、地、得'精确辨析 (Discrimination of De, Di, De)",
+  "description": "彻底攻克国际中文学习者的核心痛点：定语标记'的'、状语标记'地'、补语标记'得'的功能区分与书写规范。",
+  "xp": 30,
+  "questions": [
+    {
+      "id": "zh-u4-l3-q1",
+      "type": "multiple_choice",
+      "prompt": "现代汉语规范中，三个读音同为'de'的结构助词（的、地、得）的分工原则是什么？",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'的'在名词前，'地'在动词前，'得'在动词或形容词后",
+        "'的'在动词前，'地'在名词前，'得'在句首",
+        "三个可以随便用",
+        "'得'只用在句末"
+      ],
+      "correctAnswer": "'的'在名词前，'地'在动词前，'得'在动词或形容词后",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "漂亮的衣服（的 + 名词）；飞快地跑（地 + 动词）；跑得飞快（动词 + 得）。"
+    },
+    {
+      "id": "zh-u4-l3-q2",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "听完这个感人的故事，大家都感动 ___ 流下了热泪。",
+      "missingWord": "得",
+      "options": [
+        "得",
+        "的",
+        "地",
+        "着"
+      ],
+      "correctAnswer": "得",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'感动'（形容词/心理动词）后引出情态程度补语'流下了热泪'，必须使用结构助词'得'（Dé）。"
+    },
+    {
+      "id": "zh-u4-l3-q3",
+      "type": "scramble",
+      "prompt": "连词成句：'他认真地分析了数据，报告写得非常专业。'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "他认真地分析了数据，报告写得非常专业。",
+      "tokens": [
+        "他",
+        "认真地",
+        "分析了",
+        "数据，",
+        "报告",
+        "写得",
+        "非常",
+        "专业。"
+      ],
+      "correctTokens": [
+        "他",
+        "认真地",
+        "分析了",
+        "数据，",
+        "报告",
+        "写得",
+        "非常",
+        "专业。"
+      ],
+      "pairs": [],
+      "explanation": "'认真地'修饰动词'分析'；'写得非常专业'用'得'引出补语。"
+    },
+    {
+      "id": "zh-u4-l3-q4",
+      "type": "matching",
+      "prompt": "将下列短语与对应的结构助词功能进行精确匹配：",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "盛开的花朵 (Shèngkāi de huāduǒ)",
+          "english": "Attributive + Noun (的)"
+        },
+        {
+          "native": "耐心地解释 (Nàixīn de jiěshì)",
+          "english": "Adverbial + Verb (地)"
+        },
+        {
+          "native": "说得流利 (Shuō de liúlì)",
+          "english": "Verb + Complement (得)"
+        },
+        {
+          "native": "红得很透 (Hóng de hěn tòu)",
+          "english": "Adjective + Complement (得)"
+        }
+      ],
+      "explanation": "的：定语 + 名词；地：状语 + 动词；得：动词/形容词 + 补语。"
+    },
+    {
+      "id": "zh-u4-l3-q5",
+      "type": "multiple_choice",
+      "prompt": "下列哪一个句子在'的/地/得'的使用上存在严重语法错误？",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "他跑的太快了，我根本追不上。(错误：应使用'得')",
+        "他跑得太快了，我根本追不上。(正确)",
+        "她激动地流下了眼泪。(正确)",
+        "这是一本非常有趣的书。(正确)"
+      ],
+      "correctAnswer": "他跑的太快了，我根本追不上。(错误：应使用'得')",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "动词'跑'后接程度评价'太快了'，属于补语结构，必须用'得'（跑得太快），写成'跑的'是典型的高频用字错误。"
+    },
+    {
+      "id": "zh-u4-l3-q6",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "小鸟在树枝上快乐 ___ 唱着歌。",
+      "missingWord": "地",
+      "options": [
+        "地",
+        "的",
+        "得",
+        "在"
+      ],
+      "correctAnswer": "地",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "形容词'快乐'作状语修饰谓语动词'唱'，必须使用状语标记词'地'（De）。"
+    },
+    {
+      "id": "zh-u4-l3-q7",
+      "type": "audio_listen",
+      "prompt": "听语音：工程师是以怎样的状态处理突发故障的？",
+      "phrase": "面对突发技术故障，工程师沉着冷静地排查，系统很快恢复了稳定运行。",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "沉着冷静地排查问题",
+        "慌慌张张地找人帮忙",
+        "马上重启所有服务器",
+        "把问题推给同事"
+      ],
+      "correctAnswer": "沉着冷静地排查问题",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'沉着冷静地排查'：'地'连接状语和动词。"
+    },
+    {
+      "id": "zh-u4-l3-q8",
+      "type": "multiple_choice",
+      "prompt": "在'动词 + 得/不 + 补语'结构中，'得'扮演了什么特殊语法功能？",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "表示能够做到：看得懂 = 能看懂",
+        "表示动作已经完成",
+        "表示被动",
+        "表示动作正在进行"
+      ],
+      "correctAnswer": "表示能够做到：看得懂 = 能看懂",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "可能补语：看得懂（能看懂）/ 看不懂（不能看懂）。"
+    }
+  ]
+}

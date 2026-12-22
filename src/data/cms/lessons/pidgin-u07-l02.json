@@ -1,0 +1,449 @@
+{
+  "language": "pidgin",
+  "unit": "p-unit-7",
+  "order": 2,
+  "id": "p-u7-l2",
+  "title": "Lesson 2: Counterfactual Conditionals (If to say... For)",
+  "description": "Form hypothetical and counterfactual conditional clauses using 'If to say' (had it been), 'If no be say' (except for), and resultant modal 'For'.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "p-u7-l2-q1",
+      "type": "multiple_choice",
+      "prompt": "How is the counterfactual premise 'Had I known / If I had known' expressed in standard Nigerian Pidgin?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'If to say I know' (or 'If say I know')",
+        "'If I known'",
+        "'Knowing if so'",
+        "'Had me knowing'"
+      ],
+      "correctAnswer": "'If to say I know' (or 'If say I know')",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'If to say' introduces counterfactual or unfulfilled past premises."
+    },
+    {
+      "id": "p-u7-l2-q2",
+      "type": "multiple_choice",
+      "prompt": "How do you translate: 'Had I known, I would not have gone'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'If to say I know, I for no go'",
+        "'If I know, I will no go'",
+        "'Had I know, I won't go'",
+        "'Suppose I know, me no went'"
+      ],
+      "correctAnswer": "'If to say I know, I for no go'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'If to say [condition], [subject] for [outcome]' is the universal counterfactual conditional frame."
+    },
+    {
+      "id": "p-u7-l2-q3",
+      "type": "multiple_choice",
+      "prompt": "What does 'If no be God' mean in personal testimonies?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'Were it not for God's divine grace and intervention'",
+        "'If God does not exist'",
+        "'God is not here'",
+        "'Asking who God is'"
+      ],
+      "correctAnswer": "'Were it not for God's divine grace and intervention'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'If no be God' (short for 'If no be say God dey') attributes survival to divine mercy."
+    },
+    {
+      "id": "p-u7-l2-q4",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: '_____ (Had it been) you arrive early, you for meet the food.'",
+      "phrase": "",
+      "sentence": "___ (Had it been) you arrive early, you for meet the food.",
+      "missingWord": "If to say",
+      "options": [
+        "If to say",
+        "Because",
+        "Even though",
+        "Whether"
+      ],
+      "correctAnswer": "If to say",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'If to say' introduces the unrealized antecedent condition."
+    },
+    {
+      "id": "p-u7-l2-q5",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: 'If no be your help, water _____ (would have) carry me go.'",
+      "phrase": "",
+      "sentence": "If no be your help, water ___ (would have) carry me go.",
+      "missingWord": "for",
+      "options": [
+        "for",
+        "go",
+        "don",
+        "never"
+      ],
+      "correctAnswer": "for",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Modal 'for' marks the counterfactual consequent outcome."
+    },
+    {
+      "id": "p-u7-l2-q6",
+      "type": "multiple_choice",
+      "prompt": "What is the difference between 'If you come' and 'If to say you come'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'If you come' = Real future conditional; 'If to say you come' = Unrealized past counterfactual",
+        "Both are identical in meaning",
+        "'If to say' only applies to food",
+        "'If you come' means you already left"
+      ],
+      "correctAnswer": "'If you come' = Real future conditional; 'If to say you come' = Unrealized past counterfactual",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Real conditional: 'If you come, we go chop'. Counterfactual: 'If to say you come, we for don chop'."
+    },
+    {
+      "id": "p-u7-l2-q7",
+      "type": "multiple_choice",
+      "prompt": "How do you translate: 'Were it not for the heavy rain, we would have played football'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'If no be say rain fall, we for play ball'",
+        "'Rain fell and we played ball'",
+        "'Unless rain stops, we play'",
+        "'Rain ball for us'"
+      ],
+      "correctAnswer": "'If no be say rain fall, we for play ball'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'If no be say [event], [subject] for [action]' expresses negative counterfactual exception."
+    },
+    {
+      "id": "p-u7-l2-q8",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: 'If you listen well, you _____ (will) understand the speech.'",
+      "phrase": "",
+      "sentence": "If you listen well, you ___ (will) understand the speech.",
+      "missingWord": "go",
+      "options": [
+        "go",
+        "for",
+        "bin",
+        "never"
+      ],
+      "correctAnswer": "go",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "In a real conditional clause, future 'go' completes the consequent."
+    },
+    {
+      "id": "p-u7-l2-q9",
+      "type": "multiple_choice",
+      "prompt": "What does the Nigerian proverb 'Had I known is always at the last' teach?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Regret always comes too late after consequences unfold ('Had I known na last')",
+        "Always arrive last to a meeting",
+        "Never listen to advice",
+        "Knowledge should be hidden"
+      ],
+      "correctAnswer": "Regret always comes too late after consequences unfold ('Had I known na last')",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Universal proverb warning against reckless impetuous choices."
+    },
+    {
+      "id": "p-u7-l2-q10",
+      "type": "multiple_choice",
+      "prompt": "How do you say 'Even if he begs me, I will not forgive him'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'Even if e beg me, I no go forgive am'",
+        "'If begging happens, no forgive'",
+        "'Begging him is not my own'",
+        "'Even though he begged yesterday'"
+      ],
+      "correctAnswer": "'Even if e beg me, I no go forgive am'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Even if...' introduces concessive conditional clauses."
+    },
+    {
+      "id": "p-u7-l2-q11",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: 'If to say money dey, I _____ (would have) buy that house.'",
+      "phrase": "",
+      "sentence": "If to say money dey, I ___ (would have) buy that house.",
+      "missingWord": "for",
+      "options": [
+        "for",
+        "go",
+        "don",
+        "bin dey"
+      ],
+      "correctAnswer": "for",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'I for buy' = I would have purchased."
+    },
+    {
+      "id": "p-u7-l2-q12",
+      "type": "multiple_choice",
+      "prompt": "What does 'Unless you get pass, you no fit enter' mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Unless you possess an official pass, you cannot enter",
+        "Everyone is allowed inside without inspection",
+        "Throw away your identity card",
+        "Run into the building"
+      ],
+      "correctAnswer": "Unless you possess an official pass, you cannot enter",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Unless' sets the exclusive mandatory condition."
+    },
+    {
+      "id": "p-u7-l2-q13",
+      "type": "multiple_choice",
+      "prompt": "How is 'Whether rain falls or sun shines' expressed in Pidgin?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'Whether rain fall or sun shine'",
+        "'Rain and sun are friends'",
+        "'If sky water drops'",
+        "'No weather at all'"
+      ],
+      "correctAnswer": "'Whether rain fall or sun shine'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Whether... or...' sets the dual contingency."
+    },
+    {
+      "id": "p-u7-l2-q14",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: 'If no be say doctor quick treat am, the sick man _____ (would have) die.'",
+      "phrase": "",
+      "sentence": "If no be say doctor quick treat am, the sick man ___ (would have) die.",
+      "missingWord": "for",
+      "options": [
+        "for",
+        "go",
+        "never",
+        "don"
+      ],
+      "correctAnswer": "for",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'The sick man for die' = The patient would have perished."
+    },
+    {
+      "id": "p-u7-l2-q15",
+      "type": "scramble",
+      "prompt": "Arrange the words to say: 'Had I known, I would not have gone with them.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "I",
+        "know,",
+        "no",
+        "dem",
+        "If",
+        "go",
+        "with",
+        "for",
+        "say",
+        "to",
+        "I"
+      ],
+      "correctTokens": [
+        "If",
+        "to",
+        "say",
+        "I",
+        "know,",
+        "I",
+        "for",
+        "no",
+        "go",
+        "with",
+        "dem"
+      ],
+      "pairs": [],
+      "explanation": "Complete counterfactual formula: 'If to say I know, I for no go with dem'."
+    },
+    {
+      "id": "p-u7-l2-q16",
+      "type": "scramble",
+      "prompt": "Arrange the words to say: 'If not for God, where would we be today?'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "for",
+        "we",
+        "dey",
+        "God,",
+        "be",
+        "no",
+        "where",
+        "today?",
+        "If"
+      ],
+      "correctTokens": [
+        "If",
+        "no",
+        "be",
+        "God,",
+        "where",
+        "we",
+        "for",
+        "dey",
+        "today?"
+      ],
+      "pairs": [],
+      "explanation": "Rhetorical thanksgiving idiom: 'If no be God, where we for dey today?'."
+    },
+    {
+      "id": "p-u7-l2-q17",
+      "type": "matching",
+      "prompt": "Match the conditional marker with its syntactic category:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Counterfactual premise (Had it been)",
+          "english": "If to say"
+        },
+        {
+          "native": "Negative exception (Were it not that)",
+          "english": "If no be say"
+        },
+        {
+          "native": "Unrealized outcome marker (would have)",
+          "english": "For"
+        },
+        {
+          "native": "Concessive condition (regardless whether)",
+          "english": "Even if"
+        }
+      ],
+      "explanation": "Taxonomy of NPE conditional syntax."
+    },
+    {
+      "id": "p-u7-l2-q18",
+      "type": "matching",
+      "prompt": "Match each conditional statement with its true implication:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "I did not know, so I did not come",
+          "english": "If to say I know, I for come"
+        },
+        {
+          "native": "If you arrive in the future, we will prepare food",
+          "english": "If you come, we go cook"
+        },
+        {
+          "native": "God saved me from certain death",
+          "english": "If no be God, I for don die"
+        },
+        {
+          "native": "You failed to inform me in advance",
+          "english": "You for tell me before"
+        }
+      ],
+      "explanation": "Semantic presuppositions behind conditional utterances."
+    },
+    {
+      "id": "p-u7-l2-q19",
+      "type": "audio_listen",
+      "prompt": "Listen to the audio text: 'If to say we listen to warning, this big loss for no happen.' What does the speaker regret?",
+      "phrase": "If to say we listen to warning, this big loss for no happen.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Failing to heed warnings, which resulted in a major loss",
+        "Listening to good advice that saved money",
+        "Arriving early at the venue",
+        "Refusing to make any financial investment"
+      ],
+      "correctAnswer": "Failing to heed warnings, which resulted in a major loss",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'If to say we listen to warning, this big loss for no happen' conveys deep regret over ignored counsel."
+    },
+    {
+      "id": "p-u7-l2-q20",
+      "type": "audio_listen",
+      "prompt": "Listen: 'If you want make your life better, learn one handwork.' What is the advice?",
+      "phrase": "If you want make your life better, learn one handwork.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Learn a trade or skill to improve your life",
+        "Stop working to improve your life",
+        "Move abroad to improve your life",
+        "Borrow money to improve your life"
+      ],
+      "correctAnswer": "Learn a trade or skill to improve your life",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Handwork = a trade or practical skill. If you want make… = if you want to…"
+    }
+  ]
+}

@@ -1,0 +1,441 @@
+{
+  "language": "pidgin",
+  "unit": "p-unit-10",
+  "order": 1,
+  "id": "p-u10-l1",
+  "title": "Lesson 1: Stand-up Comedy & Satirical Discourse",
+  "description": "Analyze the oral delivery, comedic timing, hyperbole, and socio-political satire that make Nigerian stand-up comedy world-renowned.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "p-u10-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "Why is Nigerian Pidgin the primary linguistic medium for stand-up comedy across Africa?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Its tonal inflection, kinetic imagery, and universal inter-ethnic reach make it uniquely suited for humorous satire",
+        "Comedians are not permitted to speak standard English",
+        "Pidgin has no complex vocabulary",
+        "English comedy has been banned by the government"
+      ],
+      "correctAnswer": "Its tonal inflection, kinetic imagery, and universal inter-ethnic reach make it uniquely suited for humorous satire",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "NPE possesses vibrant comedic elasticity, double entendre, and expressive ideophones that electrify audiences."
+    },
+    {
+      "id": "p-u10-l1-q2",
+      "type": "multiple_choice",
+      "prompt": "What does 'I die hear!' or 'Laughter wan kill me!' express in the audience?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Overwhelming comedic delight and uncontrollable laughter",
+        "Physical medical distress",
+        "Boredom and disgust",
+        "A request for silence"
+      ],
+      "correctAnswer": "Overwhelming comedic delight and uncontrollable laughter",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Hyperbolic kinetic idioms for intense amusement."
+    },
+    {
+      "id": "p-u10-l1-q3",
+      "type": "multiple_choice",
+      "prompt": "What is 'Yab' in the context of Nigerian comedy and social discourse?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "To tease, roast, or satirize with witty, playful sarcasm",
+        "To physically assault someone with a stick",
+        "To bake cassava bread",
+        "To cry bitterly over a loss"
+      ],
+      "correctAnswer": "To tease, roast, or satirize with witty, playful sarcasm",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Yab' (made famous by Fela Kuti's 'Yabis') is satirical critique, roasting, and political lampooning."
+    },
+    {
+      "id": "p-u10-l1-q4",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: 'The comedian _____ (roasted/satirized) all the corrupt politicians on stage.'",
+      "phrase": "",
+      "sentence": "The comedian ___ (roasted/satirized) all the corrupt politicians on stage.",
+      "missingWord": "yab",
+      "options": [
+        "yab",
+        "praise",
+        "salute",
+        "dash"
+      ],
+      "correctAnswer": "yab",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Yab' means to roast or humorously satirize."
+    },
+    {
+      "id": "p-u10-l1-q5",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: 'Laughter wan _____ (overpower/kill) the audience with joy.'",
+      "phrase": "",
+      "sentence": "Laughter wan ___ (overpower/kill) the audience with joy.",
+      "missingWord": "kill",
+      "options": [
+        "kill",
+        "bite",
+        "kick",
+        "burn"
+      ],
+      "correctAnswer": "kill",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Laughter wan kill...' is the classic comedic hyperbole."
+    },
+    {
+      "id": "p-u10-l1-q6",
+      "type": "multiple_choice",
+      "prompt": "What satirical role did Fela Anikulapo Kuti's Pidgin songs (like 'Suffering and Smiling') play?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "They exposed military corruption, public subservience, and economic exploitation in language all masses understood",
+        "They were simple love songs for children",
+        "They praised government officials",
+        "They taught ballroom dancing"
+      ],
+      "correctAnswer": "They exposed military corruption, public subservience, and economic exploitation in language all masses understood",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Fela used Pidgin as a revolutionary anti-colonial, anti-authoritarian pedagogical weapon."
+    },
+    {
+      "id": "p-u10-l1-q7",
+      "type": "multiple_choice",
+      "prompt": "What does the satirical phrase 'Suffering and smiling' capture about Nigerian societal resilience?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Enduring profound infrastructural hardship with outward cheerfulness and humorous grace",
+        "Refusing to work while smiling",
+        "Smiling makes suffering disappear immediately",
+        "A medical psychiatric diagnosis"
+      ],
+      "correctAnswer": "Enduring profound infrastructural hardship with outward cheerfulness and humorous grace",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Fela's master concept: coping with systemic systemic breakdown through irrepressible humor and stoicism."
+    },
+    {
+      "id": "p-u10-l1-q8",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: 'Instead of make we cry, we decide to use _____ (humor/comedy) take comfort ourselves.'",
+      "phrase": "",
+      "sentence": "Instead of make we cry, we decide to use ___ (humor/comedy) take comfort ourselves.",
+      "missingWord": "laugh",
+      "options": [
+        "laugh",
+        "fight",
+        "sleep",
+        "tears"
+      ],
+      "correctAnswer": "laugh",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Comedic catharsis: using laughter as resilience."
+    },
+    {
+      "id": "p-u10-l1-q9",
+      "type": "multiple_choice",
+      "prompt": "What rhetorical technique does a Pidgin comedian use when switching between deep Warri basilect and hyper-posh Queen's English?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Stylistic contrast / incongruity humor (satirizing colonial affectation vs raw street reality)",
+        "A sign that the comedian forgot their lines",
+        "Accidental pronunciation errors",
+        "A translation test for foreign judges"
+      ],
+      "correctAnswer": "Stylistic contrast / incongruity humor (satirizing colonial affectation vs raw street reality)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Code-switching between extremes creates humorous incongruity and social commentary."
+    },
+    {
+      "id": "p-u10-l1-q10",
+      "type": "multiple_choice",
+      "prompt": "What does 'Crack joke' mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "To tell a funny, hilarious story or humorous punchline",
+        "To break a wooden table while laughing",
+        "To fail an examination",
+        "To whisper a confidential secret"
+      ],
+      "correctAnswer": "To tell a funny, hilarious story or humorous punchline",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Crack joke' is the standard expression for delivering humor."
+    },
+    {
+      "id": "p-u10-l1-q11",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: 'That MC sabi _____ (tell jokes) well-well.'",
+      "phrase": "",
+      "sentence": "That MC sabi ___ (tell jokes) well-well.",
+      "missingWord": "crack joke",
+      "options": [
+        "crack joke",
+        "scatter head",
+        "throway stone",
+        "fall hand"
+      ],
+      "correctAnswer": "crack joke",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Sabi crack joke' = skilled at comedic delivery."
+    },
+    {
+      "id": "p-u10-l1-q12",
+      "type": "multiple_choice",
+      "prompt": "What is 'Irony' in Nigerian street satire?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Expressing harsh realities through playful understatement or paradoxical humor ('No light, but we buy refrigerator')",
+        "A type of metal used in welding",
+        "Pressing clothes with hot charcoal",
+        "A speech given by soldiers"
+      ],
+      "correctAnswer": "Expressing harsh realities through playful understatement or paradoxical humor ('No light, but we buy refrigerator')",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Street satire thrives on paradoxical observations of infrastructural ironies."
+    },
+    {
+      "id": "p-u10-l1-q13",
+      "type": "multiple_choice",
+      "prompt": "What does 'Burst my brain' mean when reacting to an extraordinary comedic or artistic performance?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'Blew my mind / Astounded me beyond comprehension'",
+        "'Caused a medical brain injury'",
+        "'I am experiencing a severe headache'",
+        "'The music is too quiet to hear'"
+      ],
+      "correctAnswer": "'Blew my mind / Astounded me beyond comprehension'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Burst my brain' is high praise for awe-inspiring genius or hilarious ingenuity."
+    },
+    {
+      "id": "p-u10-l1-q14",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: 'The comedian performance _____ (blew our minds) completely.' ",
+      "phrase": "",
+      "sentence": "The comedian performance ___ (blew our minds) completely.",
+      "missingWord": "burst our brain",
+      "options": [
+        "burst our brain",
+        "fall our hand",
+        "chop our money",
+        "cool our temper"
+      ],
+      "correctAnswer": "burst our brain",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Burst our brain' = blew our minds."
+    },
+    {
+      "id": "p-u10-l1-q15",
+      "type": "scramble",
+      "prompt": "Arrange the words to say: 'Instead of crying, we use laughter to survive.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "laugh",
+        "we",
+        "crying,",
+        "survive",
+        "take",
+        "Instead",
+        "use",
+        "of"
+      ],
+      "correctTokens": [
+        "Instead",
+        "of",
+        "crying,",
+        "we",
+        "use",
+        "laugh",
+        "take",
+        "survive"
+      ],
+      "pairs": [],
+      "explanation": "Philosophy of Nigerian satire: 'Instead of crying, we use laugh take survive'."
+    },
+    {
+      "id": "p-u10-l1-q16",
+      "type": "scramble",
+      "prompt": "Arrange the words to say: 'That show was so funny that laughter almost killed us.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "kill",
+        "funny",
+        "show",
+        "Dat",
+        "laugh",
+        "make",
+        "us",
+        "wan"
+      ],
+      "correctTokens": [
+        "Dat",
+        "show",
+        "funny",
+        "make",
+        "laugh",
+        "wan",
+        "kill",
+        "us"
+      ],
+      "pairs": [],
+      "explanation": "Comedic appreciation: 'Dat show funny make laugh wan kill us'."
+    },
+    {
+      "id": "p-u10-l1-q17",
+      "type": "matching",
+      "prompt": "Match the comedic slang to its dramatic function:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Witty roasting / satirical teasing",
+          "english": "Yab"
+        },
+        {
+          "native": "Deliver humorous punchlines",
+          "english": "Crack joke"
+        },
+        {
+          "native": "Astound with brilliance",
+          "english": "Burst brain"
+        },
+        {
+          "native": "Uncontrollable amusement",
+          "english": "Laughter wan kill me"
+        }
+      ],
+      "explanation": "Taxonomy of Nigerian comedy performance terminology."
+    },
+    {
+      "id": "p-u10-l1-q18",
+      "type": "matching",
+      "prompt": "Match the satirical theme to its famous NPE expression:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Resilience in the face of hardship",
+          "english": "Suffering and smiling"
+        },
+        {
+          "native": "Infrastructural paradox",
+          "english": "No light we buy fridge"
+        },
+        {
+          "native": "Alternative energy self-reliance",
+          "english": "Generator country"
+        },
+        {
+          "native": "Playful internet roast culture",
+          "english": "Vawulence everywhere"
+        }
+      ],
+      "explanation": "Thematic topics in modern satirical critique."
+    },
+    {
+      "id": "p-u10-l1-q19",
+      "type": "audio_listen",
+      "prompt": "Listen to the audio text: 'When the comedian yab the big man, the whole audience burst into sweet laughter.' What did the comedian do?",
+      "phrase": "When the comedian yab the big man, the whole audience burst into sweet laughter.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Roast a wealthy dignitary, making the whole audience roar with laughter",
+        "Ask the wealthy man for financial donations",
+        "Insult the audience and storm off the stage",
+        "Sing a church hymn quietly"
+      ],
+      "correctAnswer": "Roast a wealthy dignitary, making the whole audience roar with laughter",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Classic comedy dynamic: using 'yab' to speak truth to power."
+    },
+    {
+      "id": "p-u10-l1-q20",
+      "type": "audio_listen",
+      "prompt": "Listen to the audio text: 'Laughter na the medicine wey our people de use overcome daily stress.' What role does laughter serve?",
+      "phrase": "Laughter na the medicine wey our people de use overcome daily stress.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "A therapeutic balm used to conquer everyday anxiety and stress",
+        "A commercial drug sold in pharmacies",
+        "A disease that causes physical weakness",
+        "A distraction that should be abolished"
+      ],
+      "correctAnswer": "A therapeutic balm used to conquer everyday anxiety and stress",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Laughter as psychological resistance and social healing."
+    }
+  ]
+}

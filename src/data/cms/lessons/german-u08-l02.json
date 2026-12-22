@@ -1,0 +1,200 @@
+{
+  "language": "german",
+  "unit": "de-unit-8",
+  "order": 2,
+  "id": "de-u8-l2",
+  "title": "Lesson 8.2: Sicherheitsunterweisung & Gefahrstoffe",
+  "description": "Arbeitsschutzprotokolle, Gefahrensymbole, Sicherheitsdatenblätter (SDB), Notfallpläne und Erste Hilfe im Betrieb.",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "de-u8-l2-q1",
+      "type": "multiple_choice",
+      "prompt": "Was enthält ein 'Sicherheitsdatenblatt' (SDB) für chemische Stoffe im Betrieb?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Gefahrenhinweise, Sicherheitsratschläge und Maßnahmen bei Unfällen",
+        "Nur die chemische Formel und den Hersteller",
+        "Nur die Lagertemperatur und das Haltbarkeitsdatum",
+        "Die Betriebsanweisung für eine Maschine"
+      ],
+      "correctAnswer": "Gefahrenhinweise, Sicherheitsratschläge und Maßnahmen bei Unfällen",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Das SDB ist das gesetzlich vorgeschriebene Sicherheitsdokument für alle Gefahrstoffe am Arbeitsplatz."
+    },
+    {
+      "id": "de-u8-l2-q2",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Bei Gasaustritt muss der Gefahrenbereich sofort ___ werden.",
+      "missingWord": "geräumt",
+      "options": [
+        "geräumt",
+        "geordnet",
+        "gesammelt",
+        "gefüllt"
+      ],
+      "correctAnswer": "geräumt",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Den Gefahrenbereich räumen' heißt, alle Personen sofort herauszubringen."
+    },
+    {
+      "id": "de-u8-l2-q3",
+      "type": "matching",
+      "prompt": "Ordnen Sie die internationalen GHS-Gefahrenpiktogramme ihren Bedeutungen zu:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Flamme",
+          "english": "Entzündbare Stoffe und Gase"
+        },
+        {
+          "native": "Totenkopf mit Knochen",
+          "english": "Akute Toxizität (Lebensgefahr)"
+        },
+        {
+          "native": "Ätzwirkung (Reagenzgläser)",
+          "english": "Hautätzend und metallkorrosiv"
+        },
+        {
+          "native": "Umwelt (toter Baum und Fisch)",
+          "english": "Gewässergefährdend"
+        }
+      ],
+      "explanation": "Die GHS-Piktogramme sind rote Rauten mit schwarzem Symbol; sie stehen auf Verpackungen und im Sicherheitsdatenblatt."
+    },
+    {
+      "id": "de-u8-l2-q4",
+      "type": "scramble",
+      "prompt": "Bauen Sie die Rettungsanweisung zusammen:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Im",
+        "Brandfall",
+        "dürfen",
+        "die",
+        "Aufzüge",
+        "keinesfalls",
+        "benutzt",
+        "werden."
+      ],
+      "correctTokens": [
+        "Im",
+        "Brandfall",
+        "dürfen",
+        "die",
+        "Aufzüge",
+        "keinesfalls",
+        "benutzt",
+        "werden."
+      ],
+      "pairs": [],
+      "explanation": "Striktes Sicherheitsgebot: Im Brandfall Treppen statt Aufzüge nutzen."
+    },
+    {
+      "id": "de-u8-l2-q5",
+      "type": "multiple_choice",
+      "prompt": "Wer ist im deutschen Betrieb für die Erstversorgung verletzter Mitarbeiter zuständig?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Die ausgebildeten betrieblichen Ersthelfer",
+        "Ausschließlich der Betriebsarzt",
+        "Die Fachkraft für Arbeitssicherheit",
+        "Die direkte Vorgesetzte"
+      ],
+      "correctAnswer": "Die ausgebildeten betrieblichen Ersthelfer",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Unternehmen müssen gesetzlich eine bestimmte Quote von Mitarbeitern regelmäßig als Ersthelfer schulen lassen."
+    },
+    {
+      "id": "de-u8-l2-q6",
+      "type": "audio_listen",
+      "prompt": "Hören Sie die Warnmeldung über die Werkssirene. Was ist zu tun?",
+      "phrase": "Achtung, dies ist kein Probealarm: Verlassen Sie das Gebäude über die gekennzeichneten Notausgänge und finden Sie sich am Sammelplatz ein.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Über die Notausgänge zum Sammelplatz gehen",
+        "Am Arbeitsplatz bleiben und auf Anweisungen warten",
+        "Mit dem Aufzug ins Erdgeschoss fahren",
+        "Über die Notausgänge zum Parkplatz und nach Hause gehen"
+      ],
+      "correctAnswer": "Über die Notausgänge zum Sammelplatz gehen",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Die Durchsage fordert auf: 'Verlassen Sie das Gebäude... finden Sie sich am Sammelplatz ein'."
+    },
+    {
+      "id": "de-u8-l2-q7",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Der Verbandskasten und der Defibrillator befinden sich neben dem ___.",
+      "missingWord": "Notausgang",
+      "options": [
+        "Notausgang",
+        "Notarzt",
+        "Notruf",
+        "Notfall"
+      ],
+      "correctAnswer": "Notausgang",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Erste-Hilfe-Mittel sind üblicherweise gut sichtbar an Fluchtwegen und Notausgängen platziert."
+    },
+    {
+      "id": "de-u8-l2-q8",
+      "type": "matching",
+      "prompt": "Ordnen Sie die Arbeitsschutzbegriffe zu:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "PSA",
+          "english": "Persönliche Schutzausrüstung (Helm, Brille, Schuhe)"
+        },
+        {
+          "native": "Gefährdungsbeurteilung",
+          "english": "Systematische Erfassung betrieblicher Unfallrisiken"
+        },
+        {
+          "native": "Sammelplatz",
+          "english": "Sicherer Treffpunkt im Freien nach Gebäude-Evakuierung"
+        },
+        {
+          "native": "DGUV",
+          "english": "Deutsche Gesetzliche Unfallversicherung"
+        }
+      ],
+      "explanation": "Diese Abkürzungen und Begriffe kommen in jeder Sicherheitsunterweisung vor: PSA tragen, Gefährdungen beurteilen, im Notfall zum Sammelplatz, und die DGUV als Unfallversicherung."
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "language": "mandarin",
+  "unit": "zh-unit-6",
+  "order": 4,
+  "id": "zh-u6-l4",
+  "title": "Lesson 6.4: 宏观政策话语与汉英双向笔译技巧 (Macro Policy & Cross-Lingual Translation)",
+  "description": "掌握高阶对外翻译技巧：中国特色政治经贸话语的英译策略（意译、省译、范畴词增补）、长句拆分与动态跨语言重构。",
+  "xp": 40,
+  "questions": [
+    {
+      "id": "zh-u6-l4-q1",
+      "type": "multiple_choice",
+      "prompt": "在汉英翻译实践中，中国政经文本中的'四个全面'、'放管服'等四字或多字缩略政策词汇，最规范的跨文化英译处理原则是？",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "意译核心意思，并补充解释",
+        "只用拼音首字母",
+        "直接删掉不译",
+        "逐字直译"
+      ],
+      "correctAnswer": "意译核心意思，并补充解释",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "例如'放管服'译为'streamline administration, delegate power, strengthen regulation and improve services'。"
+    },
+    {
+      "id": "zh-u6-l4-q2",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "汉译英时，汉语常有大量范畴性虚泛词（如'做好……工作'、'开展……活动'），在英文中通常应当采取 ___ 译处理，直接保留核心实义动词。",
+      "missingWord": "省",
+      "options": [
+        "省",
+        "直",
+        "硬",
+        "死"
+      ],
+      "correctAnswer": "省",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "汉译英修辞减词原则（Ellipsis / Pruning）：汉语习惯搭配'搞好经济建设工作'，英文只需简洁译为'develop the economy'，虚词'工作'应当省译。"
+    },
+    {
+      "id": "zh-u6-l4-q3",
+      "type": "scramble",
+      "prompt": "连词成句：'中国始终坚持走和平发展道路。'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "中国始终坚持走和平发展道路。",
+      "tokens": [
+        "中国",
+        "始终",
+        "坚持",
+        "走",
+        "和平",
+        "发展",
+        "道路。"
+      ],
+      "correctTokens": [
+        "中国",
+        "始终",
+        "坚持",
+        "走",
+        "和平",
+        "发展",
+        "道路。"
+      ],
+      "pairs": [],
+      "explanation": "主语 + 状语（始终）+ 谓语（坚持走）+ 宾语（和平发展道路）。"
+    },
+    {
+      "id": "zh-u6-l4-q4",
+      "type": "matching",
+      "prompt": "将中国特色重大倡议与官方规范英文译法进行匹配：",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "一带一路倡议 (Yídài Yílù Chàngyì)",
+          "english": "The Belt and Road Initiative (BRI)"
+        },
+        {
+          "native": "人类命运共同体 (Rénlèi Mìngyùn Gòngtóngtǐ)",
+          "english": "A community with a shared future for mankind"
+        },
+        {
+          "native": "精准扶贫脱贫攻坚 (Jīngzhǔn Fúpín)",
+          "english": "Targeted poverty alleviation strategy"
+        },
+        {
+          "native": "高水平对外开放 (Gāoshuǐpíng Kāifàng)",
+          "english": "High-standard opening up to the outside world"
+        }
+      ],
+      "explanation": "这些是官方固定译法：Belt and Road Initiative、community with a shared future for mankind、targeted poverty alleviation、high-standard opening up。"
+    },
+    {
+      "id": "zh-u6-l4-q5",
+      "type": "multiple_choice",
+      "prompt": "汉语是典型的'意合语言'（Parataxis），流水句较多；英语是典型的'形合语言'（Hypotaxis），树状从句较多。英译汉时最常用的句式转换策略是？",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "把英语长句拆成几个汉语短句，按时间和逻辑顺序排列",
+        "保留所有从句，译成很长的'……的……的'",
+        "删掉一半从句",
+        "译成古诗"
+      ],
+      "correctAnswer": "把英语长句拆成几个汉语短句，按时间和逻辑顺序排列",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "英语多长句、从句；汉语多短句。英译汉时常常把长句拆开。"
+    },
+    {
+      "id": "zh-u6-l4-q6",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "严复在《天演论》卷首提出的著名翻译三重评价标准是：'译事三难：信、___、雅。'",
+      "missingWord": "达",
+      "options": [
+        "达",
+        "通",
+        "顺",
+        "真"
+      ],
+      "correctAnswer": "达",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "严复近代翻译三原则：'信'（忠实原意 Faithful）、'达'（畅达通顺 Expressive）、'雅'（典雅得体 Elegant）。"
+    },
+    {
+      "id": "zh-u6-l4-q7",
+      "type": "audio_listen",
+      "prompt": "听语音：这段文明互鉴论述所阐明的文明演进递进逻辑是？",
+      "phrase": "文明因多样而交流，因交流而互鉴，因互鉴而发展。",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "多样带来交流，交流带来互鉴，互鉴带来发展",
+        "不同文明一定会冲突",
+        "弱小文明会被同化",
+        "不需要跨文化交流"
+      ],
+      "correctAnswer": "多样带来交流，交流带来互鉴，互鉴带来发展",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'文明因多样而交流，因交流而互鉴，因互鉴而发展'：顶针修辞，一步一步递进。"
+    },
+    {
+      "id": "zh-u6-l4-q8",
+      "type": "multiple_choice",
+      "prompt": "在中英同声传译与交替传译中，面对演讲者连续抛出的排比四字成语（如'齐心协力、众志成城、攻坚克难'），最高效严谨的口译策略是？",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "概括几个成语的共同意思，简洁地译出",
+        "逐字翻译每个字",
+        "不翻译",
+        "换一个话题"
+      ],
+      "correctAnswer": "概括几个成语的共同意思，简洁地译出",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "几个意思相近的四字格连用时，口译员通常合并译出共同意思，如'unite to overcome difficulties'。"
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "language": "finnish",
+  "unit": "fi-unit-3",
+  "order": 4,
+  "id": "fi-u3-l4",
+  "title": "Lesson 4: Apartment Living & Postposition Adverbs",
+  "description": "Describe rental apartments and use spatial postpositions (päällä, alla, vieressä, edessä).",
+  "xp": 30,
+  "questions": [
+    {
+      "id": "fi-u3-l4-q1",
+      "type": "multiple_choice",
+      "prompt": "What does 'pöydän alla' mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Under the table",
+        "On top of the table",
+        "Next to the table",
+        "Behind the table"
+      ],
+      "correctAnswer": "Under the table",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Postposition 'alla' means 'under' and requires a genitive noun: 'pöydän alla'."
+    },
+    {
+      "id": "fi-u3-l4-q2",
+      "type": "matching",
+      "prompt": "Match spatial postpositions (with genitive):",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Päällä",
+          "english": "On top of"
+        },
+        {
+          "native": "Vieressä",
+          "english": "Beside / Next to"
+        },
+        {
+          "native": "Edessä",
+          "english": "In front of"
+        },
+        {
+          "native": "Takana",
+          "english": "Behind"
+        }
+      ],
+      "explanation": "These follow a genitive: pöydän päällä (on the table), talon vieressä (next to the house)."
+    },
+    {
+      "id": "fi-u3-l4-q3",
+      "type": "scramble",
+      "prompt": "Assemble: 'The cat is sleeping under the bed'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Kissa",
+        "nukkuu",
+        "sängyn",
+        "alla",
+        "päällä"
+      ],
+      "correctTokens": [
+        "Kissa",
+        "nukkuu",
+        "sängyn",
+        "alla"
+      ],
+      "pairs": [],
+      "explanation": "'Sängyn alla' places the cat underneath the bed."
+    },
+    {
+      "id": "fi-u3-l4-q4",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Asuntoni on valoisa ___ (two-room apartment).",
+      "missingWord": "kaksio",
+      "options": [
+        "kaksio",
+        "yksiö",
+        "kolmio",
+        "talo"
+      ],
+      "correctAnswer": "kaksio",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "In Finland, 'yksiö' = studio/1-room, 'kaksio' = 2-room apartment, 'kolmio' = 3-room."
+    },
+    {
+      "id": "fi-u3-l4-q5",
+      "type": "audio_listen",
+      "prompt": "Listen to the sentence and select what it means:",
+      "phrase": "Avaimet ovat laukun sisällä",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "The keys are inside the bag",
+        "The keys are under the bag",
+        "The keys are lost",
+        "The bag is on the table"
+      ],
+      "correctAnswer": "The keys are inside the bag",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Sisällä' means 'inside of'."
+    }
+  ]
+}

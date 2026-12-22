@@ -1,0 +1,204 @@
+{
+  "language": "german",
+  "unit": "de-unit-9",
+  "order": 1,
+  "id": "de-u9-l1",
+  "title": "Lesson 9.1: Wissenschaftssprache & Nominalstil",
+  "description": "Verbalstil in dichten akademischen Nominalstil transformieren, Nomen-Verb-Verbindungen (Funktionsverbgefüge: in Betracht ziehen, zur Verfügung stehen).",
+  "xp": 30,
+  "questions": [
+    {
+      "id": "de-u9-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "Was charakterisiert den sogenannten 'Nominalstil' in wissenschaftlichen Fachtexten des Deutschen?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Information wird durch Nomen, Genitivattribute und Präpositionalphrasen verdichtet",
+        "Lange Sätze mit vielen Nebensätzen statt Nomen",
+        "Viele Fremdwörter aus dem Englischen",
+        "Häufiger Gebrauch des Konjunktivs"
+      ],
+      "correctAnswer": "Information wird durch Nomen, Genitivattribute und Präpositionalphrasen verdichtet",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Der Nominalstil ist das Kennzeichen akademischer deutscher Prosa: Statt 'Weil die Temperaturen steigen...' heißt es 'Infolge des Temperaturanstiegs...'."
+    },
+    {
+      "id": "de-u9-l1-q2",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Wir müssen diese methodische Alternative unbedingt in Betracht ___ (Funktionsverbgefüge).",
+      "missingWord": "ziehen",
+      "options": [
+        "ziehen",
+        "stellen",
+        "legen",
+        "bringen"
+      ],
+      "correctAnswer": "ziehen",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Das Funktionsverbgefüge heißt: 'etwas in Betracht ziehen' (bedeutet: etwas erwägen / berücksichtigen)."
+    },
+    {
+      "id": "de-u9-l1-q3",
+      "type": "matching",
+      "prompt": "Ordnen Sie die Funktionsverbgefüge ihren einfachen Verben zu:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "zur Verfügung stehen",
+          "english": "verfügbar / nutzbar sein"
+        },
+        {
+          "native": "eine Entscheidung treffen",
+          "english": "entscheiden"
+        },
+        {
+          "native": "Kritik üben an (+ Dat)",
+          "english": "kritisieren"
+        },
+        {
+          "native": "in Frage kommen",
+          "english": "möglich / denkbar sein"
+        }
+      ],
+      "explanation": "Funktionsverbgefüge bestehen aus einem Nomen und einem bedeutungsschwachen Verb; sie wirken formeller als das einfache Verb."
+    },
+    {
+      "id": "de-u9-l1-q4",
+      "type": "scramble",
+      "prompt": "Bauen Sie den Satz mit erweitertem Partizipialattribut zusammen:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Die",
+        "von",
+        "den",
+        "Forschern",
+        "präsentierten",
+        "Ergebnisse",
+        "widerlegen",
+        "die",
+        "bisherige",
+        "Hypothese."
+      ],
+      "correctTokens": [
+        "Die",
+        "von",
+        "den",
+        "Forschern",
+        "präsentierten",
+        "Ergebnisse",
+        "widerlegen",
+        "die",
+        "bisherige",
+        "Hypothese."
+      ],
+      "pairs": [],
+      "explanation": "Erweitertes Partizipialattribut: 'Die [von den Forschern präsentierten] Ergebnisse' (hochgradig typisch für akademische Register)."
+    },
+    {
+      "id": "de-u9-l1-q5",
+      "type": "multiple_choice",
+      "prompt": "Wie transformiert man den verbalen Satz 'Weil die Wirtschaft unerwartet schrumpfte...' in den Nominalstil?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Infolge des unerwarteten Schrumpfens der Wirtschaft…",
+        "Infolge der unerwartet schrumpfenden Wirtschaft schrumpfte…",
+        "Wegen dem unerwarteten Schrumpfen der Wirtschaft…",
+        "Trotz des unerwarteten Schrumpfens der Wirtschaft…"
+      ],
+      "correctAnswer": "Infolge des unerwarteten Schrumpfens der Wirtschaft…",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Infolge' + Genitiv drückt den Grund aus. 'Wegen dem' ist umgangssprachlich (Standard: wegen des), 'trotz' drückt einen Gegengrund aus."
+    },
+    {
+      "id": "de-u9-l1-q6",
+      "type": "audio_listen",
+      "prompt": "Hören Sie den Auszug aus der Universitätsvorlesung. Was wird zur Forschungsförderung mitgeteilt?",
+      "phrase": "Die Universität stellt den Nachwuchswissenschaftlern zusätzliche Drittmittel für interdisziplinäre Forschungsprojekte zur Verfügung.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Es werden zusätzliche Drittmittel für interdisziplinäre Forschung bereitgestellt",
+        "Die Drittmittel für interdisziplinäre Forschung werden gekürzt",
+        "Es gibt zusätzliche Stellen für Professoren",
+        "Die Mittel gehen nur an etablierte Forscher"
+      ],
+      "correctAnswer": "Es werden zusätzliche Drittmittel für interdisziplinäre Forschung bereitgestellt",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Der Dozent formuliert: 'stellt... zusätzliche Drittmittel... zur Verfügung'."
+    },
+    {
+      "id": "de-u9-l1-q7",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Die neuen empirischen Befunde bringen die tradierte Lehrmeinung ins ___.",
+      "missingWord": "Wanken",
+      "options": [
+        "Wanken",
+        "Gleichgewicht",
+        "Ziel",
+        "Detail"
+      ],
+      "correctAnswer": "Wanken",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'etwas ins Wanken bringen' = die Gültigkeit erschüttern. 'ins Gleichgewicht bringen' bedeutet das Gegenteil."
+    },
+    {
+      "id": "de-u9-l1-q8",
+      "type": "matching",
+      "prompt": "Transformieren Sie Verben in akademische Substantive mit Genitivanschluss:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "die Daten analysieren",
+          "english": "die Analyse der Daten"
+        },
+        {
+          "native": "die Theorie überprüfen",
+          "english": "die Überprüfung der Theorie"
+        },
+        {
+          "native": "die Parameter modifizieren",
+          "english": "die Modifikation der Parameter"
+        },
+        {
+          "native": "die Phänomene beschreiben",
+          "english": "die Beschreibung der Phänomene"
+        }
+      ],
+      "explanation": "Aus Verb + Objekt wird Nomen + Genitiv: die Daten analysieren → die Analyse der Daten. So entsteht der typische Nominalstil."
+    }
+  ]
+}

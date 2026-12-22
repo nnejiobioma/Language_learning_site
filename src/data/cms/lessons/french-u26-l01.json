@@ -1,0 +1,188 @@
+{
+  "language": "french",
+  "unit": "fr-unit-26",
+  "order": 1,
+  "id": "fr-u26-l1",
+  "title": "Lesson 1: French Literary Stylistics & Poetics",
+  "description": "Analyze Baudelaire's alexandrines, Proust's involuntary memory (la madeleine de Proust), and stylistic figures (chiasme, litote).",
+  "xp": 50,
+  "questions": [
+    {
+      "id": "fr-u26-l1-q1",
+      "type": "matching",
+      "prompt": "Match French literary stylistic figures with definitions:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "La litote (ex: 'Va, je ne te hais point')",
+          "english": "Understatement expressing more by saying less (Corneille)"
+        },
+        {
+          "native": "L'alexandrin",
+          "english": "Classical 12-syllable French poetic verse"
+        },
+        {
+          "native": "L'anaphore",
+          "english": "Repetition of a word at the beginning of successive clauses"
+        },
+        {
+          "native": "Le chiasme",
+          "english": "Crossed structural arrangement (ABBA)"
+        }
+      ],
+      "explanation": "The litotes says less to mean more: 'Va, je ne te hais point' (Le Cid) means 'I love you'. An alexandrine has 12 syllables."
+    },
+    {
+      "id": "fr-u26-l1-q2",
+      "type": "multiple_choice",
+      "prompt": "What is 'la madeleine de Proust'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "A taste or smell that suddenly brings back a memory",
+        "A famous pastry recipe",
+        "A character in a novel by Zola",
+        "A type of poem"
+      ],
+      "correctAnswer": "A taste or smell that suddenly brings back a memory",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "In 'Du côté de chez Swann', the taste of a madeleine dipped in tea brings back the narrator's childhood. It's now a common expression."
+    },
+    {
+      "id": "fr-u26-l1-q3",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Baudelaire a publié « Les Fleurs du ___ » en 1857.",
+      "missingWord": "mal",
+      "options": [
+        "mal",
+        "mai",
+        "malheur",
+        "mot"
+      ],
+      "correctAnswer": "mal",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Les Fleurs du mal' (The Flowers of Evil) was prosecuted for offending public morals when it came out."
+    },
+    {
+      "id": "fr-u26-l1-q4",
+      "type": "multiple_choice",
+      "prompt": "How many syllables does an alexandrine have?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "12",
+        "10",
+        "8",
+        "14"
+      ],
+      "correctAnswer": "12",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "The alexandrine (12 syllables, usually split 6 + 6) is the great verse of French classical theatre and poetry."
+    },
+    {
+      "id": "fr-u26-l1-q5",
+      "type": "audio_listen",
+      "prompt": "Listen. Which figure of speech is this line from Corneille?",
+      "phrase": "Va, je ne te hais point.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "A litotes (saying less to mean more)",
+        "A hyperbole",
+        "A metaphor",
+        "An anaphora"
+      ],
+      "correctAnswer": "A litotes (saying less to mean more)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Chimène says 'I don't hate you' to mean 'I love you': saying less to mean more."
+    },
+    {
+      "id": "fr-u26-l1-q6",
+      "type": "scramble",
+      "prompt": "Put the words in order (the first sentence of 'À la recherche du temps perdu'):",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Longtemps,",
+        "je",
+        "me",
+        "suis",
+        "couché",
+        "de",
+        "bonne",
+        "heure."
+      ],
+      "correctTokens": [
+        "Longtemps,",
+        "je",
+        "me",
+        "suis",
+        "couché",
+        "de",
+        "bonne",
+        "heure."
+      ],
+      "pairs": [],
+      "explanation": "Proust's famous opening: 'For a long time, I went to bed early.'"
+    },
+    {
+      "id": "fr-u26-l1-q7",
+      "type": "multiple_choice",
+      "prompt": "Who wrote 'Madame Bovary'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Gustave Flaubert",
+        "Stendhal",
+        "Guy de Maupassant",
+        "Émile Zola"
+      ],
+      "correctAnswer": "Gustave Flaubert",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Flaubert published 'Madame Bovary' in 1857, the same year as 'Les Fleurs du mal'. Both were put on trial."
+    },
+    {
+      "id": "fr-u26-l1-q8",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Un ___ est un poème de quatorze vers.",
+      "missingWord": "sonnet",
+      "options": [
+        "sonnet",
+        "rondeau",
+        "haïku",
+        "quatrain"
+      ],
+      "correctAnswer": "sonnet",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "A sonnet has 14 lines: two quatrains (4 lines) and two tercets (3 lines)."
+    }
+  ]
+}

@@ -1,0 +1,249 @@
+{
+  "language": "spanish",
+  "unit": "es-unit-12",
+  "order": 1,
+  "id": "es-u12-l1",
+  "title": "Lección 1: El Condicional Simple (Cortesía y Consejos)",
+  "description": "Aprende las desinencias regulares e irregulares del condicional simple y utilízalo para suavizar peticiones y dar consejos ('yo en tu lugar...').",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "es-u12-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "¿Cuáles son las terminaciones del Condicional Simple para todas las conjugaciones (-ar, -er, -ir)?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "-ía, -ías, -ía, -íamos, -íais, -ían sobre el infinitivo completo",
+        "-é, -ás, -á, -emos, -éis, -án",
+        "-aba, -abas, -aba, -ábamos",
+        "-ara, -aras, -ara, -áramos"
+      ],
+      "correctAnswer": "-ía, -ías, -ía, -íamos, -íais, -ían sobre el infinitivo completo",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "El condicional regular se forma añadiendo -ía, -ías, -ía, -íamos, -íais, -ían directamente al infinitivo completo."
+    },
+    {
+      "id": "es-u12-l1-q2",
+      "type": "scramble",
+      "prompt": "Ordena las palabras para pedir un favor con cortesía en condicional:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "¿Podría",
+        "usted",
+        "ayudarme",
+        "con",
+        "esta",
+        "maleta?"
+      ],
+      "correctTokens": [
+        "¿Podría",
+        "usted",
+        "ayudarme",
+        "con",
+        "esta",
+        "maleta?"
+      ],
+      "pairs": [],
+      "explanation": "El condicional de cortesía suaviza las peticiones formales: '¿Podría usted...?'."
+    },
+    {
+      "id": "es-u12-l1-q3",
+      "type": "matching",
+      "prompt": "Empareja los verbos irregulares con su raíz en futuro y condicional:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Tener",
+          "english": "tendr- (tendría)"
+        },
+        {
+          "native": "Poner",
+          "english": "pondr- (pondría)"
+        },
+        {
+          "native": "Hacer",
+          "english": "har- (haría)"
+        },
+        {
+          "native": "Decir",
+          "english": "dir- (diría)"
+        }
+      ],
+      "explanation": "Futuro y condicional comparten raíz irregular: tener → tendr- (tendré, tendría), poner → pondr-, hacer → har-, decir → dir-. Las terminaciones son las regulares."
+    },
+    {
+      "id": "es-u12-l1-q4",
+      "type": "multiple_choice",
+      "prompt": "¿Cuál es la forma del condicional simple de 'querer' para 'Yo'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Querría",
+        "Quería",
+        "Querré",
+        "Queriendo"
+      ],
+      "correctAnswer": "Querría",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "El verbo 'querer' tiene raíz irregular con doble 'r': 'querría'."
+    },
+    {
+      "id": "es-u12-l1-q5",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Yo en tu lugar ___ con el director inmediatamente.",
+      "missingWord": "hablaría",
+      "options": [
+        "hablaría",
+        "hablo",
+        "hablé",
+        "hablar"
+      ],
+      "correctAnswer": "hablaría",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Para dar consejos con la estructura 'Yo que tú...' o 'Yo en tu lugar...' se utiliza el condicional simple: 'hablaría'."
+    },
+    {
+      "id": "es-u12-l1-q6",
+      "type": "scramble",
+      "prompt": "Ordena las palabras para estructurar un consejo en condicional:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Yo",
+        "en",
+        "tu",
+        "lugar",
+        "descansaría",
+        "este",
+        "fin",
+        "de",
+        "semana."
+      ],
+      "correctTokens": [
+        "Yo",
+        "en",
+        "tu",
+        "lugar",
+        "descansaría",
+        "este",
+        "fin",
+        "de",
+        "semana."
+      ],
+      "pairs": [],
+      "explanation": "Estructura de recomendación empática: 'Yo en tu lugar + condicional'."
+    },
+    {
+      "id": "es-u12-l1-q7",
+      "type": "multiple_choice",
+      "prompt": "¿Qué valor tiene el condicional en la frase: 'Serían las tres de la tarde cuando ocurrió'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Probabilidad o aproximación en el pasado",
+        "Una condición irrealizable",
+        "Una petición cortés",
+        "Un deseo referido al futuro"
+      ],
+      "correctAnswer": "Probabilidad o aproximación en el pasado",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "El condicional simple se usa también para formular hipótesis o estimaciones sobre acontecimientos pasados."
+    },
+    {
+      "id": "es-u12-l1-q8",
+      "type": "matching",
+      "prompt": "Empareja los usos del Condicional Simple con su ejemplo representativo:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "¿Me pasaría la sal?",
+          "english": "Cortesía o atenuación"
+        },
+        {
+          "native": "Deberías comer más fruta",
+          "english": "Consejo o sugerencia"
+        },
+        {
+          "native": "Ayer tendría unos 40 años",
+          "english": "Estimación o probabilidad pasada"
+        },
+        {
+          "native": "Me encantaría viajar a Japón",
+          "english": "Expresión de deseo"
+        }
+      ],
+      "explanation": "El condicional sirve para pedir con cortesía ('¿Me pasaría la sal?'), aconsejar ('Deberías…'), suponer sobre el pasado ('Tendría unos 40 años' = probablemente tenía) y expresar deseos ('Me encantaría…')."
+    },
+    {
+      "id": "es-u12-l1-q9",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "¿Usted ___ tan amable de explicarme este procedimiento?",
+      "missingWord": "sería",
+      "options": [
+        "sería",
+        "es",
+        "era",
+        "fuera"
+      ],
+      "correctAnswer": "sería",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Fórmula de máxima cortesía formal: '¿Sería tan amable de...?'."
+    },
+    {
+      "id": "es-u12-l1-q10",
+      "type": "multiple_choice",
+      "prompt": "¿Cuál es el condicional simple de 'saber' para 'Nosotros'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Sabríamos",
+        "Saberíamos",
+        "Supiéramos",
+        "Sabemos"
+      ],
+      "correctAnswer": "Sabríamos",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "La raíz irregular es 'sabr-' + -íamos: 'sabríamos'."
+    }
+  ]
+}

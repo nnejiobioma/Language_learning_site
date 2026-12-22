@@ -1,0 +1,126 @@
+{
+  "language": "finnish",
+  "unit": "fi-unit-10",
+  "order": 1,
+  "id": "fi-u10-l1",
+  "title": "Lesson 1: Participial Replacements (Lauseenvastikkeet)",
+  "description": "Master temporal, final, and modal clause shortenings (-essaan, -akseen, -en).",
+  "xp": 60,
+  "questions": [
+    {
+      "id": "fi-u10-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "What does the temporal construction 'Hänen saapuessaan' replace?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'Kun hän saapui' (When he/she arrived)",
+        "'Jotta hän saapuu' (So that he/she arrives)",
+        "'Koska hän saapui' (Because he/she arrived)",
+        "'Jos hän saapuu' (If he/she arrives)"
+      ],
+      "correctAnswer": "'Kun hän saapui' (When he/she arrived)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "The inessive 2nd infinitive replacement 'tehdessä' replaces a temporal 'kun' clause."
+    },
+    {
+      "id": "fi-u10-l1-q2",
+      "type": "matching",
+      "prompt": "Match participial clause contractions:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Tullessaan kotiin",
+          "english": "When arriving home (-essA)"
+        },
+        {
+          "native": "Saavuttaakseen tavoitteen",
+          "english": "In order to reach the goal (-Akseen)"
+        },
+        {
+          "native": "Juosten",
+          "english": "By running (2nd infinitive instructive -en)"
+        },
+        {
+          "native": "Muistaakseni",
+          "english": "As far as I remember (-kseni)"
+        }
+      ],
+      "explanation": "These forms shorten whole clauses: tullessaan = kun hän tuli, saavuttaakseen = jotta hän saavuttaisi."
+    },
+    {
+      "id": "fi-u10-l1-q3",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Hän heräsi aikaisin ___ (saada) junan kiinni.",
+      "missingWord": "saadakseen",
+      "options": [
+        "saadakseen",
+        "saada",
+        "sai",
+        "saadessaan"
+      ],
+      "correctAnswer": "saadakseen",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Final clause contraction: 'saada' + -kseen = 'saadakseen' (in order to catch)."
+    },
+    {
+      "id": "fi-u10-l1-q4",
+      "type": "scramble",
+      "prompt": "Assemble: 'As far as I know, the decision has been made'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Tietääkseni",
+        "päätös",
+        "on",
+        "jo",
+        "tehty",
+        "tietäen"
+      ],
+      "correctTokens": [
+        "Tietääkseni",
+        "päätös",
+        "on",
+        "jo",
+        "tehty"
+      ],
+      "pairs": [],
+      "explanation": "'Tietääkseni' = as far as I know."
+    },
+    {
+      "id": "fi-u10-l1-q5",
+      "type": "audio_listen",
+      "prompt": "Listen to the modal shortening and select what it means:",
+      "phrase": "Kävelin kotiin laulellen",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "I walked home while singing (singingly)",
+        "I sang because I was home",
+        "I walked home quietly",
+        "I will sing at home"
+      ],
+      "correctAnswer": "I walked home while singing (singingly)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'-llen' expresses simultaneous modal manner."
+    }
+  ]
+}

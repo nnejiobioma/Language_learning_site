@@ -1,0 +1,435 @@
+{
+  "language": "pidgin",
+  "unit": "p-unit-2",
+  "order": 2,
+  "id": "p-u2-l2",
+  "title": "Lesson 2: Completive Don & Imperfective Dey",
+  "description": "Contrast the completive/perfective aspect marker 'Don' with ongoing 'Dey' and the negative perfective 'Never'.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "p-u2-l2-q1",
+      "type": "multiple_choice",
+      "prompt": "What does the auxiliary particle 'don' indicate in Nigerian Pidgin?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Completive / perfective aspect (the action has finished / taken place)",
+        "Future intention",
+        "A question word",
+        "An adjective of size"
+      ],
+      "correctAnswer": "Completive / perfective aspect (the action has finished / taken place)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Don' marks completed actions, translating to English present perfect ('have done') or simple past."
+    },
+    {
+      "id": "p-u2-l2-q2",
+      "type": "multiple_choice",
+      "prompt": "What does 'I don chop' mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'I have eaten' / 'I have had my meal'",
+        "'I am eating right now'",
+        "'I will eat later'",
+        "'I am hungry'"
+      ],
+      "correctAnswer": "'I have eaten' / 'I have had my meal'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Don chop' indicates the eating event has reached completion."
+    },
+    {
+      "id": "p-u2-l2-q3",
+      "type": "multiple_choice",
+      "prompt": "How do you negate 'don' to express 'I have not yet eaten'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'I never chop'",
+        "'I no don chop'",
+        "'I don not chop'",
+        "'Chop no be me'"
+      ],
+      "correctAnswer": "'I never chop'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "The negative counterpart of completive 'don' is 'never' (pronounced /nɛva/), meaning 'have not yet'."
+    },
+    {
+      "id": "p-u2-l2-q4",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: 'The meeting _____ (has finished) now.'",
+      "phrase": "",
+      "sentence": "The meeting ___ (has finished) now.",
+      "missingWord": "don finish",
+      "options": [
+        "don finish",
+        "dey finish",
+        "go finish",
+        "never finish"
+      ],
+      "correctAnswer": "don finish",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Don finish' indicates completed closure."
+    },
+    {
+      "id": "p-u2-l2-q5",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: 'I _____ (have not yet) see the new video.'",
+      "phrase": "",
+      "sentence": "I ___ (have not yet) see the new video.",
+      "missingWord": "never",
+      "options": [
+        "never",
+        "no don",
+        "did not",
+        "not"
+      ],
+      "correctAnswer": "never",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Never' is the negative perfective marker ('have not yet')."
+    },
+    {
+      "id": "p-u2-l2-q6",
+      "type": "multiple_choice",
+      "prompt": "In digital news navigation, what does 'Things Wey Don Happen' mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Current events / news of things that have occurred",
+        "Things that will never occur",
+        "Things we are planning to build",
+        "Fictional stories"
+      ],
+      "correctAnswer": "Current events / news of things that have occurred",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Standard news media section: 'Things Wey Don Happen' translates 'News / Events that have taken place'."
+    },
+    {
+      "id": "p-u2-l2-q7",
+      "type": "multiple_choice",
+      "prompt": "How do you say 'They have written many things' in Pidgin?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'Dem don write plenty tings'",
+        "'Dem dey write plenty tings'",
+        "'Dem go write plenty tings'",
+        "'Dem never write plenty tings'"
+      ],
+      "correctAnswer": "'Dem don write plenty tings'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Dem don write' = They have written."
+    },
+    {
+      "id": "p-u2-l2-q8",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: 'Check the news wey we _____ (have added).'",
+      "phrase": "",
+      "sentence": "Check the news wey we ___ (have added).",
+      "missingWord": "don add",
+      "options": [
+        "don add",
+        "de add",
+        "go add",
+        "never add"
+      ],
+      "correctAnswer": "don add",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Standard media Pidgin: 'news wey we don add' (news we have added)."
+    },
+    {
+      "id": "p-u2-l2-q9",
+      "type": "multiple_choice",
+      "prompt": "What does 'E don reach time' mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "The appointed time has arrived",
+        "Time has run backward",
+        "The clock is broken",
+        "There is plenty of time left"
+      ],
+      "correctAnswer": "The appointed time has arrived",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'E don reach' indicates a boundary or milestone has been achieved."
+    },
+    {
+      "id": "p-u2-l2-q10",
+      "type": "multiple_choice",
+      "prompt": "What is the difference between 'I dey go' and 'I don go'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'I dey go' = I am going (ongoing); 'I don go' = I have gone / departed (completed)",
+        "'I dey go' = I have arrived; 'I don go' = I am standing",
+        "They mean the exact same thing",
+        "'I don go' means I will never go"
+      ],
+      "correctAnswer": "'I dey go' = I am going (ongoing); 'I don go' = I have gone / departed (completed)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Crucial aspectual contrast: 'dey' is imperfective/continuous; 'don' is perfective/completive."
+    },
+    {
+      "id": "p-u2-l2-q11",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: 'The bus _____ (has left) the station.'",
+      "phrase": "",
+      "sentence": "The bus ___ (has left) the station.",
+      "missingWord": "don commot",
+      "options": [
+        "don commot",
+        "dey commot",
+        "go commot",
+        "never commot"
+      ],
+      "correctAnswer": "don commot",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Don commot' indicates completed departure."
+    },
+    {
+      "id": "p-u2-l2-q12",
+      "type": "multiple_choice",
+      "prompt": "What does the expression 'E don do!' mean when someone is serving you food or pouring a drink?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'It is enough! / That will suffice!'",
+        "'Do it more quickly!'",
+        "'It has spoiled!'",
+        "'Bring another plate!'"
+      ],
+      "correctAnswer": "'It is enough! / That will suffice!'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'E don do' is the universal expression for 'It is sufficient / That's enough'."
+    },
+    {
+      "id": "p-u2-l2-q13",
+      "type": "multiple_choice",
+      "prompt": "How do you translate: 'We haven't reached the market yet'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'We never reach market'",
+        "'We no don reach market'",
+        "'We dey reach market'",
+        "'Market don reach us'"
+      ],
+      "correctAnswer": "'We never reach market'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Never reach' = have not yet arrived."
+    },
+    {
+      "id": "p-u2-l2-q14",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: 'My money _____ (has completely finished).' ",
+      "phrase": "",
+      "sentence": "My money ___ (has completely finished).",
+      "missingWord": "don finish kpata-kpata",
+      "options": [
+        "don finish kpata-kpata",
+        "dey finish",
+        "never finish",
+        "go finish"
+      ],
+      "correctAnswer": "don finish kpata-kpata",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Don finish kpata-kpata' combines completive 'don' with the totalizing ideophone 'kpata-kpata'."
+    },
+    {
+      "id": "p-u2-l2-q15",
+      "type": "scramble",
+      "prompt": "Arrange the words to say: 'Things that we have written in this book.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Things",
+        "don",
+        "write",
+        "this",
+        "inside",
+        "book",
+        "wey",
+        "we"
+      ],
+      "correctTokens": [
+        "Things",
+        "wey",
+        "we",
+        "don",
+        "write",
+        "inside",
+        "this",
+        "book"
+      ],
+      "pairs": [],
+      "explanation": "Standard literary phrasing: 'Things wey we don write inside this book'."
+    },
+    {
+      "id": "p-u2-l2-q16",
+      "type": "scramble",
+      "prompt": "Arrange the words to say: 'I have not yet heard that news.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "never",
+        "I",
+        "dat",
+        "hear",
+        "news"
+      ],
+      "correctTokens": [
+        "I",
+        "never",
+        "hear",
+        "dat",
+        "news"
+      ],
+      "pairs": [],
+      "explanation": "'I never hear dat news' uses negative completive 'never'."
+    },
+    {
+      "id": "p-u2-l2-q17",
+      "type": "matching",
+      "prompt": "Match each sentence with its aspectual status:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Imperfective / Ongoing now",
+          "english": "I dey sleep"
+        },
+        {
+          "native": "Perfective / Completed",
+          "english": "I don wake"
+        },
+        {
+          "native": "Negative completive / Not yet",
+          "english": "I never wake"
+        },
+        {
+          "native": "Future / Anticipated",
+          "english": "I go sleep"
+        }
+      ],
+      "explanation": "Mastery of the core aspectual quadrant."
+    },
+    {
+      "id": "p-u2-l2-q18",
+      "type": "matching",
+      "prompt": "Match the Pidgin phrase to its English translation:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Everything is prepared and ready",
+          "english": "E don set"
+        },
+        {
+          "native": "The secret has leaked / trouble has started",
+          "english": "E don burst"
+        },
+        {
+          "native": "It is enough",
+          "english": "E don do"
+        },
+        {
+          "native": "It is not yet ready",
+          "english": "E never ready"
+        }
+      ],
+      "explanation": "High-frequency completive and negative-completive idioms."
+    },
+    {
+      "id": "p-u2-l2-q19",
+      "type": "audio_listen",
+      "prompt": "Listen: 'Check the new tins wey we don add for the shop.' What is the listener asked to do?",
+      "phrase": "Check the new tins wey we don add for the shop.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Look at the new things that have been added to the shop",
+        "Remove old things from the shop",
+        "Count the money in the shop",
+        "Close the shop for the day"
+      ],
+      "correctAnswer": "Look at the new things that have been added to the shop",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Don add = have added (completed). Tins (things) is a common Pidgin spelling."
+    },
+    {
+      "id": "p-u2-l2-q20",
+      "type": "audio_listen",
+      "prompt": "Listen to the audio text: 'You don chop afternoon food abi you never chop?' What is being inquired?",
+      "phrase": "You don chop afternoon food abi you never chop?",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Have you eaten lunch or have you not yet eaten?",
+        "What did you cook for yesterday's dinner?",
+        "Are you going to the market to buy rice?",
+        "Do you know how to bake bread?"
+      ],
+      "correctAnswer": "Have you eaten lunch or have you not yet eaten?",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'You don chop... abi you never chop?' contrasts 'don' (completed) with 'never' (not yet)."
+    }
+  ]
+}

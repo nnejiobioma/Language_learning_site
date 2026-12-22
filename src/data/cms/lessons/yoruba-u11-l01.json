@@ -1,0 +1,470 @@
+{
+  "language": "yoruba",
+  "unit": "y-unit-11",
+  "order": 1,
+  "id": "y-u11-l1",
+  "title": "Lesson 1: Gbólóhùn Alákànpọ̀, Ìṣẹ̀dá Ọ̀rọ̀ àti Ìsunkì Fáwẹ́lì (Complex Syntax & Morphology)",
+  "description": "Master complex subordinate clauses with \"tí\", noun derivation through vowel prefixation and reduplication, and vowel elision/contraction rules.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "y-u11-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "Which universal relative pronoun introduces relative subordinate clauses ('the boy WHO came') in Yoruba?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Tí",
+        "Nígbà",
+        "Bí",
+        "Ṣùgbọ́n"
+      ],
+      "correctAnswer": "Tí",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Tí' is the relative marker equivalent to who, which, or that (e.g. 'ọmọkùnrin tí ó wá' = the boy who came)."
+    },
+    {
+      "id": "y-u11-l1-q2",
+      "type": "matching",
+      "prompt": "Match Yoruba morphological derivation (ìṣẹ̀dá ọ̀rọ̀) examples with processes:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Lọ (verb: to go)",
+          "english": "Ilọ (noun: departure / going)"
+        },
+        {
+          "native": "Kọ̀wé (verb: write)",
+          "english": "Ìkọ̀wé (noun: writing / orthography)"
+        },
+        {
+          "native": "Jẹ (verb: eat)",
+          "english": "Jíjẹ (noun: eating / edible - Reduplication)"
+        },
+        {
+          "native": "Ṣe (verb: do)",
+          "english": "Ìṣe (noun: deed / action / conduct)"
+        }
+      ],
+      "explanation": "Nouns are formed from verbs with prefixes (ì-) or by repeating the first syllable (jẹ → jíjẹ)."
+    },
+    {
+      "id": "y-u11-l1-q3",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "When the verb 'ra' (buy) combines with 'ẹja' (fish), vowel contraction (ìsunkì fáwẹ́lì) produces '___'.",
+      "missingWord": "rẹja",
+      "options": [
+        "rẹja",
+        "raẹja",
+        "jaẹra",
+        "raja"
+      ],
+      "correctAnswer": "rẹja",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ra ẹja' contracts through vowel elision of the first vowel into 'rẹja' (buy fish)."
+    },
+    {
+      "id": "y-u11-l1-q4",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'The man who bought a car has arrived.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Ọkùnrin",
+        "tí",
+        "ó",
+        "ra",
+        "mọ́tò",
+        "ti",
+        "dé"
+      ],
+      "correctTokens": [
+        "Ọkùnrin",
+        "tí",
+        "ó",
+        "ra",
+        "mọ́tò",
+        "ti",
+        "dé"
+      ],
+      "pairs": [],
+      "explanation": "Tí = who/which: ọkùnrin tí ó ra mọ́tò = the man who bought a car."
+    },
+    {
+      "id": "y-u11-l1-q5",
+      "type": "audio_listen",
+      "prompt": "Listen to the conditional sentence. What does it guarantee?",
+      "phrase": "Bí o bá kẹ́kọ̀ọ́ dáadáa, wàá yege nínú ìdánwò",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "If you study very well, you will pass the examination",
+        "Unless you wake up early, you will be late",
+        "Because the exam was difficult, students wept",
+        "The teacher will postpone the examination"
+      ],
+      "correctAnswer": "If you study very well, you will pass the examination",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Bí... bá...' forms the conditional clause: 'If you study well, you will succeed (yege)'."
+    },
+    {
+      "id": "y-u11-l1-q6",
+      "type": "multiple_choice",
+      "prompt": "What is vowel contraction called in Yoruba phonology?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Ìsunkì fáwẹ́lì",
+        "Àmì ohùn",
+        "Àpólà ọ̀rọ̀",
+        "Gbólóhùn àbùdá"
+      ],
+      "correctAnswer": "Ìsunkì fáwẹ́lì",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ìsunkì fáwẹ́lì' refers to vowel contraction or coalescence when two vowels meet across morpheme boundaries."
+    },
+    {
+      "id": "y-u11-l1-q7",
+      "type": "matching",
+      "prompt": "Match vowel contraction examples in everyday Yoruba:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Kọ + ìwé",
+          "english": "Kọ̀wé (To write / Write a letter)"
+        },
+        {
+          "native": "Mu + omi",
+          "english": "Mumi (To drink water)"
+        },
+        {
+          "native": "Wọ + aṣọ",
+          "english": "Wọṣọ (To wear clothes)"
+        },
+        {
+          "native": "Gbé + ìyàwó",
+          "english": "Gbéyàwó (To take a bride / Marry)"
+        }
+      ],
+      "explanation": "When a verb meets a noun starting with a vowel, one vowel drops: kọ + ìwé → kọ̀wé."
+    },
+    {
+      "id": "y-u11-l1-q8",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "A complex sentence containing a main clause and one or more subordinate clauses is termed 'Gbólóhùn ___'.",
+      "missingWord": "Alákànpọ̀",
+      "options": [
+        "Alákànpọ̀",
+        "Mọ́kànlá",
+        "Kékeré",
+        "Àìkú"
+      ],
+      "correctAnswer": "Alákànpọ̀",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Gbólóhùn alákànpọ̀' is a complex or compound-complex sentence structure."
+    },
+    {
+      "id": "y-u11-l1-q9",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'We built a new house by the river.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "A",
+        "kọ́",
+        "ilé",
+        "tuntun",
+        "sí",
+        "etí",
+        "odò"
+      ],
+      "correctTokens": [
+        "A",
+        "kọ́",
+        "ilé",
+        "tuntun",
+        "sí",
+        "etí",
+        "odò"
+      ],
+      "pairs": [],
+      "explanation": "A kọ́ ilé = we built a house; sí etí odò = by the river (literally at the river’s ear)."
+    },
+    {
+      "id": "y-u11-l1-q10",
+      "type": "multiple_choice",
+      "prompt": "Which noun means 'worker', from 'ṣiṣẹ́' (to work)?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Òṣìṣẹ́",
+        "Iṣẹ́",
+        "Àìṣiṣẹ́",
+        "Ibiṣẹ́"
+      ],
+      "correctAnswer": "Òṣìṣẹ́",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Òṣìṣẹ́ = worker. Iṣẹ́ = work, àìṣiṣẹ́ = not working, ibiṣẹ́ = workplace."
+    },
+    {
+      "id": "y-u11-l1-q11",
+      "type": "audio_listen",
+      "prompt": "Listen to the complex relative clause. What truth does it assert?",
+      "phrase": "Kò sí ohun tí ó ṣòro fún Ọlọ́run",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "There is nothing that is impossible for God",
+        "Everything in this world is difficult",
+        "Work hard before you ask for help",
+        "God loves those who worship in truth"
+      ],
+      "correctAnswer": "There is nothing that is impossible for God",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Kò sí ohun tí ó ṣòro...' = There is nothing that is difficult/impossible for God."
+    },
+    {
+      "id": "y-u11-l1-q12",
+      "type": "matching",
+      "prompt": "Match grammatical terms in Yoruba syntax:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Gbólóhùn àbùdá",
+          "english": "Subordinate / Dependent clause"
+        },
+        {
+          "native": "Gbólóhùn pọ́nńbélé",
+          "english": "Simple independent sentence"
+        },
+        {
+          "native": "Àpólà ọ̀rọ̀-orúkọ",
+          "english": "Noun phrase"
+        },
+        {
+          "native": "Àpólà ọ̀rọ̀-ìṣe",
+          "english": "Verb phrase"
+        }
+      ],
+      "explanation": "Terms for parts of a sentence: dependent clause, simple sentence, noun phrase, verb phrase."
+    },
+    {
+      "id": "y-u11-l1-q13",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "When deriving the gerund of 'wá' (to come) through partial reduplication, the resulting noun is '___'.",
+      "missingWord": "Wíwá",
+      "options": [
+        "Wíwá",
+        "Ìwá",
+        "Wáwá",
+        "Ọ̀wá"
+      ],
+      "correctAnswer": "Wíwá",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Verbal reduplication attaches a high-toned CV prefix with 'í': wá -> wíwá (coming / arrival)."
+    },
+    {
+      "id": "y-u11-l1-q14",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'The house we built has fallen apart.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Ilé",
+        "tí",
+        "a",
+        "kọ́",
+        "ti",
+        "bàjẹ́"
+      ],
+      "correctTokens": [
+        "Ilé",
+        "tí",
+        "a",
+        "kọ́",
+        "ti",
+        "bàjẹ́"
+      ],
+      "pairs": [],
+      "explanation": "Ilé tí a kọ́ = the house that we built; ti bàjẹ́ = has spoiled."
+    },
+    {
+      "id": "y-u11-l1-q15",
+      "type": "multiple_choice",
+      "prompt": "In vowel contraction (kọ + ìwé → kọ̀wé), what usually happens?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "The noun’s first vowel drops, and its tone may stay on the verb",
+        "The verb’s vowel always drops",
+        "Both vowels are kept",
+        "A consonant is added between them"
+      ],
+      "correctAnswer": "The noun’s first vowel drops, and its tone may stay on the verb",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "In kọ + ìwé, the ì disappears but its low tone moves onto kọ: kọ̀wé."
+    },
+    {
+      "id": "y-u11-l1-q16",
+      "type": "audio_listen",
+      "prompt": "Listen to the causal sentence. Why does he/she have plenty of money?",
+      "phrase": "Nítorí pé ó ṣiṣẹ́ kára, ó ní owó púpọ̀",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Because he/she worked diligently (ṣiṣẹ́ kára)",
+        "Because he won a lottery",
+        "Because his father gave him an inheritance",
+        "Because he saved money in the bank"
+      ],
+      "correctAnswer": "Because he/she worked diligently (ṣiṣẹ́ kára)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Nítorí pé ó ṣiṣẹ́ kára...' = Because he worked hard, he has plenty of money."
+    },
+    {
+      "id": "y-u11-l1-q17",
+      "type": "multiple_choice",
+      "prompt": "What is an appositive clause in Yoruba grammar?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Àpólà àpèjúwe àfikún",
+        "Kọ́nsónáǹtì",
+        "Sílébù",
+        "Àmì ìsàlẹ̀"
+      ],
+      "correctAnswer": "Àpólà àpèjúwe àfikún",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Àpólà àpèjúwe àfikún' functions as an appositive descriptive expansion."
+    },
+    {
+      "id": "y-u11-l1-q18",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "The negative prefix used to form antonymous nouns ('Àì-') turns 'mọ̀' (to know) into '___' (ignorance).",
+      "missingWord": "Àìmọ̀",
+      "options": [
+        "Àìmọ̀",
+        "Ìmọ̀",
+        "Mímọ̀",
+        "Olùmọ̀"
+      ],
+      "correctAnswer": "Àìmọ̀",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Àì-' is the negative nominalizing prefix: àìmọ̀ = ignorance / lack of knowledge."
+    },
+    {
+      "id": "y-u11-l1-q19",
+      "type": "multiple_choice",
+      "prompt": "What does 'Àìlera' mean, derived from 'lera' (to be healthy/strong)?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Illness / Infirmity / Weakness",
+        "Physical power",
+        "Speed",
+        "Wealth"
+      ],
+      "correctAnswer": "Illness / Infirmity / Weakness",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Àì-' (not) + 'lera' (strong body) = 'Àìlera' (illness, infirmity, bodily weakness)."
+    },
+    {
+      "id": "y-u11-l1-q20",
+      "type": "matching",
+      "prompt": "Match derived negative nouns with English meanings:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Àìsùn",
+          "english": "Sleeplessness / Vigil"
+        },
+        {
+          "native": "Àìsotítọ́",
+          "english": "Dishonesty / Untruthfulness"
+        },
+        {
+          "native": "Àìríran",
+          "english": "Blindness / Inability to see"
+        },
+        {
+          "native": "Àìgbọ́ràn",
+          "english": "Disobedience / Refusal to heed advice"
+        }
+      ],
+      "explanation": "Àì- means \"not\": àìsùn (not sleeping), àìsòtítọ́ (dishonesty), àìríran (blindness), àìgbọ́ràn (disobedience)."
+    }
+  ]
+}

@@ -1,0 +1,198 @@
+{
+  "language": "portuguese",
+  "unit": "pt-unit-1",
+  "order": 1,
+  "id": "pt-u1-l1",
+  "title": "Lesson 1.1: O Registo do Cidadão",
+  "description": "Filling in your details (NIF, NISS, health number) and introducing yourself with ser, ter and chamar-se.",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "pt-u1-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "Which document do you need in Portugal to sign a contract or open a bank account?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "O NIF (tax number)",
+        "O NISS (social security number)",
+        "O Número de Utente (health number)",
+        "A Carta de Condução (driving licence)"
+      ],
+      "correctAnswer": "O NIF (tax number)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "The NIF (Número de Identificação Fiscal) is your tax number. You need it for almost everything: contracts, bank accounts, even receipts. You get it at the Finanças office."
+    },
+    {
+      "id": "pt-u1-l1-q2",
+      "type": "matching",
+      "prompt": "Match each number or agency with the public service it belongs to:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "NIF",
+          "english": "Tax office (Finanças)"
+        },
+        {
+          "native": "NISS",
+          "english": "Social security (Segurança Social)"
+        },
+        {
+          "native": "Número de Utente",
+          "english": "National Health Service (SNS)"
+        },
+        {
+          "native": "AIMA",
+          "english": "Agency for Integration, Migration and Asylum"
+        }
+      ],
+      "explanation": "NIF for tax, NISS for work and benefits, Número de Utente for the health centre. AIMA handles residence permits."
+    },
+    {
+      "id": "pt-u1-l1-q3",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Bom dia. Eu ___ Manuel e sou residente em Lisboa.",
+      "missingWord": "chamo-me",
+      "options": [
+        "chamo-me",
+        "chama-se",
+        "chamam-se",
+        "chamar"
+      ],
+      "correctAnswer": "chamo-me",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Eu chamo-me Manuel' = My name is Manuel. In European Portuguese the pronoun usually goes after the verb with a hyphen: chamo-me."
+    },
+    {
+      "id": "pt-u1-l1-q4",
+      "type": "scramble",
+      "prompt": "Put the words in order: ‘I have a social security number.’",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Eu",
+        "tenho",
+        "o",
+        "número",
+        "de",
+        "segurança",
+        "social."
+      ],
+      "correctTokens": [
+        "Eu",
+        "tenho",
+        "o",
+        "número",
+        "de",
+        "segurança",
+        "social."
+      ],
+      "pairs": [],
+      "explanation": "'Eu tenho o número de segurança social.' Subject + ter (to have) + object."
+    },
+    {
+      "id": "pt-u1-l1-q5",
+      "type": "multiple_choice",
+      "prompt": "How do you answer the question 'Qual é o seu estado civil?' (What is your marital status?)",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Sou casado / solteiro / divorciado.",
+        "Tenho vinte e cinco anos.",
+        "Moro no Porto.",
+        "Sou engenheiro técnico."
+      ],
+      "correctAnswer": "Sou casado / solteiro / divorciado.",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Estado civil = marital status: solteiro (single), casado (married), divorciado (divorced), viúvo (widowed)."
+    },
+    {
+      "id": "pt-u1-l1-q6",
+      "type": "audio_listen",
+      "prompt": "Listen to the receptionist. Which number does she need?",
+      "phrase": "Para o seu processo no Centro de Saúde, necessito do seu Número de Utente do SNS.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "The health number (Número de Utente)",
+        "The tax number (NIF)",
+        "The social security number (NISS)",
+        "The passport number"
+      ],
+      "correctAnswer": "The health number (Número de Utente)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Necessito do seu Número de Utente do SNS' = I need your health service number. You need it for every visit to the health centre."
+    },
+    {
+      "id": "pt-u1-l1-q7",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "O senhor Silva ___ cidadão português.",
+      "missingWord": "é",
+      "options": [
+        "é",
+        "está",
+        "tem",
+        "sou"
+      ],
+      "correctAnswer": "é",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Use 'ser' for nationality and identity: 'O senhor Silva é cidadão português.' 'Estar' is for temporary states, 'ter' means to have."
+    },
+    {
+      "id": "pt-u1-l1-q8",
+      "type": "matching",
+      "prompt": "Match each pronoun with its form of 'ter' (to have):",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Eu",
+          "english": "tenho"
+        },
+        {
+          "native": "Tu",
+          "english": "tens"
+        },
+        {
+          "native": "Você / Ele",
+          "english": "tem"
+        },
+        {
+          "native": "Nós",
+          "english": "temos"
+        }
+      ],
+      "explanation": "eu tenho, tu tens, você/ele/ela tem, nós temos. 'Você' uses the same form as 'ele'."
+    }
+  ]
+}

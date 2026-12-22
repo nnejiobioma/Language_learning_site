@@ -1,0 +1,124 @@
+{
+  "language": "finnish",
+  "unit": "fi-unit-9",
+  "order": 3,
+  "id": "fi-u9-l3",
+  "title": "Lesson 3: Regional Dialects of Finland (Murteet)",
+  "description": "Recognize phonetic and lexical shifts across Helsinki slang, Savo, Ostrobothnia, and Turku.",
+  "xp": 50,
+  "questions": [
+    {
+      "id": "fi-u9-l3-q1",
+      "type": "multiple_choice",
+      "prompt": "Which Finnish dialect region is famous for using 'mie' and 'sie' instead of 'minä' and 'sinä'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Eastern dialects (Karjala / Kaakkoismurteet)",
+        "Turku south-western",
+        "Helsinki Stadi slang",
+        "Vaasa coastal"
+      ],
+      "correctAnswer": "Eastern dialects (Karjala / Kaakkoismurteet)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Mie' and 'sie' are characteristic of southeastern/Karelian dialects."
+    },
+    {
+      "id": "fi-u9-l3-q2",
+      "type": "matching",
+      "prompt": "Match dialect words with standard Finnish:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Spora (Helsinki slang)",
+          "english": "Raitiovaunu (tram)"
+        },
+        {
+          "native": "Moro (Tampere)",
+          "english": "Hei (hello)"
+        },
+        {
+          "native": "Mie / sie (eastern dialects)",
+          "english": "Minä / sinä"
+        },
+        {
+          "native": "Skidi (Helsinki slang)",
+          "english": "Lapsi (child)"
+        }
+      ],
+      "explanation": "Helsinki slang has many Swedish loans (spora, skidi). 'Moro' is the Tampere greeting. The east says mie/sie for minä/sinä."
+    },
+    {
+      "id": "fi-u9-l3-q3",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Stadin slangissa spora tarkoittaa ___ (tram).",
+      "missingWord": "raitiovaunua",
+      "options": [
+        "raitiovaunua",
+        "bussia",
+        "junaa",
+        "laivaa"
+      ],
+      "correctAnswer": "raitiovaunua",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "In Helsinki slang, 'spora' is a tram / streetcar."
+    },
+    {
+      "id": "fi-u9-l3-q4",
+      "type": "scramble",
+      "prompt": "Assemble: 'Are you coming with us?' (Eastern dialect mie/sie)",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Tuukko",
+        "sie",
+        "meijän",
+        "mukkaan?",
+        "minä"
+      ],
+      "correctTokens": [
+        "Tuukko",
+        "sie",
+        "meijän",
+        "mukkaan?"
+      ],
+      "pairs": [],
+      "explanation": "Dialectal lengthening and 'sie' pronoun."
+    },
+    {
+      "id": "fi-u9-l3-q5",
+      "type": "audio_listen",
+      "prompt": "Listen to the famous regional greeting and identify the city:",
+      "phrase": "Moro! Mitäs nääs kuuluu?",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Tampere",
+        "Turku",
+        "Oulu",
+        "Rovaniemi"
+      ],
+      "correctAnswer": "Tampere",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Moro' and 'nääs' are famous markers of the Tampere area."
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "language": "finnish",
+  "unit": "fi-unit-3",
+  "order": 2,
+  "id": "fi-u3-l2",
+  "title": "Lesson 2: Object Rules (Accusative vs Partitive Basics)",
+  "description": "Understand when Finnish direct objects require the partitive vs total accusative.",
+  "xp": 30,
+  "questions": [
+    {
+      "id": "fi-u3-l2-q1",
+      "type": "multiple_choice",
+      "prompt": "Why does the object in 'En osta autoa' take the partitive case?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Because the sentence is negative",
+        "Because cars are always partitive",
+        "Because of vowel harmony",
+        "Because it is in the past tense"
+      ],
+      "correctAnswer": "Because the sentence is negative",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Rule #1 of Finnish objects: The direct object of any negative sentence is ALWAYS partitive!"
+    },
+    {
+      "id": "fi-u3-l2-q2",
+      "type": "matching",
+      "prompt": "Match sentence types with object case requirements:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Luen kirjaa (In progress)",
+          "english": "Partitive (uncompleted action)"
+        },
+        {
+          "native": "Luen kirjan (Complete)",
+          "english": "Total accusative -n (finished whole)"
+        },
+        {
+          "native": "En syö omenaa (Negative)",
+          "english": "Partitive (always in negative)"
+        },
+        {
+          "native": "Juon maitoa (Substance)",
+          "english": "Partitive (uncountable matter)"
+        }
+      ],
+      "explanation": "Partitive object: unfinished action, negative sentence or a substance. -n object: a finished, whole action."
+    },
+    {
+      "id": "fi-u3-l2-q3",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Ostan huomenna uuden ___ (a whole phone).",
+      "missingWord": "puhelimen",
+      "options": [
+        "puhelimen",
+        "puhelinta",
+        "puhelin",
+        "puhelimessa"
+      ],
+      "correctAnswer": "puhelimen",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Completed countable affirmative object takes the -n genitive/accusative ending: 'puhelimen'."
+    },
+    {
+      "id": "fi-u3-l2-q4",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'She is writing an email to her boss.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Hän",
+        "kirjoittaa",
+        "sähköpostia",
+        "esihenkilölleen."
+      ],
+      "correctTokens": [
+        "Hän",
+        "kirjoittaa",
+        "sähköpostia",
+        "esihenkilölleen."
+      ],
+      "pairs": [],
+      "explanation": "An unfinished action takes the partitive: kirjoittaa sähköpostia. Esihenkilölleen = to her boss."
+    },
+    {
+      "id": "fi-u3-l2-q5",
+      "type": "audio_listen",
+      "prompt": "Listen to the phrase and select what it means:",
+      "phrase": "Avasin oven",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "I opened the door (completed)",
+        "I am opening the door",
+        "I did not open the door",
+        "The door is open"
+      ],
+      "correctAnswer": "I opened the door (completed)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Oven' is total accusative (-n), signifying the action is completely done."
+    }
+  ]
+}

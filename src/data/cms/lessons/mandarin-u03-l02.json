@@ -1,0 +1,184 @@
+{
+  "language": "mandarin",
+  "unit": "zh-unit-3",
+  "order": 2,
+  "id": "zh-u3-l2",
+  "title": "Lesson 3.2: 趋向补语与结果补语系统 (Directional & Resultative Complements)",
+  "description": "掌握简单趋向补语（来/去）、复合趋向补语（进来/出去/站起来）以及结果补语（看懂、听清、做好、找到）。",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "zh-u3-l2-q1",
+      "type": "multiple_choice",
+      "prompt": "在趋向补语'动词 + 来/去'中，选择'来'还是'去'的决定性标准是什么？",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "朝说话人的方向用'来'，离开说话人的方向用'去'",
+        "过去用'去'，将来用'来'",
+        "上面用'来'，下面用'去'",
+        "两个可以随便换"
+      ],
+      "correctAnswer": "朝说话人的方向用'来'，离开说话人的方向用'去'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "你在屋里对外面的人说'进来'；对屋里的人说'出去'。"
+    },
+    {
+      "id": "zh-u3-l2-q2",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "老师讲得很清楚，大家都听 ___ 了。",
+      "missingWord": "懂",
+      "options": [
+        "懂",
+        "看",
+        "去",
+        "往"
+      ],
+      "correctAnswer": "懂",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'听懂'（Tīng dǒng）中，'懂'充当听这一行为动作的结果补语，表示理解掌握。"
+    },
+    {
+      "id": "zh-u3-l2-q3",
+      "type": "scramble",
+      "prompt": "连词成句：将词语排列成'请大家把书包拿出来'：",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "请大家把书包拿出来。",
+      "tokens": [
+        "请",
+        "大家",
+        "把",
+        "书包",
+        "拿",
+        "出来。"
+      ],
+      "correctTokens": [
+        "请",
+        "大家",
+        "把",
+        "书包",
+        "拿",
+        "出来。"
+      ],
+      "pairs": [],
+      "explanation": "'拿出来'：动作（拿）+ 方向（出）+ 朝向说话人（来）。"
+    },
+    {
+      "id": "zh-u3-l2-q4",
+      "type": "matching",
+      "prompt": "将动词短语与对应的补语类型及意义进行匹配：",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "做好饭 (Zuò hǎo fàn)",
+          "english": "Result: successfully completed and ready (做好)"
+        },
+        {
+          "native": "找到钥匙 (Zhǎo dào yàoshi)",
+          "english": "Result: objective attained (找到)"
+        },
+        {
+          "native": "站起来 (Zhàn qǐlai)",
+          "english": "Directional: upward movement initiated (站起来)"
+        },
+        {
+          "native": "走过去 (Zǒu guòqu)",
+          "english": "Directional: moving away across space (走过去)"
+        }
+      ],
+      "explanation": "结果补语说明动作的结果（做好、找到）；趋向补语说明动作的方向（站起来、走过去）。"
+    },
+    {
+      "id": "zh-u3-l2-q5",
+      "type": "multiple_choice",
+      "prompt": "当动作涉及具体处所名词（如'家'、'教室'）作为复合趋向补语的宾语时，该处所名词必须置于何处？",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "放在'来/去'前面：回家去、进教室来",
+        "放在'来/去'后面：回去家",
+        "放在句子最前面",
+        "可以放在任何位置"
+      ],
+      "correctAnswer": "放在'来/去'前面：回家去、进教室来",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "处所宾语要放在'来/去'前面：回家去（不说'回去家'）。"
+    },
+    {
+      "id": "zh-u3-l2-q6",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "我找了半天，终于把护照找 ___ 了！",
+      "missingWord": "到",
+      "options": [
+        "到",
+        "去",
+        "出",
+        "着"
+      ],
+      "correctAnswer": "到",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'找到'中的'到'作结果补语，表示搜寻动作达成了既定目标。"
+    },
+    {
+      "id": "zh-u3-l2-q7",
+      "type": "audio_listen",
+      "prompt": "听语音：老师要求学生执行什么课堂动作？",
+      "phrase": "请同学们翻开课本，跟我读起来！",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "翻开课本，跟老师一起读",
+        "合上课本准备考试",
+        "站起来回答问题",
+        "去操场上体育课"
+      ],
+      "correctAnswer": "翻开课本，跟老师一起读",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'翻开课本，跟我读起来'：打开书，开始跟着读。"
+    },
+    {
+      "id": "zh-u3-l2-q8",
+      "type": "multiple_choice",
+      "prompt": "趋向补语'起来'除了表示向上动作（如'站起来'）外，常用于引申含义，它的最主要引申意义是什么？",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "表示动作或状态开始并继续：笑起来、暖和起来",
+        "表示动作结束",
+        "表示动作在远处发生",
+        "表示回忆过去"
+      ],
+      "correctAnswer": "表示动作或状态开始并继续：笑起来、暖和起来",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'起来'常表示开始：她笑了起来 = she started laughing。"
+    }
+  ]
+}

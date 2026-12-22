@@ -1,0 +1,202 @@
+{
+  "language": "swedish",
+  "unit": "sv-unit-5",
+  "order": 4,
+  "id": "sv-u2-l8",
+  "title": "Lesson 5.4: Grade 9 Nationella Prov Preparation",
+  "description": "Genomgång av nationella provets tre delprov: Delprov A (Tala i par), Delprov B (Läsa skönlitteratur och sakprosa) och Delprov C (Skriva).",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "sv-u5-l4-q1",
+      "type": "multiple_choice",
+      "prompt": "Hur ser strukturen ut för Skolverkets nationella prov i svenska i årskurs 9?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Delprov A (tala), delprov B (läsa) och delprov C (skriva)",
+        "Delprov A (läsa) och delprov B (skriva)",
+        "Delprov A (grammatik), B (läsa) och C (skriva)",
+        "Ett muntligt och ett skriftligt delprov med flervalsfrågor"
+      ],
+      "correctAnswer": "Delprov A (tala), delprov B (läsa) och delprov C (skriva)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Nationella provet i årskurs 9 testar elevernas allsidiga kommunikativa kompetens: Tala (A), Läsa (B1/B2) och Skriva (C)."
+    },
+    {
+      "id": "sv-u5-l4-q2",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "I Delprov C (Skriva) är det obligatoriskt att använda och referera till texterna i det utdelade ___.",
+      "missingWord": "texthäftet",
+      "options": [
+        "texthäftet",
+        "elevhäftet",
+        "svarshäftet",
+        "provprotokollet"
+      ],
+      "correctAnswer": "texthäftet",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Eleverna får ett tematiskt texthäfte och måste citera eller referera till minst en eller två källor med korrekt källhänvisning."
+    },
+    {
+      "id": "sv-u5-l4-q3",
+      "type": "scramble",
+      "prompt": "Ordna den gyllene regeln för Delprov C (Skriva):",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Följ",
+        "instruktionen",
+        "noggrant",
+        "och",
+        "behåll",
+        "en",
+        "tydlig",
+        "röd",
+        "tråd."
+      ],
+      "correctTokens": [
+        "Följ",
+        "instruktionen",
+        "noggrant",
+        "och",
+        "behåll",
+        "en",
+        "tydlig",
+        "röd",
+        "tråd."
+      ],
+      "pairs": [],
+      "explanation": "Skolverkets bedömningsmatris betonar att texten måste hålla sig strikt till uppgiften och uppvisa logisk struktur."
+    },
+    {
+      "id": "sv-u5-l4-q4",
+      "type": "matching",
+      "prompt": "Koppla delproven i årskurs 9 till deras bedömningsfokus:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Delprov A (Tala)",
+          "english": "Förmåga att delta i samtal, lyssna, ställa följdfrågor och utveckla resonemang"
+        },
+        {
+          "native": "Delprov B (Läsa)",
+          "english": "Läsförståelse av sakprosa och skönlitteratur, källkritik och tolkningsförmåga"
+        },
+        {
+          "native": "Delprov C (Skriva)",
+          "english": "Författa en sammanhängande text med god disposition, källhänvisningar och språklig precision"
+        },
+        {
+          "native": "Textbindning",
+          "english": "Använda sambandsord så att styckena hänger ihop till en fungerande helhet"
+        }
+      ],
+      "explanation": "A bedömer samtalsförmåga, B läsförståelse och C skrivande. Textbindning bedöms i C: sambandsord gör att texten hänger ihop."
+    },
+    {
+      "id": "sv-u5-l4-q5",
+      "type": "multiple_choice",
+      "prompt": "Vad innebär kravet på att 'resonera i flera led' för att nå betyget C eller A i årskurs 9?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Att förklara orsaker, följder och konsekvenser ur olika perspektiv",
+        "Att ge många exempel på samma påstående",
+        "Att använda många olika sambandsord",
+        "Att skriva en längre text än kravet"
+      ],
+      "correctAnswer": "Att förklara orsaker, följder och konsekvenser ur olika perspektiv",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Ett resonemang i flera led visar kausalsamband (orsak -> verkan -> konsekvens) och belyser frågan ur mer än en synvinkel."
+    },
+    {
+      "id": "sv-u5-l4-q6",
+      "type": "audio_listen",
+      "prompt": "Lyssna på provledarens instruktion inför Delprov C:",
+      "phrase": "Tänk på att disponera din tid väl. Du har tre klocktimmar på dig. Läs instruktionen noga och glöm inte att ange författare och titel när du refererar till texterna.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Tre timmar, och författare och titel ska anges vid referat",
+        "Tre timmar, och citat är inte tillåtna",
+        "Två timmar, och författare och titel ska anges vid referat",
+        "Tre timmar, och endast en text får användas"
+      ],
+      "correctAnswer": "Tre timmar, och författare och titel ska anges vid referat",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Instruktionen betonar tre timmars provtid samt vikten av att ange författare och titel när man refererar till källorna."
+    },
+    {
+      "id": "sv-u5-l4-q7",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Ett referat av en text ur häftet måste skrivas med egna ord och innehålla tydliga ___ som 'författaren belyser' eller 'skribenten påstår'.",
+      "missingWord": "referatmarkörer",
+      "options": [
+        "referatmarkörer",
+        "sambandsord",
+        "citattecken",
+        "fotnoter"
+      ],
+      "correctAnswer": "referatmarkörer",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Referatmarkörer ('författaren belyser', 'skribenten påstår') visar vems tankar man återger."
+    },
+    {
+      "id": "sv-u5-l4-q8",
+      "type": "matching",
+      "prompt": "Koppla betygsstegen i Skolverkets betygsskala för Delprov C:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Betyg E (Godtagbar)",
+          "english": "Texten följer instruktionen, har enkel röd tråd och grundläggande källhänvisning"
+        },
+        {
+          "native": "Betyg C (Utvecklad)",
+          "english": "Tydlig disposition, god textbindning, utvecklade resonemang och fungerande källintegration"
+        },
+        {
+          "native": "Betyg A (Välutvecklad)",
+          "english": "Stilistisk säkerhet, nyanserat språk, djup källkritisk syntes och resonemang i flera led"
+        },
+        {
+          "native": "Betyg F (Icke godkänd)",
+          "english": "Texten missar uppgiften, saknar sammanhang eller plagierar källorna rakt av"
+        }
+      ],
+      "explanation": "E: följer instruktionen med enkel röd tråd. C: tydlig disposition och utvecklade resonemang. A: nyanserat språk och resonemang i flera led. F: missar uppgiften."
+    }
+  ]
+}

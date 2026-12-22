@@ -1,0 +1,124 @@
+{
+  "language": "finnish",
+  "unit": "fi-unit-4",
+  "order": 1,
+  "id": "fi-u4-l1",
+  "title": "Lesson 1: Past Tense Negation & Complex Imperfect",
+  "description": "Master negative past sentences using 'en / et / ei / emme... -nut/-neet' participles.",
+  "xp": 35,
+  "questions": [
+    {
+      "id": "fi-u4-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "How do you say 'I did not speak' in Finnish past tense?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "En puhunut",
+        "En puhu",
+        "En puhun",
+        "Ei puhunut"
+      ],
+      "correctAnswer": "En puhunut",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Negative past = negative verb + nut/nyt participle: 'En puhunut'."
+    },
+    {
+      "id": "fi-u4-l1-q2",
+      "type": "matching",
+      "prompt": "Match plural negative past forms:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Emme menneet",
+          "english": "We did not go (-neet)"
+        },
+        {
+          "native": "Ette tienneet",
+          "english": "You (pl) did not know (-neet)"
+        },
+        {
+          "native": "He eivät ostaneet",
+          "english": "They did not buy (-neet)"
+        },
+        {
+          "native": "En nukkunut",
+          "english": "I did not sleep (-nut)"
+        }
+      ],
+      "explanation": "Negative past: en/et/ei + -nut (one person), emme/ette/eivät + -neet (several)."
+    },
+    {
+      "id": "fi-u4-l1-q3",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Eilen hän ei ___ (syödä) aamiaista.",
+      "missingWord": "syönyt",
+      "options": [
+        "syönyt",
+        "söi",
+        "syö",
+        "syöneet"
+      ],
+      "correctAnswer": "syönyt",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Third person singular negative past of 'syödä' is 'ei syönyt'."
+    },
+    {
+      "id": "fi-u4-l1-q4",
+      "type": "scramble",
+      "prompt": "Assemble: 'We did not see him yesterday'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Emme",
+        "nähneet",
+        "häntä",
+        "eilen",
+        "nähnyt"
+      ],
+      "correctTokens": [
+        "Emme",
+        "nähneet",
+        "häntä",
+        "eilen"
+      ],
+      "pairs": [],
+      "explanation": "Negative verb 'emme' takes plural participle 'nähneet'."
+    },
+    {
+      "id": "fi-u4-l1-q5",
+      "type": "audio_listen",
+      "prompt": "Listen to the phrase and select what it means:",
+      "phrase": "En tiennyt sitä eilen",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "I did not know that yesterday",
+        "I knew that yesterday",
+        "I don't know it now",
+        "Nobody told me"
+      ],
+      "correctAnswer": "I did not know that yesterday",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'En tiennyt sitä eilen' means 'I did not know that yesterday'."
+    }
+  ]
+}

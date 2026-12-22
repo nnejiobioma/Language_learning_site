@@ -1,0 +1,184 @@
+{
+  "language": "mandarin",
+  "unit": "zh-unit-2",
+  "order": 1,
+  "id": "zh-u2-l1",
+  "title": "Lesson 2.1: 问路与城市交通出行 (Asking Directions & Urban Transit)",
+  "description": "Directions (left, right, opposite), 离 for distance, 往…拐 for turns, and taking the metro or bus.",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "zh-u2-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "What does 离 do in 我家离公司很近 (My home is close to the office)?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "It marks the place you measure the distance from",
+        "It means 'to leave'",
+        "It means 'towards'",
+        "It marks the destination"
+      ],
+      "correctAnswer": "It marks the place you measure the distance from",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "A 离 B 很远/很近 = A is far from / close to B. 学校离这儿不远 = the school isn’t far from here."
+    },
+    {
+      "id": "zh-u2-l1-q2",
+      "type": "fill_blank",
+      "prompt": "Choose the verb for 'turn'.",
+      "phrase": "",
+      "sentence": "一直往前走，到了红绿灯往右 ___。",
+      "missingWord": "拐",
+      "options": [
+        "拐",
+        "坐",
+        "站",
+        "看"
+      ],
+      "correctAnswer": "拐",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "往右拐 = turn right, 往左拐 = turn left. In the south of China people also say 转 (zhuǎn)."
+    },
+    {
+      "id": "zh-u2-l1-q3",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'I take the metro to work every day.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "我每天坐地铁去上班。",
+      "tokens": [
+        "我",
+        "每天",
+        "坐",
+        "地铁",
+        "去",
+        "上班。"
+      ],
+      "correctTokens": [
+        "我",
+        "每天",
+        "坐",
+        "地铁",
+        "去",
+        "上班。"
+      ],
+      "pairs": [],
+      "explanation": "Subject + time + how (坐地铁) + where to (去上班). The time word comes before the verbs."
+    },
+    {
+      "id": "zh-u2-l1-q4",
+      "type": "matching",
+      "prompt": "Match each way of travelling with its meaning:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "坐地铁 (Zuò dìtiě)",
+          "english": "Take the subway / metro"
+        },
+        {
+          "native": "乘公共汽车 (Chéng gōnggòng qìchē)",
+          "english": "Take the city bus"
+        },
+        {
+          "native": "打车 / 乘出租车 (Dǎchē)",
+          "english": "Take a taxi / cab"
+        },
+        {
+          "native": "骑自行车 (Qí zìxíngchē)",
+          "english": "Ride a bicycle"
+        }
+      ],
+      "explanation": "坐 (sit) is used for metro, bus, train and plane. 骑 (ride astride) is for bikes. 打车 = to take a taxi."
+    },
+    {
+      "id": "zh-u2-l1-q5",
+      "type": "multiple_choice",
+      "prompt": "Which is the correct way to say 'Go straight, then turn left'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "往前走，往左拐。",
+        "走前往，拐左往。",
+        "前走往，左拐往。",
+        "在前走，在左拐。"
+      ],
+      "correctAnswer": "往前走，往左拐。",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "往 + direction + verb: 往前走 (walk forward), 往左拐 (turn left)."
+    },
+    {
+      "id": "zh-u2-l1-q6",
+      "type": "fill_blank",
+      "prompt": "Choose 'opposite (across the road)'.",
+      "phrase": "",
+      "sentence": "地铁站在中国银行的 ___。",
+      "missingWord": "对面",
+      "options": [
+        "对面",
+        "上面",
+        "里面",
+        "下面"
+      ],
+      "correctAnswer": "对面",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "对面 = opposite. 上面 = on top, 里面 = inside, 下面 = below."
+    },
+    {
+      "id": "zh-u2-l1-q7",
+      "type": "audio_listen",
+      "prompt": "Listen. What does the person want to know?",
+      "phrase": "请问，去高铁站坐几号线地铁？",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Which metro line goes to the high-speed rail station",
+        "How much a train ticket costs",
+        "When the next train leaves",
+        "Where to leave luggage at the station"
+      ],
+      "correctAnswer": "Which metro line goes to the high-speed rail station",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "去高铁站坐几号线？ = Which (number) line do I take to the high-speed rail station?"
+    },
+    {
+      "id": "zh-u2-l1-q8",
+      "type": "multiple_choice",
+      "prompt": "What can 从…到… (from… to…) describe?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Both places and times: 从北京到上海, 从八点到十二点",
+        "Only places",
+        "Only times",
+        "Only prices"
+      ],
+      "correctAnswer": "Both places and times: 从北京到上海, 从八点到十二点",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "从 = from, 到 = to. It works for distance and for time."
+    }
+  ]
+}

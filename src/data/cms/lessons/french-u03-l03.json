@@ -1,0 +1,471 @@
+{
+  "language": "french",
+  "unit": "fr-unit-3",
+  "order": 3,
+  "id": "fr-u3-l3",
+  "title": "Lesson 3: Weather, Seasons & Climate",
+  "description": "Discuss weather forecasts with 'faire', describe rain and snow, and talk about the four seasons.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "fr-u3-l3-q1",
+      "type": "multiple_choice",
+      "prompt": "Which verb is used for most weather expressions in French (e.g. 'It is sunny / cold')?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Faire (Il fait beau, Il fait froid)",
+        "Être (Il est beau)",
+        "Avoir (Il a froid)",
+        "Aller (Il va pleuvoir)"
+      ],
+      "correctAnswer": "Faire (Il fait beau, Il fait froid)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "French uses the impersonal 'Il fait + adjective/noun': 'Il fait beau', 'Il fait chaud'."
+    },
+    {
+      "id": "fr-u3-l3-q2",
+      "type": "matching",
+      "prompt": "Match French weather phrases with English:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Il fait beau",
+          "english": "The weather is nice / sunny"
+        },
+        {
+          "native": "Il fait mauvais",
+          "english": "The weather is bad"
+        },
+        {
+          "native": "Il fait chaud",
+          "english": "It is hot / warm"
+        },
+        {
+          "native": "Il fait froid",
+          "english": "It is cold"
+        }
+      ],
+      "explanation": "Weather uses 'il fait' + adjective: il fait beau, mauvais, chaud, froid. 'Il fait beau' is the usual way to say the weather is nice."
+    },
+    {
+      "id": "fr-u3-l3-q3",
+      "type": "audio_listen",
+      "prompt": "Listen to the audio. What is happening outside?",
+      "phrase": "Il pleut aujourd'hui.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "It is raining",
+        "It is snowing",
+        "It is very windy",
+        "It is freezing"
+      ],
+      "correctAnswer": "It is raining",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Il pleut' comes from the verb 'pleuvoir' (to rain)."
+    },
+    {
+      "id": "fr-u3-l3-q4",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "En hiver dans les Alpes, il ___ beaucoup. (It snows)",
+      "missingWord": "neige",
+      "options": [
+        "neige",
+        "pleut",
+        "fait",
+        "vent"
+      ],
+      "correctAnswer": "neige",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Il neige' means 'It snows / It is snowing'."
+    },
+    {
+      "id": "fr-u3-l3-q5",
+      "type": "matching",
+      "prompt": "Match the four seasons in French:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Le printemps",
+          "english": "Spring"
+        },
+        {
+          "native": "L'été",
+          "english": "Summer"
+        },
+        {
+          "native": "L'automne",
+          "english": "Autumn / Fall"
+        },
+        {
+          "native": "L'hiver",
+          "english": "Winter"
+        }
+      ],
+      "explanation": "All four seasons are masculine: le printemps, l'été, l'automne, l'hiver. 'In spring' is 'au printemps'; the others take 'en'."
+    },
+    {
+      "id": "fr-u3-l3-q6",
+      "type": "multiple_choice",
+      "prompt": "Which season uses the preposition 'au' instead of 'en'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Au printemps (Spring - begins with a consonant)",
+        "En été",
+        "En automne",
+        "En hiver"
+      ],
+      "correctAnswer": "Au printemps (Spring - begins with a consonant)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Au printemps' takes 'au', while summer, autumn, and winter take 'en' (en été, en automne, en hiver) because they begin with vowels!"
+    },
+    {
+      "id": "fr-u3-l3-q7",
+      "type": "audio_listen",
+      "prompt": "What does this common question mean?",
+      "phrase": "Quel temps fait-il ?",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "What is the weather like?",
+        "What time is it?",
+        "How is your day?",
+        "Where are you going?"
+      ],
+      "correctAnswer": "What is the weather like?",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Quel temps fait-il ?' asks 'What's the weather like?'."
+    },
+    {
+      "id": "fr-u3-l3-q8",
+      "type": "scramble",
+      "prompt": "Assemble: 'Il fait du soleil et du vent'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Il",
+        "fait",
+        "du",
+        "soleil",
+        "et",
+        "du",
+        "vent"
+      ],
+      "correctTokens": [
+        "Il",
+        "fait",
+        "du",
+        "soleil",
+        "et",
+        "du",
+        "vent"
+      ],
+      "pairs": [],
+      "explanation": "'Il fait du soleil et du vent' means 'It is sunny and windy'."
+    },
+    {
+      "id": "fr-u3-l3-q9",
+      "type": "matching",
+      "prompt": "Match sky conditions with English:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Le ciel est bleu",
+          "english": "The sky is blue / clear"
+        },
+        {
+          "native": "Il y a des nuages",
+          "english": "There are clouds / It is cloudy"
+        },
+        {
+          "native": "Il y a du brouillard",
+          "english": "It is foggy"
+        },
+        {
+          "native": "Il y a un orage",
+          "english": "There is a thunderstorm"
+        }
+      ],
+      "explanation": "'Il y a' + noun describes the sky: il y a des nuages, du brouillard, un orage. 'Le ciel est bleu' = the sky is clear."
+    },
+    {
+      "id": "fr-u3-l3-q10",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Prends ton parapluie, il y a de l'___ dehors. (storm)",
+      "missingWord": "orage",
+      "options": [
+        "orage",
+        "soleil",
+        "chaleur",
+        "été"
+      ],
+      "correctAnswer": "orage",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Un orage' is a thunderstorm."
+    },
+    {
+      "id": "fr-u3-l3-q11",
+      "type": "multiple_choice",
+      "prompt": "How do you say 'The temperature is 20 degrees'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Il fait vingt degrés",
+        "Il est vingt degrés",
+        "La température a vingt",
+        "Il fait vingt heures"
+      ],
+      "correctAnswer": "Il fait vingt degrés",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Il fait vingt degrés' (Celsius) expresses temperature."
+    },
+    {
+      "id": "fr-u3-l3-q12",
+      "type": "audio_listen",
+      "prompt": "Listen to the statement. What is the condition?",
+      "phrase": "Il gèle ce matin.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "It is freezing",
+        "It is raining",
+        "It is very sunny",
+        "It is humid"
+      ],
+      "correctAnswer": "It is freezing",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Geler' means to freeze: 'Il gèle' = it is freezing."
+    },
+    {
+      "id": "fr-u3-l3-q13",
+      "type": "matching",
+      "prompt": "Match weather items with English:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Le parapluie",
+          "english": "Umbrella"
+        },
+        {
+          "native": "L'imperméable",
+          "english": "Raincoat"
+        },
+        {
+          "native": "Les lunettes de soleil",
+          "english": "Sunglasses"
+        },
+        {
+          "native": "L'écharpe",
+          "english": "Scarf"
+        }
+      ],
+      "explanation": "'Un parapluie' (umbrella) comes from 'para' (against) + 'pluie' (rain); 'les lunettes de soleil' are sunglasses."
+    },
+    {
+      "id": "fr-u3-l3-q14",
+      "type": "scramble",
+      "prompt": "Assemble: 'En été, il fait très chaud'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "En",
+        "été,",
+        "il",
+        "fait",
+        "très",
+        "chaud"
+      ],
+      "correctTokens": [
+        "En",
+        "été,",
+        "il",
+        "fait",
+        "très",
+        "chaud"
+      ],
+      "pairs": [],
+      "explanation": "'En été, il fait très chaud' means 'In summer, it is very hot'."
+    },
+    {
+      "id": "fr-u3-l3-q15",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Les feuilles tombent en ___ (Autumn).",
+      "missingWord": "automne",
+      "options": [
+        "automne",
+        "été",
+        "printemps",
+        "hiver"
+      ],
+      "correctAnswer": "automne",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'En automne' means in autumn."
+    },
+    {
+      "id": "fr-u3-l3-q16",
+      "type": "multiple_choice",
+      "prompt": "What does 'un temps de chien' mean idiomatically in French?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Horrible, miserable weather",
+        "Weather suitable for pets",
+        "Sunny and warm",
+        "Snowy weather"
+      ],
+      "correctAnswer": "Horrible, miserable weather",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Un temps de chien' is a colorful idiom for dreadful, rainy weather."
+    },
+    {
+      "id": "fr-u3-l3-q17",
+      "type": "audio_listen",
+      "prompt": "Listen to the weather report. What is occurring on the coast?",
+      "phrase": "Il y a beaucoup de vent sur la côte.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "A lot of wind",
+        "Heavy snow",
+        "A heatwave",
+        "Dense fog"
+      ],
+      "correctAnswer": "A lot of wind",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Beaucoup de vent' means a lot of wind."
+    },
+    {
+      "id": "fr-u3-l3-q18",
+      "type": "matching",
+      "prompt": "Match climate terms:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Une canicule",
+          "english": "A heatwave"
+        },
+        {
+          "native": "Une averse",
+          "english": "A rain shower / downpour"
+        },
+        {
+          "native": "La météo",
+          "english": "The weather forecast"
+        },
+        {
+          "native": "Le degré Celsius",
+          "english": "Degree Celsius"
+        }
+      ],
+      "explanation": "'La météo' is the weather forecast; 'une canicule' is a heatwave; 'une averse' is a short, heavy shower."
+    },
+    {
+      "id": "fr-u3-l3-q19",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Regarde le bulletin ___ à la télévision.",
+      "missingWord": "météo",
+      "options": [
+        "météo",
+        "heure",
+        "temps",
+        "soleil"
+      ],
+      "correctAnswer": "météo",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Le bulletin météo' is the weather forecast report."
+    },
+    {
+      "id": "fr-u3-l3-q20",
+      "type": "multiple_choice",
+      "prompt": "When the sky is completely grey and covered with clouds, the French say:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Le ciel est couvert / gris",
+        "Il fait nuit",
+        "Il fait chaud",
+        "Le soleil brille"
+      ],
+      "correctAnswer": "Le ciel est couvert / gris",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Le ciel est couvert' means the sky is overcast."
+    }
+  ]
+}

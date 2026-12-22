@@ -1,0 +1,464 @@
+{
+  "language": "igbo",
+  "unit": "ig-unit-14",
+  "order": 1,
+  "id": "ig-u14-l1",
+  "title": "Lesson 1: Agụmagụ Ederede na Agụmagụ Ọdịnala (Prose, Poetry & Theatre)",
+  "description": "Analyze seminal literary works like Pita Nwana’s Omenuko, mythological drama (Ọjaadịlị), poetic meters, and heroic chants.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "ig-u14-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "Which classic novel, published in 1933 by Pita Nwana, is celebrated as the very first novel published in the Igbo language?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Omenuko",
+        "Ala Bingo",
+        "Juochi",
+        "Ije Odumodu Jere"
+      ],
+      "correctAnswer": "Omenuko",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Pita Nwana's 'Omenuko' (1933) won the International Institute of African Languages and Cultures prize as the pioneer Igbo novel."
+    },
+    {
+      "id": "ig-u14-l1-q2",
+      "type": "matching",
+      "prompt": "Match landmark Igbo literary works with their authors or genres:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Omenuko (1933)",
+          "english": "Pita Nwana's foundational tragic-heroic novel"
+        },
+        {
+          "native": "Ala Bingo",
+          "english": "D.N. Achara's allegorical moral adventure tale"
+        },
+        {
+          "native": "Ọjaadịlị",
+          "english": "Legendary drama of the wrestler who challenged spirits"
+        },
+        {
+          "native": "Udo Ka Mma",
+          "english": "Tony Ubesie's celebrated social novel"
+        }
+      ],
+      "explanation": "Early Igbo literature: Omenuko by Pita Nwana, Ala Bingo by D.N. Achara, and the drama Ọjaadịlị."
+    },
+    {
+      "id": "ig-u14-l1-q3",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Written literature in Igbo is called 'Agụmagụ ederede', while oral performance literature is termed 'Agụmagụ ___'.",
+      "missingWord": "ọnụ / ọdịnala",
+      "options": [
+        "ọnụ / ọdịnala",
+        "akwụkwọ",
+        "egwu",
+        "ilo"
+      ],
+      "correctAnswer": "ọnụ / ọdịnala",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Agụmagụ ọnụ' or 'agụmagụ ọdịnala' encompasses oral bards, folktales, dirges, and praise chants."
+    },
+    {
+      "id": "ig-u14-l1-q4",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'Tony Ubesie was a great Igbo writer.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Tony",
+        "Ubesie",
+        "bụ",
+        "nnukwu",
+        "odee",
+        "akwụkwọ",
+        "Igbo"
+      ],
+      "correctTokens": [
+        "Tony",
+        "Ubesie",
+        "bụ",
+        "nnukwu",
+        "odee",
+        "akwụkwọ",
+        "Igbo"
+      ],
+      "pairs": [],
+      "explanation": "Odee akwụkwọ = writer; nnukwu = great."
+    },
+    {
+      "id": "ig-u14-l1-q5",
+      "type": "audio_listen",
+      "prompt": "Listen to the dramatic synopsis. What did Ọjaadịlị accomplish before his hubris?",
+      "phrase": "Ọjaadịlị lụrụ ọgụ ma gbaa ndị mmadụ na ndị mụọ mgba",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Ọjaadịlị wrestled both humans and defeated spirits in the underworld",
+        "He became the king of the sea",
+        "He escaped from a burning forest",
+        "He refused to fight anyone"
+      ],
+      "correctAnswer": "Ọjaadịlị wrestled both humans and defeated spirits in the underworld",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Ọjaadịlị was the undefeated wrestler whose tragic arrogance drove him to fight his own personal Chi."
+    },
+    {
+      "id": "ig-u14-l1-q6",
+      "type": "multiple_choice",
+      "prompt": "What is theatrical drama called in Igbo literature?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Ejije",
+        "Uri",
+        "Ilu",
+        "Akụkọ ifo"
+      ],
+      "correctAnswer": "Ejije",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Ejije = drama/play. (Wasan kwaikwayo is the Hausa word.)"
+    },
+    {
+      "id": "ig-u14-l1-q7",
+      "type": "matching",
+      "prompt": "Match traditional Igbo musical instruments with literary performance:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Ọdụ / Ogene",
+          "english": "Iron gong (rhythm keeper in poetry and news)"
+        },
+        {
+          "native": "Ọja",
+          "english": "Wooden aerophone flute used to chant warrior praises"
+        },
+        {
+          "native": "Ekwe",
+          "english": "Slit-wooden drum used for proclamation and alerts"
+        },
+        {
+          "native": "Ụbọ aka",
+          "english": "Thumb piano / Lamellophone for lyrical storytelling"
+        }
+      ],
+      "explanation": "ogene (iron gong), ọja (flute), ekwe (slit drum), ụbọ (thumb piano)."
+    },
+    {
+      "id": "ig-u14-l1-q8",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Poetry and verses in Igbo literature are termed '___'.",
+      "missingWord": "Abụ",
+      "options": [
+        "Abụ",
+        "Ejije",
+        "Ilu",
+        "Aha"
+      ],
+      "correctAnswer": "Abụ",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Abụ' is poetry / song / hymn."
+    },
+    {
+      "id": "ig-u14-l1-q9",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'A writer teaches good conduct.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Onye",
+        "odee",
+        "na-akụzi",
+        "ezi",
+        "omume"
+      ],
+      "correctTokens": [
+        "Onye",
+        "odee",
+        "na-akụzi",
+        "ezi",
+        "omume"
+      ],
+      "pairs": [],
+      "explanation": "Onye odee = writer; na-akụzi = teaches; ezi omume = good behaviour."
+    },
+    {
+      "id": "ig-u14-l1-q10",
+      "type": "multiple_choice",
+      "prompt": "What tragic moral flaw does Omenuko commit in Pita Nwana's novel that forces his long exile?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "He sold his apprentices and neighbors' children into slavery after losing goods in a river crossing",
+        "He burned the village yam barn",
+        "He refused to go to war",
+        "He insulted the village elders"
+      ],
+      "correctAnswer": "He sold his apprentices and neighbors' children into slavery after losing goods in a river crossing",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Omenuko sells his young porters into slavery after his wares sink, sparking a profound lifetime journey of guilt, exile, and atonement."
+    },
+    {
+      "id": "ig-u14-l1-q11",
+      "type": "audio_listen",
+      "prompt": "Listen to the poetic genre description. What is 'Abụ akwa arịrị'?",
+      "phrase": "Abụ akwa arịrị bụ abụ e ji akwa ozu",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "A funeral dirge / lamentation sung during mourning",
+        "A joyous wedding praise chant",
+        "A lullaby for putting babies to sleep",
+        "A hunting victory song"
+      ],
+      "correctAnswer": "A funeral dirge / lamentation sung during mourning",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Abụ akwa arịrị' is an elegiac dirge or lamentation sung at the death of a revered person."
+    },
+    {
+      "id": "ig-u14-l1-q12",
+      "type": "matching",
+      "prompt": "Match poetry classifications in Igbo:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Abụ otuto",
+          "english": "Praise poetry / Panegyric ode"
+        },
+        {
+          "native": "Abụ akwa arịrị",
+          "english": "Funeral dirge / Elegy / Lamentation"
+        },
+        {
+          "native": "Abụ nwa",
+          "english": "Lullaby for comforting an infant"
+        },
+        {
+          "native": "Abụ agha",
+          "english": "War song and valor chant"
+        }
+      ],
+      "explanation": "Abụ (poem/song) types: praise, dirge, lullaby, war song."
+    },
+    {
+      "id": "ig-u14-l1-q13",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "The flute player who inspires dancers and wrestlers with spirited proverbs plays the '___'.",
+      "missingWord": "Ọja",
+      "options": [
+        "Ọja",
+        "Ogene",
+        "Ekwe",
+        "Igba"
+      ],
+      "correctAnswer": "Ọja",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "The 'Ọja' (wooden flute) is the soulful acoustic instrument of Igbo oral poetry."
+    },
+    {
+      "id": "ig-u14-l1-q14",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'Literature shows the culture of the Igbo people.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Agụmagụ",
+        "na-egosipụta",
+        "omenala",
+        "ndị",
+        "Igbo"
+      ],
+      "correctTokens": [
+        "Agụmagụ",
+        "na-egosipụta",
+        "omenala",
+        "ndị",
+        "Igbo"
+      ],
+      "pairs": [],
+      "explanation": "Agụmagụ = literature; na-egosipụta = shows; omenala = culture."
+    },
+    {
+      "id": "ig-u14-l1-q15",
+      "type": "multiple_choice",
+      "prompt": "Which literary device involves repeating the initial consonant sound across successive words (Alliteration)?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Ndakọrịta mgbochiume",
+        "Ilu",
+        "Akpaalaokwu",
+        "Mkpọpụta"
+      ],
+      "correctAnswer": "Ndakọrịta mgbochiume",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ndakọrịta mgbochiume' is alliteration (the repetition of consonant sounds in poetic lines)."
+    },
+    {
+      "id": "ig-u14-l1-q16",
+      "type": "audio_listen",
+      "prompt": "Listen to the theatrical description. Where do the actors perform?",
+      "phrase": "Ndị na-eme ejije na-anọ n'elu ikpo okwu",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "On the elevated stage / platform (elu ikpo okwu)",
+        "Inside the farm barn",
+        "Beside the village stream",
+        "Inside the classroom cupboard"
+      ],
+      "correctAnswer": "On the elevated stage / platform (elu ikpo okwu)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Elu ikpo okwu' is the theatrical stage or podium."
+    },
+    {
+      "id": "ig-u14-l1-q17",
+      "type": "multiple_choice",
+      "prompt": "What is an antagonist / villain in an Igbo dramatic play called?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Onye na-akpata nsogbu / Onye mgbochi",
+        "Onye dike",
+        "Onye isi",
+        "Odee"
+      ],
+      "correctAnswer": "Onye na-akpata nsogbu / Onye mgbochi",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Onye mgbochi' or 'onye mmegide' is the antagonist opposing the protagonist."
+    },
+    {
+      "id": "ig-u14-l1-q18",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "A stanza or line group in an Igbo poem is termed '___ abụ'.",
+      "missingWord": "Nkeji",
+      "options": [
+        "Nkeji",
+        "Isi",
+        "Ọnụ",
+        "Aka"
+      ],
+      "correctAnswer": "Nkeji",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Nkeji abụ' is a poetic stanza."
+    },
+    {
+      "id": "ig-u14-l1-q19",
+      "type": "multiple_choice",
+      "prompt": "What is Tony Ubesie's novel 'Isi Akwụ Dara n'Ala' about?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "A tragic drama reflecting the Biafran civil war experience and social upheaval",
+        "A story about hunting leopards",
+        "A guide to planting cassava",
+        "A translation of Shakespeare"
+      ],
+      "correctAnswer": "A tragic drama reflecting the Biafran civil war experience and social upheaval",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Tony Ubesie's 'Isi Akwụ Dara n'Ala' is a masterpiece analyzing the emotional and psychological trauma of the Nigerian-Biafran war."
+    },
+    {
+      "id": "ig-u14-l1-q20",
+      "type": "matching",
+      "prompt": "Match dramatic and poetic analytical terms:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Onye dike",
+          "english": "Protagonist / Hero"
+        },
+        {
+          "native": "Atụmatụ okwu",
+          "english": "Figures of speech / Metaphorical imagery"
+        },
+        {
+          "native": "Nchịkọta",
+          "english": "Summary / Synopsis of plot"
+        },
+        {
+          "native": "Ọgụgụ aghọta",
+          "english": "Reading comprehension and critical analysis"
+        }
+      ],
+      "explanation": "Terms for discussing literature: hero, figures of speech, summary and comprehension."
+    }
+  ]
+}

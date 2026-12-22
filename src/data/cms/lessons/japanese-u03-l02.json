@@ -1,0 +1,182 @@
+{
+  "language": "japanese",
+  "unit": "ja-unit-3",
+  "order": 2,
+  "id": "ja-u3-l2",
+  "title": "Lesson 3.2: 条件表現の徹底比較（〜と・〜ば・〜たら・〜なら） (Conditional Triggers)",
+  "description": "4つの条件表現の文法的制約とニュアンスの違い（恒常的必然・論理的前提・時間的前後・助言や仮定）。",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "ja-u3-l2-q1",
+      "type": "multiple_choice",
+      "prompt": "「春になる___、桜が咲きます」のように、自然現象や機械の操作など、必ず起こる結果を表す条件表現はどれですか？",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "〜と",
+        "〜なら",
+        "〜たら",
+        "〜ても"
+      ],
+      "correctAnswer": "〜と",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "「〜と」は、前のことが起きれば必ず後のことが起きる場合に使います：ボタンを押すと水が出る。"
+    },
+    {
+      "id": "ja-u3-l2-q2",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "ゴミをきちんと分別 ___ 、地域の環境を守ることができます。",
+      "missingWord": "すれば",
+      "options": [
+        "すれば",
+        "しても",
+        "するのに",
+        "したのに"
+      ],
+      "correctAnswer": "すれば",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "「〜ば」は、よい結果のための条件を表します：分別すれば、環境を守ることができます。"
+    },
+    {
+      "id": "ja-u3-l2-q3",
+      "type": "scramble",
+      "prompt": "単語を並べ替えて「授業が終わったら、図書館で作文を書きます」という文を作ってください：",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "授業が",
+        "終わったら、",
+        "図書館で",
+        "作文を",
+        "書きます。"
+      ],
+      "correctTokens": [
+        "授業が",
+        "終わったら、",
+        "図書館で",
+        "作文を",
+        "書きます。"
+      ],
+      "pairs": [],
+      "explanation": "「〜たら」は「〜した後で」という時間の順序を表します。"
+    },
+    {
+      "id": "ja-u3-l2-q4",
+      "type": "matching",
+      "prompt": "条件表現とその典型的な語用論的特徴を結びつけてください：",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "〜と",
+          "english": "Inevitable natural results & machine operations"
+        },
+        {
+          "native": "〜ば",
+          "english": "Logical prerequisite & hypothetical necessity"
+        },
+        {
+          "native": "〜たら",
+          "english": "Sequential timing & conversational general conditionals"
+        },
+        {
+          "native": "〜なら",
+          "english": "Contextual topic assumption & advice/recommendations"
+        }
+      ],
+      "explanation": "と＝必ず起こる結果、ば＝必要な条件、たら＝時間の順序・一般的な仮定、なら＝相手の話を受けた助言。"
+    },
+    {
+      "id": "ja-u3-l2-q5",
+      "type": "audio_listen",
+      "prompt": "音声の条件表現「〜なら」が果たしている役割として正しいものを選んでください：",
+      "phrase": "にほんへいくなら、あきがいちばんおすすめですよ。",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "相手が日本へ行くことを前提にしたアドバイス",
+        "過去の旅行の報告",
+        "天気の警告",
+        "強い命令"
+      ],
+      "correctAnswer": "相手が日本へ行くことを前提にしたアドバイス",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "「〜なら」は相手の話題を受けて助言するときに使います：日本へ行くなら、秋がおすすめです。"
+    },
+    {
+      "id": "ja-u3-l2-q6",
+      "type": "multiple_choice",
+      "prompt": "後件に「意志・依頼・命令・勧誘」（〜してください、〜しましょう）を置くことが文法的に禁止されている条件表現はどれですか？",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "〜と",
+        "〜たら",
+        "〜なら",
+        "〜ば（状態性述語の場合）"
+      ],
+      "correctAnswer": "〜と",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "条件表現「〜と」の後件には、話者の意志、命令、依頼、勧誘の表現（〜てください、〜しよう、〜たい）を持ってくることはできません（×東京へ行くと、電話してください）。"
+    },
+    {
+      "id": "ja-u3-l2-q7",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "安くても、品質が ___ 買いません。",
+      "missingWord": "悪ければ",
+      "options": [
+        "悪ければ",
+        "悪くて",
+        "悪いのに",
+        "悪くても"
+      ],
+      "correctAnswer": "悪ければ",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "イ形容詞の仮定形：悪い → 悪ければ（もし悪いなら）。"
+    },
+    {
+      "id": "ja-u3-l2-q8",
+      "type": "audio_listen",
+      "prompt": "音声の意図として最も適切なものを選んでください：",
+      "phrase": "あしたあめがふったら、バーベキューはちゅうしにしましょう。",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "明日雨が降った場合はバーベキューを中止しようという提案",
+        "雨が降ってほしいという希望",
+        "雨でもバーベキューをするという決意",
+        "昨日の雨への不満"
+      ],
+      "correctAnswer": "明日雨が降った場合はバーベキューを中止しようという提案",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "「降ったら〜中止にしましょう」：条件（〜たら）＋提案（〜ましょう）。"
+    }
+  ]
+}

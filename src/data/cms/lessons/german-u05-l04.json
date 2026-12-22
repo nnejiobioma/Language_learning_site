@@ -1,0 +1,200 @@
+{
+  "language": "german",
+  "unit": "de-unit-5",
+  "order": 4,
+  "id": "de-u5-l4",
+  "title": "Lesson 5.4: Bürgerpflichten & Mülltrennung",
+  "description": "Das deutsche Mülltrennungssystem (Gelber Sack, Altpapier, Biomüll, Restmüll, Glascontainer, Pfandsystem) und Nachbarschaftspflichten.",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "de-u5-l4-q1",
+      "type": "multiple_choice",
+      "prompt": "Welche Abfälle gehören in die 'Gelbe Tonne' (oder den 'Gelben Sack')?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Verpackungen aus Kunststoff, Metall und Verbundstoffen",
+        "Alte Zeitungen und Pappkartons",
+        "Essensreste und Kaffeesatz",
+        "Kaputtes Spielzeug aus Plastik"
+      ],
+      "correctAnswer": "Verpackungen aus Kunststoff, Metall und Verbundstoffen",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "In die Gelbe Tonne gehören nur Verpackungen (Joghurtbecher, Dosen, Tetra Pak). Kaputtes Plastikspielzeug ist keine Verpackung und gehört in den Restmüll."
+    },
+    {
+      "id": "de-u5-l4-q2",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Bananenschalen, Gemüsereste und Kaffeesatz gehören in die ___.",
+      "missingWord": "Biotonne",
+      "options": [
+        "Biotonne",
+        "Papiertonne",
+        "Gelbe Tonne",
+        "Restmülltonne"
+      ],
+      "correctAnswer": "Biotonne",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Organische Küchen- und Gartenabfälle gehören in die braune oder grüne Biotonne zur Kompostierung."
+    },
+    {
+      "id": "de-u5-l4-q3",
+      "type": "matching",
+      "prompt": "Ordnen Sie die Mülltonnen den Abfallarten zu:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Blaue Tonne",
+          "english": "Altpapier, Zeitschriften und Kartonagen"
+        },
+        {
+          "native": "Braune Tonne",
+          "english": "Biotonne (organische Abfälle)"
+        },
+        {
+          "native": "Schwarze/Graue Tonne",
+          "english": "Restmüll (nicht recyclebarer Hausmüll)"
+        },
+        {
+          "native": "Glascontainer",
+          "english": "Nach Farben getrennt: Weiß-, Grün- und Braunglas"
+        }
+      ],
+      "explanation": "Blau = Papier, Braun = Bio, Schwarz oder Grau = Restmüll. Glas wirft man nach Farben getrennt in Container; blaues Glas gehört zum Grünglas."
+    },
+    {
+      "id": "de-u5-l4-q4",
+      "type": "scramble",
+      "prompt": "Ordnen Sie den Satz zum Pfandsystem:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Bringen",
+        "Sie",
+        "die",
+        "leeren",
+        "Flaschen",
+        "zum",
+        "Pfandautomaten",
+        "zurück."
+      ],
+      "correctTokens": [
+        "Bringen",
+        "Sie",
+        "die",
+        "leeren",
+        "Flaschen",
+        "zum",
+        "Pfandautomaten",
+        "zurück."
+      ],
+      "pairs": [],
+      "explanation": "Pfandflaschen (Einweg mit DPG-Logo = 25 Cent, Mehrweg = 8–15 Cent) gibt man im Supermarkt am Leergutautomaten zurück."
+    },
+    {
+      "id": "de-u5-l4-q5",
+      "type": "multiple_choice",
+      "prompt": "Darf man am Sonntag oder spät in der Nacht Altglas in die Straßencontainer einwerfen?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Nein, Glas darf meist nur werktags von etwa 7 bis 20 Uhr eingeworfen werden",
+        "Ja, solange man leise ist",
+        "Nur am Sonntagvormittag",
+        "Ja, die Ruhezeiten gelten nur in Wohnungen"
+      ],
+      "correctAnswer": "Nein, Glas darf meist nur werktags von etwa 7 bis 20 Uhr eingeworfen werden",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Um Anwohner vor Klirr-Lärm zu schützen, ist der Glaseinwurf an Sonn- und Feiertagen sowie nachts untersagt."
+    },
+    {
+      "id": "de-u5-l4-q6",
+      "type": "audio_listen",
+      "prompt": "Hören Sie die Mitteilung der Hausverwaltung. Wann wird der Sperrmüll abgeholt?",
+      "phrase": "Die diesjährige Sperrmüllabfuhr für Großmöbel findet am Dienstag, den 18. Juni, ab sechs Uhr morgens statt.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Am Dienstag, 18. Juni, ab 6 Uhr",
+        "Am Donnerstag, 18. Juni, ab 6 Uhr",
+        "Am Dienstag, 8. Juni, ab 16 Uhr",
+        "Am Dienstag, 18. Juli, ab 6 Uhr"
+      ],
+      "correctAnswer": "Am Dienstag, 18. Juni, ab 6 Uhr",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Die Ansage nennt: 'am Dienstag, den 18. Juni, ab sechs Uhr morgens'."
+    },
+    {
+      "id": "de-u5-l4-q7",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Für Einweg-Getränkedosen zahlt man in Deutschland 25 Cent ___.",
+      "missingWord": "Pfand",
+      "options": [
+        "Pfand",
+        "Steuer",
+        "Gebühr",
+        "Rabatt"
+      ],
+      "correctAnswer": "Pfand",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Das gesetzliche Einwegpfand beträgt 25 Cent pro Dose oder PET-Flasche."
+    },
+    {
+      "id": "de-u5-l4-q8",
+      "type": "matching",
+      "prompt": "Ordnen Sie die Bürgerpflichten zu:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Winterdienst (Schneeräumen)",
+          "english": "Gehwege vor dem Haus morgens von Schnee und Eis befreien"
+        },
+        {
+          "native": "Kehrwoche",
+          "english": "Regelmäßige Treppenhausreinigung durch Mieter im Wechsel"
+        },
+        {
+          "native": "Ruhezeiten einhalten",
+          "english": "Keine lauten Maschinen an Sonn- und Feiertagen"
+        },
+        {
+          "native": "Rauchmelderpflicht",
+          "english": "Schlaf- und Fluchträume müssen mit Feuermeldern ausgestattet sein"
+        }
+      ],
+      "explanation": "Viele dieser Pflichten stehen in der Hausordnung oder im Mietvertrag: Räum- und Streupflicht, Treppenhausreinigung, Ruhezeiten und Rauchmelder in Schlafräumen und Fluren."
+    }
+  ]
+}

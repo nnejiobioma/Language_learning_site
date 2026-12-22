@@ -1,0 +1,202 @@
+{
+  "language": "french",
+  "unit": "fr-unit-15",
+  "order": 1,
+  "id": "fr-u15-l1",
+  "title": "Lesson 1: Ecological Actions & Climate Debate",
+  "description": "Discuss renewable energy, recycling, carbon footprint reduction, and citizen initiatives.",
+  "xp": 30,
+  "questions": [
+    {
+      "id": "fr-u15-l1-q1",
+      "type": "matching",
+      "prompt": "Match French environmental vocabulary:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Le réchauffement climatique",
+          "english": "Global warming"
+        },
+        {
+          "native": "Les énergies renouvelables",
+          "english": "Renewable energy"
+        },
+        {
+          "native": "Le tri sélectif / Le recyclage",
+          "english": "Waste sorting / recycling"
+        },
+        {
+          "native": "L'empreinte carbone",
+          "english": "Carbon footprint"
+        }
+      ],
+      "explanation": "'L'empreinte carbone' is your carbon footprint; 'le tri sélectif' is sorting rubbish into the right bins."
+    },
+    {
+      "id": "fr-u15-l1-q2",
+      "type": "scramble",
+      "prompt": "Assemble: 'Il faut protéger notre planète pour les générations futures'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Il",
+        "faut",
+        "protéger",
+        "notre",
+        "planète",
+        "pour",
+        "les",
+        "générations",
+        "futures"
+      ],
+      "correctTokens": [
+        "Il",
+        "faut",
+        "protéger",
+        "notre",
+        "planète",
+        "pour",
+        "les",
+        "générations",
+        "futures"
+      ],
+      "pairs": [],
+      "explanation": "'Il faut protéger notre planète pour les générations futures' highlights civic responsibility."
+    },
+    {
+      "id": "fr-u15-l1-q3",
+      "type": "multiple_choice",
+      "prompt": "What does 'le tri sélectif' involve?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Sorting rubbish into separate bins for recycling",
+        "Choosing organic food",
+        "Reducing car use",
+        "Saving water at home"
+      ],
+      "correctAnswer": "Sorting rubbish into separate bins for recycling",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Trier' = to sort. In France, the yellow bin is usually for packaging and paper."
+    },
+    {
+      "id": "fr-u15-l1-q4",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Pour réduire notre empreinte carbone, il faut ___ moins la voiture.",
+      "missingWord": "utiliser",
+      "options": [
+        "utiliser",
+        "utilise",
+        "utilisant",
+        "utilisé"
+      ],
+      "correctAnswer": "utiliser",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Il faut' + infinitive = it is necessary to: il faut utiliser. 'Il faut que' would need the subjunctive."
+    },
+    {
+      "id": "fr-u15-l1-q5",
+      "type": "audio_listen",
+      "prompt": "Listen. What has the city decided?",
+      "phrase": "La ville a décidé d'interdire les voitures les plus polluantes dans le centre à partir de janvier.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "To ban the most polluting cars from the centre from January",
+        "To ban all cars from the centre from January",
+        "To make public transport free from January",
+        "To ban polluting cars from the centre from June"
+      ],
+      "correctAnswer": "To ban the most polluting cars from the centre from January",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Interdire les voitures les plus polluantes' = ban the most polluting cars; 'à partir de janvier' = from January."
+    },
+    {
+      "id": "fr-u15-l1-q6",
+      "type": "multiple_choice",
+      "prompt": "Which connector introduces a consequence?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "donc",
+        "parce que",
+        "bien que",
+        "pourtant"
+      ],
+      "correctAnswer": "donc",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Donc' = so / therefore (consequence). 'Parce que' gives a cause, 'bien que' and 'pourtant' a contrast."
+    },
+    {
+      "id": "fr-u15-l1-q7",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Les panneaux ___ produisent de l'électricité grâce au soleil.",
+      "missingWord": "solaires",
+      "options": [
+        "solaires",
+        "solides",
+        "soleils",
+        "sols"
+      ],
+      "correctAnswer": "solaires",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Solaire' is the adjective from 'soleil': les panneaux solaires = solar panels."
+    },
+    {
+      "id": "fr-u15-l1-q8",
+      "type": "matching",
+      "prompt": "Match the environment words with their English meaning:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "le gaspillage",
+          "english": "Waste (of food, energy)"
+        },
+        {
+          "native": "les déchets",
+          "english": "Rubbish"
+        },
+        {
+          "native": "le covoiturage",
+          "english": "Car-sharing"
+        },
+        {
+          "native": "une espèce menacée",
+          "english": "An endangered species"
+        }
+      ],
+      "explanation": "'Gaspiller' = to waste; 'le gaspillage alimentaire' = food waste. 'Covoiturer' = to share a car."
+    }
+  ]
+}

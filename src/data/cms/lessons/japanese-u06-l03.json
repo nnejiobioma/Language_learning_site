@@ -1,0 +1,180 @@
+{
+  "language": "japanese",
+  "unit": "ja-unit-6",
+  "order": 3,
+  "id": "ja-u6-l3",
+  "title": "Lesson 6.3: 豊かなオノマトペ（擬音語・擬態語）の世界 (Mimetic & Onomatopoeic Mastery)",
+  "description": "日本人の感情・感覚・動作を彩る擬音語・擬態語（ドキドキ、ペラペラ、ワクワク、ギリギリ、ピカピカ）。",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "ja-u6-l3-q1",
+      "type": "multiple_choice",
+      "prompt": "心臓が高鳴る緊張感や不安、または胸のときめきを表す代表的なオノマトペはどれですか？",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "ドキドキ",
+        "ワクワク",
+        "ペコペコ",
+        "イライラ"
+      ],
+      "correctAnswer": "ドキドキ",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "「ドキドキ (doki-doki)」は心臓の拍動音に由来し、緊張、恐怖、または恋のときめきによる動悸を表します。「ワクワク」は期待で胸が躍る様子です。"
+    },
+    {
+      "id": "ja-u6-l3-q2",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "田中さんは留学して、英語が ___ 話せるようになった。",
+      "missingWord": "ペラペラ",
+      "options": [
+        "ペラペラ",
+        "バラバラ",
+        "ボロボロ",
+        "モグモグ"
+      ],
+      "correctAnswer": "ペラペラ",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "外国語などを淀みなく流暢に喋る様子を「ペラペラ (pera-pera)」と言います。"
+    },
+    {
+      "id": "ja-u6-l3-q3",
+      "type": "scramble",
+      "prompt": "オノマトペを使って「電車の発車時刻にギリギリ間に合いました」という文を作ってください：",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "電車の",
+        "発車時刻に",
+        "ギリギリ",
+        "間に合いました。"
+      ],
+      "correctTokens": [
+        "電車の",
+        "発車時刻に",
+        "ギリギリ",
+        "間に合いました。"
+      ],
+      "pairs": [],
+      "explanation": "「ギリギリ」＝やっと、限界のところで。"
+    },
+    {
+      "id": "ja-u6-l3-q4",
+      "type": "matching",
+      "prompt": "日常会話で不可欠なオノマトペと状態を結びつけてください：",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "お腹がペコペコ",
+          "english": "Extremely hungry / starving"
+        },
+        {
+          "native": "頭がズキズキ痛む",
+          "english": "Throbbing headache"
+        },
+        {
+          "native": "雨がザーザー降る",
+          "english": "Pouring rain heavily"
+        },
+        {
+          "native": "部屋をピカピカに磨く",
+          "english": "Polished sparkling clean"
+        }
+      ],
+      "explanation": "体や天気を表すオノマトペ：ペコペコ（空腹）、ズキズキ（痛み）、ザーザー（大雨）、ピカピカ（光る・きれい）。"
+    },
+    {
+      "id": "ja-u6-l3-q5",
+      "type": "audio_listen",
+      "prompt": "音声で話者が感じている心理状態として正しいものを選んでください：",
+      "phrase": "あしたのりょこうをかんがえると、こころがわくわくしてねむれません。",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "明日の旅行が楽しみで眠れない",
+        "旅行が心配で眠れない",
+        "旅行に行きたくない",
+        "お腹が空いて眠れない"
+      ],
+      "correctAnswer": "明日の旅行が楽しみで眠れない",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "「ワクワク」＝楽しみで心がはずむ。心配なときは「ドキドキ」や「ハラハラ」。"
+    },
+    {
+      "id": "ja-u6-l3-q6",
+      "type": "multiple_choice",
+      "prompt": "「イライラする」というオノマトペが描写している感情はどれですか？",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "思い通りにならず、いらだっている状態",
+        "眠くてうとうとしている状態",
+        "満足している状態",
+        "寒くて震えている状態"
+      ],
+      "correctAnswer": "思い通りにならず、いらだっている状態",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "「イライラ」＝いらだち、ストレス。"
+    },
+    {
+      "id": "ja-u6-l3-q7",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "年末は仕事が立て込んでいて、毎日 ___ しています。",
+      "missingWord": "バタバタ",
+      "options": [
+        "バタバタ",
+        "のんびり",
+        "すっきり",
+        "さらさら"
+      ],
+      "correctAnswer": "バタバタ",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "「バタバタ (bata-bata)」は多忙で落ち着かず、慌ただしく走り回っている様子を表します。"
+    },
+    {
+      "id": "ja-u6-l3-q8",
+      "type": "audio_listen",
+      "prompt": "音声のオノマトペ「べたべた」が描写している不快な触感は何ですか：",
+      "phrase": "あせでシャツがべたべたになってしまいました。",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "汗でシャツが肌にくっついて気持ち悪い",
+        "シャツがさらさらで気持ちいい",
+        "シャツが破れている",
+        "シャツがしわくちゃだ"
+      ],
+      "correctAnswer": "汗でシャツが肌にくっついて気持ち悪い",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "「べたべた」＝ねばねばしてくっつく感じ。反対は「さらさら」。"
+    }
+  ]
+}

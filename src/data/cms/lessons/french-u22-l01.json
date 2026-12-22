@@ -1,0 +1,206 @@
+{
+  "language": "french",
+  "unit": "fr-unit-22",
+  "order": 1,
+  "id": "fr-u22-l1",
+  "title": "Lesson 1: The French Synthèse & Diplomatic Correspondence",
+  "description": "Master objective synthesis of contrasting texts, problematique design, and refined closing formulas of courtesy.",
+  "xp": 40,
+  "questions": [
+    {
+      "id": "fr-u22-l1-q1",
+      "type": "matching",
+      "prompt": "Match formal French letter closing formulas with contexts:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Veuillez agréer, Madame, Monsieur, l'expression de mes salutations distinguées",
+          "english": "Most standard formal professional closing"
+        },
+        {
+          "native": "Je vous prie d'agréer l'assurance de ma parfaite considération",
+          "english": "High executive or administrative deference"
+        },
+        {
+          "native": "Dans l'attente de votre réponse bienveillante",
+          "english": "Awaiting your kind reply"
+        },
+        {
+          "native": "Bien cordialement",
+          "english": "Warm regards (semi-formal business)"
+        }
+      ],
+      "explanation": "French formal letters end with long set formulas. 'Veuillez agréer… mes salutations distinguées' is the safe standard; 'Bien cordialement' is for emails."
+    },
+    {
+      "id": "fr-u22-l1-q2",
+      "type": "multiple_choice",
+      "prompt": "What is 'une synthèse de documents'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "An objective summary that links several texts around one question",
+        "A personal essay giving your opinion",
+        "A summary of a single text",
+        "A list of quotations"
+      ],
+      "correctAnswer": "An objective summary that links several texts around one question",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "In a synthèse you compare and connect several documents objectively, without giving your own opinion."
+    },
+    {
+      "id": "fr-u22-l1-q3",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Dans une synthèse, on ne donne pas son ___ personnel.",
+      "missingWord": "avis",
+      "options": [
+        "avis",
+        "avion",
+        "aveu",
+        "avenir"
+      ],
+      "correctAnswer": "avis",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'L'avis' = opinion. The synthèse is objective; the 'essai' is where you argue your own view."
+    },
+    {
+      "id": "fr-u22-l1-q4",
+      "type": "multiple_choice",
+      "prompt": "How do you open a formal letter when you do not know the name of the person?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Madame, Monsieur,",
+        "Cher ami,",
+        "Salut,",
+        "Bonjour à tous,"
+      ],
+      "correctAnswer": "Madame, Monsieur,",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Madame, Monsieur,' is the standard formal opening. French letters never use 'Cher' with someone you don't know."
+    },
+    {
+      "id": "fr-u22-l1-q5",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'I am writing to request an interview.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Je",
+        "me",
+        "permets",
+        "de",
+        "vous",
+        "écrire",
+        "afin",
+        "de",
+        "solliciter",
+        "un",
+        "entretien."
+      ],
+      "correctTokens": [
+        "Je",
+        "me",
+        "permets",
+        "de",
+        "vous",
+        "écrire",
+        "afin",
+        "de",
+        "solliciter",
+        "un",
+        "entretien."
+      ],
+      "pairs": [],
+      "explanation": "'Je me permets de…' is a polite formula; 'solliciter' = to request formally."
+    },
+    {
+      "id": "fr-u22-l1-q6",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Je vous saurais gré de bien vouloir me ___ votre réponse avant le 15 mars.",
+      "missingWord": "faire parvenir",
+      "options": [
+        "faire parvenir",
+        "faire part",
+        "faire venir",
+        "faire partir"
+      ],
+      "correctAnswer": "faire parvenir",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Faire parvenir' = to send, to get something to someone. 'Je vous saurais gré de…' is a very formal 'I would be grateful if…'."
+    },
+    {
+      "id": "fr-u22-l1-q7",
+      "type": "audio_listen",
+      "prompt": "Listen. What do the documents agree on?",
+      "phrase": "En conclusion, si les documents divergent sur les causes, ils s'accordent sur l'urgence d'agir.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "The urgency of acting",
+        "The causes of the problem",
+        "The cost of acting",
+        "Nothing at all"
+      ],
+      "correctAnswer": "The urgency of acting",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ils divergent sur les causes' (they disagree on the causes), 'ils s'accordent sur l'urgence d'agir' (they agree it's urgent to act)."
+    },
+    {
+      "id": "fr-u22-l1-q8",
+      "type": "matching",
+      "prompt": "Match each connector with its role in a formal text:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "En premier lieu",
+          "english": "Introduces the first point"
+        },
+        {
+          "native": "En outre",
+          "english": "Adds a point"
+        },
+        {
+          "native": "Toutefois",
+          "english": "Introduces a contrast"
+        },
+        {
+          "native": "En somme",
+          "english": "Concludes"
+        }
+      ],
+      "explanation": "A well-built synthèse moves clearly from point to point. These connectors signal each step."
+    }
+  ]
+}

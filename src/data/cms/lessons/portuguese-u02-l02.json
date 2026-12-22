@@ -1,0 +1,198 @@
+{
+  "language": "portuguese",
+  "unit": "pt-unit-1",
+  "order": 2,
+  "id": "pt-u1-l2",
+  "title": "Lesson 1.2: A Habitação e Contratos",
+  "description": "Reading flat adverts and utility bills (water, electricity, gas). Present tense and prepositions of place.",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "pt-u1-l2-q1",
+      "type": "multiple_choice",
+      "prompt": "In a Portuguese flat advert, what does 'T2' mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "A flat with two bedrooms",
+        "A flat on the second floor",
+        "A house with two terraces",
+        "A house with two garages"
+      ],
+      "correctAnswer": "A flat with two bedrooms",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'T' + number = number of bedrooms: T0 is a studio, T1 one bedroom, T2 two bedrooms."
+    },
+    {
+      "id": "pt-u1-l2-q2",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "A farmácia fica ___ do supermercado e ao lado da paragem de autocarro.",
+      "missingWord": "em frente",
+      "options": [
+        "em frente",
+        "para",
+        "com",
+        "sob"
+      ],
+      "correctAnswer": "em frente",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Em frente do supermercado' = opposite the supermarket. Only 'em frente' fits before 'do' here."
+    },
+    {
+      "id": "pt-u1-l2-q3",
+      "type": "scramble",
+      "prompt": "Put the words in order: ‘The tenant pays the rent to the landlord.’",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "O",
+        "inquilino",
+        "paga",
+        "a",
+        "renda",
+        "ao",
+        "senhorio."
+      ],
+      "correctTokens": [
+        "O",
+        "inquilino",
+        "paga",
+        "a",
+        "renda",
+        "ao",
+        "senhorio."
+      ],
+      "pairs": [],
+      "explanation": "'O inquilino paga a renda ao senhorio.' In Portugal the tenant is 'o inquilino', the landlord 'o senhorio', and the rent 'a renda'."
+    },
+    {
+      "id": "pt-u1-l2-q4",
+      "type": "matching",
+      "prompt": "Match each item on a utility bill with its meaning:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Fatura da eletricidade",
+          "english": "Electricity bill"
+        },
+        {
+          "native": "Consumo de água",
+          "english": "Water used (in m³)"
+        },
+        {
+          "native": "Prazo de pagamento",
+          "english": "Payment deadline"
+        },
+        {
+          "native": "Débito direto",
+          "english": "Direct debit"
+        }
+      ],
+      "explanation": "Bills are paid at an ATM (Multibanco) with the 'entidade' and 'referência' numbers, or automatically by direct debit."
+    },
+    {
+      "id": "pt-u1-l2-q5",
+      "type": "multiple_choice",
+      "prompt": "What does a landlord usually ask for when you sign a rental contract?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "A deposit (caução) and a guarantor (fiador)",
+        "A medical certificate",
+        "A copy of your credit card",
+        "Five years' rent in advance"
+      ],
+      "correctAnswer": "A deposit (caução) and a guarantor (fiador)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'A caução' is a deposit (often 1–2 months' rent); 'o fiador' is a guarantor who pays if you don't. Some landlords also accept extra months in advance instead."
+    },
+    {
+      "id": "pt-u1-l2-q6",
+      "type": "audio_listen",
+      "prompt": "Listen to the advert. What is included in the rent?",
+      "phrase": "Arrenda-se quarto mobilado em Coimbra com despesas de água, luz e internet incluídas na mensalidade.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Water, electricity and internet",
+        "Water and electricity only",
+        "Internet only",
+        "Nothing: all bills are extra"
+      ],
+      "correctAnswer": "Water, electricity and internet",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Com despesas de água, luz e internet incluídas' = with water, electricity and internet included. 'Luz' (light) is the everyday word for electricity."
+    },
+    {
+      "id": "pt-u1-l2-q7",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Nós ___ num prédio antigo no centro histórico do Porto.",
+      "missingWord": "moramos",
+      "options": [
+        "moramos",
+        "moram",
+        "moro",
+        "moras"
+      ],
+      "correctAnswer": "moramos",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Morar' (to live) is a regular -ar verb: nós moramos. 'Moram' is eles/elas; 'moro' is eu."
+    },
+    {
+      "id": "pt-u1-l2-q8",
+      "type": "matching",
+      "prompt": "Match each room with the furniture you find there:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Quarto",
+          "english": "Cama e roupeiro"
+        },
+        {
+          "native": "Cozinha",
+          "english": "Fogão e frigorífico"
+        },
+        {
+          "native": "Sala de estar",
+          "english": "Sofá e mesa de centro"
+        },
+        {
+          "native": "Casa de banho",
+          "english": "Poliban e lavatório"
+        }
+      ],
+      "explanation": "o quarto (bedroom), a cozinha (kitchen), a sala de estar (living room), a casa de banho (bathroom). 'Frigorífico' is the Portuguese word for fridge."
+    }
+  ]
+}

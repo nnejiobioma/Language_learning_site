@@ -1,0 +1,192 @@
+{
+  "language": "french",
+  "unit": "fr-unit-24",
+  "order": 1,
+  "id": "fr-u24-l1",
+  "title": "Lesson 1: Diplomatic Compromise & Strategic Bargaining",
+  "description": "Navigate high-stakes commercial disputes, find middle ground (trouver un compromis), and close contracts.",
+  "xp": 40,
+  "questions": [
+    {
+      "id": "fr-u24-l1-q1",
+      "type": "matching",
+      "prompt": "Match negotiation strategies in French:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Trouver un terrain d'entente",
+          "english": "To find common ground"
+        },
+        {
+          "native": "Faire des concessions mutuelles",
+          "english": "To make mutual concessions"
+        },
+        {
+          "native": "Un accord gagnant-gagnant",
+          "english": "A win-win agreement"
+        },
+        {
+          "native": "La clause résolutoire",
+          "english": "Termination / cancellation clause"
+        }
+      ],
+      "explanation": "'Un terrain d'entente' is common ground; 'gagnant-gagnant' is win-win. 'Une clause résolutoire' ends a contract if a condition is not met."
+    },
+    {
+      "id": "fr-u24-l1-q2",
+      "type": "multiple_choice",
+      "prompt": "Which phrase proposes a compromise?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Et si nous coupions la poire en deux ?",
+        "C'est à prendre ou à laisser.",
+        "Nous n'irons pas plus loin.",
+        "Votre offre est inacceptable."
+      ],
+      "correctAnswer": "Et si nous coupions la poire en deux ?",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Couper la poire en deux' (to cut the pear in two) = to split the difference."
+    },
+    {
+      "id": "fr-u24-l1-q3",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Nous sommes prêts à vous accorder une ___ de 5 % sur ce volume.",
+      "missingWord": "remise",
+      "options": [
+        "remise",
+        "remis",
+        "reprise",
+        "remède"
+      ],
+      "correctAnswer": "remise",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Une remise' = a discount. 'Accorder une remise' = to grant a discount."
+    },
+    {
+      "id": "fr-u24-l1-q4",
+      "type": "multiple_choice",
+      "prompt": "What does 'C'est à prendre ou à laisser' mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Take it or leave it",
+        "Let's think about it",
+        "Let's split the difference",
+        "You can take it with you"
+      ],
+      "correctAnswer": "Take it or leave it",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "It signals a final offer, with no more room for negotiation."
+    },
+    {
+      "id": "fr-u24-l1-q5",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'We could consider a sixty-day payment period.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Nous",
+        "pourrions",
+        "envisager",
+        "un",
+        "délai",
+        "de",
+        "paiement",
+        "de",
+        "soixante",
+        "jours."
+      ],
+      "correctTokens": [
+        "Nous",
+        "pourrions",
+        "envisager",
+        "un",
+        "délai",
+        "de",
+        "paiement",
+        "de",
+        "soixante",
+        "jours."
+      ],
+      "pairs": [],
+      "explanation": "'Nous pourrions envisager' (conditional) makes a proposal sound open and diplomatic."
+    },
+    {
+      "id": "fr-u24-l1-q6",
+      "type": "audio_listen",
+      "prompt": "Listen. What does the speaker offer?",
+      "phrase": "Si vous augmentez la commande, nous pourrons revoir nos conditions de livraison.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Better delivery terms for a larger order",
+        "A lower price for a smaller order",
+        "Free delivery on all orders",
+        "A longer contract"
+      ],
+      "correctAnswer": "Better delivery terms for a larger order",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Si vous augmentez la commande' (if you increase the order), 'nous pourrons revoir nos conditions de livraison' (we can review our delivery terms)."
+    },
+    {
+      "id": "fr-u24-l1-q7",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Les deux parties sont parvenues à un ___ après trois heures de discussion.",
+      "missingWord": "accord",
+      "options": [
+        "accord",
+        "accroc",
+        "décor",
+        "record"
+      ],
+      "correctAnswer": "accord",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Parvenir à un accord' = to reach an agreement. 'Un accroc' is a hitch."
+    },
+    {
+      "id": "fr-u24-l1-q8",
+      "type": "multiple_choice",
+      "prompt": "In a negotiation, what is 'une contre-proposition'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "A counter-offer",
+        "A refusal",
+        "A contract clause",
+        "A penalty"
+      ],
+      "correctAnswer": "A counter-offer",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Faire une contre-proposition' = to make a counter-offer, answering an offer with a different one."
+    }
+  ]
+}

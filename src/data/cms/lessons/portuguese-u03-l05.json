@@ -1,0 +1,198 @@
+{
+  "language": "portuguese",
+  "unit": "pt-unit-2",
+  "order": 5,
+  "id": "pt-u1-l10",
+  "title": "Lesson 2.5: Revisão Prática (Review)",
+  "description": "Review: writing a formal email to explain an unexpected absence.",
+  "xp": 30,
+  "questions": [
+    {
+      "id": "pt-u2-l5-q1",
+      "type": "multiple_choice",
+      "prompt": "Which greeting is right for a formal email to an HR director?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Exmo. Senhor Diretor de Recursos Humanos,",
+        "Caro amigo,",
+        "Olá, tudo bem?",
+        "Bom dia a todos,"
+      ],
+      "correctAnswer": "Exmo. Senhor Diretor de Recursos Humanos,",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Exmo. Senhor' (Excelentíssimo Senhor) is the standard formal opening in Portugal. For a woman: 'Exma. Senhora'."
+    },
+    {
+      "id": "pt-u2-l5-q2",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Venho por este meio comunicar que me encontro ___ por motivos de doença súbita.",
+      "missingWord": "impossibilitado",
+      "options": [
+        "impossibilitado",
+        "disponível",
+        "presente",
+        "contratado"
+      ],
+      "correctAnswer": "impossibilitado",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Encontro-me impossibilitado de comparecer' = I am unable to attend. A woman writes 'impossibilitada'."
+    },
+    {
+      "id": "pt-u2-l5-q3",
+      "type": "scramble",
+      "prompt": "Put the words in order: ‘I am attaching the medical certificate.’",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Remeto",
+        "em",
+        "anexo",
+        "a",
+        "declaração",
+        "médica",
+        "comprovativa."
+      ],
+      "correctTokens": [
+        "Remeto",
+        "em",
+        "anexo",
+        "a",
+        "declaração",
+        "médica",
+        "comprovativa."
+      ],
+      "pairs": [],
+      "explanation": "'Remeto em anexo a declaração médica comprovativa.' 'Em anexo' = attached."
+    },
+    {
+      "id": "pt-u2-l5-q4",
+      "type": "matching",
+      "prompt": "Match each part of a formal email with what goes in it:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Assunto",
+          "english": "Notice of absence + your name"
+        },
+        {
+          "native": "Corpo do texto",
+          "english": "The reason and when you expect to return"
+        },
+        {
+          "native": "Anexo",
+          "english": "A scan of the medical certificate"
+        },
+        {
+          "native": "Fecho",
+          "english": "Com os melhores cumprimentos"
+        }
+      ],
+      "explanation": "Keep it short: say why you're absent, when you'll be back, and attach proof."
+    },
+    {
+      "id": "pt-u2-l5-q5",
+      "type": "multiple_choice",
+      "prompt": "How should you end a formal email in Portugal?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Com os melhores cumprimentos,",
+        "Beijinhos,",
+        "Um abraço,",
+        "Até já,"
+      ],
+      "correctAnswer": "Com os melhores cumprimentos,",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Com os melhores cumprimentos' (with best regards) or 'Atenciosamente' are formal. 'Beijinhos' and 'Um abraço' are for friends."
+    },
+    {
+      "id": "pt-u2-l5-q6",
+      "type": "audio_listen",
+      "prompt": "Listen to the reply from HR. What does it say?",
+      "phrase": "Confirmamos a receção do seu email e do respetivo certificado médico. Informamos que a sua ausência de três dias foi devidamente justificada no portal interno.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "They received the email and the absence is justified",
+        "They received the email but need another document",
+        "The absence was not accepted",
+        "The email arrived without the attachment"
+      ],
+      "correctAnswer": "They received the email and the absence is justified",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Confirmamos a receção… a sua ausência de três dias foi devidamente justificada' = we confirm receipt; your three-day absence has been justified."
+    },
+    {
+      "id": "pt-u2-l5-q7",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Prevejo retomar as minhas funções laborais no próximo dia ___ de outubro.",
+      "missingWord": "vinte",
+      "options": [
+        "vinte",
+        "vigésimo",
+        "vinte e",
+        "vintena"
+      ],
+      "correctAnswer": "vinte",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Dates use cardinal numbers: 'no dia vinte de outubro' (on 20 October). Only the 1st is often said as 'primeiro'."
+    },
+    {
+      "id": "pt-u2-l5-q8",
+      "type": "matching",
+      "prompt": "Match each formal phrase with its everyday equivalent:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Venho por este meio solicitar",
+          "english": "Queria pedir-lhe"
+        },
+        {
+          "native": "Fico ao dispor para esclarecimentos",
+          "english": "Se tiver dúvidas pode ligar-me"
+        },
+        {
+          "native": "Agradeço desde já a atenção dispensada",
+          "english": "Muito obrigado por ver isto"
+        },
+        {
+          "native": "Logo que oportuno",
+          "english": "Assim que puder"
+        }
+      ],
+      "explanation": "Formal emails in Portugal use set phrases. Knowing the everyday meaning helps you read and write them."
+    }
+  ]
+}

@@ -1,0 +1,494 @@
+{
+  "language": "french",
+  "unit": "fr-unit-5",
+  "order": 1,
+  "id": "fr-u5-l1",
+  "title": "Lesson 1: Rooms of the House & Furniture",
+  "description": "Describe apartments and houses: identify rooms (salon, cuisine, chambre), furniture, household appliances, and spatial locations.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "fr-u5-l1-q1",
+      "type": "matching",
+      "prompt": "Match French rooms with their English translations:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Le salon / la salle de séjour",
+          "english": "Living room / sitting room"
+        },
+        {
+          "native": "La cuisine",
+          "english": "Kitchen"
+        },
+        {
+          "native": "La chambre à coucher",
+          "english": "Bedroom"
+        },
+        {
+          "native": "La salle de bains",
+          "english": "Bathroom"
+        }
+      ],
+      "explanation": "'La chambre' is a bedroom (not just any room); 'la salle de bains' is the bathroom. Any room in general is 'une pièce'."
+    },
+    {
+      "id": "fr-u5-l1-q2",
+      "type": "matching",
+      "prompt": "Match French furniture items with English:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Le canapé et les fauteuils",
+          "english": "Sofa and armchairs"
+        },
+        {
+          "native": "Le lit et la table de chevet",
+          "english": "Bed and bedside table"
+        },
+        {
+          "native": "L'armoire et la penderie",
+          "english": "Wardrobe and clothes closet"
+        },
+        {
+          "native": "La table et les chaises",
+          "english": "Table and chairs"
+        }
+      ],
+      "explanation": "'Une armoire' is a freestanding wardrobe; 'une penderie' is a built-in hanging space."
+    },
+    {
+      "id": "fr-u5-l1-q3",
+      "type": "audio_listen",
+      "prompt": "Listen to the description of the home. What features does it have?",
+      "phrase": "Mon appartement a deux chambres lumineuses et un grand balcon.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Two bright bedrooms and a large balcony",
+        "One small bedroom and a garden",
+        "Three bedrooms and no balcony",
+        "A studio with a dark kitchen"
+      ],
+      "correctAnswer": "Two bright bedrooms and a large balcony",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Deux chambres lumineuses et un grand balcon' = 'Two bright bedrooms and a large balcony'."
+    },
+    {
+      "id": "fr-u5-l1-q4",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Nous préparons le dîner dans la ___.",
+      "missingWord": "cuisine",
+      "options": [
+        "cuisine",
+        "douche",
+        "porte",
+        "fenêtre"
+      ],
+      "correctAnswer": "cuisine",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Dans la cuisine' means 'in the kitchen'."
+    },
+    {
+      "id": "fr-u5-l1-q5",
+      "type": "scramble",
+      "prompt": "Assemble: 'J'habite dans un bel appartement au troisième étage'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "J'habite",
+        "dans",
+        "un",
+        "bel",
+        "appartement",
+        "au",
+        "troisième",
+        "étage"
+      ],
+      "correctTokens": [
+        "J'habite",
+        "dans",
+        "un",
+        "bel",
+        "appartement",
+        "au",
+        "troisième",
+        "étage"
+      ],
+      "pairs": [],
+      "explanation": "'J'habite dans un bel appartement au troisième étage' = 'I live in a beautiful apartment on the third floor'."
+    },
+    {
+      "id": "fr-u5-l1-q6",
+      "type": "multiple_choice",
+      "prompt": "In French buildings, what is the ground floor (street level) called?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Le rez-de-chaussée",
+        "Le premier étage",
+        "Le sous-sol",
+        "Le grenier"
+      ],
+      "correctAnswer": "Le rez-de-chaussée",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "In France, ground level is 'le rez-de-chaussée' (RDC), and 'le premier étage' is the first floor above ground."
+    },
+    {
+      "id": "fr-u5-l1-q7",
+      "type": "matching",
+      "prompt": "Match French appliances with English terms:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Le réfrigérateur / le frigo",
+          "english": "Refrigerator / fridge"
+        },
+        {
+          "native": "Le four et les plaques",
+          "english": "Oven and stove / hob"
+        },
+        {
+          "native": "Le lave-linge / la machine à laver",
+          "english": "Washing machine"
+        },
+        {
+          "native": "Le lave-vaisselle",
+          "english": "Dishwasher"
+        }
+      ],
+      "explanation": "Many appliances are compound words with lave- (washes): lave-linge (washes clothes), lave-vaisselle (washes dishes)."
+    },
+    {
+      "id": "fr-u5-l1-q8",
+      "type": "audio_listen",
+      "prompt": "Listen to the sentence. Where is the cat sleeping?",
+      "phrase": "Le chat dort sur le canapé dans le salon.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "On the sofa in the living room",
+        "Under the bed in the bedroom",
+        "Behind the door in the hallway",
+        "On the table in the kitchen"
+      ],
+      "correctAnswer": "On the sofa in the living room",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Sur le canapé dans le salon' means on the couch in the living room."
+    },
+    {
+      "id": "fr-u5-l1-q9",
+      "type": "multiple_choice",
+      "prompt": "Which spatial preposition means 'under' in French?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Sous",
+        "Sur",
+        "Dans",
+        "Devant"
+      ],
+      "correctAnswer": "Sous",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Sous' means under (e.g. 'sous la table' = under the table), whereas 'sur' means on/upon."
+    },
+    {
+      "id": "fr-u5-l1-q10",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Mes livres sont rangés ___ l'étagère.",
+      "missingWord": "sur",
+      "options": [
+        "sur",
+        "entre",
+        "sans",
+        "vers"
+      ],
+      "correctAnswer": "sur",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Sur l'étagère' means 'on the shelf'."
+    },
+    {
+      "id": "fr-u5-l1-q11",
+      "type": "matching",
+      "prompt": "Match French prepositions of place:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Devant la maison",
+          "english": "In front of the house"
+        },
+        {
+          "native": "Derrière l'immeuble",
+          "english": "Behind the building"
+        },
+        {
+          "native": "À côté du lit",
+          "english": "Next to the bed"
+        },
+        {
+          "native": "Entre les deux fenêtres",
+          "english": "Between the two windows"
+        }
+      ],
+      "explanation": "'À côté de' becomes 'à côté du' before a masculine noun: à côté du lit. 'Entre' means between."
+    },
+    {
+      "id": "fr-u5-l1-q12",
+      "type": "scramble",
+      "prompt": "Assemble: 'Il y a un grand miroir dans l'entrée'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Il",
+        "y",
+        "a",
+        "un",
+        "grand",
+        "miroir",
+        "dans",
+        "l'entrée"
+      ],
+      "correctTokens": [
+        "Il",
+        "y",
+        "a",
+        "un",
+        "grand",
+        "miroir",
+        "dans",
+        "l'entrée"
+      ],
+      "pairs": [],
+      "explanation": "'Il y a un grand miroir dans l'entrée' means 'There is a large mirror in the entryway'."
+    },
+    {
+      "id": "fr-u5-l1-q13",
+      "type": "multiple_choice",
+      "prompt": "What does 'un logement meublé' mean in French real estate?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "A furnished accommodation",
+        "An empty/unfurnished house",
+        "A house under construction",
+        "A shared student dormitory"
+      ],
+      "correctAnswer": "A furnished accommodation",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Meublé' means furnished (fitted with furniture and essentials)."
+    },
+    {
+      "id": "fr-u5-l1-q14",
+      "type": "audio_listen",
+      "prompt": "What outdoor features does the house have?",
+      "phrase": "Notre maison a un joli jardin avec des fleurs et un garage.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "A pretty garden with flowers and a garage",
+        "A swimming pool and a tennis court",
+        "A balcony facing the main street",
+        "A courtyard without plants"
+      ],
+      "correctAnswer": "A pretty garden with flowers and a garage",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Un joli jardin avec des fleurs et un garage' = a pretty garden with flowers and a garage."
+    },
+    {
+      "id": "fr-u5-l1-q15",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Il monte au quatrième étage avec l'___ (elevator).",
+      "missingWord": "ascenseur",
+      "options": [
+        "ascenseur",
+        "escalier",
+        "armoire",
+        "auto"
+      ],
+      "correctAnswer": "ascenseur",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'L'ascenseur' is the lift / elevator in French."
+    },
+    {
+      "id": "fr-u5-l1-q16",
+      "type": "matching",
+      "prompt": "Match parts of an apartment building with English:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "L'escalier",
+          "english": "The stairs / staircase"
+        },
+        {
+          "native": "Le couloir",
+          "english": "The hallway / corridor"
+        },
+        {
+          "native": "La cave",
+          "english": "The cellar / basement storage"
+        },
+        {
+          "native": "Le grenier / les combles",
+          "english": "The attic"
+        }
+      ],
+      "explanation": "'La cave' is a cellar (often for storage or wine), not a cave. 'Le grenier' is the attic."
+    },
+    {
+      "id": "fr-u5-l1-q17",
+      "type": "multiple_choice",
+      "prompt": "How do you say 'My room is quiet and sunny' in French?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Ma chambre est calme et ensoleillée",
+        "Mon salon est bruyant et sombre",
+        "Ma cuisine est petite et froide",
+        "Mon lit est propre et doux"
+      ],
+      "correctAnswer": "Ma chambre est calme et ensoleillée",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Calme' = quiet; 'ensoleillée' = sunny (feminine agreeing with 'chambre')."
+    },
+    {
+      "id": "fr-u5-l1-q18",
+      "type": "audio_listen",
+      "prompt": "Listen to the tenant's question. What are they inquiring about?",
+      "phrase": "Combien coûte le loyer par mois ?",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "How much is the rent per month?",
+        "How many rooms are in the apartment?",
+        "When can I move into the flat?",
+        "Are pets allowed in the building?"
+      ],
+      "correctAnswer": "How much is the rent per month?",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Le loyer' is the monthly rent."
+    },
+    {
+      "id": "fr-u5-l1-q19",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Dans ma chambre, je travaille à mon ___ (desk).",
+      "missingWord": "bureau",
+      "options": [
+        "bureau",
+        "lit",
+        "lavabo",
+        "four"
+      ],
+      "correctAnswer": "bureau",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Le bureau' is the study desk or office."
+    },
+    {
+      "id": "fr-u5-l1-q20",
+      "type": "scramble",
+      "prompt": "Assemble: 'La salle de bains est en face de la chambre'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "La",
+        "salle",
+        "de",
+        "bains",
+        "est",
+        "en",
+        "face",
+        "de",
+        "la",
+        "chambre"
+      ],
+      "correctTokens": [
+        "La",
+        "salle",
+        "de",
+        "bains",
+        "est",
+        "en",
+        "face",
+        "de",
+        "la",
+        "chambre"
+      ],
+      "pairs": [],
+      "explanation": "'La salle de bains est en face de la chambre' means 'The bathroom is opposite the bedroom'."
+    }
+  ]
+}

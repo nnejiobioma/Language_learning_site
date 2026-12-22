@@ -1,0 +1,188 @@
+{
+  "language": "mandarin",
+  "unit": "zh-unit-2",
+  "order": 2,
+  "id": "zh-u2-l2",
+  "title": "Lesson 2.2: 购物消费与量词搭配体系 (Shopping, Currency & Measure Words)",
+  "description": "Money (块 and 毛), common measure words (个, 件, 条, 本, 张, 瓶) and asking the price.",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "zh-u2-l2-q1",
+      "type": "multiple_choice",
+      "prompt": "In everyday speech, what are 元 and 角 called?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "元 is 块 (kuài) and 角 is 毛 (máo)",
+        "元 is 毛 and 角 is 块",
+        "元 is 分 and 角 is 毛",
+        "They have no other names"
+      ],
+      "correctAnswer": "元 is 块 (kuài) and 角 is 毛 (máo)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Prices are written 元/角/分 but said 块/毛: 五块五 = ¥5.50."
+    },
+    {
+      "id": "zh-u2-l2-q2",
+      "type": "fill_blank",
+      "prompt": "Choose the measure word for a bottle of green tea.",
+      "phrase": "",
+      "sentence": "请给我一 ___ 绿茶。",
+      "missingWord": "瓶",
+      "options": [
+        "瓶",
+        "张",
+        "本",
+        "条"
+      ],
+      "correctAnswer": "瓶",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "瓶 = bottle: 一瓶水. Also 杯 = cup/glass: 一杯茶."
+    },
+    {
+      "id": "zh-u2-l2-q3",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'These clothes are a bit expensive; can you make it cheaper?'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "这件衣服有点儿贵，能便宜一点儿吗？",
+      "tokens": [
+        "这件",
+        "衣服",
+        "有点儿",
+        "贵，",
+        "能",
+        "便宜",
+        "一点儿",
+        "吗？"
+      ],
+      "correctTokens": [
+        "这件",
+        "衣服",
+        "有点儿",
+        "贵，",
+        "能",
+        "便宜",
+        "一点儿",
+        "吗？"
+      ],
+      "pairs": [],
+      "explanation": "有点儿 + adjective = a bit too… (a complaint). Adjective + 一点儿 = a bit more… (what you want)."
+    },
+    {
+      "id": "zh-u2-l2-q4",
+      "type": "matching",
+      "prompt": "Match each measure word with what it counts:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "一件衣服 / 一件大衣 (Jiàn)",
+          "english": "Upper garments / coats / sweaters"
+        },
+        {
+          "native": "一条裤子 / 一条鱼 (Tiáo)",
+          "english": "Long, narrow items (trousers, fish, rivers)"
+        },
+        {
+          "native": "一本书 / 一本词典 (Běn)",
+          "english": "Bound paper volumes (books, dictionaries)"
+        },
+        {
+          "native": "一张纸 / 一张桌子 (Zhāng)",
+          "english": "Flat surface items (paper, tickets, tables)"
+        }
+      ],
+      "explanation": "Measure words group things by shape: 件 (tops, coats), 条 (long thin things), 本 (books), 张 (flat things)."
+    },
+    {
+      "id": "zh-u2-l2-q5",
+      "type": "multiple_choice",
+      "prompt": "Which sentence uses 有点儿 and 一点儿 correctly?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "这个有点儿贵，便宜一点儿吧。",
+        "这个贵有点儿，一点儿便宜吧。",
+        "这个一点儿贵，有点儿便宜吧。",
+        "这个有点儿贵，一点儿便宜吧。"
+      ],
+      "correctAnswer": "这个有点儿贵，便宜一点儿吧。",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "有点儿 goes before the adjective and sounds negative (有点儿贵 = a bit pricey). 一点儿 goes after it (便宜一点儿 = a bit cheaper)."
+    },
+    {
+      "id": "zh-u2-l2-q6",
+      "type": "fill_blank",
+      "prompt": "Choose 'how much'.",
+      "phrase": "",
+      "sentence": "这本书一共 ___ 钱？",
+      "missingWord": "多少",
+      "options": [
+        "多少",
+        "几个",
+        "怎么",
+        "什么"
+      ],
+      "correctAnswer": "多少",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "多少钱？ = How much is it? 几 is for small numbers you expect to be under 10."
+    },
+    {
+      "id": "zh-u2-l2-q7",
+      "type": "audio_listen",
+      "prompt": "Listen. What does the customer ask?",
+      "phrase": "老板，请问可以用微信或者支付宝付款吗？",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "If they can pay with WeChat Pay or Alipay",
+        "If they can pay in cash",
+        "If they can pay by credit card",
+        "If they can pay next month"
+      ],
+      "correctAnswer": "If they can pay with WeChat Pay or Alipay",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "微信 (WeChat) and 支付宝 (Alipay) are the most common ways to pay in China."
+    },
+    {
+      "id": "zh-u2-l2-q8",
+      "type": "multiple_choice",
+      "prompt": "When do you need a measure word?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Between a number (or 这/那) and a noun: 一个人, 这本书",
+        "Only for large numbers",
+        "Only in written Chinese",
+        "Never: it is optional"
+      ],
+      "correctAnswer": "Between a number (or 这/那) and a noun: 一个人, 这本书",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Number/this/that + measure word + noun: 三只猫 (three cats), 那张票 (that ticket). If unsure, 个 is the general one."
+    }
+  ]
+}

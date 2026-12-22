@@ -1,0 +1,127 @@
+{
+  "language": "finnish",
+  "unit": "fi-unit-8",
+  "order": 2,
+  "id": "fi-u8-l2",
+  "title": "Lesson 2: Advanced Participles as Modifiers (Partisiipit)",
+  "description": "Deploy present and past active/passive participles as pre-modifiers (tekevä, tehty, tekemä).",
+  "xp": 50,
+  "questions": [
+    {
+      "id": "fi-u8-l2-q1",
+      "type": "multiple_choice",
+      "prompt": "What does the agent participle structure 'äidin leipoma leipä' mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "The bread baked by mother",
+        "Mother is baking bread",
+        "The bread for mother",
+        "Mother likes bread"
+      ],
+      "correctAnswer": "The bread baked by mother",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "The agent participle '-mA' indicates who performed the passive action: 'äidin leipoma leipä'."
+    },
+    {
+      "id": "fi-u8-l2-q2",
+      "type": "matching",
+      "prompt": "Match participle structures:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Tuleva vuosi",
+          "english": "The coming year (1st participle -vA)"
+        },
+        {
+          "native": "Päättynyt kausi",
+          "english": "The ended season (2nd participle -nUt)"
+        },
+        {
+          "native": "Käsitelty asia",
+          "english": "The handled matter (past passive -tU)"
+        },
+        {
+          "native": "Opettajan suosittelema kirja",
+          "english": "The book recommended by teacher (agent -mA)"
+        }
+      ],
+      "explanation": "Participles: -vA (tuleva, coming), -nUt (päättynyt, ended), -tU (käsitelty, handled), agent -mA (opettajan suosittelema, recommended by the teacher)."
+    },
+    {
+      "id": "fi-u8-l2-q3",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Tämä on hallituksen ___ (tehdä) päätös.",
+      "missingWord": "tekemä",
+      "options": [
+        "tekemä",
+        "tehty",
+        "tekevä",
+        "tekee"
+      ],
+      "correctAnswer": "tekemä",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Agent participle with genitive 'hallituksen': 'hallituksen tekemä päätös'."
+    },
+    {
+      "id": "fi-u8-l2-q4",
+      "type": "scramble",
+      "prompt": "Assemble: 'The meeting scheduled for next week is cancelled'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Ensi",
+        "viikolle",
+        "suunniteltu",
+        "kokous",
+        "on",
+        "peruttu"
+      ],
+      "correctTokens": [
+        "Ensi",
+        "viikolle",
+        "suunniteltu",
+        "kokous",
+        "on",
+        "peruttu"
+      ],
+      "pairs": [],
+      "explanation": "'Suunniteltu' (past passive participle) acts as pre-modifier."
+    },
+    {
+      "id": "fi-u8-l2-q5",
+      "type": "audio_listen",
+      "prompt": "Listen to the administrative phrase and select what it means:",
+      "phrase": "Kaikki saapuneet hakemukset käsitellään",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "All received applications will be processed",
+        "Applications are no longer accepted",
+        "Some applications were lost",
+        "The deadline is extended"
+      ],
+      "correctAnswer": "All received applications will be processed",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Saapuneet' is active past participle of 'saapua'."
+    }
+  ]
+}

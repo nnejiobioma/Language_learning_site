@@ -1,0 +1,123 @@
+{
+  "language": "finnish",
+  "unit": "fi-unit-5",
+  "order": 1,
+  "id": "fi-u5-l1",
+  "title": "Lesson 1: Plural Cases (Nominatiivi & Partitiivi Pluraali)",
+  "description": "Form plural nominatives (-t) and partitive plurals (-ja/-jä, -ita/-itä) for complex descriptions.",
+  "xp": 40,
+  "questions": [
+    {
+      "id": "fi-u5-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "What is the partitive plural of 'kirja' (book)?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "kirjoja",
+        "kirjat",
+        "kirjoille",
+        "kirjojen"
+      ],
+      "correctAnswer": "kirjoja",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Vowel change -a -> -o- + -ja: 'kirja' -> 'kirjoja' (e.g. 'Luen kirjoja' = I read books)."
+    },
+    {
+      "id": "fi-u5-l1-q2",
+      "type": "matching",
+      "prompt": "Match singular nouns with their partitive plurals:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Talo -> Taloja",
+          "english": "Houses (partitive pl)"
+        },
+        {
+          "native": "Omena -> Omenoita",
+          "english": "Apples (partitive pl)"
+        },
+        {
+          "native": "Kukka -> Kukkia",
+          "english": "Flowers (partitive pl)"
+        },
+        {
+          "native": "Kaupunki -> Kaupunkeja",
+          "english": "Cities (partitive pl)"
+        }
+      ],
+      "explanation": "Partitive plural adds -ja/-jä or -ita/-itä: taloja, omenoita, kukkia, kaupunkeja."
+    },
+    {
+      "id": "fi-u5-l1-q3",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Suomessa on paljon vanhoja ___ (churches).",
+      "missingWord": "kirkkoja",
+      "options": [
+        "kirkkoja",
+        "kirkot",
+        "kirkko",
+        "kirkossa"
+      ],
+      "correctAnswer": "kirkkoja",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Paljon' requires partitive plural for countable items: 'paljon vanhoja kirkkoja'."
+    },
+    {
+      "id": "fi-u5-l1-q4",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'The children are playing outside in the yard.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Lapset",
+        "leikkivät",
+        "ulkona",
+        "pihalla."
+      ],
+      "correctTokens": [
+        "Lapset",
+        "leikkivät",
+        "ulkona",
+        "pihalla."
+      ],
+      "pairs": [],
+      "explanation": "Plural subject lapset → verb leikkivät. Pihalla = in the yard."
+    },
+    {
+      "id": "fi-u5-l1-q5",
+      "type": "audio_listen",
+      "prompt": "Listen to the sentence and select what it means:",
+      "phrase": "Ostin torilta tuoreita marjoja",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "I bought fresh berries from the market",
+        "I picked berries in the forest",
+        "Are these berries fresh?",
+        "There are berries on the table"
+      ],
+      "correctAnswer": "I bought fresh berries from the market",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Tuoreita marjoja' is partitive plural."
+    }
+  ]
+}

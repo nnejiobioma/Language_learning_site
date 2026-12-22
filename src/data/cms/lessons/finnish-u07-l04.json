@@ -1,0 +1,124 @@
+{
+  "language": "finnish",
+  "unit": "fi-unit-7",
+  "order": 4,
+  "id": "fi-u7-l4",
+  "title": "Lesson 4: Formal Email Writing & YKI Essay Structure",
+  "description": "Draft official emails, letters of complaint, and opinion essays required for YKI examination.",
+  "xp": 45,
+  "questions": [
+    {
+      "id": "fi-u7-l4-q1",
+      "type": "multiple_choice",
+      "prompt": "What is the standard formal opening greeting for a Finnish official email?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Hyvää päivää / Arvoisa vastaanottaja",
+        "Moikka!",
+        "Terve vaan",
+        "Rakas ystävä"
+      ],
+      "correctAnswer": "Hyvää päivää / Arvoisa vastaanottaja",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Hei' followed by the recipient's name or title is standard in modern Finnish business correspondence."
+    },
+    {
+      "id": "fi-u7-l4-q2",
+      "type": "matching",
+      "prompt": "Match formal letter formulas:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Ystävällisin terveisin",
+          "english": "Best regards / Sincerely"
+        },
+        {
+          "native": "Kirjoitan tiedustellakseni...",
+          "english": "I am writing to inquire..."
+        },
+        {
+          "native": "Ohessa on liitetiedosto",
+          "english": "Attached is the file"
+        },
+        {
+          "native": "Kiitos etukäteen avustanne",
+          "english": "Thank you in advance for your assistance"
+        }
+      ],
+      "explanation": "Standard phrases for formal emails: a sign-off, a reason for writing, an attachment and thanks in advance."
+    },
+    {
+      "id": "fi-u7-l4-q3",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Vastaan mielelläni mahdollisiin ___ (questions).",
+      "missingWord": "kysymyksiin",
+      "options": [
+        "kysymyksiin",
+        "kysymys",
+        "kysymyksiä",
+        "kysymyksissä"
+      ],
+      "correctAnswer": "kysymyksiin",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Vastata' takes illative: 'vastata kysymyksiin' (reply to questions)."
+    },
+    {
+      "id": "fi-u7-l4-q4",
+      "type": "scramble",
+      "prompt": "Assemble: 'I would like to complain about the service'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Haluaisin",
+        "valittaa",
+        "saamastani",
+        "palvelusta",
+        "autosta"
+      ],
+      "correctTokens": [
+        "Haluaisin",
+        "valittaa",
+        "saamastani",
+        "palvelusta"
+      ],
+      "pairs": [],
+      "explanation": "'Valittaa' takes elative: 'valittaa palvelusta'."
+    },
+    {
+      "id": "fi-u7-l4-q5",
+      "type": "audio_listen",
+      "prompt": "Listen to the closing line and select what it means:",
+      "phrase": "Odotan vastaustanne mahdollisimman pian",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "I look forward to your reply as soon as possible",
+        "I have not received any reply",
+        "Please do not reply to this email",
+        "Thank you for meeting me"
+      ],
+      "correctAnswer": "I look forward to your reply as soon as possible",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Mahdollisimman pian' = as soon as possible."
+    }
+  ]
+}

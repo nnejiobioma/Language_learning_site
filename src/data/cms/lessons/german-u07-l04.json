@@ -1,0 +1,204 @@
+{
+  "language": "german",
+  "unit": "de-unit-7",
+  "order": 4,
+  "id": "de-u7-l4",
+  "title": "Lesson 7.4: Telefonische Verhandlungen im Beruf",
+  "description": "Formeln am Geschäftstelefon, Weiterleiten, Nachrichten aufnehmen, Preisverhandlungen und souveräner Umgang mit Einwänden.",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "de-u7-l4-q1",
+      "type": "multiple_choice",
+      "prompt": "Wie meldet man sich im deutschen Geschäftsleben professionell am Firmentelefon?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Firmenname, eigener Name, Gruß: 'Müller Logistik, Thomas Weber, guten Tag!'",
+        "Nur der Gruß: 'Guten Tag, was kann ich für Sie tun?'",
+        "Nur der Vorname: 'Hier ist Thomas.'",
+        "Nur die Abteilung: 'Einkauf, hallo?'"
+      ],
+      "correctAnswer": "Firmenname, eigener Name, Gruß: 'Müller Logistik, Thomas Weber, guten Tag!'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Der Drei-Klang aus Unternehmensname, eigenem Namen und Grußformel ist die verbindliche Telefon-Etikette im deutschsprachigen Geschäftsleben."
+    },
+    {
+      "id": "de-u7-l4-q2",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Frau Sommer ist derzeit in einem Meeting. Kann ich ihr etwas ___?",
+      "missingWord": "ausrichten",
+      "options": [
+        "ausrichten",
+        "anrichten",
+        "ausrufen",
+        "aufrichten"
+      ],
+      "correctAnswer": "ausrichten",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Kann ich ihr etwas ausrichten?' = Soll ich ihr eine Nachricht weitergeben? Vorsicht: 'anrichten' heißt Essen servieren oder Schaden verursachen."
+    },
+    {
+      "id": "de-u7-l4-q3",
+      "type": "matching",
+      "prompt": "Ordnen Sie die Phrasen für Geschäftstelefonate zu:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Einen Moment, ich stelle Sie durch.",
+          "english": "I will transfer your call right away."
+        },
+        {
+          "native": "Die Leitung ist leider besetzt.",
+          "english": "The line is currently busy."
+        },
+        {
+          "native": "Könnten Sie bitte Ihren Namen wiederholen?",
+          "english": "Could you please repeat your name?"
+        },
+        {
+          "native": "Er wird Sie baldmöglichst zurückrufen.",
+          "english": "He will return your call as soon as possible."
+        }
+      ],
+      "explanation": "Diese vier Sätze decken die häufigsten Situationen ab: verbinden, besetzt, nachfragen und Rückruf zusagen."
+    },
+    {
+      "id": "de-u7-l4-q4",
+      "type": "scramble",
+      "prompt": "Formulieren Sie das Verhandlungsangebot am Telefon:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Bei",
+        "einer",
+        "größeren",
+        "Bestellmenge",
+        "können",
+        "wir",
+        "Ihnen",
+        "einen",
+        "Rabatt",
+        "gewähren."
+      ],
+      "correctTokens": [
+        "Bei",
+        "einer",
+        "größeren",
+        "Bestellmenge",
+        "können",
+        "wir",
+        "Ihnen",
+        "einen",
+        "Rabatt",
+        "gewähren."
+      ],
+      "pairs": [],
+      "explanation": "Geschäftlicher Verhandlungssatz über Mengenrabatt."
+    },
+    {
+      "id": "de-u7-l4-q5",
+      "type": "multiple_choice",
+      "prompt": "Wie reagiert man professionell, wenn ein Geschäftspartner den geforderten Preis als 'viel zu hoch' kritisiert?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Verständnis zeigen und den Mehrwert der Leistung erklären",
+        "Sofort einen hohen Rabatt anbieten",
+        "Auf das schriftliche Angebot verweisen und nicht verhandeln",
+        "Den Preis verteidigen und das Gespräch beenden"
+      ],
+      "correctAnswer": "Verständnis zeigen und den Mehrwert der Leistung erklären",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Im B2B-Vertrieb argumentiert man nutzen- und wertorientiert statt rein über Preisschlachten."
+    },
+    {
+      "id": "de-u7-l4-q6",
+      "type": "audio_listen",
+      "prompt": "Hören Sie die Assistentin. Zu welcher Uhrzeit ist der Geschäftsführer wieder erreichbar?",
+      "phrase": "Herr Dr. Franke ist auf einer Geschäftsreise, aber er wird morgen ab vierzehn Uhr wieder in seinem Büro erreichbar sein.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Morgen ab 14 Uhr",
+        "Morgen ab 4 Uhr nachmittags",
+        "Heute ab 14 Uhr",
+        "Übermorgen ab 14 Uhr"
+      ],
+      "correctAnswer": "Morgen ab 14 Uhr",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Die Assistentin kündigt an: 'morgen ab vierzehn Uhr wieder in seinem Büro'."
+    },
+    {
+      "id": "de-u7-l4-q7",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Unter welcher Telefonnummer kann Herr Weber Sie am besten ___?",
+      "missingWord": "zurückrufen",
+      "options": [
+        "zurückrufen",
+        "zurückschreiben",
+        "zurückgeben",
+        "zurücknehmen"
+      ],
+      "correctAnswer": "zurückrufen",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Nach einer Telefonnummer fragt man für einen Rückruf: 'Wo kann Herr Weber Sie am besten zurückrufen?' Zurückschreiben bräuchte eine Adresse, zurückgeben und zurücknehmen passen nicht."
+    },
+    {
+      "id": "de-u7-l4-q8",
+      "type": "matching",
+      "prompt": "Ordnen Sie die Höflichkeitsstufen bei Einwänden zu:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Ich verstehe Ihren Standpunkt, allerdings...",
+          "english": "Diplomatischer Einwand"
+        },
+        {
+          "native": "Lassen Sie mich kurz nachhaken:",
+          "english": "Gezieltes Nachfragen"
+        },
+        {
+          "native": "Unter dieser Voraussetzung kommen wir ins Geschäft.",
+          "english": "Einigung erzielen"
+        },
+        {
+          "native": "Ich schicke Ihnen das Angebot noch heute per Mail.",
+          "english": "Verbindliche Nachbereitung"
+        }
+      ],
+      "explanation": "Diplomatisch einwenden, nachhaken, Einigung festhalten und verbindlich nachbereiten: So läuft eine typische Verhandlung am Telefon ab."
+    }
+  ]
+}

@@ -1,0 +1,449 @@
+{
+  "language": "hausa",
+  "unit": "ha-unit-2",
+  "order": 1,
+  "id": "ha-u2-l1",
+  "title": "Lesson 1: Gaisuwar Hausa & Respectful Salutations",
+  "description": "Master daily greetings from morning to night and formal courtesies like Ranki ya dade.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "ha-u2-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "How do you say 'Good morning' in Hausa?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Ina kwana? / Barka da safiya",
+        "Barka da yamma",
+        "Barka da dare",
+        "Sai an jima"
+      ],
+      "correctAnswer": "Ina kwana? / Barka da safiya",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ina kwana?' (How did you sleep?) and 'Barka da safiya' (Blessings of the morning) are the standard morning salutations."
+    },
+    {
+      "id": "ha-u2-l1-q2",
+      "type": "matching",
+      "prompt": "Match the Hausa greetings with their time of day:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Barka da safiya",
+          "english": "Good morning"
+        },
+        {
+          "native": "Barka da rana",
+          "english": "Good afternoon (midday)"
+        },
+        {
+          "native": "Barka da yamma",
+          "english": "Good evening"
+        },
+        {
+          "native": "Mu kwana lafiya",
+          "english": "Good night / Sleep peacefully"
+        }
+      ],
+      "explanation": "Barka da… = blessings of…: safiya (morning), rana (midday), yamma (evening). Mu kwana lafiya = let us sleep in peace."
+    },
+    {
+      "id": "ha-u2-l1-q3",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "When someone asks 'Ina kwana?', the polite answer is '___' (In good peace).",
+      "missingWord": "Lafiya lau",
+      "options": [
+        "Lafiya lau",
+        "A'a",
+        "Komi",
+        "Gobe"
+      ],
+      "correctAnswer": "Lafiya lau",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Lafiya lau' (in perfect peace/health) is the universal respectful response to greeting inquiries."
+    },
+    {
+      "id": "ha-u2-l1-q4",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'Long life to you, sir!' (a respectful greeting to a man)",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Ranka",
+        "ya",
+        "daɗe",
+        "Malam"
+      ],
+      "correctTokens": [
+        "Ranka",
+        "ya",
+        "daɗe",
+        "Malam"
+      ],
+      "pairs": [],
+      "explanation": "Ranka ya daɗe = may your life be long (to a man; ranki to a woman). Malam = sir / teacher."
+    },
+    {
+      "id": "ha-u2-l1-q5",
+      "type": "audio_listen",
+      "prompt": "Listen to the audio. What does 'Sannu da aiki' mean?",
+      "phrase": "Sannu da aiki",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Well done with your work!",
+        "Welcome home!",
+        "Have a safe trip!",
+        "Thank you for the gift!"
+      ],
+      "correctAnswer": "Well done with your work!",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Sannu da aiki' is warmly used to greet anyone currently working or performing tasks."
+    },
+    {
+      "id": "ha-u2-l1-q6",
+      "type": "multiple_choice",
+      "prompt": "What is the respectful greeting addressed specifically to an esteemed woman or mother?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Hajiya / Iya",
+        "Mallam",
+        "Yaro",
+        "Aboki"
+      ],
+      "correctAnswer": "Hajiya / Iya",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Hajiya' or 'Iya' expresses deep honor and filial courtesy towards an elder woman or mother."
+    },
+    {
+      "id": "ha-u2-l1-q7",
+      "type": "multiple_choice",
+      "prompt": "What does 'Yaya kake?' mean when greeting someone?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "How are you? (To a male)",
+        "Where are you going?",
+        "What is your name?",
+        "How much is this?"
+      ],
+      "correctAnswer": "How are you? (To a male)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Yaya kake?' asks 'How are you?' to a male, while 'Yaya kike?' is used when addressing a female."
+    },
+    {
+      "id": "ha-u2-l1-q8",
+      "type": "matching",
+      "prompt": "Match the gendered Hausa greeting phrases:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Yaya kake?",
+          "english": "How are you? (Male)"
+        },
+        {
+          "native": "Yaya kike?",
+          "english": "How are you? (Female)"
+        },
+        {
+          "native": "Yaya kuke?",
+          "english": "How are you all? (Plural)"
+        },
+        {
+          "native": "Yaya gida?",
+          "english": "How is the household/family?"
+        }
+      ],
+      "explanation": "The ending shows who you ask: kake (a man), kike (a woman), kuke (several people). Yaya gida? asks about the family."
+    },
+    {
+      "id": "ha-u2-l1-q9",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "To say 'Thank you very much', one says '___'.",
+      "missingWord": "Nagode sosai",
+      "options": [
+        "Nagode sosai",
+        "Kada ka damu",
+        "Babu komi",
+        "Zo nan"
+      ],
+      "correctAnswer": "Nagode sosai",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Na gode (often written nagode) = thank you; sosai = very much."
+    },
+    {
+      "id": "ha-u2-l1-q10",
+      "type": "multiple_choice",
+      "prompt": "What is the common parting phrase meaning 'Until later / Goodbye'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Sai an jima",
+        "Sannu",
+        "Barka",
+        "Gaisuwa"
+      ],
+      "correctAnswer": "Sai an jima",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Sai an jima' means 'Until later' or 'See you in a bit', signaling a warm departure."
+    },
+    {
+      "id": "ha-u2-l1-q11",
+      "type": "multiple_choice",
+      "prompt": "If you are leaving someone until tomorrow, what do you say?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Sai gobe",
+        "Sai an jima",
+        "Sai mako mai zuwa",
+        "Ina kwana"
+      ],
+      "correctAnswer": "Sai gobe",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Sai gobe' literally means 'Until tomorrow' ('gobe' = tomorrow)."
+    },
+    {
+      "id": "ha-u2-l1-q12",
+      "type": "matching",
+      "prompt": "Match the courtesy responses with their English meanings:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Maraba da zuwa",
+          "english": "Welcome (on arrival)"
+        },
+        {
+          "native": "Babu damuwa",
+          "english": "No problem / No worries"
+        },
+        {
+          "native": "Kada ka damu",
+          "english": "Do not worry"
+        },
+        {
+          "native": "Haba mana!",
+          "english": "Come on! / Naturally!"
+        }
+      ],
+      "explanation": "Maraba da zuwa = welcome; babu damuwa = no problem; kada ka damu = don’t worry; haba mana = come on!"
+    },
+    {
+      "id": "ha-u2-l1-q13",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "When a guest enters the home, the host warmly says '___' (Welcome!).",
+      "missingWord": "Barka da zuwa",
+      "options": [
+        "Barka da zuwa",
+        "Sai wata rana",
+        "Ina gajiya",
+        "Komi da komi"
+      ],
+      "correctAnswer": "Barka da zuwa",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Barka da zuwa' is the premier welcoming formula for visitors and travelers."
+    },
+    {
+      "id": "ha-u2-l1-q14",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'Hello, how was the journey?' (greeting a traveller)",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Sannu",
+        "ina",
+        "gajiyar",
+        "hanya"
+      ],
+      "correctTokens": [
+        "Sannu",
+        "ina",
+        "gajiyar",
+        "hanya"
+      ],
+      "pairs": [],
+      "explanation": "Sannu = hello, ina gajiyar hanya = how is the tiredness of the road. The usual reply is “Babu gajiya.”"
+    },
+    {
+      "id": "ha-u2-l1-q15",
+      "type": "multiple_choice",
+      "prompt": "How does one reply to 'Ina gajiya?' (How is the fatigue/tiredness)?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Babu gajiya (No tiredness at all)",
+        "Ina gajiya sosai",
+        "A'a ba haka ba",
+        "Ban sani ba"
+      ],
+      "correctAnswer": "Babu gajiya (No tiredness at all)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Politeness dictates minimizing fatigue by cheerfully responding 'Babu gajiya' (No tiredness / We are energized)."
+    },
+    {
+      "id": "ha-u2-l1-q16",
+      "type": "audio_listen",
+      "prompt": "Listen to the blessing. What does 'Allah ya ba da sa'a' mean?",
+      "phrase": "Allah ya ba da sa'a",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "May God grant success / good fortune",
+        "May God bring rain",
+        "May God heal the sick",
+        "May God forgive us"
+      ],
+      "correctAnswer": "May God grant success / good fortune",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Allah ya ba da sa'a' is a traditional prayer/benediction wishing someone divine favor and triumph."
+    },
+    {
+      "id": "ha-u2-l1-q17",
+      "type": "multiple_choice",
+      "prompt": "What does 'Barka da hutawa' mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Happy relaxing / Happy weekend or rest!",
+        "Welcome to town!",
+        "Happy birthday!",
+        "Safe journey!"
+      ],
+      "correctAnswer": "Happy relaxing / Happy weekend or rest!",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Hutawa' means resting; 'Barka da hutawa' wishes someone a refreshing rest or holiday."
+    },
+    {
+      "id": "ha-u2-l1-q18",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "The phrase 'Don Allah' is used to politely say '___'.",
+      "missingWord": "Please / For God's sake",
+      "options": [
+        "Please / For God's sake",
+        "Thank you",
+        "Goodbye",
+        "Excuse me"
+      ],
+      "correctAnswer": "Please / For God's sake",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Don Allah' (for the sake of God) is the customary polite term for 'please'."
+    },
+    {
+      "id": "ha-u2-l1-q19",
+      "type": "multiple_choice",
+      "prompt": "What is the polite title for an Islamic scholar, respected teacher, or gentleman?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Mallam",
+        "Sarki",
+        "Yaro",
+        "Kani"
+      ],
+      "correctAnswer": "Mallam",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Mallam' (from Arabic mu'allim) is the distinguished title for teachers, scholars, and gentlemen."
+    },
+    {
+      "id": "ha-u2-l1-q20",
+      "type": "matching",
+      "prompt": "Match the traditional Hausa titles with their roles:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Sarki",
+          "english": "King / Emir"
+        },
+        {
+          "native": "Mai gida",
+          "english": "Head of household / Landlord"
+        },
+        {
+          "native": "Aboki",
+          "english": "Friend (Male)"
+        },
+        {
+          "native": "Kawa",
+          "english": "Female friend (used by females)"
+        }
+      ],
+      "explanation": "Sarki = emir/king, mai gida = head of the house, aboki = male friend, ƙawa = a woman’s female friend."
+    }
+  ]
+}

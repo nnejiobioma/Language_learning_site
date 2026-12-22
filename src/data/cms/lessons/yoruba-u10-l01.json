@@ -1,0 +1,504 @@
+{
+  "language": "yoruba",
+  "unit": "y-unit-10",
+  "order": 1,
+  "id": "y-u10-l1",
+  "title": "Lesson 1: Àlọ́ Ní Ilẹ̀ Yorùbá, Ìtàn Ìjàpá àti Àpamọ̀ (Folktales & Riddles)",
+  "description": "Explore indigenous storytelling formulas (Àlọ́ o! - Ààlọ̀!), moral fables starring Ìjàpá the tortoise, riddle wit, and ethical philosophy.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "y-u10-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "Who is the legendary trickster tortoise character in Yoruba folktales (Àlọ́)?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Ìjàpá (Ìjàpá Tiróko)",
+        "Kìnìún (Lion)",
+        "Ẹkùn (Leopard)",
+        "Àdán (Bat)"
+      ],
+      "correctAnswer": "Ìjàpá (Ìjàpá Tiróko)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Ìjàpá (Ìjàpá Tiróko, ọkọ Yánníbo) is the cunning, sly trickster tortoise central to Yoruba oral fables."
+    },
+    {
+      "id": "y-u10-l1-q2",
+      "type": "matching",
+      "prompt": "Match characters in Yoruba folklore with their attributes:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Ìjàpá",
+          "english": "Cunning, gluttonous trickster tortoise"
+        },
+        {
+          "native": "Yánníbo",
+          "english": "Ìjàpá's clever and patient wife"
+        },
+        {
+          "native": "Kìnìún",
+          "english": "King of the jungle (Lion)"
+        },
+        {
+          "native": "Erin / Àjànàkú",
+          "english": "Mighty elephant of immense strength"
+        }
+      ],
+      "explanation": "Ìjàpá the tortoise is the trickster; Yánníbo is his wife; kìnìún is the lion and erin the elephant."
+    },
+    {
+      "id": "y-u10-l1-q3",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "When the storyteller calls 'Àlọ́ o!', the gathered audience responds in chorus: '___!'.",
+      "missingWord": "Ààlọ̀",
+      "options": [
+        "Ààlọ̀",
+        "O dábọ̀",
+        "Ẹ kú iṣẹ́",
+        "Àṣẹ"
+      ],
+      "correctAnswer": "Ààlọ̀",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "The ritual storytelling opening is 'Àlọ́ o!' -> 'Ààlọ̀!'."
+    },
+    {
+      "id": "y-u10-l1-q4",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'Proverbs are the horse of speech; when speech is lost, proverbs are used to find it.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Òwe",
+        "lẹṣin",
+        "ọ̀rọ̀,",
+        "bí",
+        "ọ̀rọ̀",
+        "bá",
+        "sọnù,",
+        "òwe",
+        "la",
+        "fi",
+        "ń",
+        "wá",
+        "a"
+      ],
+      "correctTokens": [
+        "Òwe",
+        "lẹṣin",
+        "ọ̀rọ̀,",
+        "bí",
+        "ọ̀rọ̀",
+        "bá",
+        "sọnù,",
+        "òwe",
+        "la",
+        "fi",
+        "ń",
+        "wá",
+        "a"
+      ],
+      "pairs": [],
+      "explanation": "One of the best-known Yoruba sayings about proverbs."
+    },
+    {
+      "id": "y-u10-l1-q5",
+      "type": "audio_listen",
+      "prompt": "Listen to the famous proverb. What virtue does it praise?",
+      "phrase": "Àgbájọ ọwọ́ la fi ń sọ̀yà",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Unity and collective strength (A single finger cannot lift a burden)",
+        "Wealth is better than health",
+        "Working alone is faster",
+        "Farming during the dry season"
+      ],
+      "correctAnswer": "Unity and collective strength (A single finger cannot lift a burden)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Àgbájọ ọwọ́ la fi ń sọ̀yà' means solidarity and bunching hands together gives power to strike the chest."
+    },
+    {
+      "id": "y-u10-l1-q6",
+      "type": "multiple_choice",
+      "prompt": "What is a riddle called in Yoruba literary traditions?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Àlọ́ Àpamọ̀",
+        "Àlọ́ Àpagbè",
+        "Oríkì",
+        "Ìjálá"
+      ],
+      "correctAnswer": "Àlọ́ Àpamọ̀",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Àlọ́ Àpamọ̀' is a riddle or guessing brainteaser; 'Àlọ́ Àpagbè' is a story with songs."
+    },
+    {
+      "id": "y-u10-l1-q7",
+      "type": "matching",
+      "prompt": "Match profound Yoruba proverbs with English translations:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Ilé l'à ń wò k'á tó sọmọ l'órúkọ",
+          "english": "One considers family lineage and character before naming a child"
+        },
+        {
+          "native": "Àìtètèmọ̀lẹ, olè ń mú olóko",
+          "english": "Due to lack of early detection, the thief apprehends the real farm owner"
+        },
+        {
+          "native": "Bí ẹ̀mí bá wà, ìrètí ń bẹ",
+          "english": "As long as there is life, there is hope"
+        },
+        {
+          "native": "A kì í fi iná sórí òrùlé sùn",
+          "english": "One does not go to sleep with fire burning on the roof (Urgent action needed)"
+        }
+      ],
+      "explanation": "Each proverb carries a lesson: family matters when naming a child, and slowness to act lets wrong win."
+    },
+    {
+      "id": "y-u10-l1-q8",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "When opening a riddle, the speaker says: 'Àlọ́ o!', to which the listeners respond: '___!' before the riddle is posed.",
+      "missingWord": "Ààlọ̀",
+      "options": [
+        "Ààlọ̀",
+        "Gbà",
+        "Ẹ kú iṣẹ́",
+        "Ó dára"
+      ],
+      "correctAnswer": "Ààlọ̀",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "The formulaic riddle opening is 'Àlọ́ o!' -> 'Ààlọ̀!'."
+    },
+    {
+      "id": "y-u10-l1-q9",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'What is beside the temple that we cannot see?' (a riddle)",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Kí",
+        "ni",
+        "ń",
+        "bẹ",
+        "lẹ́gbẹ̀ẹ́",
+        "tẹ́ńpìlì",
+        "tí",
+        "a",
+        "kò",
+        "lè",
+        "rí?"
+      ],
+      "correctTokens": [
+        "Kí",
+        "ni",
+        "ń",
+        "bẹ",
+        "lẹ́gbẹ̀ẹ́",
+        "tẹ́ńpìlì",
+        "tí",
+        "a",
+        "kò",
+        "lè",
+        "rí?"
+      ],
+      "pairs": [],
+      "explanation": "The answer is etí (ear): it sits beside the head (the \"temple\") but you cannot see your own."
+    },
+    {
+      "id": "y-u10-l1-q10",
+      "type": "multiple_choice",
+      "prompt": "What is the answer to the classic Yoruba riddle: 'Ọmọ kékeré kan tí ń kan ọba láyà' (A tiny child who beats against the king's chest)?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Kùkùté (A small tree stump on the path)",
+        "Ọmọ ọba",
+        "Aṣọ",
+        "Fìlà"
+      ],
+      "correctAnswer": "Kùkùté (A small tree stump on the path)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "A tree stump (kùkùté) trips even the mightiest monarch without fear or reverence."
+    },
+    {
+      "id": "y-u10-l1-q11",
+      "type": "audio_listen",
+      "prompt": "Listen to the moral teaching. What flaw prevents a person from prospering?",
+      "phrase": "Ọ̀kánjúwà ènìyàn kì í rí èrè",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Greed / Inordinate covetousness (ọ̀kánjúwà)",
+        "Laziness",
+        "Excessive sleeping",
+        "Speaking too much"
+      ],
+      "correctAnswer": "Greed / Inordinate covetousness (ọ̀kánjúwà)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ọ̀kánjúwà' (greed / unbridled avarice) is the tragic flaw highlighted in Ìjàpá tales."
+    },
+    {
+      "id": "y-u10-l1-q12",
+      "type": "matching",
+      "prompt": "Match oral folklore categories in Yoruba culture:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Àlọ́ Àpagbè",
+          "english": "Folktale with communal chorus singing"
+        },
+        {
+          "native": "Àlọ́ Àpamọ̀",
+          "english": "Riddle / Enigma to test wit and intellect"
+        },
+        {
+          "native": "Ìtàn Àtẹnudẹ́nu",
+          "english": "Oral historical legend transmitted across generations"
+        },
+        {
+          "native": "Òwe",
+          "english": "Proverb / Philosophical maxim"
+        }
+      ],
+      "explanation": "Àlọ́ àpagbè is a story with songs, àlọ́ àpamọ̀ is a riddle, ìtàn àtẹnudẹ́nu is oral history and òwe is a proverb."
+    },
+    {
+      "id": "y-u10-l1-q13",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "A folktale traditionally concludes with the formula: 'Ìdí àlọ́ mi rèé gbáñgbálákà, ìdí àlọ́ mi rèé ___'.",
+      "missingWord": "gbàñgbàlàkà",
+      "options": [
+        "gbàñgbàlàkà",
+        "ọba",
+        "ìjàpá",
+        "ilé"
+      ],
+      "correctAnswer": "gbàñgbàlàkà",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "The ritual concluding rhyme of Yoruba storytelling is '...gbáñgbálákà, ...gbàñgbàlàkà'."
+    },
+    {
+      "id": "y-u10-l1-q14",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'The child who is not taught will sell the house that was built.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Ọmọ",
+        "tí",
+        "a",
+        "kò",
+        "kọ́,",
+        "ni",
+        "yóò",
+        "gbé",
+        "ilé",
+        "tí",
+        "a",
+        "kọ́",
+        "tà"
+      ],
+      "correctTokens": [
+        "Ọmọ",
+        "tí",
+        "a",
+        "kò",
+        "kọ́,",
+        "ni",
+        "yóò",
+        "gbé",
+        "ilé",
+        "tí",
+        "a",
+        "kọ́",
+        "tà"
+      ],
+      "pairs": [],
+      "explanation": "A child who is not raised well will waste what the family built."
+    },
+    {
+      "id": "y-u10-l1-q15",
+      "type": "multiple_choice",
+      "prompt": "Why does Ìjàpá have a bald head in Yoruba mythology?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "He hid boiling hot yam porridge inside his cap to steal it, scalding his hair off",
+        "He was born that way",
+        "He shaved his head for chieftaincy",
+        "He fell into cold water"
+      ],
+      "correctAnswer": "He hid boiling hot yam porridge inside his cap to steal it, scalding his hair off",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "In the famous fable, Ìjàpá hid stolen hot bean/yam paste in his cap; when caught, the boiling food scalded his head permanently."
+    },
+    {
+      "id": "y-u10-l1-q16",
+      "type": "audio_listen",
+      "prompt": "Listen to the moral proverb. What does it teach about cause and consequence?",
+      "phrase": "Ẹni tí ó gbin ẹ̀bùrú, yóò kórè ibi",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Whoever sows evil and deceit will inevitably reap calamity",
+        "Farmers must plant yams in rainy season",
+        "Hard work brings wealth",
+        "Children must respect their elders"
+      ],
+      "correctAnswer": "Whoever sows evil and deceit will inevitably reap calamity",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "This proverb asserts moral karma: sowing wickedness produces a harvest of misfortune."
+    },
+    {
+      "id": "y-u10-l1-q17",
+      "type": "multiple_choice",
+      "prompt": "What is the answer to the riddle: 'Mo ní púpọ̀ nínú ilé mi, ṣùgbọ́n n kò lè kà wọ́n' (I have many in my house, but I cannot count them — Hair/Irun)?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Irun orí (Hair on the head)",
+        "Ènìyàn",
+        "Ilẹ̀kùn",
+        "Àga"
+      ],
+      "correctAnswer": "Irun orí (Hair on the head)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Irun orí (hair) is countless and covers the human head."
+    },
+    {
+      "id": "y-u10-l1-q18",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Complete the proverb: 'Àgbà kì í wà lọ́jà kí orí ọmọ tuntun ___'.",
+      "missingWord": "wọ́",
+      "options": [
+        "wọ́",
+        "sunkun",
+        "sùn",
+        "dúró"
+      ],
+      "correctAnswer": "wọ́",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Àgbà kì í wà lọ́jà k'órí ọmọ tuntun wọ́' (An elder does not stand in the market while a newborn's head dangles improperly) — elders must exercise responsibility."
+    },
+    {
+      "id": "y-u10-l1-q19",
+      "type": "multiple_choice",
+      "prompt": "Why were folktales traditionally prohibited during the daytime in Yorubaland?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "To enforce daytime agricultural work and ensure communal fireside storytelling as nocturnal education",
+        "Because tortoises sleep all day",
+        "Because it was against royal law",
+        "Because the moon only shines at night"
+      ],
+      "correctAnswer": "To enforce daytime agricultural work and ensure communal fireside storytelling as nocturnal education",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Daytime folktales were discouraged to protect agrarian discipline and productivity."
+    },
+    {
+      "id": "y-u10-l1-q20",
+      "type": "matching",
+      "prompt": "Match core moral values in Yoruba folklore:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Sùúrù",
+          "english": "Patience (Sùúrù baba ìwà: Patience is the father of character)"
+        },
+        {
+          "native": "Ìfọwọ́sowọ́pọ̀",
+          "english": "Cooperation and collective mutual assistance"
+        },
+        {
+          "native": "Ìtẹ́lọ́rùn",
+          "english": "Contentment (freedom from greed and envy)"
+        },
+        {
+          "native": "Ẹ̀kọ́ ilé",
+          "english": "Home training, good breeding, and family honor"
+        }
+      ],
+      "explanation": "Folktales teach patience (sùúrù), cooperation (ìfọwọ́sowọ́pọ̀), contentment (ìtẹ́lọ́rùn) and home training (ẹ̀kọ́ ilé)."
+    }
+  ]
+}

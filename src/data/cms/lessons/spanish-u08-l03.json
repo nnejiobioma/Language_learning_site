@@ -1,0 +1,247 @@
+{
+  "language": "spanish",
+  "unit": "es-unit-8",
+  "order": 3,
+  "id": "es-u8-l3",
+  "title": "Lección 3: Este, ese, aquel y los posesivos",
+  "description": "Señala objetos con 'este', 'ese' y 'aquel', y di de quién son con mi, tu, su, nuestro, mío y suyo.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "es-u8-l3-q1",
+      "type": "multiple_choice",
+      "prompt": "Which word means 'this' for a masculine noun near you?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Este",
+        "Esta",
+        "Ese",
+        "Aquel"
+      ],
+      "correctAnswer": "Este",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "este (this, masc.), esta (this, fem.), ese/esa (that, near you), aquel/aquella (that, far away)."
+    },
+    {
+      "id": "es-u8-l3-q2",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "¿Cuánto cuesta ___ camisa que tengo en la mano?",
+      "missingWord": "esta",
+      "options": [
+        "esta",
+        "este",
+        "esa",
+        "aquel"
+      ],
+      "correctAnswer": "esta",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "The shirt is in your hand (near you) and feminine, so 'esta': 'esta camisa' = this shirt."
+    },
+    {
+      "id": "es-u8-l3-q3",
+      "type": "matching",
+      "prompt": "Match each demonstrative with how far away the thing is:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Este libro",
+          "english": "This book (near me)"
+        },
+        {
+          "native": "Ese libro",
+          "english": "That book (near you)"
+        },
+        {
+          "native": "Aquel libro",
+          "english": "That book (over there)"
+        },
+        {
+          "native": "Estos libros",
+          "english": "These books (near me)"
+        }
+      ],
+      "explanation": "Spanish has three distances: este (here), ese (there, near you), aquel (over there, far from both)."
+    },
+    {
+      "id": "es-u8-l3-q4",
+      "type": "multiple_choice",
+      "prompt": "How do you say 'our house'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Nuestra casa",
+        "Nuestro casa",
+        "Nuestras casa",
+        "Nos casa"
+      ],
+      "correctAnswer": "Nuestra casa",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Nuestro' agrees with the thing owned: 'casa' is feminine singular, so 'nuestra casa'."
+    },
+    {
+      "id": "es-u8-l3-q5",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Perdone, señora, ¿es ___ este paraguas?",
+      "missingWord": "suyo",
+      "options": [
+        "suyo",
+        "tuyo",
+        "nuestro",
+        "su"
+      ],
+      "correctAnswer": "suyo",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Talking politely to 'usted', 'yours' is 'suyo': '¿Es suyo?' = Is it yours? 'Su' needs a noun after it ('su paraguas')."
+    },
+    {
+      "id": "es-u8-l3-q6",
+      "type": "matching",
+      "prompt": "Match each possessive with its English meaning:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Mi coche",
+          "english": "My car"
+        },
+        {
+          "native": "Tu coche",
+          "english": "Your car (informal)"
+        },
+        {
+          "native": "Su coche",
+          "english": "His/her/your (formal) car"
+        },
+        {
+          "native": "Nuestro coche",
+          "english": "Our car"
+        }
+      ],
+      "explanation": "'Su' can mean his, her, its, their or your (usted). Context tells you which."
+    },
+    {
+      "id": "es-u8-l3-q7",
+      "type": "scramble",
+      "prompt": "Put the words in order to point to something far away:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Me",
+        "gusta",
+        "más",
+        "aquella",
+        "chaqueta",
+        "azul."
+      ],
+      "correctTokens": [
+        "Me",
+        "gusta",
+        "más",
+        "aquella",
+        "chaqueta",
+        "azul."
+      ],
+      "pairs": [],
+      "explanation": "'Me gusta más aquella chaqueta azul.' = I prefer that blue jacket (over there)."
+    },
+    {
+      "id": "es-u8-l3-q8",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Mis padres viven en Lima y ___ casa es muy grande.",
+      "missingWord": "su",
+      "options": [
+        "su",
+        "sus",
+        "tu",
+        "suyo"
+      ],
+      "correctAnswer": "su",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Their house' = 'su casa'. The possessive agrees with 'casa' (singular), not with 'padres'."
+    },
+    {
+      "id": "es-u8-l3-q9",
+      "type": "audio_listen",
+      "prompt": "Listen. Which bag does the customer want?",
+      "phrase": "No, esa no. Quiero aquella mochila negra del escaparate.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "The black backpack in the shop window",
+        "The backpack the assistant is holding",
+        "The black handbag on the counter",
+        "The red backpack in the window"
+      ],
+      "correctAnswer": "The black backpack in the shop window",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "The customer says 'aquella mochila negra del escaparate' = that black backpack (over there) in the shop window."
+    },
+    {
+      "id": "es-u8-l3-q10",
+      "type": "scramble",
+      "prompt": "Put the words in order to say whose glasses are whose:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Estas",
+        "gafas",
+        "son",
+        "mías",
+        "y",
+        "esas",
+        "son",
+        "tuyas."
+      ],
+      "correctTokens": [
+        "Estas",
+        "gafas",
+        "son",
+        "mías",
+        "y",
+        "esas",
+        "son",
+        "tuyas."
+      ],
+      "pairs": [],
+      "explanation": "'Estas gafas son mías y esas son tuyas.' = These glasses are mine and those are yours. 'Gafas' is feminine plural: mías, tuyas."
+    }
+  ]
+}

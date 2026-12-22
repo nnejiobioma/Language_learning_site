@@ -1,0 +1,202 @@
+{
+  "language": "german",
+  "unit": "de-unit-9",
+  "order": 3,
+  "id": "de-u9-l3",
+  "title": "Lesson 9.3: Stellungnahme & Erörterung",
+  "description": "Dialektische Erörterung auf C1-Niveau, Synthese kontroverser wissenschaftlicher Positionen, argumentative Kohäsion.",
+  "xp": 30,
+  "questions": [
+    {
+      "id": "de-u9-l3-q1",
+      "type": "multiple_choice",
+      "prompt": "Wie ist eine 'dialektische Erörterung' auf C1/TestDaF-Niveau idealtypisch aufgebaut?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Einleitung, Gegenargumente, eigene Argumente, abwägendes Fazit",
+        "Einleitung, eigene Argumente, Fazit (ohne Gegenargumente)",
+        "Fazit zuerst, dann alle Argumente in zufälliger Reihenfolge",
+        "Einleitung, Pro- und Contra-Argumente abwechselnd, kein Fazit"
+      ],
+      "correctAnswer": "Einleitung, Gegenargumente, eigene Argumente, abwägendes Fazit",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Die dialektische Erörterung verlangt die souveräne Abwägung von Pro und Contra mit überzeugender Synthesebildung."
+    },
+    {
+      "id": "de-u9-l3-q2",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Angesichts der gravierenden Befunde drängt sich die Frage ___, ob die bisherigen Grenzwerte noch haltbar sind.",
+      "missingWord": "auf",
+      "options": [
+        "auf",
+        "ab",
+        "aus",
+        "unter"
+      ],
+      "correctAnswer": "auf",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Gehobene argumentative Wendung: 'eine Frage drängt sich auf' (drängt sich in den Vordergrund)."
+    },
+    {
+      "id": "de-u9-l3-q3",
+      "type": "matching",
+      "prompt": "Ordnen Sie die Konnektoren für argumentative Übergänge zu:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Demgegenüber ist einzuwenden, dass...",
+          "english": "Einen Gegenbeweis anführen"
+        },
+        {
+          "native": "Dies manifestiert sich insbesondere darin, dass...",
+          "english": "Konkrete Evidenz veranschaulichen"
+        },
+        {
+          "native": "Ein nicht zu unterschätzender Aspekt liegt in...",
+          "english": "Einen weiteren wesentlichen Faktor beleuchten"
+        },
+        {
+          "native": "Wägt man die Argumente gegeneinander ab...",
+          "english": "Überleitung zur Synthese"
+        }
+      ],
+      "explanation": "Diese Wendungen strukturieren die Erörterung: einwenden, veranschaulichen, weitere Aspekte einführen und zur Synthese überleiten."
+    },
+    {
+      "id": "de-u9-l3-q4",
+      "type": "scramble",
+      "prompt": "Bringen Sie die akademische These in die korrekte grammatische Reihenfolge:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Aus",
+        "epistemologischer",
+        "Sicht",
+        "lässt",
+        "sich",
+        "diese",
+        "Schlussfolgerung",
+        "kaum",
+        "aufrechterhalten."
+      ],
+      "correctTokens": [
+        "Aus",
+        "epistemologischer",
+        "Sicht",
+        "lässt",
+        "sich",
+        "diese",
+        "Schlussfolgerung",
+        "kaum",
+        "aufrechterhalten."
+      ],
+      "pairs": [],
+      "explanation": "Passiv-Ersatzform 'lässt sich + Infinitiv' ('lässt sich kaum aufrechterhalten' = kann kaum aufrechterhalten werden)."
+    },
+    {
+      "id": "de-u9-l3-q5",
+      "type": "multiple_choice",
+      "prompt": "Was bedeutet die Passiversatzform 'sich lassen + Infinitiv' (z. B. 'Das Problem lässt sich lösen')?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Es kann gelöst werden",
+        "Es muss gelöst werden",
+        "Es soll gelöst werden",
+        "Jemand lässt es von anderen lösen"
+      ],
+      "correctAnswer": "Es kann gelöst werden",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'sich lassen + Infinitiv' ersetzt 'können + Passiv'. Ohne 'sich' bedeutet 'lassen' veranlassen: 'Ich lasse das Auto reparieren.'"
+    },
+    {
+      "id": "de-u9-l3-q6",
+      "type": "audio_listen",
+      "prompt": "Hören Sie die Argumentation im wissenschaftlichen Radio-Feature. Welches Fazit zieht der Philosoph?",
+      "phrase": "Zusammenfassend lässt sich konstatieren, dass technologischer Fortschritt ohne ethische Reflexion in blinden Aktionismus umschlägt.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Technischer Fortschritt ohne ethische Reflexion wird zu blindem Aktionismus",
+        "Ethische Reflexion bremst den technischen Fortschritt",
+        "Technischer Fortschritt macht Ethik überflüssig",
+        "Ethik und Technik sollten getrennt betrachtet werden"
+      ],
+      "correctAnswer": "Technischer Fortschritt ohne ethische Reflexion wird zu blindem Aktionismus",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Der Philosoph bilanziert: 'technologischer Fortschritt ohne ethische Reflexion in blinden Aktionismus umschlägt'."
+    },
+    {
+      "id": "de-u9-l3-q7",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Diese Argumentation hält einer kritischen Überprüfung nicht ___.",
+      "missingWord": "stand",
+      "options": [
+        "stand",
+        "fest",
+        "ab",
+        "auf"
+      ],
+      "correctAnswer": "stand",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Feste Wendung: 'einer Prüfung standhalten' (den Test bestehen)."
+    },
+    {
+      "id": "de-u9-l3-q8",
+      "type": "matching",
+      "prompt": "Ordnen Sie die rhetorischen Mittel der Argumentation zu:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "das Scheinargument (Fallaz)",
+          "english": "Vordergründig plausibel, logisch jedoch unhaltbar"
+        },
+        {
+          "native": "die Antithese",
+          "english": "Betonte Gegenüberstellung gegensätzlicher Begriffe"
+        },
+        {
+          "native": "die Prämisse",
+          "english": "Grundannahme, auf der die logische Schlussfolgerung fußt"
+        },
+        {
+          "native": "die Konklusion",
+          "english": "Logisch zwingende Folgerung aus den Prämissen"
+        }
+      ],
+      "explanation": "Prämissen sind die Annahmen, die Konklusion ist die Folgerung. Ein Scheinargument wirkt logisch, ist es aber nicht; die Antithese stellt Gegensätze gegenüber."
+    }
+  ]
+}

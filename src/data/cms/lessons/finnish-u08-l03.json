@@ -1,0 +1,125 @@
+{
+  "language": "finnish",
+  "unit": "fi-unit-8",
+  "order": 3,
+  "id": "fi-u8-l3",
+  "title": "Lesson 3: Economics, Technology & Environmental Policy",
+  "description": "Engage in discourse regarding circular economy, sustainability, AI, and Nordic tech.",
+  "xp": 50,
+  "questions": [
+    {
+      "id": "fi-u8-l3-q1",
+      "type": "multiple_choice",
+      "prompt": "What does 'kiertotalous' mean in Finnish policy?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Circular economy",
+        "Free market",
+        "Inflation",
+        "Tax revenue"
+      ],
+      "correctAnswer": "Circular economy",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Kierto' (circulation/cycle) + 'talous' (economy) = 'kiertotalous'."
+    },
+    {
+      "id": "fi-u8-l3-q2",
+      "type": "matching",
+      "prompt": "Match sustainability and tech terms:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Uusiutuva energia",
+          "english": "Renewable energy"
+        },
+        {
+          "native": "Tekoäly",
+          "english": "Artificial intelligence"
+        },
+        {
+          "native": "Hiilijalanjälki",
+          "english": "Carbon footprint"
+        },
+        {
+          "native": "Kestävä kehitys",
+          "english": "Sustainable development"
+        }
+      ],
+      "explanation": "uusiutuva energia (renewable energy), tekoäly (AI), hiilijalanjälki (carbon footprint), kestävä kehitys (sustainable development)."
+    },
+    {
+      "id": "fi-u8-l3-q3",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Tavoitteena on saavuttaa ___ (carbon neutrality) vuoteen 2035 mennessä.",
+      "missingWord": "hiilineutraalius",
+      "options": [
+        "hiilineutraalius",
+        "hiilijalanjälki",
+        "ympäristö",
+        "energia"
+      ],
+      "correctAnswer": "hiilineutraalius",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Finland has a statutory goal of 'hiilineutraalius' by 2035."
+    },
+    {
+      "id": "fi-u8-l3-q4",
+      "type": "scramble",
+      "prompt": "Assemble: 'Technological development creates new opportunities'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Teknologinen",
+        "kehitys",
+        "luo",
+        "uusia",
+        "mahdollisuuksia"
+      ],
+      "correctTokens": [
+        "Teknologinen",
+        "kehitys",
+        "luo",
+        "uusia",
+        "mahdollisuuksia"
+      ],
+      "pairs": [],
+      "explanation": "'Luo uusia mahdollisuuksia' = creates new opportunities."
+    },
+    {
+      "id": "fi-u8-l3-q5",
+      "type": "audio_listen",
+      "prompt": "Listen to the economic statement and select what it means:",
+      "phrase": "Vihreä siirtymä vaatii merkittäviä investointeja",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "The green transition requires significant investments",
+        "Energy prices are dropping",
+        "The transition has stalled",
+        "New taxes are introduced"
+      ],
+      "correctAnswer": "The green transition requires significant investments",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Vihreä siirtymä' = the green transition."
+    }
+  ]
+}

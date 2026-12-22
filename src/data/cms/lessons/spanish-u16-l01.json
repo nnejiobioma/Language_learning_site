@@ -1,0 +1,237 @@
+{
+  "language": "spanish",
+  "unit": "es-unit-16",
+  "order": 1,
+  "id": "es-u16-l1",
+  "title": "Lección 1: Condicional Compuesto y Estructuras Contrafácticas Pasadas",
+  "description": "Aprende el condicional compuesto (habría + participio) y las oraciones condicionales irreales del pasado (si hubiera... habría...).",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "es-u16-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "¿Cómo se compone el Condicional Compuesto de indicativo?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Verbo haber en condicional simple (habría, habrías...) + participio invariable",
+        "Verbo haber en presente (he, has...) + participio",
+        "Verbo estar en condicional + gerundio",
+        "Verbo haber en pluscuamperfecto + infinitivo"
+      ],
+      "correctAnswer": "Verbo haber en condicional simple (habría, habrías...) + participio invariable",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "El condicional compuesto o perfecto se forma con 'habría / habrías / habría / habríamos / habríais / habrían' + participio terminado en -ado/-ido."
+    },
+    {
+      "id": "es-u16-l1-q2",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Si los países hubieran firmado el tratado antes, se ___ evitado catástrofes climáticas.",
+      "missingWord": "habrían",
+      "options": [
+        "habrían",
+        "habrán",
+        "habían",
+        "hayan"
+      ],
+      "correctAnswer": "habrían",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "En la condicional contrafáctica del pasado (tipo 3): Si + pluscuamperfecto de subjuntivo ('hubieran firmado') -> condicional compuesto ('habrían evitado')."
+    },
+    {
+      "id": "es-u16-l1-q3",
+      "type": "scramble",
+      "prompt": "Ordena las palabras para formular una hipótesis irreal sobre el pasado científico:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Habríamos",
+        "descubierto",
+        "la",
+        "cura",
+        "con",
+        "mayor",
+        "financiación."
+      ],
+      "correctTokens": [
+        "Habríamos",
+        "descubierto",
+        "la",
+        "cura",
+        "con",
+        "mayor",
+        "financiación."
+      ],
+      "pairs": [],
+      "explanation": "Condicional compuesto expresando un resultado que no llegó a consumarse por falta de medios."
+    },
+    {
+      "id": "es-u16-l1-q4",
+      "type": "multiple_choice",
+      "prompt": "¿Qué expresa la estructura: 'Si hubieras venido a la conferencia, habrías aprendido mucho'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Una condición irreal en el pasado: la persona no fue a la conferencia y por tanto no aprendió",
+        "Una condición posible en el futuro",
+        "Una condición poco probable en el presente",
+        "Un hecho real que está ocurriendo hoy"
+      ],
+      "correctAnswer": "Una condición irreal en el pasado: la persona no fue a la conferencia y por tanto no aprendió",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Las oraciones condicionales tipo 3 plantean situaciones contrafácticas: hechos pasados que ya no pueden modificarse."
+    },
+    {
+      "id": "es-u16-l1-q5",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "De haberlo sabido antes, yo te ___ acompañado a la manifestación ecologista.",
+      "missingWord": "habría",
+      "options": [
+        "habría",
+        "había",
+        "haya",
+        "hubiese"
+      ],
+      "correctAnswer": "habría",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'De + infinitivo compuesto (haberlo sabido)' equivale a 'Si lo hubiera sabido', pidiendo en la apódosis condicional compuesto: 'habría acompañado'."
+    },
+    {
+      "id": "es-u16-l1-q6",
+      "type": "matching",
+      "prompt": "Empareja las tres estructuras condicionales en español con sus fórmulas canónicas:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Si estudias...",
+          "english": "...aprobarás el examen (Presente + Futuro)"
+        },
+        {
+          "native": "Si estudiaras...",
+          "english": "...aprobarías el examen (Imperfecto Subj + Condicional)"
+        },
+        {
+          "native": "Si hubieras estudiado...",
+          "english": "...habrías aprobado (Pluscuamperfecto Subj + Condicional Compuesto)"
+        },
+        {
+          "native": "Si hubieras nacido allí...",
+          "english": "...ahora hablarías dos lenguas"
+        }
+      ],
+      "explanation": "Condición real: 'Si estudias, aprobarás'. Improbable o irreal en el presente: 'Si estudiaras, aprobarías'. Irreal en el pasado: 'Si hubieras estudiado, habrías aprobado'. Mixta: pasado irreal con efecto en el presente ('…ahora hablarías dos lenguas')."
+    },
+    {
+      "id": "es-u16-l1-q7",
+      "type": "multiple_choice",
+      "prompt": "¿Cuál es el valor del condicional compuesto en: 'Ayer Juan no vino al laboratorio; ¿se habría quedado dormido?'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Hipótesis o conjetura explicativa referida a un hecho pasado",
+        "Una confirmación documentada",
+        "Una promesa futura",
+        "Una acción habitual en el pasado"
+      ],
+      "correctAnswer": "Hipótesis o conjetura explicativa referida a un hecho pasado",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "El condicional compuesto sirve para formular suposiciones o deducciones sobre acciones pasadas."
+    },
+    {
+      "id": "es-u16-l1-q8",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "¿Ustedes habrían ___ la inversión en paneles solares de haber tenido los fondos?",
+      "missingWord": "hecho",
+      "options": [
+        "hecho",
+        "hacido",
+        "haciendo",
+        "hicieron"
+      ],
+      "correctAnswer": "hecho",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Participio irregular del verbo hacer: 'hecho'."
+    },
+    {
+      "id": "es-u16-l1-q9",
+      "type": "scramble",
+      "prompt": "Ordena los elementos para expresar una condición irreal mixta:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Si",
+        "hubiéramos",
+        "ahorrado",
+        "agua,",
+        "hoy",
+        "no",
+        "tendríamos",
+        "restricciones."
+      ],
+      "correctTokens": [
+        "Si",
+        "hubiéramos",
+        "ahorrado",
+        "agua,",
+        "hoy",
+        "no",
+        "tendríamos",
+        "restricciones."
+      ],
+      "pairs": [],
+      "explanation": "Condición mixta: prótasis en pasado (hubiéramos ahorrado) con consecuencia en presente (hoy no tendríamos)."
+    },
+    {
+      "id": "es-u16-l1-q10",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "¿Por qué no me llamaste? Te ___ ayudado con el experimento con mucho gusto.",
+      "missingWord": "habría",
+      "options": [
+        "habría",
+        "habré",
+        "haya",
+        "he"
+      ],
+      "correctAnswer": "habría",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Disposición en el pasado frustrada por falta de aviso: 'te habría ayudado'."
+    }
+  ]
+}

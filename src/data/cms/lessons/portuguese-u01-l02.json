@@ -1,0 +1,184 @@
+{
+  "language": "portuguese",
+  "unit": "pt-unit-0",
+  "order": 2,
+  "id": "pt-u0-l2",
+  "title": "Lesson 0.2: Números e Horas (Numbers and Time)",
+  "description": "Numbers, days of the week, telling the time and saying your age.",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "pt-u0-l2-q1",
+      "type": "matching",
+      "prompt": "Match each number with its digits:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Cinco",
+          "english": "5"
+        },
+        {
+          "native": "Sete",
+          "english": "7"
+        },
+        {
+          "native": "Doze",
+          "english": "12"
+        },
+        {
+          "native": "Vinte",
+          "english": "20"
+        }
+      ],
+      "explanation": "Numbers 1–10: um, dois, três, quatro, cinco, seis, sete, oito, nove, dez. Then onze (11), doze (12)… vinte (20)."
+    },
+    {
+      "id": "pt-u0-l2-q2",
+      "type": "multiple_choice",
+      "prompt": "Which day is 'segunda-feira'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Monday",
+        "Sunday",
+        "Tuesday",
+        "Saturday"
+      ],
+      "correctAnswer": "Monday",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Portuguese numbers the weekdays from Sunday: domingo (Sunday), segunda-feira (Monday, 'second day'), terça-feira (Tuesday)… Saturday is 'sábado'."
+    },
+    {
+      "id": "pt-u0-l2-q3",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Hoje é ___-feira, amanhã é sábado.",
+      "missingWord": "sexta",
+      "options": [
+        "sexta",
+        "quinta",
+        "quarta",
+        "segunda"
+      ],
+      "correctAnswer": "sexta",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "The day before Saturday (sábado) is Friday: sexta-feira, the 'sixth day'."
+    },
+    {
+      "id": "pt-u0-l2-q4",
+      "type": "audio_listen",
+      "prompt": "Listen. What time is it?",
+      "phrase": "São três e meia.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "3:30",
+        "3:15",
+        "2:30",
+        "4:30"
+      ],
+      "correctAnswer": "3:30",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Três e meia' = half past three. 'E um quarto' = quarter past."
+    },
+    {
+      "id": "pt-u0-l2-q5",
+      "type": "multiple_choice",
+      "prompt": "How do you say 'It is one o'clock'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "É uma hora.",
+        "São uma hora.",
+        "É um hora.",
+        "São uma horas."
+      ],
+      "correctAnswer": "É uma hora.",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "One o'clock is singular: 'É uma hora'. Other hours are plural: 'São duas horas', 'São três horas'."
+    },
+    {
+      "id": "pt-u0-l2-q6",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'The class starts at nine o'clock.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "A",
+        "aula",
+        "começa",
+        "às",
+        "nove",
+        "horas."
+      ],
+      "correctTokens": [
+        "A",
+        "aula",
+        "começa",
+        "às",
+        "nove",
+        "horas."
+      ],
+      "pairs": [],
+      "explanation": "'Às' + time = at: às nove horas (at nine o'clock)."
+    },
+    {
+      "id": "pt-u0-l2-q7",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "— Quantos anos tens? — ___ vinte anos.",
+      "missingWord": "Tenho",
+      "options": [
+        "Tenho",
+        "Sou",
+        "Estou",
+        "Faço"
+      ],
+      "correctAnswer": "Tenho",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Portuguese uses 'ter' (to have) for age: 'Tenho vinte anos' = I am twenty (literally 'I have twenty years')."
+    },
+    {
+      "id": "pt-u0-l2-q8",
+      "type": "multiple_choice",
+      "prompt": "What is 'quinze' in numbers?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "15",
+        "5",
+        "50",
+        "14"
+      ],
+      "correctAnswer": "15",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Quinze = 15. Cinco = 5, cinquenta = 50, catorze = 14."
+    }
+  ]
+}

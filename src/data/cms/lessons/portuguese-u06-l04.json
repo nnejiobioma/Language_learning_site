@@ -1,0 +1,204 @@
+{
+  "language": "portuguese",
+  "unit": "pt-unit-5",
+  "order": 4,
+  "id": "pt-u2-l9",
+  "title": "Lesson 5.4: O Debate Sociocultural",
+  "description": "Expressão de opiniões críticas sobre sustentabilidade, alterações climáticas e cidadania europeia. Presente do Conjuntivo de apreciação e dúvida.",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "pt-u5-l4-q1",
+      "type": "multiple_choice",
+      "prompt": "Qual expressão introduz uma opinião pessoal sustentada com civilidade num debate de turma?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Do meu ponto de vista, considero que devemos apostar nas energias renováveis.",
+        "Toda a gente sabe que tenho razão.",
+        "Essa opinião não faz sentido nenhum.",
+        "Não vale a pena discutir este tema."
+      ],
+      "correctAnswer": "Do meu ponto de vista, considero que devemos apostar nas energias renováveis.",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Num debate, marcadores como 'Do meu ponto de vista' ou 'Na minha perspetiva' apresentam a opinião com cortesia."
+    },
+    {
+      "id": "pt-u5-l4-q2",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Duvido que a meta de descarbonização ___ atingida sem o compromisso de toda a sociedade.",
+      "missingWord": "seja",
+      "options": [
+        "seja",
+        "é",
+        "foi",
+        "será"
+      ],
+      "correctAnswer": "seja",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "O verbo 'duvidar' exprime incerteza e rege orações subordinadas no Conjuntivo: 'Duvido que (...) seja atingida'."
+    },
+    {
+      "id": "pt-u5-l4-q3",
+      "type": "scramble",
+      "prompt": "Ordene a argumentação sobre cidadania ecológica:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Acho",
+        "bem",
+        "que",
+        "a",
+        "escola",
+        "promova",
+        "a",
+        "separação",
+        "de",
+        "resíduos."
+      ],
+      "correctTokens": [
+        "Acho",
+        "bem",
+        "que",
+        "a",
+        "escola",
+        "promova",
+        "a",
+        "separação",
+        "de",
+        "resíduos."
+      ],
+      "pairs": [],
+      "explanation": "'Acho bem que' é uma expressão de valor moral positivo que exige o Presente do Conjuntivo ('promova')."
+    },
+    {
+      "id": "pt-u5-l4-q4",
+      "type": "matching",
+      "prompt": "Associe os verbos de apreciação aos modos verbais correspondentes na oração subordinada:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Penso que",
+          "english": "Modo Indicativo de certeza (Penso que temos razão)"
+        },
+        {
+          "native": "Não creio que",
+          "english": "Modo Conjuntivo de dúvida (Não creio que seja suficiente)"
+        },
+        {
+          "native": "É urgente que",
+          "english": "Modo Conjuntivo de necessidade (É urgente que atuemos)"
+        },
+        {
+          "native": "É evidente que",
+          "english": "Modo Indicativo de certeza factual (É evidente que o clima mudou)"
+        }
+      ],
+      "explanation": "Certeza (penso que, é evidente que) pede indicativo; dúvida e necessidade (não creio que, é urgente que) pedem conjuntivo."
+    },
+    {
+      "id": "pt-u5-l4-q5",
+      "type": "multiple_choice",
+      "prompt": "Num debate com regras parlamentares, como deve um interveniente refutar um argumento do colega sem agressividade?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Reconhecer parte da ideia do colega e contrapor dados ('Compreendo o seu ponto, contudo…')",
+        "Repetir o próprio argumento em voz mais alta",
+        "Mudar de assunto para evitar o conflito",
+        "Concordar com tudo para manter o bom ambiente"
+      ],
+      "correctAnswer": "Reconhecer parte da ideia do colega e contrapor dados ('Compreendo o seu ponto, contudo…')",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Refutar com civilidade = conceder primeiro e depois contrapor com factos."
+    },
+    {
+      "id": "pt-u5-l4-q6",
+      "type": "audio_listen",
+      "prompt": "Ouça a intervenção da aluna delegada no Clube Europeu da escola:",
+      "phrase": "É fundamental que os jovens portugueses exerçam o seu direito cívico de voto nas eleições do Parlamento Europeu para moldar o futuro verde e tecnológico da União.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "A importância de os jovens votarem nas eleições europeias",
+        "A importância de os jovens votarem nas eleições autárquicas",
+        "Um apelo para os jovens se candidatarem ao Parlamento Europeu",
+        "Uma crítica à política ambiental da União Europeia"
+      ],
+      "correctAnswer": "A importância de os jovens votarem nas eleições europeias",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'É fundamental que os jovens… exerçam o seu direito cívico de voto nas eleições do Parlamento Europeu.'"
+    },
+    {
+      "id": "pt-u5-l4-q7",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Embora ___ opiniões divergentes no debate, o respeito mútuo prevaleceu entre os alunos.",
+      "missingWord": "existissem",
+      "options": [
+        "existissem",
+        "existem",
+        "existiam",
+        "existirão"
+      ],
+      "correctAnswer": "existissem",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Embora' seguido de oração subordinada concessiva no passado exige o Pretérito Imperfeito do Conjuntivo ('existissem')."
+    },
+    {
+      "id": "pt-u5-l4-q8",
+      "type": "matching",
+      "prompt": "Associe os articuladores de contraste aos respetivos valores discursivos:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Contudo / No entanto",
+          "english": "Oposição forte entre duas ideias no mesmo plano"
+        },
+        {
+          "native": "Por um lado... por outro lado",
+          "english": "Ponderação comparativa de duas perspetivas opostas"
+        },
+        {
+          "native": "Apesar de / Não obstante",
+          "english": "Relação de concessão a um facto incontornável"
+        },
+        {
+          "native": "Em contrapartida",
+          "english": "Apresentação de uma contrapartida ou benefício compensatório"
+        }
+      ],
+      "explanation": "'Contudo' opõe ideias, 'por um lado… por outro' pondera, 'apesar de' concede, 'em contrapartida' compensa."
+    }
+  ]
+}

@@ -1,0 +1,212 @@
+{
+  "language": "german",
+  "unit": "de-unit-10",
+  "order": 3,
+  "id": "de-u10-l3",
+  "title": "Lesson 10.3: Literarische Analyse & Epochen",
+  "description": "Textanalyse kanonischer deutscher Literatur (Goethe, Schiller, Kafka, Thomas Mann, Brecht, Dürrenmatt), Motive, Metrik und Hermeneutik.",
+  "xp": 35,
+  "questions": [
+    {
+      "id": "de-u10-l3-q1",
+      "type": "multiple_choice",
+      "prompt": "Welches Motiv steht im Zentrum von Johann Wolfgang von Goethes Tragödie 'Faust'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Das Streben des Menschen nach Erkenntnis und Grenzüberschreitung (Pakt mit Mephisto)",
+        "Der Konflikt zwischen Pflicht und Liebe am Fürstenhof",
+        "Die Rache eines betrogenen Liebhabers",
+        "Der Aufstieg und Verfall einer Kaufmannsfamilie"
+      ],
+      "correctAnswer": "Das Streben des Menschen nach Erkenntnis und Grenzüberschreitung (Pakt mit Mephisto)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Faust' handelt vom unstillbaren Wissensdrang. Der Verfall einer Kaufmannsfamilie ist Thomas Manns 'Buddenbrooks'."
+    },
+    {
+      "id": "de-u10-l3-q2",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "In Franz Kafkas Erzählung 'Die Verwandlung' erwacht Gregor Samsa eines Morgens als ungeheures ___.",
+      "missingWord": "Ungeziefer",
+      "options": [
+        "Ungeziefer",
+        "Raubtier",
+        "Gespenst",
+        "Fabelwesen"
+      ],
+      "correctAnswer": "Ungeziefer",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Kafkas berühmter Anfangssatz lautet: '...fand er sich in seinem Bett zu einem ungeheuren Ungeziefer verwandelt'."
+    },
+    {
+      "id": "de-u10-l3-q3",
+      "type": "matching",
+      "prompt": "Ordnen Sie die Epochen der deutschen Literatur ihren Leitthemen zu:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Sturm und Drang (ca. 1765–1785)",
+          "english": "Gefühl, Genie, Auflehnung gegen Autoritäten"
+        },
+        {
+          "native": "Weimarer Klassik (ca. 1786–1805)",
+          "english": "Harmonie, Humanität, Vorbild der Antike"
+        },
+        {
+          "native": "Romantik (ca. 1795–1835)",
+          "english": "Sehnsucht, Traum, Natur, die blaue Blume"
+        },
+        {
+          "native": "Expressionismus (ca. 1910–1925)",
+          "english": "Großstadt, Ich-Zerfall, Krieg"
+        }
+      ],
+      "explanation": "Vier Epochen in zeitlicher Folge. Brechts episches Theater ist keine Epoche, sondern eine Theaterform (ab den 1920er-Jahren)."
+    },
+    {
+      "id": "de-u10-l3-q4",
+      "type": "scramble",
+      "prompt": "Bringen Sie das berühmte Faust-Zitat in die richtige Reihenfolge:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Da",
+        "steh",
+        "ich",
+        "nun,",
+        "ich",
+        "armer",
+        "Tor!",
+        "Und",
+        "bin",
+        "so",
+        "klug",
+        "als",
+        "wie",
+        "zuvor;"
+      ],
+      "correctTokens": [
+        "Da",
+        "steh",
+        "ich",
+        "nun,",
+        "ich",
+        "armer",
+        "Tor!",
+        "Und",
+        "bin",
+        "so",
+        "klug",
+        "als",
+        "wie",
+        "zuvor;"
+      ],
+      "pairs": [],
+      "explanation": "Goethes 'Faust I', Nachtszene: Resignation des Gelehrten über die Begrenztheit menschlicher Rationalität."
+    },
+    {
+      "id": "de-u10-l3-q5",
+      "type": "multiple_choice",
+      "prompt": "Was bewirkt Bertolt Brechts 'Verfremdungseffekt' (V-Effekt) im epischen Theater?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Er verhindert die Einfühlung und regt das Publikum zum kritischen Nachdenken an",
+        "Er soll das Publikum möglichst stark emotional mitreißen",
+        "Er zeigt die Handlung so realistisch wie möglich",
+        "Er ersetzt die Sprache durch Musik und Tanz"
+      ],
+      "correctAnswer": "Er verhindert die Einfühlung und regt das Publikum zum kritischen Nachdenken an",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Der V-Effekt durchbricht die theatrale Illusion (durch Lieder, Spruchbänder, direkte Publikumsansprache), um das Publikum zum politischen Handeln zu bewegen."
+    },
+    {
+      "id": "de-u10-l3-q6",
+      "type": "audio_listen",
+      "prompt": "Hören Sie den Rezitator. Welches Gedicht von Johann Wolfgang von Goethe wird vorgetragen?",
+      "phrase": "Wer reitet so spät durch Nacht und Wind? Es ist der Vater mit seinem Kind; Er hat den Knaben wohl in dem Arm, Er fasst ihn sicher, er hält ihn warm.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Der Erlkönig",
+        "Der Zauberlehrling",
+        "Prometheus",
+        "Heidenröslein"
+      ],
+      "correctAnswer": "Der Erlkönig",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Die weltberühmte Anfangsstrophe von Goethes dramatischer Ballade 'Der Erlkönig'."
+    },
+    {
+      "id": "de-u10-l3-q7",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Friedrich Dürrenmatts Tragikomödie 'Der Besuch der alten Dame' thematisiert die Korrumpierbarkeit der menschlichen ___ durch Reichtum.",
+      "missingWord": "Moral",
+      "options": [
+        "Moral",
+        "Gesundheit",
+        "Sprache",
+        "Herkunft"
+      ],
+      "correctAnswer": "Moral",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Dürrenmatts Meisterwerk demaskiert, wie die verarmte Bürgerschaft von Güllen ihre humanistischen Grundsätze für eine Milliarde opfert."
+    },
+    {
+      "id": "de-u10-l3-q8",
+      "type": "matching",
+      "prompt": "Ordnen Sie die literarischen Autoren ihren Werken zu:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Thomas Mann",
+          "english": "Buddenbrooks / Der Zauberberg"
+        },
+        {
+          "native": "Hermann Hesse",
+          "english": "Der Steppenwolf / Siddhartha"
+        },
+        {
+          "native": "Heinrich Böll",
+          "english": "Die verlorene Ehre der Katharina Blum"
+        },
+        {
+          "native": "Christa Wolf",
+          "english": "Der geteilte Himmel / Kassandra"
+        }
+      ],
+      "explanation": "Thomas Mann und Hermann Hesse erhielten beide den Nobelpreis (1929 bzw. 1946), ebenso Heinrich Böll (1972). Christa Wolf ist die bekannteste Autorin der DDR."
+    }
+  ]
+}

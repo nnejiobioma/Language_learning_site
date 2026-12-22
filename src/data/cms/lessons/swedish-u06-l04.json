@@ -1,0 +1,202 @@
+{
+  "language": "swedish",
+  "unit": "sv-unit-6",
+  "order": 4,
+  "id": "sv-u2-l12",
+  "title": "Lesson 6.4: Upper Secondary Graduation Test (Nationella provet i Svenska 3)",
+  "description": "Den digitala provplattformen, författa en vetenskaplig utredande text, syntetisera 3–4 textkällor och uppfylla Skolverkets högsta betygskriterier.",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "sv-u6-l4-q1",
+      "type": "multiple_choice",
+      "prompt": "Vad är huvuduppgiften i det skriftliga nationella provet i Svenska 3 / SVA 3 på gymnasiet?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Att skriva en utredande eller argumenterande text som granskar och väger samman flera källtexter",
+        "Att skriva en novell utifrån en bild",
+        "Att sammanfatta en enda artikel",
+        "Att svara på flervalsfrågor om grammatik"
+      ],
+      "correctAnswer": "Att skriva en utredande eller argumenterande text som granskar och väger samman flera källtexter",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "I Svenska 3 prövas studentens förmåga till akademisk källsyntes: att självständigt sammanföra, jämföra och värdera 3–4 källor i en stringent uppsats."
+    },
+    {
+      "id": "sv-u6-l4-q2",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Att inte bara sammanfatta källor var för sig, utan väva ihop deras perspektiv och jämföra dem med varandra kallas att göra en käll-___.",
+      "missingWord": "syntes",
+      "options": [
+        "syntes",
+        "analys",
+        "sammanfattning",
+        "referat"
+      ],
+      "correctAnswer": "syntes",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "En syntes väver ihop och jämför källornas perspektiv. Ett referat eller en sammanfattning återger en källa i taget."
+    },
+    {
+      "id": "sv-u6-l4-q3",
+      "type": "scramble",
+      "prompt": "Ordna regeln för akademisk källhänvisning i Svenska 3:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Ange",
+        "alltid",
+        "författare,",
+        "årtal",
+        "och",
+        "källa",
+        "vid",
+        "varje",
+        "referat."
+      ],
+      "correctTokens": [
+        "Ange",
+        "alltid",
+        "författare,",
+        "årtal",
+        "och",
+        "källa",
+        "vid",
+        "varje",
+        "referat."
+      ],
+      "pairs": [],
+      "explanation": "Korrekt referatteknik enligt APA, Harvard eller Oxford är obligatorisk för godkänt betyg på gymnasienivå."
+    },
+    {
+      "id": "sv-u6-l4-q4",
+      "type": "matching",
+      "prompt": "Para ihop referatmarkörerna med deras nyans i en utredande text:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Forskaren påvisar / fastställer",
+          "english": "Markerar ett vetenskapligt bevisat och empiriskt belagt faktum"
+        },
+        {
+          "native": "Skribenten hävdar / gör gällande",
+          "english": "Visar att det rör sig om författarens egen åsikt eller tolkning"
+        },
+        {
+          "native": "Författaren problematiserar",
+          "english": "Belyser svårigheter, etiska dilemman och motstridiga intressen"
+        },
+        {
+          "native": "Kritikern ifrågasätter",
+          "english": "Introducerar invändningar mot en etablerad ståndpunkt eller metod"
+        }
+      ],
+      "explanation": "Påvisar = belagt faktum, hävdar = egen åsikt, problematiserar = visar på svårigheter, ifrågasätter = invänder."
+    },
+    {
+      "id": "sv-u6-l4-q5",
+      "type": "multiple_choice",
+      "prompt": "Vilken stilnivå krävs för betyget A i Svenska 3 på gymnasiet?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Formellt och precist skriftspråk med varierad meningsbyggnad och god textbindning",
+        "Personligt och vardagligt språk som engagerar läsaren",
+        "Korta meningar utan bisatser",
+        "Ett ålderdomligt och högtidligt språk"
+      ],
+      "correctAnswer": "Formellt och precist skriftspråk med varierad meningsbyggnad och god textbindning",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Gymnasiebetyget A kräver akademisk precision, stilistisk säkerhet, avancerad meningsbyggnad och konsekvent formalia."
+    },
+    {
+      "id": "sv-u6-l4-q6",
+      "type": "audio_listen",
+      "prompt": "Lyssna på informationen om Skolverkets digitala provplattform:",
+      "phrase": "I Skolverkets digitala provsystem genomförs provet i en säker nedlåst webbläsare utan internetåtkomst, med integrerad ordbehandlare och digital tillgång till källtexterna.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Provet skrivs i en nedlåst webbläsare med ordbehandlare och digitala källtexter",
+        "Provet skrivs i en nedlåst webbläsare men källtexterna finns på papper",
+        "Provet skrivs för hand men källtexterna finns digitalt",
+        "Provet skrivs digitalt med fri tillgång till internet"
+      ],
+      "correctAnswer": "Provet skrivs i en nedlåst webbläsare med ordbehandlare och digitala källtexter",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Skolverkets digitala prov genomförs i en säker, nedlåst klient (kiosk-läge) som garanterar likvärdig och rättssäker examination."
+    },
+    {
+      "id": "sv-u6-l4-q7",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Att skriva av text från källhäftet ord för ord utan citattecken och källhänvisning betraktas som otillåtet ___ och leder till underkänt prov.",
+      "missingWord": "plagiat",
+      "options": [
+        "plagiat",
+        "referat",
+        "citat",
+        "parafras"
+      ],
+      "correctAnswer": "plagiat",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Plagiat strider mot alla akademiska och gymnasiala regler och resulterar i att provet ogiltigförklaras."
+    },
+    {
+      "id": "sv-u6-l4-q8",
+      "type": "matching",
+      "prompt": "Para ihop Skolverkets officiella betygskriterier i Svenska 3:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Betyg E",
+          "english": "Acceptabel struktur, relevant källanvändning och begriplig stil"
+        },
+        {
+          "native": "Betyg C",
+          "english": "Välstrukturerad text, säker källhantering och utvecklade resonemang"
+        },
+        {
+          "native": "Betyg A",
+          "english": "Säker stil, djupgående källsyntes och resonemang i flera led"
+        },
+        {
+          "native": "Betyg F",
+          "english": "Texten missar uppgiften eller saknar källhantering"
+        }
+      ],
+      "explanation": "Betygen bygger på varandra: från acceptabel (E) via utvecklad (C) till välutvecklad (A). F betyder att kraven för E inte är uppfyllda."
+    }
+  ]
+}

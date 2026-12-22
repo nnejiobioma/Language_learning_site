@@ -1,0 +1,241 @@
+{
+  "language": "spanish",
+  "unit": "es-unit-18",
+  "order": 1,
+  "id": "es-u18-l1",
+  "title": "Lección 1: Estructuras Enfáticas Hendidas e Inversión Sintáctica",
+  "description": "Domina las oraciones escindidas ('Fue entonces cuando...', 'Es por eso por lo que...') y las inversiones de alta prosa argumentativa.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "es-u18-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "¿Cuál de las siguientes es una oración escindida o focalizadora (oración hendida) que enfatiza el sujeto?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Fue el ministro de Hacienda quien redactó personalmente la enmienda presupuestaria.",
+        "El ministro de Hacienda redactó la enmienda.",
+        "La enmienda fue redactada ayer.",
+        "Se redactó una enmienda presupuestaria."
+      ],
+      "correctAnswer": "Fue el ministro de Hacienda quien redactó personalmente la enmienda presupuestaria.",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "La estructura 'Ser (conjugado) + elemento focalizado + quien/que...' es la fórmula canónica de focalización enfática."
+    },
+    {
+      "id": "es-u18-l1-q2",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "No fue por casualidad, ___ por pura perseverancia, como logró alcanzar la cima.",
+      "missingWord": "sino",
+      "options": [
+        "sino",
+        "pero",
+        "aunque",
+        "mas"
+      ],
+      "correctAnswer": "sino",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "La correlación restrictivo-adversativa tras negación ('no X, sino Y') exige la conjunción 'sino'."
+    },
+    {
+      "id": "es-u18-l1-q3",
+      "type": "scramble",
+      "prompt": "Ordena las palabras para formar una oración con inversión sintáctica culta:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Raras",
+        "veces",
+        "se",
+        "ha",
+        "presenciado",
+        "semejante",
+        "despliegue",
+        "de",
+        "talento."
+      ],
+      "correctTokens": [
+        "Raras",
+        "veces",
+        "se",
+        "ha",
+        "presenciado",
+        "semejante",
+        "despliegue",
+        "de",
+        "talento."
+      ],
+      "pairs": [],
+      "explanation": "Inversión sintáctica de estilo elevado anteponiendo el cuantificador negativo/restrictivo 'Raras veces'."
+    },
+    {
+      "id": "es-u18-l1-q4",
+      "type": "matching",
+      "prompt": "Empareja los esquemas enfáticos con su ejemplo de alta prosa:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Fue en 1939 cuando...",
+          "english": "Focalización de marco temporal histórico"
+        },
+        {
+          "native": "Es por ese motivo por el que...",
+          "english": "Subrayado de la causa determinante"
+        },
+        {
+          "native": "Fue así como...",
+          "english": "Énfasis en el procedimiento o modo"
+        },
+        {
+          "native": "Llegar, seguro que llegará",
+          "english": "Énfasis de certeza o reiteración verbal"
+        }
+      ],
+      "explanation": "Las estructuras enfáticas destacan un elemento: el momento ('Fue en 1939 cuando…'), la causa ('Es por ese motivo por el que…'), el modo ('Fue así como…') o la certeza, repitiendo el verbo ('Llegar, llegará')."
+    },
+    {
+      "id": "es-u18-l1-q5",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Apenas ___ el sol en el horizonte, cuando el ejército emprendió la marcha.",
+      "missingWord": "había despuntado",
+      "options": [
+        "había despuntado",
+        "ha despuntado",
+        "despunte",
+        "despuntaría"
+      ],
+      "correctAnswer": "había despuntado",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Estructura temporal literaria de inmediatez anterior: 'Apenas había despuntado... cuando'."
+    },
+    {
+      "id": "es-u18-l1-q6",
+      "type": "scramble",
+      "prompt": "Ordena las palabras para enfatizar el objeto mediante duplicación pronominal:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "A",
+        "ese",
+        "autor",
+        "lo",
+        "conozco",
+        "desde",
+        "hace",
+        "décadas."
+      ],
+      "correctTokens": [
+        "A",
+        "ese",
+        "autor",
+        "lo",
+        "conozco",
+        "desde",
+        "hace",
+        "décadas."
+      ],
+      "pairs": [],
+      "explanation": "Topicalización de complemento directo antepuesto con duplicación pronominal ('A ese autor lo conozco')."
+    },
+    {
+      "id": "es-u18-l1-q7",
+      "type": "multiple_choice",
+      "prompt": "¿Cuál es la función del conector 'en resumidas cuentas' en una columna de opinión?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Recapitular y condensar la tesis principal tras la argumentación previa",
+        "Introducir una contradicción insalvable",
+        "Añadir un nuevo argumento a favor",
+        "Introducir un ejemplo concreto"
+      ],
+      "correctAnswer": "Recapitular y condensar la tesis principal tras la argumentación previa",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'En resumidas cuentas' (o en suma, en síntesis) es un operador discursivo de recapitulación conclusiva."
+    },
+    {
+      "id": "es-u18-l1-q8",
+      "type": "audio_listen",
+      "prompt": "Escucha el fragmento del editorial y señala la tesis crítica sustentada:",
+      "phrase": "No es la falta de recursos económicos lo que lastra la investigación científica, sino la burocracia asfixiante que paraliza la gestión cotidiana.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "La traba principal es la hipertrofia burocrática, no el dinero en sí",
+        "El principal problema es la falta de recursos económicos",
+        "La burocracia y la falta de dinero pesan por igual",
+        "La investigación funciona bien gracias a una gestión eficaz"
+      ],
+      "correctAnswer": "La traba principal es la hipertrofia burocrática, no el dinero en sí",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "El texto focaliza con claridad: 'No es la falta de recursos... sino la burocracia asfixiante'."
+    },
+    {
+      "id": "es-u18-l1-q9",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Por más que ___ el informe, no encontrarás ninguna irregularidad contable.",
+      "missingWord": "examines",
+      "options": [
+        "examines",
+        "examinas",
+        "examinar",
+        "examinaste"
+      ],
+      "correctAnswer": "examines",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Por más que + subjuntivo' encabeza una cláusula concesiva intensiva orientada al futuro o hipotética."
+    },
+    {
+      "id": "es-u18-l1-q10",
+      "type": "multiple_choice",
+      "prompt": "¿Qué matiz semántico aporta la inversión: 'Mucho me temo que...'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Presagio o sospecha pesimista fundamentada y atenuada",
+        "Una certeza absoluta y objetiva",
+        "Un deseo optimista",
+        "Un miedo físico intenso"
+      ],
+      "correctAnswer": "Presagio o sospecha pesimista fundamentada y atenuada",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Mucho me temo que...' es una fórmula dialéctica culta para anunciar una realidad adversa."
+    }
+  ]
+}

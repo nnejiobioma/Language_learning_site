@@ -1,0 +1,204 @@
+{
+  "language": "swedish",
+  "unit": "sv-unit-6",
+  "order": 2,
+  "id": "sv-u2-l10",
+  "title": "Lesson 6.2: Historical Language Evolution & Dialectology",
+  "description": "Från runsvenska (Rökstenen) och fornsvenska (Äldre Västgötalagen) till Gustav Vasas bibel 1526, 1700-talets franska lånord och Du-reformen 1967.",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "sv-u6-l2-q1",
+      "type": "multiple_choice",
+      "prompt": "Vilken händelse år 1526 räknas traditionellt som startpunkten för äldre nysvenska?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Översättningen och tryckningen av Nya testamentet på svenska under Gustav Vasa",
+        "Byggandet av regalskeppet Vasa",
+        "Grundandet av Svenska Akademien av Gustav III",
+        "Undertecknandet av Kalmarunionen"
+      ],
+      "correctAnswer": "Översättningen och tryckningen av Nya testamentet på svenska under Gustav Vasa",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Gustav Vasas Nya testamente 1526 (och hela bibeln 1541) skapade ett enhetligt svenskt skriftspråk som bröt med den fornsvenska dialektspridningen."
+    },
+    {
+      "id": "sv-u6-l2-q2",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Under medeltiden förändrades det fornsvenska ordförrådet dramatiskt genom massivt inflytande från ___, spridit av Hansans köpmän.",
+      "missingWord": "lågtyska",
+      "options": [
+        "lågtyska",
+        "franska",
+        "latin",
+        "danska"
+      ],
+      "correctAnswer": "lågtyska",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Hanseförbundets lågtyska tillförde tusentals ord inom handel, hantverk och stadsliv (t.ex. stad, skräddare, köpman, betala, klok, frihet)."
+    },
+    {
+      "id": "sv-u6-l2-q3",
+      "type": "scramble",
+      "prompt": "Ordna den språkhistoriska händelseutvecklingen:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Du-reformen",
+        "år",
+        "1967",
+        "demokratiserade",
+        "tilltalet",
+        "i",
+        "hela",
+        "det",
+        "svenska",
+        "samhället."
+      ],
+      "correctTokens": [
+        "Du-reformen",
+        "år",
+        "1967",
+        "demokratiserade",
+        "tilltalet",
+        "i",
+        "hela",
+        "det",
+        "svenska",
+        "samhället."
+      ],
+      "pairs": [],
+      "explanation": "Du-reformen avskaffade det hierarkiska titulerandet ('Herr direktör', 'Fru grevinna', 'Ni') till förmån för ett jämlikt 'du'."
+    },
+    {
+      "id": "sv-u6-l2-q4",
+      "type": "matching",
+      "prompt": "Para ihop de historiska språkinfluenserna med typiska svenska lånord:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Medeltida lågtyska",
+          "english": "Stad, borgmästare, snickare, köpa, betala, fönster, bli, ganska"
+        },
+        {
+          "native": "1700-talets franska",
+          "english": "Parfym, fåtölj, dessert, journalist, ridå, garderob, frisyr"
+        },
+        {
+          "native": "Modern engelska",
+          "english": "Dator, container, tejp, strejk, mejl, sajt, podcast, stream"
+        },
+        {
+          "native": "Kyrkligt latin och grekiska",
+          "english": "Biskop, altare, präst, kloster, skola, kyrka, filosofi"
+        }
+      ],
+      "explanation": "Lågtyskan gav handelns och stadens ord, franskan 1700-talets modeord, engelskan modern teknik och latin/grekiska kyrkans och skolans ord."
+    },
+    {
+      "id": "sv-u6-l2-q5",
+      "type": "multiple_choice",
+      "prompt": "Vilket kännetecken utmärker de sydsvenska målen (t.ex. i Skåne och Blekinge)?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Bakre (skorrande) r och diftonger i långa vokaler",
+        "Tjockt l och kort uttal av alla vokaler",
+        "Främre rullande r och ingen diftongering",
+        "Endast en ordaccent och tonlöst uttal"
+      ],
+      "correctAnswer": "Bakre (skorrande) r och diftonger i långa vokaler",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Sydsvenska mål har bakre r (skorrande r) till skillnad från det främre rullande r-ljudet i mellansvenska och norrländska dialekter."
+    },
+    {
+      "id": "sv-u6-l2-q6",
+      "type": "audio_listen",
+      "prompt": "Lyssna och identifiera vilket historiskt monument som omtalas:",
+      "phrase": "Rökstenen i Östergötland, rest på 800-talet, bär världens längsta runinskrift och speglar övergången från urnordiska till runsvenska.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Rökstenen i Östergötland",
+        "Runstenen i Jelling",
+        "Hillersjöstenen i Uppland",
+        "Gotlands bildstenar"
+      ],
+      "correctAnswer": "Rökstenen i Östergötland",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Ljudavsnittet beskriver Rökstenen i Östergötland från 800-talet som ett centralt runsvenskt monument."
+    },
+    {
+      "id": "sv-u6-l2-q7",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Olof von Dalins tidskrift 'Then Swänska Argus' från 1732 markerar inträdet i epoken ___ nysvenska genom sitt lediga och talspråksnära skrivsätt.",
+      "missingWord": "yngre",
+      "options": [
+        "yngre",
+        "äldre",
+        "urnordisk",
+        "fornsvensk"
+      ],
+      "correctAnswer": "yngre",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Then Swänska Argus (1732) brukar i svensk språkhistoria sätta gränsen mellan äldre och yngre nysvenska."
+    },
+    {
+      "id": "sv-u6-l2-q8",
+      "type": "matching",
+      "prompt": "Para ihop fyra av de traditionella svenska dialektområdena med var de talas:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Sydsvenska mål",
+          "english": "Skåne, Blekinge, södra Halland och södra Småland"
+        },
+        {
+          "native": "Götamål",
+          "english": "Västergötland, Dalsland, Bohuslän och norra Halland"
+        },
+        {
+          "native": "Sveamål",
+          "english": "Uppland, Södermanland, Västmanland och Dalarna"
+        },
+        {
+          "native": "Norrländska mål",
+          "english": "Gästrikland, Hälsingland och norrut till Norrbotten"
+        }
+      ],
+      "explanation": "De fyra största dialektområdena i Sverige. Till de traditionella sex räknas också gotländska mål och östsvenska mål i Finland."
+    }
+  ]
+}

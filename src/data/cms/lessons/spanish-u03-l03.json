@@ -1,0 +1,249 @@
+{
+  "language": "spanish",
+  "unit": "es-unit-3",
+  "order": 3,
+  "id": "es-u3-l3",
+  "title": "Lección 3: Describir personas y cosas (adjetivos y colores)",
+  "description": "Describe personas y objetos con 'ser' + adjetivo, los colores y la concordancia de género y número.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "es-u3-l3-q1",
+      "type": "multiple_choice",
+      "prompt": "Which sentence is correct?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "La casa es blanca.",
+        "La casa es blanco.",
+        "La casa son blancas.",
+        "La casa está blanco."
+      ],
+      "correctAnswer": "La casa es blanca.",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Adjectives agree with the noun: 'casa' is feminine singular, so 'blanca'. 'La casa es blanca' = The house is white."
+    },
+    {
+      "id": "es-u3-l3-q2",
+      "type": "matching",
+      "prompt": "Match each colour with its English name:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Rojo",
+          "english": "Red"
+        },
+        {
+          "native": "Azul",
+          "english": "Blue"
+        },
+        {
+          "native": "Verde",
+          "english": "Green"
+        },
+        {
+          "native": "Amarillo",
+          "english": "Yellow"
+        }
+      ],
+      "explanation": "Colours ending in -o change for feminine: 'un coche rojo', 'una casa roja'. 'Azul' and 'verde' don't change."
+    },
+    {
+      "id": "es-u3-l3-q3",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Mis hermanos son muy ___.",
+      "missingWord": "altos",
+      "options": [
+        "altos",
+        "alto",
+        "alta",
+        "altas"
+      ],
+      "correctAnswer": "altos",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Mis hermanos' is masculine plural, so the adjective is 'altos' = tall."
+    },
+    {
+      "id": "es-u3-l3-q4",
+      "type": "multiple_choice",
+      "prompt": "Where does a describing adjective usually go in Spanish?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "After the noun (un coche rojo)",
+        "Before the noun (un rojo coche)",
+        "At the end of the sentence",
+        "It never matters"
+      ],
+      "correctAnswer": "After the noun (un coche rojo)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Most adjectives follow the noun: 'un coche rojo' = a red car, 'una ciudad bonita' = a pretty city."
+    },
+    {
+      "id": "es-u3-l3-q5",
+      "type": "scramble",
+      "prompt": "Put the words in order to describe a friend:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Mi",
+        "amiga",
+        "Lucía",
+        "es",
+        "simpática",
+        "y",
+        "muy",
+        "inteligente."
+      ],
+      "correctTokens": [
+        "Mi",
+        "amiga",
+        "Lucía",
+        "es",
+        "simpática",
+        "y",
+        "muy",
+        "inteligente."
+      ],
+      "pairs": [],
+      "explanation": "'Mi amiga Lucía es simpática y muy inteligente.' = My friend Lucía is friendly and very clever. Personality uses 'ser'."
+    },
+    {
+      "id": "es-u3-l3-q6",
+      "type": "matching",
+      "prompt": "Match each adjective with its opposite:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Alto",
+          "english": "Bajo"
+        },
+        {
+          "native": "Grande",
+          "english": "Pequeño"
+        },
+        {
+          "native": "Joven",
+          "english": "Mayor"
+        },
+        {
+          "native": "Simpático",
+          "english": "Antipático"
+        }
+      ],
+      "explanation": "alto (tall) ↔ bajo (short), grande (big) ↔ pequeño (small), joven (young) ↔ mayor (older), simpático (nice) ↔ antipático (unpleasant)."
+    },
+    {
+      "id": "es-u3-l3-q7",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Tengo dos camisas ___ para la fiesta.",
+      "missingWord": "nuevas",
+      "options": [
+        "nuevas",
+        "nuevos",
+        "nueva",
+        "nuevo"
+      ],
+      "correctAnswer": "nuevas",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Camisas' is feminine plural, so 'nuevas': 'dos camisas nuevas' = two new shirts."
+    },
+    {
+      "id": "es-u3-l3-q8",
+      "type": "audio_listen",
+      "prompt": "Listen. Who is being described?",
+      "phrase": "Mi padre es alto y delgado, tiene el pelo corto y lleva gafas.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "A tall, thin man with short hair and glasses",
+        "A short man with long hair",
+        "A tall woman with glasses",
+        "A thin man with a beard"
+      ],
+      "correctAnswer": "A tall, thin man with short hair and glasses",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Alto y delgado' = tall and thin, 'pelo corto' = short hair, 'lleva gafas' = wears glasses."
+    },
+    {
+      "id": "es-u3-l3-q9",
+      "type": "multiple_choice",
+      "prompt": "What is the feminine form of 'inteligente'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Inteligente",
+        "Inteligenta",
+        "Inteligentes",
+        "Intelligenta"
+      ],
+      "correctAnswer": "Inteligente",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Adjectives ending in -e (and most ending in a consonant) are the same for masculine and feminine: 'un chico inteligente', 'una chica inteligente'."
+    },
+    {
+      "id": "es-u3-l3-q10",
+      "type": "scramble",
+      "prompt": "Put the words in order to describe your flat:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Mi",
+        "piso",
+        "es",
+        "pequeño",
+        "pero",
+        "muy",
+        "bonito."
+      ],
+      "correctTokens": [
+        "Mi",
+        "piso",
+        "es",
+        "pequeño",
+        "pero",
+        "muy",
+        "bonito."
+      ],
+      "pairs": [],
+      "explanation": "'Mi piso es pequeño pero muy bonito.' = My flat is small but very nice. 'Pero' = but."
+    }
+  ]
+}

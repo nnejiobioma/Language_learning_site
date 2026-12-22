@@ -1,0 +1,466 @@
+{
+  "language": "yoruba",
+  "unit": "y-unit-1",
+  "order": 1,
+  "id": "y-u1-l1",
+  "title": "Lesson 1: Álífábẹ́ẹ̀tì, Fáwẹ́lì àti Àmì Ohùn (Alphabet, Vowels & Tonal System)",
+  "description": "Master the 25 letters of standard Yoruba, sub-dotted vowels and consonants (ẹ, ọ, ṣ), nasal vowels, and tone identification.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "y-u1-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "How many letters are in the standard Yoruba alphabet (Álífábẹ́ẹ̀tì Yorùbá)?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "25 letters",
+        "26 letters",
+        "36 letters",
+        "20 letters"
+      ],
+      "correctAnswer": "25 letters",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "The standard Yoruba alphabet has 25 letters: 7 oral vowels and 18 consonants (letters c, q, v, x, z are not included)."
+    },
+    {
+      "id": "y-u1-l1-q2",
+      "type": "matching",
+      "prompt": "Match the sub-dotted Yoruba letters with their phonetic descriptions:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Ẹ / ẹ",
+          "english": "Open-mid front unrounded vowel (/ɛ/ as in 'get')"
+        },
+        {
+          "native": "Ọ / ọ",
+          "english": "Open-mid back rounded vowel (/ɔ/ as in 'saw')"
+        },
+        {
+          "native": "Ṣ / ṣ",
+          "english": "Voiceless postalveolar fricative (/ʃ/ as 'sh' in 'shoe')"
+        },
+        {
+          "native": "Gb / gb",
+          "english": "Voiced labial-velar stop consonant"
+        }
+      ],
+      "explanation": "Ẹ sounds like the e in \"get\", Ọ like the o in \"saw\", Ṣ like \"sh\". Gb is one sound, made with the lips and the back of the mouth together."
+    },
+    {
+      "id": "y-u1-l1-q3",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "The three tones in Yoruba are low (dò), mid (re) and high (___).",
+      "missingWord": "mi",
+      "options": [
+        "mi",
+        "fá",
+        "sọ́",
+        "là"
+      ],
+      "correctAnswer": "mi",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Like the sol-fa scale going up: dò = low (grave accent: à), re = mid (no mark: a), mi = high (acute accent: á)."
+    },
+    {
+      "id": "y-u1-l1-q4",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'The Yoruba language has three tones.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Èdè",
+        "Yorùbá",
+        "ní",
+        "àmì",
+        "ohùn",
+        "mẹ́ta"
+      ],
+      "correctTokens": [
+        "Èdè",
+        "Yorùbá",
+        "ní",
+        "àmì",
+        "ohùn",
+        "mẹ́ta"
+      ],
+      "pairs": [],
+      "explanation": "Èdè = language, ní = has, àmì ohùn = tone marks, mẹ́ta = three."
+    },
+    {
+      "id": "y-u1-l1-q5",
+      "type": "audio_listen",
+      "prompt": "Listen to the word with High tone (Ọwọ́). What does it mean?",
+      "phrase": "Ọwọ́",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Hand",
+        "Money",
+        "Respect",
+        "Broom"
+      ],
+      "correctAnswer": "Hand",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Ọwọ́ (hand) and owó (money) have the same tones but different vowels (ọ vs o). Ọ̀wọ̀ means respect; ọ̀wọ́ means a group or bunch."
+    },
+    {
+      "id": "y-u1-l1-q6",
+      "type": "multiple_choice",
+      "prompt": "Which of the following is a nasal vowel (fáwẹ́lì àránmú) in Yoruba?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "An",
+        "E",
+        "O",
+        "Ba"
+      ],
+      "correctAnswer": "An",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "The 5 Yoruba nasal vowels end with 'n': an, ẹn, in, ọn, un."
+    },
+    {
+      "id": "y-u1-l1-q7",
+      "type": "matching",
+      "prompt": "Match the three Yoruba tone marks with their symbols and names:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Dò",
+          "english": "Low tone (grave accent: à)"
+        },
+        {
+          "native": "Re",
+          "english": "Mid tone (no mark: a)"
+        },
+        {
+          "native": "Mi",
+          "english": "High tone (acute accent: á)"
+        },
+        {
+          "native": "Àmì ohùn",
+          "english": "Tone mark"
+        }
+      ],
+      "explanation": "Sol-fa going up: dò (low), re (mid), mi (high). Low is written with a grave accent, high with an acute accent, and mid is usually unmarked."
+    },
+    {
+      "id": "y-u1-l1-q8",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "The word for 'Money' in Yoruba with Mid-High tone is '___'.",
+      "missingWord": "Owó",
+      "options": [
+        "Owó",
+        "Ọ̀wọ̀",
+        "Ọwọ́",
+        "Ọ̀wọ́"
+      ],
+      "correctAnswer": "Owó",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Owó' (O-mid, wó-high) means money."
+    },
+    {
+      "id": "y-u1-l1-q9",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'There are seven oral vowels.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Fáwẹ́lì",
+        "orí",
+        "ahọ́n",
+        "jẹ́",
+        "méje"
+      ],
+      "correctTokens": [
+        "Fáwẹ́lì",
+        "orí",
+        "ahọ́n",
+        "jẹ́",
+        "méje"
+      ],
+      "pairs": [],
+      "explanation": "Fáwẹ́lì = vowels, jẹ́ = are, méje = seven: a, e, ẹ, i, o, ọ, u."
+    },
+    {
+      "id": "y-u1-l1-q10",
+      "type": "multiple_choice",
+      "prompt": "What does the word 'ọ̀wọ̀' (Low-Low tone) mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Respect / Honor",
+        "Hand",
+        "Money",
+        "Broom"
+      ],
+      "correctAnswer": "Respect / Honor",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ọ̀wọ̀' (with two low grave accents) means respect and honor."
+    },
+    {
+      "id": "y-u1-l1-q11",
+      "type": "audio_listen",
+      "prompt": "Listen to the sentence. What creature is crowing in the morning?",
+      "phrase": "Àkùkọ kọ lárọ̀",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "The rooster / cock",
+        "The goat",
+        "The dog",
+        "The bird"
+      ],
+      "correctAnswer": "The rooster / cock",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Àkùkọ' means rooster / cock; 'kọ lárọ̀' = crows in the morning."
+    },
+    {
+      "id": "y-u1-l1-q12",
+      "type": "matching",
+      "prompt": "Match Yoruba tone minimal pairs (owo):",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Ọwọ́",
+          "english": "Hand"
+        },
+        {
+          "native": "Owó",
+          "english": "Money"
+        },
+        {
+          "native": "Ọ̀wọ̀",
+          "english": "Respect / honour"
+        },
+        {
+          "native": "Ọ̀wọ́",
+          "english": "A group or bunch (e.g. ọ̀wọ́ ẹyẹ, a flock of birds)"
+        }
+      ],
+      "explanation": "Small changes in vowels and tones change the word: ọwọ́, owó, ọ̀wọ̀, ọ̀wọ́."
+    },
+    {
+      "id": "y-u1-l1-q13",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "In Yoruba consonants, the letter 'P' is not pronounced like English /p/ but as a voiceless ___ plosive (/kp/).",
+      "missingWord": "labial-velar",
+      "options": [
+        "labial-velar",
+        "dental",
+        "glottal",
+        "nasal"
+      ],
+      "correctAnswer": "labial-velar",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Yoruba 'P' is phonetically a co-articulated voiceless labial-velar plosive /kp/ (as in 'púpọ̀')."
+    },
+    {
+      "id": "y-u1-l1-q14",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'Ẹ, ọ and ṣ have a dot underneath.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Ẹ,",
+        "ọ",
+        "àti",
+        "ṣ",
+        "ní",
+        "àmì",
+        "nísàlẹ̀."
+      ],
+      "correctTokens": [
+        "Ẹ,",
+        "ọ",
+        "àti",
+        "ṣ",
+        "ní",
+        "àmì",
+        "nísàlẹ̀."
+      ],
+      "pairs": [],
+      "explanation": "Àti = and, ní = have, àmì = mark, nísàlẹ̀ = underneath."
+    },
+    {
+      "id": "y-u1-l1-q15",
+      "type": "multiple_choice",
+      "prompt": "Which letter among these does NOT exist in the standard 25-letter Yoruba alphabet?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "C",
+        "Ẹ",
+        "Ọ",
+        "Ṣ"
+      ],
+      "correctAnswer": "C",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Letters C, Q, V, X, and Z are omitted from the Yoruba alphabet. Words with 'sh' use 'Ṣ', and /k/ sounds use 'K'."
+    },
+    {
+      "id": "y-u1-l1-q16",
+      "type": "audio_listen",
+      "prompt": "Listen to the question. What does 'Ṣe dáadáa ni?' ask?",
+      "phrase": "Ṣe dáadáa ni?",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Is everything good with you?",
+        "Where are you going?",
+        "Who are you?",
+        "What did you buy?"
+      ],
+      "correctAnswer": "Is everything good with you?",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ṣe dáadáa ni?' is a very common warm conversational check-in meaning 'Is all well with you?'."
+    },
+    {
+      "id": "y-u1-l1-q17",
+      "type": "multiple_choice",
+      "prompt": "What is a syllable that carries a tone without a consonant called in Yoruba phonology?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Sílébù fáwẹ́lì nìkan (vowel-only syllable)",
+        "Sílébù kọ́nsónáǹtì (consonant syllable)",
+        "Àmì ohùn (tone mark)",
+        "Àpólà (phrase)"
+      ],
+      "correctAnswer": "Sílébù fáwẹ́lì nìkan (vowel-only syllable)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Vowels in Yoruba can stand alone as complete tone-bearing syllables (e.g. 'ó' in 'ó lọ')."
+    },
+    {
+      "id": "y-u1-l1-q18",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "The sub-dot diacritic placed beneath ẹ, ọ, and ṣ in Yoruba orthography is called 'àmì ___'.",
+      "missingWord": "ìsàlẹ̀",
+      "options": [
+        "ìsàlẹ̀",
+        "òkè",
+        "ohùn",
+        "àárín"
+      ],
+      "correctAnswer": "ìsàlẹ̀",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Àmì ìsàlẹ̀' or 'àmì abẹ́' refers to the sub-dot placed beneath letters."
+    },
+    {
+      "id": "y-u1-l1-q19",
+      "type": "multiple_choice",
+      "prompt": "Which pair represents nasal vowels in Yoruba?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "An and In",
+        "Ba and Da",
+        "La and Ra",
+        "Ọ and O"
+      ],
+      "correctAnswer": "An and In",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'An' and 'In' are two of the 5 nasal vowels (fáwẹ́lì àránmúpe) in Yoruba."
+    },
+    {
+      "id": "y-u1-l1-q20",
+      "type": "matching",
+      "prompt": "Match grammatical terminology in Yoruba linguistic studies:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Fáwẹ́lì",
+          "english": "Vowel"
+        },
+        {
+          "native": "Kọ́nsónáǹtì",
+          "english": "Consonant"
+        },
+        {
+          "native": "Àmì ohùn",
+          "english": "Tone mark"
+        },
+        {
+          "native": "Sílébù",
+          "english": "Syllable"
+        }
+      ],
+      "explanation": "fáwẹ́lì (vowel), kọ́nsónáǹtì (consonant), àmì ohùn (tone mark), sílébù (syllable): mostly borrowed from English."
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "language": "french",
+  "unit": "fr-unit-17",
+  "order": 1,
+  "id": "fr-u17-l1",
+  "title": "Lesson 1: Historical Milestones & Cultural Legacy",
+  "description": "Analyze the Enlightenment (Les Lumières), the 1789 Revolution, New Wave cinema (Nouvelle Vague), and regional heritage.",
+  "xp": 35,
+  "questions": [
+    {
+      "id": "fr-u17-l1-q1",
+      "type": "matching",
+      "prompt": "Match French cultural movements and milestones with descriptions:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Le Siècle des Lumières",
+          "english": "18th-century Enlightenment (Voltaire, Rousseau)"
+        },
+        {
+          "native": "La Nouvelle Vague",
+          "english": "Influential 1960s cinematic revolution (Godard, Truffaut)"
+        },
+        {
+          "native": "Le patrimoine immatériel",
+          "english": "Intangible cultural heritage (e.g. French gastronomy)"
+        },
+        {
+          "native": "La Francophonie",
+          "english": "Global community of French-speaking nations"
+        }
+      ],
+      "explanation": "'Les Lumières' is the 18th-century Enlightenment; 'la Nouvelle Vague' is the late-1950s/1960s film movement; 'la Francophonie' is the French-speaking world."
+    },
+    {
+      "id": "fr-u17-l1-q2",
+      "type": "multiple_choice",
+      "prompt": "What event took place on 14 July 1789?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "The storming of the Bastille",
+        "The coronation of Napoleon",
+        "The end of the First World War",
+        "The Paris Commune"
+      ],
+      "correctAnswer": "The storming of the Bastille",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "The storming of the Bastille (la prise de la Bastille) is celebrated every year on 14 July, France's national day."
+    },
+    {
+      "id": "fr-u17-l1-q3",
+      "type": "multiple_choice",
+      "prompt": "Who wrote 'Les Misérables'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Victor Hugo",
+        "Émile Zola",
+        "Gustave Flaubert",
+        "Honoré de Balzac"
+      ],
+      "correctAnswer": "Victor Hugo",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Victor Hugo published 'Les Misérables' in 1862. He also wrote 'Notre-Dame de Paris'."
+    },
+    {
+      "id": "fr-u17-l1-q4",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "La devise de la République française est « Liberté, Égalité, ___ ».",
+      "missingWord": "Fraternité",
+      "options": [
+        "Fraternité",
+        "Solidarité",
+        "Unité",
+        "Laïcité"
+      ],
+      "correctAnswer": "Fraternité",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Liberté, Égalité, Fraternité' appears on town halls and coins. Laïcité is a principle of the Republic, but not part of the motto."
+    },
+    {
+      "id": "fr-u17-l1-q5",
+      "type": "audio_listen",
+      "prompt": "Listen. When did the New Wave transform French cinema?",
+      "phrase": "La Nouvelle Vague a révolutionné le cinéma français à la fin des années cinquante.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "At the end of the 1950s",
+        "At the start of the 1950s",
+        "In the 1970s",
+        "At the end of the 1920s"
+      ],
+      "correctAnswer": "At the end of the 1950s",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'À la fin des années cinquante' = at the end of the fifties. Godard and Truffaut are its best-known directors."
+    },
+    {
+      "id": "fr-u17-l1-q6",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'The Enlightenment thinkers defended reason and tolerance.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Les",
+        "Lumières",
+        "ont",
+        "défendu",
+        "la",
+        "raison",
+        "et",
+        "la",
+        "tolérance."
+      ],
+      "correctTokens": [
+        "Les",
+        "Lumières",
+        "ont",
+        "défendu",
+        "la",
+        "raison",
+        "et",
+        "la",
+        "tolérance."
+      ],
+      "pairs": [],
+      "explanation": "'Les Lumières' (the Enlightenment) is always plural. Voltaire, Rousseau and Diderot are its key figures."
+    },
+    {
+      "id": "fr-u17-l1-q7",
+      "type": "matching",
+      "prompt": "Match each region with something it is known for:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "la Bretagne",
+          "english": "Crêpes and Celtic heritage"
+        },
+        {
+          "native": "l'Alsace",
+          "english": "Choucroute and German influences"
+        },
+        {
+          "native": "la Provence",
+          "english": "Lavender fields"
+        },
+        {
+          "native": "la Normandie",
+          "english": "The D-Day beaches"
+        }
+      ],
+      "explanation": "France's regions have strong identities. Alsace changed hands between France and Germany several times."
+    },
+    {
+      "id": "fr-u17-l1-q8",
+      "type": "multiple_choice",
+      "prompt": "What is 'la laïcité'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "The separation of religion and the state",
+        "Free state education",
+        "The right to strike",
+        "Freedom of the press"
+      ],
+      "correctAnswer": "The separation of religion and the state",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "La laïcité, set in law in 1905, means the state is neutral towards religions and guarantees freedom of belief."
+    }
+  ]
+}

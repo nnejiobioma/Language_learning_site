@@ -1,0 +1,248 @@
+{
+  "language": "spanish",
+  "unit": "es-unit-6",
+  "order": 2,
+  "id": "es-u6-l2",
+  "title": "Lección 2: Organización de Viajes, Billetes y Agenda Laboral",
+  "description": "Aprende el vocabulario técnico de estaciones, aeropuertos, compra de billetes y confirmación de citas profesionales.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "es-u6-l2-q1",
+      "type": "multiple_choice",
+      "prompt": "You're travelling by train. Where do you buy your ticket if not online?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "At the station ticket office",
+        "At the pharmacy",
+        "At the library",
+        "At the bakery"
+      ],
+      "correctAnswer": "At the station ticket office",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "In Spanish the ticket office is 'la taquilla' or 'la ventanilla': 'Compro el billete en la taquilla de la estación.'"
+    },
+    {
+      "id": "es-u6-l2-q2",
+      "type": "matching",
+      "prompt": "Match the travel words with their English meaning:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "El andén",
+          "english": "Platform"
+        },
+        {
+          "native": "Ida y vuelta",
+          "english": "Round trip"
+        },
+        {
+          "native": "Equipaje de mano",
+          "english": "Carry-on"
+        },
+        {
+          "native": "Hacer transbordo",
+          "english": "To transfer / switch"
+        }
+      ],
+      "explanation": "el andén = platform, ida y vuelta = return (round trip), equipaje de mano = hand luggage, hacer transbordo = to change trains / transfer."
+    },
+    {
+      "id": "es-u6-l2-q3",
+      "type": "scramble",
+      "prompt": "Put the words in order to ask when a train leaves:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "¿A",
+        "qué",
+        "hora",
+        "sale",
+        "el",
+        "primer",
+        "tren?"
+      ],
+      "correctTokens": [
+        "¿A",
+        "qué",
+        "hora",
+        "sale",
+        "el",
+        "primer",
+        "tren?"
+      ],
+      "pairs": [],
+      "explanation": "'¿A qué hora sale el primer tren?' = What time does the first train leave? '¿A qué hora…?' = At what time…?"
+    },
+    {
+      "id": "es-u6-l2-q4",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Ellos van a ___ un hotel cerca de la playa.",
+      "missingWord": "reservar",
+      "options": [
+        "reservar",
+        "reservan",
+        "reservado",
+        "reservaron"
+      ],
+      "correctAnswer": "reservar",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "After 'van a' use the infinitive: 'Van a reservar un hotel' = they're going to book a hotel."
+    },
+    {
+      "id": "es-u6-l2-q5",
+      "type": "multiple_choice",
+      "prompt": "A colleague asks '¿Nos vemos el martes a las 10:00?' (See you Tuesday at 10?). How do you confirm?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Perfecto, nos vemos el martes a esa hora.",
+        "Perfecto, nos vimos el martes a esa hora.",
+        "Sí, el martes pasado a las diez.",
+        "Sí, son las diez."
+      ],
+      "correctAnswer": "Perfecto, nos vemos el martes a esa hora.",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Perfecto, nos vemos el martes a esa hora' = Great, see you on Tuesday at that time. 'Nos vimos' is past tense, and 'el martes pasado' means last Tuesday."
+    },
+    {
+      "id": "es-u6-l2-q6",
+      "type": "audio_listen",
+      "prompt": "Listen to the announcement. Where is the flight going?",
+      "phrase": "Atención señores pasajeros: el vuelo con destino a Valencia va a despegar por la puerta cuatro.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Valencia",
+        "Barcelona",
+        "Madrid",
+        "Bilbao"
+      ],
+      "correctAnswer": "Valencia",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "The announcement says 'el vuelo con destino a Valencia' = the flight to Valencia."
+    },
+    {
+      "id": "es-u6-l2-q7",
+      "type": "matching",
+      "prompt": "Match each question with a logical answer:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "¿Qué planes tienes?",
+          "english": "Voy a viajar a México."
+        },
+        {
+          "native": "¿Cuándo nos vemos?",
+          "english": "El jueves por la mañana."
+        },
+        {
+          "native": "¿En qué vas?",
+          "english": "Voy a tomar el metro."
+        },
+        {
+          "native": "¿Cuánto dura el viaje?",
+          "english": "Unos diez días."
+        }
+      ],
+      "explanation": "¿Qué planes tienes? (What are your plans?) → Voy a viajar a México. ¿Cuándo nos vemos? (When shall we meet?) → El jueves. ¿En qué vas? (How are you getting there?) → Voy a tomar el metro. ¿Cuánto dura el viaje? (How long is the trip?) → Unos diez días."
+    },
+    {
+      "id": "es-u6-l2-q8",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "¿Tú ___ a venir a la fiesta de graduación?",
+      "missingWord": "vas",
+      "options": [
+        "vas",
+        "va",
+        "voy",
+        "vamos"
+      ],
+      "correctAnswer": "vas",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Tú vas a venir' = you're going to come. 'Vas' is the tú form of 'ir'."
+    },
+    {
+      "id": "es-u6-l2-q9",
+      "type": "multiple_choice",
+      "prompt": "For timetables (trains, flights, shop hours), which tense often talks about the future?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "The present ('El tren sale a las diez')",
+        "The present perfect",
+        "The pluperfect",
+        "The conditional perfect"
+      ],
+      "correctAnswer": "The present ('El tren sale a las diez')",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Like English, Spanish uses the present for scheduled events: 'El tren sale a las diez' = The train leaves at ten."
+    },
+    {
+      "id": "es-u6-l2-q10",
+      "type": "matching",
+      "prompt": "Match each travel document with its English name:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "El pasaporte",
+          "english": "Passport"
+        },
+        {
+          "native": "La tarjeta de embarque",
+          "english": "Boarding pass"
+        },
+        {
+          "native": "El seguro médico",
+          "english": "Health insurance"
+        },
+        {
+          "native": "El visado",
+          "english": "Visa"
+        }
+      ],
+      "explanation": "In Latin America a visa is usually 'la visa' rather than 'el visado'."
+    }
+  ]
+}

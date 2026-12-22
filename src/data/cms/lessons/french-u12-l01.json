@@ -1,0 +1,202 @@
+{
+  "language": "french",
+  "unit": "fr-unit-12",
+  "order": 1,
+  "id": "fr-u12-l1",
+  "title": "Lesson 1: Headlines & Information Streams",
+  "description": "Analyze news articles, press releases, broadcast headlines, and evaluate media objectivity.",
+  "xp": 30,
+  "questions": [
+    {
+      "id": "fr-u12-l1-q1",
+      "type": "matching",
+      "prompt": "Match French journalism terms with English:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Faire la une",
+          "english": "To make the front page headline"
+        },
+        {
+          "native": "Les actualités / Les infos",
+          "english": "The news"
+        },
+        {
+          "native": "Un envoyé spécial",
+          "english": "A special correspondent"
+        },
+        {
+          "native": "Les réseaux sociaux",
+          "english": "Social media"
+        }
+      ],
+      "explanation": "'Faire la une' = to be on the front page. 'Les infos' is the everyday word for the news."
+    },
+    {
+      "id": "fr-u12-l1-q2",
+      "type": "audio_listen",
+      "prompt": "Listen to the broadcast. What is making the morning headlines?",
+      "phrase": "Cette nouvelle découverte scientifique fait la une des journaux ce matin.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "A new scientific discovery",
+        "A political election result",
+        "A sports championship final",
+        "A traffic disruption update"
+      ],
+      "correctAnswer": "A new scientific discovery",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Nouvelle découverte scientifique' = new scientific discovery."
+    },
+    {
+      "id": "fr-u12-l1-q3",
+      "type": "multiple_choice",
+      "prompt": "What is 'un fait divers'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "A short news item about an everyday incident or crime",
+        "A political editorial",
+        "A weather forecast",
+        "A sports result"
+      ],
+      "correctAnswer": "A short news item about an everyday incident or crime",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Les faits divers' are minor news stories (accidents, thefts, local events), a popular section of French newspapers."
+    },
+    {
+      "id": "fr-u12-l1-q4",
+      "type": "fill_blank",
+      "prompt": "Journalists use the conditional for unconfirmed facts. Choose the conditional form.",
+      "phrase": "",
+      "sentence": "Selon la police, l'incendie ___ causé par un court-circuit.",
+      "missingWord": "aurait été",
+      "options": [
+        "aurait été",
+        "a été",
+        "était",
+        "sera"
+      ],
+      "correctAnswer": "aurait été",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "The past conditional (aurait été) tells the reader the information is not yet confirmed. 'A été' would state it as a fact."
+    },
+    {
+      "id": "fr-u12-l1-q5",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'This article appeared yesterday in a national daily.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Cet",
+        "article",
+        "est",
+        "paru",
+        "hier",
+        "dans",
+        "un",
+        "quotidien",
+        "national."
+      ],
+      "correctTokens": [
+        "Cet",
+        "article",
+        "est",
+        "paru",
+        "hier",
+        "dans",
+        "un",
+        "quotidien",
+        "national."
+      ],
+      "pairs": [],
+      "explanation": "'Paraître' (to appear, be published) takes être here: est paru. 'Un quotidien' is a daily newspaper."
+    },
+    {
+      "id": "fr-u12-l1-q6",
+      "type": "multiple_choice",
+      "prompt": "What is 'un hebdomadaire'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "A weekly publication",
+        "A daily newspaper",
+        "A monthly magazine",
+        "A TV news programme"
+      ],
+      "correctAnswer": "A weekly publication",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Quotidien = daily, hebdomadaire = weekly, mensuel = monthly."
+    },
+    {
+      "id": "fr-u12-l1-q7",
+      "type": "audio_listen",
+      "prompt": "Listen to the news. What happened?",
+      "phrase": "Les inondations ont touché plus de deux mille foyers dans le sud du pays.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Floods affected over 2,000 homes in the south",
+        "Floods affected over 200 homes in the south",
+        "A storm hit over 2,000 homes in the north",
+        "Fires affected over 2,000 homes in the south"
+      ],
+      "correctAnswer": "Floods affected over 2,000 homes in the south",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Les inondations' = floods; 'deux mille foyers' = 2,000 households; 'le sud' = the south."
+    },
+    {
+      "id": "fr-u12-l1-q8",
+      "type": "matching",
+      "prompt": "Match the media words with their meaning:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "la presse écrite",
+          "english": "Newspapers and magazines"
+        },
+        {
+          "native": "le journal télévisé",
+          "english": "A TV news bulletin"
+        },
+        {
+          "native": "un éditorial",
+          "english": "An opinion article by the editor"
+        },
+        {
+          "native": "une dépêche",
+          "english": "A short news-agency report"
+        }
+      ],
+      "explanation": "'Le JT' (journal télévisé) at 20 h is a French institution. Agencies like the AFP send 'dépêches' to newspapers."
+    }
+  ]
+}

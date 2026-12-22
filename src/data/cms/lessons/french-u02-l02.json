@@ -1,0 +1,467 @@
+{
+  "language": "french",
+  "unit": "fr-unit-2",
+  "order": 2,
+  "id": "fr-u2-l2",
+  "title": "Lesson 2: Nationalities, Countries & 'Être'",
+  "description": "Master the verb 'Être' (to be), express country origins, and form masculine and feminine nationalities.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "fr-u2-l2-q1",
+      "type": "multiple_choice",
+      "prompt": "What is the conjugation of 'Être' for 'Je' (I)?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Je suis",
+        "J'ai",
+        "Je fais",
+        "Je vais"
+      ],
+      "correctAnswer": "Je suis",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Je suis' means 'I am'."
+    },
+    {
+      "id": "fr-u2-l2-q2",
+      "type": "matching",
+      "prompt": "Match subject pronouns with 'Être':",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Je",
+          "english": "suis"
+        },
+        {
+          "native": "Tu",
+          "english": "es"
+        },
+        {
+          "native": "Il / Elle",
+          "english": "est"
+        },
+        {
+          "native": "Nous",
+          "english": "sommes"
+        }
+      ],
+      "explanation": "Être is irregular: je suis, tu es, il/elle est, nous sommes, vous êtes, ils/elles sont."
+    },
+    {
+      "id": "fr-u2-l2-q3",
+      "type": "matching",
+      "prompt": "Match each sentence with the missing form of 'être':",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Vous ___ français ?",
+          "english": "êtes"
+        },
+        {
+          "native": "Ils ___ au Canada.",
+          "english": "sont"
+        },
+        {
+          "native": "C'___ mon ami Paul.",
+          "english": "est"
+        },
+        {
+          "native": "Nous ___ prêts.",
+          "english": "sommes"
+        }
+      ],
+      "explanation": "vous êtes, ils sont, c'est, nous sommes. 'C'est' introduces a person or thing: C'est mon ami."
+    },
+    {
+      "id": "fr-u2-l2-q4",
+      "type": "audio_listen",
+      "prompt": "Listen to the speaker. What nationality is he stating?",
+      "phrase": "Je suis français.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "French (masculine)",
+        "English",
+        "Italian",
+        "Spanish"
+      ],
+      "correctAnswer": "French (masculine)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Je suis français' means 'I am French'."
+    },
+    {
+      "id": "fr-u2-l2-q5",
+      "type": "multiple_choice",
+      "prompt": "How does the nationality 'français' change when referring to a woman?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "française (adds 'e')",
+        "françaises",
+        "français",
+        "françoi"
+      ],
+      "correctAnswer": "française (adds 'e')",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "In feminine form, an 'e' is added: 'Elle est française'."
+    },
+    {
+      "id": "fr-u2-l2-q6",
+      "type": "matching",
+      "prompt": "Match masculine and feminine nationalities:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "américain",
+          "english": "américaine"
+        },
+        {
+          "native": "espagnol",
+          "english": "espagnole"
+        },
+        {
+          "native": "italien",
+          "english": "italienne (doubles 'n')"
+        },
+        {
+          "native": "canadien",
+          "english": "canadienne"
+        }
+      ],
+      "explanation": "Most nationalities add -e for women: américain → américaine. Those ending in -ien double the n: italien → italienne, canadien → canadienne."
+    },
+    {
+      "id": "fr-u2-l2-q7",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Marie habite à Paris, elle est ___.",
+      "missingWord": "française",
+      "options": [
+        "française",
+        "français",
+        "france",
+        "francophone"
+      ],
+      "correctAnswer": "française",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Marie is female, so the feminine agreement 'française' is required."
+    },
+    {
+      "id": "fr-u2-l2-q8",
+      "type": "multiple_choice",
+      "prompt": "Which preposition is used for feminine countries (ending in -e, e.g. France, Italie)?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "en (en France, en Italie)",
+        "au",
+        "aux",
+        "à"
+      ],
+      "correctAnswer": "en (en France, en Italie)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Feminine countries take the preposition 'en': 'J'habite en France'."
+    },
+    {
+      "id": "fr-u2-l2-q9",
+      "type": "matching",
+      "prompt": "Match country prepositions:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "en France (fem)",
+          "english": "in / to France"
+        },
+        {
+          "native": "au Japon (masc)",
+          "english": "in / to Japan"
+        },
+        {
+          "native": "aux États-Unis (plural)",
+          "english": "in / to the United States"
+        },
+        {
+          "native": "à Paris (city)",
+          "english": "in / to Paris"
+        }
+      ],
+      "explanation": "Feminine countries take 'en' (en France), masculine ones 'au' (au Japon), plurals 'aux' (aux États-Unis), and cities 'à' (à Paris)."
+    },
+    {
+      "id": "fr-u2-l2-q10",
+      "type": "audio_listen",
+      "prompt": "Listen to the sentence. Where are they located?",
+      "phrase": "Nous sommes au Canada.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "In Canada",
+        "In France",
+        "In Cameroon",
+        "In Switzerland"
+      ],
+      "correctAnswer": "In Canada",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Canada is masculine, so it takes 'au': 'Nous sommes au Canada'."
+    },
+    {
+      "id": "fr-u2-l2-q11",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Ils ___ japonais.",
+      "missingWord": "sont",
+      "options": [
+        "sont",
+        "ont",
+        "sommes",
+        "êtes"
+      ],
+      "correctAnswer": "sont",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "With 'Ils', the conjugation of être is 'sont': 'Ils sont japonais'."
+    },
+    {
+      "id": "fr-u2-l2-q12",
+      "type": "scramble",
+      "prompt": "Assemble: 'Elle est allemande et il est italien'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Elle",
+        "est",
+        "allemande",
+        "et",
+        "il",
+        "est",
+        "italien"
+      ],
+      "correctTokens": [
+        "Elle",
+        "est",
+        "allemande",
+        "et",
+        "il",
+        "est",
+        "italien"
+      ],
+      "pairs": [],
+      "explanation": "'Elle est allemande et il est italien' (She is German and he is Italian)."
+    },
+    {
+      "id": "fr-u2-l2-q13",
+      "type": "multiple_choice",
+      "prompt": "What preposition is used before cities in French (e.g. Nice, Lyon, Tokyo)?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "à (à Nice, à Lyon)",
+        "en",
+        "au",
+        "dans"
+      ],
+      "correctAnswer": "à (à Nice, à Lyon)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Cities always take the preposition 'à': 'J'habite à Lyon'."
+    },
+    {
+      "id": "fr-u2-l2-q14",
+      "type": "audio_listen",
+      "prompt": "Listen to the idiom. What does 'Être d'accord' mean?",
+      "phrase": "Tu es d'accord ?",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "To agree",
+        "To be late",
+        "To be ready",
+        "To be happy"
+      ],
+      "correctAnswer": "To agree",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Être d'accord' means to agree: 'Tu es d'accord ?' (Do you agree?)."
+    },
+    {
+      "id": "fr-u2-l2-q15",
+      "type": "matching",
+      "prompt": "Match expressions with 'Être':",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Être en retard",
+          "english": "To be late"
+        },
+        {
+          "native": "Être en avance",
+          "english": "To be early"
+        },
+        {
+          "native": "Être à l'heure",
+          "english": "To be on time"
+        },
+        {
+          "native": "Être fatigué(e)",
+          "english": "To be tired"
+        }
+      ],
+      "explanation": "'Être en retard' = to be late, 'en avance' = early, 'à l'heure' = on time. 'Fatigué' adds -e for a woman: fatiguée."
+    },
+    {
+      "id": "fr-u2-l2-q16",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Dépêche-toi, nous sommes en ___ ! (We are late!)",
+      "missingWord": "retard",
+      "options": [
+        "retard",
+        "avance",
+        "heure",
+        "train"
+      ],
+      "correctAnswer": "retard",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Être en retard' means to be late."
+    },
+    {
+      "id": "fr-u2-l2-q17",
+      "type": "multiple_choice",
+      "prompt": "How do you ask someone 'Where are you from?' politely?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "D'où venez-vous ?",
+        "Où allez-vous ?",
+        "Comment vous appelez-vous ?",
+        "Qui êtes-vous ?"
+      ],
+      "correctAnswer": "D'où venez-vous ?",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'D'où venez-vous ?' asks 'Where do you come from?'."
+    },
+    {
+      "id": "fr-u2-l2-q18",
+      "type": "audio_listen",
+      "prompt": "Listen to the audio. Where does the speaker come from?",
+      "phrase": "Je viens du Nigéria.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Nigeria",
+        "Niger",
+        "Norway",
+        "Nicaragua"
+      ],
+      "correctAnswer": "Nigeria",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Je viens du Nigéria' means 'I come from Nigeria'."
+    },
+    {
+      "id": "fr-u2-l2-q19",
+      "type": "scramble",
+      "prompt": "Assemble: 'Vous êtes prêt ?' (Are you ready?)",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Vous",
+        "êtes",
+        "prêt",
+        "?"
+      ],
+      "correctTokens": [
+        "Vous",
+        "êtes",
+        "prêt",
+        "?"
+      ],
+      "pairs": [],
+      "explanation": "'Vous êtes prêt ?' asks 'Are you ready?'."
+    },
+    {
+      "id": "fr-u2-l2-q20",
+      "type": "multiple_choice",
+      "prompt": "Are nationality adjectives capitalized in French when modifying a noun (e.g. 'un livre français')?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "No, they are written in lowercase (un livre français)",
+        "Yes, always, as in English",
+        "Only when they come before the noun",
+        "Only in titles and headlines"
+      ],
+      "correctAnswer": "No, they are written in lowercase (un livre français)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "In French, nationality adjectives take a lowercase letter ('un vin français'), while proper nouns for people take a capital ('les Français')."
+    }
+  ]
+}

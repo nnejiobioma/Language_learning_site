@@ -1,0 +1,202 @@
+{
+  "language": "swedish",
+  "unit": "sv-unit-3",
+  "order": 2,
+  "id": "sv-u1-l10",
+  "title": "Lesson 3.2: Argumentative Discursive Writing",
+  "description": "Författande av akademiska essäer för Tisus Skriftlig produktion (minst 400 ord). Hypotesprövning, retorisk balans och nyanserade bindeord.",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "sv-u1-l10-q1",
+      "type": "multiple_choice",
+      "prompt": "Vilka formkrav gäller för delprovet 'Skriftlig färdighet' på Tisus?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "En sammanhängande argumenterande eller utredande text på minst 400 ord",
+        "Ett sammandrag på högst 150 ord",
+        "Tre korta formella brev",
+        "En litterär analys av en roman"
+      ],
+      "correctAnswer": "En sammanhängande argumenterande eller utredande text på minst 400 ord",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Tisus skriftliga delprov kräver minst 400 ord med stringent styckeindelning, nyanserat ordförråd och korrekt meningsbyggnad."
+    },
+    {
+      "id": "sv-u1-l10-q2",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "___ reformen genomfördes med goda intentioner, uteblev de förväntade resultaten.",
+      "missingWord": "Trots att",
+      "options": [
+        "Trots att",
+        "Eftersom",
+        "Därför att",
+        "Så att"
+      ],
+      "correctAnswer": "Trots att",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Trots att' är en medgivande konjunktion som ställer intentionen mot det uteblivna resultatet."
+    },
+    {
+      "id": "sv-u1-l10-q3",
+      "type": "scramble",
+      "prompt": "Ordna den akademiska invändningsfrasen i en vetenskaplig debatt:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Mot",
+        "detta",
+        "kan",
+        "dock",
+        "invändas",
+        "att",
+        "kostnaderna",
+        "är",
+        "höga."
+      ],
+      "correctTokens": [
+        "Mot",
+        "detta",
+        "kan",
+        "dock",
+        "invändas",
+        "att",
+        "kostnaderna",
+        "är",
+        "höga."
+      ],
+      "pairs": [],
+      "explanation": "Inledande prepositionellt led följt av finita hjälpverbet 'kan', adverbialet 'dock' och passivt infinitiv 'invändas'."
+    },
+    {
+      "id": "sv-u1-l10-q4",
+      "type": "matching",
+      "prompt": "Para ihop retoriska stilfigurer med deras funktion i en akademisk essä:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Antites",
+          "english": "Ställer två kontrasterande idéer mot varandra för skärpa"
+        },
+        {
+          "native": "Retorisk fråga",
+          "english": "En fråga som inte kräver svar men väcker eftertanke"
+        },
+        {
+          "native": "Treklingande upprepning (Trikolon)",
+          "english": "Tre parallella led som bygger upp rytm och tyngd"
+        },
+        {
+          "native": "Koncession",
+          "english": "Erkänner motståndarens poäng innan den vederläggs"
+        }
+      ],
+      "explanation": "Antites ställer motsatser mot varandra, den retoriska frågan väcker eftertanke, trikolon bygger rytm med tre led och koncession medger motpartens poäng innan man bemöter den."
+    },
+    {
+      "id": "sv-u1-l10-q5",
+      "type": "multiple_choice",
+      "prompt": "Hur upprätthålls objektivitet och akademisk ton i en text på C1-nivå?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Genom saklig argumentation, garderingar och hänvisningar till källor",
+        "Genom att skriva 'jag tycker' för att vara tydlig",
+        "Genom att använda många starka känsloord",
+        "Genom att undvika alla bisatser"
+      ],
+      "correctAnswer": "Genom saklig argumentation, garderingar och hänvisningar till källor",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Akademisk stil undviker emfatiska personliga tyckanden till förmån för sakliga belägg och nyanserade analyser."
+    },
+    {
+      "id": "sv-u1-l10-q6",
+      "type": "audio_listen",
+      "prompt": "Lyssna på essäns slutsats och notera rekommendationen:",
+      "phrase": "Sammanfattningsvis talar övervägande skäl för att en omställning till cirkulär ekonomi inte enbart är en ekologisk nödvändighet utan jämväl en ekonomisk möjlighet för svensk industri.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Cirkulär ekonomi är både en ekologisk nödvändighet och en ekonomisk möjlighet",
+        "Cirkulär ekonomi är en ekologisk nödvändighet men för dyr för industrin",
+        "Cirkulär ekonomi är främst en ekonomisk möjlighet för exportföretag",
+        "Omställningen bör vänta tills tekniken är mogen"
+      ],
+      "correctAnswer": "Cirkulär ekonomi är både en ekologisk nödvändighet och en ekonomisk möjlighet",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Slutsatsen sammanför det ekologiska och det ekonomiska perspektivet i en balanserad syntes."
+    },
+    {
+      "id": "sv-u1-l10-q7",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Resultatet av undersökningen bör emellertid tolkas med viss ___.",
+      "missingWord": "försiktighet",
+      "options": [
+        "försiktighet",
+        "säkerhet",
+        "noggrannhet",
+        "tydlighet"
+      ],
+      "correctAnswer": "försiktighet",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Tolkas med viss försiktighet' är en vanlig akademisk gardering. 'Med viss säkerhet' betyder nästan motsatsen."
+    },
+    {
+      "id": "sv-u1-l10-q8",
+      "type": "matching",
+      "prompt": "Koppla talspråkliga ord till deras skriftspråkliga akademiska synonymer:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Kolla",
+          "english": "Granska / Undersöka"
+        },
+        {
+          "native": "Fatta",
+          "english": "Begripa / Förstå"
+        },
+        {
+          "native": "Grej / Sak",
+          "english": "Aspekt / Företeelse / Fenomen"
+        },
+        {
+          "native": "Jobba med",
+          "english": "Bedriva / Ägna sig åt"
+        }
+      ],
+      "explanation": "Talspråk byts mot skriftspråk: kolla → granska, fatta → förstå, grej → aspekt, jobba med → ägna sig åt."
+    }
+  ]
+}

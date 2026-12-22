@@ -1,0 +1,200 @@
+{
+  "language": "swedish",
+  "unit": "sv-unit-2",
+  "order": 2,
+  "id": "sv-u1-l6",
+  "title": "Lesson 2.2: Workplace Safety & Employee Interaction",
+  "description": "Skyddsombud, sjukanmälan till arbetsgivaren, fika-kulturen på jobbet och modala hjälpverb (måste, bör, ska).",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "sv-u1-l6-q1",
+      "type": "multiple_choice",
+      "prompt": "Vad är ett 'skyddsombud' på en svensk arbetsplats?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "En anställd som valts att bevaka arbetsmiljön och kan stoppa farligt arbete",
+        "Chefen som ansvarar för schemat och lönerna",
+        "Företagshälsovårdens läkare",
+        "En inspektör från Arbetsmiljöverket som gör oanmälda besök"
+      ],
+      "correctAnswer": "En anställd som valts att bevaka arbetsmiljön och kan stoppa farligt arbete",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Skyddsombudet representerar arbetstagarna i arbetsmiljöfrågor och kan enligt Arbetsmiljölagen lägga ett skyddsombudsstopp vid omedelbar fara."
+    },
+    {
+      "id": "sv-u1-l6-q2",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Om du blir sjuk på morgonen ___ du ringa och sjukanmäla dig till din närmaste chef innan passet börjar.",
+      "missingWord": "måste",
+      "options": [
+        "måste",
+        "vill",
+        "fick",
+        "orkade"
+      ],
+      "correctAnswer": "måste",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Måste' uttrycker strikt skyldighet och plikt enligt anställningsavtalet."
+    },
+    {
+      "id": "sv-u1-l6-q3",
+      "type": "scramble",
+      "prompt": "Ordna den svenska fika-frasen till kollegorna i personalrummet:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Ska",
+        "vi",
+        "ta",
+        "en",
+        "gemensam",
+        "fika",
+        "klockan",
+        "tio?"
+      ],
+      "correctTokens": [
+        "Ska",
+        "vi",
+        "ta",
+        "en",
+        "gemensam",
+        "fika",
+        "klockan",
+        "tio?"
+      ],
+      "pairs": [],
+      "explanation": "Fika-pausen klockan 09:30–10:00 är en central social och professionell institution på svenska arbetsplatser."
+    },
+    {
+      "id": "sv-u1-l6-q4",
+      "type": "matching",
+      "prompt": "Para ihop modala hjälpverb med deras modalitetsbetydelse:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Måste",
+          "english": "Nödvändighet och absolut krav"
+        },
+        {
+          "native": "Bör",
+          "english": "Rekommendation och lämplighet"
+        },
+        {
+          "native": "Får",
+          "english": "Tillåtelse och lov"
+        },
+        {
+          "native": "Kan",
+          "english": "Möjlighet eller förmåga"
+        }
+      ],
+      "explanation": "Måste = nödvändighet, bör = rekommendation, får = tillåtelse, kan = möjlighet eller förmåga."
+    },
+    {
+      "id": "sv-u1-l6-q5",
+      "type": "multiple_choice",
+      "prompt": "Vilken funktion fyller den gemensamma förmiddags- och eftermiddagsfikan på svenska arbetsplatser?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Den bygger gemenskap och informella samtal mellan chefer och medarbetare",
+        "Den är en formell möteform med dagordning och protokoll",
+        "Den är bara till för nyanställda",
+        "Den är en lagstadgad rast som arbetsgivaren betalar extra för"
+      ],
+      "correctAnswer": "Den bygger gemenskap och informella samtal mellan chefer och medarbetare",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Fikan i Sverige river hierarkier och är ofta platsen där viktiga idéer och konsensusbeslut formas informellt."
+    },
+    {
+      "id": "sv-u1-l6-q6",
+      "type": "audio_listen",
+      "prompt": "Lyssna på instruktionen från teamledaren och identifiera regeln:",
+      "phrase": "Påminnelse till alla montörer i verkstaden: hörselskydd och skyddsglasögon ska alltid bäras i hall två.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Hörselskydd och skyddsglasögon ska alltid bäras i hall två",
+        "Hörselskydd ska alltid bäras i hall två",
+        "Skyddsglasögon ska bäras i hela verkstaden",
+        "Hörselskydd och skyddshjälm ska bäras i hall två"
+      ],
+      "correctAnswer": "Hörselskydd och skyddsglasögon ska alltid bäras i hall två",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Instruktionen fastställer kravet på personlig skyddsutrustning i hall två."
+    },
+    {
+      "id": "sv-u1-l6-q7",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Från och med dag åtta av sjukperioden krävs ett ___ från läkare.",
+      "missingWord": "läkarintyg",
+      "options": [
+        "läkarintyg",
+        "brev",
+        "kvitto",
+        "betyg"
+      ],
+      "correctAnswer": "läkarintyg",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "I Sverige har man rätt till sjuklön från arbetsgivaren upp till 7 dagar utan läkarintyg; från dag 8 krävs läkarintyg."
+    },
+    {
+      "id": "sv-u1-l6-q8",
+      "type": "matching",
+      "prompt": "Koppla begreppen kring sjukdom och frånvaro till deras innebörd:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Karensavdrag",
+          "english": "Avdrag från sjuklönen för den första sjukdagen (f.d. karensdag)"
+        },
+        {
+          "native": "Sjuklön",
+          "english": "Ersättning (80 %) betald av arbetsgivaren dag 1–14"
+        },
+        {
+          "native": "Sjukpenning",
+          "english": "Ersättning utbetald av Försäkringskassan från dag 15"
+        },
+        {
+          "native": "Friskanmälan",
+          "english": "Meddelande till chefen när man är frisk och återgår i tjänst"
+        }
+      ],
+      "explanation": "Karensavdraget görs på sjuklönen för den första sjukdagen. Arbetsgivaren betalar sjuklön dag 1–14, därefter betalar Försäkringskassan sjukpenning. När man är frisk friskanmäler man sig."
+    }
+  ]
+}

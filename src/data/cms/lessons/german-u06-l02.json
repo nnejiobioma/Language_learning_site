@@ -1,0 +1,200 @@
+{
+  "language": "german",
+  "unit": "de-unit-6",
+  "order": 2,
+  "id": "de-u6-l2",
+  "title": "Lesson 6.2: Das Vorstellungsgespräch (Konjunktiv II)",
+  "description": "Höfliche Bitten und Vorstellungen mit Konjunktiv II (hätte, wäre, würde gern), Stärken präsentieren, Gehalt ansprechen.",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "de-u6-l2-q1",
+      "type": "multiple_choice",
+      "prompt": "Welche Formulierung mit Konjunktiv II drückt im Bewerbungsgespräch eine höfliche Absicht aus?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Ich würde mich sehr freuen, Teil Ihres Teams zu werden.",
+        "Ich freue mich, wenn ich Teil Ihres Teams werde.",
+        "Ich will gern Teil Ihres Teams werden.",
+        "Ich wurde mich sehr freuen, Teil Ihres Teams zu werden."
+      ],
+      "correctAnswer": "Ich würde mich sehr freuen, Teil Ihres Teams zu werden.",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ich würde mich freuen' (Konjunktiv II) klingt höflich und zurückhaltend. 'Ich will' wirkt fordernd, und 'wurde' ist Präteritum, nicht Konjunktiv."
+    },
+    {
+      "id": "de-u6-l2-q2",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Wenn Sie mir die Chance geben, ___ ich meine Fähigkeiten mit vollem Engagement einbringen.",
+      "missingWord": "würde",
+      "options": [
+        "würde",
+        "wird",
+        "wurde",
+        "worden"
+      ],
+      "correctAnswer": "würde",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Konjunktiv II mit 'würde + Infinitiv' für hypothetische Höflichkeit."
+    },
+    {
+      "id": "de-u6-l2-q3",
+      "type": "matching",
+      "prompt": "Ordnen Sie den Indikativ der Konjunktiv II-Form zu:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "ich habe",
+          "english": "ich hätte"
+        },
+        {
+          "native": "ich bin",
+          "english": "ich wäre"
+        },
+        {
+          "native": "ich kann",
+          "english": "ich könnte"
+        },
+        {
+          "native": "ich will / mag",
+          "english": "ich möchte / würde gern"
+        }
+      ],
+      "explanation": "Die wichtigsten Konjunktiv-II-Formen bildet man nicht mit würde: hätte, wäre, könnte, möchte. Für die meisten anderen Verben nimmt man würde + Infinitiv."
+    },
+    {
+      "id": "de-u6-l2-q4",
+      "type": "scramble",
+      "prompt": "Bauen Sie die Rückfrage an den Personalleiter zusammen:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Könnten",
+        "Sie",
+        "mir",
+        "mehr",
+        "über",
+        "die",
+        "Einarbeitungsphase",
+        "erzählen?"
+      ],
+      "correctTokens": [
+        "Könnten",
+        "Sie",
+        "mir",
+        "mehr",
+        "über",
+        "die",
+        "Einarbeitungsphase",
+        "erzählen?"
+      ],
+      "pairs": [],
+      "explanation": "Höfliche Bewerberfrage mit dem Konjunktiv II von können ('Könnten Sie...')."
+    },
+    {
+      "id": "de-u6-l2-q5",
+      "type": "multiple_choice",
+      "prompt": "Wie antwortet man professionell auf die Frage nach den eigenen Schwächen im Vorstellungsgespräch?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Eine echte Schwäche nennen und zeigen, wie man daran arbeitet",
+        "Sagen, dass man keine Schwächen hat",
+        "Eine getarnte Stärke nennen: 'Ich bin zu perfektionistisch'",
+        "Ausweichen und über die eigenen Stärken sprechen"
+      ],
+      "correctAnswer": "Eine echte Schwäche nennen und zeigen, wie man daran arbeitet",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Reflektierte Selbstwahrnehmung und Lernbereitschaft werden im deutschen Berufsleben positiv bewertet."
+    },
+    {
+      "id": "de-u6-l2-q6",
+      "type": "audio_listen",
+      "prompt": "Hören Sie die Frage der Personalleiterin. Worüber möchte sie sprechen?",
+      "phrase": "Kommen wir nun zu Ihren Gehaltsvorstellungen: Welches Bruttojahresgehalt stellen Sie sich vor?",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Über das gewünschte Bruttojahresgehalt",
+        "Über das gewünschte Nettomonatsgehalt",
+        "Über die Zahl der Urlaubstage",
+        "Über den frühesten Eintrittstermin"
+      ],
+      "correctAnswer": "Über das gewünschte Bruttojahresgehalt",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "In Deutschland verhandelt man bei Gehaltsgesprächen traditionell das jährliche 'Bruttogehalt' vor Steuern."
+    },
+    {
+      "id": "de-u6-l2-q7",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Es ___ mir eine große Ehre, für Ihr Unternehmen tätig zu sein.",
+      "missingWord": "wäre",
+      "options": [
+        "wäre",
+        "würde",
+        "wurde",
+        "werde"
+      ],
+      "correctAnswer": "wäre",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Konjunktiv II von sein: 'Es wäre mir eine große Ehre'. 'würde' bräuchte ein zweites Verb (würde … sein), 'wurde' ist Präteritum von werden."
+    },
+    {
+      "id": "de-u6-l2-q8",
+      "type": "matching",
+      "prompt": "Ordnen Sie die Phasen eines Bewerbungsgesprächs zu:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Smalltalk & Begrüßung",
+          "english": "Eisbrecher, angenehme Atmosphäre schaffen"
+        },
+        {
+          "native": "Selbstpräsentation",
+          "english": "Kurze Zusammenfassung des Werdegangs und Erfolge"
+        },
+        {
+          "native": "Fragen zur Stelle",
+          "english": "Aufgabenprofil, Teamstruktur, Arbeitszeiten"
+        },
+        {
+          "native": "Verabschiedung",
+          "english": "Bedanken für das Gespräch, Verbleib vereinbaren"
+        }
+      ],
+      "explanation": "Ein Vorstellungsgespräch folgt meist diesem Ablauf: Smalltalk, Selbstpräsentation, Fragen zur Stelle (auch Ihre eigenen!) und Verabschiedung mit Absprache, wie es weitergeht."
+    }
+  ]
+}

@@ -1,0 +1,194 @@
+{
+  "language": "french",
+  "unit": "fr-unit-23",
+  "order": 1,
+  "id": "fr-u23-l1",
+  "title": "Lesson 1: Philosophical Inquiry & Ethical Dilemmas",
+  "description": "Explore existentialism (Sartre, Camus), bioethics, artificial intelligence governance, and societal paradigms.",
+  "xp": 40,
+  "questions": [
+    {
+      "id": "fr-u23-l1-q1",
+      "type": "matching",
+      "prompt": "Match philosophical concepts with French definitions:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "L'existentialisme (L'existence précède l'essence)",
+          "english": "Existentialism: existence precedes essence (Sartre)"
+        },
+        {
+          "native": "L'éthique déontologique",
+          "english": "Duty-based / deontological ethics"
+        },
+        {
+          "native": "L'aliénation sociale",
+          "english": "Social alienation / estrangement"
+        },
+        {
+          "native": "La quête de sens",
+          "english": "The quest for meaning"
+        }
+      ],
+      "explanation": "'L'existence précède l'essence' (Sartre): we are not born with a fixed nature; we define ourselves by our choices."
+    },
+    {
+      "id": "fr-u23-l1-q2",
+      "type": "multiple_choice",
+      "prompt": "Which author wrote 'L'Étranger' and developed the idea of the absurd?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Albert Camus",
+        "Jean-Paul Sartre",
+        "Simone de Beauvoir",
+        "Michel Foucault"
+      ],
+      "correctAnswer": "Albert Camus",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Camus wrote 'L'Étranger' (1942) and 'Le Mythe de Sisyphe', which explore the absurd. He won the Nobel Prize in 1957."
+    },
+    {
+      "id": "fr-u23-l1-q3",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "« On ne naît pas femme : on le ___. » (Simone de Beauvoir)",
+      "missingWord": "devient",
+      "options": [
+        "devient",
+        "naît",
+        "reste",
+        "sait"
+      ],
+      "correctAnswer": "devient",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "From 'Le Deuxième Sexe' (1949): gender roles are shaped by society, not given at birth."
+    },
+    {
+      "id": "fr-u23-l1-q4",
+      "type": "multiple_choice",
+      "prompt": "What does 'le libre arbitre' mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Free will",
+        "Free trade",
+        "A neutral referee",
+        "Freedom of speech"
+      ],
+      "correctAnswer": "Free will",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Le libre arbitre' is the ability to choose freely. 'Un arbitre' on its own is a referee."
+    },
+    {
+      "id": "fr-u23-l1-q5",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'Moral conscience lets us tell good from evil.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "La",
+        "conscience",
+        "morale",
+        "nous",
+        "permet",
+        "de",
+        "distinguer",
+        "le",
+        "bien",
+        "du",
+        "mal."
+      ],
+      "correctTokens": [
+        "La",
+        "conscience",
+        "morale",
+        "nous",
+        "permet",
+        "de",
+        "distinguer",
+        "le",
+        "bien",
+        "du",
+        "mal."
+      ],
+      "pairs": [],
+      "explanation": "'Distinguer A de B' = to tell A from B. 'Le bien' and 'le mal' are good and evil."
+    },
+    {
+      "id": "fr-u23-l1-q6",
+      "type": "audio_listen",
+      "prompt": "Listen. According to Sartre, what is man condemned to?",
+      "phrase": "Selon Sartre, l'homme est condamné à être libre.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "To be free",
+        "To be alone",
+        "To suffer",
+        "To obey"
+      ],
+      "correctAnswer": "To be free",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "For Sartre, we cannot escape freedom: even refusing to choose is a choice we are responsible for."
+    },
+    {
+      "id": "fr-u23-l1-q7",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Le développement de l'intelligence artificielle ___ de nombreuses questions éthiques.",
+      "missingWord": "soulève",
+      "options": [
+        "soulève",
+        "soulage",
+        "souffle",
+        "soude"
+      ],
+      "correctAnswer": "soulève",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Soulever une question' = to raise a question. 'Soulager' means to relieve."
+    },
+    {
+      "id": "fr-u23-l1-q8",
+      "type": "multiple_choice",
+      "prompt": "Who wrote 'Je pense, donc je suis'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "René Descartes",
+        "Blaise Pascal",
+        "Voltaire",
+        "Montaigne"
+      ],
+      "correctAnswer": "René Descartes",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Descartes, 'Discours de la méthode' (1637). The Latin version is 'Cogito, ergo sum'."
+    }
+  ]
+}

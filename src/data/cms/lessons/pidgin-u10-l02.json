@@ -1,0 +1,437 @@
+{
+  "language": "pidgin",
+  "unit": "p-unit-10",
+  "order": 2,
+  "id": "p-u10-l2",
+  "title": "Lesson 2: Media Pidgin & Translation (BBC & Broadcast Standards)",
+  "description": "Master the art of translating complex socio-political news, legal documents, and theological literature into Nigerian Pidgin (West Africa) Standard.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "p-u10-l2-q1",
+      "type": "multiple_choice",
+      "prompt": "How does standard broadcast Nigerian Pidgin translate 'The news according to the reporter'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'News as reporter talk-am'",
+        "'The reporter news story'",
+        "'Story as reporter spoke'",
+        "'Book of reporter drama'"
+      ],
+      "correctAnswer": "'News as reporter talk-am'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Standard broadcast media reporting: 'News As Reporter Talk-Am'."
+    },
+    {
+      "id": "p-u10-l2-q2",
+      "type": "multiple_choice",
+      "prompt": "How is 'Why is it good for us to read books?' rendered in formal broadcast Pidgin?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'Why E Good Make We Read Books?'",
+        "'The Reasons of Book Reading'",
+        "'Reading Good for Everyone'",
+        "'Make We Know Books'"
+      ],
+      "correctAnswer": "'Why E Good Make We Read Books?'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Formal broadcast headline: 'Why E Good Make We Read Books?' (uses hortative 'make we' + stative 'good')."
+    },
+    {
+      "id": "p-u10-l2-q3",
+      "type": "multiple_choice",
+      "prompt": "How does BBC News Pidgin translate 'The President has signed the Electoral Act Amendment Bill into law'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'President don sign the new election law make e turn law' or 'President don sign the new election law'",
+        "'The presidency signed amendment bills yesterday'",
+        "'Election paper was signed by president'",
+        "'Signing of law happened by leader'"
+      ],
+      "correctAnswer": "'President don sign the new election law make e turn law' or 'President don sign the new election law'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Media Pidgin replaces bureaucratic jargon with clear, forceful aspectual verbs ('don sign the new election law')."
+    },
+    {
+      "id": "p-u10-l2-q4",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: 'Check the different-different parts wey the translation _____ (has).' ",
+      "phrase": "",
+      "sentence": "Check the different-different parts wey the translation ___ (has).",
+      "missingWord": "get",
+      "options": [
+        "get",
+        "hold",
+        "carry",
+        "take"
+      ],
+      "correctAnswer": "get",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Standard broadcast text: 'Check the different parts wey the report get'."
+    },
+    {
+      "id": "p-u10-l2-q5",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: 'Click here to _____ (watch it) now.'",
+      "phrase": "",
+      "sentence": "Click here to ___ (watch it) now.",
+      "missingWord": "Watch-am",
+      "options": [
+        "Watch-am",
+        "Watch it",
+        "See am",
+        "Look it"
+      ],
+      "correctAnswer": "Watch-am",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Standard media video button: 'Watch-am Now'."
+    },
+    {
+      "id": "p-u10-l2-q6",
+      "type": "multiple_choice",
+      "prompt": "In professional journalism, how is 'The Ministry of Health announced that vaccination is free' translated?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'Ministry of Health announce say vaccine na free, nobody go pay'",
+        "'Health people talked about free injections'",
+        "'No money vaccine has come from government'",
+        "'Doctor dem say vaccination is zero naira'"
+      ],
+      "correctAnswer": "'Ministry of Health announce say vaccine na free, nobody go pay'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Broadcaster standard: 'announce say [clause]' translates 'announced that'."
+    },
+    {
+      "id": "p-u10-l2-q7",
+      "type": "multiple_choice",
+      "prompt": "On a Pidgin news site, what does the section 'Tins wey don happen' mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Things that have happened (news and events)",
+        "Things that will happen (forecasts)",
+        "Stories and legends",
+        "Personal diaries"
+      ],
+      "correctAnswer": "Things that have happened (news and events)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Don happen = have happened."
+    },
+    {
+      "id": "p-u10-l2-q8",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: 'Find the clinic wey dey near your _____ (local area).' ",
+      "phrase": "",
+      "sentence": "Find the clinic wey dey near your ___ (local area).",
+      "missingWord": "area",
+      "options": [
+        "area",
+        "corner",
+        "street",
+        "village"
+      ],
+      "correctAnswer": "area",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Standard community health text: 'Find the clinic wey dey near your area'."
+    },
+    {
+      "id": "p-u10-l2-q9",
+      "type": "multiple_choice",
+      "prompt": "How is 'Economic inflation has increased food prices across the country' rendered in journalistic Pidgin?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'High cost of living don make food cost pass before for the whole country'",
+        "'Inflation is beating market women'",
+        "'Money is small and food is big'",
+        "'Chop chop don costly'"
+      ],
+      "correctAnswer": "'High cost of living don make food cost pass before for the whole country'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Combines 'high cost of living' with causative 'make food cost pass before'."
+    },
+    {
+      "id": "p-u10-l2-q10",
+      "type": "multiple_choice",
+      "prompt": "What is the primary translation rule for maintaining dignity and reverence in formal Pidgin literature?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Avoid derogatory vulgarisms, maintain consistent orthography, and use established respectful vocabulary",
+        "Insert as many English words as possible to seem educated",
+        "Translate word-for-word from King James English",
+        "Use emojis instead of nouns"
+      ],
+      "correctAnswer": "Avoid derogatory vulgarisms, maintain consistent orthography, and use established respectful vocabulary",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Standard broadcast and literature establish high standards of respect, clarity, and grammatical precision."
+    },
+    {
+      "id": "p-u10-l2-q11",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: 'As we de report news give people, na e make we be _____ (journalists / news reporters).' ",
+      "phrase": "",
+      "sentence": "As we de report news give people, na e make we be ___ (news reporters).",
+      "missingWord": "news people",
+      "options": [
+        "news people",
+        "market women",
+        "office workers",
+        "taxi drivers"
+      ],
+      "correctAnswer": "news people",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "In broadcast media Pidgin: 'As we de report news give people, na e make we be news people'."
+    },
+    {
+      "id": "p-u10-l2-q12",
+      "type": "multiple_choice",
+      "prompt": "How do you translate: 'We do all our work as one united people'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'We de do all our thing as one people'",
+        "'All our thing is one doing'",
+        "'United we are working together'",
+        "'One person does the work'"
+      ],
+      "correctAnswer": "'We de do all our thing as one people'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Standard literary text: 'even so, we de do all our thing as one people'."
+    },
+    {
+      "id": "p-u10-l2-q13",
+      "type": "multiple_choice",
+      "prompt": "How does BBC News Pidgin typically report breaking sports news like 'Nigeria qualified for the World Cup'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'Super Eagles don qualify for World Cup after dem beat their opponent'",
+        "'Football players of Nigeria are going to international stadium'",
+        "'Ball entered inside net for qualification'",
+        "'World Cup invites Nigeria by letter'"
+      ],
+      "correctAnswer": "'Super Eagles don qualify for World Cup after dem beat their opponent'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Concise, vibrant reporting: 'Super Eagles don qualify...'."
+    },
+    {
+      "id": "p-u10-l2-q14",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: 'The documentary make the history dey _____ (real) to us.' ",
+      "phrase": "",
+      "sentence": "The documentary make the history dey ___ (real) to us.",
+      "missingWord": "real",
+      "options": [
+        "real",
+        "true",
+        "clear",
+        "near"
+      ],
+      "correctAnswer": "real",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Standard media documentary text: 'make the history dey real to us'."
+    },
+    {
+      "id": "p-u10-l2-q15",
+      "type": "scramble",
+      "prompt": "Arrange the words to say: 'Why is it good for us to read books?'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Read",
+        "E",
+        "Books?",
+        "Make",
+        "We",
+        "Good",
+        "Why"
+      ],
+      "correctTokens": [
+        "Why",
+        "E",
+        "Good",
+        "Make",
+        "We",
+        "Read",
+        "Books?"
+      ],
+      "pairs": [],
+      "explanation": "Broadcast article title: 'Why E Good Make We Read Books?'."
+    },
+    {
+      "id": "p-u10-l2-q16",
+      "type": "scramble",
+      "prompt": "Arrange the words to say: 'Things that we can use to learn online.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Things",
+        "Fit",
+        "Learn",
+        "Wey",
+        "We",
+        "Online",
+        "Use"
+      ],
+      "correctTokens": [
+        "Things",
+        "Wey",
+        "We",
+        "Fit",
+        "Use",
+        "Learn",
+        "Online"
+      ],
+      "pairs": [],
+      "explanation": "Educational portal category: 'Things Wey We Fit Use Learn Online'."
+    },
+    {
+      "id": "p-u10-l2-q17",
+      "type": "matching",
+      "prompt": "Match the formal media headline to its Standard English meaning:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "News and current events",
+          "english": "Things wey don happen"
+        },
+        {
+          "native": "Why we should read books",
+          "english": "Why e good make we read books?"
+        },
+        {
+          "native": "The report according to reporter",
+          "english": "News as reporter talk-am"
+        },
+        {
+          "native": "Stream the video presentation",
+          "english": "Watch-am now"
+        }
+      ],
+      "explanation": "Official broadcast journalism terminology."
+    },
+    {
+      "id": "p-u10-l2-q18",
+      "type": "matching",
+      "prompt": "Match the news broadcast topic with its standard Pidgin phrasing:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Doctor dem advise make people wash hand",
+          "english": "Health announcement"
+        },
+        {
+          "native": "Inflation don make food cost pass before",
+          "english": "Economic report"
+        },
+        {
+          "native": "INEC don release final list of candidates",
+          "english": "Election update"
+        },
+        {
+          "native": "Heavy rain go fall for coastal areas",
+          "english": "Weather advisory"
+        }
+      ],
+      "explanation": "Broadcast journalistic registers across domains."
+    },
+    {
+      "id": "p-u10-l2-q19",
+      "type": "audio_listen",
+      "prompt": "Listen: 'For this library, we get research materials and you fit use-am for study.' What is available?",
+      "phrase": "For this library, we get research materials and you fit use-am for study.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Research materials you can use for study",
+        "Only music to download",
+        "Books for sale",
+        "Nothing for study"
+      ],
+      "correctAnswer": "Research materials you can use for study",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Use-am = use it (the -am ending is the object 'it')."
+    },
+    {
+      "id": "p-u10-l2-q20",
+      "type": "audio_listen",
+      "prompt": "Listen to the audio text: 'We de do everything wey we fit do to support our community.' What commitment is expressed?",
+      "phrase": "We de do everything wey we fit do to support our community.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Doing everything possible to support the local community",
+        "Traveling to foreign countries every week",
+        "Disregarding community welfare in business",
+        "Building statues in the town center"
+      ],
+      "correctAnswer": "Doing everything possible to support the local community",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Civic community statement: 'We de do everything wey we fit do to support our community'."
+    }
+  ]
+}

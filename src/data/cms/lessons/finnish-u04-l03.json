@@ -1,0 +1,127 @@
+{
+  "language": "finnish",
+  "unit": "fi-unit-4",
+  "order": 3,
+  "id": "fi-u4-l3",
+  "title": "Lesson 3: Healthcare, Symptoms & Doctor Appointments",
+  "description": "Explain illness, describe body aches, and consult a doctor or pharmacist.",
+  "xp": 35,
+  "questions": [
+    {
+      "id": "fi-u4-l3-q1",
+      "type": "multiple_choice",
+      "prompt": "How do you say 'My head hurts' (I have a headache) in Finnish?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Päätäni särkee",
+        "Pääni on kylmä",
+        "Minulla on jalka",
+        "Pää puhuu"
+      ],
+      "correctAnswer": "Päätäni särkee",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Päätä särkee' or 'Päätäni särkee' uses partitive for the aching body part."
+    },
+    {
+      "id": "fi-u4-l3-q2",
+      "type": "matching",
+      "prompt": "Match health symptoms:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Kuume",
+          "english": "Fever"
+        },
+        {
+          "native": "Yskä",
+          "english": "Cough"
+        },
+        {
+          "native": "Kurkkukipu",
+          "english": "Sore throat"
+        },
+        {
+          "native": "Nuha",
+          "english": "Runny nose / Cold"
+        }
+      ],
+      "explanation": "kuume (fever), yskä (cough), kurkkukipu (sore throat), nuha (runny nose)."
+    },
+    {
+      "id": "fi-u4-l3-q3",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Haluaisin varata ajan ___ (to the doctor).",
+      "missingWord": "lääkärille",
+      "options": [
+        "lääkärille",
+        "lääkäriin",
+        "lääkäristä",
+        "lääkäri"
+      ],
+      "correctAnswer": "lääkärille",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Allative case '-lle' is used when booking an appointment with a person/professional."
+    },
+    {
+      "id": "fi-u4-l3-q4",
+      "type": "scramble",
+      "prompt": "Assemble: 'Take this medicine three times a day'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Ota",
+        "tätä",
+        "lääkettä",
+        "kolme",
+        "kertaa",
+        "päivässä"
+      ],
+      "correctTokens": [
+        "Ota",
+        "tätä",
+        "lääkettä",
+        "kolme",
+        "kertaa",
+        "päivässä"
+      ],
+      "pairs": [],
+      "explanation": "'Päivässä' = per day (inessive frequency)."
+    },
+    {
+      "id": "fi-u4-l3-q5",
+      "type": "audio_listen",
+      "prompt": "Listen to the well-wish and select what it means:",
+      "phrase": "Parane pian!",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Get well soon!",
+        "Have a nice trip!",
+        "Good luck!",
+        "See you soon!"
+      ],
+      "correctAnswer": "Get well soon!",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Parane pian!' means 'Get well soon!'."
+    }
+  ]
+}

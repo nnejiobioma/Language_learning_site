@@ -1,0 +1,196 @@
+{
+  "language": "german",
+  "unit": "de-unit-2",
+  "order": 2,
+  "id": "de-u2-l2",
+  "title": "Lesson 2.2: Was kostet das? (Akkusativ & Negation)",
+  "description": "The accusative (den Apfel, einen Kaffee) and saying no with 'kein' and 'nicht'.",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "de-u2-l2-q1",
+      "type": "multiple_choice",
+      "prompt": "Which article changes in the accusative singular?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Only the masculine one: der → den, ein → einen",
+        "All of them: masculine, feminine and neuter",
+        "Only the feminine one: die → der",
+        "None of them"
+      ],
+      "correctAnswer": "Only the masculine one: der → den, ein → einen",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "In the accusative (the direct object) only masculine changes: 'Ich nehme den Apfel / einen Apfel.' die, das, eine and ein stay the same."
+    },
+    {
+      "id": "de-u2-l2-q2",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Ich nehme ___ Apfel und ein Brötchen.",
+      "missingWord": "den",
+      "options": [
+        "den",
+        "der",
+        "dem",
+        "des"
+      ],
+      "correctAnswer": "den",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'der Apfel' is masculine and it's the object of 'nehmen', so it becomes 'den Apfel'."
+    },
+    {
+      "id": "de-u2-l2-q3",
+      "type": "matching",
+      "prompt": "Match each sentence with the missing word (accusative):",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Ich kaufe ___ Tisch. (der Tisch)",
+          "english": "einen"
+        },
+        {
+          "native": "Ich kaufe ___ Lampe. (die Lampe)",
+          "english": "eine"
+        },
+        {
+          "native": "Ich kaufe ___ Buch. (das Buch)",
+          "english": "ein"
+        },
+        {
+          "native": "Ich habe ___ Äpfel. (Plural)",
+          "english": "keine"
+        }
+      ],
+      "explanation": "Accusative of 'ein': einen (masculine), eine (feminine), ein (neuter). There is no plural of 'ein'; the negative is 'keine'."
+    },
+    {
+      "id": "de-u2-l2-q4",
+      "type": "scramble",
+      "prompt": "Put the words in order (the object is in the accusative):",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Möchten",
+        "Sie",
+        "einen",
+        "heißen",
+        "Kaffee",
+        "trinken?"
+      ],
+      "correctTokens": [
+        "Möchten",
+        "Sie",
+        "einen",
+        "heißen",
+        "Kaffee",
+        "trinken?"
+      ],
+      "pairs": [],
+      "explanation": "'Möchten Sie einen heißen Kaffee trinken?' = Would you like a hot coffee? 'der Kaffee' is masculine, so 'einen heißen Kaffee'."
+    },
+    {
+      "id": "de-u2-l2-q5",
+      "type": "multiple_choice",
+      "prompt": "When do you use 'kein/keine' instead of 'nicht'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "With nouns that have 'ein' or no article",
+        "Always before verbs and adjectives",
+        "Only with people’s names",
+        "Only in questions"
+      ],
+      "correctAnswer": "With nouns that have 'ein' or no article",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'kein' negates nouns: 'Ich habe keine Zeit', 'Das ist kein Problem'. 'nicht' negates verbs, adjectives and nouns with der/die/das."
+    },
+    {
+      "id": "de-u2-l2-q6",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Haben Sie Orangensaft? — Nein, leider haben wir ___ Saft mehr.",
+      "missingWord": "keinen",
+      "options": [
+        "keinen",
+        "nicht",
+        "kein",
+        "keine"
+      ],
+      "correctAnswer": "keinen",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'der Saft' is masculine and it's the object, so 'no juice' = 'keinen Saft'."
+    },
+    {
+      "id": "de-u2-l2-q7",
+      "type": "audio_listen",
+      "prompt": "Listen to the order in the café. What does the customer order?",
+      "phrase": "Ich möchte bitte ein Stück Käsekuchen und einen schwarzen Tee.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "A piece of cheesecake and a black tea",
+        "A piece of apple cake and a black tea",
+        "A piece of cheesecake and a coffee",
+        "Two pieces of cheesecake"
+      ],
+      "correctAnswer": "A piece of cheesecake and a black tea",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'ein Stück Käsekuchen und einen schwarzen Tee' = a piece of cheesecake and a black tea."
+    },
+    {
+      "id": "de-u2-l2-q8",
+      "type": "matching",
+      "prompt": "Match each sentence start with its negative ending:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Ich trinke …",
+          "english": "keinen Alkohol."
+        },
+        {
+          "native": "Die Suppe ist …",
+          "english": "nicht heiß."
+        },
+        {
+          "native": "Er kommt heute …",
+          "english": "nicht."
+        },
+        {
+          "native": "Wir haben …",
+          "english": "keine Kinder."
+        }
+      ],
+      "explanation": "'kein(en/e)' for nouns (keinen Alkohol, keine Kinder); 'nicht' for adjectives and verbs (nicht heiß, kommt nicht)."
+    }
+  ]
+}

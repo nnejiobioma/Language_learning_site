@@ -1,0 +1,472 @@
+{
+  "language": "finnish",
+  "unit": "fi-unit-1",
+  "order": 7,
+  "id": "fi-u1-l4",
+  "title": "Lesson 7: Describing Things",
+  "description": "Use descriptive adjectives: size, age, aesthetics, temperature, colors, and quality.",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "fi-l4-q1",
+      "type": "multiple_choice",
+      "prompt": "What does 'kaunis' mean in Finnish?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Beautiful",
+        "Cold",
+        "Small",
+        "Old"
+      ],
+      "correctAnswer": "Beautiful",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Kaunis' means beautiful or lovely."
+    },
+    {
+      "id": "fi-l4-q2",
+      "type": "matching",
+      "prompt": "Match Finnish descriptive opposites:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Iso",
+          "english": "Big"
+        },
+        {
+          "native": "Pieni",
+          "english": "Small"
+        },
+        {
+          "native": "Uusi",
+          "english": "New"
+        },
+        {
+          "native": "Vanha",
+          "english": "Old"
+        }
+      ],
+      "explanation": "Two pairs of opposites: iso–pieni (big–small) and uusi–vanha (new–old)."
+    },
+    {
+      "id": "fi-l4-q3",
+      "type": "audio_listen",
+      "prompt": "Listen to the word and select what it means:",
+      "phrase": "Kylmä",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Cold",
+        "Hot",
+        "New",
+        "Big"
+      ],
+      "correctAnswer": "Cold",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Kylmä' means cold. 'Kuuma' means hot."
+    },
+    {
+      "id": "fi-l4-q4",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'Our car is new and red.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Meidän",
+        "auto",
+        "on",
+        "uusi",
+        "ja",
+        "punainen."
+      ],
+      "correctTokens": [
+        "Meidän",
+        "auto",
+        "on",
+        "uusi",
+        "ja",
+        "punainen."
+      ],
+      "pairs": [],
+      "explanation": "Adjectives after 'on' describe the subject: auto on uusi."
+    },
+    {
+      "id": "fi-l4-q5",
+      "type": "multiple_choice",
+      "prompt": "What does 'kuuma' mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Hot",
+        "Cold",
+        "Warm",
+        "Dark"
+      ],
+      "correctAnswer": "Hot",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Kuuma' means hot (e.g., 'kuuma sauna' = hot sauna)."
+    },
+    {
+      "id": "fi-l4-q6",
+      "type": "matching",
+      "prompt": "Match speed and difficulty adjectives:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Nopea",
+          "english": "Fast"
+        },
+        {
+          "native": "Hidas",
+          "english": "Slow"
+        },
+        {
+          "native": "Helppo",
+          "english": "Easy"
+        },
+        {
+          "native": "Vaikea",
+          "english": "Difficult"
+        }
+      ],
+      "explanation": "Opposites: nopea–hidas (fast–slow), helppo–vaikea (easy–difficult)."
+    },
+    {
+      "id": "fi-l4-q7",
+      "type": "audio_listen",
+      "prompt": "Listen to the word and select what it means:",
+      "phrase": "Kallis",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Expensive",
+        "Cheap",
+        "Free",
+        "New"
+      ],
+      "correctAnswer": "Expensive",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Kallis' means expensive."
+    },
+    {
+      "id": "fi-l4-q8",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Tämä kirja on hyvin ___.",
+      "missingWord": "mielenkiintoinen",
+      "options": [
+        "mielenkiintoinen",
+        "kylmä",
+        "kuuma",
+        "nopea"
+      ],
+      "correctAnswer": "mielenkiintoinen",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Mielenkiintoinen' means interesting."
+    },
+    {
+      "id": "fi-l4-q9",
+      "type": "multiple_choice",
+      "prompt": "What is the opposite of 'kallis' (expensive)?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Halpa",
+        "Iso",
+        "Uusi",
+        "Vaikea"
+      ],
+      "correctAnswer": "Halpa",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Halpa' means cheap or inexpensive."
+    },
+    {
+      "id": "fi-l4-q10",
+      "type": "matching",
+      "prompt": "Match the adjectives:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Kaunis",
+          "english": "Beautiful"
+        },
+        {
+          "native": "Ruma",
+          "english": "Ugly"
+        },
+        {
+          "native": "Kuuma",
+          "english": "Hot"
+        },
+        {
+          "native": "Kylmä",
+          "english": "Cold"
+        }
+      ],
+      "explanation": "Two pairs of opposites: kaunis–ruma and kuuma–kylmä."
+    },
+    {
+      "id": "fi-l4-q11",
+      "type": "audio_listen",
+      "prompt": "Listen to the word and select what it means:",
+      "phrase": "Valkoinen",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "White",
+        "Black",
+        "Grey",
+        "Blue"
+      ],
+      "correctAnswer": "White",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Valkoinen' means white."
+    },
+    {
+      "id": "fi-l4-q12",
+      "type": "scramble",
+      "prompt": "Assemble: 'The house is very big'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Talo",
+        "on",
+        "hyvin",
+        "iso",
+        "pieni"
+      ],
+      "correctTokens": [
+        "Talo",
+        "on",
+        "hyvin",
+        "iso"
+      ],
+      "pairs": [],
+      "explanation": "'Hyvin' means 'very' ('Talo on hyvin iso')."
+    },
+    {
+      "id": "fi-l4-q13",
+      "type": "multiple_choice",
+      "prompt": "What color is 'musta'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Black",
+        "White",
+        "Red",
+        "Brown"
+      ],
+      "correctAnswer": "Black",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Musta' means black (e.g., 'musta kahvi' = black coffee)."
+    },
+    {
+      "id": "fi-l4-q14",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Kahvi on liian ___.",
+      "missingWord": "kuumaa",
+      "options": [
+        "kuumaa",
+        "kuumassa",
+        "kuumalle",
+        "kuumasta"
+      ],
+      "correctAnswer": "kuumaa",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Coffee is a substance, so the adjective takes the partitive: Kahvi on kuumaa."
+    },
+    {
+      "id": "fi-l4-q15",
+      "type": "matching",
+      "prompt": "Match physical dimension adjectives:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Pitkä",
+          "english": "Long / Tall"
+        },
+        {
+          "native": "Lyhyt",
+          "english": "Short"
+        },
+        {
+          "native": "Painava",
+          "english": "Heavy"
+        },
+        {
+          "native": "Kevyt",
+          "english": "Light (weight)"
+        }
+      ],
+      "explanation": "pitkä (long/tall), lyhyt (short), painava (heavy), kevyt (light)."
+    },
+    {
+      "id": "fi-l4-q16",
+      "type": "audio_listen",
+      "prompt": "Listen to the word and select what it means:",
+      "phrase": "Makea",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Sweet",
+        "Sour",
+        "Bitter",
+        "Salty"
+      ],
+      "correctAnswer": "Sweet",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Makea' means sweet."
+    },
+    {
+      "id": "fi-l4-q17",
+      "type": "multiple_choice",
+      "prompt": "What does 'hiljainen' mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Quiet / Silent",
+        "Noisy",
+        "Crowded",
+        "Busy"
+      ],
+      "correctAnswer": "Quiet / Silent",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Hiljainen' means quiet or silent."
+    },
+    {
+      "id": "fi-l4-q18",
+      "type": "scramble",
+      "prompt": "Assemble: 'The weather is warm today'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Ilma",
+        "on",
+        "tänään",
+        "lämmin",
+        "kylmä"
+      ],
+      "correctTokens": [
+        "Ilma",
+        "on",
+        "tänään",
+        "lämmin"
+      ],
+      "pairs": [],
+      "explanation": "'Ilma on tänään lämmin' means 'The weather is warm today'."
+    },
+    {
+      "id": "fi-l4-q19",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Tämä tehtävä on ___. Se ei ole vaikea.",
+      "missingWord": "helppo",
+      "options": [
+        "helppo",
+        "kallis",
+        "kylmä",
+        "pitkä"
+      ],
+      "correctAnswer": "helppo",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Helppo = easy, the opposite of vaikea (difficult)."
+    },
+    {
+      "id": "fi-l4-q20",
+      "type": "matching",
+      "prompt": "Match environment adjectives:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Puhdas",
+          "english": "Clean"
+        },
+        {
+          "native": "Likainen",
+          "english": "Dirty"
+        },
+        {
+          "native": "Valoisa",
+          "english": "Bright"
+        },
+        {
+          "native": "Pimeä",
+          "english": "Dark"
+        }
+      ],
+      "explanation": "Opposites: puhdas–likainen (clean–dirty), valoisa–pimeä (bright–dark)."
+    }
+  ]
+}

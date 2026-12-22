@@ -1,0 +1,465 @@
+{
+  "language": "french",
+  "unit": "fr-unit-2",
+  "order": 3,
+  "id": "fr-u2-l3",
+  "title": "Lesson 3: Professions & Work",
+  "description": "Talk about occupations, workplace environments, and master the no-article rule with jobs.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "fr-u2-l3-q1",
+      "type": "multiple_choice",
+      "prompt": "In French, what is the grammatical rule when stating your profession with 'être'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Do NOT use an article (say 'Je suis médecin', NOT 'Je suis un médecin')",
+        "Always use a definite article ('Je suis le médecin')",
+        "Always use an indefinite article ('Je suis un médecin')",
+        "Professions cannot be used with être"
+      ],
+      "correctAnswer": "Do NOT use an article (say 'Je suis médecin', NOT 'Je suis un médecin')",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "French omits the article when stating professions directly after être: 'Je suis avocat'."
+    },
+    {
+      "id": "fr-u2-l3-q2",
+      "type": "matching",
+      "prompt": "Match masculine and feminine professions:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "un infirmier",
+          "english": "une infirmière (nurse)"
+        },
+        {
+          "native": "un boulanger",
+          "english": "une boulangère (baker)"
+        },
+        {
+          "native": "un cuisinier",
+          "english": "une cuisinière (cook/chef)"
+        },
+        {
+          "native": "un enseignant",
+          "english": "une enseignante (teacher)"
+        }
+      ],
+      "explanation": "Many jobs have a feminine form: -ier → -ière (infirmière), -er → -ère (boulangère), and -ant → -ante (enseignante)."
+    },
+    {
+      "id": "fr-u2-l3-q3",
+      "type": "audio_listen",
+      "prompt": "Listen to the sentence. What is her profession?",
+      "phrase": "Elle est avocate.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Lawyer (female)",
+        "Doctor",
+        "Architect",
+        "Accountant"
+      ],
+      "correctAnswer": "Lawyer (female)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Avocate' is a female lawyer (masculine: 'avocat')."
+    },
+    {
+      "id": "fr-u2-l3-q4",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Mon père travaille à l'hôpital, il est ___.",
+      "missingWord": "médecin",
+      "options": [
+        "médecin",
+        "boulanger",
+        "étudiant",
+        "chanteur"
+      ],
+      "correctAnswer": "médecin",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Someone working at a hospital is a 'médecin' (doctor)."
+    },
+    {
+      "id": "fr-u2-l3-q5",
+      "type": "matching",
+      "prompt": "Match common professions with their English meaning:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Ingénieur",
+          "english": "Engineer"
+        },
+        {
+          "native": "Journaliste",
+          "english": "Journalist"
+        },
+        {
+          "native": "Artiste",
+          "english": "Artist"
+        },
+        {
+          "native": "Comptable",
+          "english": "Accountant"
+        }
+      ],
+      "explanation": "Words ending in -e, like journaliste, artiste and comptable, are the same for men and women: un/une journaliste."
+    },
+    {
+      "id": "fr-u2-l3-q6",
+      "type": "multiple_choice",
+      "prompt": "How do you ask 'What is your job / What do you do for a living?' in polite French?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Que faites-vous dans la vie ?",
+        "Qu'est-ce que vous faites ce soir ?",
+        "Où allez-vous ce soir ?",
+        "Comment allez-vous au travail ?"
+      ],
+      "correctAnswer": "Que faites-vous dans la vie ?",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Que faites-vous dans la vie ?' translates to 'What do you do in life?'."
+    },
+    {
+      "id": "fr-u2-l3-q7",
+      "type": "audio_listen",
+      "prompt": "What is the speaker's status?",
+      "phrase": "Je suis étudiant à l'université.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "University student",
+        "University professor",
+        "High school janitor",
+        "Company director"
+      ],
+      "correctAnswer": "University student",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Je suis étudiant à l'université' means 'I am a university student'."
+    },
+    {
+      "id": "fr-u2-l3-q8",
+      "type": "scramble",
+      "prompt": "Assemble: 'Il travaille dans un bureau'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Il",
+        "travaille",
+        "dans",
+        "un",
+        "bureau"
+      ],
+      "correctTokens": [
+        "Il",
+        "travaille",
+        "dans",
+        "un",
+        "bureau"
+      ],
+      "pairs": [],
+      "explanation": "'Il travaille dans un bureau' means 'He works in an office'."
+    },
+    {
+      "id": "fr-u2-l3-q9",
+      "type": "matching",
+      "prompt": "Match workplace locations:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Dans une école",
+          "english": "In a school"
+        },
+        {
+          "native": "Dans un restaurant",
+          "english": "In a restaurant"
+        },
+        {
+          "native": "Dans une entreprise",
+          "english": "In a company / firm"
+        },
+        {
+          "native": "En télétravail",
+          "english": "Working remotely / from home"
+        }
+      ],
+      "explanation": "'Dans une école', 'dans un restaurant': 'dans' + article for a place. 'En télétravail' has no article."
+    },
+    {
+      "id": "fr-u2-l3-q10",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Elle prépare le pain dans la boulangerie, elle est ___.",
+      "missingWord": "boulangère",
+      "options": [
+        "boulangère",
+        "serveuse",
+        "médecin",
+        "avocate"
+      ],
+      "correctAnswer": "boulangère",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "A woman who bakes and sells bread is a 'boulangère'."
+    },
+    {
+      "id": "fr-u2-l3-q11",
+      "type": "multiple_choice",
+      "prompt": "What is the feminine form of 'directeur' (director/manager)?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "directrice",
+        "directeuse",
+        "directeure",
+        "directore"
+      ],
+      "correctAnswer": "directrice",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Nouns ending in -teur often become -trice: 'directrice', 'actrice'."
+    },
+    {
+      "id": "fr-u2-l3-q12",
+      "type": "audio_listen",
+      "prompt": "Listen to the phrase. What is the brother's profession?",
+      "phrase": "Mon frère est pharmacien.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Pharmacist",
+        "Physician",
+        "Farmer",
+        "Photographer"
+      ],
+      "correctAnswer": "Pharmacist",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Pharmacien' is a pharmacist (feminine: 'pharmacienne')."
+    },
+    {
+      "id": "fr-u2-l3-q13",
+      "type": "matching",
+      "prompt": "Match service professions with English:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "un serveur / une serveuse",
+          "english": "waiter / waitress"
+        },
+        {
+          "native": "un coiffeur / une coiffeuse",
+          "english": "hairdresser / barber"
+        },
+        {
+          "native": "un vendeur / une vendeuse",
+          "english": "salesperson / shop clerk"
+        },
+        {
+          "native": "un policier / une policière",
+          "english": "police officer"
+        }
+      ],
+      "explanation": "-eur often becomes -euse for women: serveur → serveuse, coiffeur → coiffeuse, vendeur → vendeuse."
+    },
+    {
+      "id": "fr-u2-l3-q14",
+      "type": "scramble",
+      "prompt": "Assemble: 'Quel est votre métier ?' (What is your occupation?)",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Quel",
+        "est",
+        "votre",
+        "métier",
+        "?"
+      ],
+      "correctTokens": [
+        "Quel",
+        "est",
+        "votre",
+        "métier",
+        "?"
+      ],
+      "pairs": [],
+      "explanation": "'Quel est votre métier ?' asks for someone's occupation."
+    },
+    {
+      "id": "fr-u2-l3-q15",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Je cherche du ___ depuis deux mois. (I am looking for work)",
+      "missingWord": "travail",
+      "options": [
+        "travail",
+        "métier",
+        "poste",
+        "profession"
+      ],
+      "correctAnswer": "travail",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Chercher du travail' is the standard expression for job hunting."
+    },
+    {
+      "id": "fr-u2-l3-q16",
+      "type": "multiple_choice",
+      "prompt": "How do you say 'She is retired' in French?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Elle est à la retraite / retraitée",
+        "Elle est fatiguée",
+        "Elle est au chômage",
+        "Elle est en vacances"
+      ],
+      "correctAnswer": "Elle est à la retraite / retraitée",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Être à la retraite' means to be retired."
+    },
+    {
+      "id": "fr-u2-l3-q17",
+      "type": "audio_listen",
+      "prompt": "Listen to the phrase. What is his employment situation?",
+      "phrase": "Il est au chômage.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "He is currently unemployed",
+        "He works full time",
+        "He received a promotion",
+        "He is on sick leave"
+      ],
+      "correctAnswer": "He is currently unemployed",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Être au chômage' means to be unemployed."
+    },
+    {
+      "id": "fr-u2-l3-q18",
+      "type": "matching",
+      "prompt": "Match employment terms:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Un contrat de travail",
+          "english": "Employment contract"
+        },
+        {
+          "native": "Le salaire",
+          "english": "Salary / Wage"
+        },
+        {
+          "native": "Un collègue",
+          "english": "A colleague / Coworker"
+        },
+        {
+          "native": "L'employeur",
+          "english": "The employer / Boss"
+        }
+      ],
+      "explanation": "'Le salaire' is your pay; 'un collègue' / 'une collègue' is the same word for men and women."
+    },
+    {
+      "id": "fr-u2-l3-q19",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Sophie adore dessiner, elle veut être ___.",
+      "missingWord": "architecte",
+      "options": [
+        "architecte",
+        "comptable",
+        "boulangère",
+        "serveuse"
+      ],
+      "correctAnswer": "architecte",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Someone who loves drawing and designing structures wants to be an 'architecte'."
+    },
+    {
+      "id": "fr-u2-l3-q20",
+      "type": "multiple_choice",
+      "prompt": "Which pair correctly matches masculine and feminine forms?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "un musicien / une musicienne",
+        "un musicien / une musiciene",
+        "un musicien / une musicie",
+        "un musicien / une musicia"
+      ],
+      "correctAnswer": "un musicien / une musicienne",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Words ending in -ien double the 'n' and add 'e': 'musicien' -> 'musicienne'."
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "language": "japanese",
+  "unit": "ja-unit-1",
+  "order": 1,
+  "id": "ja-u1-l1",
+  "title": "Lesson 1.1: 自己紹介と教室の日本語 (Self-Introductions & Basic Particles)",
+  "description": "Polite です/ます, the topic particle は, the object particle を and everyday greetings.",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "ja-u1-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "In 私は田中です (I am Tanaka), how is the particle は pronounced, and what does it do?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "It's said 'wa' and marks the topic",
+        "It's said 'ha' and marks the object",
+        "It's said 'wa' and marks the object",
+        "It's said 'ha' and marks the topic"
+      ],
+      "correctAnswer": "It's said 'wa' and marks the topic",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "The character は is normally 'ha', but as a particle it is pronounced 'wa'. It marks the topic: 'As for me, (I) am Tanaka'."
+    },
+    {
+      "id": "ja-u1-l1-q2",
+      "type": "fill_blank",
+      "prompt": "Choose the verb: 'I'm Smith. I came from America.'",
+      "phrase": "",
+      "sentence": "初めまして、スミスです。アメリカから ___。よろしくお願いします。",
+      "missingWord": "来ました",
+      "options": [
+        "来ました",
+        "行きます",
+        "帰ります",
+        "います"
+      ],
+      "correctAnswer": "来ました",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "〜から来ました (kimashita) = I came from… It is the usual way to say where you are from."
+    },
+    {
+      "id": "ja-u1-l1-q3",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'I study Japanese at the library every morning.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "私は",
+        "毎朝",
+        "図書館で",
+        "日本語を",
+        "勉強します。"
+      ],
+      "correctTokens": [
+        "私は",
+        "毎朝",
+        "図書館で",
+        "日本語を",
+        "勉強します。"
+      ],
+      "pairs": [],
+      "explanation": "Japanese order: topic (私は) + time (毎朝) + place (図書館で) + object (日本語を) + verb (勉強します). The verb always comes last."
+    },
+    {
+      "id": "ja-u1-l1-q4",
+      "type": "matching",
+      "prompt": "Match each greeting with its meaning:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "おはようございます",
+          "english": "Good morning (Polite)"
+        },
+        {
+          "native": "こんにちは",
+          "english": "Hello / Good afternoon"
+        },
+        {
+          "native": "こんばんは",
+          "english": "Good evening"
+        },
+        {
+          "native": "失礼します",
+          "english": "Excuse me / Goodbye (Formal)"
+        }
+      ],
+      "explanation": "おはようございます (morning), こんにちは (daytime), こんばんは (evening). 失礼します is said when entering or leaving a room politely."
+    },
+    {
+      "id": "ja-u1-l1-q5",
+      "type": "audio_listen",
+      "prompt": "Listen. When would you say this?",
+      "phrase": "はじめまして、どうぞよろしくおねがいします。",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "When meeting someone for the first time",
+        "When calling a waiter",
+        "When going to bed",
+        "When getting off a train"
+      ],
+      "correctAnswer": "When meeting someone for the first time",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "はじめまして = nice to meet you (first meeting). どうぞよろしくお願いします = I look forward to getting to know you."
+    },
+    {
+      "id": "ja-u1-l1-q6",
+      "type": "multiple_choice",
+      "prompt": "What does を do in 水を飲みます (I drink water)?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "It marks the object of the verb (what is drunk)",
+        "It marks the place of the action",
+        "It marks the time of the action",
+        "It marks the topic"
+      ],
+      "correctAnswer": "It marks the object of the verb (what is drunk)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "を (pronounced o) marks the direct object: パンを食べます (eat bread), 本を読みます (read a book)."
+    },
+    {
+      "id": "ja-u1-l1-q7",
+      "type": "fill_blank",
+      "prompt": "Choose 'whose': 'Whose dictionary is that?'",
+      "phrase": "",
+      "sentence": "それは ___ の辞書ですか？",
+      "missingWord": "だれ",
+      "options": [
+        "だれ",
+        "どこ",
+        "いつ",
+        "なん"
+      ],
+      "correctAnswer": "だれ",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "だれ = who; だれの = whose. どこ = where, いつ = when, なん = what."
+    },
+    {
+      "id": "ja-u1-l1-q8",
+      "type": "audio_listen",
+      "prompt": "Listen to the question. Choose the best answer.",
+      "phrase": "すみません、おなまえは？",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "ケンジです。どうぞよろしく。",
+        "午後三時です。",
+        "東京に行きます。",
+        "アメリカから来ました。"
+      ],
+      "correctAnswer": "ケンジです。どうぞよろしく。",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "お名前は？ = And your name? The answer gives a name: ケンジです (I am Kenji)."
+    }
+  ]
+}

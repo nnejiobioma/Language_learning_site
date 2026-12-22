@@ -1,0 +1,478 @@
+{
+  "language": "igbo",
+  "unit": "ig-unit-13",
+  "order": 1,
+  "id": "ig-u13-l1",
+  "title": "Lesson 1: Omenala Igbo, Emume Iri Ji na Ọjị (Igbo Heritage & Institutions)",
+  "description": "Explore sacred rites of passage, title-taking (Ọzọ/Ichie), New Yam agricultural festivals (Iri Ji), and kola nut rituals (Iwa ọjị).",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "ig-u13-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "What is the famous philosophical aphorism associated with the sacred kola nut (Ọjị) in Igbo culture?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Onye wetara ọjị, wetara ndụ (He who brings kola brings life)",
+        "Ọjị bụ nri maka ndị okenye naanị",
+        "A naghị ata ọjị n'abalị",
+        "Ọjị dị ilu karịa ose"
+      ],
+      "correctAnswer": "Onye wetara ọjị, wetara ndụ (He who brings kola brings life)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Onye wetara ọjị, wetara ndụ' (He who brings kola nut brings life) is the cornerstone hospitality maxim of Igbo civilisation."
+    },
+    {
+      "id": "ig-u13-l1-q2",
+      "type": "matching",
+      "prompt": "Match the stages of the sacred Igbo kola nut communion:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Iche ọjị",
+          "english": "Presentation of kola nut to the guest"
+        },
+        {
+          "native": "Igo ọjị",
+          "english": "Invoking prayers, blessings, and peace over the kola"
+        },
+        {
+          "native": "Iwa ọjị",
+          "english": "Breaking the kola into lobes according to seniority"
+        },
+        {
+          "native": "Iri ọjị",
+          "english": "Communal eating and sharing of kola with alligator pepper"
+        }
+      ],
+      "explanation": "The kola ritual has stages: presenting, blessing, breaking and sharing."
+    },
+    {
+      "id": "ig-u13-l1-q3",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "The annual agricultural festival celebrating the harvest of the king of crops (Ji) is known as '___ Ji ọhụrụ'.",
+      "missingWord": "Iri",
+      "options": [
+        "Iri",
+        "Igu",
+        "Igba",
+        "Ichi"
+      ],
+      "correctAnswer": "Iri",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Iri Ji ọhụrụ' or 'Iwa Ji' is the sacred New Yam Festival celebrated across Igboland."
+    },
+    {
+      "id": "ig-u13-l1-q4",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'Let the kite perch and let the eagle perch; whichever stops the other, may its wing break.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Egbe",
+        "bere",
+        "ugo",
+        "bere,",
+        "nke",
+        "si",
+        "ibe",
+        "ya",
+        "ebela,",
+        "nku",
+        "kwaa",
+        "ya"
+      ],
+      "correctTokens": [
+        "Egbe",
+        "bere",
+        "ugo",
+        "bere,",
+        "nke",
+        "si",
+        "ibe",
+        "ya",
+        "ebela,",
+        "nku",
+        "kwaa",
+        "ya"
+      ],
+      "pairs": [],
+      "explanation": "A famous blessing about live and let live."
+    },
+    {
+      "id": "ig-u13-l1-q5",
+      "type": "audio_listen",
+      "prompt": "Listen to the custom description. What is 'Igbankwụ'?",
+      "phrase": "Igbankwụ nwaanyị bụ emume agbamakwụkwọ ọdịnala",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "The traditional Igbo wine-carrying wedding ceremony",
+        "The initiation into manhood",
+        "The coronation of a monarch",
+        "The funeral of an elder"
+      ],
+      "correctAnswer": "The traditional Igbo wine-carrying wedding ceremony",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Igbankwụ nwaanyị' is the definitive traditional marriage rite where the bride carries palm wine to identify her groom."
+    },
+    {
+      "id": "ig-u13-l1-q6",
+      "type": "multiple_choice",
+      "prompt": "What prestigious title represents the zenith of moral character, integrity, and social leadership in traditional Igbo society?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Ọzọ / Nze na Ọzọ",
+        "Onye uwe ojii",
+        "Dọkịta",
+        "Onye ahịa"
+      ],
+      "correctAnswer": "Ọzọ / Nze na Ọzọ",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "The Ọzọ title is a sacred institution conferring aristocratic prestige, strict dedication to truth, and an oath never to tell a lie."
+    },
+    {
+      "id": "ig-u13-l1-q7",
+      "type": "matching",
+      "prompt": "Match Igbo social and lineage institutions:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Ụmụnna",
+          "english": "Patrilineal kinsmen / Clan brotherhood"
+        },
+        {
+          "native": "Ụmụada",
+          "english": "Daughters of the lineage (powerful arbiters of peace)"
+        },
+        {
+          "native": "Ndị Nze na Ọzọ",
+          "english": "Council of titled elders and moral guardians"
+        },
+        {
+          "native": "Ọgbọ / Ụke",
+          "english": "Age grade society responsible for civic projects"
+        }
+      ],
+      "explanation": "Ụmụnna (kinsmen), ụmụada (daughters of the lineage), Nze na Ọzọ (titled elders)."
+    },
+    {
+      "id": "ig-u13-l1-q8",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "The naming ceremony performed for a newborn child on the 7th, 8th, or 12th day is called '___ aha'.",
+      "missingWord": "Ịgụ",
+      "options": [
+        "Ịgụ",
+        "Iri",
+        "Ichi",
+        "Ịgba"
+      ],
+      "correctAnswer": "Ịgụ",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ịgụ aha' (or 'Iku nwa') is the traditional naming ceremony."
+    },
+    {
+      "id": "ig-u13-l1-q9",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'Yam is the king of crops.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Ji",
+        "bụ",
+        "eze",
+        "ihe",
+        "ubi"
+      ],
+      "correctTokens": [
+        "Ji",
+        "bụ",
+        "eze",
+        "ihe",
+        "ubi"
+      ],
+      "pairs": [],
+      "explanation": "Ji = yam; eze = king; ihe ubi = farm crops."
+    },
+    {
+      "id": "ig-u13-l1-q10",
+      "type": "multiple_choice",
+      "prompt": "What does the 4-lobed kola nut (Ọjị gbara mkpụrụ anọ) symbolize when broken in ritual blessing?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "It represents the 4 sacred market days (Eke, Orie, Afọ, Nkwọ) and brings complete balance and peace",
+        "It brings bad luck to the household",
+        "It signifies that rain will fall",
+        "It must be thrown into the bush"
+      ],
+      "correctAnswer": "It represents the 4 sacred market days (Eke, Orie, Afọ, Nkwọ) and brings complete balance and peace",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "A four-cotyledon kola corresponds perfectly to the four cosmological market days, symbolizing universal harmony."
+    },
+    {
+      "id": "ig-u13-l1-q11",
+      "type": "audio_listen",
+      "prompt": "Listen to the cultural maxim. What does it state?",
+      "phrase": "Onye na-eme omenala, omenala na-echebe ya",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Whoever upholds tradition and righteous custom, the tradition protects them",
+        "Customs must be abandoned for foreign ways",
+        "Traditions only belong to old people",
+        "Never marry outside your home village"
+      ],
+      "correctAnswer": "Whoever upholds tradition and righteous custom, the tradition protects them",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "This principle affirms that moral fidelity to ancestral ethics ('Omenala') serves as a communal shield."
+    },
+    {
+      "id": "ig-u13-l1-q12",
+      "type": "matching",
+      "prompt": "Match traditional regalia and symbols of authority:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Ọdụ enyi",
+          "english": "Elephant tusk horn (symbol of wealth and Ọzọ title)"
+        },
+        {
+          "native": "Okpu nchawa / Okpu mmee",
+          "english": "Red cap of chieftaincy / aristocracy"
+        },
+        {
+          "native": "Nzu",
+          "english": "Sacred white clay of purity, peace, and consecration"
+        },
+        {
+          "native": "Ọfọ",
+          "english": "Sacred staff of authority, truth, and cosmic justice"
+        }
+      ],
+      "explanation": "Symbols of status: the ivory horn, the red cap, white chalk (nzu) and others."
+    },
+    {
+      "id": "ig-u13-l1-q13",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "The sacred staff of ancestral truth and moral justice held by clan patriarchs is called '___'.",
+      "missingWord": "Ọfọ",
+      "options": [
+        "Ọfọ",
+        "Ogu",
+        "Eke",
+        "Nzu"
+      ],
+      "correctAnswer": "Ọfọ",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ọfọ' is the sacred emblem of authority, truth, and justice in Igbo philosophy."
+    },
+    {
+      "id": "ig-u13-l1-q14",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'Marriage brings unity between two families.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Agbamakwụkwọ",
+        "na-eweta",
+        "ịdị",
+        "n'otu",
+        "n'etiti",
+        "ezinụlọ",
+        "abụọ"
+      ],
+      "correctTokens": [
+        "Agbamakwụkwọ",
+        "na-eweta",
+        "ịdị",
+        "n'otu",
+        "n'etiti",
+        "ezinụlọ",
+        "abụọ"
+      ],
+      "pairs": [],
+      "explanation": "Na-eweta = brings; ịdị n'otu = unity; n'etiti = between."
+    },
+    {
+      "id": "ig-u13-l1-q15",
+      "type": "multiple_choice",
+      "prompt": "What is 'Ichi' in pre-colonial Igbo history?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Traditional facial scarification conferring noble aristocracy and courage",
+        "A type of fishing boat",
+        "A secret society for youths",
+        "A wooden cooking pestle"
+      ],
+      "correctAnswer": "Traditional facial scarification conferring noble aristocracy and courage",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ichi' marks were sacred geometric facial scarifications borne by Ọzọ aristocrats and leaders of society."
+    },
+    {
+      "id": "ig-u13-l1-q16",
+      "type": "audio_listen",
+      "prompt": "Listen to the role of women. What authority do Ụmụada possess?",
+      "phrase": "Ụmụada nwere oke ikike n'idozi esemokwu",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Ụmụada possess immense authority in settling disputes and peacemaking",
+        "Ụmụada only prepare food at funerals",
+        "Ụmụada must not speak in public meetings",
+        "Ụmụada manage all farm yams"
+      ],
+      "correctAnswer": "Ụmụada possess immense authority in settling disputes and peacemaking",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Ụmụada (lineage daughters) are supreme arbiters of peace and moral conduct across Igbo communities."
+    },
+    {
+      "id": "ig-u13-l1-q17",
+      "type": "multiple_choice",
+      "prompt": "What is 'Ibu mmanya' during marriage proceedings?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Wine-carrying to the bride's family for inquiry and formal consent",
+        "A drinking competition",
+        "Planting palm trees",
+        "Selling wine at the market"
+      ],
+      "correctAnswer": "Wine-carrying to the bride's family for inquiry and formal consent",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ibu mmanya' (carrying wine) denotes the formal introductory visit to request a daughter's hand in marriage."
+    },
+    {
+      "id": "ig-u13-l1-q18",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "The traditional masquerade festival connecting the living with ancestral spirits is known as 'Emume ___'.",
+      "missingWord": "Mmanwụ",
+      "options": [
+        "Mmanwụ",
+        "Ji",
+        "Ọjị",
+        "Ọzọ"
+      ],
+      "correctAnswer": "Mmanwụ",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Mmanwụ' is the sacred ancestral masquerade institution in Igbo culture."
+    },
+    {
+      "id": "ig-u13-l1-q19",
+      "type": "multiple_choice",
+      "prompt": "What does the 3-lobed kola nut (Ọjị gbara mkpụrụ atọ) signify in Igbo divination and tradition?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Ọjị ike / Ọjị dike (Kola of the brave / warriors)",
+        "An omen of famine",
+        "Kola of children",
+        "Kola meant only for women"
+      ],
+      "correctAnswer": "Ọjị ike / Ọjị dike (Kola of the brave / warriors)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "A three-lobed kola nut is revered as 'Ọjị Ike' or 'Ọjị Dike' (the kola of valor and warriors)."
+    },
+    {
+      "id": "ig-u13-l1-q20",
+      "type": "matching",
+      "prompt": "Match core Igbo philosophical concepts with definitions:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Chi",
+          "english": "Personal divine spark / Spiritual guardian"
+        },
+        {
+          "native": "Ala / Ani",
+          "english": "The Earth goddess of morality, law, and fertility"
+        },
+        {
+          "native": "Ikenga",
+          "english": "Shrine and symbol of individual strength, right hand, and achievement"
+        },
+        {
+          "native": "Chukwu / Chineke",
+          "english": "The Supreme Creator God Almighty"
+        }
+      ],
+      "explanation": "Chi (personal spirit), Ala (earth deity of morality), Ikenga (symbol of personal achievement)."
+    }
+  ]
+}

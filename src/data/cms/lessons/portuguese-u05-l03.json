@@ -1,0 +1,200 @@
+{
+  "language": "portuguese",
+  "unit": "pt-unit-4",
+  "order": 3,
+  "id": "pt-u2-l3",
+  "title": "Lesson 4.3: Regras da Sala de Aula",
+  "description": "School rules and safety. Negative words (não, nunca, nada, ninguém).",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "pt-u4-l3-q1",
+      "type": "multiple_choice",
+      "prompt": "What is the usual rule about mobile phones in class?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Switched off or silent and put away, unless the teacher allows them",
+        "Allowed whenever the student finishes the exercise",
+        "Allowed in class but not during tests",
+        "Allowed only for calls home"
+      ],
+      "correctAnswer": "Switched off or silent and put away, unless the teacher allows them",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Schools in Portugal restrict phones in class; younger students often cannot use them at school at all."
+    },
+    {
+      "id": "pt-u4-l3-q2",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Durante as provas de avaliação, os alunos ___ podem consultar os cadernos ou comunicar com os colegas.",
+      "missingWord": "não",
+      "options": [
+        "não",
+        "sempre",
+        "talvez",
+        "muito"
+      ],
+      "correctAnswer": "não",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Os alunos não podem consultar os cadernos' = students may not look at their notebooks."
+    },
+    {
+      "id": "pt-u4-l3-q3",
+      "type": "scramble",
+      "prompt": "Put the words in order: ‘We must respect the opinions of all our classmates.’",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Devemos",
+        "respeitar",
+        "as",
+        "opiniões",
+        "de",
+        "todos",
+        "os",
+        "colegas."
+      ],
+      "correctTokens": [
+        "Devemos",
+        "respeitar",
+        "as",
+        "opiniões",
+        "de",
+        "todos",
+        "os",
+        "colegas."
+      ],
+      "pairs": [],
+      "explanation": "'Devemos respeitar as opiniões de todos os colegas.' 'Dever' + infinitive = must / should."
+    },
+    {
+      "id": "pt-u4-l3-q4",
+      "type": "matching",
+      "prompt": "Match each negative word with what it refers to:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Ninguém",
+          "english": "Nobody"
+        },
+        {
+          "native": "Nada",
+          "english": "Nothing"
+        },
+        {
+          "native": "Nunca",
+          "english": "Never"
+        },
+        {
+          "native": "Nenhum / Nenhuma",
+          "english": "No / none (before a noun)"
+        }
+      ],
+      "explanation": "Portuguese uses double negatives: 'Não vi ninguém' = I didn't see anybody (literally 'I didn't see nobody')."
+    },
+    {
+      "id": "pt-u4-l3-q5",
+      "type": "multiple_choice",
+      "prompt": "What should students do during a fire drill?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Stay calm and follow the teacher in a line to the meeting point",
+        "Collect their bags and leave by the nearest exit",
+        "Wait in the classroom until the fire brigade arrives",
+        "Take the lift to get out faster"
+      ],
+      "correctAnswer": "Stay calm and follow the teacher in a line to the meeting point",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "In a drill (simulacro) you leave calmly in line, without your bags, to the 'ponto de encontro' (meeting point)."
+    },
+    {
+      "id": "pt-u4-l3-q6",
+      "type": "audio_listen",
+      "prompt": "Listen to the teacher. What rule does she remind the class of?",
+      "phrase": "Meninos, lembrem-se: para falar na sala de aula devemos levantar o braço e esperar que o professor nos dê a palavra.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Raise your hand and wait before speaking",
+        "Raise your hand to go to the toilet",
+        "Stand up when the teacher comes in",
+        "Speak quietly during group work"
+      ],
+      "correctAnswer": "Raise your hand and wait before speaking",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Para falar… devemos levantar o braço e esperar' = to speak, we must raise our hand and wait."
+    },
+    {
+      "id": "pt-u4-l3-q7",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Na nossa escola, ___ aluno pode sair do recinto sem autorização escrita do encarregado de educação.",
+      "missingWord": "nenhum",
+      "options": [
+        "nenhum",
+        "algum",
+        "todo",
+        "outro"
+      ],
+      "correctAnswer": "nenhum",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Nenhum aluno' = no student. 'Nenhum' (masculine) / 'nenhuma' (feminine) goes before a noun."
+    },
+    {
+      "id": "pt-u4-l3-q8",
+      "type": "matching",
+      "prompt": "Match each attitude with what it means in practice:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Assiduidade e pontualidade",
+          "english": "Chegar a horas sem atrasos injustificados"
+        },
+        {
+          "native": "Zelo pelo património",
+          "english": "Não riscar as carteiras nem danificar manuais"
+        },
+        {
+          "native": "Recusa do bullying",
+          "english": "Não tolerar provocações, ofensas ou exclusão de pares"
+        },
+        {
+          "native": "Limpeza do espaço",
+          "english": "Colocar o lixo nos ecopontos da sala de aula"
+        }
+      ],
+      "explanation": "'Assiduidade' = attending regularly; 'zelo' = care; 'ecoponto' = recycling bin."
+    }
+  ]
+}

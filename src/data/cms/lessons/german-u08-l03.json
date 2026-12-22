@@ -1,0 +1,204 @@
+{
+  "language": "german",
+  "unit": "de-unit-8",
+  "order": 3,
+  "id": "de-u8-l3",
+  "title": "Lesson 8.3: Statistiken & Wirtschaftsdaten auswerten",
+  "description": "Grafik- und Diagrammbeschreibungen, Trends analysieren (steigen, sinken, stagnieren, verzeichnen), Wirtschaftsberichte.",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "de-u8-l3-q1",
+      "type": "multiple_choice",
+      "prompt": "Welches Verb drückt in einer wirtschaftlichen Grafikanalyse eine 'stabile Seitwärtsbewegung ohne Veränderung' aus?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "stagnieren",
+        "schwanken",
+        "sich erholen",
+        "sich halbieren"
+      ],
+      "correctAnswer": "stagnieren",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'stagnieren' = auf gleichem Niveau bleiben. 'schwanken' heißt, mal steigen, mal fallen; 'sich erholen' heißt, nach einem Rückgang wieder steigen."
+    },
+    {
+      "id": "de-u8-l3-q2",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Wie aus der vorliegenden Grafik ___ geht, sind die Exporte im zweiten Quartal um vier Prozent gestiegen.",
+      "missingWord": "hervor",
+      "options": [
+        "hervor",
+        "hin",
+        "zurück",
+        "weg"
+      ],
+      "correctAnswer": "hervor",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Die Standardformel zur Grafikbeschreibung lautet: 'Wie aus der Grafik hervorgeht...'."
+    },
+    {
+      "id": "de-u8-l3-q3",
+      "type": "matching",
+      "prompt": "Ordnen Sie die Trendverben ihren Bedeutungen zu:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "deutlich zunehmen / ansteigen",
+          "english": "Wachstum / Steigerung"
+        },
+        {
+          "native": "kontinuierlich sinken / zurückgehen",
+          "english": "Rückgang / Schrumpfung"
+        },
+        {
+          "native": "einen Höchststand erreichen",
+          "english": "Den höchsten Punkt (Peak) markieren"
+        },
+        {
+          "native": "einen Tiefpunkt durchlaufen",
+          "english": "Den niedrigsten Punkt markieren"
+        }
+      ],
+      "explanation": "Mit diesen Verben beschreibt man jede Kurve: steigen, sinken, einen Höchststand erreichen, einen Tiefpunkt durchlaufen."
+    },
+    {
+      "id": "de-u8-l3-q4",
+      "type": "scramble",
+      "prompt": "Bauen Sie den statistischen Vergleichssatz zusammen:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Im",
+        "Vergleich",
+        "zum",
+        "Vorjahr",
+        "hat",
+        "sich",
+        "der",
+        "Umsatz",
+        "nahezu",
+        "verdoppelt."
+      ],
+      "correctTokens": [
+        "Im",
+        "Vergleich",
+        "zum",
+        "Vorjahr",
+        "hat",
+        "sich",
+        "der",
+        "Umsatz",
+        "nahezu",
+        "verdoppelt."
+      ],
+      "pairs": [],
+      "explanation": "Statistischer Wirtschaftssatz zum Jahresvergleich im Perfekt."
+    },
+    {
+      "id": "de-u8-l3-q5",
+      "type": "multiple_choice",
+      "prompt": "Welche Präposition verwendet man im Deutschen für prozentuale Differenzen ('Steigerung ___ 5 Prozent')?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "um",
+        "auf",
+        "von",
+        "bei"
+      ],
+      "correctAnswer": "um",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'um 5 Prozent' nennt die Differenz, 'auf 105 Prozent' den neuen Wert. 'von… auf…' nennt Ausgangs- und Endwert."
+    },
+    {
+      "id": "de-u8-l3-q6",
+      "type": "audio_listen",
+      "prompt": "Hören Sie den Analystenbericht. Welcher Sektor verzeichnete den stärksten Zuwachs?",
+      "phrase": "Besonders die erneuerbaren Energien und die Halbleiterindustrie verzeichneten im vergangenen Geschäftsjahr ein zweistelliges Wachstum.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Erneuerbare Energien und Halbleiterindustrie",
+        "Erneuerbare Energien und Automobilindustrie",
+        "Halbleiterindustrie und Maschinenbau",
+        "Chemie und Pharmaindustrie"
+      ],
+      "correctAnswer": "Erneuerbare Energien und Halbleiterindustrie",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Der Analyst nennt: 'die erneuerbaren Energien und die Halbleiterindustrie... zweistelliges Wachstum'."
+    },
+    {
+      "id": "de-u8-l3-q7",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Das Säulendiagramm vermittelt einen detaillierten Überblick ___ die Kostenentwicklung.",
+      "missingWord": "über",
+      "options": [
+        "über",
+        "unter",
+        "auf",
+        "vor"
+      ],
+      "correctAnswer": "über",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Einen Überblick über (+ Akkusativ)' ist die feste Kollokation bei Präsentationen."
+    },
+    {
+      "id": "de-u8-l3-q8",
+      "type": "matching",
+      "prompt": "Ordnen Sie die Diagrammtypen zu:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "das Balkendiagramm",
+          "english": "Horizontale Balken zum Größenvergleich"
+        },
+        {
+          "native": "das Säulendiagramm",
+          "english": "Vertikale Säulen über Zeiträume"
+        },
+        {
+          "native": "das Kreisdiagramm (Tortendiagramm)",
+          "english": "Anteile vom Gesamten (100 Prozent)"
+        },
+        {
+          "native": "das Liniendiagramm",
+          "english": "Verlaufskurven über kontinuierliche Zeit"
+        }
+      ],
+      "explanation": "Balken liegen waagerecht, Säulen stehen senkrecht. Kreisdiagramme zeigen Anteile an einem Ganzen, Liniendiagramme Entwicklungen über die Zeit."
+    }
+  ]
+}

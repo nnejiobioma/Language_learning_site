@@ -1,0 +1,124 @@
+{
+  "language": "finnish",
+  "unit": "fi-unit-9",
+  "order": 2,
+  "id": "fi-u9-l2",
+  "title": "Lesson 2: Spoken vs Written Finnish (Puhekieli vs Kirjakieli)",
+  "description": "Navigate natural reductions in everyday speech (mä/sä, oon/oot, tuun, meen, toi, noi).",
+  "xp": 50,
+  "questions": [
+    {
+      "id": "fi-u9-l2-q1",
+      "type": "multiple_choice",
+      "prompt": "What is the standard written equivalent (kirjakieli) of spoken 'Mä tuun huomenna'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Minä tulen huomenna",
+        "Me tulemme huomenna",
+        "Minä menen huomenna",
+        "Hän tulee huomenna"
+      ],
+      "correctAnswer": "Minä tulen huomenna",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "In puhekieli: 'minä' -> 'mä' and 'tulen' -> 'tuun'."
+    },
+    {
+      "id": "fi-u9-l2-q2",
+      "type": "matching",
+      "prompt": "Match spoken Finnish with formal written equivalents:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Mä oon / Sä oot",
+          "english": "Minä olen / Sinä olet"
+        },
+        {
+          "native": "Me mennään",
+          "english": "Me menemme"
+        },
+        {
+          "native": "Toi / Noi",
+          "english": "Tuo (that) / Nuo (those)"
+        },
+        {
+          "native": "Ei tartte",
+          "english": "Ei tarvitse (no need)"
+        }
+      ],
+      "explanation": "Spoken Finnish shortens words: mä oon = minä olen, me mennään = me menemme, toi = tuo, ei tartte = ei tarvitse."
+    },
+    {
+      "id": "fi-u9-l2-q3",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Tiedätkö sä, missä ___ (ne / he ovat) nyt?",
+      "missingWord": "ne",
+      "options": [
+        "ne",
+        "he",
+        "nämä",
+        "tämä"
+      ],
+      "correctAnswer": "ne",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "In spoken Finnish, people are almost universally referred to as 'ne' rather than 'he'."
+    },
+    {
+      "id": "fi-u9-l2-q4",
+      "type": "scramble",
+      "prompt": "Assemble spoken: 'I can't come today'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Mä",
+        "en",
+        "pääse",
+        "tänään",
+        "tule"
+      ],
+      "correctTokens": [
+        "Mä",
+        "en",
+        "pääse",
+        "tänään"
+      ],
+      "pairs": [],
+      "explanation": "'Päästä' = to be able to make it / reach somewhere."
+    },
+    {
+      "id": "fi-u9-l2-q5",
+      "type": "audio_listen",
+      "prompt": "Listen to the casual spoken question and select what it means:",
+      "phrase": "Ootsä nähny mun puhelinta?",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Have you seen my phone?",
+        "Where is your phone?",
+        "Did you buy a phone?",
+        "My phone is ringing"
+      ],
+      "correctAnswer": "Have you seen my phone?",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ootsä nähny mun puhelinta?' = 'Oletko sinä nähnyt minun puhelintani?'."
+    }
+  ]
+}

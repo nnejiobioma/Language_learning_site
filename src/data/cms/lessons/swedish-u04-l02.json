@@ -1,0 +1,202 @@
+{
+  "language": "swedish",
+  "unit": "sv-unit-4",
+  "order": 2,
+  "id": "sv-u2-l2",
+  "title": "Lesson 4.2: Skriva en berättelse (Writing a Story)",
+  "description": "Writing a short personal story with time words: först, sedan, efter det, till slut.",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "sv-u4-l2-q1",
+      "type": "multiple_choice",
+      "prompt": "Which words show the order of events in a story?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Först, sedan, efter det, till slut",
+        "Kanske, troligen, möjligen",
+        "Här, där, uppåt, nedåt",
+        "Och, men, eller, för"
+      ],
+      "correctAnswer": "Först, sedan, efter det, till slut",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "först (first), sedan (then), efter det (after that), till slut (in the end)."
+    },
+    {
+      "id": "sv-u4-l2-q2",
+      "type": "fill_blank",
+      "prompt": "'First we ate breakfast, then we packed our bags.' Choose the word.",
+      "phrase": "",
+      "sentence": "___ åt vi frukost, sedan packade vi väskorna.",
+      "missingWord": "Först",
+      "options": [
+        "Först",
+        "Aldrig",
+        "Till slut",
+        "Varför"
+      ],
+      "correctAnswer": "Först",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Först = first. Note the V2 rule: Först (1) åt (2) vi."
+    },
+    {
+      "id": "sv-u4-l2-q3",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'After school we cycled to Grandma's and had fika.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Efter",
+        "skolan",
+        "cyklade",
+        "vi",
+        "hem",
+        "till",
+        "mormor",
+        "och",
+        "fikade."
+      ],
+      "correctTokens": [
+        "Efter",
+        "skolan",
+        "cyklade",
+        "vi",
+        "hem",
+        "till",
+        "mormor",
+        "och",
+        "fikade."
+      ],
+      "pairs": [],
+      "explanation": "Efter skolan (1) cyklade (2) vi. Mormor = your mother’s mother; farmor = your father’s mother."
+    },
+    {
+      "id": "sv-u4-l2-q4",
+      "type": "matching",
+      "prompt": "Match each time word with its role in a story:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Först",
+          "english": "Starts the story"
+        },
+        {
+          "native": "Sedan",
+          "english": "Moves on to the next event"
+        },
+        {
+          "native": "Plötsligt",
+          "english": "Brings in a surprise or a problem"
+        },
+        {
+          "native": "Till slut",
+          "english": "Ends the story"
+        }
+      ],
+      "explanation": "först starts the story, sedan moves it on, plötsligt (suddenly) brings a surprise, till slut ends it."
+    },
+    {
+      "id": "sv-u4-l2-q5",
+      "type": "multiple_choice",
+      "prompt": "Why do you start every new sentence with a capital letter?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "To show the reader that a new sentence begins",
+        "To show it is a borrowed word",
+        "Only when writing on a computer",
+        "To show it is a question"
+      ],
+      "correctAnswer": "To show the reader that a new sentence begins",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Capital letter at the start, full stop at the end: the basics of a readable text."
+    },
+    {
+      "id": "sv-u4-l2-q6",
+      "type": "audio_listen",
+      "prompt": "Listen. What did the children find behind the old door?",
+      "phrase": "Sedan öppnade vi den knarrande dörren och fann en hemlig kista full med gamla brev.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "A secret chest full of old letters",
+        "A secret chest full of old coins",
+        "A box of old photos",
+        "A hungry fox"
+      ],
+      "correctAnswer": "A secret chest full of old letters",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Fann en hemlig kista full med gamla brev' = found a secret chest full of old letters."
+    },
+    {
+      "id": "sv-u4-l2-q7",
+      "type": "fill_blank",
+      "prompt": "'Yesterday afternoon all the pupils played rounders.' Choose the past tense.",
+      "phrase": "",
+      "sentence": "Igår eftermiddag ___ alla eleverna brännboll.",
+      "missingWord": "spelade",
+      "options": [
+        "spelade",
+        "spela",
+        "spelar",
+        "spelat"
+      ],
+      "correctAnswer": "spelade",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Igår (yesterday) needs the past tense: spela → spelade. Brännboll is a Swedish game like rounders."
+    },
+    {
+      "id": "sv-u4-l2-q8",
+      "type": "matching",
+      "prompt": "Match each part of a story with what happens in it:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Inledning",
+          "english": "Who, when and where"
+        },
+        {
+          "native": "Problem",
+          "english": "Something unexpected happens"
+        },
+        {
+          "native": "Höjdpunkt",
+          "english": "The most exciting moment"
+        },
+        {
+          "native": "Avslutning",
+          "english": "The problem is solved"
+        }
+      ],
+      "explanation": "A story has an opening, a problem, a high point and an ending."
+    }
+  ]
+}

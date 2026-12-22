@@ -1,0 +1,200 @@
+{
+  "language": "swedish",
+  "unit": "sv-unit-4",
+  "order": 4,
+  "id": "sv-u2-l4",
+  "title": "Lesson 4.4: Repetition (Review)",
+  "description": "Review: reading a story and a fact text, finding answers and reading aloud.",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "sv-u4-l4-q1",
+      "type": "multiple_choice",
+      "prompt": "What is the main aim of the national reading test in year 3 in Sweden?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "To help teachers find pupils who need extra reading and writing support",
+        "To give grades from A to F",
+        "To rank schools",
+        "To test typing speed"
+      ],
+      "correctAnswer": "To help teachers find pupils who need extra reading and writing support",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "No grades are given in year 3. The test helps teachers see who needs support."
+    },
+    {
+      "id": "sv-u4-l4-q2",
+      "type": "fill_blank",
+      "prompt": "'In a fact text you can often find the answer ___ by looking for key words.'",
+      "phrase": "",
+      "sentence": "I en faktatext kan man ofta hitta svaret ___ i texten.",
+      "missingWord": "direkt",
+      "options": [
+        "direkt",
+        "aldrig",
+        "bara",
+        "inte"
+      ],
+      "correctAnswer": "direkt",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Direkt = directly. Some answers are written 'on the lines' in the text."
+    },
+    {
+      "id": "sv-u4-l4-q3",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'Read the whole text calmly before you answer the questions.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Läs",
+        "hela",
+        "texten",
+        "lugnt",
+        "innan",
+        "du",
+        "besvarar",
+        "frågorna."
+      ],
+      "correctTokens": [
+        "Läs",
+        "hela",
+        "texten",
+        "lugnt",
+        "innan",
+        "du",
+        "besvarar",
+        "frågorna."
+      ],
+      "pairs": [],
+      "explanation": "Read the whole text first, then look for the answers."
+    },
+    {
+      "id": "sv-u4-l4-q4",
+      "type": "matching",
+      "prompt": "Match each kind of reading with what it means:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "På raderna",
+          "english": "Find facts written in the text"
+        },
+        {
+          "native": "Mellan raderna",
+          "english": "Work out what the text hints at"
+        },
+        {
+          "native": "Bortom raderna",
+          "english": "Link the text to your own life"
+        },
+        {
+          "native": "Läsflyt",
+          "english": "Reading words smoothly and automatically"
+        }
+      ],
+      "explanation": "'På raderna' = on the lines (facts in the text), 'mellan raderna' = between the lines (inference), 'bortom raderna' = beyond the lines (your own reflection)."
+    },
+    {
+      "id": "sv-u4-l4-q5",
+      "type": "multiple_choice",
+      "prompt": "What does good reading-aloud sound like?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "A natural pace and tone, pausing at full stops and commas",
+        "As fast as possible",
+        "Spelling out every letter",
+        "Skipping the hard words"
+      ],
+      "correctAnswer": "A natural pace and tone, pausing at full stops and commas",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Fluent reading means a natural pace and pauses that show you understand."
+    },
+    {
+      "id": "sv-u4-l4-q6",
+      "type": "audio_listen",
+      "prompt": "Listen. When does the bear wake up?",
+      "phrase": "Björnen sover i sitt ide under hela vintern och vaknar först när vårsolen smälter den sista snön.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "When the spring sun melts the last snow",
+        "In the middle of winter",
+        "When the autumn leaves fall",
+        "After three weeks of sleep"
+      ],
+      "correctAnswer": "When the spring sun melts the last snow",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Vaknar först när vårsolen smälter den sista snön' = only wakes when the spring sun melts the last snow."
+    },
+    {
+      "id": "sv-u4-l4-q7",
+      "type": "fill_blank",
+      "prompt": "'The test checks whether the pupil has reached an acceptable level of ___.'",
+      "phrase": "",
+      "sentence": "Provet mäter om eleven har nått godtagbar ___ i årskurs 3.",
+      "missingWord": "läsförståelse",
+      "options": [
+        "läsförståelse",
+        "matematik",
+        "idrott",
+        "musik"
+      ],
+      "correctAnswer": "läsförståelse",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Läsförståelse = reading comprehension."
+    },
+    {
+      "id": "sv-u4-l4-q8",
+      "type": "matching",
+      "prompt": "Match each part of the year-3 test with what the pupil does:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Högläsning",
+          "english": "Read a short story aloud to the teacher"
+        },
+        {
+          "native": "Läsa en berättelse",
+          "english": "Answer questions about plot and characters"
+        },
+        {
+          "native": "Läsa en faktatext",
+          "english": "Find facts in a science or society text"
+        },
+        {
+          "native": "Samtala om text",
+          "english": "Discuss a text in a small group"
+        }
+      ],
+      "explanation": "Reading aloud, reading a story, reading a fact text and talking about a text."
+    }
+  ]
+}

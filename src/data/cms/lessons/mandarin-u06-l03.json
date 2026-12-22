@@ -1,0 +1,180 @@
+{
+  "language": "mandarin",
+  "unit": "zh-unit-6",
+  "order": 3,
+  "id": "zh-u6-l3",
+  "title": "Lesson 6.3: 传统节日文化与哲学思维积淀 (Festivals & Philosophical Heritage)",
+  "description": "探讨春节（除夕团圆）、清明（慎终追远）、端午（家国情怀）、中秋（天人合一）等核心传统节日背后的儒释道哲学思维。",
+  "xp": 40,
+  "questions": [
+    {
+      "id": "zh-u6-l3-q1",
+      "type": "multiple_choice",
+      "prompt": "在中国人最重要的传统节日'春节'（农历新年）中，除夕夜合家团圆必吃的'年夜饭'所蕴含的核心文化意象是？",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "家人团聚、感恩过去、祝愿新年平安",
+        "测试厨师的手艺",
+        "为了商场促销",
+        "只是一顿普通的晚饭"
+      ],
+      "correctAnswer": "家人团聚、感恩过去、祝愿新年平安",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "年夜饭象征全家团圆和对新年的美好祝愿。"
+    },
+    {
+      "id": "zh-u6-l3-q2",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "中秋佳节，人们赏月吃月饼，苏轼千古名句'但愿人长久，千里共 ___ 娟'寄托了对远方亲友的美好祈愿。",
+      "missingWord": "婵",
+      "options": [
+        "婵",
+        "月",
+        "圆",
+        "美"
+      ],
+      "correctAnswer": "婵",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'千里共婵娟'（May we share the beauty of the moon together even a thousand miles apart）中的'婵娟'代指明月与美好的姿态。"
+    },
+    {
+      "id": "zh-u6-l3-q3",
+      "type": "scramble",
+      "prompt": "连词成句：《论语》'君子和而不同，小人同而不和。'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "君子和而不同，小人同而不和。",
+      "tokens": [
+        "君子",
+        "和而不同，",
+        "小人",
+        "同而不和。"
+      ],
+      "correctTokens": [
+        "君子",
+        "和而不同，",
+        "小人",
+        "同而不和。"
+      ],
+      "pairs": [],
+      "explanation": "'和而不同'：和谐相处，但保留各自不同的看法。"
+    },
+    {
+      "id": "zh-u6-l3-q4",
+      "type": "matching",
+      "prompt": "将下列中华传统四大节日与标志性民俗活动进行匹配：",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "春节 (Chūnjié - Spring Festival)",
+          "english": "贴春联、吃饺子、拜年发红包 (Reunion & New Year)"
+        },
+        {
+          "native": "清明节 (Qīngmíngjié - Tomb Sweeping)",
+          "english": "扫墓祭祖、踏青插柳、慎终追远 (Memorial to ancestors)"
+        },
+        {
+          "native": "端午节 (Duānwǔjié - Dragon Boat)",
+          "english": "赛龙舟、包粽子、挂艾草 (Remembering Qu Yuan)"
+        },
+        {
+          "native": "中秋节 (Zhōngqiūjié - Mid-Autumn)",
+          "english": "赏明月、吃月饼、祈求合家团聚 (Moon appreciation)"
+        }
+      ],
+      "explanation": "春节（春联、饺子、红包）、清明（扫墓）、端午（龙舟、粽子）、中秋（赏月、月饼）。"
+    },
+    {
+      "id": "zh-u6-l3-q5",
+      "type": "multiple_choice",
+      "prompt": "道家哲学创始人老子在《道德经》中提出的核心哲学命题'道法自然'与'无为而无不为'，最切实的现代阐释是？",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "顺应事物的自然规律，不强行干预",
+        "什么都不做",
+        "不关心自然",
+        "破坏社会规则"
+      ],
+      "correctAnswer": "顺应事物的自然规律，不强行干预",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'无为'不是不做事，而是不违背规律去做事。"
+    },
+    {
+      "id": "zh-u6-l3-q6",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "儒家倡导'修身、齐家、治国、平 ___'，构建了古代读书人将个人内省道德与宏大社会担当融为一体的人生信仰。",
+      "missingWord": "天下",
+      "options": [
+        "天下",
+        "世界",
+        "万物",
+        "国家"
+      ],
+      "correctAnswer": "天下",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "《礼记·大学》：修身、齐家、治国、平天下。"
+    },
+    {
+      "id": "zh-u6-l3-q7",
+      "type": "audio_listen",
+      "prompt": "听语音：清代诗人龚自珍在这首诗中借落花表达了怎样崇高的奉献精神？",
+      "phrase": "落红不是无情物，化作春泥更护花。",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "即使自己凋落，也要滋养下一代",
+        "抱怨花开得太短",
+        "提醒园丁清理泥土",
+        "认为落花没有用"
+      ],
+      "correctAnswer": "即使自己凋落，也要滋养下一代",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'落红不是无情物，化作春泥更护花'：落花变成泥土，继续保护新花。"
+    },
+    {
+      "id": "zh-u6-l3-q8",
+      "type": "multiple_choice",
+      "prompt": "中医传统理论与中国饮食烹饪文化共同遵循的底层哲学根基是哪一学说？",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "阴阳五行的平衡和'药食同源'",
+        "机械唯物论",
+        "只计算卡路里",
+        "西方解剖学"
+      ],
+      "correctAnswer": "阴阳五行的平衡和'药食同源'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "中医和中国饮食都讲阴阳平衡、'药食同源'。"
+    }
+  ]
+}

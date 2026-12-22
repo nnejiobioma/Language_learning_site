@@ -1,0 +1,198 @@
+{
+  "language": "portuguese",
+  "unit": "pt-unit-4",
+  "order": 5,
+  "id": "pt-u2-l5",
+  "title": "Lesson 4.5: Ficha de Revisão (Review)",
+  "description": "Review test: reading, describing the school and following the rules.",
+  "xp": 30,
+  "questions": [
+    {
+      "id": "pt-u4-l5-q1",
+      "type": "multiple_choice",
+      "prompt": "A reading test asks you to 'identificar a ideia principal do texto'. What should you do?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Sum up the main topic of the text, leaving out details",
+        "Copy the first sentence of the text",
+        "List all the names in the text",
+        "Give your opinion of the text"
+      ],
+      "correctAnswer": "Sum up the main topic of the text, leaving out details",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'A ideia principal' = the main idea: what the whole text is about, not a detail."
+    },
+    {
+      "id": "pt-u4-l5-q2",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "O texto lido na avaliação classifica-se como narrativo porque relata uma sucessão de ___ protagonizada por personagens.",
+      "missingWord": "acontecimentos",
+      "options": [
+        "acontecimentos",
+        "descrições",
+        "opiniões",
+        "instruções"
+      ],
+      "correctAnswer": "acontecimentos",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "A narrative text (texto narrativo) tells a series of events (acontecimentos) with characters, time and place."
+    },
+    {
+      "id": "pt-u4-l5-q3",
+      "type": "scramble",
+      "prompt": "Put the words in order: ‘Read the questions carefully before answering.’",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Leia",
+        "atentamente",
+        "as",
+        "questões",
+        "antes",
+        "de",
+        "responder."
+      ],
+      "correctTokens": [
+        "Leia",
+        "atentamente",
+        "as",
+        "questões",
+        "antes",
+        "de",
+        "responder."
+      ],
+      "pairs": [],
+      "explanation": "'Leia atentamente as questões antes de responder.' A formal command (leia) as written on tests."
+    },
+    {
+      "id": "pt-u4-l5-q4",
+      "type": "matching",
+      "prompt": "Match each part of a descriptive text with what it contains:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Enquadramento espacial",
+          "english": "Localização da cena (ex: 'No pátio central da escola')"
+        },
+        {
+          "native": "Caracterização visual",
+          "english": "Uso de adjetivos de cor, forma e luminosidade"
+        },
+        {
+          "native": "Sensações auditivas",
+          "english": "Referência a sons, risos, vozes e campainhas"
+        },
+        {
+          "native": "Conclusão e impressão",
+          "english": "Apreciação pessoal ou atmosfera geral do ambiente"
+        }
+      ],
+      "explanation": "A good description moves from place to details (sight, sound) and ends with an overall impression."
+    },
+    {
+      "id": "pt-u4-l5-q5",
+      "type": "multiple_choice",
+      "prompt": "How are term grades given in years 5–9 in Portugal?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "On a scale of 1 to 5 (3 is a pass)",
+        "On a scale of 0 to 20 (10 is a pass)",
+        "With letters from A to F",
+        "Only 'pass' or 'fail'"
+      ],
+      "correctAnswer": "On a scale of 1 to 5 (3 is a pass)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Years 5–9 use levels 1–5 (3 or more is a pass). Secondary school (years 10–12) uses 0–20."
+    },
+    {
+      "id": "pt-u4-l5-q6",
+      "type": "audio_listen",
+      "prompt": "Listen to the teacher's feedback. What did she say?",
+      "phrase": "Parabéns a todos pelo empenho demonstrado nesta ficha de avaliação. A maioria dos alunos respondeu com precisão e cumpriu as regras de pontuação.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Most students answered accurately and used punctuation correctly",
+        "Most students made punctuation mistakes",
+        "The test will be repeated",
+        "Only a few students passed"
+      ],
+      "correctAnswer": "Most students answered accurately and used punctuation correctly",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'A maioria dos alunos respondeu com precisão e cumpriu as regras de pontuação' = most students answered accurately and followed the punctuation rules."
+    },
+    {
+      "id": "pt-u4-l5-q7",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Para obter uma boa classificação, é indispensável rever a ___ do texto antes de entregar a folha.",
+      "missingWord": "ortografia",
+      "options": [
+        "ortografia",
+        "caneta",
+        "capa",
+        "data"
+      ],
+      "correctAnswer": "ortografia",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Rever a ortografia' = check your spelling. Spelling and accents count in Portuguese tests."
+    },
+    {
+      "id": "pt-u4-l5-q8",
+      "type": "matching",
+      "prompt": "Match each level with its meaning:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Nível 5",
+          "english": "Excelente / Muito Bom (desempenho exemplar)"
+        },
+        {
+          "native": "Nível 4",
+          "english": "Bom (domínio consistente da matéria)"
+        },
+        {
+          "native": "Nível 3",
+          "english": "Suficiente (atinge as aprendizagens essenciais mínimas)"
+        },
+        {
+          "native": "Nível 1–2",
+          "english": "Insuficiente (necessita de plano de apoio pedagógico)"
+        }
+      ],
+      "explanation": "Levels 1 and 2 are fails; 3 is a pass (Suficiente); 4 is Bom; 5 is Muito Bom / Excelente."
+    }
+  ]
+}

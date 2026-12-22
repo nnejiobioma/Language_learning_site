@@ -1,0 +1,474 @@
+{
+  "language": "yoruba",
+  "unit": "y-unit-12",
+  "order": 1,
+  "id": "y-u12-l1",
+  "title": "Lesson 1: Kíkọ Àròkọ Dára Dára àti Lẹ́tà (Essay Drafting & Epistolary Composition)",
+  "description": "Master essay structure (Àkọlé, Ìfáàrà, Agbedeméjì, Ìparí), formal business correspondence (Lẹ́tà Àìgbẹ̀fẹ́), and argumentative debates.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "y-u12-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "What is an argumentative / debate essay called in Yoruba language curricula?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Àròkọ ariyiyan / aṣàríyànjiyàn",
+        "Àròkọ asọ̀tàn",
+        "Àròkọ alálàyé",
+        "Oríkì"
+      ],
+      "correctAnswer": "Àròkọ ariyiyan / aṣàríyànjiyàn",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Àròkọ ariyiyan' is an argumentative or debate essay."
+    },
+    {
+      "id": "y-u12-l1-q2",
+      "type": "matching",
+      "prompt": "Match essay composition genres (Oríṣiríṣi Àròkọ) in Yoruba:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Àròkọ asọ̀tàn",
+          "english": "Narrative essay (storytelling / chronological events)"
+        },
+        {
+          "native": "Àròkọ alálàyé",
+          "english": "Expository essay (factual explanation of a process/topic)"
+        },
+        {
+          "native": "Àròkọ ariyiyan",
+          "english": "Argumentative / Debate essay"
+        },
+        {
+          "native": "Àròkọ aṣàpèjúwe",
+          "english": "Descriptive essay (vivid sensory imagery of person/scene)"
+        }
+      ],
+      "explanation": "Essay types: narrative (asọ̀tàn), expository (alálàyé), argumentative (ariyiyan), descriptive (aṣàpèjúwe)."
+    },
+    {
+      "id": "y-u12-l1-q3",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "The title or heading of an essay or letter in Yoruba is called '___'.",
+      "missingWord": "Àkọlé",
+      "options": [
+        "Àkọlé",
+        "Ìfáàrà",
+        "Ìparí",
+        "Àròkọ"
+      ],
+      "correctAnswer": "Àkọlé",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Àkọlé' is the title or heading."
+    },
+    {
+      "id": "y-u12-l1-q4",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'Title: The benefits of farming to our nation'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Àkọlé:",
+        "Ànfààní",
+        "tí",
+        "Ọ̀gbìn",
+        "Ń",
+        "ṣe",
+        "fún",
+        "Orílẹ̀-èdè",
+        "Wa"
+      ],
+      "correctTokens": [
+        "Àkọlé:",
+        "Ànfààní",
+        "tí",
+        "Ọ̀gbìn",
+        "Ń",
+        "ṣe",
+        "fún",
+        "Orílẹ̀-èdè",
+        "Wa"
+      ],
+      "pairs": [],
+      "explanation": "Àkọlé = title; ànfààní = benefit; ọ̀gbìn = farming; orílẹ̀-èdè = nation."
+    },
+    {
+      "id": "y-u12-l1-q5",
+      "type": "audio_listen",
+      "prompt": "Listen to the letter salutation. What type of letter is this?",
+      "phrase": "Ọ̀rẹ́ mi ọ̀wọ́n tí mo nífẹ̀ẹ́ sí",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "An informal personal letter to a cherished friend (Lẹ́tà gbẹ̀fẹ́)",
+        "A formal business letter to a bank manager",
+        "A query letter from an employer",
+        "A government proclamation"
+      ],
+      "correctAnswer": "An informal personal letter to a cherished friend (Lẹ́tà gbẹ̀fẹ́)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ọ̀rẹ́ mi ọ̀wọ́n...' is an intimate salutation characteristic of an informal letter (Lẹ́tà gbẹ̀fẹ́)."
+    },
+    {
+      "id": "y-u12-l1-q6",
+      "type": "multiple_choice",
+      "prompt": "What is an official / formal business letter called in Yoruba epistolary writing?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Lẹ́tà Àìgbẹ̀fẹ́ / Lẹ́tà Iṣẹ́",
+        "Lẹ́tà Gbẹ̀fẹ́",
+        "Oríkì",
+        "Àlọ́"
+      ],
+      "correctAnswer": "Lẹ́tà Àìgbẹ̀fẹ́ / Lẹ́tà Iṣẹ́",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Lẹ́tà Àìgbẹ̀fẹ́' (formal letter) requires strict protocol, two addresses, formal salutations, and official signoffs."
+    },
+    {
+      "id": "y-u12-l1-q7",
+      "type": "matching",
+      "prompt": "Match components of a formal Yoruba letter:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Àdírẹ́sì olùkọ̀wé",
+          "english": "Sender's address (top right corner)"
+        },
+        {
+          "native": "Déètì / Ọjọ́",
+          "english": "Date beneath sender's address"
+        },
+        {
+          "native": "Àdírẹ́sì olùgbà",
+          "english": "Recipient's address (top left corner)"
+        },
+        {
+          "native": "Ìparí àti ìtọwọ́bọ̀wé",
+          "english": "Formal valediction and signature"
+        }
+      ],
+      "explanation": "A formal letter has the sender’s address, the date, the recipient’s address and a formal close with signature."
+    },
+    {
+      "id": "y-u12-l1-q8",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "The formal close of an official letter ('Yours faithfully') is: 'Èmi ni ___ tòótọ́.'",
+      "missingWord": "tiyín",
+      "options": [
+        "tiyín",
+        "tìrẹ",
+        "tèmi",
+        "tiwa"
+      ],
+      "correctAnswer": "tiyín",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Èmi ni tiyín tòótọ́ = I am truly yours (respectful plural tiyín)."
+    },
+    {
+      "id": "y-u12-l1-q9",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'Girls’ education is very important to society.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Ẹ̀kọ́",
+        "ọmọbìnrin",
+        "ṣe",
+        "pàtàkì",
+        "púpọ̀",
+        "sí",
+        "àwùjọ"
+      ],
+      "correctTokens": [
+        "Ẹ̀kọ́",
+        "ọmọbìnrin",
+        "ṣe",
+        "pàtàkì",
+        "púpọ̀",
+        "sí",
+        "àwùjọ"
+      ],
+      "pairs": [],
+      "explanation": "Ẹ̀kọ́ = education; ọmọbìnrin = girl; ṣe pàtàkì = is important; àwùjọ = society."
+    },
+    {
+      "id": "y-u12-l1-q10",
+      "type": "multiple_choice",
+      "prompt": "What is the concluding paragraph of an essay called in Yoruba?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Ìparí",
+        "Ìfáàrà",
+        "Agbedeméjì",
+        "Àkọlé"
+      ],
+      "correctAnswer": "Ìparí",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ìparí' (the conclusion/ending) wraps up the central arguments of an essay."
+    },
+    {
+      "id": "y-u12-l1-q11",
+      "type": "audio_listen",
+      "prompt": "Listen to the concluding thesis. What is the writer urging the government to provide?",
+      "phrase": "Ní àkótán, mo gba ìjọba níyànjú láti pèsè iná mànàmáná",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "In conclusion, I urge the government to provide stable electricity",
+        "The government should build new farm markets",
+        "Doctors should be paid higher salaries",
+        "Roads should be expanded immediately"
+      ],
+      "correctAnswer": "In conclusion, I urge the government to provide stable electricity",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ní àkótán' = In conclusion / summary; 'iná mànàmáná' = electrical power."
+    },
+    {
+      "id": "y-u12-l1-q12",
+      "type": "matching",
+      "prompt": "Match contemporary civic essay topics in Yoruba:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Ìfọwọ́sowọ́pọ̀ fún àlàáfíà orílẹ̀-èdè",
+          "english": "Cooperation for national peace and harmony"
+        },
+        {
+          "native": "Ìtọ́jú àyíká àti ìmọ́tótó",
+          "english": "Environmental care and public sanitation"
+        },
+        {
+          "native": "Ipa tí ẹ̀rọ ayélujára ń kò nínú ẹ̀kọ́",
+          "english": "The impact of the internet on education"
+        },
+        {
+          "native": "Bí a ṣe lè dẹ́kun àìríṣẹ́ṣe àwọn ọ̀dọ́",
+          "english": "How to curb youth unemployment"
+        }
+      ],
+      "explanation": "Common civic essay topics: national unity, the environment and the internet."
+    },
+    {
+      "id": "y-u12-l1-q13",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "The introductory paragraph of an essay is formally designated as '___'.",
+      "missingWord": "Ìfáàrà",
+      "options": [
+        "Ìfáàrà",
+        "Ìparí",
+        "Àkọlé",
+        "Ọ̀rọ̀"
+      ],
+      "correctAnswer": "Ìfáàrà",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ìfáàrà' is the introduction."
+    },
+    {
+      "id": "y-u12-l1-q14",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'Letter to the school principal about admission'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Lẹ́tà",
+        "Sí",
+        "Alákòóso",
+        "Ilé-ìwé",
+        "fún",
+        "Ìgbàwọlé"
+      ],
+      "correctTokens": [
+        "Lẹ́tà",
+        "Sí",
+        "Alákòóso",
+        "Ilé-ìwé",
+        "fún",
+        "Ìgbàwọlé"
+      ],
+      "pairs": [],
+      "explanation": "Lẹ́tà sí = letter to; alákòóso ilé-ìwé = principal; ìgbàwọlé = admission."
+    },
+    {
+      "id": "y-u12-l1-q15",
+      "type": "multiple_choice",
+      "prompt": "What is an informal letter called in Yoruba?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Lẹ́tà Gbẹ̀fẹ́",
+        "Lẹ́tà Àìgbẹ̀fẹ́",
+        "Àròkọ ariyiyan",
+        "Iwe iroyin"
+      ],
+      "correctAnswer": "Lẹ́tà Gbẹ̀fẹ́",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Lẹ́tà Gbẹ̀fẹ́' is an informal/friendly letter."
+    },
+    {
+      "id": "y-u12-l1-q16",
+      "type": "audio_listen",
+      "prompt": "Listen to the letter sentence. What is the writer's topic?",
+      "phrase": "Mo kọ lẹ́tà yìí láti sọ fún ọ nípa ìdánwò mi",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "I am writing this letter to inform you about my examination",
+        "I am asking you to lend me money",
+        "I am traveling to Ibadan next week",
+        "My family is moving to another town"
+      ],
+      "correctAnswer": "I am writing this letter to inform you about my examination",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Nípa ìdánwò mi' = about my examination."
+    },
+    {
+      "id": "y-u12-l1-q17",
+      "type": "multiple_choice",
+      "prompt": "In a formal school debate, what is the motion supporter called?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Olùtìlẹ́yìn àbá (Proposer / Supporter)",
+        "Olùkọ̀jú àbá (Opposer)",
+        "Adájọ́ (Judge)",
+        "Akọ̀wé"
+      ],
+      "correctAnswer": "Olùtìlẹ́yìn àbá (Proposer / Supporter)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Olùtìlẹ́yìn àbá' is the proposer or supporter of the motion in a debate."
+    },
+    {
+      "id": "y-u12-l1-q18",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Opening a debate speech: 'Alága, àwọn ___ àti gbogbo ẹ̀yin olùgbọ́.'",
+      "missingWord": "adájọ́",
+      "options": [
+        "adájọ́",
+        "akẹ́kọ̀ọ́",
+        "olóko",
+        "oníṣòwò"
+      ],
+      "correctAnswer": "adájọ́",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Alága = chairman; adájọ́ = judges; olùgbọ́ = listeners."
+    },
+    {
+      "id": "y-u12-l1-q19",
+      "type": "multiple_choice",
+      "prompt": "What is the core middle body of an essay called in Yoruba?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Agbedeméjì àròkọ / Kókó ọ̀rọ̀",
+        "Ìparí",
+        "Ìfáàrà",
+        "Àkọlé"
+      ],
+      "correctAnswer": "Agbedeméjì àròkọ / Kókó ọ̀rọ̀",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Agbedeméjì' (the middle) contains the main substantive paragraphs."
+    },
+    {
+      "id": "y-u12-l1-q20",
+      "type": "matching",
+      "prompt": "Match formal debate formulas in Yoruba:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Mo fẹsẹ̀ múlẹ̀ láti ti àbá yìí lẹ́yìn",
+          "english": "I stand firmly to support this motion"
+        },
+        {
+          "native": "Àwọn adájọ́ olódodo",
+          "english": "Righteous and impartial panel of judges"
+        },
+        {
+          "native": "Olùtọ́jú àkókò",
+          "english": "The official timekeeper"
+        },
+        {
+          "native": "Gbogbo ẹ̀yin olùgbọ́ ọ̀wọ́n",
+          "english": "All of you esteemed and honored listeners"
+        }
+      ],
+      "explanation": "Set phrases for a debate: supporting the motion, addressing the judges and the timekeeper."
+    }
+  ]
+}

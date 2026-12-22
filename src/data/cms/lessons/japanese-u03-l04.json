@@ -1,0 +1,182 @@
+{
+  "language": "japanese",
+  "unit": "ja-unit-3",
+  "order": 4,
+  "id": "ja-u3-l4",
+  "title": "Lesson 3.4: JLPT N3 読解・情報検索（告知・メール・意見文） (Contextual Reading & Extraction)",
+  "description": "実用的なチラシ・マンション掲示板・ビジネス連絡文からの特定情報検索、650字漢字の定着。",
+  "xp": 30,
+  "questions": [
+    {
+      "id": "ja-u3-l4-q1",
+      "type": "multiple_choice",
+      "prompt": "【地域の回覧板】『来週月曜日の午前9時から12時まで、水道管の工事に伴い断水いたします。各自で飲料水を確保してください。』この告知が伝えている最も重要な注意点は何ですか？",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "月曜日の午前中は水が出ないので、飲み水を用意しておくこと",
+        "月曜日に水道料金を払うこと",
+        "月曜日は外出できないこと",
+        "月曜日はゴミの日が変わること"
+      ],
+      "correctAnswer": "月曜日の午前中は水が出ないので、飲み水を用意しておくこと",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "「断水」＝水道が止まること。だから事前に飲み水を準備します。"
+    },
+    {
+      "id": "ja-u3-l4-q2",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "この商品は性能が優れている ___ 、価格も手頃で人気がある。",
+      "missingWord": "だけでなく",
+      "options": [
+        "だけでなく",
+        "にかけて",
+        "に反して",
+        "にすぎず"
+      ],
+      "correctAnswer": "だけでなく",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "「〜だけでなく (not only ~ but also)」は複数の長所や要素を累加して述べる論理接続表現です。"
+    },
+    {
+      "id": "ja-u3-l4-q3",
+      "type": "scramble",
+      "prompt": "単語を並べ替えて「健康のために、毎日野菜を食べるようにしています」という文を作ってください：",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "健康のために、",
+        "毎日",
+        "野菜を",
+        "食べるように",
+        "しています。"
+      ],
+      "correctTokens": [
+        "健康のために、",
+        "毎日",
+        "野菜を",
+        "食べるように",
+        "しています。"
+      ],
+      "pairs": [],
+      "explanation": "〜ようにしている＝習慣として心がけている。"
+    },
+    {
+      "id": "ja-u3-l4-q4",
+      "type": "matching",
+      "prompt": "N3読解で頻出する論理接続詞とその機能をつなげてください：",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "しかし / だが",
+          "english": "逆接 (Contrast / However)"
+        },
+        {
+          "native": "したがって / そのため",
+          "english": "順接・結果 (Therefore / Consequently)"
+        },
+        {
+          "native": "例えば（たとえば）",
+          "english": "例示 (For example / Illustration)"
+        },
+        {
+          "native": "つまり / 要するに",
+          "english": "要約・換言 (In short / In other words)"
+        }
+      ],
+      "explanation": "読解ではまず接続詞を見ましょう：しかし（逆接）、したがって（結果）、例えば（例）、つまり（言い換え）。"
+    },
+    {
+      "id": "ja-u3-l4-q5",
+      "type": "audio_listen",
+      "prompt": "申請書の提出期限について正しく述べているものを選んでください：",
+      "phrase": "らいしゅうのしんせいしょのていしゅつきげんは、きんようびのじゅうななじひっちゃくとなっております。",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "来週金曜日の午後5時までに届いていなければならない",
+        "来週金曜日の消印があればよい",
+        "来週金曜日から受付が始まる",
+        "来週金曜日の午前中に持って行く"
+      ],
+      "correctAnswer": "来週金曜日の午後5時までに届いていなければならない",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "「必着」＝その時間までに必ず届くこと。17時＝午後5時。"
+    },
+    {
+      "id": "ja-u3-l4-q6",
+      "type": "multiple_choice",
+      "prompt": "「〜はずです」という文型の意味として正しいものはどれですか？",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "根拠のある強い推測（きっと〜だろう）",
+        "根拠のない想像",
+        "他の人への命令",
+        "過去の習慣"
+      ],
+      "correctAnswer": "根拠のある強い推測（きっと〜だろう）",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "「〜はずです」：理由から考えて当然そうなる、という確信です。"
+    },
+    {
+      "id": "ja-u3-l4-q7",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "急な出張が入った ___ 、明日のゼミに参加できなくなりました。",
+      "missingWord": "ため",
+      "options": [
+        "ため",
+        "つもり",
+        "ように",
+        "とおり"
+      ],
+      "correctAnswer": "ため",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "客観的な原因・理由を表すフォーマルな表現は「名詞＋の / 動詞普通形＋ため (because of / due to)」です。"
+    },
+    {
+      "id": "ja-u3-l4-q8",
+      "type": "audio_listen",
+      "prompt": "店員のアナウンスが意味している内容として正しいものを選んでください：",
+      "phrase": "あいにくですが、ごきぼうのしょうひんはただいまいちじてきにざいこぎれとなっております。",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "ご希望の商品は、今は在庫がない",
+        "商品が大量に入荷した",
+        "商品が半額になっている",
+        "商品の製造が終わった"
+      ],
+      "correctAnswer": "ご希望の商品は、今は在庫がない",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "「あいにく」＋「在庫切れ」＝残念ながら今は品物がない。"
+    }
+  ]
+}

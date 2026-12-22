@@ -1,0 +1,463 @@
+{
+  "language": "finnish",
+  "unit": "fi-unit-1",
+  "order": 3,
+  "id": "fi-u1-l1",
+  "title": "Lesson 3: Everyday Words",
+  "description": "Learn essential Finnish foundation words: food, drinks, animals, nature, and everyday objects.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "fi-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "What does the Finnish word 'vesi' mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Water",
+        "Bread",
+        "House",
+        "Book"
+      ],
+      "correctAnswer": "Water",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Vesi' means water in Finnish."
+    },
+    {
+      "id": "fi-l1-q2",
+      "type": "matching",
+      "prompt": "Match the Finnish vocabulary with English:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Leipä",
+          "english": "Bread"
+        },
+        {
+          "native": "Kirja",
+          "english": "Book"
+        },
+        {
+          "native": "Talo",
+          "english": "House"
+        },
+        {
+          "native": "Auto",
+          "english": "Car"
+        }
+      ],
+      "explanation": "leipä (bread), kirja (book), talo (house), auto (car)."
+    },
+    {
+      "id": "fi-l1-q3",
+      "type": "audio_listen",
+      "prompt": "Listen to the word and select what it means:",
+      "phrase": "Koira",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Dog",
+        "Cat",
+        "Horse",
+        "Bird"
+      ],
+      "correctAnswer": "Dog",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Koira' is dog, while 'kissa' is cat."
+    },
+    {
+      "id": "fi-l1-q4",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Minulla on ___.",
+      "missingWord": "kissa",
+      "options": [
+        "kissa",
+        "kyllä",
+        "kiitos",
+        "hyvä"
+      ],
+      "correctAnswer": "kissa",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Minulla on kissa' means 'I have a cat'."
+    },
+    {
+      "id": "fi-l1-q5",
+      "type": "multiple_choice",
+      "prompt": "What is 'kahvi' in Finnish?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Coffee",
+        "Tea",
+        "Milk",
+        "Juice"
+      ],
+      "correctAnswer": "Coffee",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Kahvi' means coffee. Finns are world-famous coffee lovers!"
+    },
+    {
+      "id": "fi-l1-q6",
+      "type": "matching",
+      "prompt": "Match food and drink words:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Maito",
+          "english": "Milk"
+        },
+        {
+          "native": "Omena",
+          "english": "Apple"
+        },
+        {
+          "native": "Kala",
+          "english": "Fish"
+        },
+        {
+          "native": "Liha",
+          "english": "Meat"
+        }
+      ],
+      "explanation": "maito (milk), omena (apple), kala (fish), liha (meat)."
+    },
+    {
+      "id": "fi-l1-q7",
+      "type": "audio_listen",
+      "prompt": "Listen to the word and select what it means:",
+      "phrase": "Tee",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Tea",
+        "Tree",
+        "Road",
+        "Table"
+      ],
+      "correctAnswer": "Tea",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Tee' means tea in Finnish."
+    },
+    {
+      "id": "fi-l1-q8",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'In the morning I drink cold water.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Aamulla",
+        "juon",
+        "kylmää",
+        "vettä."
+      ],
+      "correctTokens": [
+        "Aamulla",
+        "juon",
+        "kylmää",
+        "vettä."
+      ],
+      "pairs": [],
+      "explanation": "Vesi (water) is a substance, so it takes the partitive: vettä. Kylmä agrees with it: kylmää."
+    },
+    {
+      "id": "fi-l1-q9",
+      "type": "multiple_choice",
+      "prompt": "What does 'puhelin' mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Phone",
+        "Book",
+        "Computer",
+        "Radio"
+      ],
+      "correctAnswer": "Phone",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Puhelin' means phone/telephone, originating from 'puhe' (speech)."
+    },
+    {
+      "id": "fi-l1-q10",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Pöydällä on ___.",
+      "missingWord": "kirja",
+      "options": [
+        "kirja",
+        "auto",
+        "talo",
+        "metsä"
+      ],
+      "correctAnswer": "kirja",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Pöydällä on kirja' means 'On the table is a book'."
+    },
+    {
+      "id": "fi-l1-q11",
+      "type": "matching",
+      "prompt": "Match nature elements:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Kukka",
+          "english": "Flower"
+        },
+        {
+          "native": "Puu",
+          "english": "Tree"
+        },
+        {
+          "native": "Joki",
+          "english": "River"
+        },
+        {
+          "native": "Aurinko",
+          "english": "Sun"
+        }
+      ],
+      "explanation": "kukka (flower), puu (tree), joki (river), aurinko (sun)."
+    },
+    {
+      "id": "fi-l1-q12",
+      "type": "audio_listen",
+      "prompt": "Listen to the word and select what it means:",
+      "phrase": "Raha",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Money",
+        "Time",
+        "Ticket",
+        "Bag"
+      ],
+      "correctAnswer": "Money",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Raha' means money in Finnish."
+    },
+    {
+      "id": "fi-l1-q13",
+      "type": "multiple_choice",
+      "prompt": "What does 'kuppi' mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Cup",
+        "Plate",
+        "Fork",
+        "Spoon"
+      ],
+      "correctAnswer": "Cup",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Kuppi' means cup (e.g., 'kuppi kahvia' = a cup of coffee)."
+    },
+    {
+      "id": "fi-l1-q14",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'I eat fresh bread every day.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Syön",
+        "joka",
+        "päivä",
+        "tuoretta",
+        "leipää."
+      ],
+      "correctTokens": [
+        "Syön",
+        "joka",
+        "päivä",
+        "tuoretta",
+        "leipää."
+      ],
+      "pairs": [],
+      "explanation": "Leipä is a substance here, so it takes the partitive: leipää. Joka päivä = every day."
+    },
+    {
+      "id": "fi-l1-q15",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Juon aamulla ___.",
+      "missingWord": "kahvia",
+      "options": [
+        "kahvia",
+        "kirjaa",
+        "taloa",
+        "koiraa"
+      ],
+      "correctAnswer": "kahvia",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Juon aamulla kahvia' means 'I drink coffee in the morning'."
+    },
+    {
+      "id": "fi-l1-q16",
+      "type": "matching",
+      "prompt": "Match clothing and accessory words:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Kenkä",
+          "english": "Shoe"
+        },
+        {
+          "native": "Takki",
+          "english": "Jacket"
+        },
+        {
+          "native": "Hattu",
+          "english": "Hat"
+        },
+        {
+          "native": "Laukku",
+          "english": "Bag"
+        }
+      ],
+      "explanation": "kenkä (shoe), takki (jacket), hattu (hat), laukku (bag)."
+    },
+    {
+      "id": "fi-l1-q17",
+      "type": "audio_listen",
+      "prompt": "Listen to the word and select what it means:",
+      "phrase": "Pallo",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Ball",
+        "Wheel",
+        "Bell",
+        "Pencil"
+      ],
+      "correctAnswer": "Ball",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Pallo' is the Finnish word for ball."
+    },
+    {
+      "id": "fi-l1-q18",
+      "type": "multiple_choice",
+      "prompt": "What is 'veitsi'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Knife",
+        "Fork",
+        "Spoon",
+        "Glass"
+      ],
+      "correctAnswer": "Knife",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Veitsi' is knife, while 'haarukka' is fork."
+    },
+    {
+      "id": "fi-l1-q19",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Tämä on iso ___.",
+      "missingWord": "talo",
+      "options": [
+        "talo",
+        "vettä",
+        "leipää",
+        "kyllä"
+      ],
+      "correctAnswer": "talo",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Tämä on iso talo' means 'This is a big house'."
+    },
+    {
+      "id": "fi-l1-q20",
+      "type": "matching",
+      "prompt": "Match breakfast items:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Juusto",
+          "english": "Cheese"
+        },
+        {
+          "native": "Muna",
+          "english": "Egg"
+        },
+        {
+          "native": "Voi",
+          "english": "Butter"
+        },
+        {
+          "native": "Suola",
+          "english": "Salt"
+        }
+      ],
+      "explanation": "juusto (cheese), muna (egg), voi (butter), suola (salt)."
+    }
+  ]
+}

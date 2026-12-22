@@ -1,0 +1,454 @@
+{
+  "language": "igbo",
+  "unit": "ig-unit-1",
+  "order": 1,
+  "id": "ig-u1-l1",
+  "title": "Lesson 1: Mkpụrụedemede, Ụdaume na Akara Ụda (Orthography & Phonetics)",
+  "description": "Master the 36-letter standard Igbo alphabet, light vs. heavy vowel harmony sets, and phonemic tone levels.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "ig-u1-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "How many letters make up the standard Igbo alphabet (Mkpụrụedemede Igbo / Ọnwụ Orthography)?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "36 letters",
+        "26 letters",
+        "30 letters",
+        "42 letters"
+      ],
+      "correctAnswer": "36 letters",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "The official 1961 Ọnwụ Orthography established 36 letters for standard Igbo: 8 vowels and 28 consonants (including digraphs)."
+    },
+    {
+      "id": "ig-u1-l1-q2",
+      "type": "matching",
+      "prompt": "Match Igbo digraph consonants (mgbochiume mkpị) with example words:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Gb",
+          "english": "Gbaa (run / shoot)"
+        },
+        {
+          "native": "Gh",
+          "english": "Gụgharia (re-read)"
+        },
+        {
+          "native": "Kp",
+          "english": "Kpoo (call / gather)"
+        },
+        {
+          "native": "Nw",
+          "english": "Nwa (child)"
+        }
+      ],
+      "explanation": "Igbo has double-letter consonants that count as one letter: gb, gh, kp, nw (also ch, gw, kw, ny, sh)."
+    },
+    {
+      "id": "ig-u1-l1-q3",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Igbo vowels form two harmony groups: a, ị, ọ, ụ and ___.",
+      "missingWord": "e, i, o, u",
+      "options": [
+        "e, i, o, u",
+        "b, d, g, k",
+        "ch, gb, kp, nw",
+        "m, n, ny, sh"
+      ],
+      "correctAnswer": "e, i, o, u",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Vowel harmony: the vowels in a word usually come from one group — a, ị, ọ, ụ (often called \"heavy\") or e, i, o, u (\"light\")."
+    },
+    {
+      "id": "ig-u1-l1-q4",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'Igbo has eight vowels.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Ụdaume",
+        "Igbo",
+        "dị",
+        "asatọ"
+      ],
+      "correctTokens": [
+        "Ụdaume",
+        "Igbo",
+        "dị",
+        "asatọ"
+      ],
+      "pairs": [],
+      "explanation": "Ụdaume = vowel, dị = are/number, asatọ = eight: a, e, i, ị, o, ọ, u, ụ."
+    },
+    {
+      "id": "ig-u1-l1-q5",
+      "type": "audio_listen",
+      "prompt": "Listen to the word with Low-Low tone (Àkwà). What does it mean?",
+      "phrase": "Àkwà",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Bed / Bridge",
+        "Egg",
+        "Cloth",
+        "To cry"
+      ],
+      "correctAnswer": "Bed / Bridge",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "In Igbo, tone determines meaning: 'àkwà' (Low-Low) = bed or bridge; 'àkwá' (Low-High) = egg; 'ákwà' (High-Low) = cloth; 'ákwá' (High-High) = crying."
+    },
+    {
+      "id": "ig-u1-l1-q6",
+      "type": "multiple_choice",
+      "prompt": "Which vowel group does the vowel 'ọ' (dotted O) belong to?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Ụdaume arọ (Heavy / Dotted vowel)",
+        "Ụdaume mfe (Light vowel)",
+        "Mgbochiume (Consonant)",
+        "Ụdaume nwayọọ"
+      ],
+      "correctAnswer": "Ụdaume arọ (Heavy / Dotted vowel)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ọ' has a sub-dot and belongs to the heavy vowel group (otu arọ) alongside ị, ụ, and u."
+    },
+    {
+      "id": "ig-u1-l1-q7",
+      "type": "matching",
+      "prompt": "Match the tone markings with their Igbo names and symbols:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Ụdaelu",
+          "english": "High tone (´)"
+        },
+        {
+          "native": "Ụdaala",
+          "english": "Low tone (`)"
+        },
+        {
+          "native": "Nsụda",
+          "english": "Downstep / Falling tone (-)"
+        },
+        {
+          "native": "Akara ụda",
+          "english": "Tone mark / Diacritic"
+        }
+      ],
+      "explanation": "Ụdaelu (high, ´), ụdaala (low, `), nsụda (downstep, ¯). Akara ụda = tone mark."
+    },
+    {
+      "id": "ig-u1-l1-q8",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Vowel harmony (Iwu nkwekọrịta ụdaume) states that light vowels usually harmonise with ___ vowels.",
+      "missingWord": "light",
+      "options": [
+        "light",
+        "heavy",
+        "consonants",
+        "tones"
+      ],
+      "correctAnswer": "light",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Vowels in a word normally stay in one group: e, i, o, u go together, and a, ị, ọ, ụ go together."
+    },
+    {
+      "id": "ig-u1-l1-q9",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'The Igbo language is beautiful.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Asụsụ",
+        "Igbo",
+        "mara",
+        "mma"
+      ],
+      "correctTokens": [
+        "Asụsụ",
+        "Igbo",
+        "mara",
+        "mma"
+      ],
+      "pairs": [],
+      "explanation": "Asụsụ = language, mara mma = is beautiful."
+    },
+    {
+      "id": "ig-u1-l1-q10",
+      "type": "multiple_choice",
+      "prompt": "What does the word 'ákwá' (High-High tone) mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Crying / Weeping",
+        "Egg",
+        "Bed",
+        "Cloth"
+      ],
+      "correctAnswer": "Crying / Weeping",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ákwá' with two high tones signifies crying or weeping."
+    },
+    {
+      "id": "ig-u1-l1-q11",
+      "type": "audio_listen",
+      "prompt": "Listen to the word with Low-High tone (Àkwá). What does it mean?",
+      "phrase": "Àkwá",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Egg",
+        "Cloth",
+        "Bed",
+        "Bridge"
+      ],
+      "correctAnswer": "Egg",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Àkwá' (Low tone on 'À', High tone on 'wá') means an egg."
+    },
+    {
+      "id": "ig-u1-l1-q12",
+      "type": "matching",
+      "prompt": "Match Igbo tone minimal pairs (akwa):",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Àkwà (Low-Low)",
+          "english": "Bed / Bridge"
+        },
+        {
+          "native": "Àkwá (Low-High)",
+          "english": "Egg"
+        },
+        {
+          "native": "Ákwà (High-Low)",
+          "english": "Cloth / Fabric"
+        },
+        {
+          "native": "Ákwá (High-High)",
+          "english": "Crying / Tears"
+        }
+      ],
+      "explanation": "Same letters, different tones, different words: àkwà (bed), àkwá (egg), ákwà (cloth), ákwá (crying)."
+    },
+    {
+      "id": "ig-u1-l1-q13",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "The digraph 'Ny' in Igbo is exemplified in the word '___' (give).",
+      "missingWord": "nye",
+      "options": [
+        "nye",
+        "rie",
+        "gaa",
+        "bịa"
+      ],
+      "correctAnswer": "nye",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Nye' (to give) uses the palatal nasal digraph 'Ny'."
+    },
+    {
+      "id": "ig-u1-l1-q14",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'We are learning the Igbo letters.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Anyị",
+        "na-amụ",
+        "mkpụrụedemede",
+        "Igbo"
+      ],
+      "correctTokens": [
+        "Anyị",
+        "na-amụ",
+        "mkpụrụedemede",
+        "Igbo"
+      ],
+      "pairs": [],
+      "explanation": "Anyị = we, na-amụ = are learning, mkpụrụedemede = letters."
+    },
+    {
+      "id": "ig-u1-l1-q15",
+      "type": "multiple_choice",
+      "prompt": "Which of the following is a semi-vowel (myiriụdaume) in the Igbo alphabet?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "M and N (Syllabic nasals)",
+        "B and D",
+        "P and T",
+        "G and K"
+      ],
+      "correctAnswer": "M and N (Syllabic nasals)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'M' and 'N' can carry tones and act as syllabic nasals (myiriụdaume) in words like 'mma' (beauty) and 'nna' (father)."
+    },
+    {
+      "id": "ig-u1-l1-q16",
+      "type": "audio_listen",
+      "prompt": "Listen to the word 'Isi'. What is its most common physical meaning?",
+      "phrase": "Isi",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Head",
+        "Blindness",
+        "Smell",
+        "First"
+      ],
+      "correctAnswer": "Head",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Isi' means 'head' (as well as origin or first depending on context and tone)."
+    },
+    {
+      "id": "ig-u1-l1-q17",
+      "type": "multiple_choice",
+      "prompt": "Which pair of vowels belongs to the same harmony group?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "E and I",
+        "A and E",
+        "Ị and I",
+        "Ọ and O"
+      ],
+      "correctAnswer": "E and I",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "E and i are both in the e, i, o, u group. A, ị, ọ, ụ form the other group."
+    },
+    {
+      "id": "ig-u1-l1-q18",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "The 1961 committee that unified the standard Igbo alphabet was known as the ___ Committee.",
+      "missingWord": "Ọnwụ",
+      "options": [
+        "Ọnwụ",
+        "Ward",
+        "Adams",
+        "NERDC"
+      ],
+      "correctAnswer": "Ọnwụ",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "The Ọnwụ Committee established the standard 36-letter Igbo orthography in 1961."
+    },
+    {
+      "id": "ig-u1-l1-q19",
+      "type": "multiple_choice",
+      "prompt": "What does the sub-dot (akara ala) beneath 'ị, ọ, ụ' indicate phonetically?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "It represents retracted tongue root / heavy vowel resonance",
+        "It makes the letter silent",
+        "It doubles the consonant",
+        "It indicates a question"
+      ],
+      "correctAnswer": "It represents retracted tongue root / heavy vowel resonance",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "The sub-dots in Ọnwụ orthography denote heavy vowel resonance / ATR (Advanced Tongue Root) distinction."
+    },
+    {
+      "id": "ig-u1-l1-q20",
+      "type": "matching",
+      "prompt": "Match Igbo phonological terms with English definitions:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Mgbochiume",
+          "english": "Consonant"
+        },
+        {
+          "native": "Ụdaume",
+          "english": "Vowel"
+        },
+        {
+          "native": "Myiriụdaume",
+          "english": "Syllabic nasal / Semi-vowel (m, n)"
+        },
+        {
+          "native": "Mkpọpụta",
+          "english": "Pronunciation / Articulation"
+        }
+      ],
+      "explanation": "mgbochiume (consonant), ụdaume (vowel), myiriụdaume (syllabic nasal m, n), mkpọpụta (pronunciation)."
+    }
+  ]
+}

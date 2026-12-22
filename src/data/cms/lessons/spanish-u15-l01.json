@@ -1,0 +1,225 @@
+{
+  "language": "spanish",
+  "unit": "es-unit-15",
+  "order": 1,
+  "id": "es-u15-l1",
+  "title": "Lección 1: Contraste Avanzado de 'Por' vs. 'Para'",
+  "description": "Domina todos los valores semánticos de por (causa, agente pasivo, tránsito) y para (finalidad, destinatario, fecha límite) y perífrasis asociadas.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "es-u15-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "¿Cuál es el valor fundamental que distingue a 'por' frente a 'para'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'Por' expresa fundamentalmente causa, motivo o medio; 'para' expresa finalidad, destinatario o meta",
+        "'Por' es solo de futuro y 'para' de pasado",
+        "Son completamente sinónimos en todas las frases",
+        "'Para' no se puede usar con personas"
+      ],
+      "correctAnswer": "'Por' expresa fundamentalmente causa, motivo o medio; 'para' expresa finalidad, destinatario o meta",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "La distinción matriz: 'por' mira hacia el origen/causa que impulsa la acción; 'para' mira hacia el objetivo/propósito hacia el que avanza."
+    },
+    {
+      "id": "es-u15-l1-q2",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "El pintor fue premiado ___ su extraordinaria técnica del claroscuro.",
+      "missingWord": "por",
+      "options": [
+        "por",
+        "para",
+        "de",
+        "con"
+      ],
+      "correctAnswer": "por",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Causa o motivo de la condecoración: 'por su extraordinaria técnica'."
+    },
+    {
+      "id": "es-u15-l1-q3",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "El autor escribió esta obra de teatro ___ concienciar sobre la justicia social.",
+      "missingWord": "para",
+      "options": [
+        "para",
+        "por",
+        "en",
+        "hacia"
+      ],
+      "correctAnswer": "para",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Finalidad u objetivo de la escritura: 'para concienciar'."
+    },
+    {
+      "id": "es-u15-l1-q4",
+      "type": "matching",
+      "prompt": "Empareja los usos específicos de 'por' y 'para':",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Pintado / Escrito por...",
+          "english": "Agente de la creación artística (por)"
+        },
+        {
+          "native": "El cuadro estará listo para el viernes",
+          "english": "Fecha límite o término (para)"
+        },
+        {
+          "native": "Pasear por el museo",
+          "english": "Tránsito o espacio aproximado (por)"
+        },
+        {
+          "native": "Un poema para su musa",
+          "english": "Destinatario final (para)"
+        }
+      ],
+      "explanation": "'Por' indica el autor ('escrito por Cervantes') y el lugar por donde se pasa ('pasear por el museo'); 'para', la fecha límite ('para el viernes') y el destinatario ('un poema para su musa')."
+    },
+    {
+      "id": "es-u15-l1-q5",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "___ su avanzada edad, el novelista conserva una prodigiosa agilidad mental.",
+      "missingWord": "Para",
+      "options": [
+        "Para",
+        "Por",
+        "Hacia",
+        "Mediante"
+      ],
+      "correctAnswer": "Para",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Para' expresa relación de norma o comparación atípica ('Para la edad que tiene, está muy activo')."
+    },
+    {
+      "id": "es-u15-l1-q6",
+      "type": "multiple_choice",
+      "prompt": "¿Qué matiz tiene la expresión: 'Estar por + infinitivo' (ej. 'La escultura está por terminar')?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Acción pendiente o inacabada que aún falta por realizar",
+        "Acción ya finalizada con éxito",
+        "Acción que se repite habitualmente",
+        "Acción realizada por otra persona"
+      ],
+      "correctAnswer": "Acción pendiente o inacabada que aún falta por realizar",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Estar por + infinitivo' indica que algo todavía no se ha hecho o está incompleto."
+    },
+    {
+      "id": "es-u15-l1-q7",
+      "type": "matching",
+      "prompt": "Empareja las perífrasis con 'por' y 'para':",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "El tren está para salir",
+          "english": "A punto de suceder de forma inminente"
+        },
+        {
+          "native": "Estoy por irme a casa",
+          "english": "Inclinación o voluntad subjetiva"
+        },
+        {
+          "native": "Por si las moscas / acaso",
+          "english": "Precaución ante posible contingencia"
+        },
+        {
+          "native": "Para colmo de males",
+          "english": "Añadido que empeora la situación"
+        }
+      ],
+      "explanation": "'Estar para + infinitivo' = estar a punto de; 'estar por + infinitivo' = tener ganas de o estar casi decidido; 'por si acaso' = como precaución; 'para colmo' = y, encima, algo peor."
+    },
+    {
+      "id": "es-u15-l1-q8",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "La obra maestra 'Las Meninas' fue pintada ___ Diego Velázquez en 1656.",
+      "missingWord": "por",
+      "options": [
+        "por",
+        "para",
+        "desde",
+        "en"
+      ],
+      "correctAnswer": "por",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Complemento agente de autoría en voz pasiva: 'pintada por Diego Velázquez'."
+    },
+    {
+      "id": "es-u15-l1-q9",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "No fuimos al festival de cine no ___ falta de interés, sino por escasez de presupuesto.",
+      "missingWord": "por",
+      "options": [
+        "por",
+        "para",
+        "ante",
+        "hacia"
+      ],
+      "correctAnswer": "por",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Causa negada: 'no por falta de interés, sino por...'."
+    },
+    {
+      "id": "es-u15-l1-q10",
+      "type": "multiple_choice",
+      "prompt": "Completa la frase con el conector de finalidad correcto: 'El museo amplió sus salas ___ que los visitantes pudieran contemplar las esculturas con mayor comodidad'.",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "para",
+        "por",
+        "a fin",
+        "porque"
+      ],
+      "correctAnswer": "para",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Para que + subjuntivo' es la locución final por excelencia cuando los sujetos de la oración son distintos."
+    }
+  ]
+}

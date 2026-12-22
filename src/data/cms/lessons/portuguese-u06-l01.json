@@ -1,0 +1,202 @@
+{
+  "language": "portuguese",
+  "unit": "pt-unit-5",
+  "order": 1,
+  "id": "pt-u2-l6",
+  "title": "Lesson 5.1: O Texto Expositivo-Informativo",
+  "description": "Leitura e análise de excertos de manuais escolares (Ciências e História de Portugal). Conectores lógicos de causa e consequência (porque, visto que, dado que).",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "pt-u5-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "Qual é o principal objetivo comunicativo de um texto expositivo-informativo num manual escolar de História?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Transmitir conhecimentos de forma clara e objetiva, com base em factos",
+        "Convencer o leitor a adotar uma opinião",
+        "Contar uma história com personagens e enredo",
+        "Exprimir os sentimentos do autor"
+      ],
+      "correctAnswer": "Transmitir conhecimentos de forma clara e objetiva, com base em factos",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "O texto expositivo-informativo explica e informa com rigor e neutralidade. Convencer é próprio do texto argumentativo; contar, do narrativo."
+    },
+    {
+      "id": "pt-u5-l1-q2",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "D. Afonso Henriques conquistou Lisboa em 1147, ___ contou com o auxílio crucial dos cruzados nórdicos.",
+      "missingWord": "dado que",
+      "options": [
+        "dado que",
+        "embora",
+        "portanto",
+        "para que"
+      ],
+      "correctAnswer": "dado que",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Dado que' é uma locução conjuncional causal equivalente a 'visto que' ou 'porque'."
+    },
+    {
+      "id": "pt-u5-l1-q3",
+      "type": "scramble",
+      "prompt": "Ordene a explicação histórica sobre a expansão marítima portuguesa:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Portugal",
+        "iniciou",
+        "as",
+        "navegações",
+        "devido",
+        "à",
+        "sua",
+        "posição",
+        "geográfica."
+      ],
+      "correctTokens": [
+        "Portugal",
+        "iniciou",
+        "as",
+        "navegações",
+        "devido",
+        "à",
+        "sua",
+        "posição",
+        "geográfica."
+      ],
+      "pairs": [],
+      "explanation": "Uso do conector causal 'devido a' para justificar o pioneirismo marítimo nacional."
+    },
+    {
+      "id": "pt-u5-l1-q4",
+      "type": "matching",
+      "prompt": "Associe os conectores causais e explicativos às respetivas frases de ligação lógica:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Visto que",
+          "english": "Visto que a temperatura subiu, a água evaporou rapidamente."
+        },
+        {
+          "native": "Por conseguinte",
+          "english": "Houve seca severa; por conseguinte, a colheita diminuiu."
+        },
+        {
+          "native": "Já que",
+          "english": "Já que terminámos a experiência, vamos limpar o laboratório."
+        },
+        {
+          "native": "Por causa de",
+          "english": "O caminho marítimo foi explorado por causa da rota das especiarias."
+        }
+      ],
+      "explanation": "'Visto que', 'já que' e 'por causa de' introduzem a causa; 'por conseguinte' introduz a consequência."
+    },
+    {
+      "id": "pt-u5-l1-q5",
+      "type": "multiple_choice",
+      "prompt": "Em que ano ocorreu a Revolução dos Cravos que restaurou a Democracia em Portugal?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "25 de abril de 1974",
+        "5 de outubro de 1910",
+        "1 de dezembro de 1640",
+        "10 de junho de 1986"
+      ],
+      "correctAnswer": "25 de abril de 1974",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "O 25 de Abril de 1974 assinala a Revolução dos Cravos, que pôs fim a 48 anos de ditadura do Estado Novo e instituiu a democracia constitucional."
+    },
+    {
+      "id": "pt-u5-l1-q6",
+      "type": "audio_listen",
+      "prompt": "Ouça o resumo histórico e aponte a data fundamental mencionada:",
+      "phrase": "Em 1290, o Rei D. Dinis fundou o primeiro Estudo Geral português, que viria a dar origem à prestigiada Universidade de Coimbra.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "A fundação do primeiro Estudo Geral, em 1290, por D. Dinis",
+        "A fundação da Universidade de Coimbra em 1537 por D. João III",
+        "A fundação do primeiro Estudo Geral, em 1290, por D. Afonso Henriques",
+        "A transferência da universidade para Lisboa em 1290"
+      ],
+      "correctAnswer": "A fundação do primeiro Estudo Geral, em 1290, por D. Dinis",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Em 1290 D. Dinis fundou o Estudo Geral, origem da Universidade de Coimbra (instalada definitivamente em Coimbra em 1537)."
+    },
+    {
+      "id": "pt-u5-l1-q7",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "As plantas realizam a fotossíntese ___ absorvem a luz solar através da clorofila.",
+      "missingWord": "porque",
+      "options": [
+        "porque",
+        "embora",
+        "contudo",
+        "ainda"
+      ],
+      "correctAnswer": "porque",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Porque' introduz a oração causal que explica o mecanismo da fotossíntese."
+    },
+    {
+      "id": "pt-u5-l1-q8",
+      "type": "matching",
+      "prompt": "Associe as datas históricas marcantes aos acontecimentos em Portugal:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "1143",
+          "english": "Tratado de Zamora e reconhecimento da independência do reino"
+        },
+        {
+          "native": "1498",
+          "english": "Vasco da Gama descobre o caminho marítimo para a Índia"
+        },
+        {
+          "native": "1755",
+          "english": "Grande Terramoto de Lisboa e reconstrução pombalina"
+        },
+        {
+          "native": "1986",
+          "english": "Adesão de Portugal à CEE (Comunidade Económica Europeia)"
+        }
+      ],
+      "explanation": "1143: independência reconhecida em Zamora; 1498: Vasco da Gama chega à Índia; 1755: terramoto de Lisboa; 1986: adesão à CEE."
+    }
+  ]
+}

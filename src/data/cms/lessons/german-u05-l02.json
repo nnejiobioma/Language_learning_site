@@ -1,0 +1,200 @@
+{
+  "language": "german",
+  "unit": "de-unit-5",
+  "order": 2,
+  "id": "de-u5-l2",
+  "title": "Lesson 5.2: Schriftverkehr mit Behörden",
+  "description": "Offizielle Briefe und E-Mails an Behörden formulieren: Betreffzeile, Aktenzeichen, formelle Anrede und Schlussformeln.",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "de-u5-l2-q1",
+      "type": "multiple_choice",
+      "prompt": "Wie lautet die korrekte formelle Anrede in einem Brief an eine Behörde, wenn der Name des Empfängers unbekannt ist?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Sehr geehrte Damen und Herren,",
+        "Sehr geehrte Damen und Herren!",
+        "Liebe Damen und Herren,",
+        "Guten Tag liebes Team,"
+      ],
+      "correctAnswer": "Sehr geehrte Damen und Herren,",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Sehr geehrte Damen und Herren,' mit Komma ist die Standardanrede, wenn der Name unbekannt ist. Das Ausrufezeichen gilt als veraltet, 'Liebe…' ist für Behörden zu vertraulich."
+    },
+    {
+      "id": "de-u5-l2-q2",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Bei Rückfragen geben Sie bitte immer unser ___ an (z. B. AZ: 2024-X45).",
+      "missingWord": "Aktenzeichen",
+      "options": [
+        "Aktenzeichen",
+        "Kennzeichen",
+        "Zeichen",
+        "Kundenkonto"
+      ],
+      "correctAnswer": "Aktenzeichen",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Das 'Aktenzeichen' (AZ) ermöglicht Behörden die sofortige Zuordnung eines Schreibens zum Vorgang."
+    },
+    {
+      "id": "de-u5-l2-q3",
+      "type": "matching",
+      "prompt": "Ordnen Sie die Elemente eines deutschen DIN-Geschäftsbriefs zu:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Briefkopf",
+          "english": "Absender mit Anschrift und Kontaktdaten"
+        },
+        {
+          "native": "Betreffzeile",
+          "english": "Kurze Inhaltsangabe in fetter Schrift ohne Punkt"
+        },
+        {
+          "native": "Grußformel",
+          "english": "Mit freundlichen Grüßen (ohne Komma)"
+        },
+        {
+          "native": "Anlagenvermerk",
+          "english": "Hinweis auf beigefügte Dokumente (Anlage)"
+        }
+      ],
+      "explanation": "Briefkopf oben, dann Betreff (fett, ohne Punkt), Anrede, Text und Grußformel ohne Komma. Ganz unten verweist der Anlagenvermerk auf beigefügte Kopien."
+    },
+    {
+      "id": "de-u5-l2-q4",
+      "type": "scramble",
+      "prompt": "Bauen Sie die förmliche Bitte im Behördenbrief zusammen:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Ich",
+        "bitte",
+        "Sie",
+        "höflich",
+        "um",
+        "eine",
+        "schriftliche",
+        "Bestätigung."
+      ],
+      "correctTokens": [
+        "Ich",
+        "bitte",
+        "Sie",
+        "höflich",
+        "um",
+        "eine",
+        "schriftliche",
+        "Bestätigung."
+      ],
+      "pairs": [],
+      "explanation": "Standardformel für amtliche Anträge: 'Ich bitte Sie höflich um eine schriftliche Bestätigung'."
+    },
+    {
+      "id": "de-u5-l2-q5",
+      "type": "multiple_choice",
+      "prompt": "Wird nach der deutschen Schlussformel 'Mit freundlichen Grüßen' ein Komma gesetzt?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Nein, nach 'Mit freundlichen Grüßen' steht kein Satzzeichen",
+        "Ja, wie im Englischen steht ein Komma",
+        "Ja, ein Punkt beendet die Grußformel",
+        "Nur in E-Mails, nicht in Briefen"
+      ],
+      "correctAnswer": "Nein, nach 'Mit freundlichen Grüßen' steht kein Satzzeichen",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Ein wichtiger Unterschied zum Englischen: Im Deutschen folgt nach 'Mit freundlichen Grüßen' kein Satzzeichen."
+    },
+    {
+      "id": "de-u5-l2-q6",
+      "type": "audio_listen",
+      "prompt": "Hören Sie die Fristbelehrung auf dem behördlichen Bescheid. Wie lang ist die Widerspruchsfrist?",
+      "phrase": "Gegen diesen Bescheid können Sie innerhalb eines Monats nach Bekanntgabe schriftlich Widerspruch einlegen.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Innerhalb eines Monats",
+        "Innerhalb von zwei Wochen",
+        "Innerhalb von drei Monaten",
+        "Innerhalb eines Jahres"
+      ],
+      "correctAnswer": "Innerhalb eines Monats",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Die Rechtsbehelfsbelehrung nennt: 'innerhalb eines Monats nach Bekanntgabe'."
+    },
+    {
+      "id": "de-u5-l2-q7",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Hiermit lege ich gegen Ihren Bescheid vom 14. Mai form- und fristgerecht ___ ein.",
+      "missingWord": "Widerspruch",
+      "options": [
+        "Widerspruch",
+        "Berufung",
+        "Revision",
+        "Anzeige"
+      ],
+      "correctAnswer": "Widerspruch",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Gegen einen Verwaltungsbescheid legt man 'Widerspruch' ein. Berufung und Revision richten sich gegen Gerichtsurteile, eine Anzeige erstattet man bei einer Straftat."
+    },
+    {
+      "id": "de-u5-l2-q8",
+      "type": "matching",
+      "prompt": "Ordnen Sie die Lücken dem richtigen Genitivartikel zu:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "der Antrag ___ Bürgers (der Bürger)",
+          "english": "des"
+        },
+        {
+          "native": "die Bestätigung ___ Stadt (die Stadt)",
+          "english": "der"
+        },
+        {
+          "native": "die Unterschrift ___ Sachbearbeiterin (eine Sachbearbeiterin)",
+          "english": "einer"
+        },
+        {
+          "native": "der Stempel ___ Amtes (ein Amt)",
+          "english": "eines"
+        }
+      ],
+      "explanation": "Genitiv: maskulin und neutral des/eines (+ -(e)s am Nomen), feminin und Plural der/einer. Das Nomen zeigt keinen Genitiv an, wenn es feminin ist."
+    }
+  ]
+}

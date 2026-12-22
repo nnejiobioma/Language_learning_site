@@ -26,6 +26,12 @@ public_folder: "/images/uploads"
 
 publish_mode: simple
 
+# File names for new lessons: plain letters, digits and dashes only.
+slug:
+  encoding: "ascii"
+  clean_accents: true
+  sanitize_replacement: "-"
+
 collections:
   # ============================================================================
   # 1. WEBSITE PAGES
@@ -284,7 +290,7 @@ collections:
   - name: "curricula"
     label: "📚 Courses"
     label_singular: "Course"
-    description: "One course per language. Open a language, then a section: Culture, Flashcards, or Units → Lessons → Questions. Changes appear on the site a few minutes after you publish."
+    description: "One course per language: its name and greeting, Culture tips, Flashcards and the list of Units. Lessons and their questions are in 📝 Lessons. Changes appear on the site a few minutes after you publish."
     folder: "src/data/cms/curricula"
     extension: "json"
     format: "json"
@@ -366,122 +372,153 @@ collections:
         collapsed: true
         minimize_collapsed: true
         summary: "{{fields.title}} · {{fields.level}}"
+        hint: "Units only hold a title and level. Their lessons are edited in 📝 Lessons. Don't delete a unit that still has lessons: they would stop showing."
         fields:
           - { label: "Unit title", name: "title", widget: "string" }
           - { label: "Unit subtitle (usually the English meaning)", name: "subtitle", widget: "text" }
           - { label: "Level", name: "level", widget: "string", hint: "Units with the same level are grouped together on the Learn page, e.g. “Level A1: Beginner”. Copy the exact wording from another unit at that level." }
-          - label: "Lessons"
-            name: "lessons"
-            label_singular: "lesson"
-            widget: "list"
-            collapsed: true
-            minimize_collapsed: true
-            summary: "{{fields.title}} · {{fields.xp}} XP"
-            fields:
-              - { label: "Lesson title", name: "title", widget: "string" }
-              - { label: "Short description (shown under the title)", name: "description", widget: "text" }
-              - { label: "XP for finishing", name: "xp", widget: "number", value_type: "int", default: 20, min: 5, max: 100 }
-              - label: "Questions"
-                name: "questions"
-                label_singular: "question"
-                widget: "list"
-                collapsed: true
-                minimize_collapsed: true
-                hint: "Use “Add question” and pick a type. Each type only asks for what it needs."
-                types:
-                  - label: "Multiple choice"
-                    name: "multiple_choice"
-                    widget: "object"
-                    summary: "Choice · {{fields.prompt}} → {{fields.correctAnswer}}"
-                    fields:
-                      - { label: "Question", name: "prompt", widget: "text" }
-                      - label: "Answers to choose from"
-                        name: "options"
-                        label_singular: "answer"
-                        widget: "list"
-                        hint: "Put the correct answer in this list too. The order is shuffled for learners."
-                        field: { label: "Answer", name: "option", widget: "string" }
-                      - { label: "Correct answer (type it exactly as in the list)", name: "correctAnswer", widget: "string" }
-                      - { label: "Explanation (shown after answering)", name: "explanation", widget: "text", required: false }
-                      - { label: "Question ID", name: "id", widget: "autoid", prefix: "q" }
-                  - label: "Fill in the blank"
-                    name: "fill_blank"
-                    widget: "object"
-                    summary: "Blank · {{fields.sentence}} → {{fields.correctAnswer}}"
-                    fields:
-                      - { label: "Instruction", name: "prompt", widget: "text", default: "Choose the word that completes the sentence.", required: false, hint: "Leave empty to show only the sentence." }
-                      - { label: "Sentence (write ___ where the missing word goes)", name: "sentence", widget: "string" }
-                      - label: "Words to choose from"
-                        name: "options"
-                        label_singular: "word"
-                        widget: "list"
-                        hint: "Include the correct word."
-                        field: { label: "Word", name: "option", widget: "string" }
-                      - { label: "Correct word (exactly as in the list)", name: "correctAnswer", widget: "string" }
-                      - { label: "Explanation (shown after answering)", name: "explanation", widget: "text", required: false }
-                      - { label: "Question ID", name: "id", widget: "autoid", prefix: "q" }
-                  - label: "Listening"
-                    name: "audio_listen"
-                    widget: "object"
-                    summary: "Listen · {{fields.phrase}} → {{fields.correctAnswer}}"
-                    fields:
-                      - { label: "Question", name: "prompt", widget: "text", hint: "e.g. “What did you hear?”" }
-                      - { label: "Sentence read aloud", name: "phrase", widget: "string", hint: "The site reads this aloud in the course language." }
-                      - label: "Answers to choose from"
-                        name: "options"
-                        label_singular: "answer"
-                        widget: "list"
-                        hint: "Include the correct answer."
-                        field: { label: "Answer", name: "option", widget: "string" }
-                      - { label: "Correct answer (exactly as in the list)", name: "correctAnswer", widget: "string" }
-                      - { label: "Explanation (shown after answering)", name: "explanation", widget: "text", required: false }
-                      - { label: "Question ID", name: "id", widget: "autoid", prefix: "q" }
-                  - label: "Build the sentence"
-                    name: "scramble"
-                    widget: "object"
-                    summary: "Build · {{fields.prompt}}"
-                    fields:
-                      - { label: "Instruction", name: "prompt", widget: "text", hint: "e.g. “Translate: I am a student.”" }
-                      - label: "Correct sentence, one word per line"
-                        name: "correctTokens"
-                        label_singular: "word"
-                        widget: "list"
-                        hint: "Add the words in the right order."
-                        field: { label: "Word", name: "token", widget: "string" }
-                      - label: "Word tiles shown to the learner"
-                        name: "tokens"
-                        label_singular: "word"
-                        widget: "list"
-                        hint: "All the words above, plus one or two extra words to make it harder. The tiles are shuffled for learners."
-                        field: { label: "Word", name: "token", widget: "string" }
-                      - { label: "Explanation (shown after answering)", name: "explanation", widget: "text", required: false }
-                      - { label: "Question ID", name: "id", widget: "autoid", prefix: "q" }
-                      - { label: "correctAnswer", name: "correctAnswer", widget: "hidden" }
-                  - label: "Match the pairs"
-                    name: "matching"
-                    widget: "object"
-                    summary: "Match · {{fields.prompt}}"
-                    fields:
-                      - { label: "Instruction", name: "prompt", widget: "text", default: "Match each word with its meaning." }
-                      - label: "Pairs"
-                        name: "pairs"
-                        label_singular: "pair"
-                        widget: "list"
-                        summary: "{{fields.native}} ↔ {{fields.english}}"
-                        hint: "Usually 4 pairs. Each side is shuffled for learners."
-                        fields:
-                          - { label: "Word or phrase", name: "native", widget: "string" }
-                          - { label: "Its match", name: "english", widget: "string" }
-                      - { label: "Explanation (shown after answering)", name: "explanation", widget: "text", required: false }
-                      - { label: "Question ID", name: "id", widget: "autoid", prefix: "q" }
-              - { label: "Lesson ID", name: "id", widget: "autoid", prefix: "lesson" }
           - { label: "Unit ID", name: "id", widget: "autoid", prefix: "unit" }
           - { label: "unitNumber", name: "unitNumber", widget: "hidden" }
           - { label: "icon", name: "icon", widget: "hidden" }
           - { label: "color", name: "color", widget: "hidden" }
 
   # ============================================================================
-  # 3. LANGUAGE LIST
+  # 3. LESSONS: one page per lesson (src/data/cms/lessons/*.json)
+  # ============================================================================
+  # Each file names its course (language), unit (the unit's id in that course)
+  # and its place in the unit (order). src/data/courseLessons.js puts them back
+  # together for the site. The unit picker and the preview are in index.html.
+  - name: "lessons"
+    label: "📝 Lessons"
+    label_singular: "New lesson"
+    description: "One page per lesson. Choose a language under “Filter by”, open a lesson and edit its questions. To add a lesson, click “New lesson” and choose its course and unit. The panel on the right shows the questions the way learners see them."
+    folder: "src/data/cms/lessons"
+    extension: "json"
+    format: "json"
+    create: true
+    delete: true
+    slug: "{{fields.language}}-{{slug}}-{{year}}{{month}}{{day}}{{hour}}{{minute}}"
+    identifier_field: "title"
+    summary: "{{unit}} · {{title}}"
+    view_filters:
+      - { label: "🇪🇸 Spanish", field: "language", pattern: "^spanish$" }
+      - { label: "🇫🇷 French", field: "language", pattern: "^french$" }
+      - { label: "🇩🇪 German", field: "language", pattern: "^german$" }
+      - { label: "🇯🇵 Japanese", field: "language", pattern: "^japanese$" }
+      - { label: "🇨🇳 Mandarin", field: "language", pattern: "^mandarin$" }
+      - { label: "🇳🇬 Nigerian Pidgin", field: "language", pattern: "^pidgin$" }
+      - { label: "Yoruba", field: "language", pattern: "^yoruba$" }
+      - { label: "🇵🇹 Portuguese", field: "language", pattern: "^portuguese$" }
+      - { label: "🇸🇪 Swedish", field: "language", pattern: "^swedish$" }
+      - { label: "🇫🇮 Finnish", field: "language", pattern: "^finnish$" }
+      - { label: "Igbo", field: "language", pattern: "^igbo$" }
+      - { label: "Hausa", field: "language", pattern: "^hausa$" }
+    view_groups:
+      - { label: "Unit", field: "unit" }
+    fields:
+      - { label: "Course and unit", name: "unit", widget: "unitpicker", hint: "Choose the unit this lesson belongs to. Units are grouped by language." }
+      - { label: "Language", name: "language", widget: "hidden" }
+      - { label: "Lesson number in the unit", name: "order", widget: "number", value_type: "float", default: 1, min: 0, hint: "Lessons are shown in this order. To put a lesson between 2 and 3, use 2.5." }
+      - { label: "Lesson title", name: "title", widget: "string" }
+      - { label: "Short description (shown under the title)", name: "description", widget: "text" }
+      - { label: "XP for finishing", name: "xp", widget: "number", value_type: "int", default: 20, min: 5, max: 100 }
+      - label: "Questions"
+        name: "questions"
+        label_singular: "question"
+        widget: "list"
+        collapsed: true
+        minimize_collapsed: false
+        hint: "Use “Add question” and pick a type. Each type only asks for what it needs."
+        types:
+          - label: "Multiple choice"
+            name: "multiple_choice"
+            widget: "object"
+            summary: "Choice · {{fields.prompt}} → {{fields.correctAnswer}}"
+            fields:
+              - { label: "Question", name: "prompt", widget: "text" }
+              - label: "Answers to choose from"
+                name: "options"
+                label_singular: "answer"
+                widget: "list"
+                hint: "Put the correct answer in this list too. The order is shuffled for learners."
+                field: { label: "Answer", name: "option", widget: "string" }
+              - { label: "Correct answer (type it exactly as in the list)", name: "correctAnswer", widget: "string" }
+              - { label: "Explanation (shown after answering)", name: "explanation", widget: "text", required: false }
+              - { label: "Question ID", name: "id", widget: "autoid", prefix: "q" }
+          - label: "Fill in the blank"
+            name: "fill_blank"
+            widget: "object"
+            summary: "Blank · {{fields.sentence}} → {{fields.correctAnswer}}"
+            fields:
+              - { label: "Instruction", name: "prompt", widget: "text", default: "Choose the word that completes the sentence.", required: false, hint: "Leave empty to show only the sentence." }
+              - { label: "Sentence (write ___ where the missing word goes)", name: "sentence", widget: "string" }
+              - label: "Words to choose from"
+                name: "options"
+                label_singular: "word"
+                widget: "list"
+                hint: "Include the correct word."
+                field: { label: "Word", name: "option", widget: "string" }
+              - { label: "Correct word (exactly as in the list)", name: "correctAnswer", widget: "string" }
+              - { label: "Explanation (shown after answering)", name: "explanation", widget: "text", required: false }
+              - { label: "Question ID", name: "id", widget: "autoid", prefix: "q" }
+          - label: "Listening"
+            name: "audio_listen"
+            widget: "object"
+            summary: "Listen · {{fields.phrase}} → {{fields.correctAnswer}}"
+            fields:
+              - { label: "Question", name: "prompt", widget: "text", hint: "e.g. “What did you hear?”" }
+              - { label: "Sentence read aloud", name: "phrase", widget: "string", hint: "The site reads this aloud in the course language." }
+              - label: "Answers to choose from"
+                name: "options"
+                label_singular: "answer"
+                widget: "list"
+                hint: "Include the correct answer."
+                field: { label: "Answer", name: "option", widget: "string" }
+              - { label: "Correct answer (exactly as in the list)", name: "correctAnswer", widget: "string" }
+              - { label: "Explanation (shown after answering)", name: "explanation", widget: "text", required: false }
+              - { label: "Question ID", name: "id", widget: "autoid", prefix: "q" }
+          - label: "Build the sentence"
+            name: "scramble"
+            widget: "object"
+            summary: "Build · {{fields.prompt}}"
+            fields:
+              - { label: "Instruction", name: "prompt", widget: "text", hint: "e.g. “Translate: I am a student.”" }
+              - label: "Correct sentence, one word per line"
+                name: "correctTokens"
+                label_singular: "word"
+                widget: "list"
+                hint: "Add the words in the right order."
+                field: { label: "Word", name: "token", widget: "string" }
+              - label: "Word tiles shown to the learner"
+                name: "tokens"
+                label_singular: "word"
+                widget: "list"
+                hint: "All the words above, plus one or two extra words to make it harder. The tiles are shuffled for learners."
+                field: { label: "Word", name: "token", widget: "string" }
+              - { label: "Explanation (shown after answering)", name: "explanation", widget: "text", required: false }
+              - { label: "Question ID", name: "id", widget: "autoid", prefix: "q" }
+              - { label: "correctAnswer", name: "correctAnswer", widget: "hidden" }
+          - label: "Match the pairs"
+            name: "matching"
+            widget: "object"
+            summary: "Match · {{fields.prompt}}"
+            fields:
+              - { label: "Instruction", name: "prompt", widget: "text", default: "Match each word with its meaning." }
+              - label: "Pairs"
+                name: "pairs"
+                label_singular: "pair"
+                widget: "list"
+                summary: "{{fields.native}} ↔ {{fields.english}}"
+                hint: "Usually 4 pairs. Each side is shuffled for learners."
+                fields:
+                  - { label: "Word or phrase", name: "native", widget: "string" }
+                  - { label: "Its match", name: "english", widget: "string" }
+              - { label: "Explanation (shown after answering)", name: "explanation", widget: "text", required: false }
+              - { label: "Question ID", name: "id", widget: "autoid", prefix: "q" }
+      - { label: "Lesson ID", name: "id", widget: "autoid", prefix: "lesson" }
+
+  # ============================================================================
+  # 4. LANGUAGE LIST
   # ============================================================================
   - name: "languages_catalog"
     label: "🌍 Language list"
@@ -514,7 +551,7 @@ collections:
               - { label: "Language ID", name: "id", widget: "hidden" }
 
   # ============================================================================
-  # 4. EXTRAS
+  # 5. EXTRAS
   # ============================================================================
   - name: "extras"
     label: "🗂️ Subscribers & extras"

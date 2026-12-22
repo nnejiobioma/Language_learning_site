@@ -1,0 +1,439 @@
+{
+  "language": "pidgin",
+  "unit": "p-unit-9",
+  "order": 1,
+  "id": "p-u9-l1",
+  "title": "Lesson 1: Code-Switching & Diglossia (Acrolect vs Basilect)",
+  "description": "Navigate the NPE post-creole continuum: differentiate between the Basilect (broad street Pidgin), Mesolect (urban colloquial), and Acrolect (formal broadcast/publishing standard).",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "p-u9-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "What is the 'post-creole continuum' in Nigerian Pidgin sociolinguistics?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "A spectrum of speech varieties ranging from the most colloquial basilect to formal media acrolect",
+        "A test taken by ship captains",
+        "A dictionary containing only French loanwords",
+        "A railway connecting Lagos to Kano"
+      ],
+      "correctAnswer": "A spectrum of speech varieties ranging from the most colloquial basilect to formal media acrolect",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Linguists identify the basilect (deep, substrate-heavy), mesolect (urban common), and acrolect (formal/educated media standard)."
+    },
+    {
+      "id": "p-u9-l1-q2",
+      "type": "multiple_choice",
+      "prompt": "How does the Acrolect standard used by BBC News Pidgin and West African broadcast media differ from street Basilect?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "It uses standardized orthography, consistent syntax, and professional vocabulary accessible across West Africa",
+        "It eliminates all African vocabulary and copies British English",
+        "It is spoken only by infants",
+        "It uses Shakespearean sonnets"
+      ],
+      "correctAnswer": "It uses standardized orthography, consistent syntax, and professional vocabulary accessible across West Africa",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "The acrolect maintains rigorous grammar (don, dey, wey, -am) while avoiding regional Delta or Lagos localized slang."
+    },
+    {
+      "id": "p-u9-l1-q3",
+      "type": "multiple_choice",
+      "prompt": "What does 'code-switching' mean when a speaker moves between Nigerian Pidgin and Standard English?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Fluidly shifting languages within a single conversation depending on social context, audience, and intimacy",
+        "Translating computer programming code",
+        "Speaking in Morse code over radio",
+        "Forgetting how to speak one's mother tongue"
+      ],
+      "correctAnswer": "Fluidly shifting languages within a single conversation depending on social context, audience, and intimacy",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Code-switching signals shared identity, solidarity, humorous commentary, or thematic authority."
+    },
+    {
+      "id": "p-u9-l1-q4",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: 'In formal broadcasting, NPE serves as a national _____ (bridge language) uniting diverse ethnic groups.'",
+      "phrase": "",
+      "sentence": "In formal broadcasting, NPE serves as a national ___ (bridge language) uniting diverse ethnic groups.",
+      "missingWord": "lingua franca",
+      "options": [
+        "lingua franca",
+        "dead language",
+        "secret code",
+        "foreign tongue"
+      ],
+      "correctAnswer": "lingua franca",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "NPE is Nigeria's most widely spoken inter-ethnic lingua franca."
+    },
+    {
+      "id": "p-u9-l1-q5",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: 'The deepest, broad street variety of Pidgin is known linguistically as the _____ (basilect).'",
+      "phrase": "",
+      "sentence": "The deepest, broad street variety of Pidgin is known linguistically as the ___ (basilect).",
+      "missingWord": "basilect",
+      "options": [
+        "basilect",
+        "acrolect",
+        "mesolect",
+        "dialect"
+      ],
+      "correctAnswer": "basilect",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Basilect denotes the most divergent, grassroots variety on the continuum."
+    },
+    {
+      "id": "p-u9-l1-q6",
+      "type": "multiple_choice",
+      "prompt": "When an educated Nigerian professional switches from English to Pidgin in an office, what interpersonal signal does it convey?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Warmth, camaraderie, cultural solidarity, and leveling of formal hierarchical distance",
+        "Illiteracy and ignorance",
+        "An insult to the company director",
+        "A request to stop working"
+      ],
+      "correctAnswer": "Warmth, camaraderie, cultural solidarity, and leveling of formal hierarchical distance",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Pidgin serves as an egalitarian social lubricant dismantling rigid colonial pretension."
+    },
+    {
+      "id": "p-u9-l1-q7",
+      "type": "multiple_choice",
+      "prompt": "Which register would you expect in a formal BBC Pidgin or broadcast health announcement?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Clear, standardized Pidgin using terms like 'doctor dem', 'take care of your body', and 'things wey you fit do'",
+        "Heavy Warri street slangs with profanity",
+        "Latin medical terms without any explanation",
+        "Broken nursery rhymes"
+      ],
+      "correctAnswer": "Clear, standardized Pidgin using terms like 'doctor dem', 'take care of your body', and 'things wey you fit do'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Standard media Pidgin prioritizes broad clarity, dignity, and inter-regional comprehension."
+    },
+    {
+      "id": "p-u9-l1-q8",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: 'Standard media Pidgin uses the enclitic pronoun _____ (it/him/her) with hyphens as in use-am, read-am.'",
+      "phrase": "",
+      "sentence": "Standard media Pidgin uses the enclitic pronoun ___ (it/him/her) with hyphens as in use-am, read-am.",
+      "missingWord": "-am",
+      "options": [
+        "-am",
+        "-it",
+        "-im",
+        "-dem"
+      ],
+      "correctAnswer": "-am",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Hyphenated enclitic '-am' is standard in broadcast and literary orthography."
+    },
+    {
+      "id": "p-u9-l1-q9",
+      "type": "multiple_choice",
+      "prompt": "How does the formal media register translate 'According to the Minister'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'As the Minister talk-am' or 'As the Minister talk'",
+        "'Minister saying this'",
+        "'From the mouth of government'",
+        "'Minister was shouting'"
+      ],
+      "correctAnswer": "'As the Minister talk-am' or 'As the Minister talk'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'As [official] talk-am' is standard broadcast attribution."
+    },
+    {
+      "id": "p-u9-l1-q10",
+      "type": "multiple_choice",
+      "prompt": "In diglossic code-switching, which particle is often inserted as an emphatic pragmatic discourse tag?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'Abi?', 'Sha', or 'Jare'",
+        "'Nevertheless'",
+        "'Furthermore'",
+        "'Heretofore'"
+      ],
+      "correctAnswer": "'Abi?', 'Sha', or 'Jare'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Discourse particles like 'sha' (in any case), 'abi' (isn't it?), and 'jare' add emotional resonance."
+    },
+    {
+      "id": "p-u9-l1-q11",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: 'We agree with the plan, _____ (anyway/regardless) make we be careful.'",
+      "phrase": "",
+      "sentence": "We agree with the plan, ___ (anyway/regardless) make we be careful.",
+      "missingWord": "sha",
+      "options": [
+        "sha",
+        "abi",
+        "jare",
+        "kwanu"
+      ],
+      "correctAnswer": "sha",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Sha' serves as an assertive pragmatic concession marker ('anyway / all the same')."
+    },
+    {
+      "id": "p-u9-l1-q12",
+      "type": "multiple_choice",
+      "prompt": "Why has Nigerian Pidgin gained popularity in banking apps, telecom USSD menus, and public health campaigns?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Because it reaches millions of citizens across educational and regional divides with high emotional warmth",
+        "Because English is banned by law",
+        "Because it uses fewer letters of the alphabet",
+        "Because foreign tourists requested it"
+      ],
+      "correctAnswer": "Because it reaches millions of citizens across educational and regional divides with high emotional warmth",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "NPE has unmatched demographic penetration and psychological resonance across Nigeria."
+    },
+    {
+      "id": "p-u9-l1-q13",
+      "type": "multiple_choice",
+      "prompt": "How does a speaker indicate a shift to solemn gravity in a Pidgin address?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Lowering pitch, using measured cadence, and opening with 'Make we talk the real truth now'",
+        "Shouting loudly into a horn",
+        "Singing reggae music",
+        "Speaking in whispers"
+      ],
+      "correctAnswer": "Lowering pitch, using measured cadence, and opening with 'Make we talk the real truth now'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Rhetorical solemnity is established through discourse markers and deliberate pacing."
+    },
+    {
+      "id": "p-u9-l1-q14",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: 'You go attend the meeting today, _____ (right / isn't it)?'",
+      "phrase": "",
+      "sentence": "You go attend the meeting today, ___ (right / isn't it)?",
+      "missingWord": "abi",
+      "options": [
+        "abi",
+        "sha",
+        "jare",
+        "sef"
+      ],
+      "correctAnswer": "abi",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Abi?' functions as the universal tag question ('right? / isn't it?')."
+    },
+    {
+      "id": "p-u9-l1-q15",
+      "type": "scramble",
+      "prompt": "Arrange the words to say: 'We speak standard Pidgin on the radio.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "radio",
+        "talk",
+        "Pidgin",
+        "for",
+        "standard",
+        "de",
+        "We"
+      ],
+      "correctTokens": [
+        "We",
+        "de",
+        "talk",
+        "standard",
+        "Pidgin",
+        "for",
+        "radio"
+      ],
+      "pairs": [],
+      "explanation": "'We de talk standard Pidgin for radio' represents professional broadcast register."
+    },
+    {
+      "id": "p-u9-l1-q16",
+      "type": "scramble",
+      "prompt": "Arrange the words to say: 'You know that the truth is bitter, right?'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "the",
+        "sabi",
+        "bitter,",
+        "say",
+        "truth",
+        "You",
+        "dey",
+        "abi?"
+      ],
+      "correctTokens": [
+        "You",
+        "sabi",
+        "say",
+        "the",
+        "truth",
+        "dey",
+        "bitter,",
+        "abi?"
+      ],
+      "pairs": [],
+      "explanation": "'You sabi say the truth dey bitter, abi?' features the tag question 'abi?'."
+    },
+    {
+      "id": "p-u9-l1-q17",
+      "type": "matching",
+      "prompt": "Match the sociolinguistic term to its definition in Nigerian Pidgin:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Formal broadcast / written media standard",
+          "english": "Acrolect"
+        },
+        {
+          "native": "Everyday urban conversational Pidgin",
+          "english": "Mesolect"
+        },
+        {
+          "native": "Deep street / regional grassroots vernacular",
+          "english": "Basilect"
+        },
+        {
+          "native": "Alternating between English and Pidgin in speech",
+          "english": "Code-Switching"
+        }
+      ],
+      "explanation": "Sociolinguistic continuum concepts."
+    },
+    {
+      "id": "p-u9-l1-q18",
+      "type": "matching",
+      "prompt": "Match the pragmatic discourse particle to its communicative role:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Confirmation seeking / Tag question (Right?)",
+          "english": "Abi?"
+        },
+        {
+          "native": "Concessive marker (Anyway / In any case)",
+          "english": "Sha"
+        },
+        {
+          "native": "Emphatic intensifier (Even / In fact)",
+          "english": "Sef"
+        },
+        {
+          "native": "Dismissive or endearing particle",
+          "english": "Jare"
+        }
+      ],
+      "explanation": "Core pragmatic sentence-final particles."
+    },
+    {
+      "id": "p-u9-l1-q19",
+      "type": "audio_listen",
+      "prompt": "Listen: 'BBC News Pidgin dey use Pidgin wey people for many West African countries fit understand.' What is said about this Pidgin?",
+      "phrase": "BBC News Pidgin dey use Pidgin wey people for many West African countries fit understand.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "People in many West African countries can understand it",
+        "Only people in one village understand it",
+        "It is too hard for most people",
+        "It is only used in Lagos"
+      ],
+      "correctAnswer": "People in many West African countries can understand it",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Broadcast standard Pidgin bridges national and regional dialectal variations."
+    },
+    {
+      "id": "p-u9-l1-q20",
+      "type": "audio_listen",
+      "prompt": "Listen to the audio text: 'No mind wetin people de talk jare, face your work sha.' What encouraging stance is expressed?",
+      "phrase": "No mind wetin people de talk jare, face your work sha.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Dismiss idle gossip and concentrate resolutely on your personal duties",
+        "Engage in public arguments with critics",
+        "Quit your employment immediately",
+        "Invite gossips to a party"
+      ],
+      "correctAnswer": "Dismiss idle gossip and concentrate resolutely on your personal duties",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Uses pragmatic particles 'jare' and 'sha' to counsel disciplined focus."
+    }
+  ]
+}

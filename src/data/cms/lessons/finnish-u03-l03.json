@@ -1,0 +1,124 @@
+{
+  "language": "finnish",
+  "unit": "fi-unit-3",
+  "order": 3,
+  "id": "fi-u3-l3",
+  "title": "Lesson 3: Hobbies & Schedule Planning",
+  "description": "Talk about leisure pastimes, sports, music, and making weekend plans with friends.",
+  "xp": 30,
+  "questions": [
+    {
+      "id": "fi-u3-l3-q1",
+      "type": "multiple_choice",
+      "prompt": "How do you say 'I play the guitar' in Finnish?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Soitan kitaraa",
+        "Pelaan kitaran",
+        "Uin kitarassa",
+        "Laulan kitara"
+      ],
+      "correctAnswer": "Soitan kitaraa",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Musical instruments use 'soittaa' + partitive: 'soitan kitaraa' (or 'soitan pianoa')."
+    },
+    {
+      "id": "fi-u3-l3-q2",
+      "type": "matching",
+      "prompt": "Match Finnish hobbies:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Hiihto",
+          "english": "Cross-country skiing"
+        },
+        {
+          "native": "Uinti",
+          "english": "Swimming"
+        },
+        {
+          "native": "Valokuvaus",
+          "english": "Photography"
+        },
+        {
+          "native": "Pyöräily",
+          "english": "Cycling / Biking"
+        }
+      ],
+      "explanation": "hiihto (skiing), uinti (swimming), valokuvaus (photography), pyöräily (cycling)."
+    },
+    {
+      "id": "fi-u3-l3-q3",
+      "type": "scramble",
+      "prompt": "Assemble: 'Do you want to play tennis on Saturday?'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Haluatko",
+        "pelata",
+        "tennistä",
+        "lauantaina?",
+        "jalkapalloa"
+      ],
+      "correctTokens": [
+        "Haluatko",
+        "pelata",
+        "tennistä",
+        "lauantaina?"
+      ],
+      "pairs": [],
+      "explanation": "Sports use 'pelata' + partitive: 'pelata tennistä'."
+    },
+    {
+      "id": "fi-u3-l3-q4",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Vapaa-ajalla harrastan ___ (reading).",
+      "missingWord": "lukemista",
+      "options": [
+        "lukemista",
+        "kirja",
+        "lukea",
+        "luen"
+      ],
+      "correctAnswer": "lukemista",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Verb 'harrastaa' requires partitive noun: 'harrastan lukemista'."
+    },
+    {
+      "id": "fi-u3-l3-q5",
+      "type": "audio_listen",
+      "prompt": "Listen to the invitation and select what it means:",
+      "phrase": "Menemmekö viikonloppuna elokuviin?",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Shall we go to the cinema on the weekend?",
+        "Shall we go to the museum?",
+        "Are you busy on Saturday?",
+        "Do you like movies?"
+      ],
+      "correctAnswer": "Shall we go to the cinema on the weekend?",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Menemmekö elokuviin?' invites someone to the movies."
+    }
+  ]
+}

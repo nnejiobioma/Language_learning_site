@@ -1,0 +1,182 @@
+{
+  "language": "mandarin",
+  "unit": "zh-unit-5",
+  "order": 2,
+  "id": "zh-u5-l2",
+  "title": "Lesson 5.2: 生态文明与可持续发展 (Ecological Conservation & Sustainability)",
+  "description": "探讨碳达峰碳中和（双碳目标）、生物多样性、新能源体系建设及生态文明议论文的谋篇布局。",
+  "xp": 35,
+  "questions": [
+    {
+      "id": "zh-u5-l2-q1",
+      "type": "multiple_choice",
+      "prompt": "中国政府承诺的'双碳'战略目标，具体是指哪两个具有约束力的人类应对气候变化里程碑？",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "2030 年前碳达峰，2060 年前碳中和",
+        "2025 年碳达峰，2035 年碳中和",
+        "2030 年前碳中和，2060 年前碳达峰",
+        "2050 年碳达峰，2100 年碳中和"
+      ],
+      "correctAnswer": "2030 年前碳达峰，2060 年前碳中和",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "中国的'双碳'目标：力争 2030 年前碳排放达到峰值，2060 年前实现碳中和。"
+    },
+    {
+      "id": "zh-u5-l2-q2",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "绿水青山就是金山银 ___，这生动阐释了生态保护与经济发展的辩证统一关系。",
+      "missingWord": "山",
+      "options": [
+        "山",
+        "矿",
+        "海",
+        "地"
+      ],
+      "correctAnswer": "山",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'绿水青山就是金山银山'（Lucid waters and lush mountains are invaluable assets）是当代生态文明思想的标志性理念。"
+    },
+    {
+      "id": "zh-u5-l2-q3",
+      "type": "scramble",
+      "prompt": "连词成句：将词语排列成'保护生态环境就是保护生产力'：",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "保护生态环境就是保护生产力。",
+      "tokens": [
+        "保护",
+        "生态环境",
+        "就是",
+        "保护",
+        "生产力。"
+      ],
+      "correctTokens": [
+        "保护",
+        "生态环境",
+        "就是",
+        "保护",
+        "生产力。"
+      ],
+      "pairs": [],
+      "explanation": "动宾短语作主语，'就是'表示判断。"
+    },
+    {
+      "id": "zh-u5-l2-q4",
+      "type": "matching",
+      "prompt": "将生态环保核心概念与对应的英文学术译法进行匹配：",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "碳排放交易 (Tàn páifàng jiāoyì)",
+          "english": "Carbon emissions trading / Cap-and-trade"
+        },
+        {
+          "native": "生物多样性保护 (Shēngwù duōyàngxìng)",
+          "english": "Biodiversity conservation"
+        },
+        {
+          "native": "可再生清洁能源 (Kězàishēng néngyuán)",
+          "english": "Renewable clean energy (solar/wind/hydro)"
+        },
+        {
+          "native": "循环经济模式 (Xúnhuán jīngjì)",
+          "english": "Circular economy model (reuse/recycle)"
+        }
+      ],
+      "explanation": "环保话题的常用术语：碳排放交易、生物多样性、可再生能源、循环经济。"
+    },
+    {
+      "id": "zh-u5-l2-q5",
+      "type": "multiple_choice",
+      "prompt": "在阅读议论文时，作者为了驳斥'保护环境会阻碍经济发展'的错误观点，常使用什么论证逻辑？",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "用绿色产业创造就业等数据，说明环保和经济可以互相促进",
+        "承认环保一定会损害经济",
+        "说气候变化和人类无关",
+        "只讲古代故事"
+      ],
+      "correctAnswer": "用绿色产业创造就业等数据，说明环保和经济可以互相促进",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "议论文驳论时常用事实和数据：例如绿色产业创造了新的就业机会。"
+    },
+    {
+      "id": "zh-u5-l2-q6",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "治理水污染绝不能'头痛医头、脚痛医脚'，而必须坚持山水林田湖草沙的一体化保 ___ 与系统治理。",
+      "missingWord": "护",
+      "options": [
+        "护",
+        "持",
+        "守",
+        "管"
+      ],
+      "correctAnswer": "护",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'一体化保护与系统治理'是生态治理系统性思维的标准规范用语。"
+    },
+    {
+      "id": "zh-u5-l2-q7",
+      "type": "audio_listen",
+      "prompt": "听语音：防沙治沙工程带来了哪些综合效益？",
+      "phrase": "沙漠化土地治理不仅改善了当地小气候，更为周边农牧民开辟了发展特色光伏与生态种植的增收新渠道。",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "改善了气候，也增加了农牧民的收入",
+        "只改善了风景，收入减少了",
+        "沙漠化更严重了",
+        "因为成本太高停工了"
+      ],
+      "correctAnswer": "改善了气候，也增加了农牧民的收入",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'不仅改善了当地小气候，更为周边农牧民开辟了增收新渠道'。"
+    },
+    {
+      "id": "zh-u5-l2-q8",
+      "type": "multiple_choice",
+      "prompt": "在书面社论中，成语'竭泽而渔'最常用于比喻和警戒什么样的发展行为？",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "为了眼前利益破坏长远的资源",
+        "在湖里大量捕鱼",
+        "修建水坝",
+        "研究鱼类基因"
+      ],
+      "correctAnswer": "为了眼前利益破坏长远的资源",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'竭泽而渔'：把湖水弄干来捉鱼，比喻只顾眼前、不顾将来。"
+    }
+  ]
+}

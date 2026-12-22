@@ -1,0 +1,488 @@
+{
+  "language": "french",
+  "unit": "fr-unit-4",
+  "order": 2,
+  "id": "fr-u4-l2",
+  "title": "Lesson 2: Groceries & Partitive Articles",
+  "description": "Shop at the bakery, butcher, market, and supermarket using partitive articles (du, de la, de l', des) and expressions of quantity.",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "fr-u4-l2-q1",
+      "type": "multiple_choice",
+      "prompt": "Which partitive article is used before a masculine singular uncountable food like 'pain' (bread)?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Du",
+        "De la",
+        "Des",
+        "De l'"
+      ],
+      "correctAnswer": "Du",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Du' (de + le) is used with masculine singular nouns: 'du pain' (some bread), 'du fromage' (some cheese)."
+    },
+    {
+      "id": "fr-u4-l2-q2",
+      "type": "matching",
+      "prompt": "Match French partitive articles with correct food combinations:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "du fromage / du lait",
+          "english": "some cheese / milk (masculine singular)"
+        },
+        {
+          "native": "de la viande / de la confiture",
+          "english": "some meat / jam (feminine singular)"
+        },
+        {
+          "native": "de l'eau / de l'huile",
+          "english": "some water / oil (starts with vowel / silent h)"
+        },
+        {
+          "native": "des fruits / des légumes",
+          "english": "some fruits / vegetables (plural)"
+        }
+      ],
+      "explanation": "Partitive articles mean 'some': du (masculine), de la (feminine), de l' (before a vowel), des (plural)."
+    },
+    {
+      "id": "fr-u4-l2-q3",
+      "type": "audio_listen",
+      "prompt": "Listen to the grocery shopper. What two items are they purchasing?",
+      "phrase": "Je voudrais un kilo de tomates et deux baguettes, s'il vous plaît.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "1 kilo of tomatoes and 2 baguettes",
+        "2 kilos of potatoes and 1 baguette",
+        "1 kilo of apples and 2 croissants",
+        "3 cucumbers and a loaf of sourdough"
+      ],
+      "correctAnswer": "1 kilo of tomatoes and 2 baguettes",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Un kilo de tomates et deux baguettes' = '1 kilo of tomatoes and 2 baguettes'."
+    },
+    {
+      "id": "fr-u4-l2-q4",
+      "type": "multiple_choice",
+      "prompt": "In a negative sentence, what do partitive articles (du, de la, des) turn into?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "de / d' (Je ne mange pas de viande)",
+        "le / la (Je ne mange le viande)",
+        "un / une (Je ne mange une viande)",
+        "They remain unchanged"
+      ],
+      "correctAnswer": "de / d' (Je ne mange pas de viande)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "In negative sentences, partitive articles become 'de' (or 'd'' before a vowel): 'Je ne mange pas de viande'."
+    },
+    {
+      "id": "fr-u4-l2-q5",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Elle ne boit pas ___ café le soir.",
+      "missingWord": "de",
+      "options": [
+        "de",
+        "du",
+        "le",
+        "des"
+      ],
+      "correctAnswer": "de",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "After negation 'ne ... pas', 'du café' becomes 'de café'."
+    },
+    {
+      "id": "fr-u4-l2-q6",
+      "type": "matching",
+      "prompt": "Match French food shops with what you buy there:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "La boulangerie",
+          "english": "Bakery (bread, baguettes, croissants)"
+        },
+        {
+          "native": "La boucherie",
+          "english": "Butcher shop (beef, chicken, meat)"
+        },
+        {
+          "native": "La poissonnerie",
+          "english": "Fishmonger (fish, seafood)"
+        },
+        {
+          "native": "L'épicerie / Le supermarché",
+          "english": "Grocery store / supermarket (general dry goods)"
+        }
+      ],
+      "explanation": "Shop names often end in -erie: boulangerie (bread), boucherie (meat), poissonnerie (fish). The person is boulanger, boucher, poissonnier."
+    },
+    {
+      "id": "fr-u4-l2-q7",
+      "type": "audio_listen",
+      "prompt": "Listen to the customer at the bakery. How do they like their baguette?",
+      "phrase": "À la boulangerie, j'achète une baguette tradition bien cuite.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Bien cuite (well-baked / crusty)",
+        "Pas trop cuite (soft / lightly baked)",
+        "Gluten-free",
+        "Pre-sliced into toast"
+      ],
+      "correctAnswer": "Bien cuite (well-baked / crusty)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Bien cuite' means well-baked and crusty in French bakery lingo."
+    },
+    {
+      "id": "fr-u4-l2-q8",
+      "type": "scramble",
+      "prompt": "Assemble: 'Combien coûte un kilo de pommes ?'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Combien",
+        "coûte",
+        "un",
+        "kilo",
+        "de",
+        "pommes",
+        "?"
+      ],
+      "correctTokens": [
+        "Combien",
+        "coûte",
+        "un",
+        "kilo",
+        "de",
+        "pommes",
+        "?"
+      ],
+      "pairs": [],
+      "explanation": "'Combien coûte un kilo de pommes ?' means 'How much does a kilo of apples cost?'."
+    },
+    {
+      "id": "fr-u4-l2-q9",
+      "type": "matching",
+      "prompt": "Match French quantity containers with English:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Une bouteille de",
+          "english": "A bottle of (e.g. wine, water)"
+        },
+        {
+          "native": "Un paquet de",
+          "english": "A packet / box of (e.g. pasta, biscuits)"
+        },
+        {
+          "native": "Un morceau de",
+          "english": "A piece of (e.g. cheese)"
+        },
+        {
+          "native": "Une tranche de",
+          "english": "A slice of (e.g. ham)"
+        }
+      ],
+      "explanation": "After a quantity word, use only 'de': une bouteille d'eau, un paquet de pâtes, une tranche de jambon."
+    },
+    {
+      "id": "fr-u4-l2-q10",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Donnez-moi trois ___ de jambon blanc, s'il vous plaît.",
+      "missingWord": "tranches",
+      "options": [
+        "tranches",
+        "bouteilles",
+        "litres",
+        "verres"
+      ],
+      "correctAnswer": "tranches",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Tranches' means slices (slices of ham)."
+    },
+    {
+      "id": "fr-u4-l2-q11",
+      "type": "multiple_choice",
+      "prompt": "Which is correct after 'beaucoup'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "beaucoup de fromage",
+        "beaucoup du fromage",
+        "beaucoup des fromage",
+        "beaucoup le fromage"
+      ],
+      "correctAnswer": "beaucoup de fromage",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Expressions of quantity (beaucoup, un peu, trop, assez) are followed by plain 'de', never du/de la/des: beaucoup de fromage, un peu d'eau."
+    },
+    {
+      "id": "fr-u4-l2-q12",
+      "type": "audio_listen",
+      "prompt": "Listen to the shopping list. What quantity of strawberries does the speaker need?",
+      "phrase": "Il me faut un litre de lait et cinq cents grammes de fraises.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "500 grams (cinq cents grammes)",
+        "1 kilogram",
+        "250 grams",
+        "5 strawberries"
+      ],
+      "correctAnswer": "500 grams (cinq cents grammes)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Cinq cents grammes de fraises' = 500 grams of strawberries."
+    },
+    {
+      "id": "fr-u4-l2-q13",
+      "type": "scramble",
+      "prompt": "Assemble: 'Je mange du pain avec du beurre'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Je",
+        "mange",
+        "du",
+        "pain",
+        "avec",
+        "du",
+        "beurre"
+      ],
+      "correctTokens": [
+        "Je",
+        "mange",
+        "du",
+        "pain",
+        "avec",
+        "du",
+        "beurre"
+      ],
+      "pairs": [],
+      "explanation": "'Je mange du pain avec du beurre' means 'I eat bread with butter'."
+    },
+    {
+      "id": "fr-u4-l2-q14",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Au petit déjeuner, il boit ___ jus d'orange.",
+      "missingWord": "du",
+      "options": [
+        "du",
+        "de la",
+        "des",
+        "une"
+      ],
+      "correctAnswer": "du",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Jus' is masculine singular, so 'du jus d'orange' (some orange juice) is required."
+    },
+    {
+      "id": "fr-u4-l2-q15",
+      "type": "matching",
+      "prompt": "Match French vegetables with English:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "La carotte",
+          "english": "Carrot"
+        },
+        {
+          "native": "La pomme de terre",
+          "english": "Potato (apple of the earth)"
+        },
+        {
+          "native": "L'oignon",
+          "english": "Onion"
+        },
+        {
+          "native": "La salade / La laitue",
+          "english": "Lettuce / salad"
+        }
+      ],
+      "explanation": "'La pomme de terre' is literally 'apple of the earth'. 'La salade' can mean lettuce or a dish of salad."
+    },
+    {
+      "id": "fr-u4-l2-q16",
+      "type": "multiple_choice",
+      "prompt": "How do you ask a merchant 'Is that everything?' in French?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Et avec ceci ?",
+        "Où allez-vous ?",
+        "C'est fini ?",
+        "Quelle est l'heure ?"
+      ],
+      "correctAnswer": "Et avec ceci ?",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Shopkeepers in France famously ask 'Et avec ceci ?' meaning 'And with this? / Anything else?'."
+    },
+    {
+      "id": "fr-u4-l2-q17",
+      "type": "audio_listen",
+      "prompt": "What does the market vendor say about the strawberries?",
+      "phrase": "Les fraises sont très fraîches et de saison.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "They are very fresh and in season",
+        "They are on discount today",
+        "They were imported from far away",
+        "They are out of stock"
+      ],
+      "correctAnswer": "They are very fresh and in season",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Très fraîches et de saison' means very fresh and in season."
+    },
+    {
+      "id": "fr-u4-l2-q18",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Il achète une douzaine ___ œufs au marché.",
+      "missingWord": "d'",
+      "options": [
+        "d'",
+        "des",
+        "du",
+        "de la"
+      ],
+      "correctAnswer": "d'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Une douzaine d'œufs' (a dozen eggs): before a vowel, 'de' elides to 'd''."
+    },
+    {
+      "id": "fr-u4-l2-q19",
+      "type": "matching",
+      "prompt": "Match French dairy and pantry items:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Le beurre",
+          "english": "Butter"
+        },
+        {
+          "native": "Le yaourt",
+          "english": "Yogurt"
+        },
+        {
+          "native": "L'huile d'olive",
+          "english": "Olive oil"
+        },
+        {
+          "native": "Le sel et le poivre",
+          "english": "Salt and pepper"
+        }
+      ],
+      "explanation": "'Le beurre' (butter) and 'le yaourt' (yogurt) are masculine; 'l'huile' (oil) is feminine: de l'huile d'olive."
+    },
+    {
+      "id": "fr-u4-l2-q20",
+      "type": "scramble",
+      "prompt": "Assemble: 'Il n'y a plus de fromage dans le réfrigérateur'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Il",
+        "n'y",
+        "a",
+        "plus",
+        "de",
+        "fromage",
+        "dans",
+        "le",
+        "réfrigérateur"
+      ],
+      "correctTokens": [
+        "Il",
+        "n'y",
+        "a",
+        "plus",
+        "de",
+        "fromage",
+        "dans",
+        "le",
+        "réfrigérateur"
+      ],
+      "pairs": [],
+      "explanation": "'Il n'y a plus de fromage dans le réfrigérateur' means 'There is no more cheese in the fridge'."
+    }
+  ]
+}

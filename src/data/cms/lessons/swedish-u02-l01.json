@@ -1,0 +1,198 @@
+{
+  "language": "swedish",
+  "unit": "sv-unit-2",
+  "order": 1,
+  "id": "sv-u1-l5",
+  "title": "Lesson 2.1: Job Search & The Swedish Labor Market Blueprint",
+  "description": "Arbetsannonser, Platsbanken hos Arbetsförmedlingen, personligt brev och bisatsordföljd (BIFF-regeln: Bisats Inte Före Finita verbet).",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "sv-u1-l5-q1",
+      "type": "multiple_choice",
+      "prompt": "Vad innebär den välkända 'BIFF-regeln' i svensk grammatik?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "I bisats kommer 'inte' före det finita verbet ('…eftersom jag inte förstod')",
+        "I bisats kommer 'inte' efter det finita verbet ('…eftersom jag förstod inte')",
+        "'Inte' står alltid sist i bisatsen",
+        "Bisatsen inleds alltid med det finita verbet"
+      ],
+      "correctAnswer": "I bisats kommer 'inte' före det finita verbet ('…eftersom jag inte förstod')",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "BIFF-regeln: Bisats -> 'Inte' Före Finit verb. I huvudsats kommer 'inte' efter verbet ('Jag förstod inte')."
+    },
+    {
+      "id": "sv-u1-l5-q2",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Hon sökte tjänsten eftersom hon ___ hade rätt utbildning.",
+      "missingWord": "inte",
+      "options": [
+        "inte",
+        "aldrig",
+        "redan",
+        "alltid"
+      ],
+      "correctAnswer": "inte",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "I bisatsen inledd av underordnande konjunktionen 'eftersom' placeras satsadverbialet före det finita verbet: 'eftersom hon inte hade'."
+    },
+    {
+      "id": "sv-u1-l5-q3",
+      "type": "scramble",
+      "prompt": "Bygg en bisats med korrekt ordföljd enligt BIFF-regeln:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "...eftersom",
+        "han",
+        "inte",
+        "hittade",
+        "några",
+        "lediga",
+        "jobb."
+      ],
+      "correctTokens": [
+        "...eftersom",
+        "han",
+        "inte",
+        "hittade",
+        "några",
+        "lediga",
+        "jobb."
+      ],
+      "pairs": [],
+      "explanation": "Subjunktion (eftersom) + subjekt (han) + satsadverbial (inte) + finit verb (hittade) + objekt."
+    },
+    {
+      "id": "sv-u1-l5-q4",
+      "type": "matching",
+      "prompt": "Para ihop arbetsmarknadstermerna med deras förklaringar:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Tillsvidareanställning",
+          "english": "Fast anställning utan slutdatum"
+        },
+        {
+          "native": "Provanställning",
+          "english": "Prövoperiod på högst sex månader"
+        },
+        {
+          "native": "Timanställning / Vid behov",
+          "english": "Arbete som bokas per timme vid behov"
+        },
+        {
+          "native": "Kollektivavtal",
+          "english": "Avtal mellan fackförbund och arbetsgivarorganisation om lön och villkor"
+        }
+      ],
+      "explanation": "Tillsvidareanställning är den vanliga fasta anställningen. Provanställning får vara högst sex månader. Timanställda kallas in vid behov. Kollektivavtal sluts mellan fack och arbetsgivare."
+    },
+    {
+      "id": "sv-u1-l5-q5",
+      "type": "multiple_choice",
+      "prompt": "Vad är ett 'personligt brev' i en svensk jobbansökan?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Ett riktat brev där man förklarar varför man passar för tjänsten",
+        "En sammanställning av utbildning och tidigare jobb i punktform",
+        "Ett intyg från en tidigare arbetsgivare",
+        "Ett formulär från Arbetsförmedlingen"
+      ],
+      "correctAnswer": "Ett riktat brev där man förklarar varför man passar för tjänsten",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Det personliga brevet kompletterar CV:t (punktlistan över utbildning och jobb) och motiverar varför man söker just den här tjänsten."
+    },
+    {
+      "id": "sv-u1-l5-q6",
+      "type": "audio_listen",
+      "prompt": "Lyssna på rekryteraren och notera vad som krävs för tjänsten:",
+      "phrase": "För den här tjänsten som undersköterska krävs godkänd yrkesexamen, B-körkort samt goda kunskaper i svenska i både tal och skrift.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Yrkesexamen som undersköterska, B-körkort och god svenska i tal och skrift",
+        "Yrkesexamen som undersköterska och god svenska i tal",
+        "B-körkort och minst två års erfarenhet",
+        "Yrkesexamen som sjuksköterska och B-körkort"
+      ],
+      "correctAnswer": "Yrkesexamen som undersköterska, B-körkort och god svenska i tal och skrift",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Rekryteraren nämner tre konkreta krav: yrkesexamen, körkort och svenskkunskaper i tal och skrift."
+    },
+    {
+      "id": "sv-u1-l5-q7",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Arbetsgivaren kallade tre kandidater till ___ på kontoret nästa vecka.",
+      "missingWord": "anställningsintervju",
+      "options": [
+        "anställningsintervju",
+        "anställningsavtal",
+        "introduktion",
+        "provanställning"
+      ],
+      "correctAnswer": "anställningsintervju",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "När CV och personligt brev gallrats kallas utvalda kandidater till anställningsintervju."
+    },
+    {
+      "id": "sv-u1-l5-q8",
+      "type": "matching",
+      "prompt": "Koppla ihop underordnande biskatsinledare (subjunktioner) med deras funktion:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Eftersom / Då",
+          "english": "Orsak och kausalitet (anledning)"
+        },
+        {
+          "native": "Trots att / Fastän",
+          "english": "Medgivande och kontrast (motsättning)"
+        },
+        {
+          "native": "Om / Ifall",
+          "english": "Villkor och förutsättning"
+        },
+        {
+          "native": "För att",
+          "english": "Avsikt och syfte"
+        }
+      ],
+      "explanation": "Eftersom/då anger orsak, trots att/fastän medgivande, om/ifall villkor och för att syfte. Alla inleder bisatser, så BIFF-regeln gäller efter dem."
+    }
+  ]
+}

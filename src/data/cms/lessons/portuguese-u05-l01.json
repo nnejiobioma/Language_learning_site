@@ -1,0 +1,198 @@
+{
+  "language": "portuguese",
+  "unit": "pt-unit-4",
+  "order": 1,
+  "id": "pt-u2-l1",
+  "title": "Lesson 4.1: Boas-vindas e Espaços da Escola",
+  "description": "School spaces (canteen, library, sports hall, office). Question words: onde, quem, o quê.",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "pt-u4-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "Where do students go to borrow books or study quietly?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "À Biblioteca Escolar (library)",
+        "À Reprografia (photocopy room)",
+        "Ao Pavilhão (sports hall)",
+        "À Secretaria (school office)"
+      ],
+      "correctAnswer": "À Biblioteca Escolar (library)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'A biblioteca' is the library. 'A livraria' is a bookshop: a common false friend."
+    },
+    {
+      "id": "pt-u4-l1-q2",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "— ___ fica o gabinete do Diretor de Turma? — Fica no primeiro piso, à esquerda.",
+      "missingWord": "Onde",
+      "options": [
+        "Onde",
+        "Quem",
+        "Quanto",
+        "Quando"
+      ],
+      "correctAnswer": "Onde",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Onde' = where. 'Onde fica…?' is the usual way to ask where a place is."
+    },
+    {
+      "id": "pt-u4-l1-q3",
+      "type": "scramble",
+      "prompt": "Put the words in order: ‘What time does the school canteen open?’",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "A",
+        "que",
+        "horas",
+        "abre",
+        "a",
+        "cantina",
+        "escolar?"
+      ],
+      "correctTokens": [
+        "A",
+        "que",
+        "horas",
+        "abre",
+        "a",
+        "cantina",
+        "escolar?"
+      ],
+      "pairs": [],
+      "explanation": "'A que horas abre a cantina escolar?' = At what time does the canteen open?"
+    },
+    {
+      "id": "pt-u4-l1-q4",
+      "type": "matching",
+      "prompt": "Match each school area with what you do there:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Cantina / Refeitório",
+          "english": "Have lunch"
+        },
+        {
+          "native": "Pavilhão gimnodesportivo",
+          "english": "PE lessons and sports"
+        },
+        {
+          "native": "Secretaria",
+          "english": "Enrolment, certificates and student cards"
+        },
+        {
+          "native": "Reprografia",
+          "english": "Photocopies and stationery"
+        }
+      ],
+      "explanation": "Most Portuguese schools have all four. 'Secretaria' is the school office."
+    },
+    {
+      "id": "pt-u4-l1-q5",
+      "type": "multiple_choice",
+      "prompt": "Who is the 'Diretor de Turma'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "The teacher in charge of a class, who talks to parents",
+        "The head teacher of the school",
+        "The student who represents the class",
+        "The school secretary"
+      ],
+      "correctAnswer": "The teacher in charge of a class, who talks to parents",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Each class has a 'Diretor de Turma', a teacher who follows the class and is the contact for parents. The class representative is 'o delegado de turma'."
+    },
+    {
+      "id": "pt-u4-l1-q6",
+      "type": "audio_listen",
+      "prompt": "Listen to the announcement. What does it say?",
+      "phrase": "Atenção alunos: o toque assinala o fim do intervalo de almoço. Devem dirigir-se imediatamente às respetivas salas de aula para o terceiro bloco.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Break is over; go to your classrooms",
+        "Lunch break has started",
+        "Classes are cancelled this afternoon",
+        "Go to the sports hall for an assembly"
+      ],
+      "correctAnswer": "Break is over; go to your classrooms",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'O toque assinala o fim do intervalo de almoço. Devem dirigir-se às salas de aula' = the bell marks the end of lunch break; go to your classrooms."
+    },
+    {
+      "id": "pt-u4-l1-q7",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "— ___ é o delegado de turma este ano letivo? — É o Tiago.",
+      "missingWord": "Quem",
+      "options": [
+        "Quem",
+        "O quê",
+        "Como",
+        "Qual"
+      ],
+      "correctAnswer": "Quem",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Quem' = who. 'Quem é o delegado de turma?' = Who is the class representative?"
+    },
+    {
+      "id": "pt-u4-l1-q8",
+      "type": "matching",
+      "prompt": "Match each question with its answer:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "O que tens na mochila?",
+          "english": "Livros, estojo e a sebenta"
+        },
+        {
+          "native": "Onde fica o laboratório?",
+          "english": "No Bloco C, sala 12"
+        },
+        {
+          "native": "Quando é o teste de História?",
+          "english": "Na próxima sexta-feira de manhã"
+        },
+        {
+          "native": "Quantos alunos há na turma?",
+          "english": "Vinte e quatro colegas"
+        }
+      ],
+      "explanation": "o que (what), onde (where), quando (when), quantos/quantas (how many)."
+    }
+  ]
+}

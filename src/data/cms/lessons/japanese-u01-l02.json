@@ -1,0 +1,180 @@
+{
+  "language": "japanese",
+  "unit": "ja-unit-1",
+  "order": 2,
+  "id": "ja-u1-l2",
+  "title": "Lesson 1.2: 時間・日常スケジュールと移動 (Time, Routine & Motion Verbs)",
+  "description": "Times and days, the particles に, で and へ, and the motion verbs 行く, 来る, 帰る.",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "ja-u1-l2-q1",
+      "type": "multiple_choice",
+      "prompt": "Which particle goes after an exact time? '毎朝7時___起きます' (I get up at 7 every morning)",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "に",
+        "で",
+        "を",
+        "から"
+      ],
+      "correctAnswer": "に",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Use に after clock times and days: 7時に, 月曜日に. Words like 毎朝 (every morning) and 今日 (today) take no particle."
+    },
+    {
+      "id": "ja-u1-l2-q2",
+      "type": "fill_blank",
+      "prompt": "Choose the particle for 'by (shinkansen)'.",
+      "phrase": "",
+      "sentence": "私は明日、新幹線 ___ 京都へ行きます。",
+      "missingWord": "で",
+      "options": [
+        "で",
+        "に",
+        "を",
+        "が"
+      ],
+      "correctAnswer": "で",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "で marks how you do something: 電車で (by train), 車で (by car), 箸で (with chopsticks)."
+    },
+    {
+      "id": "ja-u1-l2-q3",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'I read books at the library on Sundays.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "日曜日に",
+        "図書館で",
+        "本を",
+        "読みます。"
+      ],
+      "correctTokens": [
+        "日曜日に",
+        "図書館で",
+        "本を",
+        "読みます。"
+      ],
+      "pairs": [],
+      "explanation": "Time (日曜日に) + place of action (図書館で) + object (本を) + verb (読みます)."
+    },
+    {
+      "id": "ja-u1-l2-q4",
+      "type": "matching",
+      "prompt": "Match each particle with what it marks:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "〜へ (e)",
+          "english": "Direction / Destination of motion"
+        },
+        {
+          "native": "〜で (de)",
+          "english": "Means / Transport or action location"
+        },
+        {
+          "native": "〜に (ni)",
+          "english": "Specific point in time or target arrival"
+        },
+        {
+          "native": "〜から (kara)",
+          "english": "Starting point in time or place"
+        }
+      ],
+      "explanation": "へ = direction, で = means or place of action, に = exact time or destination, から = starting point (from)."
+    },
+    {
+      "id": "ja-u1-l2-q5",
+      "type": "audio_listen",
+      "prompt": "Listen to the question. Choose the best answer.",
+      "phrase": "まいにち、なんじにおきますか。",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "午前六時半に起きます。",
+        "地下鉄で行きます。",
+        "毎日起きます。",
+        "七時間寝ます。"
+      ],
+      "correctAnswer": "午前六時半に起きます。",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "何時に起きますか？ = What time do you get up? The answer gives a time: 6:30 am."
+    },
+    {
+      "id": "ja-u1-l2-q6",
+      "type": "multiple_choice",
+      "prompt": "Which particles mark the destination with 行く, 来る and 帰る?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "へ or に",
+        "で or を",
+        "が or は",
+        "から only"
+      ],
+      "correctAnswer": "へ or に",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "東京へ行きます or 東京に行きます = I go to Tokyo. へ (pronounced e) stresses direction; に stresses arrival."
+    },
+    {
+      "id": "ja-u1-l2-q7",
+      "type": "fill_blank",
+      "prompt": "Choose 'and': 'The bank is closed on Saturday and Sunday.'",
+      "phrase": "",
+      "sentence": "銀行の休みは土曜日 ___ 日曜日です。",
+      "missingWord": "と",
+      "options": [
+        "と",
+        "を",
+        "も",
+        "で"
+      ],
+      "correctAnswer": "と",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "と joins nouns in a complete list: 土曜日と日曜日 = Saturday and Sunday."
+    },
+    {
+      "id": "ja-u1-l2-q8",
+      "type": "audio_listen",
+      "prompt": "Listen. What is the speaker doing?",
+      "phrase": "いっしょにきょうとへいきませんか。",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Inviting you to go to Kyoto together",
+        "Telling you about a past trip to Kyoto",
+        "Asking where you are from",
+        "Asking about train times"
+      ],
+      "correctAnswer": "Inviting you to go to Kyoto together",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "〜ませんか (won’t you…?) is the usual polite invitation: いっしょに京都へ行きませんか = Shall we go to Kyoto together?"
+    }
+  ]
+}

@@ -1,0 +1,265 @@
+{
+  "language": "spanish",
+  "unit": "es-unit-16",
+  "order": 2,
+  "id": "es-u16-l2",
+  "title": "Lección 2: Debate Ecológico, Transición Energética e Innovación Tecnológica",
+  "description": "Aprende el léxico medioambiental científico (huella de carbono, economía circular) y debate sobre retos tecnológicos.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "es-u16-l2-q1",
+      "type": "matching",
+      "prompt": "Empareja los términos de ecología y cambio climático con su definición:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Huella de carbono",
+          "english": "Volumen de gases de efecto invernadero emitidos"
+        },
+        {
+          "native": "Fuentes limpias",
+          "english": "Energía solar, eólica, geotérmica e hidráulica"
+        },
+        {
+          "native": "Biodiversidad",
+          "english": "Variedad de especies biológicas en un ecosistema"
+        },
+        {
+          "native": "Economía circular",
+          "english": "Modelo de reciclaje, reutilización y residuo cero"
+        }
+      ],
+      "explanation": "La huella de carbono mide los gases emitidos; las fuentes limpias son la energía solar, eólica, etc.; la biodiversidad es la variedad de especies; la economía circular reutiliza y recicla para no generar residuos."
+    },
+    {
+      "id": "es-u16-l2-q2",
+      "type": "scramble",
+      "prompt": "Ordena las palabras para alertar sobre el calentamiento global:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "El",
+        "deshielo",
+        "de",
+        "los",
+        "glaciares",
+        "amenaza",
+        "el",
+        "equilibrio",
+        "planetario."
+      ],
+      "correctTokens": [
+        "El",
+        "deshielo",
+        "de",
+        "los",
+        "glaciares",
+        "amenaza",
+        "el",
+        "equilibrio",
+        "planetario."
+      ],
+      "pairs": [],
+      "explanation": "Estructura temática de divulgación científica medioambiental."
+    },
+    {
+      "id": "es-u16-l2-q3",
+      "type": "audio_listen",
+      "prompt": "Escucha el fragmento de la cumbre sobre el clima y selecciona la meta propuesta:",
+      "phrase": "Los delegados acordaron reducir las emisiones netas de carbono a cero para el año 2050 mediante la inversión en energías limpias.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Emisiones netas cero para el año 2050",
+        "Emisiones netas cero para el año 2030",
+        "Reducir las emisiones a la mitad para 2050",
+        "Duplicar la inversión en energía nuclear"
+      ],
+      "correctAnswer": "Emisiones netas cero para el año 2050",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "La cumbre suscribe el objetivo de neutralidad climática: 'emisiones netas de carbono a cero para el año 2050'."
+    },
+    {
+      "id": "es-u16-l2-q4",
+      "type": "multiple_choice",
+      "prompt": "¿Qué término describe el fenómeno por el cual la temperatura media de la Tierra se eleva por la acumulación de gases?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Efecto invernadero",
+        "Lluvia ácida",
+        "Agujero de la capa de ozono",
+        "Inversión térmica"
+      ],
+      "correctAnswer": "Efecto invernadero",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "El 'efecto invernadero' (greenhouse effect) retiene la radiación térmica en la atmósfera."
+    },
+    {
+      "id": "es-u16-l2-q5",
+      "type": "matching",
+      "prompt": "Empareja los desafíos tecnológicos contemporáneos con sus ámbitos:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "IA generativa",
+          "english": "Modelos neuronales de procesamiento de lenguaje y datos"
+        },
+        {
+          "native": "Descarbonización",
+          "english": "Abandono de combustibles fósiles por energías limpias"
+        },
+        {
+          "native": "Residuos radiactivos",
+          "english": "Almacenamiento geológico profundo seguro"
+        },
+        {
+          "native": "Degradación de tierras fértiles",
+          "english": "Pérdida de cubierta vegetal por sequías y sobreexplotación"
+        }
+      ],
+      "explanation": "La IA generativa trabaja con modelos de lenguaje; la descarbonización abandona los combustibles fósiles; los residuos radiactivos exigen almacenamiento seguro; la degradación del suelo se debe a sequías y sobreexplotación."
+    },
+    {
+      "id": "es-u16-l2-q6",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Nosotros ___ presentado la tesis doctoral el mes pasado, pero el laboratorio estuvo cerrado.",
+      "missingWord": "habríamos",
+      "options": [
+        "habríamos",
+        "habremos",
+        "hayamos",
+        "éramos"
+      ],
+      "correctAnswer": "habríamos",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Intención no completada en el pasado por un impedimento: condicional compuesto 'habríamos presentado'."
+    },
+    {
+      "id": "es-u16-l2-q7",
+      "type": "multiple_choice",
+      "prompt": "En la lengua culta, en la consecuencia (apódosis) de una condición contrafáctica, ¿qué forma alternativa al condicional compuesto está admitida?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "El pretérito pluscuamperfecto de subjuntivo en -ra ('Si hubiera venido, te lo hubiera dicho')",
+        "El presente de indicativo",
+        "El futuro simple",
+        "El imperativo negativo"
+      ],
+      "correctAnswer": "El pretérito pluscuamperfecto de subjuntivo en -ra ('Si hubiera venido, te lo hubiera dicho')",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "La RAE admite y reconoce el uso del pluscuamperfecto de subjuntivo en -ra (hubiera dicho) en la apódosis como sinónimo exacto del condicional compuesto (habría dicho)."
+    },
+    {
+      "id": "es-u16-l2-q8",
+      "type": "scramble",
+      "prompt": "Ordena las palabras para destacar una ventaja de la movilidad eléctrica:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "El",
+        "vehículo",
+        "eléctrico",
+        "reduce",
+        "las",
+        "emisiones",
+        "contaminantes",
+        "urbanas."
+      ],
+      "correctTokens": [
+        "El",
+        "vehículo",
+        "eléctrico",
+        "reduce",
+        "las",
+        "emisiones",
+        "contaminantes",
+        "urbanas."
+      ],
+      "pairs": [],
+      "explanation": "Sintaxis declarativa de rigor técnico y expositivo."
+    },
+    {
+      "id": "es-u16-l2-q9",
+      "type": "matching",
+      "prompt": "Empareja los verbos de cambio de estado medioambiental:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Extinguirse",
+          "english": "Desaparición total e irreversible de una especie"
+        },
+        {
+          "native": "Regenerarse",
+          "english": "Recuperación natural de un bosque o hábitat"
+        },
+        {
+          "native": "Contaminar",
+          "english": "Introducir agentes nocivos en un medio físico"
+        },
+        {
+          "native": "Mitigar",
+          "english": "Atenuar o suavizar la gravedad de un impacto"
+        }
+      ],
+      "explanation": "Extinguirse = desaparecer para siempre; regenerarse = recuperarse de forma natural; contaminar = introducir sustancias dañinas; mitigar = reducir la gravedad de algo."
+    },
+    {
+      "id": "es-u16-l2-q10",
+      "type": "multiple_choice",
+      "prompt": "Identifica la frase que respeta las normas de corrección académica:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Si hubiera tenido presupuesto, habría comprado el microscopio electrónico.",
+        "Si tendría dinero, compraría el microscopio.",
+        "Si hubiera tenido dinero, compraré el microscopio.",
+        "Si tendré dinero, he comprado el microscopio."
+      ],
+      "correctAnswer": "Si hubiera tenido presupuesto, habría comprado el microscopio electrónico.",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Estructura contrafáctica canónica correcta: Si + pluscuamperfecto de subjuntivo ('hubiera tenido') + condicional compuesto ('habría comprado')."
+    }
+  ]
+}

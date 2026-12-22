@@ -1,0 +1,218 @@
+{
+  "language": "german",
+  "unit": "de-unit-10",
+  "order": 1,
+  "id": "de-u10-l1",
+  "title": "Lesson 10.1: Verwaltungs- und Rechtssprache",
+  "description": "Juristische Fachtexte analysieren (BGB, Grundgesetz, Urteile), Passiversatzformen (sein + zu + Infinitiv), Subsumtionstechnik.",
+  "xp": 35,
+  "questions": [
+    {
+      "id": "de-u10-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "Was drückt die grammatische Konstruktion 'sein + zu + Infinitiv' in juristischen Normtexten aus (z. B. 'Die Frist ist einzuhalten')?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Eine Pflicht: es muss eingehalten werden",
+        "Eine Möglichkeit: es kann eingehalten werden",
+        "Eine Empfehlung: es sollte eingehalten werden",
+        "Eine Erlaubnis: es darf eingehalten werden"
+      ],
+      "correctAnswer": "Eine Pflicht: es muss eingehalten werden",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'sein + zu + Infinitiv' drückt im Behördendeutsch meist ein Müssen aus. Je nach Kontext kann es auch 'können' bedeuten ('Das ist nicht zu ändern'), in Normtexten aber fast immer eine Pflicht."
+    },
+    {
+      "id": "de-u10-l1-q2",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Gemäß § 823 BGB ist der Verursacher zum ___ des entstandenen Schadens verpflichtet.",
+      "missingWord": "Ersatz",
+      "options": [
+        "Ersatz",
+        "Ausgleich",
+        "Ertrag",
+        "Erlass"
+      ],
+      "correctAnswer": "Ersatz",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Der Rechtsbegriff lautet 'Schadensersatz' (§ 823 BGB); deshalb heißt es 'zum Ersatz des Schadens verpflichtet'."
+    },
+    {
+      "id": "de-u10-l1-q3",
+      "type": "matching",
+      "prompt": "Ordnen Sie die Rechtsbegriffe ihren Definitionen zu:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "die Rechtsbehelfsbelehrung",
+          "english": "Belehrung über Frist und Form eines Rechtsmittels (Widerspruch/Klage)"
+        },
+        {
+          "native": "die Nichtigkeit",
+          "english": "Vollständige rechtliche Unwirksamkeit eines Rechtsgeschäfts von Anfang an"
+        },
+        {
+          "native": "die Verjährung",
+          "english": "Verlust der gerichtlichen Durchsetzbarkeit eines Anspruchs durch Zeitablauf"
+        },
+        {
+          "native": "die Subsumtion",
+          "english": "Das Unterordnen eines konkreten Lebenssachverhalts unter eine Gesetzesnorm"
+        }
+      ],
+      "explanation": "Diese vier Begriffe begegnen Ihnen in jedem Bescheid und Vertrag: Rechtsbehelfsbelehrung, Nichtigkeit, Verjährung; die Subsumtion ist die juristische Methode."
+    },
+    {
+      "id": "de-u10-l1-q4",
+      "type": "scramble",
+      "prompt": "Bauen Sie den verfassungsrechtlichen Leitsatz zusammen:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Die",
+        "Würde",
+        "des",
+        "Menschen",
+        "ist",
+        "unantastbar.",
+        "Sie",
+        "zu",
+        "achten",
+        "und",
+        "zu",
+        "schützen",
+        "ist",
+        "Verpflichtung",
+        "aller",
+        "staatlichen",
+        "Gewalt."
+      ],
+      "correctTokens": [
+        "Die",
+        "Würde",
+        "des",
+        "Menschen",
+        "ist",
+        "unantastbar.",
+        "Sie",
+        "zu",
+        "achten",
+        "und",
+        "zu",
+        "schützen",
+        "ist",
+        "Verpflichtung",
+        "aller",
+        "staatlichen",
+        "Gewalt."
+      ],
+      "pairs": [],
+      "explanation": "Artikel 1 Absatz 1 des Grundgesetzes besteht aus zwei Sätzen: Die Würde des Menschen ist unantastbar. Sie zu achten und zu schützen ist Verpflichtung aller staatlichen Gewalt."
+    },
+    {
+      "id": "de-u10-l1-q5",
+      "type": "multiple_choice",
+      "prompt": "Was versteht man unter dem Begriff 'Verhältnismäßigkeitsprinzip' im deutschen Verfassungs- und Verwaltungsrecht?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Jede staatliche Maßnahme muss geeignet, erforderlich und angemessen sein",
+        "Alle Bürger müssen vom Staat gleich behandelt werden",
+        "Strafen müssen sich nach dem Einkommen richten",
+        "Gesetze dürfen nicht rückwirkend gelten"
+      ],
+      "correctAnswer": "Jede staatliche Maßnahme muss geeignet, erforderlich und angemessen sein",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Die Verhältnismäßigkeit prüft man in drei Stufen: Geeignetheit, Erforderlichkeit, Angemessenheit. Gleichbehandlung (Art. 3 GG) und Rückwirkungsverbot sind andere Grundsätze."
+    },
+    {
+      "id": "de-u10-l1-q6",
+      "type": "audio_listen",
+      "prompt": "Hören Sie die Urteilsverkündung des Bundesverfassungsgerichts. Welche Entscheidung wird verkündet?",
+      "phrase": "Die angegriffene Norm ist mit dem allgemeinen Gleichheitssatz des Artikels drei Absatz eins Grundgesetz unvereinbar und daher nichtig.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Die Norm ist mit Art. 3 Abs. 1 GG unvereinbar und nichtig",
+        "Die Norm ist mit Art. 3 Abs. 1 GG vereinbar",
+        "Die Norm ist mit Art. 1 Abs. 1 GG unvereinbar und nichtig",
+        "Die Norm ist unvereinbar, gilt aber bis zu einer Neuregelung weiter"
+      ],
+      "correctAnswer": "Die Norm ist mit Art. 3 Abs. 1 GG unvereinbar und nichtig",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Der Gerichtspräsident urteilt: 'mit dem allgemeinen Gleichheitssatz... unvereinbar und daher nichtig'."
+    },
+    {
+      "id": "de-u10-l1-q7",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Der Vertrag verstößt gegen die guten Sitten und ist daher nach § 138 BGB von Anfang an ___.",
+      "missingWord": "nichtig",
+      "options": [
+        "nichtig",
+        "anfechtbar",
+        "kündbar",
+        "verjährt"
+      ],
+      "correctAnswer": "nichtig",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Ein sittenwidriges Geschäft ist nach § 138 BGB von Anfang an 'nichtig'. 'anfechtbar' wäre es nur bei Irrtum oder Täuschung, und erst nach der Anfechtung unwirksam."
+    },
+    {
+      "id": "de-u10-l1-q8",
+      "type": "matching",
+      "prompt": "Ordnen Sie die juristischen Fachverben zu:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "anfechten",
+          "english": "Eine Willenserklärung wegen Irrtums oder Täuschung rückwirkend vernichten"
+        },
+        {
+          "native": "rügen",
+          "english": "Einen Verfahrensfehler oder Sachmangel förmlich geltend machen"
+        },
+        {
+          "native": "vollstrecken",
+          "english": "Einen gerichtlichen Titel zwangsweise durchsetzen"
+        },
+        {
+          "native": "aberkennen",
+          "english": "Ein Recht oder einen Titel gerichtlich entziehen"
+        }
+      ],
+      "explanation": "anfechten = rückwirkend vernichten (z. B. wegen Täuschung), rügen = förmlich beanstanden, vollstrecken = zwangsweise durchsetzen, aberkennen = gerichtlich entziehen."
+    }
+  ]
+}

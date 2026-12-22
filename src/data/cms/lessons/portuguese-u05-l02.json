@@ -1,0 +1,198 @@
+{
+  "language": "portuguese",
+  "unit": "pt-unit-4",
+  "order": 2,
+  "id": "pt-u2-l2",
+  "title": "Lesson 4.2: O Horário Escolar e Disciplinas",
+  "description": "Timetables and school subjects. Articles and making adjectives agree.",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "pt-u4-l2-q1",
+      "type": "multiple_choice",
+      "prompt": "How are the school days (Monday to Friday) called in Portuguese?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Segunda-feira, terça-feira, quarta-feira, quinta-feira, sexta-feira",
+        "Primeira-feira, segunda-feira, terça-feira, quarta-feira, quinta-feira",
+        "Domingo, segunda-feira, terça-feira, quarta-feira, quinta-feira",
+        "Segunda, terça, quarta, quinta, sábado"
+      ],
+      "correctAnswer": "Segunda-feira, terça-feira, quarta-feira, quinta-feira, sexta-feira",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Portuguese numbers the weekdays: segunda-feira (Monday) is the 'second day', counting from Sunday (domingo). In speech people often drop '-feira'."
+    },
+    {
+      "id": "pt-u4-l2-q2",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "A disciplina de ___ é a minha favorita porque aprendo sobre o corpo humano e a natureza.",
+      "missingWord": "Ciências Naturais",
+      "options": [
+        "Ciências Naturais",
+        "Educação Física",
+        "Matemática",
+        "Inglês"
+      ],
+      "correctAnswer": "Ciências Naturais",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ciências Naturais' (natural sciences) covers the human body and nature. School subjects are written with capital letters."
+    },
+    {
+      "id": "pt-u4-l2-q3",
+      "type": "scramble",
+      "prompt": "Put the words in order: ‘The new computer rooms are spacious.’",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "As",
+        "novas",
+        "salas",
+        "de",
+        "informática",
+        "são",
+        "espaçosas."
+      ],
+      "correctTokens": [
+        "As",
+        "novas",
+        "salas",
+        "de",
+        "informática",
+        "são",
+        "espaçosas."
+      ],
+      "pairs": [],
+      "explanation": "'As novas salas de informática são espaçosas.' Article, adjectives and noun all agree: feminine plural."
+    },
+    {
+      "id": "pt-u4-l2-q4",
+      "type": "matching",
+      "prompt": "Match each subject abbreviation with its full name:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "HGP",
+          "english": "História e Geografia de Portugal"
+        },
+        {
+          "native": "TIC",
+          "english": "Tecnologias da Informação e Comunicação"
+        },
+        {
+          "native": "EV / ET",
+          "english": "Educação Visual / Educação Tecnológica"
+        },
+        {
+          "native": "EF",
+          "english": "Educação Física"
+        }
+      ],
+      "explanation": "HGP = History and Geography of Portugal, TIC = ICT, EV/ET = Art/Technology, EF = PE."
+    },
+    {
+      "id": "pt-u4-l2-q5",
+      "type": "multiple_choice",
+      "prompt": "Which sentence has the correct agreement?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "O livro e a régua são novos.",
+        "O livro e a régua são novas.",
+        "O livro e a régua é novo.",
+        "Os livro e as régua são novo."
+      ],
+      "correctAnswer": "O livro e a régua são novos.",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "When an adjective describes a masculine and a feminine noun together, it takes the masculine plural: o livro e a régua são novos."
+    },
+    {
+      "id": "pt-u4-l2-q6",
+      "type": "audio_listen",
+      "prompt": "Listen. What must the student bring on Tuesday?",
+      "phrase": "Na terça-feira de manhã temos dois tempos de Educação Física e depois Matemática. Não te esqueças de trazer o equipamento de desporto e a calculadora científica.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Sports kit and a scientific calculator",
+        "Sports kit and a dictionary",
+        "A scientific calculator and paints",
+        "Only the sports kit"
+      ],
+      "correctAnswer": "Sports kit and a scientific calculator",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Dois tempos de Educação Física e depois Matemática… o equipamento de desporto e a calculadora científica' = PE then Maths, so sports kit and calculator."
+    },
+    {
+      "id": "pt-u4-l2-q7",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "O aluno comprou ___ caderno quadriculado para os exercícios de geometria.",
+      "missingWord": "um",
+      "options": [
+        "um",
+        "uma",
+        "uns",
+        "umas"
+      ],
+      "correctAnswer": "um",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Caderno' is masculine singular, so 'um caderno'. Uma (fem.), uns (masc. pl.), umas (fem. pl.)."
+    },
+    {
+      "id": "pt-u4-l2-q8",
+      "type": "matching",
+      "prompt": "Match each item with the subject you need it for:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Compasso e esquadro",
+          "english": "Geometria e Matemática"
+        },
+        {
+          "native": "Flauta de bisel e pauta",
+          "english": "Educação Musical"
+        },
+        {
+          "native": "Bata branca e tubos de ensaio",
+          "english": "Laboratório de Físico-Química"
+        },
+        {
+          "native": "Dicionário de Língua Portuguesa",
+          "english": "Gramática e Estudo da Língua"
+        }
+      ],
+      "explanation": "'Compasso' = compass (for drawing circles); 'flauta de bisel' = recorder; 'bata' = lab coat."
+    }
+  ]
+}

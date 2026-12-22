@@ -1,0 +1,124 @@
+{
+  "language": "finnish",
+  "unit": "fi-unit-4",
+  "order": 4,
+  "id": "fi-u4-l4",
+  "title": "Lesson 4: Public Transport, Train Tickets & Postal Services",
+  "description": "Purchase tickets via VR/HSL apps, inquire about delays, and handle postal parcels.",
+  "xp": 35,
+  "questions": [
+    {
+      "id": "fi-u4-l4-q1",
+      "type": "multiple_choice",
+      "prompt": "What does 'menopaluulippu' mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Round-trip ticket",
+        "One-way ticket",
+        "Monthly pass",
+        "Bus stop"
+      ],
+      "correctAnswer": "Round-trip ticket",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Meno-paluu-lippu' literally means 'go-return-ticket'."
+    },
+    {
+      "id": "fi-u4-l4-q2",
+      "type": "matching",
+      "prompt": "Match transit vocabulary:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Laituri",
+          "english": "Platform / Pier"
+        },
+        {
+          "native": "Myöhässä",
+          "english": "Delayed / Late"
+        },
+        {
+          "native": "Aikataulu",
+          "english": "Timetable / Schedule"
+        },
+        {
+          "native": "Vaihto",
+          "english": "Transfer / Change of train"
+        }
+      ],
+      "explanation": "laituri (platform), myöhässä (late), aikataulu (timetable), vaihto (change of train)."
+    },
+    {
+      "id": "fi-u4-l4-q3",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Juna Tampereelle lähtee ___ kaksi (platform 2).",
+      "missingWord": "laiturilta",
+      "options": [
+        "laiturilta",
+        "laituriin",
+        "laiturissa",
+        "laituri"
+      ],
+      "correctAnswer": "laiturilta",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Ablative '-lta' expresses departure from an open platform: 'laiturilta'."
+    },
+    {
+      "id": "fi-u4-l4-q4",
+      "type": "scramble",
+      "prompt": "Assemble: 'Where can I pick up the parcel?'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Mistä",
+        "voin",
+        "noutaa",
+        "paketin?",
+        "kaupasta"
+      ],
+      "correctTokens": [
+        "Mistä",
+        "voin",
+        "noutaa",
+        "paketin?"
+      ],
+      "pairs": [],
+      "explanation": "'Noutaa paketti' = pick up a parcel."
+    },
+    {
+      "id": "fi-u4-l4-q5",
+      "type": "audio_listen",
+      "prompt": "Listen to the train announcement and select what it means:",
+      "phrase": "Seuraava asema on Pasila",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "The next station is Pasila",
+        "This train terminates at Pasila",
+        "Pasila platform 3",
+        "Doors open on the right"
+      ],
+      "correctAnswer": "The next station is Pasila",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Seuraava asema on...' is heard on all Finnish trains."
+    }
+  ]
+}

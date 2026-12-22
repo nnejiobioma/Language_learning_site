@@ -1,0 +1,202 @@
+{
+  "language": "german",
+  "unit": "de-unit-8",
+  "order": 1,
+  "id": "de-u8-l1",
+  "title": "Lesson 8.1: Prozessabläufe schildern",
+  "description": "Automatisierte Workflows, Standard Operating Procedures (SOPs), Qualitätssicherung und Passivkonstruktionen.",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "de-u8-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "Warum wird bei technischen Prozessbeschreibungen im Deutschen überwiegend das Passiv eingesetzt?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Weil der Vorgang wichtiger ist als die handelnde Person",
+        "Weil das Passiv höflicher ist als das Aktiv",
+        "Weil das Passiv kürzere Sätze ergibt",
+        "Weil Fachtexte keine Personen nennen dürfen"
+      ],
+      "correctAnswer": "Weil der Vorgang wichtiger ist als die handelnde Person",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Das Passiv objektiviert den Bericht und stellt den standardisierten Ablauf in den Fokus: 'Die Bauteile werden montiert und geprüft'."
+    },
+    {
+      "id": "de-u8-l1-q2",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Zunächst werden die Rohstoffe geliefert, danach ___ die Qualitätsprüfung statt.",
+      "missingWord": "findet",
+      "options": [
+        "findet",
+        "kommt",
+        "nimmt",
+        "gibt"
+      ],
+      "correctAnswer": "findet",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Feste Redewendung: 'etwas findet statt' (wird durchgeführt)."
+    },
+    {
+      "id": "de-u8-l1-q3",
+      "type": "matching",
+      "prompt": "Ordnen Sie die Prozessschritte chronologisch zu:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Eingangskontrolle",
+          "english": "1. Prüfung der angelieferten Rohmaterialien"
+        },
+        {
+          "native": "Fertigung / Montage",
+          "english": "2. Maschinelle und manuelle Produktion"
+        },
+        {
+          "native": "Endprüfung",
+          "english": "3. Messtechnische Funktions- und Qualitätskontrolle"
+        },
+        {
+          "native": "Verpackung & Versand",
+          "english": "4. Versandfertige Übergabe an die Logistik"
+        }
+      ],
+      "explanation": "Eingangskontrolle → Fertigung → Endprüfung → Versand. Beim Beschreiben solcher Abläufe helfen zunächst, danach, anschließend und abschließend."
+    },
+    {
+      "id": "de-u8-l1-q4",
+      "type": "scramble",
+      "prompt": "Bauen Sie den Satz mit Pronominaladverb (worauf / darauf) zusammen:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Wir",
+        "müssen",
+        "darauf",
+        "achten,",
+        "dass",
+        "die",
+        "Toleranzgrenzen",
+        "eingehalten",
+        "werden."
+      ],
+      "correctTokens": [
+        "Wir",
+        "müssen",
+        "darauf",
+        "achten,",
+        "dass",
+        "die",
+        "Toleranzgrenzen",
+        "eingehalten",
+        "werden."
+      ],
+      "pairs": [],
+      "explanation": "'Achten auf' verbindet sich mit Nebensätzen durch das Pronominaladverb 'darauf'."
+    },
+    {
+      "id": "de-u8-l1-q5",
+      "type": "multiple_choice",
+      "prompt": "Wie lautet das Vorgangspassiv im Präteritum von 'Die Techniker reparierten die Turbine'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Die Turbine wurde repariert.",
+        "Die Turbine ist repariert worden.",
+        "Die Turbine wird repariert.",
+        "Die Turbine war repariert."
+      ],
+      "correctAnswer": "Die Turbine wurde repariert.",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Präteritum Passiv: wurde + Partizip II. 'ist repariert worden' ist Perfekt Passiv, 'wird repariert' Präsens, 'war repariert' Zustandspassiv."
+    },
+    {
+      "id": "de-u8-l1-q6",
+      "type": "audio_listen",
+      "prompt": "Hören Sie den Fertigungsleiter. Welche Abweichung wurde im Audit festgestellt?",
+      "phrase": "Bei der thermischen Härtung wurde eine Temperaturabweichung von drei Grad Celsius gemessen, woraufhin die Charge gesperrt wurde.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Eine Temperaturabweichung von 3 Grad, die Charge wurde gesperrt",
+        "Eine Temperaturabweichung von 3 Grad, die Charge wurde freigegeben",
+        "Eine Temperaturabweichung von 13 Grad, die Anlage wurde gestoppt",
+        "Ein Druckabfall in der Anlage, die Charge wurde gesperrt"
+      ],
+      "correctAnswer": "Eine Temperaturabweichung von 3 Grad, die Charge wurde gesperrt",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Der Fertigungsleiter berichtet über: 'eine Temperaturabweichung von drei Grad Celsius... Charge gesperrt'."
+    },
+    {
+      "id": "de-u8-l1-q7",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Die Messergebnisse wurden tabellarisch erfasst und im System ___ (speichern).",
+      "missingWord": "gespeichert",
+      "options": [
+        "gespeichert",
+        "speichern",
+        "gespeicherten",
+        "speicherte"
+      ],
+      "correctAnswer": "gespeichert",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Partizip II von speichern: 'wurden... erfasst und... gespeichert'."
+    },
+    {
+      "id": "de-u8-l1-q8",
+      "type": "matching",
+      "prompt": "Ordnen Sie Verben mit festen Präpositionen ihren passenden Pronominaladverbien zu:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "warten auf (+ Akk)",
+          "english": "worauf / darauf"
+        },
+        {
+          "native": "sprechen über (+ Akk)",
+          "english": "worüber / darüber"
+        },
+        {
+          "native": "teilnehmen an (+ Dat)",
+          "english": "woran / daran"
+        },
+        {
+          "native": "sich befassen mit (+ Dat)",
+          "english": "womit / damit"
+        }
+      ],
+      "explanation": "Pronominaladverbien: wo(r)- in Fragen, da(r)- als Verweis. Ein -r- kommt dazu, wenn die Präposition mit einem Vokal beginnt (worauf, darüber, daran)."
+    }
+  ]
+}

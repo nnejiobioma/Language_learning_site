@@ -1,0 +1,202 @@
+{
+  "language": "german",
+  "unit": "de-unit-1",
+  "order": 5,
+  "id": "de-u1-l5",
+  "title": "Lesson 1.5: Meine Familie",
+  "description": "Family members and saying whose they are: mein, dein, sein, ihr and Ihr.",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "de-u1-l5-q1",
+      "type": "multiple_choice",
+      "prompt": "What does 'die Schwester' mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Sister",
+        "Brother",
+        "Daughter",
+        "Aunt"
+      ],
+      "correctAnswer": "Sister",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'die Schwester' = sister. Brother is 'der Bruder', daughter 'die Tochter', aunt 'die Tante'."
+    },
+    {
+      "id": "de-u1-l5-q2",
+      "type": "matching",
+      "prompt": "Match each family member with its English meaning:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "der Vater",
+          "english": "Father"
+        },
+        {
+          "native": "die Mutter",
+          "english": "Mother"
+        },
+        {
+          "native": "der Bruder",
+          "english": "Brother"
+        },
+        {
+          "native": "die Tochter",
+          "english": "Daughter"
+        }
+      ],
+      "explanation": "Parents = 'die Eltern', brothers and sisters together = 'die Geschwister'."
+    },
+    {
+      "id": "de-u1-l5-q3",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Das ist ___ Mutter. Sie heißt Maria.",
+      "missingWord": "meine",
+      "options": [
+        "meine",
+        "mein",
+        "meinen",
+        "meiner"
+      ],
+      "correctAnswer": "meine",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'die Mutter' is feminine, so 'my' is 'meine'. For masculine and neuter nouns it's 'mein': mein Vater, mein Kind."
+    },
+    {
+      "id": "de-u1-l5-q4",
+      "type": "scramble",
+      "prompt": "Put the words in order (the verb comes second):",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Mein",
+        "Bruder",
+        "wohnt",
+        "in",
+        "Hamburg",
+        "und",
+        "arbeitet",
+        "als",
+        "Koch."
+      ],
+      "correctTokens": [
+        "Mein",
+        "Bruder",
+        "wohnt",
+        "in",
+        "Hamburg",
+        "und",
+        "arbeitet",
+        "als",
+        "Koch."
+      ],
+      "pairs": [],
+      "explanation": "'Mein Bruder wohnt in Hamburg und arbeitet als Koch.' = My brother lives in Hamburg and works as a cook. Jobs come after 'als' without an article."
+    },
+    {
+      "id": "de-u1-l5-q5",
+      "type": "multiple_choice",
+      "prompt": "How do you say 'his sister'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "seine Schwester",
+        "ihre Schwester",
+        "sein Schwester",
+        "seiner Schwester"
+      ],
+      "correctAnswer": "seine Schwester",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'his' = sein, 'her' = ihr. Like 'mein', they add -e before a feminine noun: seine Schwester."
+    },
+    {
+      "id": "de-u1-l5-q6",
+      "type": "audio_listen",
+      "prompt": "Listen. How old is the son?",
+      "phrase": "Ich habe zwei Kinder, einen Sohn und eine Tochter. Mein Sohn ist acht Jahre alt.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Eight years old",
+        "Eighteen years old",
+        "Two years old",
+        "Eighty years old"
+      ],
+      "correctAnswer": "Eight years old",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Mein Sohn ist acht Jahre alt' = My son is eight years old. 18 = achtzehn, 80 = achtzig."
+    },
+    {
+      "id": "de-u1-l5-q7",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Wie alt ist ___ Tochter, Lena?",
+      "missingWord": "deine",
+      "options": [
+        "deine",
+        "dein",
+        "Ihre",
+        "seine"
+      ],
+      "correctAnswer": "deine",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Lena is addressed by her first name, so use informal 'du' → 'dein'. 'die Tochter' is feminine: deine Tochter. With 'Sie' it would be 'Ihre Tochter'."
+    },
+    {
+      "id": "de-u1-l5-q8",
+      "type": "matching",
+      "prompt": "Match each pronoun with its word for \"my / your / his / her\":",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "ich",
+          "english": "mein"
+        },
+        {
+          "native": "du",
+          "english": "dein"
+        },
+        {
+          "native": "er",
+          "english": "sein"
+        },
+        {
+          "native": "sie (she)",
+          "english": "ihr"
+        }
+      ],
+      "explanation": "Formal 'Sie' → 'Ihr' with a capital I: 'Wie ist Ihr Name?'"
+    }
+  ]
+}

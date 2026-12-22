@@ -1,0 +1,465 @@
+{
+  "language": "french",
+  "unit": "fr-unit-3",
+  "order": 2,
+  "id": "fr-u3-l2",
+  "title": "Lesson 2: Reflexive Verbs & Morning Routine",
+  "description": "Describe daily routines using reflexive verbs (se lever, se laver, s'habiller) and adverbs of frequency.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "fr-u3-l2-q1",
+      "type": "multiple_choice",
+      "prompt": "What marks a reflexive verb in French (e.g. 'se lever')?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "A reflexive pronoun ('se') showing the subject acts on itself",
+        "An accent on the last vowel",
+        "The ending -oir",
+        "The auxiliary être in the present tense"
+      ],
+      "correctAnswer": "A reflexive pronoun ('se') showing the subject acts on itself",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Reflexive verbs use pronouns matching the subject (me, te, se, nous, vous, se)."
+    },
+    {
+      "id": "fr-u3-l2-q2",
+      "type": "matching",
+      "prompt": "Match reflexive pronouns with subject pronouns:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Je",
+          "english": "me (m')"
+        },
+        {
+          "native": "Tu",
+          "english": "te (t')"
+        },
+        {
+          "native": "Il / Elle",
+          "english": "se (s')"
+        },
+        {
+          "native": "Nous",
+          "english": "nous"
+        }
+      ],
+      "explanation": "The reflexive pronoun matches the subject: je me, tu te, il/elle se, nous nous, vous vous, ils se. Before a vowel: je m'habille."
+    },
+    {
+      "id": "fr-u3-l2-q3",
+      "type": "audio_listen",
+      "prompt": "Listen to the sentence. What time does the speaker wake up?",
+      "phrase": "Je me réveille à sept heures.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "7:00 AM",
+        "6:00 AM",
+        "8:00 AM",
+        "7:30 AM"
+      ],
+      "correctAnswer": "7:00 AM",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Se réveiller' means to wake up: 'Je me réveille à 7h'."
+    },
+    {
+      "id": "fr-u3-l2-q4",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Après le réveil, je me ___ du lit. (I get up)",
+      "missingWord": "lève",
+      "options": [
+        "lève",
+        "couche",
+        "dors",
+        "promène"
+      ],
+      "correctAnswer": "lève",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Se lever' means to get out of bed / get up: 'je me lève'."
+    },
+    {
+      "id": "fr-u3-l2-q5",
+      "type": "matching",
+      "prompt": "Match morning routine actions:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "se laver",
+          "english": "to wash oneself"
+        },
+        {
+          "native": "se brosser les dents",
+          "english": "to brush one's teeth"
+        },
+        {
+          "native": "s'habiller",
+          "english": "to get dressed"
+        },
+        {
+          "native": "se coiffer",
+          "english": "to do/brush one's hair"
+        }
+      ],
+      "explanation": "With reflexive verbs, body parts take 'le/la/les', not 'my': 'Je me brosse les dents' = I brush my teeth."
+    },
+    {
+      "id": "fr-u3-l2-q6",
+      "type": "multiple_choice",
+      "prompt": "What is the difference between 'se réveiller' and 'se lever'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'Se réveiller' is waking up; 'se lever' is getting out of bed",
+        "'Se réveiller' is getting dressed; 'se lever' is showering",
+        "They mean exactly the same",
+        "'Se réveiller' is formal; 'se lever' is informal"
+      ],
+      "correctAnswer": "'Se réveiller' is waking up; 'se lever' is getting out of bed",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "You can wake up ('se réveiller') at 7:00 but stay in bed until you get up ('se lever') at 7:15."
+    },
+    {
+      "id": "fr-u3-l2-q7",
+      "type": "audio_listen",
+      "prompt": "What routine step is this?",
+      "phrase": "Je prends mon petit déjeuner.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Having breakfast",
+        "Eating dinner",
+        "Going to sleep",
+        "Brushing teeth"
+      ],
+      "correctAnswer": "Having breakfast",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Prendre le petit déjeuner' means to eat breakfast."
+    },
+    {
+      "id": "fr-u3-l2-q8",
+      "type": "scramble",
+      "prompt": "Assemble: 'Elle se brosse les dents'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Elle",
+        "se",
+        "brosse",
+        "les",
+        "dents"
+      ],
+      "correctTokens": [
+        "Elle",
+        "se",
+        "brosse",
+        "les",
+        "dents"
+      ],
+      "pairs": [],
+      "explanation": "'Elle se brosse les dents' means 'She brushes her teeth'."
+    },
+    {
+      "id": "fr-u3-l2-q9",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Tu te ___ à quelle heure le matin ? (What time do you get up?)",
+      "missingWord": "lèves",
+      "options": [
+        "lèves",
+        "lève",
+        "levez",
+        "levons"
+      ],
+      "correctAnswer": "lèves",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "With 'tu', the ending is -es: 'Tu te lèves'."
+    },
+    {
+      "id": "fr-u3-l2-q10",
+      "type": "matching",
+      "prompt": "Match evening routine actions:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "rentrer à la maison",
+          "english": "to return home"
+        },
+        {
+          "native": "dîner",
+          "english": "to eat dinner"
+        },
+        {
+          "native": "se déshabiller",
+          "english": "to undress"
+        },
+        {
+          "native": "se coucher",
+          "english": "to go to bed"
+        }
+      ],
+      "explanation": "'Rentrer' = to come back home; 'se coucher' = to go to bed. 'Se déshabiller' is the opposite of 's'habiller'."
+    },
+    {
+      "id": "fr-u3-l2-q11",
+      "type": "multiple_choice",
+      "prompt": "How do you say 'I go to bed at 11:00 PM'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Je me couche à vingt-trois heures",
+        "Je me lève à onze heures",
+        "Je me réveille à minuit",
+        "Je dors à la maison"
+      ],
+      "correctAnswer": "Je me couche à vingt-trois heures",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Se coucher' is the verb for going to bed: 'Je me couche à 23h'."
+    },
+    {
+      "id": "fr-u3-l2-q12",
+      "type": "audio_listen",
+      "prompt": "Listen to the audio. What are they doing?",
+      "phrase": "Nous nous préparons pour partir.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Getting ready to leave",
+        "Going to sleep",
+        "Eating lunch",
+        "Cleaning the house"
+      ],
+      "correctAnswer": "Getting ready to leave",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Se préparer' means to get ready."
+    },
+    {
+      "id": "fr-u3-l2-q13",
+      "type": "matching",
+      "prompt": "Match frequency adverbs with English:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "toujours",
+          "english": "always"
+        },
+        {
+          "native": "souvent",
+          "english": "often"
+        },
+        {
+          "native": "d'habitude",
+          "english": "usually / typically"
+        },
+        {
+          "native": "jamais",
+          "english": "never"
+        }
+      ],
+      "explanation": "Frequency adverbs usually go right after the verb: 'Je prends souvent le bus.' 'Jamais' needs 'ne': 'Je ne prends jamais le bus.'"
+    },
+    {
+      "id": "fr-u3-l2-q14",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Je ne me lève ___ avant huit heures le dimanche.",
+      "missingWord": "jamais",
+      "options": [
+        "jamais",
+        "toujours",
+        "souvent",
+        "tôt"
+      ],
+      "correctAnswer": "jamais",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Negative frequency: 'ne... jamais' means 'never' ('I never get up before 8:00')."
+    },
+    {
+      "id": "fr-u3-l2-q15",
+      "type": "scramble",
+      "prompt": "Assemble: 'D'habitude, je prends le métro'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "D'habitude,",
+        "je",
+        "prends",
+        "le",
+        "métro"
+      ],
+      "correctTokens": [
+        "D'habitude,",
+        "je",
+        "prends",
+        "le",
+        "métro"
+      ],
+      "pairs": [],
+      "explanation": "'D'habitude, je prends le métro' means 'Usually, I take the subway'."
+    },
+    {
+      "id": "fr-u3-l2-q16",
+      "type": "multiple_choice",
+      "prompt": "How is negation formed with a reflexive verb in the present tense?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "ne + reflexive pronoun + verb + pas (e.g. 'Je ne me lave pas')",
+        "reflexive pronoun + ne + verb + pas",
+        "verb + ne + pas",
+        "pas + reflexive verb"
+      ],
+      "correctAnswer": "ne + reflexive pronoun + verb + pas (e.g. 'Je ne me lave pas')",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ne' comes before the reflexive pronoun, and 'pas' comes after the verb: 'Je ne me lève pas'."
+    },
+    {
+      "id": "fr-u3-l2-q17",
+      "type": "audio_listen",
+      "prompt": "What does 's'endormir' mean?",
+      "phrase": "Il s'endort rapidement.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "To fall asleep",
+        "To wake up",
+        "To get up",
+        "To dream"
+      ],
+      "correctAnswer": "To fall asleep",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'S'endormir' means to fall asleep."
+    },
+    {
+      "id": "fr-u3-l2-q18",
+      "type": "matching",
+      "prompt": "Match daily transport routine verbs:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "partir au travail",
+          "english": "to leave for work"
+        },
+        {
+          "native": "prendre le bus",
+          "english": "to take the bus"
+        },
+        {
+          "native": "marcher à pied",
+          "english": "to walk on foot"
+        },
+        {
+          "native": "arriver au bureau",
+          "english": "to arrive at the office"
+        }
+      ],
+      "explanation": "'À pied' = on foot; 'prendre' is used for transport: prendre le bus, le métro, le train."
+    },
+    {
+      "id": "fr-u3-l2-q19",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Vous vous ___ à quelle heure le soir ? (What time do you go to bed?)",
+      "missingWord": "couchez",
+      "options": [
+        "couchez",
+        "levez",
+        "lavez",
+        "habillez"
+      ],
+      "correctAnswer": "couchez",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Se coucher' is the verb for going to bed: 'Vous vous couchez'."
+    },
+    {
+      "id": "fr-u3-l2-q20",
+      "type": "multiple_choice",
+      "prompt": "Which sentence correctly says 'I hurry up'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Je me dépêche",
+        "Je dépêche moi",
+        "Je suis dépêché",
+        "Je fais dépêche"
+      ],
+      "correctAnswer": "Je me dépêche",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Se dépêcher' is reflexive: 'Je me dépêche' (I am hurrying up)."
+    }
+  ]
+}

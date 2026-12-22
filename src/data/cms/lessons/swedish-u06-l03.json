@@ -1,0 +1,202 @@
+{
+  "language": "swedish",
+  "unit": "sv-unit-6",
+  "order": 3,
+  "id": "sv-u2-l11",
+  "title": "Lesson 6.3: Nordic Literature & Comparative Text Analysis",
+  "description": "Det moderna genombrottet (Brandes), August Strindberg (Röda rummet, Fröken Julie), Selma Lagerlöf, Henrik Ibsen (Ett dockhem) och Karin Boye.",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "sv-u6-l3-q1",
+      "type": "multiple_choice",
+      "prompt": "Vilken litterär epok och paroll inleddes i Norden efter Georg Brandes berömda föreläsningar 1871?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Det moderna genombrottet: 'sätta problem under debatt'",
+        "Romantiken: 'fly till sagornas och historiens värld'",
+        "Upplysningen: 'förnuftet ska råda'",
+        "Modernismen: 'bryta upp formen'"
+      ],
+      "correctAnswer": "Det moderna genombrottet: 'sätta problem under debatt'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Den danske kritikern Georg Brandes krävde att nordisk litteratur skulle debattera äktenskap, religion, klass och könsroller."
+    },
+    {
+      "id": "sv-u6-l3-q2",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Selma Lagerlöf blev 1909 den allra första kvinnan att tilldelas Nobelpriset i ___.",
+      "missingWord": "litteratur",
+      "options": [
+        "litteratur",
+        "fred",
+        "kemi",
+        "medicin"
+      ],
+      "correctAnswer": "litteratur",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Selma Lagerlöf erhöll Nobelpriset i litteratur 1909 och valdes senare in i Svenska Akademien på stol nummer 7."
+    },
+    {
+      "id": "sv-u6-l3-q3",
+      "type": "scramble",
+      "prompt": "Ordna den litterära analysen av August Strindbergs författarskap:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Röda",
+        "rummet",
+        "från",
+        "1879",
+        "inledde",
+        "naturalismen",
+        "i",
+        "svensk",
+        "litteratur."
+      ],
+      "correctTokens": [
+        "Röda",
+        "rummet",
+        "från",
+        "1879",
+        "inledde",
+        "naturalismen",
+        "i",
+        "svensk",
+        "litteratur."
+      ],
+      "pairs": [],
+      "explanation": "Strindbergs satiriska skildring av Stockholms byråkrati och konstnärsliv i 'Röda rummet' förnyade det svenska prosaspråket."
+    },
+    {
+      "id": "sv-u6-l3-q4",
+      "type": "matching",
+      "prompt": "Para ihop nordiska litterära mästerverk med deras författare och tematik:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "August Strindberg",
+          "english": "'Fröken Julie' — naturalistiskt drama om klasskamp och könskonflikt"
+        },
+        {
+          "native": "Henrik Ibsen",
+          "english": "'Ett dockhem' — Nora lämnar Torvald för sin personliga frihet"
+        },
+        {
+          "native": "Selma Lagerlöf",
+          "english": "'Gösta Berlings saga' — mustig värmländsk berättarkonst och försoning"
+        },
+        {
+          "native": "Karin Boye",
+          "english": "'Kallocain' — dystopisk roman om totalitär övervakning och samvete"
+        }
+      ],
+      "explanation": "Strindberg och Ibsen skrev de stora naturalistiska dramerna, Lagerlöf berättade om Värmland och Boye skrev dystopin Kallocain."
+    },
+    {
+      "id": "sv-u6-l3-q5",
+      "type": "multiple_choice",
+      "prompt": "Vilken berömd dikt av Karin Boye inleds med raderna: 'Ja visst gör det ont när knoppar brister. Varför skulle annars våren tveka?'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'Ja visst gör det ont'",
+        "'I rörelse'",
+        "'Min mor'",
+        "'Bön till solen'"
+      ],
+      "correctAnswer": "'Ja visst gör det ont'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Dikten ur samlingen 'För trädets skull' (1935) är en av den svenska poesins mest älskade klassiker om livets smärtsamma men nödvändiga utveckling."
+    },
+    {
+      "id": "sv-u6-l3-q6",
+      "type": "audio_listen",
+      "prompt": "Lyssna och avgör vilket verk som beskrivs:",
+      "phrase": "Vilhelm Mobergs storslagna Utvandrarsvit skildrar småländska bönders hårda liv, religiösa förtryck och den mödosamma resan till Minnesota i Amerika.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Vilhelm Mobergs Utvandrarsvit",
+        "Eyvind Johnsons Romanen om Olof",
+        "Harry Martinsons 'Aniara'",
+        "Selma Lagerlöfs 'Jerusalem'"
+      ],
+      "correctAnswer": "Vilhelm Mobergs Utvandrarsvit",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "I ljudspåret beskrivs Vilhelm Mobergs klassiska romansvit om den svenska emigrationen till Amerika under 1800-talet."
+    },
+    {
+      "id": "sv-u6-l3-q7",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Hjalmar Söderbergs roman 'Doktor Glas' från 1905 behandlar det brännande moraliska dilemmat om man har rätt att döda en människa för att rädda en ___.",
+      "missingWord": "annan",
+      "options": [
+        "annan",
+        "familj",
+        "patient",
+        "vän"
+      ],
+      "correctAnswer": "annan",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Doktor Glas överväger att döda pastor Gregorius för att befria en annan människa, fru Gregorius. Romanen diskuterar om det kan vara rätt att döda för att rädda en annan."
+    },
+    {
+      "id": "sv-u6-l3-q8",
+      "type": "matching",
+      "prompt": "Para ihop litterära epoker med deras stilistiska kännetecken:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Upplysningen (1700-tal)",
+          "english": "Förnuftstro, satir mot auktoriteter och vetenskaplig klarhet"
+        },
+        {
+          "native": "Romantiken (tidigt 1800-tal)",
+          "english": "Känslostormar, vördnad för naturen, folksjäl och historiska myter"
+        },
+        {
+          "native": "Realismen/Naturalismen (sent 1800-tal)",
+          "english": "Vetenskaplig detaljskärpa, arv och miljö, social debatt"
+        },
+        {
+          "native": "Modernismen (1900-tal)",
+          "english": "Fri vers, uppbruten kronologi, existentiell ångest och alienation"
+        }
+      ],
+      "explanation": "Upplysningen satte förnuftet främst, romantiken känslan och naturen, realismen/naturalismen den sociala verkligheten och modernismen bröt upp formen."
+    }
+  ]
+}

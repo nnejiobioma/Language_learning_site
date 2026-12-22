@@ -1,0 +1,200 @@
+{
+  "language": "german",
+  "unit": "de-unit-4",
+  "order": 3,
+  "id": "de-u4-l3",
+  "title": "Lesson 4.3: Mein beruflicher Werdegang (Perfekt)",
+  "description": "Talking about your education and jobs: the perfect tense with 'haben' and 'sein'.",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "de-u4-l3-q1",
+      "type": "multiple_choice",
+      "prompt": "When do you form the perfect tense with 'sein' instead of 'haben'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "With verbs of movement or change (gehen, fahren, aufwachen), and with 'sein' and 'bleiben'",
+        "With all reflexive verbs",
+        "With all regular verbs",
+        "Whenever the subject is plural"
+      ],
+      "correctAnswer": "With verbs of movement or change (gehen, fahren, aufwachen), and with 'sein' and 'bleiben'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ich bin nach Berlin gefahren.' Most other verbs use 'haben': 'Ich habe gearbeitet.'"
+    },
+    {
+      "id": "de-u4-l3-q2",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Ich habe fünf Jahre als Buchhalter in Madrid ___ (arbeiten).",
+      "missingWord": "gearbeitet",
+      "options": [
+        "gearbeitet",
+        "arbeiten",
+        "gearbeiten",
+        "arbeitete"
+      ],
+      "correctAnswer": "gearbeitet",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Regular participle: ge- + stem + -t. After a t, add -e-: arbeiten → gearbeitet."
+    },
+    {
+      "id": "de-u4-l3-q3",
+      "type": "matching",
+      "prompt": "Match each verb with its past participle:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "machen",
+          "english": "gemacht"
+        },
+        {
+          "native": "lernen",
+          "english": "gelernt"
+        },
+        {
+          "native": "studieren",
+          "english": "studiert"
+        },
+        {
+          "native": "gehen",
+          "english": "gegangen"
+        }
+      ],
+      "explanation": "Regular: ge-…-t (gemacht, gelernt). Verbs ending in -ieren have no ge- (studiert). Irregular verbs end in -en (gegangen) and often take sein."
+    },
+    {
+      "id": "de-u4-l3-q4",
+      "type": "scramble",
+      "prompt": "Put the words in order (perfect tense):",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Vor",
+        "zwei",
+        "Jahren",
+        "bin",
+        "ich",
+        "nach",
+        "Deutschland",
+        "gekommen."
+      ],
+      "correctTokens": [
+        "Vor",
+        "zwei",
+        "Jahren",
+        "bin",
+        "ich",
+        "nach",
+        "Deutschland",
+        "gekommen."
+      ],
+      "pairs": [],
+      "explanation": "'Vor zwei Jahren bin ich nach Deutschland gekommen.' = I came to Germany two years ago. 'bin' is second, 'gekommen' goes to the end."
+    },
+    {
+      "id": "de-u4-l3-q5",
+      "type": "multiple_choice",
+      "prompt": "What is the simple past of 'sein' for 'ich' and 'er'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "war",
+        "hatte",
+        "wäre",
+        "bin"
+      ],
+      "correctAnswer": "war",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'ich war, er war' = I was, he was. For 'sein' and 'haben', Germans use the simple past even when speaking."
+    },
+    {
+      "id": "de-u4-l3-q6",
+      "type": "audio_listen",
+      "prompt": "Listen to the applicant. What did she do in her home country?",
+      "phrase": "In meiner Heimat habe ich Wirtschaftswissenschaften studiert und danach in einer Bank gearbeitet.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Studied economics, then worked in a bank",
+        "Worked in a bank, then studied economics",
+        "Studied medicine, then worked in a hospital",
+        "Taught economics at a school"
+      ],
+      "correctAnswer": "Studied economics, then worked in a bank",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'habe ich Wirtschaftswissenschaften studiert und danach in einer Bank gearbeitet' = I studied economics and then worked in a bank."
+    },
+    {
+      "id": "de-u4-l3-q7",
+      "type": "fill_blank",
+      "prompt": "Choose the simple past of 'haben' (to have).",
+      "phrase": "",
+      "sentence": "Gestern ___ ich einen sehr erfolgreichen Arbeitstag.",
+      "missingWord": "hatte",
+      "options": [
+        "hatte",
+        "habe",
+        "war",
+        "hätte"
+      ],
+      "correctAnswer": "hatte",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'ich hatte' = I had. 'habe' is present tense, 'war' is the past of 'sein', 'hätte' means 'would have'."
+    },
+    {
+      "id": "de-u4-l3-q8",
+      "type": "matching",
+      "prompt": "Match each sentence with the right helping verb ('haben' or 'sein'):",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Ich ___ nach Hause gefahren.",
+          "english": "bin"
+        },
+        {
+          "native": "Ich ___ die E-Mail geschrieben.",
+          "english": "habe"
+        },
+        {
+          "native": "Wir ___ am Wochenende umgezogen.",
+          "english": "sind"
+        },
+        {
+          "native": "Sie ___ den Vertrag unterschrieben. (she)",
+          "english": "hat"
+        }
+      ],
+      "explanation": "Movement or change of place → sein (bin gefahren, sind umgezogen). Actions with an object → haben (habe geschrieben, hat unterschrieben)."
+    }
+  ]
+}

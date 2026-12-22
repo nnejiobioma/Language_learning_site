@@ -1,0 +1,461 @@
+{
+  "language": "finnish",
+  "unit": "fi-unit-1",
+  "order": 10,
+  "id": "fi-u1-l7",
+  "title": "Lesson 10: The Past Tense",
+  "description": "Narrate past events, yesterday's activities, and master the Finnish imperfect/past tense.",
+  "xp": 30,
+  "questions": [
+    {
+      "id": "fi-l7-q1",
+      "type": "multiple_choice",
+      "prompt": "How do you say 'I was' in Finnish past tense?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Minä olin",
+        "Minä olen",
+        "Minä olet",
+        "Minä oli"
+      ],
+      "correctAnswer": "Minä olin",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "The past tense of 'olla' (to be) for 'minä' is 'olin'."
+    },
+    {
+      "id": "fi-l7-q2",
+      "type": "matching",
+      "prompt": "Match the first-person past tense forms:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Söin",
+          "english": "I ate"
+        },
+        {
+          "native": "Join",
+          "english": "I drank"
+        },
+        {
+          "native": "Menin",
+          "english": "I went"
+        },
+        {
+          "native": "Puhuin",
+          "english": "I spoke"
+        }
+      ],
+      "explanation": "Past tense adds -i: syön → söin, juon → join, menen → menin, puhun → puhuin."
+    },
+    {
+      "id": "fi-l7-q3",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'Yesterday I went to the store by bike.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Eilen",
+        "menin",
+        "kauppaan",
+        "pyörällä."
+      ],
+      "correctTokens": [
+        "Eilen",
+        "menin",
+        "kauppaan",
+        "pyörällä."
+      ],
+      "pairs": [],
+      "explanation": "Mennä → menin (I went). Kauppaan = into the store. Pyörällä = by bike."
+    },
+    {
+      "id": "fi-l7-q4",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Eilen minä ___ kahvia.",
+      "missingWord": "join",
+      "options": [
+        "join",
+        "juon",
+        "juot",
+        "juo"
+      ],
+      "correctAnswer": "join",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Join' is the past form of 'juoda' for 'I'."
+    },
+    {
+      "id": "fi-l7-q5",
+      "type": "multiple_choice",
+      "prompt": "What does 'Mitä teit eilen?' mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "What did you do yesterday?",
+        "Where did you go?",
+        "Who did you meet?",
+        "When did you leave?"
+      ],
+      "correctAnswer": "What did you do yesterday?",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Mitä teit eilen?' asks 'What did you do yesterday?'."
+    },
+    {
+      "id": "fi-l7-q6",
+      "type": "matching",
+      "prompt": "Match past action verbs (Minä...):",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Luin",
+          "english": "I read"
+        },
+        {
+          "native": "Ostin",
+          "english": "I bought"
+        },
+        {
+          "native": "Nukuin",
+          "english": "I slept"
+        },
+        {
+          "native": "Katsoin",
+          "english": "I watched"
+        }
+      ],
+      "explanation": "luin (I read), ostin (I bought), nukuin (I slept), katsoin (I watched)."
+    },
+    {
+      "id": "fi-l7-q7",
+      "type": "audio_listen",
+      "prompt": "Listen to the phrase and select what it means:",
+      "phrase": "Olin kotona",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "I was at home",
+        "I am going home",
+        "I stayed at work",
+        "I was in the city"
+      ],
+      "correctAnswer": "I was at home",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Olin kotona' means 'I was at home'."
+    },
+    {
+      "id": "fi-l7-q8",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Viime viikolla me ___ mökillä.",
+      "missingWord": "olimme",
+      "options": [
+        "olimme",
+        "olin",
+        "olit",
+        "olivat"
+      ],
+      "correctAnswer": "olimme",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Olimme' is the 'me' (we) past tense form of 'olla'."
+    },
+    {
+      "id": "fi-l7-q9",
+      "type": "multiple_choice",
+      "prompt": "What does 'Hän tuli eilen' mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "He/She came yesterday",
+        "He/She left yesterday",
+        "He/She slept yesterday",
+        "He/She called yesterday"
+      ],
+      "correctAnswer": "He/She came yesterday",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Tuli' is the past form of 'tulla' (to come)."
+    },
+    {
+      "id": "fi-l7-q10",
+      "type": "scramble",
+      "prompt": "Assemble: 'Yesterday I was very tired'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Olin",
+        "eilen",
+        "hyvin",
+        "väsynyt",
+        "iloinen"
+      ],
+      "correctTokens": [
+        "Olin",
+        "eilen",
+        "hyvin",
+        "väsynyt"
+      ],
+      "pairs": [],
+      "explanation": "'Väsynyt' means tired ('Olin eilen hyvin väsynyt')."
+    },
+    {
+      "id": "fi-l7-q11",
+      "type": "matching",
+      "prompt": "Match past tense communicative verbs:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Kirjoitin",
+          "english": "I wrote"
+        },
+        {
+          "native": "Tapasin",
+          "english": "I met"
+        },
+        {
+          "native": "Kävelin",
+          "english": "I walked"
+        },
+        {
+          "native": "Kuuntelin",
+          "english": "I listened"
+        }
+      ],
+      "explanation": "kirjoitin (I wrote), tapasin (I met), kävelin (I walked), kuuntelin (I listened)."
+    },
+    {
+      "id": "fi-l7-q12",
+      "type": "audio_listen",
+      "prompt": "Listen to the word and select what it means:",
+      "phrase": "Toissapäivänä",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "The day before yesterday",
+        "Yesterday",
+        "Tomorrow",
+        "Next week"
+      ],
+      "correctAnswer": "The day before yesterday",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Toissapäivänä' means the day before yesterday."
+    },
+    {
+      "id": "fi-l7-q13",
+      "type": "multiple_choice",
+      "prompt": "What is the past tense form of 'sanoa' (to say) for 'hän'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Sanoi",
+        "Sanoo",
+        "Sanoit",
+        "Sanoimme"
+      ],
+      "correctAnswer": "Sanoi",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Hän sanoi' means 'He/She said'."
+    },
+    {
+      "id": "fi-l7-q14",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Mitä sinä ___ eilen illalla?",
+      "missingWord": "teit",
+      "options": [
+        "teit",
+        "teet",
+        "teki",
+        "teimme"
+      ],
+      "correctAnswer": "teit",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Eilen (yesterday) needs the past tense: tehdä → sinä teit."
+    },
+    {
+      "id": "fi-l7-q15",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'We ate dinner together at home.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Söimme",
+        "illallista",
+        "yhdessä",
+        "kotona."
+      ],
+      "correctTokens": [
+        "Söimme",
+        "illallista",
+        "yhdessä",
+        "kotona."
+      ],
+      "pairs": [],
+      "explanation": "Syödä → söimme (we ate). Kotona = at home."
+    },
+    {
+      "id": "fi-l7-q16",
+      "type": "matching",
+      "prompt": "Match life and daily routine past verbs:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Asuin",
+          "english": "I lived"
+        },
+        {
+          "native": "Opin",
+          "english": "I learned"
+        },
+        {
+          "native": "Soitin",
+          "english": "I phoned / called"
+        },
+        {
+          "native": "Heräsin",
+          "english": "I woke up"
+        }
+      ],
+      "explanation": "asuin (I lived), opin (I learned), soitin (I called), heräsin (I woke up)."
+    },
+    {
+      "id": "fi-l7-q17",
+      "type": "audio_listen",
+      "prompt": "Listen to the phrase and select what it means:",
+      "phrase": "Viime vuonna",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Last year",
+        "Last week",
+        "Last month",
+        "Yesterday"
+      ],
+      "correctAnswer": "Last year",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Viime vuonna' means last year."
+    },
+    {
+      "id": "fi-l7-q18",
+      "type": "multiple_choice",
+      "prompt": "How is negative past tense formed for 'me' (we did not go)?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Emme menneet",
+        "Emme mene",
+        "Ei mennyt",
+        "Ette menneet"
+      ],
+      "correctAnswer": "Emme menneet",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Negative past uses the negative verb + past participle: 'Emme menneet'."
+    },
+    {
+      "id": "fi-l7-q19",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Hän ___ minulle eilen.",
+      "missingWord": "soitti",
+      "options": [
+        "soitti",
+        "soittaa",
+        "soitan",
+        "soitit"
+      ],
+      "correctAnswer": "soitti",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Hän soitti minulle eilen' means 'He/She phoned me yesterday'."
+    },
+    {
+      "id": "fi-l7-q20",
+      "type": "scramble",
+      "prompt": "Assemble: 'I bought a new jacket yesterday'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Ostin",
+        "uuden",
+        "takin",
+        "eilen",
+        "vanhan"
+      ],
+      "correctTokens": [
+        "Ostin",
+        "uuden",
+        "takin",
+        "eilen"
+      ],
+      "pairs": [],
+      "explanation": "'Ostin uuden takin eilen' means 'I bought a new jacket yesterday'."
+    }
+  ]
+}

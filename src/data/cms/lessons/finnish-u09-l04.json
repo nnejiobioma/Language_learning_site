@@ -1,0 +1,127 @@
+{
+  "language": "finnish",
+  "unit": "fi-unit-9",
+  "order": 4,
+  "id": "fi-u9-l4",
+  "title": "Lesson 4: Deadpan Irony, Humor & Understatement",
+  "description": "Grasp subtle Finnish conversational irony, dry humor, and cultural understatement.",
+  "xp": 50,
+  "questions": [
+    {
+      "id": "fi-u9-l4-q1",
+      "type": "multiple_choice",
+      "prompt": "If a Finn looks at a blizzard outside and mutters 'Keli kohdillaan' (weather is spot-on), what does it mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Sarcastic irony: the weather is awful",
+        "Genuine joy: they love blizzards",
+        "They are predicting sunshine",
+        "They are canceling work"
+      ],
+      "correctAnswer": "Sarcastic irony: the weather is awful",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Finnish deadpan humor relies heavily on stating the absolute opposite with an unblinking straight face."
+    },
+    {
+      "id": "fi-u9-l4-q2",
+      "type": "matching",
+      "prompt": "Match ironic expressions with their actual intended meanings:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "'Ei mennyt ihan putkeen'",
+          "english": "It was a total disaster"
+        },
+        {
+          "native": "'Ihan kelpo suoritus'",
+          "english": "An excellent job"
+        },
+        {
+          "native": "'Pikkusen viileä'",
+          "english": "It is freezing cold"
+        },
+        {
+          "native": "'Onhan tässä nähty'",
+          "english": "I've seen worse; nothing surprises me"
+        }
+      ],
+      "explanation": "Finnish understatement says much less than it means: \"not quite smoothly\" can mean a disaster, \"quite decent\" can mean excellent."
+    },
+    {
+      "id": "fi-u9-l4-q3",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Kun projekti epäonnistui, hän sanoi: 'No, eipä mennyt kuin ___.'",
+      "missingWord": "Strömsössä",
+      "options": [
+        "Strömsössä",
+        "Helsingissä",
+        "saunassa",
+        "Lapissa"
+      ],
+      "correctAnswer": "Strömsössä",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ei mennyt kuin Strömsössä' = it didn't go like on Strömsö, a TV show where every DIY project works perfectly."
+    },
+    {
+      "id": "fi-u9-l4-q4",
+      "type": "scramble",
+      "prompt": "Assemble: 'Well, look at that, it started raining'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "No",
+        "niin,",
+        "sieltähän",
+        "se",
+        "sade",
+        "tuli"
+      ],
+      "correctTokens": [
+        "No",
+        "niin,",
+        "sieltähän",
+        "se",
+        "sade",
+        "tuli"
+      ],
+      "pairs": [],
+      "explanation": "Classic fatalistic Finnish acceptance of weather."
+    },
+    {
+      "id": "fi-u9-l4-q5",
+      "type": "audio_listen",
+      "prompt": "Listen to the ironic tone and determine what happened:",
+      "phrase": "Tässäpä vasta mukava yllätys",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Something went unexpectedly wrong",
+        "They received a wonderful birthday gift",
+        "The sun came out",
+        "They won the lottery"
+      ],
+      "correctAnswer": "Something went unexpectedly wrong",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Vasta mukava yllätys' is almost always sarcastic in difficult situations."
+    }
+  ]
+}

@@ -1,0 +1,257 @@
+{
+  "language": "spanish",
+  "unit": "es-unit-11",
+  "order": 2,
+  "id": "es-u11-l2",
+  "title": "Lección 2: Reacciones Emocionales, Ojalá y Fórmulas Sociales de Felicitación",
+  "description": "Aprende a desear buenos augurios, redactar tarjetas de felicitación y usar 'ojalá' y las estructuras elípticas de deseo ('¡Que te mejores!').",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "es-u11-l2-q1",
+      "type": "scramble",
+      "prompt": "Ordena las palabras para felicitar a alguien por un nuevo empleo:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "¡Te",
+        "deseo",
+        "mucho",
+        "éxito",
+        "en",
+        "tu",
+        "nuevo",
+        "trabajo!"
+      ],
+      "correctTokens": [
+        "¡Te",
+        "deseo",
+        "mucho",
+        "éxito",
+        "en",
+        "tu",
+        "nuevo",
+        "trabajo!"
+      ],
+      "pairs": [],
+      "explanation": "Fórmula de felicitación y buenos augurios: 'Te deseo + sustantivo'."
+    },
+    {
+      "id": "es-u11-l2-q2",
+      "type": "multiple_choice",
+      "prompt": "¿Qué fórmula se utiliza en español para brindar en celebraciones?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "¡Salud! / ¡Por nosotros!",
+        "¡Buen provecho!",
+        "¡Buen viaje!",
+        "¡Enhorabuena!"
+      ],
+      "correctAnswer": "¡Salud! / ¡Por nosotros!",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'¡Salud!' es el brindis tradicional en todos los países de habla hispana."
+    },
+    {
+      "id": "es-u11-l2-q3",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Me alegro mucho de que te ___ bien en el examen.",
+      "missingWord": "vaya",
+      "options": [
+        "vaya",
+        "va",
+        "fue",
+        "yendo"
+      ],
+      "correctAnswer": "vaya",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Verbo de sentimiento ('alegrarse de que') con dos sujetos diferentes rige subjuntivo ('vaya')."
+    },
+    {
+      "id": "es-u11-l2-q4",
+      "type": "scramble",
+      "prompt": "Ordena los elementos para desear una pronta recuperación:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "¡Espero",
+        "que",
+        "te",
+        "mejores",
+        "muy",
+        "pronto!"
+      ],
+      "correctTokens": [
+        "¡Espero",
+        "que",
+        "te",
+        "mejores",
+        "muy",
+        "pronto!"
+      ],
+      "pairs": [],
+      "explanation": "Fórmula de empatía y salud: 'Espero que te mejores pronto'."
+    },
+    {
+      "id": "es-u11-l2-q5",
+      "type": "audio_listen",
+      "prompt": "Escucha el mensaje de la tarjeta de felicitación e identifica la ocasión:",
+      "phrase": "¡Feliz cumpleaños, amiga querida! Que todos tus sueños se cumplan en este nuevo año de vida.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Cumpleaños",
+        "Boda",
+        "Graduación",
+        "Navidad"
+      ],
+      "correctAnswer": "Cumpleaños",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "El mensaje dice explícitamente: '¡Feliz cumpleaños, amiga querida!'."
+    },
+    {
+      "id": "es-u11-l2-q6",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "¡Ojalá ___ mañana para ir a esquiar a la sierra!",
+      "missingWord": "nieve",
+      "options": [
+        "nieve",
+        "nieva",
+        "nevar",
+        "nevará"
+      ],
+      "correctAnswer": "nieve",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ojalá' (del árabe law sha' Allah) siempre va seguido de subjuntivo para expresar un deseo."
+    },
+    {
+      "id": "es-u11-l2-q7",
+      "type": "matching",
+      "prompt": "Empareja las fórmulas sociales de cortesía con su contexto:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Antes de salir de viaje",
+          "english": "¡Que tengas buen viaje!"
+        },
+        {
+          "native": "Antes de comer",
+          "english": "¡Que aproveche!"
+        },
+        {
+          "native": "Celebración nupcial",
+          "english": "¡Enhorabuena / Felicidades!"
+        },
+        {
+          "native": "Duelo o fallecimiento",
+          "english": "Mi más sentido pésame"
+        }
+      ],
+      "explanation": "Fórmulas sociales: '¡Buen viaje!' al despedir a un viajero, '¡Que aproveche!' antes de comer, '¡Enhorabuena!' o '¡Felicidades!' en una boda, 'Mi más sentido pésame' ante un fallecimiento."
+    },
+    {
+      "id": "es-u11-l2-q8",
+      "type": "scramble",
+      "prompt": "Ordena las palabras para redactar un deseo elíptico con 'Que':",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "¡Que",
+        "pases",
+        "un",
+        "estupendo",
+        "fin",
+        "de",
+        "semana!"
+      ],
+      "correctTokens": [
+        "¡Que",
+        "pases",
+        "un",
+        "estupendo",
+        "fin",
+        "de",
+        "semana!"
+      ],
+      "pairs": [],
+      "explanation": "Estructura elíptica independiente de deseo: 'Que + subjuntivo' (omite 'deseo que')."
+    },
+    {
+      "id": "es-u11-l2-q9",
+      "type": "multiple_choice",
+      "prompt": "¿Qué expresa la frase: 'Me sorprende que todavía no haya llegado el paquete'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Extrañeza o asombro ante una situación inesperada",
+        "Alegría por una buena noticia",
+        "Indiferencia ante el retraso",
+        "Seguridad de que el paquete ya ha llegado"
+      ],
+      "correctAnswer": "Extrañeza o asombro ante una situación inesperada",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Me sorprende que...' es una matriz de reacción emocional y asombro que rige subjuntivo."
+    },
+    {
+      "id": "es-u11-l2-q10",
+      "type": "scramble",
+      "prompt": "Ordena las palabras para expresar alivio emocional:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Me",
+        "tranquiliza",
+        "que",
+        "todo",
+        "haya",
+        "salido",
+        "bien."
+      ],
+      "correctTokens": [
+        "Me",
+        "tranquiliza",
+        "que",
+        "todo",
+        "haya",
+        "salido",
+        "bien."
+      ],
+      "pairs": [],
+      "explanation": "Emoción de serenidad: 'Me tranquiliza que...' + pretérito perfecto de subjuntivo."
+    }
+  ]
+}

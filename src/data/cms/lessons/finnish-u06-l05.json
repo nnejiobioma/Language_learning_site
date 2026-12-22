@@ -1,0 +1,238 @@
+{
+  "language": "finnish",
+  "unit": "fi-unit-6",
+  "order": 5,
+  "id": "fi-u6-review",
+  "title": "Unit 6 Review: Workplace & YKI Threshold Checkpoint",
+  "description": "Checkpoint reviewing the passive voice, perfect & pluperfect tenses, workplace meetings, and media article comprehension.",
+  "xp": 50,
+  "questions": [
+    {
+      "id": "fi-u6-rev-q1",
+      "type": "multiple_choice",
+      "prompt": "What is the present passive form of 'puhua' (to speak)?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "puhutaan",
+        "puhuttiin",
+        "puhuttu",
+        "puhuttaisiin"
+      ],
+      "correctAnswer": "puhutaan",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Present passive for Type 1 adds '-taan/-tään': 'puhua' -> 'puhutaan' (it is spoken / people speak)."
+    },
+    {
+      "id": "fi-u6-rev-q2",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Eilen kokouksessa ___ tärkeistä uudistuksista.",
+      "missingWord": "päätettiin",
+      "options": [
+        "päätettiin",
+        "päätetään",
+        "päättää",
+        "päätetty"
+      ],
+      "correctAnswer": "päätettiin",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Past passive imperfect uses '-ttiin': 'päätettiin' (it was decided)."
+    },
+    {
+      "id": "fi-u6-rev-q3",
+      "type": "matching",
+      "prompt": "Match tenses with their correct examples:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Preesens (Present)",
+          "english": "Asun Suomessa"
+        },
+        {
+          "native": "Imperfekti (Past)",
+          "english": "Asuin Suomessa"
+        },
+        {
+          "native": "Perfekti (Perfect)",
+          "english": "Olen asunut Suomessa"
+        },
+        {
+          "native": "Pluskvamperfekti (Pluperfect)",
+          "english": "Olin asunut Suomessa"
+        }
+      ],
+      "explanation": "asun (present), asuin (past), olen asunut (perfect), olin asunut (pluperfect)."
+    },
+    {
+      "id": "fi-u6-rev-q4",
+      "type": "multiple_choice",
+      "prompt": "How do you constructively express disagreement in a professional Finnish meeting?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Olen hieman eri mieltä tästä asiasta",
+        "Olet täysin väärässä!",
+        "En välitä tästä ollenkaan",
+        "Lopetetaan tämä heti"
+      ],
+      "correctAnswer": "Olen hieman eri mieltä tästä asiasta",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Olen hieman eri mieltä...' politely softens disagreement with professional tact."
+    },
+    {
+      "id": "fi-u6-rev-q5",
+      "type": "scramble",
+      "prompt": "Assemble: 'Next we will discuss the project budget'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Seuraavaksi",
+        "käsittelemme",
+        "projektin",
+        "budjettia",
+        "aikataulua"
+      ],
+      "correctTokens": [
+        "Seuraavaksi",
+        "käsittelemme",
+        "projektin",
+        "budjettia"
+      ],
+      "pairs": [],
+      "explanation": "'Käsitellä' (to process/discuss) governs partitive: 'käsittelemme projektin budjettia'."
+    },
+    {
+      "id": "fi-u6-rev-q6",
+      "type": "audio_listen",
+      "prompt": "Listen to the news headline and select what it reports:",
+      "phrase": "Hallitus sopi uudesta työllisyyspaketista",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "The government agreed on a new employment package",
+        "Taxes will increase next year",
+        "Unemployment reached a record low",
+        "Public transport prices will fall"
+      ],
+      "correctAnswer": "The government agreed on a new employment package",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Sopia' + elative: 'sopi uudesta työllisyyspaketista' = agreed on the new employment package."
+    },
+    {
+      "id": "fi-u6-rev-q7",
+      "type": "matching",
+      "prompt": "Match modern corporate Finnish terminology with English:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Määräaika",
+          "english": "Deadline"
+        },
+        {
+          "native": "Esihenkilö",
+          "english": "Supervisor / manager"
+        },
+        {
+          "native": "Etätyö",
+          "english": "Remote work"
+        },
+        {
+          "native": "Perehdytys",
+          "english": "Onboarding"
+        }
+      ],
+      "explanation": "Common workplace words. Esihenkilö has replaced the older esimies (supervisor)."
+    },
+    {
+      "id": "fi-u6-rev-q8",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Hän oli jo lähtenyt, kun minä ___ toimistolle.",
+      "missingWord": "saavuin",
+      "options": [
+        "saavuin",
+        "saapunut",
+        "saavun",
+        "saapua"
+      ],
+      "correctAnswer": "saavuin",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Pluperfect action ('oli lähtenyt') completed before the past imperfect event ('saavuin')."
+    },
+    {
+      "id": "fi-u6-rev-q9",
+      "type": "multiple_choice",
+      "prompt": "What does 'YKI-todistus' certify in Finland?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Official National Certificate of Language Proficiency",
+        "University entrance diploma",
+        "Driving license",
+        "Work tax deduction card"
+      ],
+      "correctAnswer": "Official National Certificate of Language Proficiency",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "YKI (Yleinen kielitutkinto) is the official Finnish national language certificate required for citizenship."
+    },
+    {
+      "id": "fi-u6-rev-q10",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'The project was completed on schedule and on budget.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Projekti",
+        "valmistui",
+        "aikataulussa",
+        "ja",
+        "budjetissa."
+      ],
+      "correctTokens": [
+        "Projekti",
+        "valmistui",
+        "aikataulussa",
+        "ja",
+        "budjetissa."
+      ],
+      "pairs": [],
+      "explanation": "Valmistua = to be completed. Aikataulussa = on schedule."
+    }
+  ]
+}

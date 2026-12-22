@@ -1,0 +1,275 @@
+{
+  "language": "spanish",
+  "unit": "es-unit-10",
+  "order": 2,
+  "id": "es-u10-l2",
+  "title": "Lección 2: Conectores Dialécticos, Duda y Argumentación en Debates",
+  "description": "Domina el arte de debatir con elegancia: matizar posturas, usar conectores adversativos (sin embargo, no obstante) y expresar duda (quizás).",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "es-u10-l2-q1",
+      "type": "scramble",
+      "prompt": "Ordena las palabras para manifestar un desacuerdo cortés en un debate:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Entiendo",
+        "tu",
+        "postura,",
+        "pero",
+        "no",
+        "la",
+        "comparto."
+      ],
+      "correctTokens": [
+        "Entiendo",
+        "tu",
+        "postura,",
+        "pero",
+        "no",
+        "la",
+        "comparto."
+      ],
+      "pairs": [],
+      "explanation": "Fórmula de cortesía dialéctica: reconocer el punto del interlocutor y formular la discrepancia."
+    },
+    {
+      "id": "es-u10-l2-q2",
+      "type": "scramble",
+      "prompt": "Ordena las palabras para defender una opinión fundamentada:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Desde",
+        "mi",
+        "punto",
+        "de",
+        "vista,",
+        "debemos",
+        "proteger",
+        "el",
+        "empleo."
+      ],
+      "correctTokens": [
+        "Desde",
+        "mi",
+        "punto",
+        "de",
+        "vista,",
+        "debemos",
+        "proteger",
+        "el",
+        "empleo."
+      ],
+      "pairs": [],
+      "explanation": "Conector de punto de vista: 'Desde mi punto de vista' + proposición principal."
+    },
+    {
+      "id": "es-u10-l2-q3",
+      "type": "audio_listen",
+      "prompt": "Escucha el fragmento del debate y determina la postura del ponente:",
+      "phrase": "Es innegable que las nuevas tecnologías han transformado positivamente la educación moderna.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Está totalmente a favor del impacto positivo",
+        "Está a favor, pero con serias reservas",
+        "Considera que el impacto ha sido negativo",
+        "Cree que todavía es pronto para valorarlo"
+      ],
+      "correctAnswer": "Está totalmente a favor del impacto positivo",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "La expresión 'Es innegable que...' (con indicativo) constata un hecho favorable sin ninguna duda."
+    },
+    {
+      "id": "es-u10-l2-q4",
+      "type": "multiple_choice",
+      "prompt": "¿Qué conector argumentativo se utiliza para refutar una objeción?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Sin embargo / No obstante",
+        "Además",
+        "En primer lugar",
+        "Por ejemplo"
+      ],
+      "correctAnswer": "Sin embargo / No obstante",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Sin embargo' y 'no obstante' son conectores contraargumentativos o adversativos."
+    },
+    {
+      "id": "es-u10-l2-q5",
+      "type": "matching",
+      "prompt": "Empareja los conectores con su función en el discurso argumentativo:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Por un lado / por otro",
+          "english": "Presentar dos perspectivas contrastadas"
+        },
+        {
+          "native": "En conclusión",
+          "english": "Cierre o síntesis final"
+        },
+        {
+          "native": "Asimismo",
+          "english": "Añadir nuevos argumentos acumulativos"
+        },
+        {
+          "native": "En efecto",
+          "english": "Confirmar una afirmación previa"
+        }
+      ],
+      "explanation": "'Por un lado… por otro' presenta dos puntos de vista; 'asimismo' añade un argumento; 'en efecto' confirma lo dicho; 'en conclusión' cierra el texto."
+    },
+    {
+      "id": "es-u10-l2-q6",
+      "type": "scramble",
+      "prompt": "Ordena las palabras para formular una duda con 'quizás':",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Quizás",
+        "haya",
+        "otra",
+        "solución",
+        "para",
+        "este",
+        "problema."
+      ],
+      "correctTokens": [
+        "Quizás",
+        "haya",
+        "otra",
+        "solución",
+        "para",
+        "este",
+        "problema."
+      ],
+      "pairs": [],
+      "explanation": "Los adverbios de duda (quizás, tal vez) admiten subjuntivo cuando el hablante siente incertidumbre."
+    },
+    {
+      "id": "es-u10-l2-q7",
+      "type": "multiple_choice",
+      "prompt": "¿Cuál es el presente de subjuntivo de 'poner' para 'él'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Ponga",
+        "Pone",
+        "Pondrá",
+        "Pusiera"
+      ],
+      "correctAnswer": "Ponga",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "La raíz de 1ª persona 'pong-' produce 'él ponga'."
+    },
+    {
+      "id": "es-u10-l2-q8",
+      "type": "multiple_choice",
+      "prompt": "Si en una pregunta te dicen: '¿Crees que lloverá mañana?', ¿cuál es una respuesta que utiliza correctamente el subjuntivo?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "No creo que llueva.",
+        "Sí, creo que llueva.",
+        "Pienso que llueva mucho.",
+        "Es seguro que llueva."
+      ],
+      "correctAnswer": "No creo que llueva.",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Solo la negación de 'creer' activa el subjuntivo: 'No creo que llueva'."
+    },
+    {
+      "id": "es-u10-l2-q9",
+      "type": "scramble",
+      "prompt": "Ordena los elementos para expresar acuerdo parcial:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Estoy",
+        "de",
+        "acuerdo",
+        "en",
+        "parte",
+        "con",
+        "tu",
+        "argumento."
+      ],
+      "correctTokens": [
+        "Estoy",
+        "de",
+        "acuerdo",
+        "en",
+        "parte",
+        "con",
+        "tu",
+        "argumento."
+      ],
+      "pairs": [],
+      "explanation": "Fórmula de matiz: 'Estar de acuerdo en parte con...'."
+    },
+    {
+      "id": "es-u10-l2-q10",
+      "type": "matching",
+      "prompt": "Empareja las frases de debate con su grado de certidumbre:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Estoy convencido de que",
+          "english": "Certeza absoluta (indicativo)"
+        },
+        {
+          "native": "No estoy seguro de que",
+          "english": "Incertidumbre (subjuntivo)"
+        },
+        {
+          "native": "Es evidente que",
+          "english": "Evidencia manifiesta (indicativo)"
+        },
+        {
+          "native": "Es poco probable que",
+          "english": "Baja probabilidad (subjuntivo)"
+        }
+      ],
+      "explanation": "Las expresiones de certeza ('estoy convencido de que', 'es evidente que') van con indicativo. Las de duda o baja probabilidad ('no estoy seguro de que', 'es poco probable que') exigen subjuntivo."
+    }
+  ]
+}

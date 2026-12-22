@@ -1,0 +1,127 @@
+{
+  "language": "finnish",
+  "unit": "fi-unit-8",
+  "order": 4,
+  "id": "fi-u8-l4",
+  "title": "Lesson 4: Academic Debate & Structured Argumentation",
+  "description": "Deploy discourse connectors (toisaalta... toisaalta, sen sijaan, siitä huolimatta) in debates.",
+  "xp": 50,
+  "questions": [
+    {
+      "id": "fi-u8-l4-q1",
+      "type": "multiple_choice",
+      "prompt": "How do you say 'On one hand... on the other hand' in Finnish?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Toisaalta... toisaalta",
+        "Yhtäältä... myös",
+        "Ehkä... mutta",
+        "Ensin... sitten"
+      ],
+      "correctAnswer": "Toisaalta... toisaalta",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Toisaalta... toisaalta' introduces counterbalancing points in formal argumentation."
+    },
+    {
+      "id": "fi-u8-l4-q2",
+      "type": "matching",
+      "prompt": "Match discourse connectors:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Sen sijaan",
+          "english": "Instead / On the contrary"
+        },
+        {
+          "native": "Siitä huolimatta",
+          "english": "Nevertheless / Despite that"
+        },
+        {
+          "native": "Erityisesti",
+          "english": "Particularly / Especially"
+        },
+        {
+          "native": "Yhteenvetona",
+          "english": "In conclusion / In summary"
+        }
+      ],
+      "explanation": "sen sijaan (instead), siitä huolimatta (nevertheless), erityisesti (especially), yhteenvetona (in summary)."
+    },
+    {
+      "id": "fi-u8-l4-q3",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Kustannukset kasvoivat, mutta ___ projekti valmistui ajallaan.",
+      "missingWord": "siitä huolimatta",
+      "options": [
+        "siitä huolimatta",
+        "sen vuoksi",
+        "koska",
+        "jotta"
+      ],
+      "correctAnswer": "siitä huolimatta",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Siitä huolimatta = nevertheless. 'Sen vuoksi' (because of that) would not fit with mutta."
+    },
+    {
+      "id": "fi-u8-l4-q4",
+      "type": "scramble",
+      "prompt": "Assemble: 'The research provides strong evidence for the claim'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Tutkimus",
+        "tarjoaa",
+        "vahvoja",
+        "todisteita",
+        "väitteen",
+        "tueksi"
+      ],
+      "correctTokens": [
+        "Tutkimus",
+        "tarjoaa",
+        "vahvoja",
+        "todisteita",
+        "väitteen",
+        "tueksi"
+      ],
+      "pairs": [],
+      "explanation": "'Väitteen tueksi' = in support of the assertion."
+    },
+    {
+      "id": "fi-u8-l4-q5",
+      "type": "audio_listen",
+      "prompt": "Listen to the debate pivot and select what it means:",
+      "phrase": "Tarkastellaan asiaa toisesta näkökulmasta",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Let us examine the issue from another perspective",
+        "This concludes the argument",
+        "Nobody agrees with this",
+        "Please rephrase your claim"
+      ],
+      "correctAnswer": "Let us examine the issue from another perspective",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Toisesta näkökulmasta' = from another perspective."
+    }
+  ]
+}

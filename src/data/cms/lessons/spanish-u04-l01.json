@@ -1,0 +1,238 @@
+{
+  "language": "spanish",
+  "unit": "es-unit-4",
+  "order": 1,
+  "id": "es-u4-l1",
+  "title": "Lección 1: Aficiones, Deportes y la Estructura de 'Gustar'",
+  "description": "Comprende la sintaxis especial del verbo gustar (me/te/le gusta/gustan), encantar, interesar y describe tus pasatiempos favoritos.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "es-u4-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "Why do we say 'Me gustan los deportes' and not 'Me gusta los deportes'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Because the verb agrees with the thing you like, and 'los deportes' is plural",
+        "Because 'me' is plural",
+        "Because it's an exception with no rule",
+        "Because it's an order"
+      ],
+      "correctAnswer": "Because the verb agrees with the thing you like, and 'los deportes' is plural",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Gustar' works like 'to please': 'los deportes me gustan' = sports please me. Plural things take 'gustan', singular things 'gusta'."
+    },
+    {
+      "id": "es-u4-l1-q2",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "A mí me ___ mucho leer novelas históricas.",
+      "missingWord": "gusta",
+      "options": [
+        "gusta",
+        "gustan",
+        "gusto",
+        "gustas"
+      ],
+      "correctAnswer": "gusta",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "When what you like is an action (an infinitive like 'leer'), always use singular 'gusta': 'Me gusta mucho leer' = I really like reading."
+    },
+    {
+      "id": "es-u4-l1-q3",
+      "type": "matching",
+      "prompt": "Match each 'a + person' phrase with the pronoun used with 'gustar':",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "A mí",
+          "english": "me"
+        },
+        {
+          "native": "A ti",
+          "english": "te"
+        },
+        {
+          "native": "A él / ella",
+          "english": "le"
+        },
+        {
+          "native": "A nosotros",
+          "english": "nos"
+        }
+      ],
+      "explanation": "a mí → me gusta, a ti → te gusta, a él/ella → le gusta, a nosotros → nos gusta. The 'a…' part adds emphasis and is optional."
+    },
+    {
+      "id": "es-u4-l1-q4",
+      "type": "scramble",
+      "prompt": "Put the words in order to say someone loves classical music:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "A",
+        "mi",
+        "hermana",
+        "le",
+        "encanta",
+        "la",
+        "música",
+        "clásica."
+      ],
+      "correctTokens": [
+        "A",
+        "mi",
+        "hermana",
+        "le",
+        "encanta",
+        "la",
+        "música",
+        "clásica."
+      ],
+      "pairs": [],
+      "explanation": "'A mi hermana le encanta la música clásica.' = My sister loves classical music. 'Encantar' (to love) works like 'gustar'."
+    },
+    {
+      "id": "es-u4-l1-q5",
+      "type": "multiple_choice",
+      "prompt": "Which verbs work in exactly the same way as 'gustar'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Encantar / Interesar",
+        "Comer / Beber",
+        "Hacer / Salir",
+        "Escribir / Leer"
+      ],
+      "correctAnswer": "Encantar / Interesar",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Encantar' (to love) and 'interesar' (to interest) follow the 'gustar' pattern: 'Me encanta el cine', 'Nos interesa la historia'."
+    },
+    {
+      "id": "es-u4-l1-q6",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "A mis amigos no les ___ los videojuegos de acción.",
+      "missingWord": "interesan",
+      "options": [
+        "interesan",
+        "interesa",
+        "intereso",
+        "interesar"
+      ],
+      "correctAnswer": "interesan",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Los videojuegos' is plural, so use 'interesan': 'No les interesan los videojuegos' = they aren't interested in video games."
+    },
+    {
+      "id": "es-u4-l1-q7",
+      "type": "matching",
+      "prompt": "Match each activity with the verb Spanish uses for it:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Fútbol, tenis (ball games)",
+          "english": "Jugar al…"
+        },
+        {
+          "native": "Yoga, natación",
+          "english": "Hacer…"
+        },
+        {
+          "native": "Una bicicleta",
+          "english": "Montar en…"
+        },
+        {
+          "native": "La guitarra, el piano",
+          "english": "Tocar…"
+        }
+      ],
+      "explanation": "Play a sport = 'jugar al fútbol'; do an activity = 'hacer yoga'; ride a bike = 'montar en bici'; play an instrument = 'tocar el piano'."
+    },
+    {
+      "id": "es-u4-l1-q8",
+      "type": "multiple_choice",
+      "prompt": "How do you say 'I play the guitar'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Toco la guitarra",
+        "Juego la guitarra",
+        "Hago la guitarra",
+        "Doy la guitarra"
+      ],
+      "correctAnswer": "Toco la guitarra",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "For instruments Spanish uses 'tocar', never 'jugar': 'Toco la guitarra' = I play the guitar."
+    },
+    {
+      "id": "es-u4-l1-q9",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "¿A ti te gusta ___ al tenis los fines de semana?",
+      "missingWord": "jugar",
+      "options": [
+        "jugar",
+        "tocar",
+        "hacer",
+        "correr"
+      ],
+      "correctAnswer": "jugar",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Sports and games use 'jugar a': '¿Te gusta jugar al tenis?' = Do you like playing tennis?"
+    },
+    {
+      "id": "es-u4-l1-q10",
+      "type": "audio_listen",
+      "prompt": "Listen. What is Javier’s favourite free-time activity?",
+      "phrase": "En mi tiempo libre me encanta salir a la montaña y hacer senderismo con mis amigos.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Hiking in the mountains",
+        "Playing video games",
+        "Watching football on TV",
+        "Going shopping"
+      ],
+      "correctAnswer": "Hiking in the mountains",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Javier says 'me encanta salir a la montaña y hacer senderismo' = I love going to the mountains and hiking."
+    }
+  ]
+}

@@ -1,0 +1,449 @@
+{
+  "language": "hausa",
+  "unit": "ha-unit-5",
+  "order": 1,
+  "id": "ha-u5-l1",
+  "title": "Lesson 1: Fi'ili & Umarni (Verbs & Imperatives)",
+  "description": "Master foundational verbs (zo, tafi, ci, sha) and construct immediate action commands.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "ha-u5-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "What does the action verb 'Zo' mean in Hausa?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Come",
+        "Go",
+        "Eat",
+        "Sleep"
+      ],
+      "correctAnswer": "Come",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Zo' is the imperative/verb meaning 'Come' (e.g., 'Zo nan' = Come here)."
+    },
+    {
+      "id": "ha-u5-l1-q2",
+      "type": "matching",
+      "prompt": "Match the basic Hausa verbs of movement and action:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Zo",
+          "english": "Come"
+        },
+        {
+          "native": "Tafi",
+          "english": "Go / Travel"
+        },
+        {
+          "native": "Ci",
+          "english": "Eat"
+        },
+        {
+          "native": "Sha",
+          "english": "Drink"
+        }
+      ],
+      "explanation": "zo (come), tafi (go), ci (eat), sha (drink)."
+    },
+    {
+      "id": "ha-u5-l1-q3",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "The command 'Zo ___' means 'Come here'.",
+      "missingWord": "nan",
+      "options": [
+        "nan",
+        "can",
+        "bayan",
+        "ciki"
+      ],
+      "correctAnswer": "nan",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Nan' = here, so 'Zo nan!' means 'Come here!'."
+    },
+    {
+      "id": "ha-u5-l1-q4",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'Go home now.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Ka",
+        "tafi",
+        "gida",
+        "yanzu"
+      ],
+      "correctTokens": [
+        "Ka",
+        "tafi",
+        "gida",
+        "yanzu"
+      ],
+      "pairs": [],
+      "explanation": "Ka = you (to a man), tafi = go, gida = home, yanzu = now."
+    },
+    {
+      "id": "ha-u5-l1-q5",
+      "type": "audio_listen",
+      "prompt": "Listen to the instruction. What is the listener asked to do?",
+      "phrase": "Zauna a kan kujera",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Sit down on the chair",
+        "Stand up quickly",
+        "Wash your hands",
+        "Close the window"
+      ],
+      "correctAnswer": "Sit down on the chair",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Zauna' = sit down; 'a kan kujera' = upon the chair."
+    },
+    {
+      "id": "ha-u5-l1-q6",
+      "type": "multiple_choice",
+      "prompt": "What does 'Tashi' mean when instructing someone?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Stand up / Wake up",
+        "Lie down",
+        "Run fast",
+        "Drink water"
+      ],
+      "correctAnswer": "Stand up / Wake up",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Tashi' means to stand up, rise, or wake up."
+    },
+    {
+      "id": "ha-u5-l1-q7",
+      "type": "multiple_choice",
+      "prompt": "What is the verb for 'To read' in Hausa?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Karanta",
+        "Rubuta",
+        "Gani",
+        "Ji"
+      ],
+      "correctAnswer": "Karanta",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Karanta' means to read or study."
+    },
+    {
+      "id": "ha-u5-l1-q8",
+      "type": "matching",
+      "prompt": "Match the literacy and sensory verbs:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Rubuta",
+          "english": "To write"
+        },
+        {
+          "native": "Karanta",
+          "english": "To read"
+        },
+        {
+          "native": "Gani",
+          "english": "To see"
+        },
+        {
+          "native": "Ji",
+          "english": "To hear / feel"
+        }
+      ],
+      "explanation": "rubuta (write), karanta (read), gani (see), ji (hear / feel)."
+    },
+    {
+      "id": "ha-u5-l1-q9",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "To tell someone 'Listen carefully', you say: '___ da kyau'.",
+      "missingWord": "Saurara",
+      "options": [
+        "Saurara",
+        "Gani",
+        "Ci",
+        "Tafi"
+      ],
+      "correctAnswer": "Saurara",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Saurara = listen; da kyau = well. Ji means hear, but the command to listen closely is saurara."
+    },
+    {
+      "id": "ha-u5-l1-q10",
+      "type": "multiple_choice",
+      "prompt": "What is the verb for 'To wash' in 'Wanke hannu' (Wash your hands)?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Wanke",
+        "Share",
+        "Goge",
+        "Gyara"
+      ],
+      "correctAnswer": "Wanke",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Wanke' means to wash with water."
+    },
+    {
+      "id": "ha-u5-l1-q11",
+      "type": "multiple_choice",
+      "prompt": "What does 'Bude kofa' mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Open the door",
+        "Close the door",
+        "Paint the wall",
+        "Lock the gate"
+      ],
+      "correctAnswer": "Open the door",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Bude' = open; 'kofa' = door."
+    },
+    {
+      "id": "ha-u5-l1-q12",
+      "type": "matching",
+      "prompt": "Match opposite imperative commands:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Bude",
+          "english": "Open"
+        },
+        {
+          "native": "Rufe",
+          "english": "Close / Shut"
+        },
+        {
+          "native": "Zauna",
+          "english": "Sit down"
+        },
+        {
+          "native": "Tashi",
+          "english": "Stand up"
+        }
+      ],
+      "explanation": "buɗe (open) ↔ rufe (close); zauna (sit down) ↔ tashi (stand up)."
+    },
+    {
+      "id": "ha-u5-l1-q13",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "To tell someone 'Do not go!', you use the negative imperative particle: '___ tafi!'.",
+      "missingWord": "Kada ka",
+      "options": [
+        "Kada ka",
+        "Babu",
+        "Ba za ka",
+        "Barka da"
+      ],
+      "correctAnswer": "Kada ka",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Kada ka' (to a male) or 'Kada ki' (to a female) forms the negative command 'Do not'."
+    },
+    {
+      "id": "ha-u5-l1-q14",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'Eat your food now.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Ka",
+        "ci",
+        "abincinka",
+        "yanzu"
+      ],
+      "correctTokens": [
+        "Ka",
+        "ci",
+        "abincinka",
+        "yanzu"
+      ],
+      "pairs": [],
+      "explanation": "Ka ci = eat (to a man), abincinka = your food, yanzu = now."
+    },
+    {
+      "id": "ha-u5-l1-q15",
+      "type": "multiple_choice",
+      "prompt": "What is 'Kawo ruwa'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Bring water",
+        "Drink water",
+        "Pour water",
+        "Buy water"
+      ],
+      "correctAnswer": "Bring water",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Kawo' means bring/fetch."
+    },
+    {
+      "id": "ha-u5-l1-q16",
+      "type": "audio_listen",
+      "prompt": "Listen to the command. What does 'Tsaya a nan' mean?",
+      "phrase": "Tsaya a nan",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Stop / Wait right here",
+        "Run to the field",
+        "Come inside quickly",
+        "Sleep in peace"
+      ],
+      "correctAnswer": "Stop / Wait right here",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Tsaya' = stop/wait; 'a nan' = right here."
+    },
+    {
+      "id": "ha-u5-l1-q17",
+      "type": "multiple_choice",
+      "prompt": "What does 'Gudu' mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "To run",
+        "To jump",
+        "To swim",
+        "To crawl"
+      ],
+      "correctAnswer": "To run",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Gudu' means to run or flee."
+    },
+    {
+      "id": "ha-u5-l1-q18",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "When asking someone to give you something, you say: '___ ni' (Give me).",
+      "missingWord": "Ba",
+      "options": [
+        "Ba",
+        "Zo",
+        "Ji",
+        "Sha"
+      ],
+      "correctAnswer": "Ba",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Ba ni = give me (often written bani)."
+    },
+    {
+      "id": "ha-u5-l1-q19",
+      "type": "multiple_choice",
+      "prompt": "What does 'Koyi' mean in an educational setting?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "To learn",
+        "To teach",
+        "To forget",
+        "To examine"
+      ],
+      "correctAnswer": "To learn",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Koyi' means to learn, while 'koyar' means to teach."
+    },
+    {
+      "id": "ha-u5-l1-q20",
+      "type": "matching",
+      "prompt": "Match transactional and cooperative verbs:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Saya",
+          "english": "To buy"
+        },
+        {
+          "native": "Sayar",
+          "english": "To sell"
+        },
+        {
+          "native": "Taimaka",
+          "english": "To help / assist"
+        },
+        {
+          "native": "Tambaya",
+          "english": "To ask a question"
+        }
+      ],
+      "explanation": "saya (buy), sayar (sell), taimaka (help), tambaya (ask)."
+    }
+  ]
+}

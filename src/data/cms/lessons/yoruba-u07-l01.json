@@ -1,0 +1,464 @@
+{
+  "language": "yoruba",
+  "unit": "y-unit-7",
+  "order": 1,
+  "id": "y-u7-l1",
+  "title": "Lesson 1: Agogo, Ọjọ́, Òjò àti Àwọn Ìgbà Ọdún (Time, Clock & Meteorology)",
+  "description": "Learn telling time on the clock, daily schedules, seasons of Southwestern Nigeria (Ẹ̀rùn, Oyé, Òjò), and weather conditions.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "y-u7-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "How do you ask 'What time is it?' in standard Yoruba?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Agogo mélòó ni?",
+        "Èló ni owó rẹ̀?",
+        "Níbo ni o ń lọ?",
+        "Ta ni ó wà níbẹ̀?"
+      ],
+      "correctAnswer": "Agogo mélòó ni?",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Agogo' means clock/bell; 'Agogo mélòó ni?' = What time is it?"
+    },
+    {
+      "id": "y-u7-l1-q2",
+      "type": "matching",
+      "prompt": "Match ecological seasons of Yorubaland with English descriptions:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Ẹ̀rùn",
+          "english": "Dry season (hot dry sun)"
+        },
+        {
+          "native": "Oyé",
+          "english": "Harmattan (cool, dusty northeastern haze)"
+        },
+        {
+          "native": "Òjò",
+          "english": "Rainy / Wet season"
+        },
+        {
+          "native": "Àkókò ìkórè",
+          "english": "Harvest season"
+        }
+      ],
+      "explanation": "Ẹ̀rùn (dry season), oyé (harmattan), òjò (rain/rainy season), àkókò ìkórè (harvest time)."
+    },
+    {
+      "id": "y-u7-l1-q3",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "To say 'It is two o'clock', you say: 'Agogo ___ ni'.",
+      "missingWord": "méjì",
+      "options": [
+        "méjì",
+        "kan",
+        "mẹ́ta",
+        "mẹ́rin"
+      ],
+      "correctAnswer": "méjì",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Agogo méjì ni' means 'It is two o'clock'."
+    },
+    {
+      "id": "y-u7-l1-q4",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'It is raining heavily today.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Òjò",
+        "ń",
+        "rọ̀",
+        "púpọ̀",
+        "lónìí"
+      ],
+      "correctTokens": [
+        "Òjò",
+        "ń",
+        "rọ̀",
+        "púpọ̀",
+        "lónìí"
+      ],
+      "pairs": [],
+      "explanation": "Òjò ń rọ̀ = rain is falling, púpọ̀ = a lot, lónìí = today."
+    },
+    {
+      "id": "y-u7-l1-q5",
+      "type": "audio_listen",
+      "prompt": "Listen to the weather description. What is happening today?",
+      "phrase": "Oòrùn mú lónìí gidigidi",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "The sun is blazing hot today",
+        "A heavy rainstorm is falling",
+        "The harmattan dust is cold",
+        "A strong wind blew away roofs"
+      ],
+      "correctAnswer": "The sun is blazing hot today",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Oòrùn mú' = the sun is hot/blazing; 'gidigidi' = intensely/greatly."
+    },
+    {
+      "id": "y-u7-l1-q6",
+      "type": "multiple_choice",
+      "prompt": "What does 'Àbọ̀' mean when telling clock time (e.g. 'Agogo mẹ́ta àbọ̀')?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Half past three (3:30)",
+        "Quarter to three",
+        "Midnight",
+        "Noon"
+      ],
+      "correctAnswer": "Half past three (3:30)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Àbọ̀' means half; 'Agogo mẹ́ta àbọ̀' = 3:30 (half past three)."
+    },
+    {
+      "id": "y-u7-l1-q7",
+      "type": "matching",
+      "prompt": "Match meteorological phenomena in Yoruba:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Ààrá",
+          "english": "Thunder"
+        },
+        {
+          "native": "Mọ̀nàmọ́ná",
+          "english": "Lightning"
+        },
+        {
+          "native": "Ẹ̀fúùfù / Afẹ́fẹ́",
+          "english": "Wind / Breeze"
+        },
+        {
+          "native": "Ìkùukùu",
+          "english": "Fog / Clouds / Mist"
+        }
+      ],
+      "explanation": "ààrá (thunder), mọ̀nàmọ́ná (lightning), afẹ́fẹ́ (wind/breeze), ìkùukùu (clouds/mist)."
+    },
+    {
+      "id": "y-u7-l1-q8",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "The cool dusty wind that blows across West Africa from the Sahara is called '___'.",
+      "missingWord": "Oyé",
+      "options": [
+        "Oyé",
+        "Òjò",
+        "Ẹ̀rùn",
+        "Iná"
+      ],
+      "correctAnswer": "Oyé",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Oyé' is the harmattan season and wind."
+    },
+    {
+      "id": "y-u7-l1-q9",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'I woke up at six in the morning.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Mo",
+        "jí",
+        "ní",
+        "agogo",
+        "mẹ́fà",
+        "ìdájí."
+      ],
+      "correctTokens": [
+        "Mo",
+        "jí",
+        "ní",
+        "agogo",
+        "mẹ́fà",
+        "ìdájí."
+      ],
+      "pairs": [],
+      "explanation": "Mo jí = I woke, ní agogo mẹ́fà = at six o’clock, ìdájí = early morning."
+    },
+    {
+      "id": "y-u7-l1-q10",
+      "type": "multiple_choice",
+      "prompt": "What is 'Ìṣẹ́jú' in measuring time?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Minute",
+        "Hour",
+        "Second",
+        "Day"
+      ],
+      "correctAnswer": "Minute",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ìṣẹ́jú' is a minute (e.g. 'ìṣẹ́jú mẹ́wàá' = 10 minutes)."
+    },
+    {
+      "id": "y-u7-l1-q11",
+      "type": "audio_listen",
+      "prompt": "Listen to the phrase. What time of the cycle has arrived?",
+      "phrase": "Ilẹ̀ ti ṣú",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Dusk has fallen / Night has arrived",
+        "Dawn has broken",
+        "It is noon",
+        "The rain has stopped"
+      ],
+      "correctAnswer": "Dusk has fallen / Night has arrived",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ilẹ̀ ti ṣú' literally means darkness has fallen (night has arrived)."
+    },
+    {
+      "id": "y-u7-l1-q12",
+      "type": "matching",
+      "prompt": "Match divisions of the day in Yoruba:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Àárọ̀",
+          "english": "Morning"
+        },
+        {
+          "native": "Ọ̀sán",
+          "english": "Afternoon"
+        },
+        {
+          "native": "Ìrọ̀lẹ́",
+          "english": "Late afternoon / Sunset"
+        },
+        {
+          "native": "Alẹ́",
+          "english": "Night"
+        }
+      ],
+      "explanation": "àárọ̀ (morning), ọ̀sán (afternoon), ìrọ̀lẹ́ (evening), alẹ́ (night)."
+    },
+    {
+      "id": "y-u7-l1-q13",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "When minutes remain until the next hour ('quarter to four'), Yoruba uses 'kù': 'Agogo mẹ́rin ___ sí ìṣẹ́jú mẹ́ẹ̀dógún'.",
+      "missingWord": "kù",
+      "options": [
+        "kù",
+        "kọjá",
+        "wà",
+        "ní"
+      ],
+      "correctAnswer": "kù",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Kù sí' means 'remaining until' (e.g. remaining 15 minutes to 4)."
+    },
+    {
+      "id": "y-u7-l1-q14",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'Day has dawned in our village.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Ilẹ̀",
+        "ti",
+        "mọ́",
+        "ní",
+        "abúlé",
+        "wa."
+      ],
+      "correctTokens": [
+        "Ilẹ̀",
+        "ti",
+        "mọ́",
+        "ní",
+        "abúlé",
+        "wa."
+      ],
+      "pairs": [],
+      "explanation": "Ilẹ̀ ti mọ́ = day has dawned (literally the land has become clear). Abúlé = village."
+    },
+    {
+      "id": "y-u7-l1-q15",
+      "type": "multiple_choice",
+      "prompt": "What is 'Ọdún' in Yoruba calendar reckoning?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Year / Annual festival",
+        "Month",
+        "Week",
+        "Hour"
+      ],
+      "correctAnswer": "Year / Annual festival",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ọdún' signifies both a calendar year and an annual celebration/festival."
+    },
+    {
+      "id": "y-u7-l1-q16",
+      "type": "audio_listen",
+      "prompt": "Listen to the description. What kind of breeze is blowing?",
+      "phrase": "Afẹ́fẹ́ tútù ń fẹ́ láti òkè",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "A cold wind is blowing from the hills",
+        "A hot breeze is blowing",
+        "Dust is blinding the travellers",
+        "Heavy rain has stopped"
+      ],
+      "correctAnswer": "A cold wind is blowing from the hills",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Afẹ́fẹ́ tútù' = cold wind / cool breeze; 'ń fẹ́' = is blowing."
+    },
+    {
+      "id": "y-u7-l1-q17",
+      "type": "multiple_choice",
+      "prompt": "How do you say 'Yesterday' in Yoruba?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Àná",
+        "Lónìí",
+        "Ọ̀la",
+        "Èsì"
+      ],
+      "correctAnswer": "Àná",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Àná' = yesterday; 'Lónìí' = today; 'Ọ̀la' = tomorrow."
+    },
+    {
+      "id": "y-u7-l1-q18",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "To say 'Tomorrow' in Yoruba, the word is '___'.",
+      "missingWord": "Ọ̀la",
+      "options": [
+        "Ọ̀la",
+        "Àná",
+        "Lónìí",
+        "Ọ̀sẹ̀"
+      ],
+      "correctAnswer": "Ọ̀la",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ọ̀la' is tomorrow."
+    },
+    {
+      "id": "y-u7-l1-q19",
+      "type": "multiple_choice",
+      "prompt": "What does 'Ọ̀sán gangan' mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "High noon / Midday exact",
+        "Midnight",
+        "Early dawn",
+        "Sunset"
+      ],
+      "correctAnswer": "High noon / Midday exact",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ọ̀sán gangan' specifies the peak midday sun / high noon."
+    },
+    {
+      "id": "y-u7-l1-q20",
+      "type": "matching",
+      "prompt": "Match temporal adverbs in Yoruba:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Nígbà gbogbo",
+          "english": "Always / At all times"
+        },
+        {
+          "native": "Nígbà mìíràn",
+          "english": "Sometimes / Occasionally"
+        },
+        {
+          "native": "Nísinsìnyí",
+          "english": "Right now / Immediately"
+        },
+        {
+          "native": "Títí láéláé",
+          "english": "Forever / Eternally"
+        }
+      ],
+      "explanation": "nígbà gbogbo (always), nígbà mìíràn (sometimes), nísinsìnyí (now), títí láéláé (forever)."
+    }
+  ]
+}

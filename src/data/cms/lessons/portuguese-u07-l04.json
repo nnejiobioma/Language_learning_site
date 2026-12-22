@@ -1,0 +1,198 @@
+{
+  "language": "portuguese",
+  "unit": "pt-unit-6",
+  "order": 4,
+  "id": "pt-u2-l14",
+  "title": "Lesson 6.4: O Ensaio de Opinião Académico",
+  "description": "Redação formal de ensaios de opinião para o Exame Nacional de Português (12.º ano). Mesóclise (dar-se-á, dir-se-ia) e citação crítica.",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "pt-u6-l4-q1",
+      "type": "multiple_choice",
+      "prompt": "O que é a 'Mesóclise' na colocação pronominal do português europeu culto e quando se aplica?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "O pronome no meio do verbo no futuro ou no condicional (far-se-á, dir-se-ia)",
+        "O pronome antes do verbo (não se fará)",
+        "O pronome depois do verbo (faz-se)",
+        "A omissão do pronome em frases formais"
+      ],
+      "correctAnswer": "O pronome no meio do verbo no futuro ou no condicional (far-se-á, dir-se-ia)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Mesóclise = pronome no meio do verbo (dar-lhe-ei); próclise = antes (não lhe dou); ênclise = depois (dou-lhe)."
+    },
+    {
+      "id": "pt-u6-l4-q2",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Se a proposta for aprovada, realizar-___-á o congresso internacional em Coimbra no próximo ano.",
+      "missingWord": "se",
+      "options": [
+        "se",
+        "lhe",
+        "me",
+        "nos"
+      ],
+      "correctAnswer": "se",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Futuro do indicativo com pronome passivo/reflexo em mesóclise: 'realizar-se-á'."
+    },
+    {
+      "id": "pt-u6-l4-q3",
+      "type": "scramble",
+      "prompt": "Ordene a frase em mesóclise no condicional culto:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Dir-se-ia",
+        "que",
+        "o",
+        "tempo",
+        "parou",
+        "naquele",
+        "mosteiro."
+      ],
+      "correctTokens": [
+        "Dir-se-ia",
+        "que",
+        "o",
+        "tempo",
+        "parou",
+        "naquele",
+        "mosteiro."
+      ],
+      "pairs": [],
+      "explanation": "Uso culto da mesóclise no condicional: 'Dir-se-ia que...' (One would say that...)."
+    },
+    {
+      "id": "pt-u6-l4-q4",
+      "type": "matching",
+      "prompt": "Associe as frases em mesóclise às respetivas equivalências semânticas:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Entregar-te-ei os documentos.",
+          "english": "Eu vou entregar-te os documentos no futuro."
+        },
+        {
+          "native": "Falar-lhe-íamos com agrado.",
+          "english": "Nós falaríamos com ele com satisfação caso fosse possível."
+        },
+        {
+          "native": "Pedir-se-á mais tempo.",
+          "english": "Será solicitado mais prazo à comissão examinadora."
+        },
+        {
+          "native": "Ver-nos-emos em breve.",
+          "english": "Havemos de nos encontrar novamente muito em breve."
+        }
+      ],
+      "explanation": "A mesóclise é formal; na fala diz-se normalmente \"vou entregar-te\" ou \"falaríamos com ele\"."
+    },
+    {
+      "id": "pt-u6-l4-q5",
+      "type": "multiple_choice",
+      "prompt": "Quando ocorre próclise (pronome antes do verbo) e a mesóclise é expressamente proibida em português?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Quando há uma palavra atrativa antes do verbo ('não', 'já', 'que', 'alguém')",
+        "Quando o verbo está no futuro do indicativo",
+        "Quando o verbo está no condicional",
+        "Quando a frase é afirmativa"
+      ],
+      "correctAnswer": "Quando há uma palavra atrativa antes do verbo ('não', 'já', 'que', 'alguém')",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Palavras atrativas puxam o pronome para antes do verbo: 'Não se fará' (nunca 'Não far-se-á')."
+    },
+    {
+      "id": "pt-u6-l4-q6",
+      "type": "audio_listen",
+      "prompt": "Ouça a formulação acadêmica e aponte a tese defendida pelo ensaísta:",
+      "phrase": "Considerar-se-á legítimo concluir que a literatura constitui um espelho crítico e insubstituível das contradições éticas de qualquer época civilizacional.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "A literatura é um espelho crítico das contradições éticas de cada época",
+        "A literatura deve evitar temas éticos",
+        "Só a literatura clássica tem valor crítico",
+        "A literatura reflete apenas a vida do autor"
+      ],
+      "correctAnswer": "A literatura é um espelho crítico das contradições éticas de cada época",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'A literatura constitui um espelho crítico e insubstituível das contradições éticas de qualquer época.'"
+    },
+    {
+      "id": "pt-u6-l4-q7",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "No Exame Nacional de Português (639), o Grupo III pede um texto de opinião com extensão entre duzentas e ___ palavras.",
+      "missingWord": "trezentas e cinquenta",
+      "options": [
+        "trezentas e cinquenta",
+        "trezentas",
+        "duzentas e cinquenta",
+        "quatrocentas"
+      ],
+      "correctAnswer": "trezentas e cinquenta",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Nas provas recentes do Exame Nacional de Português, o texto de opinião do Grupo III deve ter entre 200 e 350 palavras."
+    },
+    {
+      "id": "pt-u6-l4-q8",
+      "type": "matching",
+      "prompt": "Associe as dimensões de avaliação da prova de Exame Nacional aos critérios oficiais do IAVE:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Estruturação temática e discursiva (ETD)",
+          "english": "Pertinência dos argumentos, progressão temática e coesão textual"
+        },
+        {
+          "native": "Correção linguística (CL)",
+          "english": "Sintaxe, pontuação, propriedade vocabular e ortografia"
+        },
+        {
+          "native": "Grupo I (Educação Literária)",
+          "english": "Interpretação de excertos das obras obrigatórias do programa"
+        },
+        {
+          "native": "Grupo II (Gramática e Leitura)",
+          "english": "Análise sintática, orações subordinadas e semântica lexical"
+        }
+      ],
+      "explanation": "O Exame avalia a leitura literária (Grupo I), a gramática (Grupo II) e, no texto de opinião, a estrutura (ETD) e a correção linguística (CL)."
+    }
+  ]
+}

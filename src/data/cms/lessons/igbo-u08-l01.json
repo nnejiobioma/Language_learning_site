@@ -1,0 +1,458 @@
+{
+  "language": "igbo",
+  "unit": "ig-unit-8",
+  "order": 1,
+  "id": "ig-u8-l1",
+  "title": "Lesson 1: Azụmahịa, Ịzụ Ahịa na Ịrụ Ụka Ego (Market Transactions & Bargaining)",
+  "description": "Master open-air market navigation, purchasing staples (ji, garri, azụ), negotiating polite discounts, and counting money.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "ig-u8-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "How do you ask 'How much is this?' in an Igbo market?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Ego ole ka ọ bụ?",
+        "Kedụ aha gị?",
+        "Ebee ka ị na-aga?",
+        "Gịnị mere?"
+      ],
+      "correctAnswer": "Ego ole ka ọ bụ?",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ego ole ka ọ bụ?' directly asks 'How much money is it?'."
+    },
+    {
+      "id": "ig-u8-l1-q2",
+      "type": "matching",
+      "prompt": "Match market food commodities with English translations:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Ji",
+          "english": "Yam"
+        },
+        {
+          "native": "Garri / Akpụ",
+          "english": "Cassava flakes / Cassava fufu"
+        },
+        {
+          "native": "Anụ",
+          "english": "Meat / Beef"
+        },
+        {
+          "native": "Azụ",
+          "english": "Fish"
+        }
+      ],
+      "explanation": "ji (yam), garri/akpụ (cassava foods), anụ (meat), azụ (fish)."
+    },
+    {
+      "id": "ig-u8-l1-q3",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "When asking the seller to reduce the price, you say: 'Biko ___ ego' (Please reduce the price).",
+      "missingWord": "belata",
+      "options": [
+        "belata",
+        "tinye",
+        "nye",
+        "zụta"
+      ],
+      "correctAnswer": "belata",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Belata' means reduce or discount; 'Belata ego' = reduce the price."
+    },
+    {
+      "id": "ig-u8-l1-q4",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'It is too expensive.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Ọ",
+        "dị",
+        "oke",
+        "ọnụ"
+      ],
+      "correctTokens": [
+        "Ọ",
+        "dị",
+        "oke",
+        "ọnụ"
+      ],
+      "pairs": [],
+      "explanation": "Ọ dị oke ọnụ = it is very expensive (literally: it has a big mouth/price)."
+    },
+    {
+      "id": "ig-u8-l1-q5",
+      "type": "audio_listen",
+      "prompt": "Listen to the customer's request. What do they want to buy?",
+      "phrase": "Achọrọ m ịzụta ji atọ",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "I want to buy three yams",
+        "I want to sell five fishes",
+        "Give me three cups of rice",
+        "Where are the yams kept?"
+      ],
+      "correctAnswer": "I want to buy three yams",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ji atọ' = three yams; 'Achọrọ m ịzụta' = I want to buy."
+    },
+    {
+      "id": "ig-u8-l1-q6",
+      "type": "multiple_choice",
+      "prompt": "What was the traditional historical currency used across Igboland before modern money?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Ego ayo (Cowries)",
+        "Gold bars",
+        "Silver coins",
+        "Paper checks"
+      ],
+      "correctAnswer": "Ego ayo (Cowries)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ego ayo' (cowry shells) was the indigenous pre-colonial currency in Igboland."
+    },
+    {
+      "id": "ig-u8-l1-q7",
+      "type": "matching",
+      "prompt": "Match cooking staples sold in Igbo markets:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Mmanụ nri",
+          "english": "Cooking oil (palm oil or vegetable oil)"
+        },
+        {
+          "native": "Ose",
+          "english": "Pepper"
+        },
+        {
+          "native": "Yabasị",
+          "english": "Onion"
+        },
+        {
+          "native": "Nnu",
+          "english": "Salt"
+        }
+      ],
+      "explanation": "mmanụ nri (cooking oil), ose (pepper), yabasị (onion), nnu (salt)."
+    },
+    {
+      "id": "ig-u8-l1-q8",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "The Igbo word for 'money' is '___'.",
+      "missingWord": "Ego",
+      "options": [
+        "Ego",
+        "Ahịa",
+        "Nri",
+        "Ite"
+      ],
+      "correctAnswer": "Ego",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ego' is the universal Igbo word for money."
+    },
+    {
+      "id": "ig-u8-l1-q9",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'This market is very big.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Ahịa",
+        "a",
+        "buru",
+        "ibu"
+      ],
+      "correctTokens": [
+        "Ahịa",
+        "a",
+        "buru",
+        "ibu"
+      ],
+      "pairs": [],
+      "explanation": "Ahịa a = this market, buru ibu = is big."
+    },
+    {
+      "id": "ig-u8-l1-q10",
+      "type": "multiple_choice",
+      "prompt": "What does 'Onye ahịa' mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Trader (or customer) at the market",
+        "School pupil",
+        "Doctor",
+        "Driver"
+      ],
+      "correctAnswer": "Trader (or customer) at the market",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Onye ahịa = a person of the market: a trader, or sometimes a customer."
+    },
+    {
+      "id": "ig-u8-l1-q11",
+      "type": "audio_listen",
+      "prompt": "Listen to the customer. What are they demanding?",
+      "phrase": "Nye m mgbanwe ego m",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Give me my balance / change",
+        "Give me more yams",
+        "Wrap my goods",
+        "Take your money"
+      ],
+      "correctAnswer": "Give me my balance / change",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Mgbanwe ego' means change or balance from a transaction."
+    },
+    {
+      "id": "ig-u8-l1-q12",
+      "type": "matching",
+      "prompt": "Match market roles and actions:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Ịzụ",
+          "english": "To buy / purchase"
+        },
+        {
+          "native": "Ire",
+          "english": "To sell"
+        },
+        {
+          "native": "Ịkwụ ụgwọ",
+          "english": "To pay the bill / debt"
+        },
+        {
+          "native": "Uru",
+          "english": "Profit / Gain"
+        }
+      ],
+      "explanation": "ịzụ (buy), ire (sell), ịkwụ ụgwọ (pay), uru (profit)."
+    },
+    {
+      "id": "ig-u8-l1-q13",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "When goods are cheap, you say: 'Ọ dị ___' (It is cheap / light priced).",
+      "missingWord": "ọnụ ala",
+      "options": [
+        "ọnụ ala",
+        "oke ọnụ",
+        "mma",
+        "oji"
+      ],
+      "correctAnswer": "ọnụ ala",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ọnụ ala' means cheap (literally: low price)."
+    },
+    {
+      "id": "ig-u8-l1-q14",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'I will pay you two thousand naira.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "M",
+        "ga-akwụ",
+        "gị",
+        "puku",
+        "Naira",
+        "abụọ"
+      ],
+      "correctTokens": [
+        "M",
+        "ga-akwụ",
+        "gị",
+        "puku",
+        "Naira",
+        "abụọ"
+      ],
+      "pairs": [],
+      "explanation": "M ga-akwụ gị = I will pay you; puku abụọ = two thousand."
+    },
+    {
+      "id": "ig-u8-l1-q15",
+      "type": "multiple_choice",
+      "prompt": "What is 'Ego ole ka ị ga-ere ya?'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "How much will you sell it for?",
+        "How much did you buy it?",
+        "Where did you sell it?",
+        "Who sold this to you?"
+      ],
+      "correctAnswer": "How much will you sell it for?",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ego ole ka ị ga-ere ya?' means 'For how much will you sell it?'."
+    },
+    {
+      "id": "ig-u8-l1-q16",
+      "type": "audio_listen",
+      "prompt": "Listen to the monetary amount. How much is 'Naira narị ise'?",
+      "phrase": "Naira narị ise",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "500 Naira",
+        "50 Naira",
+        "5,000 Naira",
+        "150 Naira"
+      ],
+      "correctAnswer": "500 Naira",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Narị ise' = five hundred (500)."
+    },
+    {
+      "id": "ig-u8-l1-q17",
+      "type": "multiple_choice",
+      "prompt": "What does 'Ụgwọ' mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Debt / Bill / Payment due",
+        "Profit",
+        "Free gift",
+        "Stolen goods"
+      ],
+      "correctAnswer": "Debt / Bill / Payment due",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ụgwọ' means debt, wage, or payment obligation."
+    },
+    {
+      "id": "ig-u8-l1-q18",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "One thousand in Igbo is '___ puku'.",
+      "missingWord": "Otu",
+      "options": [
+        "Otu",
+        "Abụọ",
+        "Iri",
+        "Narị"
+      ],
+      "correctAnswer": "Otu",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Otu puku = one thousand. Narị = hundred, nde = million."
+    },
+    {
+      "id": "ig-u8-l1-q19",
+      "type": "multiple_choice",
+      "prompt": "If a seller says 'Enweghị m uru ọ bụla', what do they mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "I am making no profit at all",
+        "I don't have goods",
+        "I won't sell to you",
+        "Come back tomorrow"
+      ],
+      "correctAnswer": "I am making no profit at all",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Uru' = profit; 'Enweghị m uru ọ bụla' = I have no profit whatsoever at this price."
+    },
+    {
+      "id": "ig-u8-l1-q20",
+      "type": "matching",
+      "prompt": "Match Igbo financial quantities:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Narị",
+          "english": "Hundred"
+        },
+        {
+          "native": "Puku",
+          "english": "Thousand"
+        },
+        {
+          "native": "Nde",
+          "english": "Million"
+        },
+        {
+          "native": "Ijeri",
+          "english": "Billion"
+        }
+      ],
+      "explanation": "narị (100), puku (1,000), nde (1,000,000), ijeri (1,000,000,000)."
+    }
+  ]
+}

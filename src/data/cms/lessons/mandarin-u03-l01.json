@@ -1,0 +1,186 @@
+{
+  "language": "mandarin",
+  "unit": "zh-unit-3",
+  "order": 1,
+  "id": "zh-u3-l1",
+  "title": "Lesson 3.1: 动态助词体系——了、着、过 (Aspect Particles: Le, Zhe, Guo)",
+  "description": "深入解析汉语核心体貌系统：'了'表示动作完成或状态改变，'着'表示状态持续，'过'表示过去的经验经历。",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "zh-u3-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "在动态助词中，动词后附着'过'（如'我去过中国'、'我吃过烤鸭'）的核心语法意义是什么？",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "表示过去曾经有过这种经历（经验）",
+        "表示动作正在进行",
+        "表示动作即将发生",
+        "表示状态一直持续"
+      ],
+      "correctAnswer": "表示过去曾经有过这种经历（经验）",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'过'表示经历：我去过中国 = I have been to China (at some point)."
+    },
+    {
+      "id": "zh-u3-l1-q2",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "外面下着雪，屋里的门一直开 ___。",
+      "missingWord": "着",
+      "options": [
+        "着",
+        "了",
+        "过",
+        "在"
+      ],
+      "correctAnswer": "着",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'着'（Zhe）附在动词后表示动作行为或状态的静态持续（如'门开着'、'穿戴着'、'墙上挂着画'）。"
+    },
+    {
+      "id": "zh-u3-l1-q3",
+      "type": "scramble",
+      "prompt": "连词成句：将词语排列成'吃了晚饭以后，我们去公园散步了'：",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "吃了晚饭以后，我们去公园散步了。",
+      "tokens": [
+        "吃了",
+        "晚饭",
+        "以后，",
+        "我们",
+        "去",
+        "公园",
+        "散步了。"
+      ],
+      "correctTokens": [
+        "吃了",
+        "晚饭",
+        "以后，",
+        "我们",
+        "去",
+        "公园",
+        "散步了。"
+      ],
+      "pairs": [],
+      "explanation": "第一个'了'表示'吃晚饭'已完成；句末'了'表示事情已经发生。"
+    },
+    {
+      "id": "zh-u3-l1-q4",
+      "type": "matching",
+      "prompt": "将下列包含助词的句子与对应的语法体貌类型进行匹配：",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "他喝了一杯咖啡 (Tā hē le yí bēi kāfēi)",
+          "english": "Completed action (实现/完成体)"
+        },
+        {
+          "native": "他戴着一副眼镜 (Tā dài zhe yí fù yǎnjìng)",
+          "english": "Continuous state (状态持续体)"
+        },
+        {
+          "native": "我从来没去过长城 (Wǒ cónglái méi qù guo)",
+          "english": "Past experience (过去经历体)"
+        },
+        {
+          "native": "春天了，天气暖和了 (Nuǎnhuo le)",
+          "english": "Change of state (事态变化体)"
+        }
+      ],
+      "explanation": "了 = 完成（喝了）或变化（暖和了）；着 = 状态持续（戴着）；过 = 经历（去过）。"
+    },
+    {
+      "id": "zh-u3-l1-q5",
+      "type": "multiple_choice",
+      "prompt": "句末语气助词'了'（如'下雨了'、'我不买了'）与动词后的动态助词'了'（如'我买了一本书'）有何本质区别？",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "句末'了'表示新情况或变化；动词后'了'表示动作完成",
+        "句末'了'表示完成；动词后'了'表示变化",
+        "两者完全相同",
+        "句末'了'表示将来"
+      ],
+      "correctAnswer": "句末'了'表示新情况或变化；动词后'了'表示动作完成",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "下雨了 = it has started raining（变化）；我买了一本书 = I bought a book（完成）。"
+    },
+    {
+      "id": "zh-u3-l1-q6",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "我从来没有 ___ 这么地道的中国菜。",
+      "missingWord": "吃过",
+      "options": [
+        "吃过",
+        "吃着",
+        "吃了",
+        "吃在"
+      ],
+      "correctAnswer": "吃过",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'从来没有 + V + 过'是表达'从未经历过某事'的经典最高频句式。"
+    },
+    {
+      "id": "zh-u3-l1-q7",
+      "type": "audio_listen",
+      "prompt": "听语音：说话人正在描述会议室里的什么存在状态？",
+      "phrase": "会议室里坐着很多来自各国的专家。",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "会议室里坐着很多专家",
+        "专家们刚刚离开了会议室",
+        "专家们正在走进会议室",
+        "会议室里没有人"
+      ],
+      "correctAnswer": "会议室里坐着很多专家",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'处所 + 动词 + 着 + 人/物'描写存在的状态：会议室里坐着很多专家。"
+    },
+    {
+      "id": "zh-u3-l1-q8",
+      "type": "multiple_choice",
+      "prompt": "对于含有经验助词'过'的句子，正确的否定形式是使用哪一个副词？",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "使用'没'或'没有'（如'我没去过'），句尾仍保留'过'",
+        "使用'不'（如'我不去过'）",
+        "使用'别'（如'别去过'）",
+        "否定时必须去掉'过'字"
+      ],
+      "correctAnswer": "使用'没'或'没有'（如'我没去过'），句尾仍保留'过'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "动作或经验在过去未曾发生，必须用'没/没有'进行否定，且'过'继续保留（'没看过'、'没听过'）。绝不能用'不'！"
+    }
+  ]
+}

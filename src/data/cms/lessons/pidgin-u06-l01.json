@@ -1,0 +1,435 @@
+{
+  "language": "pidgin",
+  "unit": "p-unit-6",
+  "order": 1,
+  "id": "p-u6-l1",
+  "title": "Lesson 1: Comparative & Superlative Pass",
+  "description": "Learn how the verb 'Pass' (exceed/surpass) forms comparative ('big pass') and superlative ('sweet pass all of dem') degrees in NPE.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "p-u6-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "How does Nigerian Pidgin form comparative expressions like 'bigger than' or 'taller than'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Using the serial verb 'pass' ('big pass', 'tall pass')",
+        "Adding '-er' suffix like 'bigger than'",
+        "Adding 'more than' at the end of the clause",
+        "Using 'exceedingly'"
+      ],
+      "correctAnswer": "Using the serial verb 'pass' ('big pass', 'tall pass')",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "West African languages use exceed-type comparative verbs: 'A big pass B' literally means 'A is big, surpassing B'."
+    },
+    {
+      "id": "p-u6-l1-q2",
+      "type": "multiple_choice",
+      "prompt": "How do you say 'The thing we like most is helping people'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "The thing wey we like pass na to help people",
+        "We like help people most pass all",
+        "Helping people pass all things",
+        "The thing we like the most pass is help"
+      ],
+      "correctAnswer": "The thing wey we like pass na to help people",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Verb + pass = more than anything: wey we like pass = that we like most."
+    },
+    {
+      "id": "p-u6-l1-q3",
+      "type": "multiple_choice",
+      "prompt": "How do you say 'She is the most beautiful girl in the room' in Nigerian Pidgin?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'She fine pass all of dem for room'",
+        "'She is finest inside the room'",
+        "'Room gets her beautifulness'",
+        "'Fine girl pass room'"
+      ],
+      "correctAnswer": "'She fine pass all of dem for room'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Fine pass all of dem' constructs the absolute superlative ('surpassing all of them')."
+    },
+    {
+      "id": "p-u6-l1-q4",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: 'Sense big _____ (more than) money.'",
+      "phrase": "",
+      "sentence": "Sense big ___ (more than) money.",
+      "missingWord": "pass",
+      "options": [
+        "pass",
+        "reach",
+        "exceed",
+        "more"
+      ],
+      "correctAnswer": "pass",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Traditional Nigerian maxim: 'Sense big pass money' (Wisdom surpasses wealth)."
+    },
+    {
+      "id": "p-u6-l1-q5",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: 'This soup sweet _____ (more than) the one you cook yesterday.'",
+      "phrase": "",
+      "sentence": "This soup sweet ___ (more than) the one you cook yesterday.",
+      "missingWord": "pass",
+      "options": [
+        "pass",
+        "reach",
+        "better",
+        "over"
+      ],
+      "correctAnswer": "pass",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Sweet pass' expresses comparative taste."
+    },
+    {
+      "id": "p-u6-l1-q6",
+      "type": "multiple_choice",
+      "prompt": "What does 'E cost pass before' mean when shopping at the market?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "It is more expensive than it used to be",
+        "The price has dropped significantly",
+        "The item is free of charge",
+        "The store is closed"
+      ],
+      "correctAnswer": "It is more expensive than it used to be",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Cost pass before' compares current inflation to former prices."
+    },
+    {
+      "id": "p-u6-l1-q7",
+      "type": "multiple_choice",
+      "prompt": "How do you express equal comparison ('as big as' / 'as tall as')?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Using the verb 'reach' ('E tall reach me' = He is as tall as I am)",
+        "Using 'pass-pass'",
+        "Using 'same-same like'",
+        "Adding 'as... as'"
+      ],
+      "correctAnswer": "Using the verb 'reach' ('E tall reach me' = He is as tall as I am)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Reach' marks equative comparison of degree: 'E strong reach lion' = It is as strong as a lion."
+    },
+    {
+      "id": "p-u6-l1-q8",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: 'He no strong _____ (as much as) his elder brother.'",
+      "phrase": "",
+      "sentence": "He no strong ___ (as much as) his elder brother.",
+      "missingWord": "reach",
+      "options": [
+        "reach",
+        "pass",
+        "like",
+        "for"
+      ],
+      "correctAnswer": "reach",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'No strong reach' denotes negative equative comparison."
+    },
+    {
+      "id": "p-u6-l1-q9",
+      "type": "multiple_choice",
+      "prompt": "What does the expression 'No condition pass God' teach?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "No circumstance or hardship exceeds the sovereign power of God",
+        "God does not care about conditions",
+        "Weather conditions are unpredictable",
+        "Do not go outside during rain"
+      ],
+      "correctAnswer": "No circumstance or hardship exceeds the sovereign power of God",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "A famous vehicular and cultural motto asserting divine supremacy over trials."
+    },
+    {
+      "id": "p-u6-l1-q10",
+      "type": "multiple_choice",
+      "prompt": "How do you translate 'This car is faster than a bicycle'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'This motor fast pass bicycle'",
+        "'Motor is fast than bicycle'",
+        "'Motor fast bicycle reach'",
+        "'Fast motor passes bicycle'"
+      ],
+      "correctAnswer": "'This motor fast pass bicycle'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Fast pass' forms the comparative speed."
+    },
+    {
+      "id": "p-u6-l1-q11",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: 'The problem heavy _____ (more than) wetin we think.'",
+      "phrase": "",
+      "sentence": "The problem heavy ___ (more than) wetin we think.",
+      "missingWord": "pass",
+      "options": [
+        "pass",
+        "reach",
+        "over",
+        "more"
+      ],
+      "correctAnswer": "pass",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Heavy pass' expresses comparative weight or severity."
+    },
+    {
+      "id": "p-u6-l1-q12",
+      "type": "multiple_choice",
+      "prompt": "What does 'E sweet me pass mark' mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "It brought me joy beyond ordinary measure / I was thrilled beyond words",
+        "I received zero marks in school",
+        "The fruit had blemishes on the skin",
+        "The teacher graded the paper strictly"
+      ],
+      "correctAnswer": "It brought me joy beyond ordinary measure / I was thrilled beyond words",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Pass mark' idiomatically means beyond normal limit or expectation."
+    },
+    {
+      "id": "p-u6-l1-q13",
+      "type": "multiple_choice",
+      "prompt": "Which Pidgin word expresses superlative excellence meaning 'the very best'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'Number one' or 'pass all'",
+        "'Second best'",
+        "'Small pass'",
+        "'Underneath'"
+      ],
+      "correctAnswer": "'Number one' or 'pass all'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Number one' or '[adjective] pass all' designates top superlative standing."
+    },
+    {
+      "id": "p-u6-l1-q14",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: 'That music sweet _____ (more than) all the others.'",
+      "phrase": "",
+      "sentence": "That music sweet ___ (more than) all the others.",
+      "missingWord": "pass",
+      "options": [
+        "pass",
+        "reach",
+        "win",
+        "beat"
+      ],
+      "correctAnswer": "pass",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Sweet pass all' = sweetest of all."
+    },
+    {
+      "id": "p-u6-l1-q15",
+      "type": "scramble",
+      "prompt": "Arrange the words to say: 'Sense is greater than money.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "pass",
+        "Sense",
+        "big",
+        "money"
+      ],
+      "correctTokens": [
+        "Sense",
+        "big",
+        "pass",
+        "money"
+      ],
+      "pairs": [],
+      "explanation": "Classical comparative proverb: 'Sense big pass money'."
+    },
+    {
+      "id": "p-u6-l1-q16",
+      "type": "scramble",
+      "prompt": "Arrange the words to say: 'What we love most is the truth.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "pass",
+        "truth",
+        "The",
+        "na",
+        "we",
+        "like",
+        "ting",
+        "wey",
+        "the"
+      ],
+      "correctTokens": [
+        "The",
+        "ting",
+        "wey",
+        "we",
+        "like",
+        "pass",
+        "na",
+        "the",
+        "truth"
+      ],
+      "pairs": [],
+      "explanation": "Superlative topicalization: 'The ting wey we like pass na the truth'."
+    },
+    {
+      "id": "p-u6-l1-q17",
+      "type": "matching",
+      "prompt": "Match each comparison structure to its English equivalent:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Bigger than I am",
+          "english": "Big pass me"
+        },
+        {
+          "native": "As tall as I am",
+          "english": "Tall reach me"
+        },
+        {
+          "native": "The most beautiful of all",
+          "english": "Fine pass all"
+        },
+        {
+          "native": "More expensive than before",
+          "english": "Cost pass before"
+        }
+      ],
+      "explanation": "Core comparative and equative patterns."
+    },
+    {
+      "id": "p-u6-l1-q18",
+      "type": "matching",
+      "prompt": "Match the Pidgin idiom to its comparative meaning:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Beyond ordinary expectation",
+          "english": "Pass mark"
+        },
+        {
+          "native": "God is greater than any crisis",
+          "english": "No condition pass God"
+        },
+        {
+          "native": "An improvement over the past",
+          "english": "Better pass yesterday"
+        },
+        {
+          "native": "Exceedingly delightful",
+          "english": "Sweet pass honey"
+        }
+      ],
+      "explanation": "Idioms formed around the comparative verb 'pass'."
+    },
+    {
+      "id": "p-u6-l1-q19",
+      "type": "audio_listen",
+      "prompt": "Listen: 'The thing wey we like pass na to help people learn.' What do they like most?",
+      "phrase": "The thing wey we like pass na to help people learn.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Helping people learn",
+        "Making money",
+        "Travelling abroad",
+        "Learning on their own"
+      ],
+      "correctAnswer": "Helping people learn",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Like pass = like most. Na to help people learn = it is helping people learn."
+    },
+    {
+      "id": "p-u6-l1-q20",
+      "type": "audio_listen",
+      "prompt": "Listen to the audio text: 'This your new motor fine pass the old one!' How do the two cars compare?",
+      "phrase": "This your new motor fine pass the old one!",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "The new car is more attractive and superior to the old one",
+        "Both cars are old and rusty",
+        "The old car was faster",
+        "The speaker prefers the old car"
+      ],
+      "correctAnswer": "The new car is more attractive and superior to the old one",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Fine pass' marks positive comparative evaluation."
+    }
+  ]
+}

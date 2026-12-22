@@ -1,0 +1,180 @@
+{
+  "language": "japanese",
+  "unit": "ja-unit-2",
+  "order": 2,
+  "id": "ja-u2-l2",
+  "title": "Lesson 2.2: ない形（否定・義務・禁止）と健康・病院 (Nai-Form & Health Care)",
+  "description": "The nai-form: must (〜なければなりません), please don’t (〜ないでください), and symptoms at the doctor’s.",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "ja-u2-l2-q1",
+      "type": "multiple_choice",
+      "prompt": "What are the nai-forms (negatives) of 行く and 話す?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "行かない / 話さない",
+        "行かない / 話しない",
+        "行けない / 話せない",
+        "行きない / 話しない"
+      ],
+      "correctAnswer": "行かない / 話さない",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "For u-verbs, change the last sound to the あ-row and add ない: 行く → 行かない, 話す → 話さない."
+    },
+    {
+      "id": "ja-u2-l2-q2",
+      "type": "fill_blank",
+      "prompt": "'You have a fever, so please don't take a bath today.' Choose the form.",
+      "phrase": "",
+      "sentence": "熱がありますから、今日はお風呂に ___ ください。",
+      "missingWord": "入らないで",
+      "options": [
+        "入らないで",
+        "入る",
+        "入って",
+        "入れば"
+      ],
+      "correctAnswer": "入らないで",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Nai-form + でください = please don’t: 入らないでください = please don’t get in."
+    },
+    {
+      "id": "ja-u2-l2-q3",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'I must take the medicine by tomorrow.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "明日までに",
+        "薬を",
+        "飲まなければ",
+        "なりません。"
+      ],
+      "correctTokens": [
+        "明日までに",
+        "薬を",
+        "飲まなければ",
+        "なりません。"
+      ],
+      "pairs": [],
+      "explanation": "〜なければなりません = must: 飲まなければなりません = (I) must take (it). Medicine is \"drunk\" (飲む) in Japanese."
+    },
+    {
+      "id": "ja-u2-l2-q4",
+      "type": "matching",
+      "prompt": "Match each symptom with its meaning:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "頭が痛いです",
+          "english": "I have a headache"
+        },
+        {
+          "native": "熱があります",
+          "english": "I have a fever"
+        },
+        {
+          "native": "お腹が痛いです",
+          "english": "I have a stomachache"
+        },
+        {
+          "native": "風邪を引きました",
+          "english": "I caught a cold"
+        }
+      ],
+      "explanation": "At the doctor: 頭が痛い (headache), 熱がある (fever), お腹が痛い (stomach ache), 風邪を引いた (caught a cold)."
+    },
+    {
+      "id": "ja-u2-l2-q5",
+      "type": "audio_listen",
+      "prompt": "Listen to the pharmacist. How should you take the medicine?",
+      "phrase": "いちにちさんかい、しょくごにこのくすりをのんでください。",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Three times a day, after meals",
+        "Once a day, before bed",
+        "Three times a day, before meals",
+        "Twice a day, after meals"
+      ],
+      "correctAnswer": "Three times a day, after meals",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "一日三回 (three times a day), 食後に (after meals)."
+    },
+    {
+      "id": "ja-u2-l2-q6",
+      "type": "multiple_choice",
+      "prompt": "What does パスポートを見せなくてもいいです mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "You don't need to show your passport",
+        "You must not show your passport",
+        "You must show your passport",
+        "You can’t show your passport"
+      ],
+      "correctAnswer": "You don't need to show your passport",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Nai-form → なくてもいい = don’t have to: 見せなくてもいいです = you don’t need to show it."
+    },
+    {
+      "id": "ja-u2-l2-q7",
+      "type": "fill_blank",
+      "prompt": "'You must not take photos inside the museum.' Choose the form.",
+      "phrase": "",
+      "sentence": "美術館の中では、写真を ___ はいけません。",
+      "missingWord": "撮って",
+      "options": [
+        "撮って",
+        "撮る",
+        "撮らない",
+        "撮れば"
+      ],
+      "correctAnswer": "撮って",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Te-form + はいけません = must not: 撮ってはいけません = no photos."
+    },
+    {
+      "id": "ja-u2-l2-q8",
+      "type": "audio_listen",
+      "prompt": "Listen to the receptionist. What do they want to see?",
+      "phrase": "ほけんしょうをみせてください。",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Your health insurance card",
+        "Your driving licence",
+        "Your residence card",
+        "Your passport"
+      ],
+      "correctAnswer": "Your health insurance card",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "保険証 (hokenshō) = health insurance card. Clinics in Japan ask for it at the front desk."
+    }
+  ]
+}

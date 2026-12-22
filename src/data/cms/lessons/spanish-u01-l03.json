@@ -1,0 +1,245 @@
+{
+  "language": "spanish",
+  "unit": "es-unit-1",
+  "order": 3,
+  "id": "es-u1-l3",
+  "title": "Lección 3: ¿Dónde y cómo estás? (Estar y tener)",
+  "description": "Usa 'estar' para decir dónde estás y cómo te sientes, y 'tener' para la edad y la familia.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "es-u1-l3-q1",
+      "type": "multiple_choice",
+      "prompt": "Which form of 'estar' (to be) goes with 'yo' (I)?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Estoy",
+        "Soy",
+        "Esto",
+        "Está"
+      ],
+      "correctAnswer": "Estoy",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Yo estoy' = I am (location or feeling). Present of 'estar': estoy, estás, está, estamos, estáis, están."
+    },
+    {
+      "id": "es-u1-l3-q2",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Madrid ___ en el centro de España.",
+      "missingWord": "está",
+      "options": [
+        "está",
+        "es",
+        "hay",
+        "están"
+      ],
+      "correctAnswer": "está",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Where a place is located uses 'estar': 'Madrid está en el centro de España' = Madrid is in the centre of Spain."
+    },
+    {
+      "id": "es-u1-l3-q3",
+      "type": "matching",
+      "prompt": "Match each feeling with its English meaning:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Cansado",
+          "english": "Tired"
+        },
+        {
+          "native": "Contento",
+          "english": "Happy"
+        },
+        {
+          "native": "Triste",
+          "english": "Sad"
+        },
+        {
+          "native": "Nervioso",
+          "english": "Nervous"
+        }
+      ],
+      "explanation": "Feelings use 'estar': 'Estoy cansado', 'Está triste'. A woman says 'cansada', 'contenta', 'nerviosa'."
+    },
+    {
+      "id": "es-u1-l3-q4",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Hoy mi hermana ___ muy cansada.",
+      "missingWord": "está",
+      "options": [
+        "está",
+        "es",
+        "tiene",
+        "hay"
+      ],
+      "correctAnswer": "está",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "How someone feels right now uses 'estar': 'Hoy mi hermana está muy cansada' = My sister is very tired today."
+    },
+    {
+      "id": "es-u1-l3-q5",
+      "type": "multiple_choice",
+      "prompt": "How do you say 'I am 25 years old'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Tengo veinticinco años",
+        "Soy veinticinco años",
+        "Estoy veinticinco años",
+        "Hay veinticinco años"
+      ],
+      "correctAnswer": "Tengo veinticinco años",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Age uses 'tener' (to have): 'Tengo veinticinco años', literally 'I have twenty-five years'."
+    },
+    {
+      "id": "es-u1-l3-q6",
+      "type": "scramble",
+      "prompt": "Put the words in order to talk about your family:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Tengo",
+        "dos",
+        "hermanos",
+        "y",
+        "una",
+        "hermana."
+      ],
+      "correctTokens": [
+        "Tengo",
+        "dos",
+        "hermanos",
+        "y",
+        "una",
+        "hermana."
+      ],
+      "pairs": [],
+      "explanation": "'Tengo dos hermanos y una hermana.' = I have two brothers and a sister. 'Hermanos' can also mean 'brothers and sisters'."
+    },
+    {
+      "id": "es-u1-l3-q7",
+      "type": "matching",
+      "prompt": "Match each family member with its English name:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "El padre",
+          "english": "Father"
+        },
+        {
+          "native": "La madre",
+          "english": "Mother"
+        },
+        {
+          "native": "El hermano",
+          "english": "Brother"
+        },
+        {
+          "native": "La abuela",
+          "english": "Grandmother"
+        }
+      ],
+      "explanation": "'Los padres' = parents, 'los abuelos' = grandparents, 'los hermanos' = brothers and sisters."
+    },
+    {
+      "id": "es-u1-l3-q8",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "¿Cuántos años ___ tu padre?",
+      "missingWord": "tiene",
+      "options": [
+        "tiene",
+        "es",
+        "está",
+        "tienes"
+      ],
+      "correctAnswer": "tiene",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Tu padre' is 'él', so use 'tiene': '¿Cuántos años tiene tu padre?' = How old is your father?"
+    },
+    {
+      "id": "es-u1-l3-q9",
+      "type": "audio_listen",
+      "prompt": "Listen. How does Carlos feel today?",
+      "phrase": "Hola, soy Carlos. Hoy estoy muy contento porque es mi cumpleaños.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Happy",
+        "Tired",
+        "Sad",
+        "Sick"
+      ],
+      "correctAnswer": "Happy",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Carlos says 'estoy muy contento porque es mi cumpleaños' = I'm very happy because it's my birthday."
+    },
+    {
+      "id": "es-u1-l3-q10",
+      "type": "scramble",
+      "prompt": "Put the words in order to say where you are:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Estamos",
+        "en",
+        "la",
+        "cafetería",
+        "de",
+        "la",
+        "universidad."
+      ],
+      "correctTokens": [
+        "Estamos",
+        "en",
+        "la",
+        "cafetería",
+        "de",
+        "la",
+        "universidad."
+      ],
+      "pairs": [],
+      "explanation": "'Estamos en la cafetería de la universidad.' = We're in the university café. Location uses 'estar'."
+    }
+  ]
+}

@@ -1,0 +1,431 @@
+{
+  "language": "pidgin",
+  "unit": "p-unit-6",
+  "order": 2,
+  "id": "p-u6-l2",
+  "title": "Lesson 2: Modal Auxiliaries (Fit, Gats, For)",
+  "description": "Master essential modal verbs: 'Fit' (ability/permission), 'Gats/Must' (obligation/necessity), and 'For' (should/would unfulfilled duty).",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "p-u6-l2-q1",
+      "type": "multiple_choice",
+      "prompt": "What modal auxiliary expresses ability, possibility, or permission ('can' / 'may' / 'able to') in Pidgin?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'Fit' (e.g. 'You fit use-am for study')",
+        "'Can' only",
+        "'Able' only",
+        "'Do' only"
+      ],
+      "correctAnswer": "'Fit' (e.g. 'You fit use-am for study')",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Fit' (from English 'fit') functions as the universal modal verb for capability and possibility."
+    },
+    {
+      "id": "p-u6-l2-q2",
+      "type": "multiple_choice",
+      "prompt": "What does 'You gats do am' or 'You must do am' express?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Strong obligation or necessity ('You have to / You must do it')",
+        "A casual suggestion you can ignore",
+        "A past completed activity",
+        "A question about ability"
+      ],
+      "correctAnswer": "Strong obligation or necessity ('You have to / You must do it')",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Gats' (from 'got to') or 'must' marks deontic necessity and obligation."
+    },
+    {
+      "id": "p-u6-l2-q3",
+      "type": "multiple_choice",
+      "prompt": "In educational media navigation, what does 'Things Wey We Fit Use Study Course' translate?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'Tools / Materials That We Can Use to Study the Course'",
+        "'Things that are forbidden to read'",
+        "'Books that we already finished reading'",
+        "'History of printing presses'"
+      ],
+      "correctAnswer": "'Tools / Materials That We Can Use to Study the Course'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Standard media Pidgin: 'Things Wey We Fit Use Study Course' ('fit use' = can use)."
+    },
+    {
+      "id": "p-u6-l2-q4",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: 'You _____ (can) still learn about wetin we believe.'",
+      "phrase": "",
+      "sentence": "You ___ (can) still learn about wetin we believe.",
+      "missingWord": "fit",
+      "options": [
+        "fit",
+        "gats",
+        "for",
+        "bin"
+      ],
+      "correctAnswer": "fit",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Media site description: 'You fit still learn about wetin we believe and about the organization'."
+    },
+    {
+      "id": "p-u6-l2-q5",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: 'We _____ (must) leave early before traffic start.'",
+      "phrase": "",
+      "sentence": "We ___ (must) leave early before traffic start.",
+      "missingWord": "gats",
+      "options": [
+        "gats",
+        "fit",
+        "never",
+        "no"
+      ],
+      "correctAnswer": "gats",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Gats' expresses urgent necessity to beat traffic."
+    },
+    {
+      "id": "p-u6-l2-q6",
+      "type": "multiple_choice",
+      "prompt": "What does 'You for tell me' mean when someone reveals news after the fact?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'You should have told me earlier (unfulfilled past obligation)'",
+        "'You are going to tell me tomorrow'",
+        "'Please do not tell me anything'",
+        "'I already know everything'"
+      ],
+      "correctAnswer": "'You should have told me earlier (unfulfilled past obligation)'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'For' before a bare verb marks counterfactual advice or unfulfilled duty ('should have')."
+    },
+    {
+      "id": "p-u6-l2-q7",
+      "type": "multiple_choice",
+      "prompt": "How do you say 'I cannot carry this heavy load'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'I no fit carry this heavy load'",
+        "'I cannoted the load'",
+        "'Heavy load is no-fitting me'",
+        "'I fit not carry'"
+      ],
+      "correctAnswer": "'I no fit carry this heavy load'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Negation: 'no fit' = cannot / unable to."
+    },
+    {
+      "id": "p-u6-l2-q8",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: 'Nobody ___ deceive me again.' (can)",
+      "phrase": "",
+      "sentence": "Nobody ___ deceive me again.",
+      "missingWord": "fit",
+      "options": [
+        "fit",
+        "gats",
+        "for",
+        "bin"
+      ],
+      "correctAnswer": "fit",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Fit' = can: nobody fit deceive me = nobody can deceive me."
+    },
+    {
+      "id": "p-u6-l2-q9",
+      "type": "multiple_choice",
+      "prompt": "What does 'Man gats survive' reflect in Nigerian philosophy?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Tenacious resilience and the inevitable daily hustle to make ends meet",
+        "A biological lesson on mammals",
+        "A warning to stay inside",
+        "Giving up completely"
+      ],
+      "correctAnswer": "Tenacious resilience and the inevitable daily hustle to make ends meet",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Man gats survive' embodies the indefatigable spirit of perseverance."
+    },
+    {
+      "id": "p-u6-l2-q10",
+      "type": "multiple_choice",
+      "prompt": "What does 'You for no go there' mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'You should not have gone there'",
+        "'You must go there now'",
+        "'You will go there tomorrow'",
+        "'You enjoy going there'"
+      ],
+      "correctAnswer": "'You should not have gone there'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'For no [verb]' expresses negative counterfactual advice ('should not have')."
+    },
+    {
+      "id": "p-u6-l2-q11",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: 'We _____ (should have) help that poor man.'",
+      "phrase": "",
+      "sentence": "We ___ (should have) help that poor man.",
+      "missingWord": "for",
+      "options": [
+        "for",
+        "gats",
+        "fit",
+        "go"
+      ],
+      "correctAnswer": "for",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'We for help...' expresses an unfulfilled moral obligation."
+    },
+    {
+      "id": "p-u6-l2-q12",
+      "type": "multiple_choice",
+      "prompt": "How do you ask for permission politely: 'Can I enter?'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'I fit enter?' or 'Make I enter?'",
+        "'May I entering?'",
+        "'Fit me enter please?'",
+        "'Can of entrance?'"
+      ],
+      "correctAnswer": "'I fit enter?' or 'Make I enter?'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'I fit enter?' or hortative 'Make I enter?' asks permission."
+    },
+    {
+      "id": "p-u6-l2-q13",
+      "type": "multiple_choice",
+      "prompt": "In media portal buttons, what does 'Different news wey you fit read' translate?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'Various articles that you can read'",
+        "'Books that you must not read'",
+        "'Things that cannot be written'",
+        "'Read only one article'"
+      ],
+      "correctAnswer": "'Various articles that you can read'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Standard media header: 'Different news wey you fit read' ('fit read' = can read)."
+    },
+    {
+      "id": "p-u6-l2-q14",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: 'We de do everything wey we _____ (can) do to pass our exam.'",
+      "phrase": "",
+      "sentence": "We de do everything wey we ___ (can) do to pass our exam.",
+      "missingWord": "fit",
+      "options": [
+        "fit",
+        "gats",
+        "for",
+        "bin"
+      ],
+      "correctAnswer": "fit",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Modal usage: 'We de do everything wey we fit do to pass our exam'."
+    },
+    {
+      "id": "p-u6-l2-q15",
+      "type": "scramble",
+      "prompt": "Arrange the words to say: 'You can use it for study.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "study",
+        "fit",
+        "use-am",
+        "You",
+        "for"
+      ],
+      "correctTokens": [
+        "You",
+        "fit",
+        "use-am",
+        "for",
+        "study"
+      ],
+      "pairs": [],
+      "explanation": "Standard educational Pidgin: 'You fit use-am for study'."
+    },
+    {
+      "id": "p-u6-l2-q16",
+      "type": "scramble",
+      "prompt": "Arrange the words to say: 'You should have told us the truth.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "the",
+        "for",
+        "tell",
+        "truth",
+        "You",
+        "us"
+      ],
+      "correctTokens": [
+        "You",
+        "for",
+        "tell",
+        "us",
+        "the",
+        "truth"
+      ],
+      "pairs": [],
+      "explanation": "'You for tell us the truth' marks past counterfactual obligation."
+    },
+    {
+      "id": "p-u6-l2-q17",
+      "type": "matching",
+      "prompt": "Match the modal auxiliary to its semantic function:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Ability / possibility (can)",
+          "english": "Fit"
+        },
+        {
+          "native": "Compelling necessity (must / have to)",
+          "english": "Gats"
+        },
+        {
+          "native": "Unfulfilled past obligation (should have)",
+          "english": "For"
+        },
+        {
+          "native": "Inability / prohibition (cannot)",
+          "english": "No fit"
+        }
+      ],
+      "explanation": "Primary modal auxiliary verbs in NPE."
+    },
+    {
+      "id": "p-u6-l2-q18",
+      "type": "matching",
+      "prompt": "Match the modal phrase to its situational context:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Enduring economic hardship",
+          "english": "Man gats survive"
+        },
+        {
+          "native": "Granting permission for a visit",
+          "english": "You fit come tomorrow"
+        },
+        {
+          "native": "Regret over a missed purchase",
+          "english": "I for buy am"
+        },
+        {
+          "native": "Declaring a plan unfeasible",
+          "english": "E no fit work"
+        }
+      ],
+      "explanation": "Functional communicative contexts for modals."
+    },
+    {
+      "id": "p-u6-l2-q19",
+      "type": "audio_listen",
+      "prompt": "Listen: 'You fit still learn more about our work for our page.' What invitation is made?",
+      "phrase": "You fit still learn more about our work for our page.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "You can also learn more about their work on their page",
+        "You must pay to see their page",
+        "You should close the page",
+        "You cannot learn about their work"
+      ],
+      "correctAnswer": "You can also learn more about their work on their page",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Fit = can, still = also."
+    },
+    {
+      "id": "p-u6-l2-q20",
+      "type": "audio_listen",
+      "prompt": "Listen to the audio text: 'We gats wake up early make we no miss flight.' Why is waking early necessary?",
+      "phrase": "We gats wake up early make we no miss flight.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "So that we do not miss our flight",
+        "To wash clothes before morning",
+        "Because the flight was cancelled yesterday",
+        "To go jogging in the park"
+      ],
+      "correctAnswer": "So that we do not miss our flight",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'We gats wake up early make we no miss...' expresses strict necessity."
+    }
+  ]
+}

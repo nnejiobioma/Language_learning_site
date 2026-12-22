@@ -1,0 +1,468 @@
+{
+  "language": "igbo",
+  "unit": "ig-unit-11",
+  "order": 1,
+  "id": "ig-u11-l1",
+  "title": "Lesson 1: Nkebiahịrị, Njikọ na Ndakọrịta Ụdaume (Syntax & Vowel Elision)",
+  "description": "Master complex syntax, dependent clauses, passive voice markers (e/a), and vowel assimilation/elision in connected speech.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "ig-u11-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "What is an independent main clause called in Igbo grammar?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Nkebiahịrị isi",
+        "Nkebiahịrị nkwado",
+        "Ahịrịokwu mfe",
+        "Akpaalaokwu"
+      ],
+      "correctAnswer": "Nkebiahịrị isi",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Nkebiahịrị isi' is the main/independent clause that can stand alone with complete meaning."
+    },
+    {
+      "id": "ig-u11-l1-q2",
+      "type": "matching",
+      "prompt": "Match clause types with grammatical functions in Igbo:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Nkebiahịrị isi",
+          "english": "Main / Independent clause"
+        },
+        {
+          "native": "Nkebiahịrị nkwado",
+          "english": "Subordinate / Dependent clause"
+        },
+        {
+          "native": "Ahịrịokwu mgbagwoju anya",
+          "english": "Complex sentence"
+        },
+        {
+          "native": "Ahịrịokwu mfe",
+          "english": "Simple sentence"
+        }
+      ],
+      "explanation": "Clause and sentence types: main clause, subordinate clause, complex sentence, simple sentence."
+    },
+    {
+      "id": "ig-u11-l1-q3",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "'___ ị mụọ akwụkwọ, ị ga-agafe.' (If you study, you will pass.)",
+      "missingWord": "Ọ bụrụ na",
+      "options": [
+        "Ọ bụrụ na",
+        "N'ihi na",
+        "Kama",
+        "Tupu"
+      ],
+      "correctAnswer": "Ọ bụrụ na",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Ọ bụrụ na = if."
+    },
+    {
+      "id": "ig-u11-l1-q4",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'He did not come because it rained.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Ọ",
+        "bịaghị",
+        "n'ihi",
+        "na",
+        "mmiri",
+        "zoro"
+      ],
+      "correctTokens": [
+        "Ọ",
+        "bịaghị",
+        "n'ihi",
+        "na",
+        "mmiri",
+        "zoro"
+      ],
+      "pairs": [],
+      "explanation": "Ọ bịaghị = he didn't come; n'ihi na = because; mmiri zoro = it rained."
+    },
+    {
+      "id": "ig-u11-l1-q5",
+      "type": "audio_listen",
+      "prompt": "Listen to the passive statement. What does 'E wuru...' express?",
+      "phrase": "E wuru ụlọ ahụ n'afọ gara aga",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Passive voice: 'That house was built last year'",
+        "Future plan: 'We will build that house next year'",
+        "Negative statement: 'Nobody built that house'",
+        "Question: 'Who built that house?'"
+      ],
+      "correctAnswer": "Passive voice: 'That house was built last year'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "The impersonal prefix 'e-' or 'a-' marks the passive voice in Igbo ('E wuru' = was built)."
+    },
+    {
+      "id": "ig-u11-l1-q6",
+      "type": "multiple_choice",
+      "prompt": "What phonological process occurs when 'na ụlọ' contracts into 'n'ụlọ'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Ndapụ ụdaume (Vowel elision)",
+        "Nkwekọrịta ụdaume (Vowel harmony)",
+        "Nkwụsị ụda (Glottalization)",
+        "Mkpụrụedemede mkpị"
+      ],
+      "correctAnswer": "Ndapụ ụdaume (Vowel elision)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "The omission or dropping of vowel 'a' in 'na' when preceding another vowel is vowel elision (ndapụ ụdaume)."
+    },
+    {
+      "id": "ig-u11-l1-q7",
+      "type": "matching",
+      "prompt": "Match subordinating conjunctions with their English equivalents:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "N'ihi na / Maka na",
+          "english": "Because / Since"
+        },
+        {
+          "native": "Kama",
+          "english": "Instead of / Rather than"
+        },
+        {
+          "native": "N'agbanyeghị na",
+          "english": "Although / Even though / Despite"
+        },
+        {
+          "native": "Ka o wee",
+          "english": "In order that / So that"
+        }
+      ],
+      "explanation": "n’ihi na (because), kama (instead of), n’agbanyeghị na (although), ka o wee (so that)."
+    },
+    {
+      "id": "ig-u11-l1-q8",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "When two identical vowels blend together in rapid connected speech, the process is termed 'Ndakọrịta ___' (Vowel assimilation).",
+      "missingWord": "ụdaume",
+      "options": [
+        "ụdaume",
+        "mkpụrụ",
+        "mgbochiume",
+        "olu"
+      ],
+      "correctAnswer": "ụdaume",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ndakọrịta ụdaume' is vowel assimilation."
+    },
+    {
+      "id": "ig-u11-l1-q9",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'Instead of sitting idle, go and work.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Kama",
+        "ị",
+        "ga-anọ",
+        "nkịtị,",
+        "gaa",
+        "rụọ",
+        "ọrụ"
+      ],
+      "correctTokens": [
+        "Kama",
+        "ị",
+        "ga-anọ",
+        "nkịtị,",
+        "gaa",
+        "rụọ",
+        "ọrụ"
+      ],
+      "pairs": [],
+      "explanation": "Kama = instead of; nọ nkịtị = sit idle; gaa rụọ ọrụ = go and work."
+    },
+    {
+      "id": "ig-u11-l1-q10",
+      "type": "multiple_choice",
+      "prompt": "Which impersonal prefix harmonizes with a heavy root verb (e.g. 'gba' [shoot/run]) to form passive voice?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "A- (A gbara ya)",
+        "E-",
+        "I-",
+        "Ọ-"
+      ],
+      "correctAnswer": "A- (A gbara ya)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Heavy vowel roots take the prefix 'A-' ('A gbara ya'), while light roots take 'E-' ('E gburu ya')."
+    },
+    {
+      "id": "ig-u11-l1-q11",
+      "type": "audio_listen",
+      "prompt": "Listen to the concession sentence. What does it mean?",
+      "phrase": "N'agbanyeghị na ike gwụrụ ya, ọ gụchara akwụkwọ ahụ",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Although he was exhausted, he finished reading that book",
+        "Because he was tired, he threw away the book",
+        "He could not read because the book was torn",
+        "Whenever he reads books, he falls asleep"
+      ],
+      "correctAnswer": "Although he was exhausted, he finished reading that book",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'N'agbanyeghị na...' = Although / Even though; 'ọ gụchara' = he finished reading."
+    },
+    {
+      "id": "ig-u11-l1-q12",
+      "type": "matching",
+      "prompt": "Match syntactic clause markers:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Nke na",
+          "english": "Such that / Resulting in"
+        },
+        {
+          "native": "Dị ka",
+          "english": "Just as / In the manner of"
+        },
+        {
+          "native": "Tupu",
+          "english": "Prior to / Before"
+        },
+        {
+          "native": "Ebe ọ bụ na",
+          "english": "Seeing that / Inasmuch as"
+        }
+      ],
+      "explanation": "nke na (such that), dị ka (just as), tupu (before), ebe ọ bụ na (since)."
+    },
+    {
+      "id": "ig-u11-l1-q13",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "'The man who came' in Igbo is 'Nwoke ahụ ___'.",
+      "missingWord": "bịara",
+      "options": [
+        "bịara",
+        "bịa",
+        "na-abịa",
+        "ga-abịa"
+      ],
+      "correctAnswer": "bịara",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Igbo relative clauses often need no word for \"who\": nwoke ahụ bịara = the man who came."
+    },
+    {
+      "id": "ig-u11-l1-q14",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'That fish was bought at Eke market.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "A",
+        "zụrụ",
+        "azụ",
+        "ahụ",
+        "n'ahịa",
+        "Eke"
+      ],
+      "correctTokens": [
+        "A",
+        "zụrụ",
+        "azụ",
+        "ahụ",
+        "n'ahịa",
+        "Eke"
+      ],
+      "pairs": [],
+      "explanation": "A zụrụ = it was bought (impersonal a-), n'ahịa Eke = at Eke market."
+    },
+    {
+      "id": "ig-u11-l1-q15",
+      "type": "multiple_choice",
+      "prompt": "What does 'Ka o wee nwee ike ịga mahadum' mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "So that he might be able to attend university (Purpose clause)",
+        "Because the university was closed",
+        "After he graduated from university",
+        "Unless he goes to university"
+      ],
+      "correctAnswer": "So that he might be able to attend university (Purpose clause)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ka o wee...' introduces a purpose clause meaning 'So that / In order to'."
+    },
+    {
+      "id": "ig-u11-l1-q16",
+      "type": "audio_listen",
+      "prompt": "Listen to the emphatic conditional sentence. What does it emphasize?",
+      "phrase": "Ọ bụrụgodị na mmiri zoo, anyị ga-eje",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Even if it rains, we will definitely go",
+        "If it rains, we will stay indoors",
+        "Rain will prevent us from going",
+        "We hope it will rain tomorrow"
+      ],
+      "correctAnswer": "Even if it rains, we will definitely go",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ọ bụrụgodị na...' conveys emphatic condition: 'Even if / Even supposing that'."
+    },
+    {
+      "id": "ig-u11-l1-q17",
+      "type": "multiple_choice",
+      "prompt": "What is an embedded clause called in Igbo linguistic analysis?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Nkebiahịrị ntinye",
+        "Ụdaume arọ",
+        "Nkebiokwu",
+        "Akara elu"
+      ],
+      "correctAnswer": "Nkebiahịrị ntinye",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Nkebiahịrị ntinye' refers to an embedded or inserted relative clause."
+    },
+    {
+      "id": "ig-u11-l1-q18",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "When writing contractions created by vowel elision, an ___ (akara nsonso) is used (e.g. n'ụlọ).",
+      "missingWord": "apostrophe",
+      "options": [
+        "apostrophe",
+        "hyphen",
+        "colon",
+        "accent"
+      ],
+      "correctAnswer": "apostrophe",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "The apostrophe indicates the omission of the elided vowel in orthography."
+    },
+    {
+      "id": "ig-u11-l1-q19",
+      "type": "multiple_choice",
+      "prompt": "What does 'A mara ya ikpe' signify in judicial terminology?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "He was judged / sentenced / found guilty (Passive)",
+        "He won the case",
+        "He became a judge",
+        "He withdrew the lawsuit"
+      ],
+      "correctAnswer": "He was judged / sentenced / found guilty (Passive)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'A mara ya ikpe' is the passive legal expression for being convicted / sentenced."
+    },
+    {
+      "id": "ig-u11-l1-q20",
+      "type": "matching",
+      "prompt": "Match advanced syntactic transitions:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "N'agbanyeghị nke ahụ",
+          "english": "Nevertheless / Despite that"
+        },
+        {
+          "native": "N'otu aka ahụ",
+          "english": "In the same vein / Similarly"
+        },
+        {
+          "native": "N'aka nke ọzọ",
+          "english": "On the other hand"
+        },
+        {
+          "native": "N'ikpeazụ",
+          "english": "Ultimately / In conclusion"
+        }
+      ],
+      "explanation": "Linking phrases for essays: despite that, similarly, on the other hand, finally."
+    }
+  ]
+}

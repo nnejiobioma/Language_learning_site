@@ -1,0 +1,460 @@
+{
+  "language": "yoruba",
+  "unit": "y-unit-3",
+  "order": 1,
+  "id": "y-u3-l1",
+  "title": "Lesson 1: Ọ̀nà Ìkàwé 1-50, Àwọ̀ àti Ọjọ́ Ọ̀sẹ̀ (Numbers, Colors & Days)",
+  "description": "Master counting from 1 to 50 in standard Yoruba, naming primary colors (funfun, dúdú, pupa), and the 7 days of the week.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "y-u3-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "What is the number 'three' (3) in Yoruba?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Ẹ́ta",
+        "Oókan",
+        "Èéjì",
+        "Ẹ́rin"
+      ],
+      "correctAnswer": "Ẹ́ta",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "1=Oókan, 2=Èéjì, 3=Ẹ́ta, 4=Ẹ́rin, 5=Àrún."
+    },
+    {
+      "id": "y-u3-l1-q2",
+      "type": "matching",
+      "prompt": "Match Yoruba numerals 1 to 4 with their digits:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Oókan / Ení",
+          "english": "1 (One)"
+        },
+        {
+          "native": "Èéjì",
+          "english": "2 (Two)"
+        },
+        {
+          "native": "Ẹ́ta",
+          "english": "3 (Three)"
+        },
+        {
+          "native": "Ẹ́rin",
+          "english": "4 (Four)"
+        }
+      ],
+      "explanation": "Counting: oókan (1), èéjì (2), ẹ́ta (3), ẹ́rin (4). Before nouns the forms change: ọ̀kan, méjì, mẹ́ta, mẹ́rin."
+    },
+    {
+      "id": "y-u3-l1-q3",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "The number ten in Yoruba is 'Ẹ̀wá'. Twenty (20) is '___'.",
+      "missingWord": "Ogún",
+      "options": [
+        "Ogún",
+        "Ọgbọ̀n",
+        "Àádọ́ta",
+        "Ọgọ́rùn-ún"
+      ],
+      "correctAnswer": "Ogún",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Ogún (high tone on gún) = 20. Without the tone, ogun means war."
+    },
+    {
+      "id": "y-u3-l1-q4",
+      "type": "scramble",
+      "prompt": "Put the words in order: '6, 7, 8, 9, 10'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Ẹ̀fà,",
+        "èje,",
+        "ẹ̀jọ,",
+        "ẹ̀sán,",
+        "ẹ̀wá"
+      ],
+      "correctTokens": [
+        "Ẹ̀fà,",
+        "èje,",
+        "ẹ̀jọ,",
+        "ẹ̀sán,",
+        "ẹ̀wá"
+      ],
+      "pairs": [],
+      "explanation": "ẹ̀fà (6), èje (7), ẹ̀jọ (8), ẹ̀sán (9), ẹ̀wá (10)."
+    },
+    {
+      "id": "y-u3-l1-q5",
+      "type": "audio_listen",
+      "prompt": "Listen to the color description. What color is 'Funfun'?",
+      "phrase": "Àwọ̀ funfun títí",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "White",
+        "Black",
+        "Red",
+        "Green"
+      ],
+      "correctAnswer": "White",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Funfun' is white (symbolic of peace, Orisa Obatala, and purity)."
+    },
+    {
+      "id": "y-u3-l1-q6",
+      "type": "multiple_choice",
+      "prompt": "What is the Yoruba color for 'Red'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Pupa",
+        "Dúdú",
+        "Funfun",
+        "Àwọ̀ ewé"
+      ],
+      "correctAnswer": "Pupa",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Pupa' is red (also used for light/fair skin tones: 'ẹni pupa')."
+    },
+    {
+      "id": "y-u3-l1-q7",
+      "type": "matching",
+      "prompt": "Match Yoruba color terms with English meanings:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Funfun",
+          "english": "White"
+        },
+        {
+          "native": "Dúdú",
+          "english": "Black / Dark"
+        },
+        {
+          "native": "Pupa",
+          "english": "Red / Fair complexioned"
+        },
+        {
+          "native": "Àwọ̀ ewé",
+          "english": "Green (leaf color)"
+        }
+      ],
+      "explanation": "funfun (white), dúdú (black), pupa (red, also used for a light complexion), àwọ̀ ewé (green, \"leaf colour\")."
+    },
+    {
+      "id": "y-u3-l1-q8",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "To say 'eleven' (11) in Yoruba, you say: 'Mọ́kànlá' (oókan lé ní ___).",
+      "missingWord": "ẹ̀wá",
+      "options": [
+        "ẹ̀wá",
+        "ogun",
+        "ọgbọ̀n",
+        "ẹ́ta"
+      ],
+      "correctAnswer": "ẹ̀wá",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Mọ́kànlá' is contracted from 'oókan lé ní ẹ̀wá' (one on top of ten = 11)."
+    },
+    {
+      "id": "y-u3-l1-q9",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'My dress is white.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Aṣọ",
+        "mi",
+        "jẹ́",
+        "funfun"
+      ],
+      "correctTokens": [
+        "Aṣọ",
+        "mi",
+        "jẹ́",
+        "funfun"
+      ],
+      "pairs": [],
+      "explanation": "Aṣọ = cloth/dress, mi = my, jẹ́ = is, funfun = white."
+    },
+    {
+      "id": "y-u3-l1-q10",
+      "type": "multiple_choice",
+      "prompt": "What is 'Thirty' (30) in Yoruba?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Ọgbọ̀n",
+        "Ogun",
+        "Àádọ́ta",
+        "Àádọ́rin"
+      ],
+      "correctAnswer": "Ọgbọ̀n",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ọgbọ̀n' is thirty (30); 'Ogun' is 20; 'Àádọ́ta' is 50."
+    },
+    {
+      "id": "y-u3-l1-q11",
+      "type": "audio_listen",
+      "prompt": "Listen to the calendar statement. What day is 'Ọjọ́ Ajé'?",
+      "phrase": "Ọjọ́ Ajé ni ọjọ́ àkọ́kọ́ nínú ọ̀sẹ̀ iṣẹ́",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Monday (Day of commerce/wealth)",
+        "Friday",
+        "Sunday",
+        "Wednesday"
+      ],
+      "correctAnswer": "Monday (Day of commerce/wealth)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ọjọ́ Ajé' is Monday (Ajé = wealth/commerce)."
+    },
+    {
+      "id": "y-u3-l1-q12",
+      "type": "matching",
+      "prompt": "Match days of the week in Yoruba:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Ọjọ́ Ajé",
+          "english": "Monday (Commerce)"
+        },
+        {
+          "native": "Ọjọ́ Ìṣẹ́gun",
+          "english": "Tuesday (Victory)"
+        },
+        {
+          "native": "Ọjọ́rú",
+          "english": "Wednesday"
+        },
+        {
+          "native": "Ọjọ́bọ̀",
+          "english": "Thursday"
+        }
+      ],
+      "explanation": "Ọjọ́ Ajé (Monday), Ọjọ́ Ìṣẹ́gun (Tuesday), Ọjọ́rú (Wednesday), Ọjọ́bọ̀ (Thursday)."
+    },
+    {
+      "id": "y-u3-l1-q13",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Sunday in Yoruba is known as 'Ọjọ́ ___' (The Day of Immortality/Life).",
+      "missingWord": "Àìkú",
+      "options": [
+        "Àìkú",
+        "Ẹtì",
+        "Àbámẹ́ta",
+        "Ajé"
+      ],
+      "correctAnswer": "Àìkú",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ọjọ́ Àìkú' (the day that does not die) is Sunday."
+    },
+    {
+      "id": "y-u3-l1-q14",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'Friday, Saturday, Sunday'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Ọjọ́",
+        "Ẹtì,",
+        "Ọjọ́",
+        "Àbámẹ́ta,",
+        "Ọjọ́",
+        "Àìkú"
+      ],
+      "correctTokens": [
+        "Ọjọ́",
+        "Ẹtì,",
+        "Ọjọ́",
+        "Àbámẹ́ta,",
+        "Ọjọ́",
+        "Àìkú"
+      ],
+      "pairs": [],
+      "explanation": "Ọjọ́ Ẹtì (Friday), Ọjọ́ Àbámẹ́ta (Saturday), Ọjọ́ Àìkú (Sunday)."
+    },
+    {
+      "id": "y-u3-l1-q15",
+      "type": "multiple_choice",
+      "prompt": "What is 'Fifty' (50) in Yoruba?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Àádọ́ta",
+        "Ọgbọ̀n",
+        "Ogun",
+        "Ọgọ́ta"
+      ],
+      "correctAnswer": "Àádọ́ta",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Àádọ́ta' is fifty (literally: 10 deducted from 60 [ẹ̀wá dín nínú ọgọ́ta])."
+    },
+    {
+      "id": "y-u3-l1-q16",
+      "type": "audio_listen",
+      "prompt": "Listen to the numerical quantity. How many books is 'Ìwé mẹ́ẹ̀dọ́gbọ̀n'?",
+      "phrase": "Ìwé mẹ́ẹ̀dọ́gbọ̀n",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "25 books",
+        "15 books",
+        "35 books",
+        "50 books"
+      ],
+      "correctAnswer": "25 books",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Mẹ́ẹ̀dọ́gbọ̀n' is twenty-five (5 deducted from 30)."
+    },
+    {
+      "id": "y-u3-l1-q17",
+      "type": "multiple_choice",
+      "prompt": "What does 'Àwọ̀ oòrùn' describe visually?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Yellow / Sun-gold color",
+        "Pitch black",
+        "Blood red",
+        "Ocean blue"
+      ],
+      "correctAnswer": "Yellow / Sun-gold color",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Àwọ̀ oòrùn' (color of the sun) is yellow or gold."
+    },
+    {
+      "id": "y-u3-l1-q18",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "The number 15 in Yoruba counting is 'Ẹ́ẹ́dógún' (five subtracted from ___).",
+      "missingWord": "twenty (ogun)",
+      "options": [
+        "twenty (ogun)",
+        "ten (ẹ̀wá)",
+        "thirty (ọgbọ̀n)",
+        "forty (ogójì)"
+      ],
+      "correctAnswer": "twenty (ogun)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ẹ́ẹ́dógún' derives from 'àrún dín ní ogun' (five less than twenty = 15)."
+    },
+    {
+      "id": "y-u3-l1-q19",
+      "type": "multiple_choice",
+      "prompt": "What is 'Ọjọ́ Ẹtì'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Friday",
+        "Monday",
+        "Saturday",
+        "Thursday"
+      ],
+      "correctAnswer": "Friday",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ọjọ́ Ẹtì' is Friday."
+    },
+    {
+      "id": "y-u3-l1-q20",
+      "type": "matching",
+      "prompt": "Match higher numbers in Yoruba with figures:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Ogójì",
+          "english": "40 (20 × 2)"
+        },
+        {
+          "native": "Àádọ́ta",
+          "english": "50"
+        },
+        {
+          "native": "Ọgọ́ta",
+          "english": "60 (20 × 3)"
+        },
+        {
+          "native": "Ọgọ́rùn-ún",
+          "english": "100"
+        }
+      ],
+      "explanation": "Yoruba counts in twenties: ogójì = 2 × 20, ọgọ́ta = 3 × 20. Àádọ́ta (50) = 60 minus 10."
+    }
+  ]
+}

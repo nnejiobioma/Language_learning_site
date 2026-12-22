@@ -1,0 +1,200 @@
+{
+  "language": "portuguese",
+  "unit": "pt-unit-3",
+  "order": 3,
+  "id": "pt-u1-l13",
+  "title": "Lesson 3.3: Entrevistas de Emprego Vocacionais",
+  "description": "Apresentação de perfis técnicos e competências (hard/soft skills). Condicional de cortesia (gostaria de, pedia, poderia) e vocabulário de especialidade.",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "pt-u3-l3-q1",
+      "type": "multiple_choice",
+      "prompt": "Numa entrevista de emprego em Portugal, qual é a forma verbal mais cortês para apresentar a sua pretensão salarial?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Gostaria de auferir uma remuneração de acordo com a tabela do setor.",
+        "Quero ganhar mais do que o meu colega anterior.",
+        "O salário não é importante para mim.",
+        "Só aceito se pagarem o dobro."
+      ],
+      "correctAnswer": "Gostaria de auferir uma remuneração de acordo com a tabela do setor.",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "O condicional de cortesia ('gostaria de') mostra moderação e profissionalismo quando se fala de salário."
+    },
+    {
+      "id": "pt-u3-l3-q2",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Se fosse selecionado para a função, ___ iniciar funções já no próximo mês.",
+      "missingWord": "poderia",
+      "options": [
+        "poderia",
+        "posso",
+        "pude",
+        "puder"
+      ],
+      "correctAnswer": "poderia",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Com 'se' + imperfeito do conjuntivo ('fosse'), a oração principal vai para o condicional: 'poderia'."
+    },
+    {
+      "id": "pt-u3-l3-q3",
+      "type": "scramble",
+      "prompt": "Ordene a apresentação da experiência profissional prévia:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Tenho",
+        "cinco",
+        "anos",
+        "de",
+        "experiência",
+        "na",
+        "área",
+        "industrial."
+      ],
+      "correctTokens": [
+        "Tenho",
+        "cinco",
+        "anos",
+        "de",
+        "experiência",
+        "na",
+        "área",
+        "industrial."
+      ],
+      "pairs": [],
+      "explanation": "Estrutura clássica de valorização curricular em entrevistas técnicas."
+    },
+    {
+      "id": "pt-u3-l3-q4",
+      "type": "matching",
+      "prompt": "Associe as perguntas clássicas de entrevista de emprego às melhores estratégias de resposta:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Fale-me um pouco sobre si e o seu percurso.",
+          "english": "Resumo sucinto de formações, funções desempenhadas e conquistas"
+        },
+        {
+          "native": "Quais são os seus pontos fortes?",
+          "english": "Pontualidade, capacidade de trabalho em equipa e rigor"
+        },
+        {
+          "native": "Como gere situações de pressão ou conflito?",
+          "english": "Manter a calma, dialogar e focar na resolução do problema"
+        },
+        {
+          "native": "Tem alguma questão para nos colocar?",
+          "english": "Perguntar sobre perspetivas de evolução e integração na equipa"
+        }
+      ],
+      "explanation": "Prepare respostas curtas e concretas: um resumo do percurso, pontos fortes com exemplos, calma perante conflitos e uma pergunta final sobre a equipa."
+    },
+    {
+      "id": "pt-u3-l3-q5",
+      "type": "multiple_choice",
+      "prompt": "Como deve cumprimentar o júri ou o recrutador ao entrar na sala de entrevista presencial?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Um aperto de mão firme, contacto visual e 'Bom dia, muito gosto'",
+        "Dois beijinhos na cara do recrutador",
+        "Um aceno de cabeça e 'Olá, tudo bem?'",
+        "Sentar-se logo e esperar que o recrutador fale"
+      ],
+      "correctAnswer": "Um aperto de mão firme, contacto visual e 'Bom dia, muito gosto'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Em contexto profissional em Portugal cumprimenta-se com um aperto de mão e uma saudação formal. Os beijinhos ficam para contextos informais."
+    },
+    {
+      "id": "pt-u3-l3-q6",
+      "type": "audio_listen",
+      "prompt": "Ouça a pergunta do entrevistador e identifique a competência requerida:",
+      "phrase": "Para esta posição técnica, valorizamos muito a facilidade de adaptação a novos softwares de gestão e a capacidade de comunicação com fornecedores.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Adaptação a novos programas informáticos e comunicação com fornecedores",
+        "Experiência em vendas ao público e línguas estrangeiras",
+        "Carta de condução e disponibilidade para viajar",
+        "Conhecimentos de contabilidade e fiscalidade"
+      ],
+      "correctAnswer": "Adaptação a novos programas informáticos e comunicação com fornecedores",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "O recrutador valoriza 'a facilidade de adaptação a novos softwares de gestão' e 'a capacidade de comunicação com fornecedores'."
+    },
+    {
+      "id": "pt-u3-l3-q7",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Eu ___ grato se me pudessem dar um feedback sobre a decisão do processo de seleção.",
+      "missingWord": "ficaria",
+      "options": [
+        "ficaria",
+        "ficou",
+        "fico",
+        "ficado"
+      ],
+      "correctAnswer": "ficaria",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Condicional do verbo ficar: 'ficaria grato' (I would be grateful)."
+    },
+    {
+      "id": "pt-u3-l3-q8",
+      "type": "matching",
+      "prompt": "Ligue os termos de competência técnica às respetivas descrições em português:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Polivalência",
+          "english": "Capacidade de executar tarefas de diferentes áreas com eficácia"
+        },
+        {
+          "native": "Assiduidade",
+          "english": "Não faltar ao trabalho salvo motivo de força maior"
+        },
+        {
+          "native": "Proatividade",
+          "english": "Tomar iniciativa própria para resolver desafios sem esperar ordens"
+        },
+        {
+          "native": "Resiliência",
+          "english": "Capacidade de manter a compostura e superar contratempos"
+        }
+      ],
+      "explanation": "Estas palavras aparecem em anúncios e entrevistas: polivalência (fazer várias tarefas), assiduidade (não faltar), proatividade (tomar a iniciativa), resiliência (recuperar de contratempos)."
+    }
+  ]
+}

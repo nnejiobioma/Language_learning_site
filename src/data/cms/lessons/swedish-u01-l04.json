@@ -1,0 +1,198 @@
+{
+  "language": "swedish",
+  "unit": "sv-unit-1",
+  "order": 4,
+  "id": "sv-u1-l4",
+  "title": "Lesson 1.4: Repetition (Review)",
+  "description": "Review in the style of the SFI course B test: short everyday texts, listening and simple writing.",
+  "xp": 30,
+  "questions": [
+    {
+      "id": "sv-u1-l4-q1",
+      "type": "multiple_choice",
+      "prompt": "What does the reading part of the SFI course B test check?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Understanding simple everyday texts like signs, short messages and opening hours",
+        "Knowledge of Swedish history",
+        "Writing a long essay",
+        "Translating texts into English"
+      ],
+      "correctAnswer": "Understanding simple everyday texts like signs, short messages and opening hours",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "SFI course B is about basic, everyday Swedish: notices, messages, times."
+    },
+    {
+      "id": "sv-u1-l4-q2",
+      "type": "fill_blank",
+      "prompt": "'The health centre is open between 8 and 5.' Choose the word.",
+      "phrase": "",
+      "sentence": "Vårdcentralen har öppet mellan klockan 08.00 ___ 17.00.",
+      "missingWord": "och",
+      "options": [
+        "och",
+        "med",
+        "från",
+        "i"
+      ],
+      "correctAnswer": "och",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Mellan … och …' = between … and …"
+    },
+    {
+      "id": "sv-u1-l4-q3",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'Every day I take the bus to school.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Varje",
+        "dag",
+        "åker",
+        "jag",
+        "buss",
+        "till",
+        "skolan."
+      ],
+      "correctTokens": [
+        "Varje",
+        "dag",
+        "åker",
+        "jag",
+        "buss",
+        "till",
+        "skolan."
+      ],
+      "pairs": [],
+      "explanation": "Varje dag (1) åker (2) jag buss. After a time phrase, the verb comes before the subject."
+    },
+    {
+      "id": "sv-u1-l4-q4",
+      "type": "matching",
+      "prompt": "Match each sign with its meaning:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Vänligen stäng dörren ordentligt",
+          "english": "Please close the door properly"
+        },
+        {
+          "native": "Rökning förbjuden",
+          "english": "No smoking"
+        },
+        {
+          "native": "Nödutgång får ej blockeras",
+          "english": "Keep the emergency exit clear"
+        },
+        {
+          "native": "Tystnad råder efter kl. 22.00",
+          "english": "Quiet after 10 pm"
+        }
+      ],
+      "explanation": "Common signs in Swedish buildings: close the door, no smoking, keep the emergency exit clear, quiet after 10 pm."
+    },
+    {
+      "id": "sv-u1-l4-q5",
+      "type": "multiple_choice",
+      "prompt": "How do you end a short, friendly message to a teacher or neighbour?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Vänliga hälsningar, / Mvh",
+        "Kram!",
+        "Puss och kram",
+        "Hej då!"
+      ],
+      "correctAnswer": "Vänliga hälsningar, / Mvh",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Vänliga hälsningar' (kind regards) or 'Mvh' (med vänlig hälsning) are polite. Kram (hug) is for friends and family."
+    },
+    {
+      "id": "sv-u1-l4-q6",
+      "type": "audio_listen",
+      "prompt": "Listen to the voicemail. Why is Omar absent?",
+      "phrase": "Hej läraren! Det här är Omar i grupp B2. Jag har feber och ont i halsen idag, så jag kan tyvärr inte komma till lektionen.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "He has a fever and a sore throat",
+        "He has a headache and a fever",
+        "He missed the bus",
+        "His child is ill"
+      ],
+      "correctAnswer": "He has a fever and a sore throat",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Jag har feber och ont i halsen' = I have a fever and a sore throat."
+    },
+    {
+      "id": "sv-u1-l4-q7",
+      "type": "fill_blank",
+      "prompt": "'At weekends I usually meet my friends and go to the cinema.' Choose the form.",
+      "phrase": "",
+      "sentence": "På helgen brukar jag träffa mina vänner och ___ på bio.",
+      "missingWord": "gå",
+      "options": [
+        "gå",
+        "gick",
+        "går",
+        "gått"
+      ],
+      "correctAnswer": "gå",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Brukar (usually do) is followed by the infinitive: brukar gå."
+    },
+    {
+      "id": "sv-u1-l4-q8",
+      "type": "matching",
+      "prompt": "Match each part of the SFI test with what it checks:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Läsa",
+          "english": "Understand instructions, notices and short stories"
+        },
+        {
+          "native": "Höra",
+          "english": "Follow everyday conversations and messages"
+        },
+        {
+          "native": "Skriva",
+          "english": "Write simple connected sentences about yourself"
+        },
+        {
+          "native": "Tala",
+          "english": "Hold a simple two-way conversation"
+        }
+      ],
+      "explanation": "The SFI national test has four parts: reading, listening, writing and speaking."
+    }
+  ]
+}

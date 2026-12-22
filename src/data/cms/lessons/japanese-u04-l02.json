@@ -1,0 +1,182 @@
+{
+  "language": "japanese",
+  "unit": "ja-unit-4",
+  "order": 2,
+  "id": "ja-u4-l2",
+  "title": "Lesson 4.2: 敬語体系の完全制覇（尊敬語・謙譲語・丁寧語） (Mastering Keigo Systems)",
+  "description": "相手を高める尊敬語（いらっしゃる・おっしゃる）、自分を低める謙譲語（参る・申す・拝見する）、ウチ・ソトの敬語ルール。",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "ja-u4-l2-q1",
+      "type": "multiple_choice",
+      "prompt": "自社の社長「田中」のことを社外の取引先に対して話す際、正しい表現はどれですか？",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "「社長の田中は、ただいま席を外しております」",
+        "「田中社長様は、ただいま外出なさっています」",
+        "「田中社長様がいらっしゃいます」",
+        "「我が社の偉い社長様がおられます」"
+      ],
+      "correctAnswer": "「社長の田中は、ただいま席を外しております」",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "日本のビジネス敬語の根本原則は「ウチとソトの区別」です。自社の人間は社長であっても社外に対しては身内（ウチ）となるため、敬称をつけず呼び捨てにし、動作にも謙譲語を用います。"
+    },
+    {
+      "id": "ja-u4-l2-q2",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "お客様からお預かりした企画書を、しっかりと ___ いただきました。",
+      "missingWord": "拝見して",
+      "options": [
+        "拝見して",
+        "ご覧になって",
+        "見られて",
+        "お見せして"
+      ],
+      "correctAnswer": "拝見して",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "「見る」の謙譲語は「拝見する (haiken suru)」です。「ご覧になる」は相手の動作を高める尊敬語なので自分には使えません。"
+    },
+    {
+      "id": "ja-u4-l2-q3",
+      "type": "scramble",
+      "prompt": "単語を並べ替えて「先生は明日、何時に大学へいらっしゃいますか」という尊敬文を作ってください：",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "先生は",
+        "明日、",
+        "何時に",
+        "大学へ",
+        "いらっしゃいますか。"
+      ],
+      "correctTokens": [
+        "先生は",
+        "明日、",
+        "何時に",
+        "大学へ",
+        "いらっしゃいますか。"
+      ],
+      "pairs": [],
+      "explanation": "「行く・来る・いる」の尊敬語は「いらっしゃる」。"
+    },
+    {
+      "id": "ja-u4-l2-q4",
+      "type": "matching",
+      "prompt": "基本動詞と対応する特別な尊敬語・謙譲語を結びつけてください：",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "言う（いう）",
+          "english": "おっしゃる（尊敬） / 申す・申し上げる（謙譲）"
+        },
+        {
+          "native": "行く / 来る",
+          "english": "いらっしゃる（尊敬） / 参る（謙譲）"
+        },
+        {
+          "native": "食べる / 飲む",
+          "english": "召し上がる（尊敬） / いただく（謙譲）"
+        },
+        {
+          "native": "知っている",
+          "english": "ご存じだ（尊敬） / 存じている・存じ上げる（謙譲）"
+        }
+      ],
+      "explanation": "特別な形を持つ動詞：言う（おっしゃる／申す）、行く・来る（いらっしゃる／参る）、食べる（召し上がる／いただく）、知る（ご存じだ／存じる）。"
+    },
+    {
+      "id": "ja-u4-l2-q5",
+      "type": "audio_listen",
+      "prompt": "音声のビジネス表現が相手に求めていることとして正しいものを選んでください：",
+      "phrase": "しょうしょうおまちいただけますでしょうか。",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "少し待ってほしい（とても丁寧な依頼）",
+        "お金を払ってほしい",
+        "電話を切ってほしい",
+        "部屋を出てほしい"
+      ],
+      "correctAnswer": "少し待ってほしい（とても丁寧な依頼）",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "「少々お待ちいただけますでしょうか」は接客や電話でよく使う丁寧な依頼です。"
+    },
+    {
+      "id": "ja-u4-l2-q6",
+      "type": "multiple_choice",
+      "prompt": "「美化語（お茶、お酒、お料理など）」の主な役割は何ですか？",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "言葉の前に「お」や「ご」をつけて、話し手の言葉遣いを上品・丁寧に整える",
+        "相手の身分を法的に高める",
+        "外国語の単語を漢字に変換する",
+        "文を疑問文に変える"
+      ],
+      "correctAnswer": "言葉の前に「お」や「ご」をつけて、話し手の言葉遣いを上品・丁寧に整える",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "美化語は特定の人への敬意ではなく、話し手自身の言葉遣いを品位あるものに整えるために付与されます（和語には「お」、漢語には「ご」）。"
+    },
+    {
+      "id": "ja-u4-l2-q7",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "本日の午後三時に、貴社へ ___ 予定でございます。",
+      "missingWord": "伺う",
+      "options": [
+        "伺う",
+        "いらっしゃる",
+        "おいでになる",
+        "行かれる"
+      ],
+      "correctAnswer": "伺う",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "相手の会社や自宅を訪問する行為の謙譲語は「伺う (ukagau)」または「参る (mairu)」です。"
+    },
+    {
+      "id": "ja-u4-l2-q8",
+      "type": "audio_listen",
+      "prompt": "この定型句が使われる典型的な場面として最も適切なものを選んでください：",
+      "phrase": "いつもたいへんおせわになっております。",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "取引先へのメールや電話の最初の挨拶",
+        "謝罪の最後の言葉",
+        "友達との別れの挨拶",
+        "注文の後の挨拶"
+      ],
+      "correctAnswer": "取引先へのメールや電話の最初の挨拶",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "「いつも大変お世話になっております」はビジネスで最もよく使う最初の挨拶です。"
+    }
+  ]
+}

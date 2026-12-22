@@ -1,0 +1,454 @@
+{
+  "language": "hausa",
+  "unit": "ha-unit-7",
+  "order": 1,
+  "id": "ha-u7-l1",
+  "title": "Lesson 1: Lokaci, Yanayi da Yanayin Rana (Time & Meteorology)",
+  "description": "Learn the agricultural seasons of Northern Nigeria, telling clock time, and describing meteorological conditions.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "ha-u7-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "What is the Hausa term for the rainy season?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Damina",
+        "Rani",
+        "Kaka",
+        "Bazara"
+      ],
+      "correctAnswer": "Damina",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Damina' is the rainy/wet farming season, whereas 'Rani' is the dry season."
+    },
+    {
+      "id": "ha-u7-l1-q2",
+      "type": "matching",
+      "prompt": "Match the four main Hausa seasons:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Damina",
+          "english": "Rainy season"
+        },
+        {
+          "native": "Kaka",
+          "english": "Harvest season"
+        },
+        {
+          "native": "Hunturu",
+          "english": "Cold, dusty harmattan season"
+        },
+        {
+          "native": "Rani",
+          "english": "Hot dry season"
+        }
+      ],
+      "explanation": "The year runs damina (rains) → kaka (harvest) → hunturu (cold harmattan) → rani (hot dry season). Bazara is the hottest stretch just before the rains."
+    },
+    {
+      "id": "ha-u7-l1-q3",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "To say 'It is two o'clock', you say: 'Karfe ___ ne'.",
+      "missingWord": "biyu",
+      "options": [
+        "biyu",
+        "daya",
+        "uku",
+        "hudu"
+      ],
+      "correctAnswer": "biyu",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Karfe biyu' literally translates to 'clock two' (two o'clock)."
+    },
+    {
+      "id": "ha-u7-l1-q4",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'It is raining heavily today.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Ana",
+        "ruwa",
+        "sosai",
+        "yau"
+      ],
+      "correctTokens": [
+        "Ana",
+        "ruwa",
+        "sosai",
+        "yau"
+      ],
+      "pairs": [],
+      "explanation": "Ana ruwa = it is raining, sosai = a lot, yau = today."
+    },
+    {
+      "id": "ha-u7-l1-q5",
+      "type": "audio_listen",
+      "prompt": "Listen to the weather report. What does 'Yau akwai zafi sosai' mean?",
+      "phrase": "Yau akwai zafi sosai",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Today is very hot",
+        "Today is very cold",
+        "Heavy rain is falling today",
+        "The wind is blowing hard"
+      ],
+      "correctAnswer": "Today is very hot",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Zafi' means heat; 'Yau akwai zafi sosai' = Today is very hot."
+    },
+    {
+      "id": "ha-u7-l1-q6",
+      "type": "multiple_choice",
+      "prompt": "What is the Hausa word for 'cold' (temperature/weather)?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Sanyi",
+        "Zafi",
+        "Hazo",
+        "Iskoki"
+      ],
+      "correctAnswer": "Sanyi",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Sanyi' means cold or chill, prominent during the harmattan season."
+    },
+    {
+      "id": "ha-u7-l1-q7",
+      "type": "matching",
+      "prompt": "Match clock time phrases:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Karfe uku da rabi",
+          "english": "Half past three (3:30)"
+        },
+        {
+          "native": "Karfe hudu saura kwata",
+          "english": "Quarter to four (3:45)"
+        },
+        {
+          "native": "Karfe biyar da kwata",
+          "english": "Quarter past five (5:15)"
+        },
+        {
+          "native": "Tsakar rana",
+          "english": "Midday / Noon"
+        }
+      ],
+      "explanation": "da rabi = and a half, saura kwata = a quarter left, da kwata = and a quarter; tsakar rana = midday."
+    },
+    {
+      "id": "ha-u7-l1-q8",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Dusty harmattan haze typical of the northern dry season is known as '___'.",
+      "missingWord": "Hazo",
+      "options": [
+        "Hazo",
+        "Ruwa",
+        "Walkiya",
+        "Tsawa"
+      ],
+      "correctAnswer": "Hazo",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Hazo' refers to fog, haze, or the harmattan dust shroud."
+    },
+    {
+      "id": "ha-u7-l1-q9",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'Six o'clock in the morning.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Karfe",
+        "shida",
+        "na",
+        "safe"
+      ],
+      "correctTokens": [
+        "Karfe",
+        "shida",
+        "na",
+        "safe"
+      ],
+      "pairs": [],
+      "explanation": "Ƙarfe shida = six o’clock, na safe = of the morning."
+    },
+    {
+      "id": "ha-u7-l1-q10",
+      "type": "multiple_choice",
+      "prompt": "What does 'Tsawa' mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Thunder",
+        "Lightning",
+        "Cloud",
+        "Rainbow"
+      ],
+      "correctAnswer": "Thunder",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Tsawa' is thunder; 'walkiya' is lightning."
+    },
+    {
+      "id": "ha-u7-l1-q11",
+      "type": "audio_listen",
+      "prompt": "Listen to the phrase. What does 'Rana ta fito' mean?",
+      "phrase": "Rana ta fito",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "The sun has risen / come out",
+        "The rain has stopped",
+        "Night has fallen",
+        "The wind is whistling"
+      ],
+      "correctAnswer": "The sun has risen / come out",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Rana' = sun/day; 'fito' = emerge: 'The sun has risen / come out'."
+    },
+    {
+      "id": "ha-u7-l1-q12",
+      "type": "matching",
+      "prompt": "Match parts of the 24-hour cycle:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Safe",
+          "english": "Morning"
+        },
+        {
+          "native": "Rana",
+          "english": "Daytime / Afternoon"
+        },
+        {
+          "native": "Yamma",
+          "english": "Late afternoon / Evening"
+        },
+        {
+          "native": "Dare",
+          "english": "Night"
+        }
+      ],
+      "explanation": "safe (morning), rana (daytime), yamma (late afternoon / evening), dare (night)."
+    },
+    {
+      "id": "ha-u7-l1-q13",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "When asking what time it is, you ask: 'Karfe ___ ne yanzu?'.",
+      "missingWord": "nawa",
+      "options": [
+        "nawa",
+        "wane",
+        "ina",
+        "yaushe"
+      ],
+      "correctAnswer": "nawa",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Karfe nawa ne yanzu?' translates to 'What time is it now?'."
+    },
+    {
+      "id": "ha-u7-l1-q14",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'It is very late at night.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Dare",
+        "ya",
+        "yi",
+        "sosai"
+      ],
+      "correctTokens": [
+        "Dare",
+        "ya",
+        "yi",
+        "sosai"
+      ],
+      "pairs": [],
+      "explanation": "Dare ya yi = night has come, sosai = very much."
+    },
+    {
+      "id": "ha-u7-l1-q15",
+      "type": "multiple_choice",
+      "prompt": "What is 'Wata' in the context of time and astronomy?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Month or Moon",
+        "Year or Century",
+        "Hour or Minute",
+        "Star or Comet"
+      ],
+      "correctAnswer": "Month or Moon",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Wata' signifies both the moon and a calendar month."
+    },
+    {
+      "id": "ha-u7-l1-q16",
+      "type": "audio_listen",
+      "prompt": "Listen to the phrase. What natural phenomenon does 'guguwa' describe?",
+      "phrase": "Iska da guguwa suna kaɗawa",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Whirlwind / Dust storm",
+        "Gentle ocean breeze",
+        "Snowfall",
+        "Sunny skies"
+      ],
+      "correctAnswer": "Whirlwind / Dust storm",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Guguwa = whirlwind / dust storm. Iska = wind, suna kaɗawa = are blowing."
+    },
+    {
+      "id": "ha-u7-l1-q17",
+      "type": "multiple_choice",
+      "prompt": "How do you say 'Last year' in Hausa?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Bara",
+        "Bana",
+        "Badi",
+        "Gobe"
+      ],
+      "correctAnswer": "Bara",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Bara' = last year; 'Bana' = this year; 'Badi' = next year."
+    },
+    {
+      "id": "ha-u7-l1-q18",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "To say 'this year', the Hausa expression is '___'.",
+      "missingWord": "Bana",
+      "options": [
+        "Bana",
+        "Bara",
+        "Badi",
+        "Jiya"
+      ],
+      "correctAnswer": "Bana",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Bana' is this year; 'Bara' was last year."
+    },
+    {
+      "id": "ha-u7-l1-q19",
+      "type": "multiple_choice",
+      "prompt": "What does 'Hadari' signify when looking at the sky?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Gathering storm clouds",
+        "Bright clear sunshine",
+        "Full moon night",
+        "A shooting star"
+      ],
+      "correctAnswer": "Gathering storm clouds",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Hadari' refers to a gathering rainstorm or threatening storm clouds."
+    },
+    {
+      "id": "ha-u7-l1-q20",
+      "type": "matching",
+      "prompt": "Match temporal adverbs:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Kullum",
+          "english": "Always / Every day"
+        },
+        {
+          "native": "Wani lokaci",
+          "english": "Sometimes"
+        },
+        {
+          "native": "Nan da nan",
+          "english": "Immediately / Right now"
+        },
+        {
+          "native": "Har abada",
+          "english": "Forever / Eternally"
+        }
+      ],
+      "explanation": "kullum (always), wani lokaci (sometimes), nan da nan (immediately), har abada (forever)."
+    }
+  ]
+}

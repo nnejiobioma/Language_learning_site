@@ -1,0 +1,196 @@
+{
+  "language": "german",
+  "unit": "de-unit-10",
+  "order": 4,
+  "id": "de-u10-l4",
+  "title": "Lesson 10.4: Idiomatik & Registerwechsel",
+  "description": "Virtuoses Umschalten zwischen Dialekt/Umgangssprache und gehobenem Hochdeutsch, Redewendungen, Phraseologismen und Konnotationen.",
+  "xp": 35,
+  "questions": [
+    {
+      "id": "de-u10-l4-q1",
+      "type": "multiple_choice",
+      "prompt": "Was bedeutet die bildhafte deutsche Redewendung 'Den Nagel auf den Kopf treffen'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Etwas genau richtig erkennen oder sagen",
+        "Etwas mit großem Aufwand erledigen",
+        "Einen Streit endgültig beenden",
+        "Eine Entscheidung zu schnell treffen"
+      ],
+      "correctAnswer": "Etwas genau richtig erkennen oder sagen",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Diese Redewendung lobt eine pointierte, absolut zutreffende Analyse oder Bemerkung."
+    },
+    {
+      "id": "de-u10-l4-q2",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Wir sollten die Flinte jetzt nicht ins ___ werfen, sondern beharrlich weiterforschen.",
+      "missingWord": "Korn",
+      "options": [
+        "Korn",
+        "Wasser",
+        "Feuer",
+        "Gras"
+      ],
+      "correctAnswer": "Korn",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Die Flinte ins Korn werfen' ist das deutsche Idiom für vorzeitiges, mutloses Aufgeben."
+    },
+    {
+      "id": "de-u10-l4-q3",
+      "type": "matching",
+      "prompt": "Ordnen Sie die deutschen Idiome ihren Bedeutungen zu:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "den inneren Schweinehund überwinden",
+          "english": "Sich trotz Unlust zur Disziplin aufraffen"
+        },
+        {
+          "native": "um den heißen Brei herumreden",
+          "english": "Das Wesentliche vermeiden / nicht zur Sache kommen"
+        },
+        {
+          "native": "ins Fettnäpfchen treten",
+          "english": "Aus Versehen etwas Unpassendes sagen / peinlicher Fauxpas"
+        },
+        {
+          "native": "reinen Tisch machen",
+          "english": "Klarheit schaffen / offene Konflikte bereinigen"
+        }
+      ],
+      "explanation": "Alle vier Wendungen sind alltagssprachlich häufig; wörtlich verstanden ergeben sie keinen Sinn."
+    },
+    {
+      "id": "de-u10-l4-q4",
+      "type": "scramble",
+      "prompt": "Bringen Sie das C2-Sprichwort in die richtige Reihenfolge:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "In",
+        "der",
+        "Kürze",
+        "liegt",
+        "die",
+        "Würze."
+      ],
+      "correctTokens": [
+        "In",
+        "der",
+        "Kürze",
+        "liegt",
+        "die",
+        "Würze."
+      ],
+      "pairs": [],
+      "explanation": "Klassisches Sprichwort, das die Kunst prägnanter und schnörkelloser Sprache preist."
+    },
+    {
+      "id": "de-u10-l4-q5",
+      "type": "multiple_choice",
+      "prompt": "Welches Sprachregister verkörpert der Ausdruck: 'Dieses Unterfangen entbehrt jeglicher rationalen Grundlage'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Gehobene Bildungssprache",
+        "Neutrale Standardsprache",
+        "Behördensprache",
+        "Wissenschaftliche Fachsprache"
+      ],
+      "correctAnswer": "Gehobene Bildungssprache",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Das Verb 'entbehren' mit Genitiv ('entbehrt jeglicher...') gehört zum erlesensten bildungssprachlichen Register."
+    },
+    {
+      "id": "de-u10-l4-q6",
+      "type": "audio_listen",
+      "prompt": "Hören Sie die Redewendung. Was bedeutet sie im übertragenen Sinn?",
+      "phrase": "Da müssen wir jetzt wohl oder übel in den sauren Apfel beißen.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Eine unangenehme, aber nötige Sache akzeptieren",
+        "Eine Chance ergreifen, bevor es zu spät ist",
+        "Sich über etwas Unangenehmes beschweren",
+        "Etwas Unangenehmes auf später verschieben"
+      ],
+      "correctAnswer": "Eine unangenehme, aber nötige Sache akzeptieren",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'In den sauren Apfel beißen' bedeutet, eine bittere Pflicht tapfer zu erfüllen."
+    },
+    {
+      "id": "de-u10-l4-q7",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Wer im Glashaus sitzt, sollte nicht mit ___ werfen.",
+      "missingWord": "Steinen",
+      "options": [
+        "Steinen",
+        "Scherben",
+        "Worten",
+        "Vorwürfen"
+      ],
+      "correctAnswer": "Steinen",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Das Sprichwort warnt davor, andere wegen Schwächen zu tadeln, die man selbst besitzt."
+    },
+    {
+      "id": "de-u10-l4-q8",
+      "type": "matching",
+      "prompt": "Ordnen Sie den umgangssprachlichen Begriff dem gehobenen Bildungsdeutsch zu:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "keinen Bock haben (Umgangssprache)",
+          "english": "dem Vorhaben mit Vorbehalt / Unlust begegnen (Gehoben)"
+        },
+        {
+          "native": "Mist bauen (Umgangssprache)",
+          "english": "einen gravierenden Fehltritt begehen (Gehoben)"
+        },
+        {
+          "native": "Kohle machen (Umgangssprache)",
+          "english": "ein beträchtliches Vermögen erwirtschaften (Gehoben)"
+        },
+        {
+          "native": "pleite sein (Umgangssprache)",
+          "english": "Zahlungsunfähigkeit erleiden (Gehoben)"
+        }
+      ],
+      "explanation": "Registerwechsel: Die umgangssprachliche Form passt unter Freunden, die gehobene in formellen Texten. Ein falsches Register wirkt komisch oder unhöflich."
+    }
+  ]
+}

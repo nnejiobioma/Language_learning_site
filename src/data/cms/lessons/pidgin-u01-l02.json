@@ -1,0 +1,431 @@
+{
+  "language": "pidgin",
+  "unit": "p-unit-1",
+  "order": 2,
+  "id": "p-u1-l2",
+  "title": "Lesson 2: Core Words & Spelling",
+  "description": "The vowel sounds of Nigerian Pidgin and everyday words with their common spellings: chop, wetin, commot, sabi, wahala.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "p-u1-l2-q1",
+      "type": "multiple_choice",
+      "prompt": "How many vowel phonemes characterize the core Nigerian Pidgin sound system?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "7 vowels (/i, e, ɛ, a, ɔ, o, u/)",
+        "5 vowels only (/a, e, i, o, u/)",
+        "12 pure vowels like British Received Pronunciation",
+        "20 vowels including diphthongs"
+      ],
+      "correctAnswer": "7 vowels (/i, e, ɛ, a, ɔ, o, u/)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Unlike English with 12 monopthongs, NPE uses a 7-vowel African substrate system including open /ɛ/ and open /ɔ/."
+    },
+    {
+      "id": "p-u1-l2-q2",
+      "type": "multiple_choice",
+      "prompt": "What does the high-frequency verb 'chop' mean in Nigerian Pidgin?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "To eat / to consume food",
+        "To cut wood with an axe only",
+        "To sleep peacefully",
+        "To travel abroad"
+      ],
+      "correctAnswer": "To eat / to consume food",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Chop' is the foundational verb meaning to eat, dine, or enjoy consumption."
+    },
+    {
+      "id": "p-u1-l2-q3",
+      "type": "multiple_choice",
+      "prompt": "What is the meaning of the essential question word 'wetin'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "What",
+        "Where",
+        "When",
+        "Who"
+      ],
+      "correctAnswer": "What",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Wetin' is derived from 'what thing' and is the universal question word for 'what' (e.g. 'Wetin dey happen?')."
+    },
+    {
+      "id": "p-u1-l2-q4",
+      "type": "multiple_choice",
+      "prompt": "What does the Portuguese-derived word 'sabi' mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "To know / to understand / to be skilled",
+        "To run very fast",
+        "To cook jollof rice",
+        "To sing praises"
+      ],
+      "correctAnswer": "To know / to understand / to be skilled",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Sabi' comes from Portuguese 'saber' and means to know or possess competence."
+    },
+    {
+      "id": "p-u1-l2-q5",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: 'I no _____ (know) wetin you dey talk.'",
+      "phrase": "",
+      "sentence": "I no ___ (know) wetin you dey talk.",
+      "missingWord": "sabi",
+      "options": [
+        "sabi",
+        "chop",
+        "commot",
+        "gree"
+      ],
+      "correctAnswer": "sabi",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'I no sabi' means 'I do not know' or 'I do not understand'."
+    },
+    {
+      "id": "p-u1-l2-q6",
+      "type": "multiple_choice",
+      "prompt": "What does the action verb 'commot' mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "To leave, depart, or remove",
+        "To come inside",
+        "To laugh out loud",
+        "To buy goods"
+      ],
+      "correctAnswer": "To leave, depart, or remove",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Commot' (from 'come out') means to leave, depart, step aside, or extract something."
+    },
+    {
+      "id": "p-u1-l2-q7",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: 'Come make we _____ (eat) correct rice.'",
+      "phrase": "",
+      "sentence": "Come make we ___ (eat) correct rice.",
+      "missingWord": "chop",
+      "options": [
+        "chop",
+        "slap",
+        "dash",
+        "gree"
+      ],
+      "correctAnswer": "chop",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Chop' is the verb for eating food."
+    },
+    {
+      "id": "p-u1-l2-q8",
+      "type": "multiple_choice",
+      "prompt": "How is the question 'What is happening?' expressed most naturally in Nigerian Pidgin?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'Wetin dey happen?' or 'Wetin dey sup?'",
+        "'What is that thing moving?'",
+        "'Happen wetin now?'",
+        "'Who be you?'"
+      ],
+      "correctAnswer": "'Wetin dey happen?' or 'Wetin dey sup?'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Wetin dey happen?' is the iconic everyday greeting and inquiry across Nigeria."
+    },
+    {
+      "id": "p-u1-l2-q9",
+      "type": "multiple_choice",
+      "prompt": "What does the word 'pikin' mean in Nigerian Pidgin (West Africa)?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Child / offspring",
+        "Small fowl",
+        "Money coin",
+        "Bicycle wheel"
+      ],
+      "correctAnswer": "Child / offspring",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Pikin' (from Portuguese 'pequeno') means a child or young person."
+    },
+    {
+      "id": "p-u1-l2-q10",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: '_____ (What) you wan drink this afternoon?'",
+      "phrase": "",
+      "sentence": "___ (What) you wan drink this afternoon?",
+      "missingWord": "Wetin",
+      "options": [
+        "Wetin",
+        "Wia",
+        "Who",
+        "Wen"
+      ],
+      "correctAnswer": "Wetin",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Wetin' is the interrogative pronoun for 'what'."
+    },
+    {
+      "id": "p-u1-l2-q11",
+      "type": "multiple_choice",
+      "prompt": "What does 'kulele' or 'soft' mean when describing an easy situation?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Smooth, comfortable, or problem-free ('Soft life')",
+        "Hard like rock",
+        "Extremely bitter",
+        "Expensive"
+      ],
+      "correctAnswer": "Smooth, comfortable, or problem-free ('Soft life')",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Soft' or 'kulele' describes a relaxed, enjoyable, trouble-free condition."
+    },
+    {
+      "id": "p-u1-l2-q12",
+      "type": "multiple_choice",
+      "prompt": "What is the meaning of 'wahala'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Trouble, stress, or problem",
+        "Delicious food",
+        "A fast bus",
+        "A wedding celebration"
+      ],
+      "correctAnswer": "Trouble, stress, or problem",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Wahala' (loanword from Yoruba/Hausa) universally denotes distress, trouble, or drama."
+    },
+    {
+      "id": "p-u1-l2-q13",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: 'No _____ (trouble) at all, everything dey fine.'",
+      "phrase": "",
+      "sentence": "No ___ (trouble) at all, everything dey fine.",
+      "missingWord": "wahala",
+      "options": [
+        "wahala",
+        "chop",
+        "sabi",
+        "pikin"
+      ],
+      "correctAnswer": "wahala",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'No wahala' is the universal response meaning 'No problem / No worries'."
+    },
+    {
+      "id": "p-u1-l2-q14",
+      "type": "multiple_choice",
+      "prompt": "In standard Nigerian Pidgin (West Africa) literature, how is 'different kinds of books' translated with authentic reduplication?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'Different-different book'",
+        "'Many kind of book'",
+        "'Plenty books together'",
+        "'Book wey get types'"
+      ],
+      "correctAnswer": "'Different-different book'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Nigerian Pidgin (West Africa) uses reduplication ('different-different book') to denote variety and distribution."
+    },
+    {
+      "id": "p-u1-l2-q15",
+      "type": "scramble",
+      "prompt": "Arrange the words to say: 'I know what is happening here.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "dey",
+        "I",
+        "happen",
+        "wetin",
+        "sabi",
+        "here"
+      ],
+      "correctTokens": [
+        "I",
+        "sabi",
+        "wetin",
+        "dey",
+        "happen",
+        "here"
+      ],
+      "pairs": [],
+      "explanation": "'I sabi wetin dey happen here' forms the complete grammatical assertion."
+    },
+    {
+      "id": "p-u1-l2-q16",
+      "type": "scramble",
+      "prompt": "Arrange the words to say: 'Come and eat food with us.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "chop",
+        "food",
+        "us",
+        "Come",
+        "with"
+      ],
+      "correctTokens": [
+        "Come",
+        "chop",
+        "food",
+        "with",
+        "us"
+      ],
+      "pairs": [],
+      "explanation": "'Come chop food with us' is the natural invitation meaning 'Come and eat food with us' in Nigerian Pidgin ('chop' = eat)."
+    },
+    {
+      "id": "p-u1-l2-q17",
+      "type": "matching",
+      "prompt": "Match the Pidgin vocabulary word with its English translation:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Eat / food",
+          "english": "Chop"
+        },
+        {
+          "native": "Know / understand",
+          "english": "Sabi"
+        },
+        {
+          "native": "What",
+          "english": "Wetin"
+        },
+        {
+          "native": "Trouble / stress",
+          "english": "Wahala"
+        }
+      ],
+      "explanation": "Essential four pillars of everyday Nigerian Pidgin vocabulary."
+    },
+    {
+      "id": "p-u1-l2-q18",
+      "type": "matching",
+      "prompt": "Match each Pidgin phrase to its everyday meaning:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "No problem",
+          "english": "No wahala"
+        },
+        {
+          "native": "Get out of the way",
+          "english": "Commot for road"
+        },
+        {
+          "native": "What is going on?",
+          "english": "Wetin dey?"
+        },
+        {
+          "native": "I am full of food",
+          "english": "I don bellefull"
+        }
+      ],
+      "explanation": "Everyday conversational collocations."
+    },
+    {
+      "id": "p-u1-l2-q19",
+      "type": "audio_listen",
+      "prompt": "Listen to the audio text: 'You sabi read this different-different book?' What is being asked?",
+      "phrase": "You sabi read this different-different book?",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Do you know how to read these different books?",
+        "Did you buy different books at the store?",
+        "Are you writing a single book?",
+        "Can you sell these books for money?"
+      ],
+      "correctAnswer": "Do you know how to read these different books?",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'You sabi read...' = Do you know how to read; 'different-different book' = various books."
+    },
+    {
+      "id": "p-u1-l2-q20",
+      "type": "audio_listen",
+      "prompt": "Listen: 'No wahala, we go chop when we reach house.' When will they eat?",
+      "phrase": "No wahala, we go chop when we reach house.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "When they get home",
+        "Right now, on the way",
+        "Before they leave home",
+        "They have already eaten"
+      ],
+      "correctAnswer": "When they get home",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "We go chop = we will eat. When we reach house = when we get home."
+    }
+  ]
+}

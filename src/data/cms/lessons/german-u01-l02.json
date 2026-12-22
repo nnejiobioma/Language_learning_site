@@ -1,0 +1,194 @@
+{
+  "language": "german",
+  "unit": "de-unit-1",
+  "order": 2,
+  "id": "de-u1-l2",
+  "title": "Lesson 1.2: Woher kommen Sie?",
+  "description": "Countries and languages, 'aus' and 'in', and the verbs 'kommen' and 'wohnen'.",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "de-u1-l2-q1",
+      "type": "multiple_choice",
+      "prompt": "Which word do you use to say where you come from?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "aus",
+        "nach",
+        "in",
+        "bei"
+      ],
+      "correctAnswer": "aus",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'aus' = from: 'Ich komme aus Spanien.' 'nach' is for travelling to a country, 'in' for where you are."
+    },
+    {
+      "id": "de-u1-l2-q2",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Woher kommen Sie? — Ich ___ aus Italien.",
+      "missingWord": "komme",
+      "options": [
+        "komme",
+        "kommst",
+        "kommt",
+        "kommen"
+      ],
+      "correctAnswer": "komme",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ich komme' = I come. With 'ich' the verb ends in -e."
+    },
+    {
+      "id": "de-u1-l2-q3",
+      "type": "matching",
+      "prompt": "Match each country with its language:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Deutschland",
+          "english": "Deutsch"
+        },
+        {
+          "native": "Spanien",
+          "english": "Spanisch"
+        },
+        {
+          "native": "Frankreich",
+          "english": "Französisch"
+        },
+        {
+          "native": "Polen",
+          "english": "Polnisch"
+        }
+      ],
+      "explanation": "Deutschland → Deutsch, Spanien → Spanisch, Frankreich → Französisch, Polen → Polnisch. Languages start with a capital letter."
+    },
+    {
+      "id": "de-u1-l2-q4",
+      "type": "scramble",
+      "prompt": "Build a W-question (question word first, verb second):",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Wo",
+        "wohnen",
+        "Sie",
+        "in",
+        "Deutschland?"
+      ],
+      "correctTokens": [
+        "Wo",
+        "wohnen",
+        "Sie",
+        "in",
+        "Deutschland?"
+      ],
+      "pairs": [],
+      "explanation": "'Wo wohnen Sie in Deutschland?' = Where do you live in Germany? Question word in first position, verb in second."
+    },
+    {
+      "id": "de-u1-l2-q5",
+      "type": "multiple_choice",
+      "prompt": "How do you say you come from a country that has an article, like 'die Schweiz'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'aus der Schweiz', 'aus der Türkei'",
+        "Leave the article out: ‘aus Schweiz’",
+        "'aus die Schweiz'",
+        "'in der Schweiz'"
+      ],
+      "correctAnswer": "'aus der Schweiz', 'aus der Türkei'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Most countries have no article ('aus Spanien'), but a few do. 'aus' takes the dative, so 'die' becomes 'der': 'Ich komme aus der Schweiz.' 'in der Schweiz' means 'in Switzerland'."
+    },
+    {
+      "id": "de-u1-l2-q6",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Ich wohne jetzt ___ Frankfurt am Main.",
+      "missingWord": "in",
+      "options": [
+        "in",
+        "aus",
+        "nach",
+        "von"
+      ],
+      "correctAnswer": "in",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'in' = in, for where you live or are: 'Ich wohne in Frankfurt.' 'aus' = from, 'nach' = to."
+    },
+    {
+      "id": "de-u1-l2-q7",
+      "type": "audio_listen",
+      "prompt": "Listen. Where does the speaker live now?",
+      "phrase": "Mein Name ist Amira, ich komme aus Ägypten, aber ich lebe in Köln.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Köln",
+        "Kairo",
+        "Ägypten",
+        "München"
+      ],
+      "correctAnswer": "Köln",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Amira says 'ich komme aus Ägypten, aber ich lebe in Köln' = I come from Egypt, but I live in Cologne."
+    },
+    {
+      "id": "de-u1-l2-q8",
+      "type": "matching",
+      "prompt": "Match each pronoun with its form of 'wohnen' (to live):",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "ich",
+          "english": "wohne"
+        },
+        {
+          "native": "du",
+          "english": "wohnst"
+        },
+        {
+          "native": "wir",
+          "english": "wohnen"
+        },
+        {
+          "native": "ihr",
+          "english": "wohnt"
+        }
+      ],
+      "explanation": "Regular present endings: ich wohne, du wohnst, er wohnt, wir wohnen, ihr wohnt, sie/Sie wohnen."
+    }
+  ]
+}

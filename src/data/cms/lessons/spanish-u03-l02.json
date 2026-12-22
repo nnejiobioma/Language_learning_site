@@ -1,0 +1,249 @@
+{
+  "language": "spanish",
+  "unit": "es-unit-3",
+  "order": 2,
+  "id": "es-u3-l2",
+  "title": "Lección 2: Tiendas de Barrio, Comestibles y Direcciones Urbanas",
+  "description": "Aprende a pedir productos en tiendas de comestibles, consultar precios y pedir y dar indicaciones para moverte por la ciudad.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "es-u3-l2-q1",
+      "type": "multiple_choice",
+      "prompt": "Where do you buy fresh bread every morning?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "En la panadería",
+        "En la farmacia",
+        "En la librería",
+        "En la zapatería"
+      ],
+      "correctAnswer": "En la panadería",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'La panadería' = the bakery. The ending -ería often means a shop: carnicería (butcher's), frutería (greengrocer's), zapatería (shoe shop)."
+    },
+    {
+      "id": "es-u3-l2-q2",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "¿Cuánto ___ este kilo de manzanas? —Cuesta dos euros.",
+      "missingWord": "cuesta",
+      "options": [
+        "cuesta",
+        "cuestan",
+        "costar",
+        "precio"
+      ],
+      "correctAnswer": "cuesta",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Este kilo' is singular, so the verb is singular: '¿Cuánto cuesta?' = How much does it cost? For plural things: '¿Cuánto cuestan?'"
+    },
+    {
+      "id": "es-u3-l2-q3",
+      "type": "matching",
+      "prompt": "Match each shop with what it sells:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "La carnicería",
+          "english": "Meat"
+        },
+        {
+          "native": "La pescadería",
+          "english": "Fish and seafood"
+        },
+        {
+          "native": "La frutería",
+          "english": "Fruit and vegetables"
+        },
+        {
+          "native": "La farmacia",
+          "english": "Medicine"
+        }
+      ],
+      "explanation": "Shop names often end in -ería: carne (meat) → carnicería, pescado (fish) → pescadería, fruta → frutería."
+    },
+    {
+      "id": "es-u3-l2-q4",
+      "type": "scramble",
+      "prompt": "Put the words in order to ask for something politely in a shop:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Quisiera",
+        "un",
+        "kilo",
+        "de",
+        "tomates,",
+        "por",
+        "favor."
+      ],
+      "correctTokens": [
+        "Quisiera",
+        "un",
+        "kilo",
+        "de",
+        "tomates,",
+        "por",
+        "favor."
+      ],
+      "pairs": [],
+      "explanation": "'Quisiera un kilo de tomates, por favor.' = I'd like a kilo of tomatoes, please. 'Quisiera' = I would like."
+    },
+    {
+      "id": "es-u3-l2-q5",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Disculpe, ¿para ir a la estación de tren se sigue todo ___?",
+      "missingWord": "recto",
+      "options": [
+        "recto",
+        "delante",
+        "enfrente",
+        "izquierda"
+      ],
+      "correctAnswer": "recto",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Todo recto' = straight ahead. In Latin America you'll also hear 'todo derecho'."
+    },
+    {
+      "id": "es-u3-l2-q6",
+      "type": "matching",
+      "prompt": "Match each direction with its English meaning:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "A la derecha",
+          "english": "To the right"
+        },
+        {
+          "native": "A la izquierda",
+          "english": "To the left"
+        },
+        {
+          "native": "Todo recto",
+          "english": "Straight ahead"
+        },
+        {
+          "native": "Cruzar la calle",
+          "english": "To cross the street"
+        }
+      ],
+      "explanation": "Useful directions: 'Gire a la derecha' = turn right, 'siga todo recto' = keep going straight ahead."
+    },
+    {
+      "id": "es-u3-l2-q7",
+      "type": "scramble",
+      "prompt": "Put the words in order to ask a passer-by for directions:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "¿Dónde",
+        "está",
+        "la",
+        "boca",
+        "de",
+        "metro",
+        "más",
+        "cercana?"
+      ],
+      "correctTokens": [
+        "¿Dónde",
+        "está",
+        "la",
+        "boca",
+        "de",
+        "metro",
+        "más",
+        "cercana?"
+      ],
+      "pairs": [],
+      "explanation": "'¿Dónde está la boca de metro más cercana?' = Where is the nearest metro entrance? '¿Dónde está…?' = Where is…?"
+    },
+    {
+      "id": "es-u3-l2-q8",
+      "type": "multiple_choice",
+      "prompt": "Spanish always shortens 'a + el' and 'de + el'. What do they become?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Al y del",
+        "Ael y deel",
+        "A el y de el",
+        "Ál y dél"
+      ],
+      "correctAnswer": "Al y del",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "a + el = al, de + el = del: 'Voy al supermercado' (I'm going to the supermarket), 'Vengo del trabajo' (I'm coming from work)."
+    },
+    {
+      "id": "es-u3-l2-q9",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Por las mañanas voy ___ mercado a comprar pescado fresco.",
+      "missingWord": "al",
+      "options": [
+        "al",
+        "a el",
+        "del",
+        "en el"
+      ],
+      "correctAnswer": "al",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ir a' + 'el mercado' becomes 'voy al mercado' = I go to the market. 'A el' is never written."
+    },
+    {
+      "id": "es-u3-l2-q10",
+      "type": "multiple_choice",
+      "prompt": "The shop assistant asks '¿Desea alguna cosa más?' (Anything else?). What's the best answer?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Nada más, gracias. ¿Cuánto es?",
+        "Sí, gracias. ¿Cuánto es?",
+        "No, de nada.",
+        "Un kilo, por favor."
+      ],
+      "correctAnswer": "Nada más, gracias. ¿Cuánto es?",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Nada más, gracias. ¿Cuánto es?' = Nothing else, thanks. How much is it? 'De nada' means 'you're welcome', not 'no thanks'."
+    }
+  ]
+}

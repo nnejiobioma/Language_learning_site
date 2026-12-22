@@ -1,0 +1,184 @@
+{
+  "language": "mandarin",
+  "unit": "zh-unit-5",
+  "order": 4,
+  "id": "zh-u5-l4",
+  "title": "Lesson 5.4: 书面语体标记与学术议论架构 (Formal Register & Discourse Architecture)",
+  "description": "掌握书面语单双音节转换（看→阅、买→购、去→赴）、高阶连接词（鉴于、从而、进而、毋庸置疑）与学术议论文段落组织。",
+  "xp": 35,
+  "questions": [
+    {
+      "id": "zh-u5-l4-q1",
+      "type": "multiple_choice",
+      "prompt": "在从日常口语过渡到高级学术书面语（Written / Formal register）时，动词呈现出什么显著的词汇化转变规律？",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "口语单音节词变成书面双音节词：买 → 采购，看 → 审阅",
+        "书面语只用单音节古语词",
+        "书面语和口语用词一样",
+        "书面语多用外来词"
+      ],
+      "correctAnswer": "口语单音节词变成书面双音节词：买 → 采购，看 → 审阅",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "正式文体里常把单音节口语词换成双音节书面词：帮 → 协助，给 → 提供。"
+    },
+    {
+      "id": "zh-u5-l4-q2",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "___ 国际市场原材料价格大幅上涨，公司决定调整下半年的产品生产计划。",
+      "missingWord": "鉴于",
+      "options": [
+        "鉴于",
+        "随便",
+        "关于",
+        "对于"
+      ],
+      "correctAnswer": "鉴于",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'鉴于'（in view of）引出原因，多用于正式文件：鉴于原材料涨价，……"
+    },
+    {
+      "id": "zh-u5-l4-q3",
+      "type": "scramble",
+      "prompt": "连词成句：'毋庸置疑，创新乃是发展的第一动力。'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "毋庸置疑，创新乃是发展的第一动力。",
+      "tokens": [
+        "毋庸置疑，",
+        "创新",
+        "乃是",
+        "发展的",
+        "第一",
+        "动力。"
+      ],
+      "correctTokens": [
+        "毋庸置疑，",
+        "创新",
+        "乃是",
+        "发展的",
+        "第一",
+        "动力。"
+      ],
+      "pairs": [],
+      "explanation": "'毋庸置疑'= beyond doubt；'乃是'是书面语的'是'。"
+    },
+    {
+      "id": "zh-u5-l4-q4",
+      "type": "matching",
+      "prompt": "将日常口语词汇与对应的高阶公文/学术书面语词汇进行匹配：",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "去北京开会 (Qù Běijīng)",
+          "english": "Formal: 赴京参会 (Fù jīng cān huì)"
+        },
+        {
+          "native": "给他们回封信 (Gěi huí xìn)",
+          "english": "Formal: 予以函复 (Yǔyǐ hánfù)"
+        },
+        {
+          "native": "把方案弄出来 (Nòng chūlai)",
+          "english": "Formal: 拟定方案 (Nǐdìng fāng'àn)"
+        },
+        {
+          "native": "问问老百姓怎么想 (Wènwèn)",
+          "english": "Formal: 听取民意诉求 (Tīngqǔ mínyì)"
+        }
+      ],
+      "explanation": "口语和书面语的对应：去北京开会 → 赴京参会；回信 → 函复；弄出来 → 拟定；问问 → 听取。"
+    },
+    {
+      "id": "zh-u5-l4-q5",
+      "type": "multiple_choice",
+      "prompt": "连词'从而'与'进而'在高级句式连接中有何精密区别？",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'从而'引出结果；'进而'表示在此基础上更进一步",
+        "'从而'表示原因；'进而'表示转折",
+        "两者意思一样",
+        "'从而'只用于否定句"
+      ],
+      "correctAnswer": "'从而'引出结果；'进而'表示在此基础上更进一步",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "优化环境，从而吸引外资（结果）；先站稳国内市场，进而拓展海外（更进一步）。"
+    },
+    {
+      "id": "zh-u5-l4-q6",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "实验数据显示该药物疗效显著，___ 不存在明显的毒副作用。",
+      "missingWord": "且",
+      "options": [
+        "且",
+        "或",
+        "若",
+        "乃"
+      ],
+      "correctAnswer": "且",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'且'= 而且，书面语中连接递进的内容：疗效显著，且无明显副作用。"
+    },
+    {
+      "id": "zh-u5-l4-q7",
+      "type": "audio_listen",
+      "prompt": "听语音：该篇学术论文引言所明确的研究主旨是什么？",
+      "phrase": "本项研究基于跨学科视角，旨在系统探究人工智能对当代知识生产范式的影响机制。",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "从跨学科角度研究人工智能对知识生产的影响",
+        "呼吁停止计算机研究",
+        "证明手工印刷更好",
+        "批评跨学科研究"
+      ],
+      "correctAnswer": "从跨学科角度研究人工智能对知识生产的影响",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'基于跨学科视角，旨在系统探究人工智能对当代知识生产范式的影响机制'。"
+    },
+    {
+      "id": "zh-u5-l4-q8",
+      "type": "multiple_choice",
+      "prompt": "在中文议论文标准段落结构中，最严密信服的三段式展开逻辑通常是？",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "论点 → 论据 → 结论",
+        "先讲故事，最后一句点题",
+        "只提反对意见，没有论据",
+        "全篇用感叹句"
+      ],
+      "correctAnswer": "论点 → 论据 → 结论",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "议论文常用'总—分—总'结构：提出论点、用论据证明、得出结论。"
+    }
+  ]
+}

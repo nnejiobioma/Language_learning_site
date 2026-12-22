@@ -1,0 +1,202 @@
+{
+  "language": "german",
+  "unit": "de-unit-3",
+  "order": 5,
+  "id": "de-u3-l5",
+  "title": "Lesson 3.5: Adjektivendungen",
+  "description": "Describing flats and furniture: adjective endings after ein, der and in the accusative and dative.",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "de-u3-l5-q1",
+      "type": "multiple_choice",
+      "prompt": "Choose the right adjective: 'Das ist ein ___ Tisch.' (der Tisch)",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "neuer",
+        "neue",
+        "neues",
+        "neuen"
+      ],
+      "correctAnswer": "neuer",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "After 'ein' the article doesn't show the gender, so the adjective does: der Tisch → ein neuer Tisch."
+    },
+    {
+      "id": "de-u3-l5-q2",
+      "type": "matching",
+      "prompt": "Match each gap with the adjective ending:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "ein groß___ Garten (der)",
+          "english": "-er"
+        },
+        {
+          "native": "ein groß___ Zimmer (das)",
+          "english": "-es"
+        },
+        {
+          "native": "eine groß___ Küche (die)",
+          "english": "-e"
+        },
+        {
+          "native": "mit einem groß___ Balkon (Dativ)",
+          "english": "-en"
+        }
+      ],
+      "explanation": "After ein/eine in the nominative: -er (masculine), -es (neuter), -e (feminine). In the dative the ending is always -en."
+    },
+    {
+      "id": "de-u3-l5-q3",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Die ___ Wohnung hat einen Balkon.",
+      "missingWord": "neue",
+      "options": [
+        "neue",
+        "neuer",
+        "neues",
+        "neuen"
+      ],
+      "correctAnswer": "neue",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "After der/die/das in the nominative singular the adjective ends in -e: die neue Wohnung, der neue Tisch, das neue Bad."
+    },
+    {
+      "id": "de-u3-l5-q4",
+      "type": "scramble",
+      "prompt": "Put the words in order:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Wir",
+        "suchen",
+        "eine",
+        "helle",
+        "Wohnung",
+        "mit",
+        "einem",
+        "großen",
+        "Balkon."
+      ],
+      "correctTokens": [
+        "Wir",
+        "suchen",
+        "eine",
+        "helle",
+        "Wohnung",
+        "mit",
+        "einem",
+        "großen",
+        "Balkon."
+      ],
+      "pairs": [],
+      "explanation": "'eine helle Wohnung' (accusative feminine: -e) and 'mit einem großen Balkon' (dative: -en). = We're looking for a bright flat with a big balcony."
+    },
+    {
+      "id": "de-u3-l5-q5",
+      "type": "multiple_choice",
+      "prompt": "After der, die or das, which ending does an adjective have in the nominative singular?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "-e",
+        "-en",
+        "-er",
+        "It depends on the gender"
+      ],
+      "correctAnswer": "-e",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "After der/die/das the article already shows the gender, so the adjective just takes -e: der alte Mann, die alte Frau, das alte Haus."
+    },
+    {
+      "id": "de-u3-l5-q6",
+      "type": "audio_listen",
+      "prompt": "Listen. What is the person looking for?",
+      "phrase": "Ich suche einen kleinen, günstigen Tisch für meine neue Küche.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "A small, cheap table for the kitchen",
+        "A small, cheap chair for the kitchen",
+        "A large, cheap table for the kitchen",
+        "A small, expensive table for the living room"
+      ],
+      "correctAnswer": "A small, cheap table for the kitchen",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'einen kleinen, günstigen Tisch für meine neue Küche' = a small, cheap table for my new kitchen. Both adjectives take the same ending."
+    },
+    {
+      "id": "de-u3-l5-q7",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Ich kaufe einen ___ Schrank. (alt)",
+      "missingWord": "alten",
+      "options": [
+        "alten",
+        "alter",
+        "altes",
+        "alte"
+      ],
+      "correctAnswer": "alten",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'der Schrank' is masculine and the object (accusative): einen alten Schrank. Masculine accusative always ends in -en."
+    },
+    {
+      "id": "de-u3-l5-q8",
+      "type": "matching",
+      "prompt": "Match each gap with the adjective ending:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "der alt___ Mann (Nominativ)",
+          "english": "-e"
+        },
+        {
+          "native": "den alt___ Mann (Akkusativ)",
+          "english": "-en"
+        },
+        {
+          "native": "ein alt___ Mann (Nominativ)",
+          "english": "-er"
+        },
+        {
+          "native": "ein alt___ Haus (Nominativ)",
+          "english": "-es"
+        }
+      ],
+      "explanation": "With der/die/das: -e in the nominative, -en in the masculine accusative. With ein: the adjective shows the gender (-er, -es)."
+    }
+  ]
+}

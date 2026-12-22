@@ -1,0 +1,123 @@
+{
+  "language": "finnish",
+  "unit": "fi-unit-2",
+  "order": 3,
+  "id": "fi-u2-l3",
+  "title": "Lesson 3: Food, Café Dining & Grocery Shopping",
+  "description": "Order coffee and pastries at a kahvila, ask prices, and navigate supermarkets.",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "fi-u2-l3-q1",
+      "type": "multiple_choice",
+      "prompt": "How do you say 'A coffee and a cinnamon roll, please' in a Finnish café?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Kahvi ja korvapuusti, kiitos",
+        "Missä on juna-asema?",
+        "En halua mitään",
+        "Paljon kello on?"
+      ],
+      "correctAnswer": "Kahvi ja korvapuusti, kiitos",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Korvapuusti' is Finland's iconic cinnamon cardamon roll!"
+    },
+    {
+      "id": "fi-u2-l3-q2",
+      "type": "matching",
+      "prompt": "Match shopping terms:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Ostoskori",
+          "english": "Shopping basket"
+        },
+        {
+          "native": "Kuitti",
+          "english": "Receipt"
+        },
+        {
+          "native": "Alennus",
+          "english": "Discount / Sale"
+        },
+        {
+          "native": "Kassa",
+          "english": "Cash register / Checkout"
+        }
+      ],
+      "explanation": "ostoskori (basket), kuitti (receipt), alennus (discount), kassa (checkout)."
+    },
+    {
+      "id": "fi-u2-l3-q3",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'Can I pay by card, please?'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Voinko",
+        "maksaa",
+        "kortilla,",
+        "kiitos?"
+      ],
+      "correctTokens": [
+        "Voinko",
+        "maksaa",
+        "kortilla,",
+        "kiitos?"
+      ],
+      "pairs": [],
+      "explanation": "Kortilla = by card (adessive -lla marks the means)."
+    },
+    {
+      "id": "fi-u2-l3-q4",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Paljonko tämä leipä ___?",
+      "missingWord": "maksaa",
+      "options": [
+        "maksaa",
+        "maksu",
+        "ostaa",
+        "juo"
+      ],
+      "correctAnswer": "maksaa",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Paljonko tämä leipä maksaa?' means 'How much does this bread cost?'."
+    },
+    {
+      "id": "fi-u2-l3-q5",
+      "type": "audio_listen",
+      "prompt": "Listen to the cashier's question and select what it means:",
+      "phrase": "Tarvitsetko kuittia?",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Do you need a receipt?",
+        "Do you have a card?",
+        "Is that all?",
+        "Do you want a bag?"
+      ],
+      "correctAnswer": "Do you need a receipt?",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Tarvitsetko kuittia?' is the standard Finnish cashier question."
+    }
+  ]
+}

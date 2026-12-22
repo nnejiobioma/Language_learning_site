@@ -1,0 +1,202 @@
+{
+  "language": "swedish",
+  "unit": "sv-unit-4",
+  "order": 3,
+  "id": "sv-u2-l3",
+  "title": "Lesson 4.3: Berätta för klassen (Giving a Talk)",
+  "description": "Describing an object or hobby in front of others: clear voice, good pace, describing words.",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "sv-u4-l3-q1",
+      "type": "multiple_choice",
+      "prompt": "What matters most when giving a talk to your class?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "A steady pace, a clear voice and looking at your audience",
+        "Reading as fast as possible",
+        "Speaking quietly to the teacher",
+        "Reading every word from your paper"
+      ],
+      "correctAnswer": "A steady pace, a clear voice and looking at your audience",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Speak clearly, not too fast, and look at your listeners."
+    },
+    {
+      "id": "sv-u4-l3-q2",
+      "type": "fill_blank",
+      "prompt": "'It helps to have a small card with ___ so you remember the order.'",
+      "phrase": "",
+      "sentence": "Det är bra att ha ett litet kort med ___ så att du kommer ihåg ordningen.",
+      "missingWord": "stödord",
+      "options": [
+        "stödord",
+        "bilder",
+        "frågor",
+        "svar"
+      ],
+      "correctAnswer": "stödord",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Stödord = keywords (prompt words). They remind you what comes next without reading out the whole text."
+    },
+    {
+      "id": "sv-u4-l3-q3",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'Look at your classmates and use a clear voice.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Titta",
+        "på",
+        "dina",
+        "kamrater",
+        "och",
+        "använd",
+        "en",
+        "tydlig",
+        "röst."
+      ],
+      "correctTokens": [
+        "Titta",
+        "på",
+        "dina",
+        "kamrater",
+        "och",
+        "använd",
+        "en",
+        "tydlig",
+        "röst."
+      ],
+      "pairs": [],
+      "explanation": "A command starts with the verb: Titta… använd…"
+    },
+    {
+      "id": "sv-u4-l3-q4",
+      "type": "matching",
+      "prompt": "Match each speaking skill with why it helps:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Ögonkontakt",
+          "english": "Keeps listeners engaged"
+        },
+        {
+          "native": "Tydligt uttal",
+          "english": "Every word can be heard"
+        },
+        {
+          "native": "Beskrivande ord",
+          "english": "Paint a picture for the audience"
+        },
+        {
+          "native": "Paus",
+          "english": "Gives listeners time to think"
+        }
+      ],
+      "explanation": "Eye contact, clear pronunciation, describing words and pauses all make a talk easier to follow."
+    },
+    {
+      "id": "sv-u4-l3-q5",
+      "type": "multiple_choice",
+      "prompt": "Which description is the most vivid?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Den är gjord av glänsande mässing med mjuka, rundade hörn.",
+        "Det är en grej som är bra.",
+        "Den är vanlig och finns hemma.",
+        "Den är fin."
+      ],
+      "correctAnswer": "Den är gjord av glänsande mässing med mjuka, rundade hörn.",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Specific words (shiny brass, soft rounded corners) paint a picture. Grej (thing) and fin (nice) say very little."
+    },
+    {
+      "id": "sv-u4-l3-q6",
+      "type": "audio_listen",
+      "prompt": "Listen. What is the talk about?",
+      "phrase": "Hej allihop! I dag ska jag berätta om min samling av gamla nordiska frimärken.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "A collection of old Nordic stamps",
+        "A collection of old Nordic coins",
+        "A trip to the mountains",
+        "How to bake cinnamon buns"
+      ],
+      "correctAnswer": "A collection of old Nordic stamps",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Min samling av gamla nordiska frimärken' = my collection of old Nordic stamps."
+    },
+    {
+      "id": "sv-u4-l3-q7",
+      "type": "fill_blank",
+      "prompt": "'Does anyone have any ___?' A polite way to end a talk.",
+      "phrase": "",
+      "sentence": "Har någon några ___?",
+      "missingWord": "frågor",
+      "options": [
+        "frågor",
+        "pennor",
+        "suddgummin",
+        "pengar"
+      ],
+      "correctAnswer": "frågor",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Frågor = questions. Ending with questions invites the class to join in."
+    },
+    {
+      "id": "sv-u4-l3-q8",
+      "type": "matching",
+      "prompt": "Match each part of a talk with what you do:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Hälsa och inleda",
+          "english": "Say hello and name your topic"
+        },
+        {
+          "native": "Beskriva och visa",
+          "english": "Go through the details using keywords"
+        },
+        {
+          "native": "Sammanfatta",
+          "english": "Wrap up in a sentence or two"
+        },
+        {
+          "native": "Tacka och svara",
+          "english": "Say thank you and take questions"
+        }
+      ],
+      "explanation": "Greet and introduce, describe and show, sum up, thank and take questions."
+    }
+  ]
+}

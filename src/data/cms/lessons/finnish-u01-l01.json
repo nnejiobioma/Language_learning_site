@@ -1,0 +1,406 @@
+{
+  "language": "finnish",
+  "unit": "fi-unit-1",
+  "order": 1,
+  "id": "fi-u1-l01-alphabet",
+  "title": "Lesson 1: The Finnish Alphabet & Sounds",
+  "description": "Master Finnish letters, special vowels (Ä, Ö, Å, Y), letter sounds, and vowel & consonant lengths.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "fi-l01-q1",
+      "type": "multiple_choice",
+      "prompt": "How many letters are in the standard Finnish alphabet (including Å, Ä, and Ö)?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "29",
+        "26",
+        "24",
+        "32"
+      ],
+      "correctAnswer": "29",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "The Finnish alphabet has 29 letters: 26 standard Latin letters plus Å, Ä, and Ö."
+    },
+    {
+      "id": "fi-l01-q2",
+      "type": "multiple_choice",
+      "prompt": "How is the Finnish letter 'J' pronounced?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Always like 'y' in 'yes'",
+        "Like 'j' in 'jump'",
+        "Like 'h' in 'hat'",
+        "Like 'sh' in 'ship'"
+      ],
+      "correctAnswer": "Always like 'y' in 'yes'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "In Finnish, 'j' is always pronounced like the English 'y' in 'yes' (e.g. 'juna' sounds like 'yoo-nah')."
+    },
+    {
+      "id": "fi-l01-q3",
+      "type": "matching",
+      "prompt": "Match the special Finnish vowels to their pronunciation sounds:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Ä (ä)",
+          "english": "Like 'a' in 'cat'"
+        },
+        {
+          "native": "Ö (ö)",
+          "english": "Like 'u' in British 'fur'"
+        },
+        {
+          "native": "Y (y)",
+          "english": "Like German 'ü' (say 'ee' with rounded lips)"
+        },
+        {
+          "native": "Å (å)",
+          "english": "Like Finnish 'o'; only in Swedish names"
+        }
+      ],
+      "explanation": "Ä, Ö and Y are real Finnish vowels. Å is only used in Swedish names and sounds like o."
+    },
+    {
+      "id": "fi-l01-q4",
+      "type": "audio_listen",
+      "prompt": "Listen to the word 'Äiti' (mother). What special Finnish letter does it start with?",
+      "phrase": "Äiti",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Ä",
+        "A",
+        "O",
+        "Ö"
+      ],
+      "correctAnswer": "Ä",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Äiti' (mother) starts with the front vowel Ä, pronounced like 'a' in 'cat'."
+    },
+    {
+      "id": "fi-l01-q5",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Sanan 'kissa' ensimmäinen kirjain on ___.",
+      "missingWord": "K",
+      "options": [
+        "K",
+        "S",
+        "M",
+        "T"
+      ],
+      "correctAnswer": "K",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "The word 'kissa' (cat) begins with the letter K."
+    },
+    {
+      "id": "fi-l01-q6",
+      "type": "multiple_choice",
+      "prompt": "What happens when a Finnish vowel is written double (e.g. 'aa', 'uu', 'ii')?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "It is held twice as long and can change the word's meaning",
+        "It becomes silent",
+        "It is pronounced with a higher pitch only",
+        "It turns into an English sound"
+      ],
+      "correctAnswer": "It is held twice as long and can change the word's meaning",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Double vowels (kaksoisvokaalit) are held twice as long. Compare 'tuli' (fire) vs 'tuuli' (wind)!"
+    },
+    {
+      "id": "fi-l01-q7",
+      "type": "matching",
+      "prompt": "Match words that differ only by vowel length (single vs double vowel):",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Tuli",
+          "english": "Fire (short 'u')"
+        },
+        {
+          "native": "Tuuli",
+          "english": "Wind (long 'uu')"
+        },
+        {
+          "native": "Muta",
+          "english": "Mud (short 'u')"
+        },
+        {
+          "native": "Muuta",
+          "english": "Other / something else (long 'uu')"
+        }
+      ],
+      "explanation": "A long vowel changes the word: tuli (fire) vs tuuli (wind), muta (mud) vs muuta (other)."
+    },
+    {
+      "id": "fi-l01-q8",
+      "type": "audio_listen",
+      "prompt": "Listen to the word 'Yö' (night). What two special vowels make up this word?",
+      "phrase": "Yö",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Y and Ö",
+        "I and O",
+        "U and Ä",
+        "Y and A"
+      ],
+      "correctAnswer": "Y and Ö",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Yö' means 'night' in Finnish, composed of the two front vowels Y and Ö."
+    },
+    {
+      "id": "fi-l01-q9",
+      "type": "multiple_choice",
+      "prompt": "What happens with double consonants (e.g., 'kk', 'pp', 'tt') in Finnish?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "There is a short pause / stop before release",
+        "One letter is silent",
+        "The consonant becomes soft",
+        "It is skipped completely"
+      ],
+      "correctAnswer": "There is a short pause / stop before release",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Double consonants have a distinct stop: 'kuka' (who) vs 'kukka' (flower)."
+    },
+    {
+      "id": "fi-l01-q10",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Sana 'yö' tarkoittaa ___.",
+      "missingWord": "night",
+      "options": [
+        "night",
+        "day",
+        "sun",
+        "water"
+      ],
+      "correctAnswer": "night",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Yö' is the Finnish word for night."
+    },
+    {
+      "id": "fi-l01-q11",
+      "type": "matching",
+      "prompt": "Match Finnish letters with example words:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "J -> Juna",
+          "english": "Train (starts with J)"
+        },
+        {
+          "native": "K -> Kissa",
+          "english": "Cat (starts with K)"
+        },
+        {
+          "native": "P -> Pöllö",
+          "english": "Owl (starts with P)"
+        },
+        {
+          "native": "S -> Suomi",
+          "english": "Finland (starts with S)"
+        }
+      ],
+      "explanation": "Each word starts with its letter: Juna (train), Kissa (cat), Pöllö (owl), Suomi (Finland). J sounds like English 'y'."
+    },
+    {
+      "id": "fi-l01-q12",
+      "type": "audio_listen",
+      "prompt": "Listen to the country name 'Suomi'. How is the letter 'S' pronounced?",
+      "phrase": "Suomi",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Sharp voiceless 's' (never 'z')",
+        "Voiced 'z' like 'buzz'",
+        "Like 'sh' in 'shoe'",
+        "Silent 's'"
+      ],
+      "correctAnswer": "Sharp voiceless 's' (never 'z')",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Finnish 's' is always crisp and voiceless, never buzzing like English 'z'."
+    },
+    {
+      "id": "fi-l01-q13",
+      "type": "multiple_choice",
+      "prompt": "Which of these vowels are back vowels in Finnish vowel harmony?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "A, O, U",
+        "Ä, Ö, Y",
+        "E, I",
+        "Å, B, C"
+      ],
+      "correctAnswer": "A, O, U",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "A, O, and U are back vowels, while Ä, Ö, and Y are front vowels. E and I are neutral."
+    },
+    {
+      "id": "fi-l01-q14",
+      "type": "matching",
+      "prompt": "Match the vowel types in Finnish vowel harmony:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "A, O, U",
+          "english": "Back vowels"
+        },
+        {
+          "native": "Ä, Ö, Y",
+          "english": "Front vowels"
+        },
+        {
+          "native": "E, I",
+          "english": "Neutral vowels"
+        },
+        {
+          "native": "talo + -ssa/-ssä",
+          "english": "talossa (back-vowel word takes -ssa)"
+        }
+      ],
+      "explanation": "Vowel harmony: a word with back vowels takes back-vowel endings (talossa), one with front vowels takes front-vowel endings (kylässä). E and I go with either."
+    },
+    {
+      "id": "fi-l01-q15",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Pöllö tarkoittaa ___.",
+      "missingWord": "owl",
+      "options": [
+        "owl",
+        "bear",
+        "wolf",
+        "dog"
+      ],
+      "correctAnswer": "owl",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Pöllö' (owl) is a great example of the front rounded vowel Ö."
+    },
+    {
+      "id": "fi-l01-q16",
+      "type": "audio_listen",
+      "prompt": "Listen to the word 'Pöllö' (owl). Which vowel repeats twice?",
+      "phrase": "Pöllö",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Ö",
+        "O",
+        "Ä",
+        "U"
+      ],
+      "correctAnswer": "Ö",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Pöllö' contains two 'ö' sounds."
+    },
+    {
+      "id": "fi-l01-q17",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'This is the Finnish alphabet.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Tämä",
+        "on",
+        "suomen",
+        "aakkosto."
+      ],
+      "correctTokens": [
+        "Tämä",
+        "on",
+        "suomen",
+        "aakkosto."
+      ],
+      "pairs": [],
+      "explanation": "'Aakkosto' or 'aakkoset' = alphabet. Suomen = of Finnish (genitive)."
+    },
+    {
+      "id": "fi-l01-q18",
+      "type": "multiple_choice",
+      "prompt": "In Finnish, is every letter pronounced consistently as written (phonetic orthography)?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Yes, Finnish is almost completely phonetic",
+        "No, letters are usually silent",
+        "Only vowels are pronounced",
+        "It changes unpredictably"
+      ],
+      "correctAnswer": "Yes, Finnish is almost completely phonetic",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Finnish has one of the most transparent phonetic spelling systems in the world: you read each letter almost exactly as it is written!"
+    }
+  ]
+}

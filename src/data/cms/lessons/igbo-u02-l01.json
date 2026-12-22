@@ -1,0 +1,456 @@
+{
+  "language": "igbo",
+  "unit": "ig-unit-2",
+  "order": 1,
+  "id": "ig-u2-l1",
+  "title": "Lesson 1: Ekele Oge Dị Iche Iche na Nsọpụrụ (Greetings & Etiquette)",
+  "description": "Learn traditional Igbo greetings for morning, afternoon, and night, alongside honorific terms of respect for elders.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "ig-u2-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "How do you say 'Good morning' in standard Igbo?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Ụtụtụ ọma",
+        "Ehihie ọma",
+        "Mgbede ọma",
+        "Ka chi foo"
+      ],
+      "correctAnswer": "Ụtụtụ ọma",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ụtụtụ' means morning, and 'ọma' means good. 'Ụtụtụ ọma' = Good morning."
+    },
+    {
+      "id": "ig-u2-l1-q2",
+      "type": "matching",
+      "prompt": "Match time-of-day Igbo greetings with English meanings:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Ụtụtụ ọma",
+          "english": "Good morning"
+        },
+        {
+          "native": "Ehihie ọma",
+          "english": "Good afternoon"
+        },
+        {
+          "native": "Mgbede ọma",
+          "english": "Good evening"
+        },
+        {
+          "native": "Ka chi foo",
+          "english": "Good night / May dawn break favorably"
+        }
+      ],
+      "explanation": "Ọma = good: ụtụtụ ọma (morning), ehihie ọma (afternoon), mgbede ọma (evening). Ka chi foo = good night (may dawn come)."
+    },
+    {
+      "id": "ig-u2-l1-q3",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "When asking someone 'How are you?' in friendly conversation, you say: '___ kwanụ?'.",
+      "missingWord": "Kedụ",
+      "options": [
+        "Kedụ",
+        "Gịnị",
+        "Ebee",
+        "Olee"
+      ],
+      "correctAnswer": "Kedụ",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Kedụ?' or 'Kedụ kwanụ?' means 'How are you?'."
+    },
+    {
+      "id": "ig-u2-l1-q4",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'I am fine.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "A",
+        "dị",
+        "m",
+        "mma"
+      ],
+      "correctTokens": [
+        "A",
+        "dị",
+        "m",
+        "mma"
+      ],
+      "pairs": [],
+      "explanation": "A dị m mma = I am well (often written Adị m mma)."
+    },
+    {
+      "id": "ig-u2-l1-q5",
+      "type": "audio_listen",
+      "prompt": "Listen to the expression of gratitude. What does 'Daalụ nke ukwuu' mean?",
+      "phrase": "Daalụ nke ukwuu",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Thank you very much",
+        "Good afternoon to you",
+        "Please forgive me",
+        "You are welcome"
+      ],
+      "correctAnswer": "Thank you very much",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Daalụ' = thank you; 'nke ukwuu' = very much."
+    },
+    {
+      "id": "ig-u2-l1-q6",
+      "type": "multiple_choice",
+      "prompt": "Which respectful title is commonly used to address an elder brother or respected paternal uncle in many Igbo communities?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Deede",
+        "Dada",
+        "Nwa m",
+        "Ọgọ"
+      ],
+      "correctAnswer": "Deede",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Deede' is an affectionate and respectful honorific for an older brother, uncle, or respected male senior."
+    },
+    {
+      "id": "ig-u2-l1-q7",
+      "type": "matching",
+      "prompt": "Match honorific titles with their social roles:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Nnà anyị",
+          "english": "Our father / Respected patriarch"
+        },
+        {
+          "native": "Nnē anyị",
+          "english": "Our mother / Respected matriarch"
+        },
+        {
+          "native": "Dada",
+          "english": "Elder sister / Senior aunt"
+        },
+        {
+          "native": "Igwe / Eze",
+          "english": "Traditional King / Monarch"
+        }
+      ],
+      "explanation": "Respectful titles: Nnà anyị (our father), Nnē anyị (our mother), Dada (elder sister), Igwe/Eze (king)."
+    },
+    {
+      "id": "ig-u2-l1-q8",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "To say 'Please' when making a polite request, the Igbo word is '___'.",
+      "missingWord": "Biko",
+      "options": [
+        "Biko",
+        "Daalụ",
+        "Nnọọ",
+        "Ndo"
+      ],
+      "correctAnswer": "Biko",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Biko' is the standard polite word for 'please'."
+    },
+    {
+      "id": "ig-u2-l1-q9",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'Welcome to our house, my sibling.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Nnọọ",
+        "n'ụlọ",
+        "anyị,",
+        "nwanne",
+        "m"
+      ],
+      "correctTokens": [
+        "Nnọọ",
+        "n'ụlọ",
+        "anyị,",
+        "nwanne",
+        "m"
+      ],
+      "pairs": [],
+      "explanation": "Nnọọ = welcome, n'ụlọ anyị = to our house, nwanne m = my brother/sister."
+    },
+    {
+      "id": "ig-u2-l1-q10",
+      "type": "multiple_choice",
+      "prompt": "What does 'Imeela' mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Thank you / You have done well",
+        "Come here",
+        "Sit down",
+        "Goodbye"
+      ],
+      "correctAnswer": "Thank you / You have done well",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Imeela' (literally: you have done well) is a widely used expression of heartfelt gratitude."
+    },
+    {
+      "id": "ig-u2-l1-q11",
+      "type": "audio_listen",
+      "prompt": "Listen to the parting farewell. What does 'Ka ọ dị echi' mean?",
+      "phrase": "Ka ọ dị echi",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Until tomorrow / See you tomorrow",
+        "Good evening my friend",
+        "Wake up early",
+        "Safe journey home"
+      ],
+      "correctAnswer": "Until tomorrow / See you tomorrow",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ka ọ dị...' means 'until/goodbye'; 'echi' means tomorrow."
+    },
+    {
+      "id": "ig-u2-l1-q12",
+      "type": "matching",
+      "prompt": "Match parting phrases with English equivalents:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Ka ọ dị",
+          "english": "Goodbye / Until later"
+        },
+        {
+          "native": "Ije ọma",
+          "english": "Safe journey / Travel well"
+        },
+        {
+          "native": "Ka mesịa",
+          "english": "See you later"
+        },
+        {
+          "native": "Nwezie anwụrị",
+          "english": "Have joy / Have a pleasant day"
+        }
+      ],
+      "explanation": "Ka ọ dị (goodbye), ije ọma (safe journey), ka mesịa (see you later), nwezie anwụrị (enjoy yourself)."
+    },
+    {
+      "id": "ig-u2-l1-q13",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "When sympathizing with someone who sneezes or suffers a mishap, you say: '___' (Sorry / Sympathy).",
+      "missingWord": "Ndo",
+      "options": [
+        "Ndo",
+        "Biko",
+        "Daalụ",
+        "Ehee"
+      ],
+      "correctAnswer": "Ndo",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ndo' is the universal Igbo word for 'sorry' or condolence."
+    },
+    {
+      "id": "ig-u2-l1-q14",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'How are you doing?'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Kedụ",
+        "ka",
+        "ị",
+        "mere?"
+      ],
+      "correctTokens": [
+        "Kedụ",
+        "ka",
+        "ị",
+        "mere?"
+      ],
+      "pairs": [],
+      "explanation": "Kedụ ka ị mere? = How have you been?"
+    },
+    {
+      "id": "ig-u2-l1-q15",
+      "type": "multiple_choice",
+      "prompt": "What does 'Ndewoo' convey in general greeting?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Greetings / Well done / Welcome",
+        "Get out",
+        "Be quiet",
+        "Hurry up"
+      ],
+      "correctAnswer": "Greetings / Well done / Welcome",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ndewoo' is a warm, general greeting expressing respect and well-wishes."
+    },
+    {
+      "id": "ig-u2-l1-q16",
+      "type": "audio_listen",
+      "prompt": "Listen to the elder's greeting. What does 'Nnọọ nwa m' mean?",
+      "phrase": "Nnọọ nwa m",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Welcome, my child",
+        "Go home, my friend",
+        "Come eat, my son",
+        "Good morning, father"
+      ],
+      "correctAnswer": "Welcome, my child",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Nnọọ' = welcome; 'nwa m' = my child."
+    },
+    {
+      "id": "ig-u2-l1-q17",
+      "type": "multiple_choice",
+      "prompt": "How does a younger person traditionally show physical deference when greeting an elder in Igbo culture?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Bowing slightly or kneeling depending on community customs and using respectful two-handed gestures",
+        "Snapping fingers in their face",
+        "Looking over the elder's shoulder",
+        "Remaining seated while the elder stands"
+      ],
+      "correctAnswer": "Bowing slightly or kneeling depending on community customs and using respectful two-handed gestures",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Politeness in Igbo culture includes a slight bow, greeting with respectful posture, and using honorifics."
+    },
+    {
+      "id": "ig-u2-l1-q18",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "When someone says 'Ndewoo', a common polite reply is: 'Ehee, ___' (Yes, greetings to you too).",
+      "missingWord": "ndewo",
+      "options": [
+        "ndewo",
+        "biko",
+        "ndo",
+        "ije ọma"
+      ],
+      "correctAnswer": "ndewo",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ehee, ndewo' is the natural affirming response to 'Ndewoo'."
+    },
+    {
+      "id": "ig-u2-l1-q19",
+      "type": "multiple_choice",
+      "prompt": "What does 'Ụmụakwụkwọ, nọdụ ala' mean in a classroom?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Students, sit down!",
+        "Students, stand up!",
+        "Students, open your books!",
+        "Students, go outside!"
+      ],
+      "correctAnswer": "Students, sit down!",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ụmụakwụkwọ' = pupils/students; 'nọdụ ala' = sit down."
+    },
+    {
+      "id": "ig-u2-l1-q20",
+      "type": "matching",
+      "prompt": "Match conversational responses in Igbo:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Ọ dị mma",
+          "english": "It is good / Alright"
+        },
+        {
+          "native": "Eziokwu",
+          "english": "Truly / The truth"
+        },
+        {
+          "native": "Ee",
+          "english": "Yes"
+        },
+        {
+          "native": "Mba",
+          "english": "No"
+        }
+      ],
+      "explanation": "ọ dị mma (it’s fine), eziokwu (truly), ee (yes), mba (no)."
+    }
+  ]
+}

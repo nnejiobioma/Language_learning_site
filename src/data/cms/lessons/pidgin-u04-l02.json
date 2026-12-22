@@ -1,0 +1,433 @@
+{
+  "language": "pidgin",
+  "unit": "p-unit-4",
+  "order": 2,
+  "id": "p-u4-l2",
+  "title": "Lesson 2: Resultative & Benefactive Verbs (Do... Give/Kill)",
+  "description": "Explore benefactive 'Give' (doing an action for someone) and resultative verb constructions ('beat kill', 'cook give', 'talk make I hear').",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "p-u4-l2-q1",
+      "type": "multiple_choice",
+      "prompt": "In Nigerian Pidgin, what verb acts as the benefactive marker ('for someone / to someone')?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'Give' (e.g. 'Cook rice give am' = Cook rice for him)",
+        "'Send' only",
+        "'Dash' only",
+        "'To' like standard English"
+      ],
+      "correctAnswer": "'Give' (e.g. 'Cook rice give am' = Cook rice for him)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Benefactive SVCs use 'give' as a serial verb indicating the recipient or beneficiary of an action."
+    },
+    {
+      "id": "p-u4-l2-q2",
+      "type": "multiple_choice",
+      "prompt": "What does 'Buy bread give your sister' mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Purchase bread for your sister",
+        "Your sister should buy bread for you",
+        "Sell bread to your sister",
+        "Throw bread at your sister"
+      ],
+      "correctAnswer": "Purchase bread for your sister",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Buy [item] give [person]' is the benefactive serial structure."
+    },
+    {
+      "id": "p-u4-l2-q3",
+      "type": "multiple_choice",
+      "prompt": "What is a resultative verb construction in Pidgin?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "A verb sequence where the second verb expresses the outcome or result of the first ('beat am die', 'wipe am clean')",
+        "A sentence about examination results",
+        "A question about mathematics",
+        "A prayer for good fortune"
+      ],
+      "correctAnswer": "A verb sequence where the second verb expresses the outcome or result of the first ('beat am die', 'wipe am clean')",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "In resultative SVCs, the second verb encodes the state resulting from the primary action."
+    },
+    {
+      "id": "p-u4-l2-q4",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: 'Wash the plates _____ (clean) well-well.'",
+      "phrase": "",
+      "sentence": "Wash the plates ___ (clean) well-well.",
+      "missingWord": "clean",
+      "options": [
+        "clean",
+        "give",
+        "kill",
+        "come"
+      ],
+      "correctAnswer": "clean",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Wash [item] clean' expresses the resultant spotless state."
+    },
+    {
+      "id": "p-u4-l2-q5",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: 'Sing one sweet song _____ (for) our visitors.'",
+      "phrase": "",
+      "sentence": "Sing one sweet song ___ (for) our visitors.",
+      "missingWord": "give",
+      "options": [
+        "give",
+        "for-am",
+        "dash",
+        "to"
+      ],
+      "correctAnswer": "give",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Benefactive 'give' introduces the recipients: 'Sing song give our visitors'."
+    },
+    {
+      "id": "p-u4-l2-q6",
+      "type": "multiple_choice",
+      "prompt": "What does the expression 'Talk make I hear' mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'Speak up so that I can hear / Tell me your thoughts'",
+        "'Be quiet immediately'",
+        "'Go speak to a doctor'",
+        "'Listen to music alone'"
+      ],
+      "correctAnswer": "'Speak up so that I can hear / Tell me your thoughts'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Talk make I hear' invites clear communication or disclosure."
+    },
+    {
+      "id": "p-u4-l2-q7",
+      "type": "multiple_choice",
+      "prompt": "In the idiom 'Laughter wan kill me', what does the resultative verb 'kill' mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Intense, overwhelming figurative effect ('I am dying of laughter')",
+        "Actual physical murder",
+        "A medical disease",
+        "A joke about hunting"
+      ],
+      "correctAnswer": "Intense, overwhelming figurative effect ('I am dying of laughter')",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Kill' is used hyperbole to express overpowering emotion or exhaustion."
+    },
+    {
+      "id": "p-u4-l2-q8",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: 'Explain this lesson _____ (to/for) me.'",
+      "phrase": "",
+      "sentence": "Explain this lesson ___ (to/for) me.",
+      "missingWord": "give",
+      "options": [
+        "give",
+        "at",
+        "towards",
+        "send"
+      ],
+      "correctAnswer": "give",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Explain give me' = Explain to me / for my benefit."
+    },
+    {
+      "id": "p-u4-l2-q9",
+      "type": "multiple_choice",
+      "prompt": "What does 'Do am well' signify in advice?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Perform the task thoroughly and with high quality",
+        "Do it in a rush",
+        "Leave the job half-finished",
+        "Delegate the work to a stranger"
+      ],
+      "correctAnswer": "Perform the task thoroughly and with high quality",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Do am well' is universal counsel for meticulous craftsmanship."
+    },
+    {
+      "id": "p-u4-l2-q10",
+      "type": "multiple_choice",
+      "prompt": "How does standard literary Pidgin phrase: 'Follow the good example that our leader gave us'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'Follow the good example wey our leader give us'",
+        "'Follow leader gave'",
+        "'Walk like leader was'",
+        "'Copy leader by force'"
+      ],
+      "correctAnswer": "'Follow the good example wey our leader give us'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Standard relative clause: 'Follow the good example wey our leader give us'."
+    },
+    {
+      "id": "p-u4-l2-q11",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: 'Na my mama ___ me this bag.' (gave)",
+      "phrase": "",
+      "sentence": "Na my mama ___ me this bag.",
+      "missingWord": "give",
+      "options": [
+        "give",
+        "dash-am",
+        "handed",
+        "gived"
+      ],
+      "correctAnswer": "give",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Pidgin verbs don't change for the past: give = give or gave. Na my mama = it was my mother (focus)."
+    },
+    {
+      "id": "p-u4-l2-q12",
+      "type": "multiple_choice",
+      "prompt": "What does 'E shout make everybody hear' mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "He cried out loudly so that all within earshot would take notice",
+        "He whispered quietly in someone's ear",
+        "He wrote an email to everybody",
+        "He went to sleep"
+      ],
+      "correctAnswer": "He cried out loudly so that all within earshot would take notice",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Shout make [subject] hear' expresses purpose and audible result."
+    },
+    {
+      "id": "p-u4-l2-q13",
+      "type": "multiple_choice",
+      "prompt": "What does 'Tie the goat make e no run' mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Tether the goat so that it does not escape",
+        "Feed the goat grass",
+        "Sell the goat at the market",
+        "Chase the goat into the forest"
+      ],
+      "correctAnswer": "Tether the goat so that it does not escape",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Preventive purposive serial construction."
+    },
+    {
+      "id": "p-u4-l2-q14",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: 'Sweep the whole parlor _____ (clean).' ",
+      "phrase": "",
+      "sentence": "Sweep the whole parlor ___ (clean).",
+      "missingWord": "clean",
+      "options": [
+        "clean",
+        "give",
+        "finish",
+        "sweep"
+      ],
+      "correctAnswer": "clean",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Resultative state: 'Sweep... clean'."
+    },
+    {
+      "id": "p-u4-l2-q15",
+      "type": "scramble",
+      "prompt": "Arrange the words to say: 'Please cook good soup for your father.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "soup",
+        "good",
+        "father",
+        "Cook",
+        "your",
+        "give"
+      ],
+      "correctTokens": [
+        "Cook",
+        "good",
+        "soup",
+        "give",
+        "your",
+        "father"
+      ],
+      "pairs": [],
+      "explanation": "'Cook good soup give your father' uses benefactive 'give'."
+    },
+    {
+      "id": "p-u4-l2-q16",
+      "type": "scramble",
+      "prompt": "Arrange the words to say: 'Explain that matter so that we can understand.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "we",
+        "matter",
+        "sabi",
+        "Explain",
+        "make",
+        "dat"
+      ],
+      "correctTokens": [
+        "Explain",
+        "dat",
+        "matter",
+        "make",
+        "we",
+        "sabi"
+      ],
+      "pairs": [],
+      "explanation": "'Explain dat matter make we sabi' expresses purpose and outcome."
+    },
+    {
+      "id": "p-u4-l2-q17",
+      "type": "matching",
+      "prompt": "Match the Pidgin benefactive / resultative construction to its meaning:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Prepare a meal for him/her",
+          "english": "Cook give am"
+        },
+        {
+          "native": "Cleanse until spotless",
+          "english": "Wash clean"
+        },
+        {
+          "native": "Speak so I can understand",
+          "english": "Talk make I hear"
+        },
+        {
+          "native": "Fasten securely",
+          "english": "Tie strong"
+        }
+      ],
+      "explanation": "Primary benefactive and resultative pairings."
+    },
+    {
+      "id": "p-u4-l2-q18",
+      "type": "matching",
+      "prompt": "Match the idiom to its contextual meaning:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "I am extremely famished",
+          "english": "Hunger wan kill me"
+        },
+        {
+          "native": "I am exhausted from labor",
+          "english": "Work wan break my back"
+        },
+        {
+          "native": "Assist with their burden",
+          "english": "Help am carry load"
+        },
+        {
+          "native": "Disclose facts honestly",
+          "english": "Tell am the truth"
+        }
+      ],
+      "explanation": "Functional idiomatic usages."
+    },
+    {
+      "id": "p-u4-l2-q19",
+      "type": "audio_listen",
+      "prompt": "Listen to the audio text: 'Help your sister carry that heavy bag give your mama.' What is the full instruction?",
+      "phrase": "Help your sister carry that heavy bag give your mama.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Help your sister transport the heavy bag to your mother",
+        "Take your mother's bag and run away",
+        "Ask your sister to cook food for mama",
+        "Leave the heavy bag in the street"
+      ],
+      "correctAnswer": "Help your sister transport the heavy bag to your mother",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Multi-verb sequence: 'Help... carry... give mama'."
+    },
+    {
+      "id": "p-u4-l2-q20",
+      "type": "audio_listen",
+      "prompt": "Listen: 'The sweet story make all of us dey smile.' What was the effect of the story?",
+      "phrase": "The sweet story make all of us dey smile.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "The enjoyable story caused all of us to smile",
+        "The story made everyone cry with sorrow",
+        "Nobody paid attention to the speaker",
+        "The story was too difficult to understand"
+      ],
+      "correctAnswer": "The enjoyable story caused all of us to smile",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Causative SVC: 'make all of us de smile'."
+    }
+  ]
+}

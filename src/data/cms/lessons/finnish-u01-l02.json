@@ -1,0 +1,413 @@
+{
+  "language": "finnish",
+  "unit": "fi-unit-1",
+  "order": 2,
+  "id": "fi-u1-l02-numbers",
+  "title": "Lesson 2: Numbers & Counting",
+  "description": "Count from 0 to 14 and 100 in Finnish (nolla, yksi, kaksi, kolme…) and see how the teens are built.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "fi-l02-q1",
+      "type": "multiple_choice",
+      "prompt": "What is the Finnish word for the number 1?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Yksi",
+        "Kaksi",
+        "Kolme",
+        "Nolla"
+      ],
+      "correctAnswer": "Yksi",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Yksi' is the number one in Finnish."
+    },
+    {
+      "id": "fi-l02-q2",
+      "type": "matching",
+      "prompt": "Match the first numbers (0 to 3) in Finnish with English digits:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Nolla",
+          "english": "0 (Zero)"
+        },
+        {
+          "native": "Yksi",
+          "english": "1 (One)"
+        },
+        {
+          "native": "Kaksi",
+          "english": "2 (Two)"
+        },
+        {
+          "native": "Kolme",
+          "english": "3 (Three)"
+        }
+      ],
+      "explanation": "nolla (0), yksi (1), kaksi (2), kolme (3)."
+    },
+    {
+      "id": "fi-l02-q3",
+      "type": "audio_listen",
+      "prompt": "Listen to the audio. What number did you hear?",
+      "phrase": "Kaksi",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Two (2)",
+        "One (1)",
+        "Three (3)",
+        "Five (5)"
+      ],
+      "correctAnswer": "Two (2)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Kaksi' is two."
+    },
+    {
+      "id": "fi-l02-q4",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Yksi, kaksi, ___.",
+      "missingWord": "kolme",
+      "options": [
+        "kolme",
+        "nolla",
+        "kymmenen",
+        "kuusi"
+      ],
+      "correctAnswer": "kolme",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "One, two, three -> 'Yksi, kaksi, kolme'."
+    },
+    {
+      "id": "fi-l02-q5",
+      "type": "matching",
+      "prompt": "Match numbers 4 to 7 with their English values:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Neljä",
+          "english": "4 (Four)"
+        },
+        {
+          "native": "Viisi",
+          "english": "5 (Five)"
+        },
+        {
+          "native": "Kuusi",
+          "english": "6 (Six)"
+        },
+        {
+          "native": "Seitsemän",
+          "english": "7 (Seven)"
+        }
+      ],
+      "explanation": "neljä (4), viisi (5), kuusi (6), seitsemän (7)."
+    },
+    {
+      "id": "fi-l02-q6",
+      "type": "multiple_choice",
+      "prompt": "What interesting double meaning does the Finnish word 'kuusi' have?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "It means both the number 6 and 'spruce tree'",
+        "It means both 6 and 'cloud'",
+        "It means both 6 and 'water'",
+        "It has no other meaning"
+      ],
+      "correctAnswer": "It means both the number 6 and 'spruce tree'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Kuusi palaa' is a famous Finnish pun meaning 'the number six is burning', 'the spruce is on fire', or 'the spruce returns'!"
+    },
+    {
+      "id": "fi-l02-q7",
+      "type": "audio_listen",
+      "prompt": "Listen to the number. What does 'Viisi' mean?",
+      "phrase": "Viisi",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Five (5)",
+        "Four (4)",
+        "Seven (7)",
+        "Ten (10)"
+      ],
+      "correctAnswer": "Five (5)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Viisi' means 5."
+    },
+    {
+      "id": "fi-l02-q8",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Neljä, viisi, ___.",
+      "missingWord": "kuusi",
+      "options": [
+        "kuusi",
+        "yksi",
+        "nolla",
+        "sata"
+      ],
+      "correctAnswer": "kuusi",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Four, five, six -> 'Neljä, viisi, kuusi'."
+    },
+    {
+      "id": "fi-l02-q9",
+      "type": "matching",
+      "prompt": "Match numbers 8, 9, 10, and 100 with English:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Kahdeksan",
+          "english": "8 (Eight)"
+        },
+        {
+          "native": "Yhdeksän",
+          "english": "9 (Nine)"
+        },
+        {
+          "native": "Kymmenen",
+          "english": "10 (Ten)"
+        },
+        {
+          "native": "Sata",
+          "english": "100 (One hundred)"
+        }
+      ],
+      "explanation": "kahdeksan (8), yhdeksän (9), kymmenen (10), sata (100)."
+    },
+    {
+      "id": "fi-l02-q10",
+      "type": "multiple_choice",
+      "prompt": "One theory about 'kahdeksan' (8) and 'yhdeksän' (9) is that they mean…",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'two from ten' and 'one from ten'",
+        "'double four' and 'triple three'",
+        "'eight fingers' and 'nine fingers'",
+        "'many' and 'very many'"
+      ],
+      "correctAnswer": "'two from ten' and 'one from ten'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Linguists think kah- (two) and yh- (one) are in the words, with an old word for ten: 'two from ten' and 'one from ten'. It is a theory, not certain."
+    },
+    {
+      "id": "fi-l02-q11",
+      "type": "audio_listen",
+      "prompt": "Listen to the word. What number is 'Kymmenen'?",
+      "phrase": "Kymmenen",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "10 (Ten)",
+        "9 (Nine)",
+        "8 (Eight)",
+        "0 (Zero)"
+      ],
+      "correctAnswer": "10 (Ten)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Kymmenen' is ten."
+    },
+    {
+      "id": "fi-l02-q12",
+      "type": "scramble",
+      "prompt": "Put the numbers in order from 1 to 4:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "yksi",
+        "kaksi",
+        "kolme",
+        "neljä"
+      ],
+      "correctTokens": [
+        "yksi",
+        "kaksi",
+        "kolme",
+        "neljä"
+      ],
+      "pairs": [],
+      "explanation": "yksi (1), kaksi (2), kolme (3), neljä (4)."
+    },
+    {
+      "id": "fi-l02-q13",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Seitsemän, kahdeksan, yhdeksän, ___.",
+      "missingWord": "kymmenen",
+      "options": [
+        "kymmenen",
+        "nolla",
+        "viisi",
+        "kolme"
+      ],
+      "correctAnswer": "kymmenen",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "7, 8, 9, 10 -> 'Seitsemän, kahdeksan, yhdeksän, kymmenen'."
+    },
+    {
+      "id": "fi-l02-q14",
+      "type": "multiple_choice",
+      "prompt": "How do you say 'One coffee, please' in Finnish?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Yksi kahvi, kiitos",
+        "Kaksi teetä, kiitos",
+        "Kymmenen leipää",
+        "Nolla euroa"
+      ],
+      "correctAnswer": "Yksi kahvi, kiitos",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Yksi kahvi, kiitos' means 'One coffee, please'."
+    },
+    {
+      "id": "fi-l02-q15",
+      "type": "matching",
+      "prompt": "Match the Finnish numbers with their teen forms (adding -toista):",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Yksitoista",
+          "english": "11 (Eleven)"
+        },
+        {
+          "native": "Kaksitoista",
+          "english": "12 (Twelve)"
+        },
+        {
+          "native": "Kolmetoista",
+          "english": "13 (Thirteen)"
+        },
+        {
+          "native": "Neljätoista",
+          "english": "14 (Fourteen)"
+        }
+      ],
+      "explanation": "Teens add -toista ('of the second ten'): yksitoista (11), kaksitoista (12)…"
+    },
+    {
+      "id": "fi-l02-q16",
+      "type": "audio_listen",
+      "prompt": "Listen carefully. Which number is spoken?",
+      "phrase": "Seitsemän",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "7 (Seitsemän)",
+        "6 (Kuusi)",
+        "8 (Kahdeksan)",
+        "5 (Viisi)"
+      ],
+      "correctAnswer": "7 (Seitsemän)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Seitsemän' is the number 7."
+    },
+    {
+      "id": "fi-l02-q17",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Minulla on ___ euroa.",
+      "missingWord": "viisi",
+      "options": [
+        "viisi",
+        "viittä",
+        "viiden",
+        "viidessä"
+      ],
+      "correctAnswer": "viisi",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "After 'on', a number stays in its basic form and the noun is partitive: viisi euroa (five euros)."
+    },
+    {
+      "id": "fi-l02-q18",
+      "type": "scramble",
+      "prompt": "Count backwards from 5 to 1:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "viisi",
+        "neljä",
+        "kolme",
+        "kaksi",
+        "yksi"
+      ],
+      "correctTokens": [
+        "viisi",
+        "neljä",
+        "kolme",
+        "kaksi",
+        "yksi"
+      ],
+      "pairs": [],
+      "explanation": "viisi (5), neljä (4), kolme (3), kaksi (2), yksi (1)."
+    }
+  ]
+}

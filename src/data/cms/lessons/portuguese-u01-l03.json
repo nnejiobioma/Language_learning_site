@@ -1,0 +1,180 @@
+{
+  "language": "portuguese",
+  "unit": "pt-unit-0",
+  "order": 3,
+  "id": "pt-u0-l3",
+  "title": "Lesson 0.3: No Café (At the Café)",
+  "description": "Ordering, prices and polite requests in cafés and shops.",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "pt-u0-l3-q1",
+      "type": "multiple_choice",
+      "prompt": "In a Lisbon café, what do you get if you order 'uma bica'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "A small espresso",
+        "A large milky coffee in a glass",
+        "A small beer",
+        "A custard tart"
+      ],
+      "correctAnswer": "A small espresso",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Uma bica' is Lisbon's word for an espresso (in Porto, 'um cimbalino'). A milky coffee in a glass is 'um galão'; a custard tart is 'um pastel de nata'."
+    },
+    {
+      "id": "pt-u0-l3-q2",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Queria ___ pastel de nata, por favor.",
+      "missingWord": "um",
+      "options": [
+        "um",
+        "uma",
+        "umas",
+        "duas"
+      ],
+      "correctAnswer": "um",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Pastel' is masculine singular, so 'um pastel'. 'Queria…' (I would like…) is the polite way to order."
+    },
+    {
+      "id": "pt-u0-l3-q3",
+      "type": "matching",
+      "prompt": "Match each café word with its meaning:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "A conta",
+          "english": "The bill"
+        },
+        {
+          "native": "Um copo de água",
+          "english": "A glass of water"
+        },
+        {
+          "native": "Uma torrada",
+          "english": "Buttered toast"
+        },
+        {
+          "native": "Um galão",
+          "english": "A milky coffee in a glass"
+        }
+      ],
+      "explanation": "To ask for the bill, say 'A conta, por favor'."
+    },
+    {
+      "id": "pt-u0-l3-q4",
+      "type": "audio_listen",
+      "prompt": "Listen. How much is it?",
+      "phrase": "São dois euros e cinquenta cêntimos.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "€2.50",
+        "€2.15",
+        "€12.50",
+        "€2.05"
+      ],
+      "correctAnswer": "€2.50",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Dois euros e cinquenta (cêntimos)' = €2.50."
+    },
+    {
+      "id": "pt-u0-l3-q5",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'Can I pay by card?'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Posso",
+        "pagar",
+        "com",
+        "cartão?"
+      ],
+      "correctTokens": [
+        "Posso",
+        "pagar",
+        "com",
+        "cartão?"
+      ],
+      "pairs": [],
+      "explanation": "'Posso…?' = Can I…? 'Com cartão' = by card; 'em dinheiro' = in cash."
+    },
+    {
+      "id": "pt-u0-l3-q6",
+      "type": "multiple_choice",
+      "prompt": "Which request uses the polite 'queria' (I would like)?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Queria um quilo de maçãs, por favor.",
+        "Quero um quilo de maçãs.",
+        "Dê-me um quilo de maçãs.",
+        "Tem maçãs?"
+      ],
+      "correctAnswer": "Queria um quilo de maçãs, por favor.",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Queria' sounds softer and more polite than 'quero' (I want). It's the usual way to ask in shops and cafés."
+    },
+    {
+      "id": "pt-u0-l3-q7",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Quanto ___ este pão?",
+      "missingWord": "custa",
+      "options": [
+        "custa",
+        "custam",
+        "custo",
+        "custas"
+      ],
+      "correctAnswer": "custa",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Quanto custa…?' = How much is…? Use 'custam' for plural: 'Quanto custam as maçãs?'"
+    },
+    {
+      "id": "pt-u0-l3-q8",
+      "type": "multiple_choice",
+      "prompt": "At the till you hear 'Fatura com NIF?'. What does it mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Do you want your tax number on the receipt?",
+        "Do you want a bag?",
+        "Do you want to pay by card?",
+        "Do you have a loyalty card?"
+      ],
+      "correctAnswer": "Do you want your tax number on the receipt?",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Shops ask if you want your NIF (tax number) on the receipt. It helps with tax deductions, as you'll see in Unit 1."
+    }
+  ]
+}

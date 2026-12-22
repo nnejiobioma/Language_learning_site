@@ -1,0 +1,200 @@
+{
+  "language": "portuguese",
+  "unit": "pt-unit-2",
+  "order": 1,
+  "id": "pt-u1-l6",
+  "title": "Lesson 2.1: Procura de Emprego e Anúncios",
+  "description": "Reading job adverts and IEFP requirements. Saying what you must do with 'ter de' and 'dever'.",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "pt-u2-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "What is the IEFP in Portugal?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "The public employment and training service",
+        "The tax office",
+        "The immigration agency",
+        "The social security office"
+      ],
+      "correctAnswer": "The public employment and training service",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "The IEFP (Instituto do Emprego e Formação Profissional) helps people find work and offers training courses, including Portuguese for foreigners."
+    },
+    {
+      "id": "pt-u2-l1-q2",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Para concorrer a esta vaga de eletricista, o candidato ___ apresentar carteira profissional e certificado.",
+      "missingWord": "deve",
+      "options": [
+        "deve",
+        "devem",
+        "deves",
+        "devemos"
+      ],
+      "correctAnswer": "deve",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'O candidato deve apresentar…' = the candidate must provide… 'Dever' expresses obligation; with 'o candidato' (he) the form is 'deve'."
+    },
+    {
+      "id": "pt-u2-l1-q3",
+      "type": "scramble",
+      "prompt": "Put the words in order: ‘I sent my CV for the advert.’",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Eu",
+        "enviei",
+        "o",
+        "meu",
+        "currículo",
+        "para",
+        "o",
+        "anúncio."
+      ],
+      "correctTokens": [
+        "Eu",
+        "enviei",
+        "o",
+        "meu",
+        "currículo",
+        "para",
+        "o",
+        "anúncio."
+      ],
+      "pairs": [],
+      "explanation": "'Eu enviei o meu currículo para o anúncio.' 'Enviei' is the past tense of enviar (to send). Portuguese often uses 'o meu' (the my): o meu currículo."
+    },
+    {
+      "id": "pt-u2-l1-q4",
+      "type": "matching",
+      "prompt": "Match each phrase from a job advert with its meaning:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Disponibilidade imediata",
+          "english": "Can start right away"
+        },
+        {
+          "native": "Trabalho por turnos",
+          "english": "Shift work (morning, afternoon or night)"
+        },
+        {
+          "native": "Experiência comprovada",
+          "english": "Proven work experience"
+        },
+        {
+          "native": "Vencimento compatível",
+          "english": "Pay in line with the job"
+        }
+      ],
+      "explanation": "'Vencimento' and 'ordenado' both mean salary. 'Turnos' are shifts."
+    },
+    {
+      "id": "pt-u2-l1-q5",
+      "type": "multiple_choice",
+      "prompt": "Which sentence expresses an obligation with 'ter de' (to have to)?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Todos os funcionários têm de registar o ponto à entrada.",
+        "Os funcionários podem chegar a qualquer hora.",
+        "Talvez o diretor venha mais tarde.",
+        "Gostávamos de ter mais dias de férias."
+      ],
+      "correctAnswer": "Todos os funcionários têm de registar o ponto à entrada.",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ter de' + infinitive = to have to: 'têm de registar' = they have to clock in."
+    },
+    {
+      "id": "pt-u2-l1-q6",
+      "type": "audio_listen",
+      "prompt": "Listen to the call. Which job is it about?",
+      "phrase": "Estamos a contactá-lo do departamento de recursos humanos da cadeia hoteleira. Analisámos o seu perfil e gostaríamos de agendar uma entrevista para rececionista.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Hotel receptionist",
+        "Restaurant waiter",
+        "Hotel cleaner",
+        "Shop assistant"
+      ],
+      "correctAnswer": "Hotel receptionist",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Cadeia hoteleira' = hotel chain; 'uma entrevista para rececionista' = an interview for receptionist."
+    },
+    {
+      "id": "pt-u2-l1-q7",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Nós ___ cumprir o regulamento interno da empresa.",
+      "missingWord": "temos de",
+      "options": [
+        "temos de",
+        "temos",
+        "vamos de",
+        "somos de"
+      ],
+      "correctAnswer": "temos de",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ter de' + infinitive = to have to: nós temos de cumprir. 'Temos que' is also very common in speech."
+    },
+    {
+      "id": "pt-u2-l1-q8",
+      "type": "matching",
+      "prompt": "Match each job with its sector:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Empregado de mesa",
+          "english": "Restauração e Catering"
+        },
+        {
+          "native": "Operador de empilhador",
+          "english": "Logística e Armazenagem"
+        },
+        {
+          "native": "Pedreiro / Trolha",
+          "english": "Construção Civil e Obras"
+        },
+        {
+          "native": "Auxiliar de geriatria",
+          "english": "Apoio a Lares e Terceira Idade"
+        }
+      ],
+      "explanation": "'Empregado de mesa' = waiter; 'pedreiro' = bricklayer; 'auxiliar de geriatria' = care assistant for older people."
+    }
+  ]
+}

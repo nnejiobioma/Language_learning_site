@@ -1,0 +1,464 @@
+{
+  "language": "hausa",
+  "unit": "ha-unit-12",
+  "order": 1,
+  "id": "ha-u12-l1",
+  "title": "Lesson 1: Tarihi da Ka'idojin Rubutun Ajami (Ajami Paleography & Orthography)",
+  "description": "Explore centuries of indigenous Hausa literary tradition written in Ajami, letter modifications for ɓ, ɗ, ƙ, and text transcription.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "ha-u12-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "What is the historical 'Ajami' script used in Northern Nigeria?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Writing the Hausa language using modified Arabic script",
+        "An ancient Egyptian hieroglyphic script",
+        "A Latin shorthand system invented by colonial officers",
+        "A pictographic wall-painting code"
+      ],
+      "correctAnswer": "Writing the Hausa language using modified Arabic script",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Ajami refers to writing indigenous African languages (such as Hausa, Fula, and Wolof) using adapted Arabic characters."
+    },
+    {
+      "id": "ha-u12-l1-q2",
+      "type": "matching",
+      "prompt": "Match the writing systems of the Hausa language with their historical contexts:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Rubutun Ajami",
+          "english": "Arabic-derived script (pre-colonial to present, religious & literary poetry)"
+        },
+        {
+          "native": "Rubutun Boko",
+          "english": "Latin-based script (introduced early 20th century, official national orthography)"
+        },
+        {
+          "native": "Waka a Ajami",
+          "english": "Classical manuscripts and scholarly poetic commentaries in Ajami"
+        },
+        {
+          "native": "Takardar kudi",
+          "english": "Nigerian Naira notes featuring Ajami script for vernacular financial inclusion"
+        }
+      ],
+      "explanation": "Ajami (Arabic-based) is the older script, used for religious and poetic writing; Boko (Latin-based) came with colonial schooling and is now the official spelling."
+    },
+    {
+      "id": "ha-u12-l1-q3",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Because standard Arabic lacks consonants like 'ɓ', 'ɗ', and 'ts', Hausa scribes modified characters by adding ___.",
+      "missingWord": "dots (nuqta)",
+      "options": [
+        "dots (nuqta)",
+        "vowels",
+        "circles",
+        "hyphens"
+      ],
+      "correctAnswer": "dots (nuqta)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Scribes systematically added extra diacritic dots (e.g. 3 dots above or beneath letters) to represent unique Hausa phonemes."
+    },
+    {
+      "id": "ha-u12-l1-q4",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'Ajami is an old script in Hausaland.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Ajami",
+        "tsohon",
+        "rubutu",
+        "ne",
+        "a",
+        "kasar",
+        "Hausa"
+      ],
+      "correctTokens": [
+        "Ajami",
+        "tsohon",
+        "rubutu",
+        "ne",
+        "a",
+        "kasar",
+        "Hausa"
+      ],
+      "pairs": [],
+      "explanation": "Ajami tsohon rubutu ne = Ajami is an old writing, a ƙasar Hausa = in Hausaland."
+    },
+    {
+      "id": "ha-u12-l1-q5",
+      "type": "audio_listen",
+      "prompt": "Listen to the historical fact. Who were Danmasani and Danmarina?",
+      "phrase": "Wali Danmasani da Danmarina sun rubuta kasidu a Ajami",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Renowned 17th-century Katsina scholars and poets who wrote in Ajami",
+        "Colonial administrators in Zaria",
+        "Traditional drum makers of Kano",
+        "Merchant traders from the Sahara"
+      ],
+      "correctAnswer": "Renowned 17th-century Katsina scholars and poets who wrote in Ajami",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Wali Danmasani and Danmarina were pioneer 17th-century scholars in Katsina who composed foundational poetry in Ajami."
+    },
+    {
+      "id": "ha-u12-l1-q6",
+      "type": "multiple_choice",
+      "prompt": "In which direction is Hausa Ajami script read and written?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Right to left (Dama zuwa hagu)",
+        "Left to right (Hagu zuwa dama)",
+        "Top to bottom vertically",
+        "Bottom to top"
+      ],
+      "correctAnswer": "Right to left (Dama zuwa hagu)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Like the Arabic script from which it derives, Ajami is written and read from right to left (Dama zuwa hagu)."
+    },
+    {
+      "id": "ha-u12-l1-q7",
+      "type": "matching",
+      "prompt": "Match how Hausa vowels are represented in Ajami manuscripts:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Fatha (Wasali a sama)",
+          "english": "Short vowel 'a'"
+        },
+        {
+          "native": "Kasra (Wasali a kasa)",
+          "english": "Short vowel 'i'"
+        },
+        {
+          "native": "Damma (Lankwasa a sama)",
+          "english": "Short vowel 'u'"
+        },
+        {
+          "native": "Imala (Digon karkata)",
+          "english": "Vowel 'e' or 'o' (vowel tilting)"
+        }
+      ],
+      "explanation": "Arabic vowel marks are reused: a stroke above for a, below for i, a curl above for u, and an extra mark for e and o, which Arabic lacks."
+    },
+    {
+      "id": "ha-u12-l1-q8",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "The Latin-based orthography implemented in the early 20th century in Nigeria is formally known as '___'.",
+      "missingWord": "Boko",
+      "options": [
+        "Boko",
+        "Ajami",
+        "Naskh",
+        "Thuluth"
+      ],
+      "correctAnswer": "Boko",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Boko' designates western/Latin script education and orthography in Hausa."
+    },
+    {
+      "id": "ha-u12-l1-q9",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'Scholars read Ajami manuscripts.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Malamai",
+        "suna",
+        "karanta",
+        "rubutun",
+        "Ajami"
+      ],
+      "correctTokens": [
+        "Malamai",
+        "suna",
+        "karanta",
+        "rubutun",
+        "Ajami"
+      ],
+      "pairs": [],
+      "explanation": "Malamai = scholars, suna karanta = are reading, rubutun Ajami = Ajami writings."
+    },
+    {
+      "id": "ha-u12-l1-q10",
+      "type": "multiple_choice",
+      "prompt": "Why was Ajami preserved on Nigerian currency (Naira banknotes)?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "So that people who read Ajami but not Boko can read the value",
+        "Because Ajami is Nigeria’s only official script",
+        "Because the notes are printed abroad",
+        "Because Boko did not exist when the Naira began"
+      ],
+      "correctAnswer": "So that people who read Ajami but not Boko can read the value",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Naira notes show the value in Ajami so that people literate in Ajami, but not in the Latin script, can read them."
+    },
+    {
+      "id": "ha-u12-l1-q11",
+      "type": "audio_listen",
+      "prompt": "Listen to the statement. What does it say about Ajami?",
+      "phrase": "Rubutun Ajami babban gado ne na ilimin gargajiya",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Ajami is a great heritage of traditional learning",
+        "Ajami was replaced by Boko in all writing",
+        "Ajami is used only for writing Arabic",
+        "Ajami is a recent invention"
+      ],
+      "correctAnswer": "Ajami is a great heritage of traditional learning",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Babban gado = great heritage, ilimin gargajiya = traditional learning."
+    },
+    {
+      "id": "ha-u12-l1-q12",
+      "type": "matching",
+      "prompt": "Match Hausa phonemes with their Ajami orthographic representations:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Ƙ (ejective)",
+          "english": "Represented using the Arabic Qaf (ق)"
+        },
+        {
+          "native": "Ts (ejective sibilant)",
+          "english": "Represented using Arabic Ta or Sad with added diacritics"
+        },
+        {
+          "native": "G (voiced velar plosive)",
+          "english": "Represented using Kaf with three dots or Jim variants"
+        },
+        {
+          "native": "C (voiceless palatal)",
+          "english": "Represented using Jim (ج) or Shin (ش) modified"
+        }
+      ],
+      "explanation": "Hausa sounds missing from Arabic are written with familiar letters plus extra dots: ƙ with qaf, ts with ṭa/ṣad, g with a dotted kaf."
+    },
+    {
+      "id": "ha-u12-l1-q13",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "The calligraphic style most commonly used in West African and Hausa Ajami manuscripts is the ___ script.",
+      "missingWord": "Maghribi",
+      "options": [
+        "Maghribi",
+        "Kufic",
+        "Diwani",
+        "Nastaliq"
+      ],
+      "correctAnswer": "Maghribi",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "West African Ajami and Quranic manuscripts predominantly employ variants of the Maghribi / Sudani calligraphic hand."
+    },
+    {
+      "id": "ha-u12-l1-q14",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'There are written poems in Ajami.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Akwai",
+        "rubuce-rubucen",
+        "wakoki",
+        "a",
+        "Ajami"
+      ],
+      "correctTokens": [
+        "Akwai",
+        "rubuce-rubucen",
+        "wakoki",
+        "a",
+        "Ajami"
+      ],
+      "pairs": [],
+      "explanation": "Akwai = there are, rubuce-rubucen waƙoƙi = written poems, a Ajami = in Ajami."
+    },
+    {
+      "id": "ha-u12-l1-q15",
+      "type": "multiple_choice",
+      "prompt": "What is the primary academic benefit of transcribing historical Ajami texts into Boko?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "It makes old texts readable to people who only read Boko",
+        "It removes the need to keep the manuscripts",
+        "It shows that Hausa grammar comes from Arabic",
+        "It updates the meaning of the old poems"
+      ],
+      "correctAnswer": "It makes old texts readable to people who only read Boko",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Transcribing into Boko opens centuries of Ajami writing to readers and researchers who only know the Latin script."
+    },
+    {
+      "id": "ha-u12-l1-q16",
+      "type": "audio_listen",
+      "prompt": "Listen to the genre title. What kind of Ajami poem is this?",
+      "phrase": "Waƙar Yabon Ubangiji",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "A poem in praise of God Almighty",
+        "A wedding song for youth",
+        "A warrior war chant",
+        "A song about horse riding"
+      ],
+      "correctAnswer": "A poem in praise of God Almighty",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Waƙa = poem/song, yabo = praise, Ubangiji = the Lord."
+    },
+    {
+      "id": "ha-u12-l1-q17",
+      "type": "multiple_choice",
+      "prompt": "What is an inkhorn or traditional ink called in northern manuscript culture?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Tadawa (Ink)",
+        "Alkalami (Reed pen)",
+        "Takarda (Paper)",
+        "Alli (Chalk)"
+      ],
+      "correctAnswer": "Tadawa (Ink)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Tadawa' is traditional soot/gum ink used by scholars; 'alkalami' is the reed pen."
+    },
+    {
+      "id": "ha-u12-l1-q18",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "The wooden slate used by traditional students to practice writing Ajami is called '___'.",
+      "missingWord": "Allo",
+      "options": [
+        "Allo",
+        "Tebur",
+        "Kujera",
+        "Daki"
+      ],
+      "correctAnswer": "Allo",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Allo' is the wooden tablet (slate) used by pupils to write and wash away daily texts."
+    },
+    {
+      "id": "ha-u12-l1-q19",
+      "type": "multiple_choice",
+      "prompt": "Which 19th-century female scholar, daughter of Usman dan Fodio, composed prolific poetry in Hausa Ajami, Fula, and Arabic?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Nana Asma'u",
+        "Queen Amina",
+        "Daurama",
+        "Bayajidda"
+      ],
+      "correctAnswer": "Nana Asma'u",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Nana Asma'u (1793–1864), daughter of Usman ɗan Fodio, wrote poetry in Fulfulde, Hausa and Arabic."
+    },
+    {
+      "id": "ha-u12-l1-q20",
+      "type": "matching",
+      "prompt": "Match paleographic terminology used in Hausa manuscript studies:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Allo",
+          "english": "Wooden study tablet"
+        },
+        {
+          "native": "Tadawa",
+          "english": "Soot-based writing ink"
+        },
+        {
+          "native": "Alkalami",
+          "english": "Carved reed writing pen"
+        },
+        {
+          "native": "Fassara",
+          "english": "Translation / Exegesis"
+        }
+      ],
+      "explanation": "allo (wooden slate), tawada (ink), alƙalami (reed pen), fassara (translation)."
+    }
+  ]
+}

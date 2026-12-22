@@ -1,0 +1,237 @@
+{
+  "language": "finnish",
+  "unit": "fi-unit-8",
+  "order": 5,
+  "id": "fi-u8-review",
+  "title": "Unit 8 Review: Academic & Professional Discourse Checkpoint",
+  "description": "Checkpoint reviewing the Finnish nominal style (substantiivityyli), advanced participles, macroeconomics, and academic debate.",
+  "xp": 50,
+  "questions": [
+    {
+      "id": "fi-u8-rev-q1",
+      "type": "multiple_choice",
+      "prompt": "What characterizes the academic 'nominal style' (substantiivityyli) in Finnish?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Replacing verbal clauses with derivative verbal nouns ending in '-minen'",
+        "Using only short simple sentences",
+        "Avoiding all adjective modifiers",
+        "Writing purely in slang contractions"
+      ],
+      "correctAnswer": "Replacing verbal clauses with derivative verbal nouns ending in '-minen'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Nominal style compacts verbal clauses into nouns: 'päätetään' -> 'päätöksen tekeminen'."
+    },
+    {
+      "id": "fi-u8-rev-q2",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Tutkimuksen keskeinen ___ perustuu laajaan empiiriseen aineistoon.",
+      "missingWord": "johtopäätös",
+      "options": [
+        "johtopäätös",
+        "aloitus",
+        "syy",
+        "lehti"
+      ],
+      "correctAnswer": "johtopäätös",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Johtopäätös' means conclusion or deduction in scientific discourse."
+    },
+    {
+      "id": "fi-u8-rev-q3",
+      "type": "matching",
+      "prompt": "Match advanced participial modifiers with English:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Kasvava talous",
+          "english": "Growing economy (1st participle active)"
+        },
+        {
+          "native": "Hyväksytty lakiesitys",
+          "english": "Approved legislative bill (2nd participle passive)"
+        },
+        {
+          "native": "Tuleva kehitys",
+          "english": "Upcoming / future development"
+        },
+        {
+          "native": "Vaadittava pätevyys",
+          "english": "Required qualification (participle of necessity)"
+        }
+      ],
+      "explanation": "kasvava (growing, active), hyväksytty (approved, passive), tuleva (coming), vaadittava (that must be required)."
+    },
+    {
+      "id": "fi-u8-rev-q4",
+      "type": "multiple_choice",
+      "prompt": "What does 'bruttokansantuote' (BKT) signify in economics?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Gross Domestic Product (GDP)",
+        "Consumer price index",
+        "Annual inflation rate",
+        "National trade balance"
+      ],
+      "correctAnswer": "Gross Domestic Product (GDP)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "BKT (bruttokansantuote) is GDP in Finnish."
+    },
+    {
+      "id": "fi-u8-rev-q5",
+      "type": "scramble",
+      "prompt": "Assemble: 'The goal of carbon neutrality requires systemic change'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Hiilineutraaliustavoite",
+        "vaatii",
+        "systeemistä",
+        "muutosta",
+        "nopeaa"
+      ],
+      "correctTokens": [
+        "Hiilineutraaliustavoite",
+        "vaatii",
+        "systeemistä",
+        "muutosta"
+      ],
+      "pairs": [],
+      "explanation": "'Vaatia' governs partitive: 'vaatii systeemistä muutosta'."
+    },
+    {
+      "id": "fi-u8-rev-q6",
+      "type": "audio_listen",
+      "prompt": "Listen to the macro-analysis statement and select what it means:",
+      "phrase": "Tilastokeskuksen julkaisemien lukujen valossa talouskasvu hidastuu",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "In light of figures published by Statistics Finland, economic growth is slowing down",
+        "Consumer spending rose sharply last quarter",
+        "Inflation will drop to zero next month",
+        "Foreign investments set an all-time record"
+      ],
+      "correctAnswer": "In light of figures published by Statistics Finland, economic growth is slowing down",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Tilastokeskuksen julkaisemien lukujen valossa' = In light of figures published by Statistics Finland."
+    },
+    {
+      "id": "fi-u8-rev-q7",
+      "type": "matching",
+      "prompt": "Match debate and rhetoric phrases with English:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Siitä huolimatta, että...",
+          "english": "Notwithstanding the fact that..."
+        },
+        {
+          "native": "Päinvastoin kuin väitetään...",
+          "english": "Contrary to what is claimed..."
+        },
+        {
+          "native": "On syytä korostaa, että...",
+          "english": "It is justified to emphasize that..."
+        },
+        {
+          "native": "Aineiston perusteella...",
+          "english": "On the basis of the data..."
+        }
+      ],
+      "explanation": "Formal debate phrases for conceding, contradicting, emphasising and citing evidence."
+    },
+    {
+      "id": "fi-u8-rev-q8",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Korrelaatio ei välttämättä todista suoraa ___.",
+      "missingWord": "syy-seuraussuhdetta",
+      "options": [
+        "syy-seuraussuhdetta",
+        "vaihtoehtoa",
+        "tulosta",
+        "tutkimusta"
+      ],
+      "correctAnswer": "syy-seuraussuhdetta",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Syy-seuraussuhde' is the scientific term for causal relationship (cause and effect)."
+    },
+    {
+      "id": "fi-u8-rev-q9",
+      "type": "multiple_choice",
+      "prompt": "What does 'kiertotalous' mean in modern sustainability discourse?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Circular economy",
+        "Free market economy",
+        "Planned economy",
+        "Barter trade"
+      ],
+      "correctAnswer": "Circular economy",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Kiertotalous' is the circular economy where resources are recycled and reused sustainably."
+    },
+    {
+      "id": "fi-u8-rev-q10",
+      "type": "scramble",
+      "prompt": "Assemble: 'The hypothesis was confirmed by the research results'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Hypoteesi",
+        "vahvistui",
+        "tutkimustulosten",
+        "myötä",
+        "heti"
+      ],
+      "correctTokens": [
+        "Hypoteesi",
+        "vahvistui",
+        "tutkimustulosten",
+        "myötä"
+      ],
+      "pairs": [],
+      "explanation": "'Tutkimustulosten myötä' = along with / as a result of the research results."
+    }
+  ]
+}

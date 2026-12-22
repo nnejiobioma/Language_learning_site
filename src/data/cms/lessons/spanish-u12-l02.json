@@ -1,0 +1,235 @@
+{
+  "language": "spanish",
+  "unit": "es-unit-12",
+  "order": 2,
+  "id": "es-u12-l2",
+  "title": "Lección 2: Oraciones Condicionales Reales (Si + Presente) y Pronósticos",
+  "description": "Domina las estructuras de causa-efecto real ('Si estudias, aprobarás'), los pronósticos meteorológicos e hipótesis futuras.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "es-u12-l2-q1",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Si mañana hace buen tiempo, nosotros ___ a la playa.",
+      "missingWord": "iremos",
+      "options": [
+        "iremos",
+        "iríamos",
+        "fuimos",
+        "vayamos"
+      ],
+      "correctAnswer": "iremos",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "En la condicional real (tipo 1): Si + presente de indicativo ('hace') -> futuro de indicativo ('iremos') o presente."
+    },
+    {
+      "id": "es-u12-l2-q2",
+      "type": "audio_listen",
+      "prompt": "Escucha el pronóstico meteorológico y selecciona la previsión climática:",
+      "phrase": "Si continúa bajando la temperatura esta noche, es muy probable que se produzcan heladas en la meseta central.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Heladas por el descenso de temperatura",
+        "Ola de calor sofocante",
+        "Cielos despejados y 35 grados",
+        "Inundaciones tropicales"
+      ],
+      "correctAnswer": "Heladas por el descenso de temperatura",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "El boletín advierte expresamente sobre la probabilidad de 'heladas en la meseta central'."
+    },
+    {
+      "id": "es-u12-l2-q3",
+      "type": "scramble",
+      "prompt": "Ordena las palabras para formar una oración condicional real:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Si",
+        "estudias",
+        "con",
+        "constancia,",
+        "aprobarás",
+        "el",
+        "examen."
+      ],
+      "correctTokens": [
+        "Si",
+        "estudias",
+        "con",
+        "constancia,",
+        "aprobarás",
+        "el",
+        "examen."
+      ],
+      "pairs": [],
+      "explanation": "Estructura de condición real: Si + presente de indicativo ('estudias') + futuro ('aprobarás')."
+    },
+    {
+      "id": "es-u12-l2-q4",
+      "type": "multiple_choice",
+      "prompt": "En español, ¿se puede poner el presente de subjuntivo inmediatamente después de 'Si' condicional ('Si tengas tiempo...')?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "No, es un error gramatical grave (el presente de subjuntivo nunca va con 'si')",
+        "Sí, es obligatorio en B1",
+        "Solo en España",
+        "Solo con verbos reflexivos"
+      ],
+      "correctAnswer": "No, es un error gramatical grave (el presente de subjuntivo nunca va con 'si')",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "En la norma culta del español, 'si' condicional NUNCA rige presente de subjuntivo; exige presente de indicativo o imperfecto de subjuntivo."
+    },
+    {
+      "id": "es-u12-l2-q5",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Nosotros ___ encantados de colaborar en vuestro proyecto benéfico.",
+      "missingWord": "estaríamos",
+      "options": [
+        "estaríamos",
+        "estaremos",
+        "estuvimos",
+        "estemos"
+      ],
+      "correctAnswer": "estaríamos",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Condicional simple de 'estar' para nosotros: 'estaríamos'."
+    },
+    {
+      "id": "es-u12-l2-q6",
+      "type": "matching",
+      "prompt": "Empareja los verbos irregulares de futuro y condicional con su infinitivo:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Valdría",
+          "english": "Valer"
+        },
+        {
+          "native": "Cabría",
+          "english": "Caber"
+        },
+        {
+          "native": "Habría",
+          "english": "Haber"
+        },
+        {
+          "native": "Saldría",
+          "english": "Salir"
+        }
+      ],
+      "explanation": "Raíces irregulares de futuro y condicional: valer → valdr-, caber → cabr-, haber → habr-, salir → saldr-. Ej.: 'No cabría otra solución'."
+    },
+    {
+      "id": "es-u12-l2-q7",
+      "type": "scramble",
+      "prompt": "Ordena las palabras para plantear una conjetura sobre la hora:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "¿Qué",
+        "hora",
+        "sería",
+        "cuando",
+        "empezó",
+        "la",
+        "película?"
+      ],
+      "correctTokens": [
+        "¿Qué",
+        "hora",
+        "sería",
+        "cuando",
+        "empezó",
+        "la",
+        "película?"
+      ],
+      "pairs": [],
+      "explanation": "Pregunta conjetural sobre el pasado usando el condicional simple."
+    },
+    {
+      "id": "es-u12-l2-q8",
+      "type": "multiple_choice",
+      "prompt": "¿Cuál es la respuesta adecuada para expresar una preferencia con condicional?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Preferiría tomar un café solo, si es posible.",
+        "Preferiré tomar un café solo, si es posible.",
+        "Prefería tomar un café solo, si es posible.",
+        "Prefiera tomar un café solo, si es posible."
+      ],
+      "correctAnswer": "Preferiría tomar un café solo, si es posible.",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Preferiría...' formula una inclinación o deseo atenuado de forma educada."
+    },
+    {
+      "id": "es-u12-l2-q9",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "¿Qué ___ tú si ganaras la lotería?",
+      "missingWord": "harías",
+      "options": [
+        "harías",
+        "haces",
+        "hiciste",
+        "harás"
+      ],
+      "correctAnswer": "harías",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "En la prótasis hipotética con imperfecto de subjuntivo ('ganaras'), la apódosis se construye con condicional simple ('harías')."
+    },
+    {
+      "id": "es-u12-l2-q10",
+      "type": "multiple_choice",
+      "prompt": "Completa la regla: 'El condicional simple de los verbos regulares conserva el infinitivo entero como raíz y añade las desinencias de...'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "El pretérito imperfecto de la 2ª y 3ª conjugación (-ía, -ías, -ía...)",
+        "El presente de indicativo",
+        "El pretérito indefinido",
+        "El participio"
+      ],
+      "correctAnswer": "El pretérito imperfecto de la 2ª y 3ª conjugación (-ía, -ías, -ía...)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Históricamente, el condicional procede del infinitivo + imperfecto del verbo haber (cantar + había -> cantaría)."
+    }
+  ]
+}

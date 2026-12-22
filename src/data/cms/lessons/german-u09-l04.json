@@ -1,0 +1,202 @@
+{
+  "language": "german",
+  "unit": "de-unit-9",
+  "order": 4,
+  "id": "de-u9-l4",
+  "title": "Lesson 9.4: Vorträge & Fachpräsentationen",
+  "description": "Akademische Vorträge strukturieren, Thesen vor Fachpublikum verteidigen, Diskussionsleitung im Seminar.",
+  "xp": 30,
+  "questions": [
+    {
+      "id": "de-u9-l4-q1",
+      "type": "multiple_choice",
+      "prompt": "Wie leitet man einen wissenschaftlichen Fachvortrag vor Kollegen souverän ein?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Sehr geehrte Kolleginnen und Kollegen, in meinem Vortrag widme ich mich der Frage…",
+        "Liebe Kolleginnen und Kollegen, ich möchte kurz etwas über mich erzählen…",
+        "Sehr geehrte Kolleginnen und Kollegen, zuerst zeige ich Ihnen meine Ergebnisse…",
+        "Guten Morgen, ich lese Ihnen jetzt meine Folien vor…"
+      ],
+      "correctAnswer": "Sehr geehrte Kolleginnen und Kollegen, in meinem Vortrag widme ich mich der Frage…",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Präzise Nennung der Forschungsfrage und professionelle Anrede setzen den Tonus für die akademische Präsentation."
+    },
+    {
+      "id": "de-u9-l4-q2",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Lassen Sie mich nun zum zweiten Kernpunkt meiner Ausführungen ___.",
+      "missingWord": "übergehen",
+      "options": [
+        "übergehen",
+        "umgehen",
+        "vorgehen",
+        "eingehen"
+      ],
+      "correctAnswer": "übergehen",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Lassen Sie mich nun zum zweiten Punkt übergehen' = zum nächsten Thema wechseln. 'umgehen' heißt vermeiden, 'eingehen auf' heißt auf etwas reagieren."
+    },
+    {
+      "id": "de-u9-l4-q3",
+      "type": "matching",
+      "prompt": "Ordnen Sie die Moderationsformeln ihren Funktionen zu:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Ich danke Ihnen für diese aufschlussreiche Frage.",
+          "english": "Wertschätzende Reaktion auf Zuhörerfrage"
+        },
+        {
+          "native": "Hierzu möchte ich folgende Einschränkung machen:",
+          "english": "Präzisierung / Nuancierung der These"
+        },
+        {
+          "native": "Gestatten Sie mir, diesen Einwand zu entkräften:",
+          "english": "Souveränes Widerlegen von Kritik"
+        },
+        {
+          "native": "Damit bin ich am Ende meiner Darlegungen angelangt.",
+          "english": "Vortragsabschluss einleiten"
+        }
+      ],
+      "explanation": "Auf Fragen reagieren, Thesen präzisieren, Einwände entkräften und den Vortrag abschließen: Diese Formeln braucht man in jeder Diskussion nach einem Vortrag."
+    },
+    {
+      "id": "de-u9-l4-q4",
+      "type": "scramble",
+      "prompt": "Bauen Sie den Vortragssatz zur Hypothesenüberprüfung zusammen:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Die",
+        "von",
+        "uns",
+        "durchgeführte",
+        "Versuchsreihe",
+        "bestätigt",
+        "die",
+        "ursprüngliche",
+        "Arbeitshypothese."
+      ],
+      "correctTokens": [
+        "Die",
+        "von",
+        "uns",
+        "durchgeführte",
+        "Versuchsreihe",
+        "bestätigt",
+        "die",
+        "ursprüngliche",
+        "Arbeitshypothese."
+      ],
+      "pairs": [],
+      "explanation": "Wissenschaftlicher Ergebnissatz mit partizipialem Attribut ('Die von uns durchgeführte Versuchsreihe')."
+    },
+    {
+      "id": "de-u9-l4-q5",
+      "type": "multiple_choice",
+      "prompt": "Was versteht man unter 'Diskursmarkern' in einer Fachpräsentation?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Wörter und Wendungen, die den Aufbau des Vortrags deutlich machen",
+        "Fachbegriffe, die nur Experten verstehen",
+        "Fragen, die man dem Publikum stellt",
+        "Folien mit einer Gliederung"
+      ],
+      "correctAnswer": "Wörter und Wendungen, die den Aufbau des Vortrags deutlich machen",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Diskursmarker (z. B. 'erstens', 'nichtsdestoweniger', 'zusammenfassend') lenken die Aufmerksamkeit des Publikums."
+    },
+    {
+      "id": "de-u9-l4-q6",
+      "type": "audio_listen",
+      "prompt": "Hören Sie den Tagungsleiter. Welche Fragerunde eröffnet er?",
+      "phrase": "Ich bedanke mich für diesen brillanten Vortrag und eröffne hiermit die Diskussion für das Plenum.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Die Diskussion für das ganze Publikum (Plenum)",
+        "Eine Fragerunde nur für die Fachkollegen auf dem Podium",
+        "Eine kurze Pause vor der Diskussion",
+        "Die Diskussion in Kleingruppen"
+      ],
+      "correctAnswer": "Die Diskussion für das ganze Publikum (Plenum)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Der Tagungsleiter bedankt sich und sagt: 'eröffne hiermit die Diskussion für das Plenum'."
+    },
+    {
+      "id": "de-u9-l4-q7",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Ich stehe Ihnen nun gerne für Fragen und Anmerkungen zur ___.",
+      "missingWord": "Verfügung",
+      "options": [
+        "Verfügung",
+        "Aussicht",
+        "Hand",
+        "Seite"
+      ],
+      "correctAnswer": "Verfügung",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Höfliche Schlussformel: 'Ich stehe Ihnen gerne zur Verfügung'."
+    },
+    {
+      "id": "de-u9-l4-q8",
+      "type": "matching",
+      "prompt": "Ordnen Sie die Fachbegriffe der Wissenschaftskommunikation zu:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "das Kolloquium",
+          "english": "Wissenschaftliches Fachgespräch im universitären Rahmen"
+        },
+        {
+          "native": "die Disputation",
+          "english": "Öffentliche mündliche Verteidigung einer Doktorarbeit"
+        },
+        {
+          "native": "das Abstract",
+          "english": "Prägnante Kurzzusammenfassung einer Forschungsarbeit"
+        },
+        {
+          "native": "das Peer-Review",
+          "english": "Begutachtung von Artikeln durch unabhängige Fachgutachter"
+        }
+      ],
+      "explanation": "Kolloquium und Disputation sind mündliche Formate, Abstract und Peer-Review gehören zur Veröffentlichung von Forschung."
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "language": "finnish",
+  "unit": "fi-unit-5",
+  "order": 2,
+  "id": "fi-u5-l2",
+  "title": "Lesson 2: The Conditional Mood (Konditionaali: -isi-)",
+  "description": "Express wishes, polite requests, and hypothetical scenarios using the '-isi-' marker.",
+  "xp": 40,
+  "questions": [
+    {
+      "id": "fi-u5-l2-q1",
+      "type": "multiple_choice",
+      "prompt": "What suffix signals the conditional mood in Finnish verbs?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "-isi-",
+        "-nut-",
+        "-vat-",
+        "-mme-"
+      ],
+      "correctAnswer": "-isi-",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'-isi-' marks the conditional: olla -> ol-isi-n (I would be), haluta -> halua-isi-n (I would like)."
+    },
+    {
+      "id": "fi-u5-l2-q2",
+      "type": "matching",
+      "prompt": "Match conditional verbs with their English translations:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Haluaisin",
+          "english": "I would like"
+        },
+        {
+          "native": "Olisin iloinen",
+          "english": "I would be happy"
+        },
+        {
+          "native": "Voisitko auttaa?",
+          "english": "Could you help?"
+        },
+        {
+          "native": "Menisin, jos voisin",
+          "english": "I would go if I could"
+        }
+      ],
+      "explanation": "The conditional adds -isi-: haluaisin (I would like), olisin (I would be), voisitko (could you)."
+    },
+    {
+      "id": "fi-u5-l2-q3",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Jos minulla olisi rahaa, ___ (matkustaa) maailman ympäri.",
+      "missingWord": "matkustaisin",
+      "options": [
+        "matkustaisin",
+        "matkustan",
+        "matkusti",
+        "matkustaa"
+      ],
+      "correctAnswer": "matkustaisin",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Hypothetical condition matches: 'Jos olisi..., matkustaisin...'."
+    },
+    {
+      "id": "fi-u5-l2-q4",
+      "type": "scramble",
+      "prompt": "Assemble: 'Could you please repeat?'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Voisitko",
+        "toistaa,",
+        "ole",
+        "hyvä?",
+        "puhua"
+      ],
+      "correctTokens": [
+        "Voisitko",
+        "toistaa,",
+        "ole",
+        "hyvä?"
+      ],
+      "pairs": [],
+      "explanation": "'Voisitko toistaa, ole hyvä?' is the polite classroom/meeting phrase."
+    },
+    {
+      "id": "fi-u5-l2-q5",
+      "type": "audio_listen",
+      "prompt": "Listen to the polite request and select what it means:",
+      "phrase": "Haluaisin varata pöydän kahdelle",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "I would like to book a table for two",
+        "We are two people",
+        "Is this table free?",
+        "Can we have the bill?"
+      ],
+      "correctAnswer": "I would like to book a table for two",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Haluaisin varata...' is polite conditional."
+    }
+  ]
+}

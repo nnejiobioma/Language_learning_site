@@ -1,0 +1,243 @@
+{
+  "language": "finnish",
+  "unit": "fi-unit-5",
+  "order": 5,
+  "id": "fi-u5-review",
+  "title": "Unit 5 Review: Narrative, Comparison & Modals Checkpoint",
+  "description": "Checkpoint reviewing plural cases, the conditional mood (-isi-), comparatives, and career experience narratives.",
+  "xp": 50,
+  "questions": [
+    {
+      "id": "fi-u5-rev-q1",
+      "type": "multiple_choice",
+      "prompt": "How is the basic nominative plural formed in Finnish?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Adding '-t' to the inflectional stem (talo -> talot)",
+        "Adding '-i' to the stem",
+        "Adding '-ja/-jä'",
+        "Doubling the final consonant"
+      ],
+      "correctAnswer": "Adding '-t' to the inflectional stem (talo -> talot)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "The nominative plural marker is '-t': 'kirja' -> 'kirjat', 'talo' -> 'talot'."
+    },
+    {
+      "id": "fi-u5-rev-q2",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Kaupungissa on paljon vanhoja ___.",
+      "missingWord": "taloja",
+      "options": [
+        "taloja",
+        "talot",
+        "talon",
+        "talo"
+      ],
+      "correctAnswer": "taloja",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Quantifier 'paljon' requires the partitive plural: 'paljon vanhoja taloja'."
+    },
+    {
+      "id": "fi-u5-rev-q3",
+      "type": "matching",
+      "prompt": "Match conditional mood sentences with English:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Ostaisin asunnon",
+          "english": "I would buy an apartment"
+        },
+        {
+          "native": "Matkustaisin Lappiin",
+          "english": "I would travel to Lapland"
+        },
+        {
+          "native": "Voisitko auttaa?",
+          "english": "Could you help?"
+        },
+        {
+          "native": "Söisin jotain hyvää",
+          "english": "I would eat something delicious"
+        }
+      ],
+      "explanation": "All use the conditional -isi-: ostaisin, matkustaisin, voisitko, söisin."
+    },
+    {
+      "id": "fi-u5-rev-q4",
+      "type": "multiple_choice",
+      "prompt": "What is the comparative form of 'nopea' (fast)?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "nopeampi",
+        "nopein",
+        "nopean",
+        "nopeasti"
+      ],
+      "correctAnswer": "nopeampi",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Comparative adjectives take the suffix '-mpi': 'nopea' -> 'nopeampi' (faster)."
+    },
+    {
+      "id": "fi-u5-rev-q5",
+      "type": "scramble",
+      "prompt": "Assemble: 'Helsinki is larger than Tampere'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Helsinki",
+        "on",
+        "suurempi",
+        "kuin",
+        "Tampere"
+      ],
+      "correctTokens": [
+        "Helsinki",
+        "on",
+        "suurempi",
+        "kuin",
+        "Tampere"
+      ],
+      "pairs": [],
+      "explanation": "'Kuin' connects comparative clauses: 'suurempi kuin' = larger than."
+    },
+    {
+      "id": "fi-u5-rev-q6",
+      "type": "audio_listen",
+      "prompt": "Listen to the professional introduction and choose the career statement:",
+      "phrase": "Olen työskennellyt ohjelmistokehittäjänä kolme vuotta",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "I have worked as a software developer for three years",
+        "I graduated from university three years ago",
+        "I am applying for a junior developer role",
+        "I manage a development team"
+      ],
+      "correctAnswer": "I have worked as a software developer for three years",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Essive case '-na/-nä' marks a professional role: 'työskennellyt kehittäjänä'."
+    },
+    {
+      "id": "fi-u5-rev-q7",
+      "type": "matching",
+      "prompt": "Match adjectives with their superlatives (-in):",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Suuri (Big)",
+          "english": "Suurin (Biggest)"
+        },
+        {
+          "native": "Vanha (Old)",
+          "english": "Vanhin (Oldest)"
+        },
+        {
+          "native": "Kaunis (Beautiful)",
+          "english": "Kaunein (Most beautiful)"
+        },
+        {
+          "native": "Hyvä (Good)",
+          "english": "Paras (Best)"
+        }
+      ],
+      "explanation": "Superlative -in: suurin, vanhin, kaunein. Hyvä is irregular: paras."
+    },
+    {
+      "id": "fi-u5-rev-q8",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Vaikka oli kylmä, me ___ ulkona kävelyllä.",
+      "missingWord": "olimme",
+      "options": [
+        "olimme",
+        "olemme",
+        "olisimme",
+        "olla"
+      ],
+      "correctAnswer": "olimme",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Vaikka' (although) followed by past tense narrative: 'olimme ulkona'."
+    },
+    {
+      "id": "fi-u5-rev-q9",
+      "type": "multiple_choice",
+      "prompt": "What personality trait does 'luotettava ja täsmällinen' express in a job interview?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Reliable and punctual",
+        "Creative and artistic",
+        "Strict and ambitious",
+        "Shy and quiet"
+      ],
+      "correctAnswer": "Reliable and punctual",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Luotettava' means reliable/trustworthy; 'täsmällinen' means punctual."
+    },
+    {
+      "id": "fi-u5-rev-q10",
+      "type": "scramble",
+      "prompt": "Assemble: 'If I have time, I will read this book'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Jos",
+        "minulla",
+        "on",
+        "aikaa,",
+        "luen",
+        "tämän",
+        "kirjan"
+      ],
+      "correctTokens": [
+        "Jos",
+        "minulla",
+        "on",
+        "aikaa,",
+        "luen",
+        "tämän",
+        "kirjan"
+      ],
+      "pairs": [],
+      "explanation": "Conditional complex clause: 'Jos minulla on aikaa, luen tämän kirjan'."
+    }
+  ]
+}

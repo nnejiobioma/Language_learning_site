@@ -1,0 +1,237 @@
+{
+  "language": "finnish",
+  "unit": "fi-unit-7",
+  "order": 5,
+  "id": "fi-u7-review",
+  "title": "Unit 7 Review: Societal Integration & Fluency Checkpoint",
+  "description": "Checkpoint reviewing relative pronouns (joka vs mikä), imperative commands, administrative services (Kela, Vero, DVV), and formal email correspondence.",
+  "xp": 50,
+  "questions": [
+    {
+      "id": "fi-u7-rev-q1",
+      "type": "multiple_choice",
+      "prompt": "When must you use 'joka' instead of 'mikä' as a relative pronoun?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "When referring back to a specific preceding noun",
+        "When referring to an entire preceding clause",
+        "When following a superlative adjective",
+        "Only when asking direct questions"
+      ],
+      "correctAnswer": "When referring back to a specific preceding noun",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Joka' refers to an individual noun; 'mikä' refers to a whole clause or indefinite concept."
+    },
+    {
+      "id": "fi-u7-rev-q2",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Hän ei tullut juhliin, ___ yllätti kaikki vieraat.",
+      "missingWord": "mikä",
+      "options": [
+        "mikä",
+        "joka",
+        "kuka",
+        "jonka"
+      ],
+      "correctAnswer": "mikä",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Referring back to the entire clause ('hän ei tullut') requires 'mikä'."
+    },
+    {
+      "id": "fi-u7-rev-q3",
+      "type": "matching",
+      "prompt": "Match imperative forms with English instructions:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Tule tänne!",
+          "english": "Come here! (Singular casual)"
+        },
+        {
+          "native": "Olkaa hyvät ja istuutukaa!",
+          "english": "Please be seated! (Plural / Polite)"
+        },
+        {
+          "native": "Älä unohda tätä!",
+          "english": "Don't forget this! (Negative singular)"
+        },
+        {
+          "native": "Lukekaa ohjeet!",
+          "english": "Read the instructions! (Plural)"
+        }
+      ],
+      "explanation": "tule! (one person), istuutukaa! (polite/plural), älä unohda! (don’t, one person), lukekaa! (plural)."
+    },
+    {
+      "id": "fi-u7-rev-q4",
+      "type": "multiple_choice",
+      "prompt": "Which public agency handles social security and healthcare reimbursements in Finland?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Kela (Kansaneläkelaitos)",
+        "Vero (Verohallinto)",
+        "DVV (Digi- ja väestötietovirasto)",
+        "Trafi (Traficom)"
+      ],
+      "correctAnswer": "Kela (Kansaneläkelaitos)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Kela is the Social Insurance Institution of Finland."
+    },
+    {
+      "id": "fi-u7-rev-q5",
+      "type": "scramble",
+      "prompt": "Assemble: 'Address change must be reported to DVV'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Muuttoilmoitus",
+        "täytyy",
+        "tehdä",
+        "DVV:lle",
+        "Kelalle"
+      ],
+      "correctTokens": [
+        "Muuttoilmoitus",
+        "täytyy",
+        "tehdä",
+        "DVV:lle"
+      ],
+      "pairs": [],
+      "explanation": "'Muuttoilmoitus täytyy tehdä DVV:lle' (Notification of move must be made to DVV)."
+    },
+    {
+      "id": "fi-u7-rev-q6",
+      "type": "audio_listen",
+      "prompt": "Listen to the formal administrative correspondence and choose what it means:",
+      "phrase": "Kirjoitan tiedustellakseni hakemukseni käsittelytilannetta",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "I am writing to inquire about the processing status of my application",
+        "I wish to cancel my appointment",
+        "I have received my approved decision",
+        "Please send me the original documents"
+      ],
+      "correctAnswer": "I am writing to inquire about the processing status of my application",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Tiedustellakseni' is a formal final infinitive meaning 'in order to inquire'."
+    },
+    {
+      "id": "fi-u7-rev-q7",
+      "type": "matching",
+      "prompt": "Match formal letter components with their Finnish terms:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Arvoisa vastaanottaja",
+          "english": "Dear recipient (Formal opening)"
+        },
+        {
+          "native": "Ystävällisin terveisin",
+          "english": "Kind regards (Polite sign-off)"
+        },
+        {
+          "native": "Liitteenä löydätte...",
+          "english": "Attached you will find..."
+        },
+        {
+          "native": "Valitusaika",
+          "english": "Appeal period"
+        }
+      ],
+      "explanation": "Arvoisa vastaanottaja opens, ystävällisin terveisin closes, liitteenä = attached, valitusaika = time allowed for an appeal."
+    },
+    {
+      "id": "fi-u7-rev-q8",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Tarkistin esitäytetyn ___ verkossa OmaVerossa.",
+      "missingWord": "veroilmoituksen",
+      "options": [
+        "veroilmoituksen",
+        "veron",
+        "passin",
+        "laskun"
+      ],
+      "correctAnswer": "veroilmoituksen",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Esitäytetty veroilmoitus' is the pre-completed annual tax return in Finland."
+    },
+    {
+      "id": "fi-u7-rev-q9",
+      "type": "multiple_choice",
+      "prompt": "Which cohesive connector means 'On the other hand' in a formal argumentative essay?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Toisaalta",
+        "Ensinnäkin",
+        "Koska",
+        "Siksi"
+      ],
+      "correctAnswer": "Toisaalta",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Toisaalta' expresses 'on the other hand' for balanced deliberation."
+    },
+    {
+      "id": "fi-u7-rev-q10",
+      "type": "scramble",
+      "prompt": "Assemble: 'First of all, recycling saves natural resources'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Ensinnäkin,",
+        "kierrätys",
+        "säästää",
+        "luonnonvaroja",
+        "energiaa"
+      ],
+      "correctTokens": [
+        "Ensinnäkin,",
+        "kierrätys",
+        "säästää",
+        "luonnonvaroja"
+      ],
+      "pairs": [],
+      "explanation": "'Ensinnäkin' opens the first point of an argumentative paragraph."
+    }
+  ]
+}

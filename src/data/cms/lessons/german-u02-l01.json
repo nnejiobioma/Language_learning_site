@@ -1,0 +1,196 @@
+{
+  "language": "german",
+  "unit": "de-unit-2",
+  "order": 1,
+  "id": "de-u2-l1",
+  "title": "Lesson 2.1: Auf dem Wochenmarkt",
+  "description": "Food, quantities (kilo, gram, litre), prices in euros and cents, and buying at the market.",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "de-u2-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "How do you ask politely for apples at the market?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Ich hätte gerne ein Kilo Äpfel, bitte.",
+        "Ich habe gerne ein Kilo Äpfel, bitte.",
+        "Ich hätte gerne ein Kilo Apfel, bitte.",
+        "Haben Sie keine Äpfel?"
+      ],
+      "correctAnswer": "Ich hätte gerne ein Kilo Äpfel, bitte.",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ich hätte gerne…' = I would like… It's the standard polite way to order. 'Ich habe gerne' means 'I like having'. 'Äpfel' is the plural of 'Apfel'."
+    },
+    {
+      "id": "de-u2-l1-q2",
+      "type": "matching",
+      "prompt": "Match each quantity with its abbreviation:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Kilogramm (Kilo)",
+          "english": "kg"
+        },
+        {
+          "native": "Gramm",
+          "english": "g"
+        },
+        {
+          "native": "Liter",
+          "english": "l"
+        },
+        {
+          "native": "Stück",
+          "english": "Stk."
+        }
+      ],
+      "explanation": "kg = Kilogramm, g = Gramm, l = Liter, Stk. = Stück (piece). At the market you will also hear ‘ein Pfund’ (500 g)."
+    },
+    {
+      "id": "de-u2-l1-q3",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Was darf es sein? — Ich brauche zwei ___ Milch und fünf Äpfel.",
+      "missingWord": "Liter",
+      "options": [
+        "Liter",
+        "Meter",
+        "Stunden",
+        "Kilometer"
+      ],
+      "correctAnswer": "Liter",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Liquids are measured in litres: 'zwei Liter Milch' = two litres of milk. Note: German has no word for 'of' here."
+    },
+    {
+      "id": "de-u2-l1-q4",
+      "type": "scramble",
+      "prompt": "Put the words in order to ask the price:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Wie",
+        "viel",
+        "kostet",
+        "ein",
+        "Kilo",
+        "Tomaten?"
+      ],
+      "correctTokens": [
+        "Wie",
+        "viel",
+        "kostet",
+        "ein",
+        "Kilo",
+        "Tomaten?"
+      ],
+      "pairs": [],
+      "explanation": "'Wie viel kostet ein Kilo Tomaten?' = How much is a kilo of tomatoes?"
+    },
+    {
+      "id": "de-u2-l1-q5",
+      "type": "multiple_choice",
+      "prompt": "How do you say the price '3,50 €'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Drei Euro fünfzig",
+        "Drei Punkt fünfzig",
+        "Fünfzig Euro drei",
+        "Dreihundertfünfzig"
+      ],
+      "correctAnswer": "Drei Euro fünfzig",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Say '[euros] Euro [cents]': 'drei Euro fünfzig'. Germans write a comma where English uses a decimal point."
+    },
+    {
+      "id": "de-u2-l1-q6",
+      "type": "audio_listen",
+      "prompt": "Listen to the market seller. What is she asking?",
+      "phrase": "Darf es sonst noch etwas sein?",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Whether the customer wants anything else",
+        "Whether the customer wants a bag",
+        "How the customer wants to pay",
+        "Where the customer lives"
+      ],
+      "correctAnswer": "Whether the customer wants anything else",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Darf es sonst noch etwas sein?' = Would you like anything else?"
+    },
+    {
+      "id": "de-u2-l1-q7",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Das ist alles, danke. Ich möchte bitte ___.",
+      "missingWord": "bezahlen",
+      "options": [
+        "bezahlen",
+        "schlafen",
+        "rennen",
+        "schwimmen"
+      ],
+      "correctAnswer": "bezahlen",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'bezahlen' = to pay: 'Ich möchte bitte bezahlen.' = I'd like to pay, please."
+    },
+    {
+      "id": "de-u2-l1-q8",
+      "type": "matching",
+      "prompt": "Match each food with its article:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Apfel",
+          "english": "der (maskulin)"
+        },
+        {
+          "native": "Banane",
+          "english": "die (feminin)"
+        },
+        {
+          "native": "Brot",
+          "english": "das (neutral)"
+        },
+        {
+          "native": "Kartoffeln",
+          "english": "die (Plural)"
+        }
+      ],
+      "explanation": "der Apfel, die Banane, das Brot; plural nouns always take 'die' (die Kartoffeln). Learn every noun together with its article."
+    }
+  ]
+}

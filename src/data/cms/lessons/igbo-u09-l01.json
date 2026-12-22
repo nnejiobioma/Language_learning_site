@@ -1,0 +1,456 @@
+{
+  "language": "igbo",
+  "unit": "ig-unit-9",
+  "order": 1,
+  "id": "ig-u9-l1",
+  "title": "Lesson 1: Tensị Dị Iche Iche na Nsokwunye Ngwaa (Tenses & Verb Suffixes)",
+  "description": "Master the harmonizing past tense suffix (-rV), future aspect (ga-), progressive marker (na-), and verbal extenders.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "ig-u9-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "How is the standard past tense formed on an Igbo verb root (e.g. 'gaa' [go])?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "By adding the harmonizing -rV suffix (gara)",
+        "By adding 'na-' prefix",
+        "By adding 'ga-' prefix",
+        "By doubling the consonant"
+      ],
+      "correctAnswer": "By adding the harmonizing -rV suffix (gara)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "The past tense uses the -rV suffix where V echoes the root vowel (gaa -> gara, rie -> riri, dee -> dere)."
+    },
+    {
+      "id": "ig-u9-l1-q2",
+      "type": "matching",
+      "prompt": "Match verb roots with their past tense (-rV) forms:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Gaa (go)",
+          "english": "Gara (went)"
+        },
+        {
+          "native": "Rie (eat)",
+          "english": "Riri (ate)"
+        },
+        {
+          "native": "Dee (write)",
+          "english": "Dere (wrote)"
+        },
+        {
+          "native": "Hụ (see)",
+          "english": "Hụrụ (saw)"
+        }
+      ],
+      "explanation": "The past adds -rV, copying the root vowel: gaa → gara, rie → riri, dee → dere, hụ → hụrụ."
+    },
+    {
+      "id": "ig-u9-l1-q3",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "To express future action ('I will go tomorrow'), Igbo uses the future marker 'ga-': 'M ___ echi'.",
+      "missingWord": "ga-aga",
+      "options": [
+        "ga-aga",
+        "na-aga",
+        "gara",
+        "agala"
+      ],
+      "correctAnswer": "ga-aga",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ga-aga' expresses future action: will go."
+    },
+    {
+      "id": "ig-u9-l1-q4",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'We will study tomorrow.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Anyị",
+        "ga-amụ",
+        "akwụkwọ",
+        "echi"
+      ],
+      "correctTokens": [
+        "Anyị",
+        "ga-amụ",
+        "akwụkwọ",
+        "echi"
+      ],
+      "pairs": [],
+      "explanation": "Ga- = will: anyị ga-amụ akwụkwọ echi."
+    },
+    {
+      "id": "ig-u9-l1-q5",
+      "type": "audio_listen",
+      "prompt": "Listen to the sentence. What tense/aspect is used?",
+      "phrase": "Emeka na-ede akwụkwọ ugbu a",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Present continuous ('Emeka is writing a book right now')",
+        "Past completed ('Emeka wrote a book')",
+        "Future ('Emeka will write a book')",
+        "Habitual ('Emeka usually writes books')"
+      ],
+      "correctAnswer": "Present continuous ('Emeka is writing a book right now')",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Na-ede' indicates ongoing progressive action: is writing."
+    },
+    {
+      "id": "ig-u9-l1-q6",
+      "type": "multiple_choice",
+      "prompt": "What does the verbal extension suffix '-cha' convey (e.g. 'richaa' / 'mechaa')?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Completion / Thoroughness (to do completely / finish doing)",
+        "Inception / Beginning",
+        "Negation",
+        "Questioning"
+      ],
+      "correctAnswer": "Completion / Thoroughness (to do completely / finish doing)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "The suffix '-cha' marks completive aspect: 'mechaa' = finish doing; 'richaa' = eat completely."
+    },
+    {
+      "id": "ig-u9-l1-q7",
+      "type": "matching",
+      "prompt": "Match verbal extension suffixes (nsokwunye) with their functions:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "-cha (richaa)",
+          "english": "Completive: to finish / do completely"
+        },
+        {
+          "native": "-kwa (bịakwa)",
+          "english": "Additive / Emphatic: also / as well"
+        },
+        {
+          "native": "-wa / -ba (gaba)",
+          "english": "Inceptive: begin to / start to go"
+        },
+        {
+          "native": "-tụ (detụ)",
+          "english": "Diminutive / Experiential: taste a bit / try"
+        }
+      ],
+      "explanation": "Suffixes add meaning: -cha (finish), -kwa (also), -wa (begin), -tụ (a little)."
+    },
+    {
+      "id": "ig-u9-l1-q8",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "The negative past marker in Igbo attaches '-ghi' or '-ro': 'Agaghị m' means 'I did ___ go'.",
+      "missingWord": "not",
+      "options": [
+        "not",
+        "also",
+        "still",
+        "will"
+      ],
+      "correctAnswer": "not",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'-ghị' (harmonized with vowel sets) is the standard negative suffix: 'agaghị m' = I did not go / I will not go."
+    },
+    {
+      "id": "ig-u9-l1-q9",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'He/She did not see me yesterday.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Ọ",
+        "hụghị",
+        "m",
+        "nnyaahụ"
+      ],
+      "correctTokens": [
+        "Ọ",
+        "hụghị",
+        "m",
+        "nnyaahụ"
+      ],
+      "pairs": [],
+      "explanation": "-ghị makes the verb negative: hụ → hụghị (did not see)."
+    },
+    {
+      "id": "ig-u9-l1-q10",
+      "type": "multiple_choice",
+      "prompt": "What is 'Anyị na-abịa'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "We are coming",
+        "We went",
+        "We will go",
+        "We did not come"
+      ],
+      "correctAnswer": "We are coming",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Anyị na-abịa' = We are coming (present continuous)."
+    },
+    {
+      "id": "ig-u9-l1-q11",
+      "type": "audio_listen",
+      "prompt": "Listen to the sentence with perfective '-la'. What does it signify?",
+      "phrase": "Ha eriela nri abalị",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "They have eaten dinner (Perfective completed)",
+        "They will cook dinner",
+        "They are currently eating",
+        "They refused to eat dinner"
+      ],
+      "correctAnswer": "They have eaten dinner (Perfective completed)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'-la' or '-le' marks the perfective aspect: 'eriela' = has/have eaten."
+    },
+    {
+      "id": "ig-u9-l1-q12",
+      "type": "matching",
+      "prompt": "Match conjunctions connecting clauses in Igbo:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Ma",
+          "english": "And / But"
+        },
+        {
+          "native": "Maka na / N'ihi na",
+          "english": "Because / Since"
+        },
+        {
+          "native": "Tupu",
+          "english": "Before"
+        },
+        {
+          "native": "Mgbe",
+          "english": "When / While"
+        }
+      ],
+      "explanation": "ma (and/but), n’ihi na (because), tupu (before), mgbe (when)."
+    },
+    {
+      "id": "ig-u9-l1-q13",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "To say 'I went to Enugu yesterday', you say: 'M ___ Enugu nnyaahụ'.",
+      "missingWord": "gara",
+      "options": [
+        "gara",
+        "na-aga",
+        "ga-aga",
+        "aga"
+      ],
+      "correctAnswer": "gara",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Gara' is the past tense of 'gaa' (to go)."
+    },
+    {
+      "id": "ig-u9-l1-q14",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'Chidi worked very well.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Chidi",
+        "rụrụ",
+        "ọrụ",
+        "nke",
+        "ọma"
+      ],
+      "correctTokens": [
+        "Chidi",
+        "rụrụ",
+        "ọrụ",
+        "nke",
+        "ọma"
+      ],
+      "pairs": [],
+      "explanation": "Rụrụ ọrụ = did work (past), nke ọma = well."
+    },
+    {
+      "id": "ig-u9-l1-q15",
+      "type": "multiple_choice",
+      "prompt": "What does the extension suffix '-kọ' indicate in 'zukọọ' (meet together)?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Joint action / Togetherness",
+        "Separation",
+        "Reversal",
+        "Speed"
+      ],
+      "correctAnswer": "Joint action / Togetherness",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'-kọ' implies collective or joined action: 'zukọọ' = assemble / meet together."
+    },
+    {
+      "id": "ig-u9-l1-q16",
+      "type": "audio_listen",
+      "prompt": "Listen to the narrative sentence. What does it describe?",
+      "phrase": "Mgbe anyị ruru ụlọ, anyị riri nri",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "When we reached home, we ate food",
+        "Before we went home, we bought food",
+        "If we reach home, we will cook",
+        "We stayed home without food"
+      ],
+      "correctAnswer": "When we reached home, we ate food",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Mgbe anyị ruru...' = When we reached...; 'anyị riri nri' = we ate food."
+    },
+    {
+      "id": "ig-u9-l1-q17",
+      "type": "multiple_choice",
+      "prompt": "How do you conjugate 'drink' into past tense (root 'ṅụọ')?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Ṅụrụ",
+        "Ṅụọ",
+        "Na-aṅụ",
+        "Ga-aṅụ"
+      ],
+      "correctAnswer": "Ṅụrụ",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "The past tense of 'ṅụọ' is 'ṅụrụ' (following the harmonized -rV pattern with dotted ụ)."
+    },
+    {
+      "id": "ig-u9-l1-q18",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "To say 'He is not eating', you say: 'Ọ naghị ___ nri'.",
+      "missingWord": "eri",
+      "options": [
+        "eri",
+        "gara",
+        "riri",
+        "richaa"
+      ],
+      "correctAnswer": "eri",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ọ naghị eri nri' is the negative present continuous: He is not eating."
+    },
+    {
+      "id": "ig-u9-l1-q19",
+      "type": "multiple_choice",
+      "prompt": "What does 'Gawa!' mean with the inceptive suffix '-wa'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Start going! / Be on your way!",
+        "Stop there!",
+        "Sit down!",
+        "Return!"
+      ],
+      "correctAnswer": "Start going! / Be on your way!",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'-wa' in 'Gawa!' signifies beginning the action of going: 'Start going / proceed!'."
+    },
+    {
+      "id": "ig-u9-l1-q20",
+      "type": "matching",
+      "prompt": "Match verb phrases with temporal aspects:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "O dere",
+          "english": "He wrote (Past)"
+        },
+        {
+          "native": "Ọ na-ede",
+          "english": "He is writing (Present Continuous)"
+        },
+        {
+          "native": "Ọ ga-ede",
+          "english": "He will write (Future)"
+        },
+        {
+          "native": "O deela",
+          "english": "He has written (Perfective)"
+        }
+      ],
+      "explanation": "o dere (wrote), ọ na-ede (is writing), ọ ga-ede (will write), o deela (has written)."
+    }
+  ]
+}

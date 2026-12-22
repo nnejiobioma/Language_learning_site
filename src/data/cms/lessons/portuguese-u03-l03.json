@@ -1,0 +1,200 @@
+{
+  "language": "portuguese",
+  "unit": "pt-unit-2",
+  "order": 3,
+  "id": "pt-u1-l8",
+  "title": "Lesson 2.3: Ausências e Justificações",
+  "description": "Calling in sick, sick notes and parental leave. The past tense (Pretérito Perfeito) of regular and irregular verbs.",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "pt-u2-l3-q1",
+      "type": "multiple_choice",
+      "prompt": "Which document from your family doctor justifies an absence from work because of illness?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "O Certificado de Incapacidade Temporária (baixa médica)",
+        "A receita médica (prescription)",
+        "O atestado de residência",
+        "A declaração de IRS"
+      ],
+      "correctAnswer": "O Certificado de Incapacidade Temporária (baixa médica)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "The 'CIT' or 'baixa médica' is sent electronically to Social Security and proves you can't work."
+    },
+    {
+      "id": "pt-u2-l3-q2",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Ontem eu não ___ trabalhar porque estava com febre alta.",
+      "missingWord": "pude",
+      "options": [
+        "pude",
+        "posso",
+        "pôde",
+        "puder"
+      ],
+      "correctAnswer": "pude",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Past tense of 'poder' for 'eu': pude. 'Pôde' is the form for ele/ela."
+    },
+    {
+      "id": "pt-u2-l3-q3",
+      "type": "scramble",
+      "prompt": "Put the words in order: ‘I am writing to say that I am unable to come to work.’",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Comunico",
+        "que",
+        "estou",
+        "impossibilitado",
+        "de",
+        "comparecer",
+        "ao",
+        "serviço."
+      ],
+      "correctTokens": [
+        "Comunico",
+        "que",
+        "estou",
+        "impossibilitado",
+        "de",
+        "comparecer",
+        "ao",
+        "serviço."
+      ],
+      "pairs": [],
+      "explanation": "'Comunico que estou impossibilitado de comparecer ao serviço.' A formal way to tell your manager you can't come in."
+    },
+    {
+      "id": "pt-u2-l3-q4",
+      "type": "matching",
+      "prompt": "Match each verb with its past tense for 'eu' (I):",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Estar",
+          "english": "estive"
+        },
+        {
+          "native": "Ter",
+          "english": "tive"
+        },
+        {
+          "native": "Fazer",
+          "english": "fiz"
+        },
+        {
+          "native": "Ir",
+          "english": "fui"
+        }
+      ],
+      "explanation": "These very common verbs are irregular in the past: estive (estar), tive (ter), fiz (fazer), fui (ir and also ser)."
+    },
+    {
+      "id": "pt-u2-l3-q5",
+      "type": "multiple_choice",
+      "prompt": "How far in advance must you tell your employer about a planned absence?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "At least 5 days",
+        "At least 30 days",
+        "At least 24 hours",
+        "No notice is needed"
+      ],
+      "correctAnswer": "At least 5 days",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "The Labour Code says a foreseeable absence must be announced at least 5 days in advance. Unforeseeable absences must be reported as soon as possible."
+    },
+    {
+      "id": "pt-u2-l3-q6",
+      "type": "audio_listen",
+      "prompt": "Listen to the voicemail. Why is the worker absent?",
+      "phrase": "Bom dia, senhor Engenheiro Ferreira. O meu filho adoeceu durante a noite e tive de levá-lo ao hospital pediátrico. Logo que possível enviarei a declaração médica.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Their son fell ill and had to go to hospital",
+        "Their daughter had a school meeting",
+        "They were stuck in traffic",
+        "They are ill themselves"
+      ],
+      "correctAnswer": "Their son fell ill and had to go to hospital",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'O meu filho adoeceu durante a noite e tive de levá-lo ao hospital' = my son fell ill during the night and I had to take him to hospital."
+    },
+    {
+      "id": "pt-u2-l3-q7",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "A colega Marta ___ baixa por maternidade durante seis meses.",
+      "missingWord": "esteve de",
+      "options": [
+        "esteve de",
+        "estava de",
+        "estará de",
+        "ficou a"
+      ],
+      "correctAnswer": "esteve de",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Esteve de baixa' = was on leave (a finished period in the past). 'Estar de baixa / de licença' = to be on sick / parental leave."
+    },
+    {
+      "id": "pt-u2-l3-q8",
+      "type": "matching",
+      "prompt": "Match each type of absence with what the law says:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Falecimento de familiar",
+          "english": "Paid days off when a close relative dies"
+        },
+        {
+          "native": "Baixa médica",
+          "english": "Social security pays from the 4th day"
+        },
+        {
+          "native": "Falta injustificada",
+          "english": "You lose pay and may be disciplined"
+        },
+        {
+          "native": "Casamento",
+          "english": "15 days of leave in a row"
+        }
+      ],
+      "explanation": "Some absences are justified by law (marriage, a death in the family). Unjustified absences cost you pay."
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "language": "mandarin",
+  "unit": "zh-unit-2",
+  "order": 4,
+  "id": "zh-u2-l4",
+  "title": "Lesson 2.4: 能愿动词与核心状语语序 (Modal Verbs & S+T+P+V Syntax)",
+  "description": "Can, want, may: 会, 能, 可以, 想. And the key word order: subject + time + place + verb + object.",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "zh-u2-l4-q1",
+      "type": "multiple_choice",
+      "prompt": "What is the basic word order of a Chinese sentence?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Subject + time + place + verb + object",
+        "Subject + verb + object + place + time",
+        "Time + verb + subject + object + place",
+        "Verb + subject + place + object"
+      ],
+      "correctAnswer": "Subject + time + place + verb + object",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "我明天在学校看书 = I (tomorrow) (at school) read books. Time and place come before the verb, not at the end as in English."
+    },
+    {
+      "id": "zh-u2-l4-q2",
+      "type": "fill_blank",
+      "prompt": "Choose 'can (know how to)'.",
+      "phrase": "",
+      "sentence": "我学过游泳，所以我 ___ 游泳。",
+      "missingWord": "会",
+      "options": [
+        "会",
+        "想",
+        "要",
+        "得"
+      ],
+      "correctAnswer": "会",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "会 = can, for skills you have learned: 会游泳 (can swim), 会说中文 (can speak Chinese)."
+    },
+    {
+      "id": "zh-u2-l4-q3",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'We have a meeting in the meeting room tomorrow morning.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "我们明天上午在会议室开会。",
+      "tokens": [
+        "我们",
+        "明天上午",
+        "在",
+        "会议室",
+        "开会。"
+      ],
+      "correctTokens": [
+        "我们",
+        "明天上午",
+        "在",
+        "会议室",
+        "开会。"
+      ],
+      "pairs": [],
+      "explanation": "Subject (我们) + time (明天上午) + place (在会议室) + verb (开会)."
+    },
+    {
+      "id": "zh-u2-l4-q4",
+      "type": "matching",
+      "prompt": "Match each word with its meaning:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "会 (Huì)",
+          "english": "Acquired skill through learning (我会弹钢琴)"
+        },
+        {
+          "native": "能 (Néng)",
+          "english": "Physical capability or capacity (我今天身体好，能跑五公里)"
+        },
+        {
+          "native": "可以 (Kěyǐ)",
+          "english": "Permission or rule allowance (这里可以拍照吗)"
+        },
+        {
+          "native": "想 (Xiǎng)",
+          "english": "Subjective desire or wish (我想去中国留学)"
+        }
+      ],
+      "explanation": "会 = learned skill, 能 = able to (physically or because circumstances allow), 可以 = allowed to, 想 = would like to."
+    },
+    {
+      "id": "zh-u2-l4-q5",
+      "type": "multiple_choice",
+      "prompt": "Which sentence has the wrong word order?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "我学习汉语在大学。",
+        "我在大学学习汉语。",
+        "我今天在大学学习汉语。",
+        "今天我在大学学习汉语。"
+      ],
+      "correctAnswer": "我学习汉语在大学。",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "In Chinese the place (在大学) must come before the verb. 我学习汉语在大学 copies English word order and is wrong."
+    },
+    {
+      "id": "zh-u2-l4-q6",
+      "type": "fill_blank",
+      "prompt": "Choose 'can' for 'not able to (today)'.",
+      "phrase": "",
+      "sentence": "我发烧了，今天不 ___ 去上课。",
+      "missingWord": "能",
+      "options": [
+        "能",
+        "会",
+        "是",
+        "爱"
+      ],
+      "correctAnswer": "能",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "不能 = can’t (because of circumstances, like being ill). 不会 = don’t know how to."
+    },
+    {
+      "id": "zh-u2-l4-q7",
+      "type": "audio_listen",
+      "prompt": "Listen. What is the invitation?",
+      "phrase": "你明天晚上想不想和我一起去看电影？",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "To see a film tomorrow evening",
+        "To go to the library tomorrow morning",
+        "To go hiking next weekend",
+        "To cook dinner together tonight"
+      ],
+      "correctAnswer": "To see a film tomorrow evening",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "明天晚上 = tomorrow evening, 看电影 = to watch a film. 想不想…？ = would you like to…?"
+    },
+    {
+      "id": "zh-u2-l4-q8",
+      "type": "multiple_choice",
+      "prompt": "Besides after the subject, where else can a time word go?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "At the very start: 明天我去",
+        "At the very end: 我去明天",
+        "Between verb and object: 我去明天北京",
+        "After the object: 我去北京明天"
+      ],
+      "correctAnswer": "At the very start: 明天我去",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Time words go before the verb: either 我明天去 or 明天我去. Never at the end, as in English."
+    }
+  ]
+}

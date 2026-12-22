@@ -1,0 +1,234 @@
+{
+  "language": "spanish",
+  "unit": "es-unit-1",
+  "order": 1,
+  "id": "es-u1-l1",
+  "title": "Lección 1: Saludos, Alfabeto y Verbos Esenciales (Ser vs. Estar)",
+  "description": "Aprende los saludos básicos, el alfabeto en español y la conjugación en presente de los verbos 'ser' y 'estar'.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "es-u1-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "Which form of 'ser' (to be) goes with 'yo' (I)?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Soy",
+        "Eres",
+        "Es",
+        "Somos"
+      ],
+      "correctAnswer": "Soy",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Yo soy' = I am. 'Ser' is irregular, so its forms have to be learned: soy, eres, es, somos."
+    },
+    {
+      "id": "es-u1-l1-q2",
+      "type": "matching",
+      "prompt": "Match each subject pronoun with its form of 'ser' (to be):",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Yo",
+          "english": "soy"
+        },
+        {
+          "native": "Tú",
+          "english": "eres"
+        },
+        {
+          "native": "Él / Ella / Usted",
+          "english": "es"
+        },
+        {
+          "native": "Nosotros / Nosotras",
+          "english": "somos"
+        }
+      ],
+      "explanation": "Present tense of 'ser': yo soy (I am), tú eres (you are), él/ella/usted es (he/she is, you are – formal), nosotros somos (we are)."
+    },
+    {
+      "id": "es-u1-l1-q3",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Hola, me ___ Mateo y soy de España.",
+      "missingWord": "llamo",
+      "options": [
+        "llamo",
+        "llamas",
+        "llama",
+        "llamar"
+      ],
+      "correctAnswer": "llamo",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "To give your name, say 'me llamo…' (literally 'I call myself…'), from the reflexive verb 'llamarse'. With 'yo' the ending is -o: llamo."
+    },
+    {
+      "id": "es-u1-l1-q4",
+      "type": "scramble",
+      "prompt": "Put the words in order to introduce yourself:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Hola,",
+        "yo",
+        "soy",
+        "estudiante",
+        "de",
+        "español."
+      ],
+      "correctTokens": [
+        "Hola,",
+        "yo",
+        "soy",
+        "estudiante",
+        "de",
+        "español."
+      ],
+      "pairs": [],
+      "explanation": "'Hola, yo soy estudiante de español.' = Hi, I'm a student of Spanish. Order: greeting + subject + verb + rest. Note: no 'un' before a job or role after 'ser'."
+    },
+    {
+      "id": "es-u1-l1-q5",
+      "type": "multiple_choice",
+      "prompt": "What is the main difference between 'ser' and 'estar' (both mean 'to be')?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'Ser' is for identity, origin and job; 'estar' is for location and temporary states",
+        "'Estar' is only used for the weather",
+        "'Ser' is a regular verb in the present tense",
+        "They mean exactly the same thing"
+      ],
+      "correctAnswer": "'Ser' is for identity, origin and job; 'estar' is for location and temporary states",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Soy Ana, soy de Lima, soy profesora' (who/what you are) uses 'ser'. 'Estoy en casa, estoy cansada' (where you are, how you feel right now) uses 'estar'."
+    },
+    {
+      "id": "es-u1-l1-q6",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "¿Cómo ___ tú hoy? —Muy bien, gracias.",
+      "missingWord": "estás",
+      "options": [
+        "estás",
+        "eres",
+        "somos",
+        "estoy"
+      ],
+      "correctAnswer": "estás",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "To ask how someone is feeling, use 'estar': '¿Cómo estás?' = How are you? 'Eres' (ser) would ask what someone is like."
+    },
+    {
+      "id": "es-u1-l1-q7",
+      "type": "audio_listen",
+      "prompt": "Listen to the greeting. When would you use it?",
+      "phrase": "¡Buenos días! ¿Cómo amaneció hoy?",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "In the morning",
+        "In the evening",
+        "In the afternoon",
+        "When saying goodbye"
+      ],
+      "correctAnswer": "In the morning",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'¡Buenos días!' = Good morning, used until about midday. Then 'buenas tardes' (afternoon) and 'buenas noches' (evening/night)."
+    },
+    {
+      "id": "es-u1-l1-q8",
+      "type": "matching",
+      "prompt": "Match each greeting with a typical reply:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Mucho gusto",
+          "english": "Encantado / Igualmente"
+        },
+        {
+          "native": "¿Qué tal?",
+          "english": "Bien, ¿y tú?"
+        },
+        {
+          "native": "Buenas noches",
+          "english": "Que descanses"
+        },
+        {
+          "native": "Hasta luego",
+          "english": "Nos vemos pronto"
+        }
+      ],
+      "explanation": "Mucho gusto (Nice to meet you) → Encantado / Igualmente (Likewise). ¿Qué tal? (How's it going?) → Bien, ¿y tú? Buenas noches (Good night) → Que descanses (Sleep well). Hasta luego (See you later) → Nos vemos pronto (See you soon)."
+    },
+    {
+      "id": "es-u1-l1-q9",
+      "type": "multiple_choice",
+      "prompt": "Regular verbs ending in -ar, -er and -ir all share the same present-tense ending for 'yo'. Which is it?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "-o",
+        "-as",
+        "-e",
+        "-en"
+      ],
+      "correctAnswer": "-o",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "With 'yo', regular present-tense verbs end in -o: hablo (I speak), como (I eat), vivo (I live)."
+    },
+    {
+      "id": "es-u1-l1-q10",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Nosotros ___ en una empresa internacional.",
+      "missingWord": "trabajamos",
+      "options": [
+        "trabajamos",
+        "trabajan",
+        "trabajas",
+        "trabajo"
+      ],
+      "correctAnswer": "trabajamos",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Nosotros' (we) + an -ar verb takes the ending -amos: trabajar → trabajamos (we work)."
+    }
+  ]
+}

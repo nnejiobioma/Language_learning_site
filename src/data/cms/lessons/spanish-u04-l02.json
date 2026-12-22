@@ -1,0 +1,243 @@
+{
+  "language": "spanish",
+  "unit": "es-unit-4",
+  "order": 2,
+  "id": "es-u4-l2",
+  "title": "Lección 2: Hacer Planes, Acordar Encuentros y Grados de Preferencia",
+  "description": "Aprende a invitar, proponer planes de ocio, acordar fechas y expresar acuerdo o desacuerdo en gustos (a mí también, a mí tampoco).",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "es-u4-l2-q1",
+      "type": "scramble",
+      "prompt": "Put the words in order to invite a friend to the cinema:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "¿Quieres",
+        "venir",
+        "al",
+        "cine",
+        "este",
+        "viernes?"
+      ],
+      "correctTokens": [
+        "¿Quieres",
+        "venir",
+        "al",
+        "cine",
+        "este",
+        "viernes?"
+      ],
+      "pairs": [],
+      "explanation": "'¿Quieres venir al cine este viernes?' = Do you want to come to the cinema this Friday? '¿Quieres + infinitive?' is a friendly invitation."
+    },
+    {
+      "id": "es-u4-l2-q2",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "¿Qué te ___ si quedamos mañana a las cinco?",
+      "missingWord": "parece",
+      "options": [
+        "parece",
+        "gusta",
+        "piensas",
+        "haces"
+      ],
+      "correctAnswer": "parece",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'¿Qué te parece si…?' = How about…? / What do you think if…? It's the most common way to suggest a plan."
+    },
+    {
+      "id": "es-u4-l2-q3",
+      "type": "matching",
+      "prompt": "Match each invitation with a natural reply:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "¿Vamos a tomar algo?",
+          "english": "¡Vale, me parece genial!"
+        },
+        {
+          "native": "¿Te apetece una peli?",
+          "english": "¡Me encantaría, de acuerdo!"
+        },
+        {
+          "native": "¿A las ocho en la plaza?",
+          "english": "Perfecto, allí nos vemos."
+        },
+        {
+          "native": "¿Vienes al concierto?",
+          "english": "Lo siento, tengo que trabajar."
+        }
+      ],
+      "explanation": "¿Vamos a tomar algo? (Shall we get a drink?) → ¡Vale! (OK!). ¿Te apetece una peli? (Fancy a film?) → ¡Me encantaría! (I'd love to!). ¿A las ocho? → Perfecto. ¿Vienes al concierto? → Lo siento, tengo que trabajar (Sorry, I have to work)."
+    },
+    {
+      "id": "es-u4-l2-q4",
+      "type": "multiple_choice",
+      "prompt": "Someone says 'Me encanta el cine español' and you love it too. What do you say?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "A mí también",
+        "A mí tampoco",
+        "A mí no",
+        "Yo no"
+      ],
+      "correctAnswer": "A mí también",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'A mí también' = Me too. Use it to agree with a positive statement."
+    },
+    {
+      "id": "es-u4-l2-q5",
+      "type": "multiple_choice",
+      "prompt": "Someone says 'No me gusta nada el frío' and you don't like the cold either. What do you say?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "A mí tampoco",
+        "A mí también",
+        "A mí sí",
+        "Yo tampoco no"
+      ],
+      "correctAnswer": "A mí tampoco",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'A mí tampoco' = Me neither. Use it to agree with a negative statement."
+    },
+    {
+      "id": "es-u4-l2-q6",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "A mí no me gusta el té. —A mí ___, prefiero el café.",
+      "missingWord": "tampoco",
+      "options": [
+        "tampoco",
+        "también",
+        "sí",
+        "no"
+      ],
+      "correctAnswer": "tampoco",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "The first speaker doesn't like tea and neither do you, so you agree with a negative: 'A mí tampoco' = Me neither."
+    },
+    {
+      "id": "es-u4-l2-q7",
+      "type": "scramble",
+      "prompt": "Put the words in order to say you are very interested in learning languages:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Nos",
+        "interesa",
+        "mucho",
+        "aprender",
+        "nuevas",
+        "lenguas."
+      ],
+      "correctTokens": [
+        "Nos",
+        "interesa",
+        "mucho",
+        "aprender",
+        "nuevas",
+        "lenguas."
+      ],
+      "pairs": [],
+      "explanation": "'Nos interesa mucho aprender nuevas lenguas.' = We're very interested in learning new languages. An infinitive takes singular 'interesa'."
+    },
+    {
+      "id": "es-u4-l2-q8",
+      "type": "multiple_choice",
+      "prompt": "Someone says 'No me gusta nada madrugar' (I hate getting up early), but you like it. What do you say?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "A mí sí.",
+        "A mí también.",
+        "A mí tampoco.",
+        "A mí no."
+      ],
+      "correctAnswer": "A mí sí.",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'A mí sí' = I do. Use it to disagree with a negative statement."
+    },
+    {
+      "id": "es-u4-l2-q9",
+      "type": "matching",
+      "prompt": "Match each situation with the right reply:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "They like it, you like it too",
+          "english": "A mí también"
+        },
+        {
+          "native": "They like it, you don't",
+          "english": "A mí no"
+        },
+        {
+          "native": "They don't like it, you don't either",
+          "english": "A mí tampoco"
+        },
+        {
+          "native": "They don't like it, but you do",
+          "english": "A mí sí"
+        }
+      ],
+      "explanation": "Agreeing: también (positive) / tampoco (negative). Disagreeing: no (after a positive) / sí (after a negative)."
+    },
+    {
+      "id": "es-u4-l2-q10",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "¿A vosotros ___ gusta viajar al extranjero durante las vacaciones?",
+      "missingWord": "os",
+      "options": [
+        "os",
+        "les",
+        "nos",
+        "te"
+      ],
+      "correctAnswer": "os",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Vosotros' (you, plural, used in Spain) takes the pronoun 'os': '¿A vosotros os gusta viajar?' = Do you (all) like travelling?"
+    }
+  ]
+}

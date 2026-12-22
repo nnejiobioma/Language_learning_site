@@ -1,0 +1,466 @@
+{
+  "language": "yoruba",
+  "unit": "y-unit-15",
+  "order": 1,
+  "id": "y-u15-l1",
+  "title": "Lesson 1: Ìtumọ̀ Èdè, Òwe àti Àkànlò Èdè Yorùbá (Translation, Proverbs & Idioms)",
+  "description": "Master dynamic translation methodologies, deep idioms (Àkànlò Èdè), philosophical proverbs (Òwe), and modern media/tech registers.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "y-u15-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "What does the iconic proverb 'Òwe lẹṣin ọ̀rọ̀, bí ọ̀rọ̀ bá sọnù, òwe la fi ń wá a' establish about Yoruba discourse?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Proverbs are the horse of speech; when communication is lost or unclear, proverbs illuminate and recover the true meaning",
+        "Horses are sacred animals that must be praised",
+        "Never speak when riding a horse",
+        "Speech without grammar cannot be understood"
+      ],
+      "correctAnswer": "Proverbs are the horse of speech; when communication is lost or unclear, proverbs illuminate and recover the true meaning",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "This classic proverb defines the supreme philosophical and communicative status of proverbs in Yoruba eloquence."
+    },
+    {
+      "id": "y-u15-l1-q2",
+      "type": "matching",
+      "prompt": "Match deep idioms (Àkànlò Èdè) with their metaphorical meanings:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Tẹrígàsàn",
+          "english": "To die / Pass away"
+        },
+        {
+          "native": "Ṣojú kòkòrò",
+          "english": "To be excessively greedy / Covetous"
+        },
+        {
+          "native": "Fẹsẹ̀ fẹ́ẹ",
+          "english": "To flee rapidly in fear / Run for dear life"
+        },
+        {
+          "native": "Fọwọ́ rọ́rí",
+          "english": "To be plunged into destitution / Deep grief"
+        }
+      ],
+      "explanation": "Àkànlò èdè say things indirectly: \"lay the head on the mat\" (tẹrígàsàn) means to die."
+    },
+    {
+      "id": "y-u15-l1-q3",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "An idiom or figurative speech form in Yoruba is designated as '___'.",
+      "missingWord": "Àkànlò Èdè",
+      "options": [
+        "Àkànlò Èdè",
+        "Òwe",
+        "Àlọ́",
+        "Álífábẹ́ẹ̀tì"
+      ],
+      "correctAnswer": "Àkànlò Èdè",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Àkànlò Èdè' is the technical term for an idiomatic expression."
+    },
+    {
+      "id": "y-u15-l1-q4",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'He put his hands on his head (in grief).'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Ó",
+        "gbé",
+        "ọwọ́",
+        "lé",
+        "orí"
+      ],
+      "correctTokens": [
+        "Ó",
+        "gbé",
+        "ọwọ́",
+        "lé",
+        "orí"
+      ],
+      "pairs": [],
+      "explanation": "Ọwọ́ = hand (not owó, money). Putting the hands on the head is a sign of grief."
+    },
+    {
+      "id": "y-u15-l1-q5",
+      "type": "audio_listen",
+      "prompt": "Listen to the statement. What does it emphasize?",
+      "phrase": "Kò sí ohun tí ó wà lẹ́yìn ọ̀rọ̀ yìí mọ́",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "There is no hidden secret remaining behind this matter (The full truth is out)",
+        "The speaker is telling a lie",
+        "The matter will be settled tomorrow",
+        "Nobody knows what happened"
+      ],
+      "correctAnswer": "There is no hidden secret remaining behind this matter (The full truth is out)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Kò sí ohun tí ó wà lẹ́yìn...' = There is nothing left hidden behind this matter."
+    },
+    {
+      "id": "y-u15-l1-q6",
+      "type": "multiple_choice",
+      "prompt": "What does the idiom 'Gbé orí bẹ́rẹ́' mean in behavioral etiquette?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "To humble oneself / Bow modestly",
+        "To get a haircut",
+        "To wear a heavy crown",
+        "To sleep face down"
+      ],
+      "correctAnswer": "To humble oneself / Bow modestly",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Gbé orí bẹ́rẹ́' (lowering one's head) metaphorically means adopting a humble, respectful posture."
+    },
+    {
+      "id": "y-u15-l1-q7",
+      "type": "matching",
+      "prompt": "Match deep idioms related to social behavior:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Gbéni gúbú",
+          "english": "To mislead someone completely / Deceive into error"
+        },
+        {
+          "native": "Fa etí rẹ",
+          "english": "To caution someone sternly / Warn by pulling the ear"
+        },
+        {
+          "native": "Pa ohùn pọ̀",
+          "english": "To speak with unanimous consensus / Agreement"
+        },
+        {
+          "native": "Rẹ́rìn-ín ẹ̀wẹ̀kà",
+          "english": "To smile deceitfully / Mocking grin"
+        }
+      ],
+      "explanation": "More idioms about behaviour: misleading someone, warning someone, speaking with one voice."
+    },
+    {
+      "id": "y-u15-l1-q8",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "When translating text, dynamic translation that conveys the authentic cultural meaning is termed 'Ìtumọ̀ ___' (Sense-for-sense translation).",
+      "missingWord": "àgbọ́yé",
+      "options": [
+        "àgbọ́yé",
+        "ọ̀rọ̀-sí-ọ̀rọ̀",
+        "àkọlé",
+        "ìwé"
+      ],
+      "correctAnswer": "àgbọ́yé",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ìtumọ̀ àgbọ́yé' is sense-for-sense translation capturing true cultural comprehension."
+    },
+    {
+      "id": "y-u15-l1-q9",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'The Yoruba language is full of wisdom.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Èdè",
+        "Yorùbá",
+        "kún",
+        "fún",
+        "ọ̀pọ̀lọpọ̀",
+        "ọgbọ́n"
+      ],
+      "correctTokens": [
+        "Èdè",
+        "Yorùbá",
+        "kún",
+        "fún",
+        "ọ̀pọ̀lọpọ̀",
+        "ọgbọ́n"
+      ],
+      "pairs": [],
+      "explanation": "Kún fún = full of; ọ̀pọ̀lọpọ̀ = a lot of; ọgbọ́n = wisdom."
+    },
+    {
+      "id": "y-u15-l1-q10",
+      "type": "multiple_choice",
+      "prompt": "How is 'Artificial Intelligence' (AI) appropriately translated into contemporary technical Yoruba?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Ọgbọ́n àtọwọ́dá",
+        "Iná mànàmáná",
+        "Ẹ̀rọ ìbánisọ̀rọ̀",
+        "Ẹ̀rọ ayárabíàṣá"
+      ],
+      "correctAnswer": "Ọgbọ́n àtọwọ́dá",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Ọgbọ́n àtọwọ́dá = man-made intelligence. Iná mànàmáná is electricity, ẹ̀rọ ìbánisọ̀rọ̀ a telephone, ẹ̀rọ ayárabíàṣá a computer."
+    },
+    {
+      "id": "y-u15-l1-q11",
+      "type": "audio_listen",
+      "prompt": "Listen to the legal phrase. Which institution is being referred to?",
+      "phrase": "Ilé ẹjọ́ gíga jùlọ ní orílẹ̀-èdè Naìjíríà",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "The Supreme Court of the Federal Republic of Nigeria",
+        "The Federal Ministry of Finance",
+        "The National Assembly in Abuja",
+        "The Central Police Headquarters"
+      ],
+      "correctAnswer": "The Supreme Court of the Federal Republic of Nigeria",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ilé ẹjọ́ gíga jùlọ' directly translates to the Supreme Court."
+    },
+    {
+      "id": "y-u15-l1-q12",
+      "type": "matching",
+      "prompt": "Match modern democratic and civic terminology in Yoruba:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Ìwé Òfin Orílẹ̀-èdè",
+          "english": "National Constitution"
+        },
+        {
+          "native": "Ilé Ìgbìmọ̀ Aṣòfin",
+          "english": "Legislative Parliament / House of Assembly"
+        },
+        {
+          "native": "Ìjọba tiwa-n-tiwa",
+          "english": "Democracy (governance of the people by the people)"
+        },
+        {
+          "native": "Ìbò",
+          "english": "Vote / Ballot / Democratic election"
+        }
+      ],
+      "explanation": "Civic words: the constitution, the legislature, democracy (ìjọba tiwa-n-tiwa) and voting (ìbò)."
+    },
+    {
+      "id": "y-u15-l1-q13",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Literal word-for-word translation that produces awkward mechanical phrasing is called 'Ìtumọ̀ ọ̀rọ̀-sí-___'.",
+      "missingWord": "ọ̀rọ̀",
+      "options": [
+        "ọ̀rọ̀",
+        "òwe",
+        "ìwé",
+        "ilú"
+      ],
+      "correctAnswer": "ọ̀rọ̀",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ìtumọ̀ ọ̀rọ̀-sí-ọ̀rọ̀' (word-for-word translation) often destroys natural idiomatic flow."
+    },
+    {
+      "id": "y-u15-l1-q14",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'The governor announced a new free-education plan.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Gómìnà",
+        "kéde",
+        "ètò",
+        "tuntun",
+        "fún",
+        "ẹ̀kọ́",
+        "ọ̀fẹ́"
+      ],
+      "correctTokens": [
+        "Gómìnà",
+        "kéde",
+        "ètò",
+        "tuntun",
+        "fún",
+        "ẹ̀kọ́",
+        "ọ̀fẹ́"
+      ],
+      "pairs": [],
+      "explanation": "Gómìnà = governor; kéde = announced; ẹ̀kọ́ ọ̀fẹ́ = free education."
+    },
+    {
+      "id": "y-u15-l1-q15",
+      "type": "multiple_choice",
+      "prompt": "What does the idiom 'Fi ọwọ́ mú iná' mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "To court extreme danger / Play with fire",
+        "To cook food on the stove",
+        "To build a furnace",
+        "To ignite a torch"
+      ],
+      "correctAnswer": "To court extreme danger / Play with fire",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Fi ọwọ́ mú iná' (holding fire with bare hands) is an idiom for recklessly courting peril."
+    },
+    {
+      "id": "y-u15-l1-q16",
+      "type": "audio_listen",
+      "prompt": "Listen to the economic report. What trend is described?",
+      "phrase": "Ọ̀rọ̀ ajé orílẹ̀-èdè ń gbé pẹ́rẹ́",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "The national economy is steadily stabilizing and rebounding",
+        "Inflation has broken all records",
+        "Commercial banks have ceased operations",
+        "All markets have closed due to strikes"
+      ],
+      "correctAnswer": "The national economy is steadily stabilizing and rebounding",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ọ̀rọ̀ ajé' = economy; 'ń gbé pẹ́rẹ́' = is stabilizing / regaining strength."
+    },
+    {
+      "id": "y-u15-l1-q17",
+      "type": "multiple_choice",
+      "prompt": "Who was Bishop Samuel Ajayi Crowther in the history of standard Yoruba literature and translation?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "The pioneer scholar who reduced standard Yoruba to writing and translated the Holy Bible into Yoruba in the 19th century",
+        "A traditional hunter of Ibadan",
+        "A colonial railway engineer",
+        "A 20th-century radio broadcaster"
+      ],
+      "correctAnswer": "The pioneer scholar who reduced standard Yoruba to writing and translated the Holy Bible into Yoruba in the 19th century",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Bishop Samuel Ajayi Crowther (1809–1891) codified standard Yoruba grammar, vocabulary, and translated the Bible (*Bíbélì Mímọ́*)."
+    },
+    {
+      "id": "y-u15-l1-q18",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "In journalistic broadcasting, the United Nations is translated as 'Àjọ Ìṣọ̀kan Àwọn Orílẹ̀-èdè ___'.",
+      "missingWord": "Àgbáyé",
+      "options": [
+        "Àgbáyé",
+        "Nàìjíríà",
+        "Adúláwọ̀",
+        "Ẹgbẹ́"
+      ],
+      "correctAnswer": "Àgbáyé",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Àjọ Ìṣọ̀kan Àwọn Orílẹ̀-èdè Àgbáyé' is the official translation for the United Nations."
+    },
+    {
+      "id": "y-u15-l1-q19",
+      "type": "multiple_choice",
+      "prompt": "What does the proverb 'Àgbájọ ọwọ́ la fi ń sọ̀yà, àjèjì ọwọ́ kan kò lè gbé ẹrù dé orí' teach?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Collective community solidarity is required to overcome massive burdens",
+        "One should carry loads on the head",
+        "Rich people should buy trucks",
+        "Never carry goods without help"
+      ],
+      "correctAnswer": "Collective community solidarity is required to overcome massive burdens",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "This classic proverb counsels that solitary effort cannot lift overwhelming civic burdens without communal unity."
+    },
+    {
+      "id": "y-u15-l1-q20",
+      "type": "matching",
+      "prompt": "Match modern economic vocabulary in Yoruba journalism:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Ọ̀wọ́n gógó ọjà",
+          "english": "Inflation (prices rising fast)"
+        },
+        {
+          "native": "Owó tí ń wọlé",
+          "english": "Revenue / income"
+        },
+        {
+          "native": "Ọjà àkópọ̀ iṣòwò",
+          "english": "Stock exchange"
+        },
+        {
+          "native": "Owó pàṣípààrọ̀",
+          "english": "Foreign exchange rate"
+        }
+      ],
+      "explanation": "Economic words used in Yoruba news, for prices, income and markets."
+    }
+  ]
+}

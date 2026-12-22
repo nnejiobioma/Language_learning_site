@@ -1,0 +1,429 @@
+{
+  "language": "pidgin",
+  "unit": "p-unit-8",
+  "order": 2,
+  "id": "p-u8-l2",
+  "title": "Lesson 2: Classical NPE Proverbs & Philosophical Maxims",
+  "description": "Explore the deep oral literature and philosophy of Nigerian Pidgin: master allegorical proverbs and moral aphorisms.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "p-u8-l2-q1",
+      "type": "multiple_choice",
+      "prompt": "What is the sociopolitical meaning of the famous Nigerian proverb: 'Monkey dey work, baboon dey chop'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "One person toils and produces wealth while another unjustly exploits and consumes it",
+        "Wild animals should be protected in nature reserves",
+        "Hard work is always rewarded immediately without delay",
+        "Monkeys and baboons belong to the same biological genus"
+      ],
+      "correctAnswer": "One person toils and produces wealth while another unjustly exploits and consumes it",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "It is the master metaphor for systemic labor exploitation, cronyism, and uncredited toil."
+    },
+    {
+      "id": "p-u8-l2-q2",
+      "type": "multiple_choice",
+      "prompt": "What does 'Water don pass garri' indicate when discussing a community crisis?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "The crisis has escalated beyond repair or manageable control",
+        "Clean drinking water has arrived in the village",
+        "The price of cassava flour has dropped",
+        "It is time to eat dinner"
+      ],
+      "correctAnswer": "The crisis has escalated beyond repair or manageable control",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "When water exceeds the optimal ratio for soaking garri, it is ruined; hence the situation is out of hand."
+    },
+    {
+      "id": "p-u8-l2-q3",
+      "type": "multiple_choice",
+      "prompt": "What does 'Every day na for the thief, but one day na for the owner' teach about moral justice?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "A criminal may evade justice repeatedly, but eventual exposure and retribution are inevitable",
+        "Thieves should be invited to parties",
+        "Property should not be locked",
+        "The calendar has too many days"
+      ],
+      "correctAnswer": "A criminal may evade justice repeatedly, but eventual exposure and retribution are inevitable",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Traditional proverb warning that wrongdoing cannot evade justice indefinitely."
+    },
+    {
+      "id": "p-u8-l2-q4",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: 'No matter how lizard run, e must still lie down for _____ (ground).' ",
+      "phrase": "",
+      "sentence": "No matter how lizard run, e must still lie down for ___ (ground).",
+      "missingWord": "ground",
+      "options": [
+        "ground",
+        "tree",
+        "wall",
+        "sky"
+      ],
+      "correctAnswer": "ground",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "A maxim of humility reminding the arrogant that mortality and earth await everyone."
+    },
+    {
+      "id": "p-u8-l2-q5",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: 'Pikin wey say im mama no go sleep, im sef no go see _____ (sleep).' ",
+      "phrase": "",
+      "sentence": "Pikin wey say im mama no go sleep, im sef no go see ___ (sleep).",
+      "missingWord": "sleep",
+      "options": [
+        "sleep",
+        "chop",
+        "money",
+        "house"
+      ],
+      "correctAnswer": "sleep",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Proverb on mutual consequence: a child preventing its mother from resting will also stay awake."
+    },
+    {
+      "id": "p-u8-l2-q6",
+      "type": "multiple_choice",
+      "prompt": "What does 'Khaki no be leather' mean when assessing quality and endurance?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Surface appearances cannot substitute for genuine durability and true substance",
+        "Soldiers should wear leather jackets",
+        "Cloth is cheaper than cow skin",
+        "Tailors should use real leather"
+      ],
+      "correctAnswer": "Surface appearances cannot substitute for genuine durability and true substance",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Khaki no be leather' contrasts cheap imitation with authentic, tested resilience."
+    },
+    {
+      "id": "p-u8-l2-q7",
+      "type": "multiple_choice",
+      "prompt": "What does 'Person wey dey sell egg no dey start fight for market' advise?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Those with delicate, fragile interests or reputations should avoid starting unnecessary confrontations",
+        "Eggs are too expensive to throw",
+        "Market fights are entertaining",
+        "Egg sellers should learn wrestling"
+      ],
+      "correctAnswer": "Those with delicate, fragile interests or reputations should avoid starting unnecessary confrontations",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Equivalent to 'People who live in glass houses should not throw stones'."
+    },
+    {
+      "id": "p-u8-l2-q8",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: 'Slow and steady dey win _____ (race).' ",
+      "phrase": "",
+      "sentence": "Slow and steady dey win ___ (race).",
+      "missingWord": "race",
+      "options": [
+        "race",
+        "money",
+        "food",
+        "cup"
+      ],
+      "correctAnswer": "race",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "A maxim praising consistency and patient persistence."
+    },
+    {
+      "id": "p-u8-l2-q9",
+      "type": "multiple_choice",
+      "prompt": "What does 'Soup wey sweet, na money kill am' mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Superior, premium quality requires adequate investment, capital, and effort",
+        "Cooks steal money from their employers",
+        "Expensive soup gives stomach pain",
+        "Money can be dissolved in hot broth"
+      ],
+      "correctAnswer": "Superior, premium quality requires adequate investment, capital, and effort",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "You get what you pay for; excellence requires sufficient resources."
+    },
+    {
+      "id": "p-u8-l2-q10",
+      "type": "multiple_choice",
+      "prompt": "What does 'If breeze blow, foul yansh go open' mean in political discourse?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "When crisis or scrutiny arises, all hidden secrets and corrupt practices are laid bare",
+        "Chickens dislike windy weather",
+        "Birds fly when storm winds blow",
+        "Farmers should lock their hen house"
+      ],
+      "correctAnswer": "When crisis or scrutiny arises, all hidden secrets and corrupt practices are laid bare",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Sudden disruptions expose hypocrisies that were previously carefully concealed."
+    },
+    {
+      "id": "p-u8-l2-q11",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: 'Wetin elder see while sitting down, pikin no fit see am even if e climb _____ (tree).' ",
+      "phrase": "",
+      "sentence": "Wetin elder see while sitting down, pikin no fit see am even if e climb ___ (tree).",
+      "missingWord": "tree",
+      "options": [
+        "tree",
+        "roof",
+        "ladder",
+        "mountain"
+      ],
+      "correctAnswer": "tree",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Honors the irreplaceable wisdom, foresight, and experience of age."
+    },
+    {
+      "id": "p-u8-l2-q12",
+      "type": "multiple_choice",
+      "prompt": "What does 'Follow who know road' teach the youth?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Seek the mentorship and guidance of seasoned, knowledgeable veterans who know the path to success",
+        "Never travel alone on dark highways",
+        "Follow the GPS navigation map only",
+        "Become a traffic warden"
+      ],
+      "correctAnswer": "Seek the mentorship and guidance of seasoned, knowledgeable veterans who know the path to success",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Follow who know road' advocates humility and learning from experienced pioneers."
+    },
+    {
+      "id": "p-u8-l2-q13",
+      "type": "multiple_choice",
+      "prompt": "What does 'Dead body no dey fear grave' mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Someone who has already hit rock bottom or lost everything has nothing left to fear",
+        "Graveyards are peaceful places to visit",
+        "Corpses have nervous systems",
+        "Fear is an emotion of ghosts"
+      ],
+      "correctAnswer": "Someone who has already hit rock bottom or lost everything has nothing left to fear",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Describes reckless courage born of absolute desperation."
+    },
+    {
+      "id": "p-u8-l2-q14",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: 'Monkey dey work, baboon dey _____ (chop).' ",
+      "phrase": "",
+      "sentence": "Monkey dey work, baboon dey ___ (chop).",
+      "missingWord": "chop",
+      "options": [
+        "chop",
+        "sleep",
+        "sing",
+        "run"
+      ],
+      "correctAnswer": "chop",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Iconic proverb of labor exploitation."
+    },
+    {
+      "id": "p-u8-l2-q15",
+      "type": "scramble",
+      "prompt": "Arrange the words to say: 'Monkey works while baboon eats the food.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "chop",
+        "dey",
+        "work,",
+        "baboon",
+        "Monkey",
+        "dey"
+      ],
+      "correctTokens": [
+        "Monkey",
+        "dey",
+        "work,",
+        "baboon",
+        "dey",
+        "chop"
+      ],
+      "pairs": [],
+      "explanation": "Master proverb: 'Monkey dey work, baboon dey chop'."
+    },
+    {
+      "id": "p-u8-l2-q16",
+      "type": "scramble",
+      "prompt": "Arrange the words to say: 'The water has exceeded the garri flour.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "don",
+        "garri",
+        "pass",
+        "Water"
+      ],
+      "correctTokens": [
+        "Water",
+        "don",
+        "pass",
+        "garri"
+      ],
+      "pairs": [],
+      "explanation": "'Water don pass garri' signifies a crisis beyond remediation."
+    },
+    {
+      "id": "p-u8-l2-q17",
+      "type": "matching",
+      "prompt": "Match the Pidgin proverb to its core philosophical lesson:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Labor exploitation and injustice",
+          "english": "Monkey dey work baboon dey chop"
+        },
+        {
+          "native": "Crisis has exceeded manageable bounds",
+          "english": "Water don pass garri"
+        },
+        {
+          "native": "Value seasoned mentorship",
+          "english": "Follow who know road"
+        },
+        {
+          "native": "Appearance vs genuine substance",
+          "english": "Khaki no be leather"
+        }
+      ],
+      "explanation": "Philosophical foundations of NPE oral wisdom."
+    },
+    {
+      "id": "p-u8-l2-q18",
+      "type": "matching",
+      "prompt": "Match the proverb to its English equivalent:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "People in glass houses shouldn't throw stones",
+          "english": "Egg seller no dey fight"
+        },
+        {
+          "native": "You get what you pay for",
+          "english": "Soup wey sweet na money kill am"
+        },
+        {
+          "native": "Crime does not pay in the long run",
+          "english": "Every day for thief, one day for owner"
+        },
+        {
+          "native": "A desperate man has nothing to lose",
+          "english": "Dead body no dey fear grave"
+        }
+      ],
+      "explanation": "Cross-cultural proverbs and idioms."
+    },
+    {
+      "id": "p-u8-l2-q19",
+      "type": "audio_listen",
+      "prompt": "Listen to the audio text: 'My brother, follow who know road make your leg no hit stone.' What practical advice is offered?",
+      "phrase": "My brother, follow who know road make your leg no hit stone.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Follow knowledgeable mentors so you do not stumble into avoidable failure",
+        "Always wear iron boots when walking",
+        "Remove all stones from the village roads",
+        "Travel only at night when roads are cool"
+      ],
+      "correctAnswer": "Follow knowledgeable mentors so you do not stumble into avoidable failure",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Follow who know road make your leg no hit stone' counsels seeking wise guidance."
+    },
+    {
+      "id": "p-u8-l2-q20",
+      "type": "audio_listen",
+      "prompt": "Listen to the audio text: 'Remember say khaki no be leather, so no pretend pass your level.' What warning is given against pretension?",
+      "phrase": "Remember say khaki no be leather, so no pretend pass your level.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Do not live beyond your means or pretend to have substance you lack",
+        "Khaki fabric makes superior raincoats",
+        "Leather jackets are forbidden in school",
+        "Cloth is more durable than genuine leather"
+      ],
+      "correctAnswer": "Do not live beyond your means or pretend to have substance you lack",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Counsels humility and authenticity over fake lifestyle flexing."
+    }
+  ]
+}

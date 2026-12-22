@@ -1,0 +1,200 @@
+{
+  "language": "german",
+  "unit": "de-unit-7",
+  "order": 3,
+  "id": "de-u7-l3",
+  "title": "Lesson 7.3: Arbeitsverträge verstehen",
+  "description": "Rechtsklauseln im Arbeitsvertrag: Probezeit, Kündigungsfristen, Überstundenregelung, Schweigepflicht und Urlaubstage.",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "de-u7-l3-q1",
+      "type": "multiple_choice",
+      "prompt": "Wie lange darf eine 'Probezeit' in einem deutschen Arbeitsvertrag maximal dauern?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Höchstens sechs Monate",
+        "Höchstens drei Monate",
+        "Höchstens zwölf Monate",
+        "Höchstens zwei Jahre"
+      ],
+      "correctAnswer": "Höchstens sechs Monate",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Nach deutschem Arbeitsrecht ist die Probezeit auf maximal 6 Monate begrenzt; währenddessen gilt eine verkürzte Kündigungsfrist von 2 Wochen."
+    },
+    {
+      "id": "de-u7-l3-q2",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Der gesetzliche Mindesturlaub beträgt in Deutschland bei einer 5-Tage-Woche 20 Arbeitstage pro ___.",
+      "missingWord": "Kalenderjahr",
+      "options": [
+        "Kalenderjahr",
+        "Halbjahr",
+        "Quartal",
+        "Monat"
+      ],
+      "correctAnswer": "Kalenderjahr",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Nach dem Bundesurlaubsgesetz stehen jedem Vollzeitbeschäftigten mindestens 20 Tage Urlaub im Kalenderjahr zu (oft tariflich 28–30 Tage)."
+    },
+    {
+      "id": "de-u7-l3-q3",
+      "type": "matching",
+      "prompt": "Ordnen Sie die Vertragsklauseln ihren Rechtsbedeutungen zu:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Verschwiegenheitspflicht",
+          "english": "Geheimhaltung betrieblicher Geschäftsgeheimnisse"
+        },
+        {
+          "native": "Nebentätigkeitsverbot",
+          "english": "Zweitjobs bedürfen der vorherigen Genehmigung des Arbeitgebers"
+        },
+        {
+          "native": "Kündigungsfrist",
+          "english": "Zeitraum zwischen Kündigungsschreiben und Beendigung"
+        },
+        {
+          "native": "Ausschlussfrist",
+          "english": "Ansprüche verfallen, wenn sie nicht binnen Frist geltend gemacht werden"
+        }
+      ],
+      "explanation": "Achten Sie vor allem auf Kündigungsfrist und Ausschlussfrist: Wer eine Ausschlussfrist verpasst, verliert z. B. Ansprüche auf nicht bezahlte Überstunden."
+    },
+    {
+      "id": "de-u7-l3-q4",
+      "type": "scramble",
+      "prompt": "Bauen Sie die Vertragsklausel zu Überstunden zusammen:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Überstunden",
+        "müssen",
+        "vom",
+        "Vorgesetzten",
+        "vorab",
+        "schriftlich",
+        "angeordnet",
+        "werden."
+      ],
+      "correctTokens": [
+        "Überstunden",
+        "müssen",
+        "vom",
+        "Vorgesetzten",
+        "vorab",
+        "schriftlich",
+        "angeordnet",
+        "werden."
+      ],
+      "pairs": [],
+      "explanation": "Passivkonstruktion mit Modalverb zur rechtlichen Absicherung von Mehrarbeit."
+    },
+    {
+      "id": "de-u7-l3-q5",
+      "type": "multiple_choice",
+      "prompt": "Was bedeutet die Klausel 'Pauschalierung von Überstunden' ('Überstunden sind mit dem Gehalt abgegolten')?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Sie ist nur wirksam, wenn eine konkrete Höchstzahl an Stunden genannt ist",
+        "Sie ist immer wirksam, wenn sie im Vertrag steht",
+        "Sie ist nie wirksam",
+        "Sie gilt nur für Teilzeitkräfte"
+      ],
+      "correctAnswer": "Sie ist nur wirksam, wenn eine konkrete Höchstzahl an Stunden genannt ist",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Das Bundesarbeitsgericht verlangt transparente Grenzen; Klauseln wie 'alle Überstunden sind abgegolten' sind bei normalen Gehältern unwirksam."
+    },
+    {
+      "id": "de-u7-l3-q6",
+      "type": "audio_listen",
+      "prompt": "Hören Sie den Personalleiter zur Kündigungsfrist. Wie lange beträgt sie nach der Probezeit?",
+      "phrase": "Nach erfolgreichem Ablauf der Probezeit beträgt die Kündigungsfrist drei Monate zum Monatsende.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Drei Monate zum Monatsende",
+        "Vier Wochen zum Monatsende",
+        "Drei Monate zum Quartalsende",
+        "Zwei Wochen ohne Stichtag"
+      ],
+      "correctAnswer": "Drei Monate zum Monatsende",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Der Personalleiter nennt: 'drei Monate zum Monatsende'."
+    },
+    {
+      "id": "de-u7-l3-q7",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Änderungen und Ergänzungen dieses Vertrages bedürfen der ___.",
+      "missingWord": "Schriftform",
+      "options": [
+        "Schriftform",
+        "Kurzform",
+        "Grundform",
+        "Höflichkeitsform"
+      ],
+      "correctAnswer": "Schriftform",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Die 'Schriftformklausel' sichert ab, dass mündliche Absprachen keine Rechtswirksamkeit entfalten."
+    },
+    {
+      "id": "de-u7-l3-q8",
+      "type": "matching",
+      "prompt": "Ordnen Sie die Lohnbestandteile ihren Definitionen zu:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Bruttogehalt",
+          "english": "Gesamtvergütung vor Abzug von Steuern und Sozialabgaben"
+        },
+        {
+          "native": "Nettogehalt",
+          "english": "Auszahlungsbetrag auf das Girokonto des Arbeitnehmers"
+        },
+        {
+          "native": "Sozialversicherungsbeiträge",
+          "english": "Rente, Kranken-, Pflege- und Arbeitslosenversicherung"
+        },
+        {
+          "native": "Lohnsteuer",
+          "english": "Direkt an das Finanzamt abzuführende Einkommensteuer"
+        }
+      ],
+      "explanation": "Brutto minus Lohnsteuer und Sozialversicherungsbeiträge (Rente, Kranken-, Pflege- und Arbeitslosenversicherung) ergibt das Netto."
+    }
+  ]
+}

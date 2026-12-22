@@ -1,0 +1,210 @@
+{
+  "language": "german",
+  "unit": "de-unit-10",
+  "order": 2,
+  "id": "de-u10-l2",
+  "title": "Lesson 10.2: Rhetorik & Debattenkultur",
+  "description": "Nuancierte politische Reden dekonstruieren, rhetorische Stilfiguren (Chiasmus, Antithese, Klimax, Ironie), Streitkultur im Bundestag.",
+  "xp": 35,
+  "questions": [
+    {
+      "id": "de-u10-l2-q1",
+      "type": "multiple_choice",
+      "prompt": "Welche rhetorische Figur liegt vor in: 'Ich schlafe am Tag, in der Nacht wache ich' (spiegelbildliche Überkreuzstellung von Satzgliedern)?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Chiasmus",
+        "Alliteration",
+        "Litotes",
+        "Metapher"
+      ],
+      "correctAnswer": "Chiasmus",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Der Chiasmus (benannt nach dem griechischen Buchstaben Chi / X) bezeichnet die synchrone Überkreuzung von Wortstellungen."
+    },
+    {
+      "id": "de-u10-l2-q2",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Die Formulierung 'Er ist nicht gerade unklug' ist eine klassische ___ (doppelte Verneinung zur Hervorhebung).",
+      "missingWord": "Litotes",
+      "options": [
+        "Litotes",
+        "Ellipse",
+        "Hyperbel",
+        "Anapher"
+      ],
+      "correctAnswer": "Litotes",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Die 'Litotes' betont eine Eigenschaft durch die Verneinung des Gegenteils ('nicht unklug' = sehr klug)."
+    },
+    {
+      "id": "de-u10-l2-q3",
+      "type": "matching",
+      "prompt": "Ordnen Sie die rhetorischen Stilfiguren ihren Definitionen zu:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Klimax",
+          "english": "Stufenartige Steigerung ('Ich kam, sah und siegte')"
+        },
+        {
+          "native": "Oxymoron",
+          "english": "Verbindung zweier scheinbar widersprüchlicher Begriffe ('bittersüß')"
+        },
+        {
+          "native": "Euphemismus",
+          "english": "Beschönigende Umschreibung eines negativen Sachverhalts"
+        },
+        {
+          "native": "Hyperbel",
+          "english": "Stilistische Übertreibung ('ein Meer von Tränen')"
+        }
+      ],
+      "explanation": "Klimax steigert, Oxymoron verbindet Gegensätze, Euphemismus beschönigt, Hyperbel übertreibt."
+    },
+    {
+      "id": "de-u10-l2-q4",
+      "type": "scramble",
+      "prompt": "Bauen Sie den rhetorisch geschliffenen Bundestagsbeitrag zusammen:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Wer",
+        "die",
+        "Freiheit",
+        "opfert,",
+        "um",
+        "Sicherheit",
+        "zu",
+        "gewinnen,",
+        "wird",
+        "am",
+        "Ende",
+        "beides",
+        "verlieren."
+      ],
+      "correctTokens": [
+        "Wer",
+        "die",
+        "Freiheit",
+        "opfert,",
+        "um",
+        "Sicherheit",
+        "zu",
+        "gewinnen,",
+        "wird",
+        "am",
+        "Ende",
+        "beides",
+        "verlieren."
+      ],
+      "pairs": [],
+      "explanation": "Berühmte staatsphilosophische Maxime zur Abwägung von Bürgerrechten und staatlicher Sicherheit."
+    },
+    {
+      "id": "de-u10-l2-q5",
+      "type": "multiple_choice",
+      "prompt": "Was versteht man unter 'subtiler Ironie' in einer politischen Debatte?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Spott, bei dem das Gesagte dem Gemeinten widerspricht, aber durch Ton oder Kontext erkennbar ist",
+        "Eine offene, scharfe Kritik am Gegner",
+        "Eine Übertreibung, um ein Argument zu verstärken",
+        "Ein Witz, der die Stimmung auflockern soll"
+      ],
+      "correctAnswer": "Spott, bei dem das Gesagte dem Gemeinten widerspricht, aber durch Ton oder Kontext erkennbar ist",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Ironie sagt das Gegenteil des Gemeinten. Offene Kritik ist Polemik, Übertreibung eine Hyperbel."
+    },
+    {
+      "id": "de-u10-l2-q6",
+      "type": "audio_listen",
+      "prompt": "Hören Sie den Parlamentsredner. Welches rhetorische Mittel dominiert seinen Appell?",
+      "phrase": "Wir wollen den Wandel gestalten. Wir wollen die Zukunft sichern. Wir wollen den Zusammenhalt stärken.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Eine Anapher (gleicher Satzanfang: 'Wir wollen…')",
+        "Eine Klimax (stufenweise Steigerung)",
+        "Eine rhetorische Frage",
+        "Ein Chiasmus (Überkreuzstellung)"
+      ],
+      "correctAnswer": "Eine Anapher (gleicher Satzanfang: 'Wir wollen…')",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Die dreifache Wiederholung von 'Wir wollen...' am Satzbeginn ist eine wirkungsvolle 'Anapher'."
+    },
+    {
+      "id": "de-u10-l2-q7",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Eine scheinbare Frage, auf die keine reale Antwort erwartet wird, nennt man eine ___ Frage.",
+      "missingWord": "rhetorische",
+      "options": [
+        "rhetorische",
+        "suggestive",
+        "offene",
+        "geschlossene"
+      ],
+      "correctAnswer": "rhetorische",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Eine 'rhetorische Frage' erwartet keine Antwort. Eine Suggestivfrage legt eine Antwort nahe, erwartet aber eine."
+    },
+    {
+      "id": "de-u10-l2-q8",
+      "type": "matching",
+      "prompt": "Ordnen Sie die Formen der Redekunst zu:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "die Laudatio",
+          "english": "Festrede zur Würdigung einer herausragenden Persönlichkeit"
+        },
+        {
+          "native": "die Philippika",
+          "english": "Leidenschaftliche, strafende Angriffsrede gegen Missstände"
+        },
+        {
+          "native": "das Plädoyer",
+          "english": "Schlussvortrag vor Gericht oder nachdrückliche Fürsprache"
+        },
+        {
+          "native": "das Bonmot",
+          "english": "Treffende, geistreiche und pointierte Bemerkung"
+        }
+      ],
+      "explanation": "Laudatio = Lobrede, Philippika = Angriffsrede, Plädoyer = Schlussvortrag oder Fürsprache, Bonmot = geistreiche Bemerkung."
+    }
+  ]
+}

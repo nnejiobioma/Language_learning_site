@@ -1,0 +1,184 @@
+{
+  "language": "mandarin",
+  "unit": "zh-unit-5",
+  "order": 3,
+  "id": "zh-u5-l3",
+  "title": "Lesson 5.3: 成语精髓与语境恰切运用 (Idiomatic Chengyu in Context)",
+  "description": "精读并辨析HSK 5/6核心成语：举一反三、按部就班、饮水思源、半途而废、防患于未然在论述语境中的精准运用。",
+  "xp": 35,
+  "questions": [
+    {
+      "id": "zh-u5-l3-q1",
+      "type": "multiple_choice",
+      "prompt": "成语'举一反三'源自《论语》，在现代教育和思维训练中用来指代什么核心能力？",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "从一件事类推出其他同类的事",
+        "一道题做三遍",
+        "三个人合作完成一件事",
+        "反对三次以后就同意"
+      ],
+      "correctAnswer": "从一件事类推出其他同类的事",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'举一反三'出自《论语》，形容善于类推、学习能力强。"
+    },
+    {
+      "id": "zh-u5-l3-q2",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "科研攻关必须要有持之以恒的毅力，最忌讳的是三天打鱼两天晒网、半途而 ___。",
+      "missingWord": "废",
+      "options": [
+        "废",
+        "退",
+        "弃",
+        "止"
+      ],
+      "correctAnswer": "废",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'半途而废'（Bàn tú ér fèi）形容做事不能坚持到底，半路上就停止废弃（Give up halfway）。"
+    },
+    {
+      "id": "zh-u5-l3-q3",
+      "type": "scramble",
+      "prompt": "连词成句：'学习任何外语都必须循序渐进。'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "学习任何外语都必须循序渐进。",
+      "tokens": [
+        "学习",
+        "任何",
+        "外语",
+        "都",
+        "必须",
+        "循序渐进。"
+      ],
+      "correctTokens": [
+        "学习",
+        "任何",
+        "外语",
+        "都",
+        "必须",
+        "循序渐进。"
+      ],
+      "pairs": [],
+      "explanation": "'循序渐进'：按照顺序一步一步前进。"
+    },
+    {
+      "id": "zh-u5-l3-q4",
+      "type": "matching",
+      "prompt": "将下列常用高频成语与对应的褒贬感情色彩及释义进行匹配：",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "饮水思源 (Yǐn shuǐ sī yuán)",
+          "english": "Commendatory (褒义): Never forget one's origins or benefactors"
+        },
+        {
+          "native": "掩耳盗铃 (Yǎn ěr dào líng)",
+          "english": "Derogatory (贬义): Deceiving oneself through foolish self-delusion"
+        },
+        {
+          "native": "防患未然 (Fáng huàn wèi rán)",
+          "english": "Neutral/Commendatory: Take preventative measures before disaster"
+        },
+        {
+          "native": "画蛇添足 (Huà shé tiān zú)",
+          "english": "Derogatory (贬义): Ruining the effect by adding redundant extras"
+        }
+      ],
+      "explanation": "成语有褒贬：饮水思源（褒）、掩耳盗铃（贬）、防患未然（褒/中性）、画蛇添足（贬）。"
+    },
+    {
+      "id": "zh-u5-l3-q5",
+      "type": "multiple_choice",
+      "prompt": "成语'拔苗助长'在教育子女或制定企业战略时，通常用来告诫人们什么深刻教训？",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "违反规律、急于求成，反而坏事",
+        "农民要多浇水",
+        "只要努力，禾苗就能长得更快",
+        "要用科技改良农业"
+      ],
+      "correctAnswer": "违反规律、急于求成，反而坏事",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'拔苗助长'：把禾苗往上拔想让它长快，结果禾苗死了。"
+    },
+    {
+      "id": "zh-u5-l3-q6",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "这项重大科学成果的取得，是全体实验室科研人员多年通力合作、精益求 ___ 的结晶。",
+      "missingWord": "精",
+      "options": [
+        "精",
+        "高",
+        "好",
+        "善"
+      ],
+      "correctAnswer": "精",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'精益求精'（Constantly strive for perfection / excellence）形容对技术或成果已经很好但仍要求更好。"
+    },
+    {
+      "id": "zh-u5-l3-q7",
+      "type": "audio_listen",
+      "prompt": "听语音：说话人引用成语'未雨绸缪'在此处的核心含义是？",
+      "phrase": "面对瞬息万变的市场竞争，企业唯有未雨绸缪、勇于革新，方能在危机来临之际立于不败之地。",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "事先做好准备",
+        "下雨前买伞",
+        "天气好就不用担心",
+        "放弃所有业务"
+      ],
+      "correctAnswer": "事先做好准备",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'未雨绸缪'：趁没下雨先修好门窗，比喻事先做好准备。"
+    },
+    {
+      "id": "zh-u5-l3-q8",
+      "type": "multiple_choice",
+      "prompt": "关于现代汉语成语的语法功能，下列描述哪一项是完全客观正确的？",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "成语多是四字格，结构固定，在句中可以作主语、谓语、定语、状语等",
+        "成语只能作主语",
+        "成语只出现在诗歌里",
+        "成语的字序可以随意调换"
+      ],
+      "correctAnswer": "成语多是四字格，结构固定，在句中可以作主语、谓语、定语、状语等",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "成语结构固定，不能改字序；用法灵活：'他精益求精'（谓语）、'胸有成竹地走上台'（状语）。"
+    }
+  ]
+}

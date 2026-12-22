@@ -1,0 +1,295 @@
+{
+  "language": "spanish",
+  "unit": "es-unit-14",
+  "order": 2,
+  "id": "es-u14-l2",
+  "title": "Lección 2: Alfabetización Mediática, Periodismo y Debate Cívico",
+  "description": "Aprende los géneros periodísticos (editorial, crónica), las fuentes fidedignas y expresa juicios cívicos e indignación social.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "es-u14-l2-q1",
+      "type": "scramble",
+      "prompt": "Ordena las palabras para expresar indignación cívica ante una noticia:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Es",
+        "inaceptable",
+        "que",
+        "se",
+        "toleren",
+        "semejantes",
+        "actos",
+        "de",
+        "corrupción."
+      ],
+      "correctTokens": [
+        "Es",
+        "inaceptable",
+        "que",
+        "se",
+        "toleren",
+        "semejantes",
+        "actos",
+        "de",
+        "corrupción."
+      ],
+      "pairs": [],
+      "explanation": "Matriz valorativa impersonal de juicio social: 'Es inaceptable que + subjuntivo'."
+    },
+    {
+      "id": "es-u14-l2-q2",
+      "type": "matching",
+      "prompt": "Empareja los géneros periodísticos con sus características:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "El editorial",
+          "english": "Artículo de opinión que refleja la postura del diario"
+        },
+        {
+          "native": "Reportaje a fondo",
+          "english": "Investigación exhaustiva y contrastada"
+        },
+        {
+          "native": "Columna de opinión",
+          "english": "Texto firmado con la visión subjetiva del autor"
+        },
+        {
+          "native": "La crónica",
+          "english": "Narración cronológica valorativa de un acontecimiento"
+        }
+      ],
+      "explanation": "El editorial expresa la postura del periódico (sin firma); la columna, la opinión firmada de un autor; el reportaje investiga a fondo; la crónica narra y valora un hecho en orden cronológico."
+    },
+    {
+      "id": "es-u14-l2-q3",
+      "type": "scramble",
+      "prompt": "Ordena las palabras para advertir sobre la desinformación en redes:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Debemos",
+        "contrastar",
+        "las",
+        "fuentes",
+        "para",
+        "evitar",
+        "las",
+        "noticias",
+        "falsas."
+      ],
+      "correctTokens": [
+        "Debemos",
+        "contrastar",
+        "las",
+        "fuentes",
+        "para",
+        "evitar",
+        "las",
+        "noticias",
+        "falsas."
+      ],
+      "pairs": [],
+      "explanation": "Estructura de alfabetización mediática: verbo modal + infinitivo."
+    },
+    {
+      "id": "es-u14-l2-q4",
+      "type": "audio_listen",
+      "prompt": "Escucha el titular informativo y selecciona el tema central de la emisión:",
+      "phrase": "El parlamento aprobó anoche por unanimidad la nueva ley de protección de datos y transparencia informativa.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Aprobación unánime de la ley de protección de datos",
+        "Disolución del parlamento por desacuerdos",
+        "Aumento masivo de impuestos sobre la prensa",
+        "Cierre temporal de canales de televisión"
+      ],
+      "correctAnswer": "Aprobación unánime de la ley de protección de datos",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "El titular destaca con nitidez la aprobación de la ley de protección de datos."
+    },
+    {
+      "id": "es-u14-l2-q5",
+      "type": "matching",
+      "prompt": "Empareja los términos de sociología y comunicación:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Cámara de eco",
+          "english": "Entorno donde solo se refuerzan opiniones afines"
+        },
+        {
+          "native": "Sesgo de confirmación",
+          "english": "Tendencia a aceptar solo datos que respaldan prejuicios"
+        },
+        {
+          "native": "Libertad de prensa",
+          "english": "Derecho fundamental a difundir información veraz"
+        },
+        {
+          "native": "Polarización social",
+          "english": "División extrema de la opinión pública en bandos"
+        }
+      ],
+      "explanation": "Una cámara de eco solo refuerza opiniones afines; el sesgo de confirmación nos hace aceptar lo que coincide con lo que ya pensamos; la polarización divide a la sociedad en bandos."
+    },
+    {
+      "id": "es-u14-l2-q6",
+      "type": "scramble",
+      "prompt": "Ordena los elementos de una condicional irreal en presente con imperfecto de subjuntivo:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Si",
+        "tuviera",
+        "más",
+        "tiempo,",
+        "leería",
+        "los",
+        "periódicos",
+        "a",
+        "diario."
+      ],
+      "correctTokens": [
+        "Si",
+        "tuviera",
+        "más",
+        "tiempo,",
+        "leería",
+        "los",
+        "periódicos",
+        "a",
+        "diario."
+      ],
+      "pairs": [],
+      "explanation": "Estructura de condición potencial/irreal: Si + imperfecto de subjuntivo ('tuviera') + condicional simple ('leería')."
+    },
+    {
+      "id": "es-u14-l2-q7",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Habría sido deseable que los ministros ___ a una rueda de preguntas abierta.",
+      "missingWord": "comparecieran",
+      "options": [
+        "comparecieran",
+        "comparezcan",
+        "comparecerían",
+        "comparecían"
+      ],
+      "correctAnswer": "comparecieran",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Estructura de pretérito ('Habría sido deseable que') + imperfecto de subjuntivo: 'comparecieran'."
+    },
+    {
+      "id": "es-u14-l2-q8",
+      "type": "multiple_choice",
+      "prompt": "¿Qué significa la locución 'dar la cara' en el ámbito público?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Asumir la responsabilidad públicamente ante un problema",
+        "Esconderse de los periodistas",
+        "Echar la culpa a otras personas",
+        "Cambiar de opinión en público"
+      ],
+      "correctAnswer": "Asumir la responsabilidad públicamente ante un problema",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Dar la cara' es una locución idiomática de madurez y responsabilidad pública."
+    },
+    {
+      "id": "es-u14-l2-q9",
+      "type": "matching",
+      "prompt": "Empareja las locuciones periodísticas de citación:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Según fuentes oficiales",
+          "english": "Cita respaldada por portavoces autorizados"
+        },
+        {
+          "native": "Bajo anonimato",
+          "english": "Testimonio con reserva estricta de identidad"
+        },
+        {
+          "native": "En exclusiva",
+          "english": "Información otorgada únicamente a ese medio"
+        },
+        {
+          "native": "Al cierre de edición",
+          "english": "Última hora antes de imprimir o emitir"
+        }
+      ],
+      "explanation": "'Según fuentes oficiales' cita a portavoces autorizados; 'bajo anonimato', a alguien que no quiere ser identificado; 'en exclusiva', una información que solo tiene ese medio; 'al cierre de edición', lo último antes de publicar."
+    },
+    {
+      "id": "es-u14-l2-q10",
+      "type": "scramble",
+      "prompt": "Ordena las palabras para expresar un deseo hipotético con 'Ojalá':",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "¡Ojalá",
+        "hubiera",
+        "mayor",
+        "consenso",
+        "entre",
+        "las",
+        "fuerzas",
+        "políticas!"
+      ],
+      "correctTokens": [
+        "¡Ojalá",
+        "hubiera",
+        "mayor",
+        "consenso",
+        "entre",
+        "las",
+        "fuerzas",
+        "políticas!"
+      ],
+      "pairs": [],
+      "explanation": "Ojalá + imperfecto de subjuntivo expresa un deseo de difícil o improbable consecución."
+    }
+  ]
+}

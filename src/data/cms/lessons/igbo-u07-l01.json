@@ -1,0 +1,456 @@
+{
+  "language": "igbo",
+  "unit": "ig-unit-7",
+  "order": 1,
+  "id": "ig-u7-l1",
+  "title": "Lesson 1: Ahịa Anọ Nke Igbo, Elekere na Oge (Igbo Calendar & Time)",
+  "description": "Learn the sacred four-day traditional cycle (Eke, Orie, Afọ, Nkwọ), telling time on the clock, and seasons (Ọkọchị, Udu mmiri).",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "ig-u7-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "How many days constitute the traditional Igbo native market cycle (Izu nta)?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "4 days",
+        "7 days",
+        "10 days",
+        "5 days"
+      ],
+      "correctAnswer": "4 days",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "The traditional Igbo week (Izu nta) has 4 sacred market days: Eke, Orie, Afọ, and Nkwọ."
+    },
+    {
+      "id": "ig-u7-l1-q2",
+      "type": "matching",
+      "prompt": "Match the four traditional Igbo market days (Ahịa anọ) in sequential order:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Eke",
+          "english": "1st market day (associated with the Sun / Creation)"
+        },
+        {
+          "native": "Orie",
+          "english": "2nd market day"
+        },
+        {
+          "native": "Afọ",
+          "english": "3rd market day"
+        },
+        {
+          "native": "Nkwọ",
+          "english": "4th market day (closing the 4-day cycle)"
+        }
+      ],
+      "explanation": "The four-day week runs Eke, Orie, Afọ, Nkwọ, then starts again."
+    },
+    {
+      "id": "ig-u7-l1-q3",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "In traditional Igbo naming conventions, a male born on Eke day is often named 'Nweke' or '___'.",
+      "missingWord": "Okeke",
+      "options": [
+        "Okeke",
+        "Okorie",
+        "Okafor",
+        "Okonkwo"
+      ],
+      "correctAnswer": "Okeke",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Male market day names: Okeke/Nweke (Eke), Okorie/Nworie (Orie), Okafor/Nwafor (Afọ), Okonkwo/Nwankwo (Nkwọ)."
+    },
+    {
+      "id": "ig-u7-l1-q4",
+      "type": "scramble",
+      "prompt": "Put the four market days in order, starting with Eke:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Eke,",
+        "Orie,",
+        "Afọ,",
+        "Nkwọ"
+      ],
+      "correctTokens": [
+        "Eke,",
+        "Orie,",
+        "Afọ,",
+        "Nkwọ"
+      ],
+      "pairs": [],
+      "explanation": "Eke, Orie, Afọ, Nkwọ: the traditional four-day market week (izu)."
+    },
+    {
+      "id": "ig-u7-l1-q5",
+      "type": "audio_listen",
+      "prompt": "Listen to the seasonal statement. What weather is being described?",
+      "phrase": "Udu mmiri na-ezo",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "The rainy season is falling (Rain is pouring)",
+        "Dry dust is blowing",
+        "The sun is scorching hot",
+        "Harmattan cold has arrived"
+      ],
+      "correctAnswer": "The rainy season is falling (Rain is pouring)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Udu mmiri' = rainy season; 'na-ezo' = is raining/falling."
+    },
+    {
+      "id": "ig-u7-l1-q6",
+      "type": "multiple_choice",
+      "prompt": "What is the Igbo term for the dry season?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Ọkọchị",
+        "Udu mmiri",
+        "Ụgụrụ",
+        "Oge oyi"
+      ],
+      "correctAnswer": "Ọkọchị",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ọkọchị' is the dry season, whereas 'Udu mmiri' is the rainy season."
+    },
+    {
+      "id": "ig-u7-l1-q7",
+      "type": "matching",
+      "prompt": "Match seasons and meteorological phenomena in Igbo:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Ọkọchị",
+          "english": "Dry season"
+        },
+        {
+          "native": "Udu mmiri",
+          "english": "Rainy season"
+        },
+        {
+          "native": "Ụgụrụ",
+          "english": "Harmattan (cool dusty dry wind)"
+        },
+        {
+          "native": "Àmùmà",
+          "english": "Lightning"
+        }
+      ],
+      "explanation": "ọkọchị (dry season), udu mmiri (rainy season), ụgụrụ (harmattan), àmùmà (lightning)."
+    },
+    {
+      "id": "ig-u7-l1-q8",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "To say 'It is two o'clock' on the clock, you say: 'Ọ kụrụ elekere ___'.",
+      "missingWord": "abụọ",
+      "options": [
+        "abụọ",
+        "otu",
+        "atọ",
+        "anọ"
+      ],
+      "correctAnswer": "abụọ",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Elekere abụọ' = two o'clock (elekere = clock/hour)."
+    },
+    {
+      "id": "ig-u7-l1-q9",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'What time is it?'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Elekere",
+        "ole",
+        "ka",
+        "ọ",
+        "kụrụ?"
+      ],
+      "correctTokens": [
+        "Elekere",
+        "ole",
+        "ka",
+        "ọ",
+        "kụrụ?"
+      ],
+      "pairs": [],
+      "explanation": "Elekere ole = what hour, ka ọ kụrụ = has it struck."
+    },
+    {
+      "id": "ig-u7-l1-q10",
+      "type": "multiple_choice",
+      "prompt": "What does 'Ọkara' mean when telling time (e.g. 'Elekere atọ na ọkara')?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Half (Half past three / 3:30)",
+        "Quarter to three",
+        "Midnight",
+        "Noon"
+      ],
+      "correctAnswer": "Half (Half past three / 3:30)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ọkara' means half; 'elekere atọ na ọkara' = 3:30 (half past three)."
+    },
+    {
+      "id": "ig-u7-l1-q11",
+      "type": "audio_listen",
+      "prompt": "Listen to the plan. On which market day are we going to market?",
+      "phrase": "Anyị ga-aga ahịa n'ụbọchị Nkwọ",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "On Nkwọ day",
+        "On Eke day",
+        "On Orie day",
+        "On Afọ day"
+      ],
+      "correctAnswer": "On Nkwọ day",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'N'ụbọchị Nkwọ' = on Nkwọ day."
+    },
+    {
+      "id": "ig-u7-l1-q12",
+      "type": "matching",
+      "prompt": "Match female market day names with market days:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Mgbeke",
+          "english": "Female born on Eke day"
+        },
+        {
+          "native": "Mgborie",
+          "english": "Female born on Orie day"
+        },
+        {
+          "native": "Mgbafor",
+          "english": "Female born on Afọ day"
+        },
+        {
+          "native": "Mgbankwo",
+          "english": "Female born on Nkwọ day"
+        }
+      ],
+      "explanation": "Girls born on a market day may be named after it: Mgbeke (Eke), Mgborie (Orie), Mgbafọ (Afọ), Mgbankwọ (Nkwọ)."
+    },
+    {
+      "id": "ig-u7-l1-q13",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Thunder in Igbo is called 'Egbe ___'.",
+      "missingWord": "igwe",
+      "options": [
+        "igwe",
+        "ala",
+        "mmiri",
+        "ọkụ"
+      ],
+      "correctAnswer": "igwe",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Egbe igwe' (literally: gun of the sky) is thunder."
+    },
+    {
+      "id": "ig-u7-l1-q14",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'Night has fallen in our town.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Chi",
+        "ejiela",
+        "n'obodo",
+        "anyị"
+      ],
+      "correctTokens": [
+        "Chi",
+        "ejiela",
+        "n'obodo",
+        "anyị"
+      ],
+      "pairs": [],
+      "explanation": "Chi ejiela = night has fallen (the sky has darkened); n'obodo anyị = in our town."
+    },
+    {
+      "id": "ig-u7-l1-q15",
+      "type": "multiple_choice",
+      "prompt": "How many market days (ahịa anọ) make up one traditional lunar month in the Igbo calendar?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Seven 4-day cycles (28 days)",
+        "Thirty days exactly",
+        "Ten 4-day cycles",
+        "Fourteen days"
+      ],
+      "correctAnswer": "Seven 4-day cycles (28 days)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "An Igbo month (ọnwa) traditionally comprises seven 4-day weeks (izu asaa), equaling 28 days."
+    },
+    {
+      "id": "ig-u7-l1-q16",
+      "type": "audio_listen",
+      "prompt": "Listen to the weather description. What is happening today?",
+      "phrase": "Anwụ na-amụke nke ukwuu taa",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "The sun is shining very brightly today",
+        "Heavy rain is flooding the roads",
+        "The harmattan dust is blinding",
+        "Strong winds are blowing the trees"
+      ],
+      "correctAnswer": "The sun is shining very brightly today",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Anwụ' = sun/sunshine; 'na-amụke' = is shining brightly."
+    },
+    {
+      "id": "ig-u7-l1-q17",
+      "type": "multiple_choice",
+      "prompt": "How do you say 'Yesterday' in Igbo?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Nnyaahụ",
+        "Taa",
+        "Echi",
+        "Nnọọ"
+      ],
+      "correctAnswer": "Nnyaahụ",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Nnyaahụ' = yesterday; 'Taa' = today; 'Echi' = tomorrow."
+    },
+    {
+      "id": "ig-u7-l1-q18",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "The Igbo word for 'Tomorrow' is '___'.",
+      "missingWord": "Echi",
+      "options": [
+        "Echi",
+        "Taa",
+        "Nnyaahụ",
+        "Izu"
+      ],
+      "correctAnswer": "Echi",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Echi' means tomorrow."
+    },
+    {
+      "id": "ig-u7-l1-q19",
+      "type": "multiple_choice",
+      "prompt": "What does 'Ehihie' refer to in the daily cycle?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Afternoon / Midday",
+        "Early dawn",
+        "Midnight",
+        "Sunset"
+      ],
+      "correctAnswer": "Afternoon / Midday",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ehihie' is the afternoon or midday period."
+    },
+    {
+      "id": "ig-u7-l1-q20",
+      "type": "matching",
+      "prompt": "Match temporal adverbs in Igbo:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Taa",
+          "english": "Today"
+        },
+        {
+          "native": "Nnyaahụ",
+          "english": "Yesterday"
+        },
+        {
+          "native": "Echi",
+          "english": "Tomorrow"
+        },
+        {
+          "native": "Ugbu a",
+          "english": "Now / Right at this moment"
+        }
+      ],
+      "explanation": "taa (today), nnyaahụ (yesterday), echi (tomorrow), ugbu a (now)."
+    }
+  ]
+}

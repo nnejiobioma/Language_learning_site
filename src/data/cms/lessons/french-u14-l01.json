@@ -1,0 +1,198 @@
+{
+  "language": "french",
+  "unit": "fr-unit-14",
+  "order": 1,
+  "id": "fr-u14-l1",
+  "title": "Lesson 1: The Subjonctif Présent (Necessity & Emotion)",
+  "description": "Express obligations ('Il faut que...'), desires ('Je veux que...'), and emotional reactions requiring the subjunctive mood.",
+  "xp": 30,
+  "questions": [
+    {
+      "id": "fr-u14-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "Which trigger phrase requires the Subjonctif mood in French?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Il faut que... (It is necessary that...)",
+        "Je pense que... (in affirmative statement)",
+        "Il est évident que...",
+        "Je sais que..."
+      ],
+      "correctAnswer": "Il faut que... (It is necessary that...)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Il faut que' expresses necessity/obligation and mandates the Subjonctif: 'Il faut que tu fasses tes devoirs'."
+    },
+    {
+      "id": "fr-u14-l1-q2",
+      "type": "matching",
+      "prompt": "Match each verb with its subjunctive form:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "faire",
+          "english": "que je fasse"
+        },
+        {
+          "native": "être",
+          "english": "que tu sois"
+        },
+        {
+          "native": "avoir",
+          "english": "qu'il ait"
+        },
+        {
+          "native": "aller",
+          "english": "que nous allions"
+        }
+      ],
+      "explanation": "These verbs have irregular subjunctive forms. Most verbs build it from the ils form of the present: ils prennent → que je prenne."
+    },
+    {
+      "id": "fr-u14-l1-q3",
+      "type": "audio_listen",
+      "prompt": "Listen to the host's sentence. What feeling is expressed?",
+      "phrase": "Je suis ravi que vous soyez venus nous rendre visite.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Delight that the guests came to visit",
+        "Regret that the meeting was canceled",
+        "Surprise at an unexpected bill",
+        "Anger about being delayed"
+      ],
+      "correctAnswer": "Delight that the guests came to visit",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Je suis ravi que vous soyez venus' expresses joyful appreciation."
+    },
+    {
+      "id": "fr-u14-l1-q4",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Il faut que tu ___ tes devoirs ce soir.",
+      "missingWord": "fasses",
+      "options": [
+        "fasses",
+        "fais",
+        "feras",
+        "faisais"
+      ],
+      "correctAnswer": "fasses",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Il faut que' always takes the subjunctive: que tu fasses (from faire)."
+    },
+    {
+      "id": "fr-u14-l1-q5",
+      "type": "multiple_choice",
+      "prompt": "Which sentence needs the subjunctive?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Je veux que tu viennes.",
+        "Je pense que tu viens.",
+        "Je sais que tu viens.",
+        "Il est sûr que tu viens."
+      ],
+      "correctAnswer": "Je veux que tu viennes.",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Wishes and wants (vouloir que) take the subjunctive. Certainty and positive opinions (savoir, penser, être sûr) take the indicative."
+    },
+    {
+      "id": "fr-u14-l1-q6",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Je ne pense pas qu'il ___ raison.",
+      "missingWord": "ait",
+      "options": [
+        "ait",
+        "a",
+        "aura",
+        "avait"
+      ],
+      "correctAnswer": "ait",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Penser que' takes the indicative, but in the negative ('je ne pense pas que') it expresses doubt and takes the subjunctive: qu'il ait."
+    },
+    {
+      "id": "fr-u14-l1-q7",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'I'm happy that you are here.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Je",
+        "suis",
+        "content",
+        "que",
+        "tu",
+        "sois",
+        "là."
+      ],
+      "correctTokens": [
+        "Je",
+        "suis",
+        "content",
+        "que",
+        "tu",
+        "sois",
+        "là."
+      ],
+      "pairs": [],
+      "explanation": "Emotions (être content, triste, surpris que) are followed by the subjunctive: que tu sois."
+    },
+    {
+      "id": "fr-u14-l1-q8",
+      "type": "matching",
+      "prompt": "Match each subjunctive form with its infinitive:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "que je puisse",
+          "english": "pouvoir"
+        },
+        {
+          "native": "que je sache",
+          "english": "savoir"
+        },
+        {
+          "native": "que je veuille",
+          "english": "vouloir"
+        },
+        {
+          "native": "que je prenne",
+          "english": "prendre"
+        }
+      ],
+      "explanation": "Pouvoir, savoir and vouloir have irregular subjunctives. Prendre is regular: ils prennent → que je prenne."
+    }
+  ]
+}

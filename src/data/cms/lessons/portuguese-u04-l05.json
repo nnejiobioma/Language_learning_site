@@ -1,0 +1,200 @@
+{
+  "language": "portuguese",
+  "unit": "pt-unit-3",
+  "order": 5,
+  "id": "pt-u1-l15",
+  "title": "Lesson 3.5: Simulação de Entrevista (Review)",
+  "description": "Revisão: simulação completa de uma entrevista de emprego e debate profissional.",
+  "xp": 30,
+  "questions": [
+    {
+      "id": "pt-u3-l5-q1",
+      "type": "multiple_choice",
+      "prompt": "Como deve fundamentar a sua motivação ao responder à pergunta: 'Porque escolheu candidatar-se à nossa empresa?'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Mostrar que conhece a empresa e ligar os seus valores às suas competências",
+        "Dizer que precisa de qualquer emprego com urgência",
+        "Explicar que a empresa fica perto de casa",
+        "Falar sobretudo dos problemas da empresa anterior"
+      ],
+      "correctAnswer": "Mostrar que conhece a empresa e ligar os seus valores às suas competências",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Uma boa resposta mostra que pesquisou a empresa e explica o que pode trazer para ela."
+    },
+    {
+      "id": "pt-u3-l5-q2",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Durante a prova de avaliação, os formandos têm de demonstrar fluência verbal e domínio dos termos ___ da profissão.",
+      "missingWord": "técnicos",
+      "options": [
+        "técnicos",
+        "informais",
+        "regionais",
+        "estrangeiros"
+      ],
+      "correctAnswer": "técnicos",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Na avaliação vocacional, a precisão do vocabulário técnico da profissão conta muito para a nota."
+    },
+    {
+      "id": "pt-u3-l5-q3",
+      "type": "scramble",
+      "prompt": "Ordene a síntese de apresentação das suas mais-valias profissionais:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Apresento",
+        "capacidade",
+        "de",
+        "liderança",
+        "e",
+        "respeito",
+        "pelas",
+        "normas."
+      ],
+      "correctTokens": [
+        "Apresento",
+        "capacidade",
+        "de",
+        "liderança",
+        "e",
+        "respeito",
+        "pelas",
+        "normas."
+      ],
+      "pairs": [],
+      "explanation": "Construção equilibrada de valorização profissional perante uma banca de examinadores."
+    },
+    {
+      "id": "pt-u3-l5-q4",
+      "type": "matching",
+      "prompt": "Associe os critérios de avaliação da prova oral às suas descrições pedagógicas:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Correção gramatical",
+          "english": "Uso rigoroso dos tempos verbais e regências preposicionais"
+        },
+        {
+          "native": "Riqueza vocabular",
+          "english": "Mobilização de vocabulário específico do setor profissional"
+        },
+        {
+          "native": "Coerência discursiva",
+          "english": "Estruturação lógica com introdução, desenvolvimento e conclusão"
+        },
+        {
+          "native": "Postura e interação",
+          "english": "Escuta ativa, clareza na dicção e respeito pelos interlocutores"
+        }
+      ],
+      "explanation": "A prova oral avalia quatro dimensões: gramática, vocabulário do setor, organização do discurso e postura na interação."
+    },
+    {
+      "id": "pt-u3-l5-q5",
+      "type": "multiple_choice",
+      "prompt": "Qual é a melhor resposta para a questão sobre pretensões futuras de progressão na carreira?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Consolidar a função inicial e investir em formação contínua para assumir mais responsabilidades",
+        "Mudar de empresa assim que tiver experiência",
+        "Chegar a diretor no primeiro ano",
+        "Manter exatamente as mesmas funções para sempre"
+      ],
+      "correctAnswer": "Consolidar a função inicial e investir em formação contínua para assumir mais responsabilidades",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "A resposta ideal mostra ambição realista: primeiro dominar a função, depois crescer com formação."
+    },
+    {
+      "id": "pt-u3-l5-q6",
+      "type": "audio_listen",
+      "prompt": "Ouça o veredito final da comissão de avaliação vocacional:",
+      "phrase": "Após deliberação da comissão avaliadora, consideramos que o candidato demonstrou sólida competência comunicativa em contexto profissional, obtendo aproveitamento com distinção.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "O candidato foi aprovado com distinção",
+        "O candidato foi aprovado, mas sem distinção",
+        "O candidato tem de repetir a prova oral",
+        "A decisão será comunicada mais tarde"
+      ],
+      "correctAnswer": "O candidato foi aprovado com distinção",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Obtendo aproveitamento com distinção' = foi aprovado com distinção."
+    },
+    {
+      "id": "pt-u3-l5-q7",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "O certificado de qualificações emitido pelo IEFP atesta o nível de competência no Quadro Nacional de ___ (QNQ).",
+      "missingWord": "Qualificações",
+      "options": [
+        "Qualificações",
+        "Competências",
+        "Certificações",
+        "Formações"
+      ],
+      "correctAnswer": "Qualificações",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "QNQ = Quadro Nacional de Qualificações, ligado ao Quadro Europeu de Qualificações (QEQ)."
+    },
+    {
+      "id": "pt-u3-l5-q8",
+      "type": "matching",
+      "prompt": "Ligue os níveis do QNQ / CEFR aos seus patamares de autonomia laboral:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Nível 1–2 (A1–A2)",
+          "english": "Utilizador elementar em tarefas rotineiras sob supervisão"
+        },
+        {
+          "native": "Nível 3–4 (B1–B2)",
+          "english": "Técnico qualificado com autonomia executiva e comunicação clara"
+        },
+        {
+          "native": "Nível 5–6 (C1 / Licenciatura)",
+          "english": "Gestão de equipas, elaboração de relatórios complexos e planeamento"
+        },
+        {
+          "native": "Nível 7–8 (C2 / Mestrado/Doutoramento)",
+          "english": "Investigação avançada, perícia de topo e direção estratégica"
+        }
+      ],
+      "explanation": "Quanto mais alto o nível, maior a autonomia: de tarefas com supervisão (1–2) até à direção estratégica e investigação (7–8)."
+    }
+  ]
+}

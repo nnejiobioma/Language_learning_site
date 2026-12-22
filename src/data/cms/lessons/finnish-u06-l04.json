@@ -1,0 +1,124 @@
+{
+  "language": "finnish",
+  "unit": "fi-unit-6",
+  "order": 4,
+  "id": "fi-u6-l4",
+  "title": "Lesson 4: News Headlines & Reading Media Texts",
+  "description": "Analyze Finnish news items (Yle Uutiset selkosuomeksi), public announcements, and society briefs.",
+  "xp": 45,
+  "questions": [
+    {
+      "id": "fi-u6-l4-q1",
+      "type": "multiple_choice",
+      "prompt": "What does 'eduskunta' mean in Finnish news?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "The Finnish Parliament",
+        "The City Council",
+        "The Prime Minister",
+        "The Supreme Court"
+      ],
+      "correctAnswer": "The Finnish Parliament",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Eduskunta' is the Parliament of Finland (200 representatives)."
+    },
+    {
+      "id": "fi-u6-l4-q2",
+      "type": "matching",
+      "prompt": "Match news headline terms:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Pääministeri",
+          "english": "Prime Minister"
+        },
+        {
+          "native": "Työttömyys",
+          "english": "Unemployment"
+        },
+        {
+          "native": "Ilmastonmuutos",
+          "english": "Climate change"
+        },
+        {
+          "native": "Talouden kasvu",
+          "english": "Economic growth"
+        }
+      ],
+      "explanation": "Common news words: pääministeri, työttömyys, ilmastonmuutos, talouden kasvu."
+    },
+    {
+      "id": "fi-u6-l4-q3",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Uutiset kertovat, että inflaatio on ___ (laskea).",
+      "missingWord": "laskenut",
+      "options": [
+        "laskenut",
+        "laskee",
+        "laski",
+        "laskea"
+      ],
+      "correctAnswer": "laskenut",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Perfect participle: 'on laskenut' (has decreased)."
+    },
+    {
+      "id": "fi-u6-l4-q4",
+      "type": "scramble",
+      "prompt": "Assemble: 'The government made a new decision'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Hallitus",
+        "teki",
+        "uuden",
+        "päätöksen",
+        "vanhan"
+      ],
+      "correctTokens": [
+        "Hallitus",
+        "teki",
+        "uuden",
+        "päätöksen"
+      ],
+      "pairs": [],
+      "explanation": "Total accusative object: 'uuden päätöksen'."
+    },
+    {
+      "id": "fi-u6-l4-q5",
+      "type": "audio_listen",
+      "prompt": "Listen to the media intro and select what it means:",
+      "phrase": "Ylen uutiset selkosuomeksi",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Yle News in Plain Finnish",
+        "Morning paper headlines",
+        "Radio music broadcast",
+        "Weather bulletin"
+      ],
+      "correctAnswer": "Yle News in Plain Finnish",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Uutiset selkosuomeksi' is simplified Finnish news for learners."
+    }
+  ]
+}

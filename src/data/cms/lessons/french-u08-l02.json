@@ -1,0 +1,196 @@
+{
+  "language": "french",
+  "unit": "fr-unit-8",
+  "order": 2,
+  "id": "fr-u8-l2",
+  "title": "Lesson 2: Describing a Vacation Journey",
+  "description": "Narrate an itinerary, describe hotel accommodations, sightseeing, and cultural highlights.",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "fr-u8-l2-q1",
+      "type": "matching",
+      "prompt": "Match French vacation vocabulary:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Faire les valises",
+          "english": "To pack suitcases"
+        },
+        {
+          "native": "Une chambre d'hôtel",
+          "english": "A hotel room"
+        },
+        {
+          "native": "Visiter des monuments",
+          "english": "To visit monuments"
+        },
+        {
+          "native": "Prendre des photos",
+          "english": "To take photos"
+        }
+      ],
+      "explanation": "'Faire les valises' = to pack (literally 'to make the suitcases'). 'Visiter' is for places, not people (rendre visite à quelqu'un)."
+    },
+    {
+      "id": "fr-u8-l2-q2",
+      "type": "scramble",
+      "prompt": "Assemble: 'Notre voyage en Provence était inoubliable'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Notre",
+        "voyage",
+        "en",
+        "Provence",
+        "était",
+        "inoubliable"
+      ],
+      "correctTokens": [
+        "Notre",
+        "voyage",
+        "en",
+        "Provence",
+        "était",
+        "inoubliable"
+      ],
+      "pairs": [],
+      "explanation": "'Notre voyage en Provence était inoubliable' = 'Our trip to Provence was unforgettable'."
+    },
+    {
+      "id": "fr-u8-l2-q3",
+      "type": "multiple_choice",
+      "prompt": "How do you say 'We stayed in a small hotel by the sea'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Nous avons logé dans un petit hôtel au bord de la mer.",
+        "Nous avons resté dans un petit hôtel au bord de la mer.",
+        "Nous sommes logé dans un petit hôtel au bord de la mer.",
+        "Nous avons logé dans un petit hôtel au bout de la mer."
+      ],
+      "correctAnswer": "Nous avons logé dans un petit hôtel au bord de la mer.",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Loger' takes avoir. 'Rester' would need être (nous sommes restés). 'Au bord de la mer' = by the sea; 'au bout' means at the end."
+    },
+    {
+      "id": "fr-u8-l2-q4",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Nous ___ restés deux semaines en Bretagne.",
+      "missingWord": "sommes",
+      "options": [
+        "sommes",
+        "avons",
+        "sont",
+        "êtes"
+      ],
+      "correctAnswer": "sommes",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Rester' takes être in the passé composé: nous sommes restés."
+    },
+    {
+      "id": "fr-u8-l2-q5",
+      "type": "audio_listen",
+      "prompt": "Listen. What did they do in the evening?",
+      "phrase": "Le premier jour, nous avons visité le château, et le soir nous avons mangé des crêpes.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "They ate crêpes",
+        "They visited the castle",
+        "They went to the beach",
+        "They cooked crêpes at the hotel"
+      ],
+      "correctAnswer": "They ate crêpes",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Le soir nous avons mangé des crêpes' = in the evening we ate crêpes. They visited the castle during the day."
+    },
+    {
+      "id": "fr-u8-l2-q6",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Quand nous sommes arrivés à l'hôtel, il ___ très chaud.",
+      "missingWord": "faisait",
+      "options": [
+        "faisait",
+        "a fait",
+        "fera",
+        "fait"
+      ],
+      "correctAnswer": "faisait",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "The weather at the moment of arrival is a description, so use the imparfait: il faisait chaud."
+    },
+    {
+      "id": "fr-u8-l2-q7",
+      "type": "matching",
+      "prompt": "Match each type of accommodation with its English meaning:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "une auberge de jeunesse",
+          "english": "A youth hostel"
+        },
+        {
+          "native": "un gîte",
+          "english": "A holiday cottage"
+        },
+        {
+          "native": "un camping",
+          "english": "A campsite"
+        },
+        {
+          "native": "une chambre d'hôtes",
+          "english": "A bed and breakfast"
+        }
+      ],
+      "explanation": "A 'gîte' is a rented holiday home, often in the countryside; a 'chambre d'hôtes' is a room in someone's house, breakfast included."
+    },
+    {
+      "id": "fr-u8-l2-q8",
+      "type": "multiple_choice",
+      "prompt": "What does 'C'était inoubliable' mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "It was unforgettable",
+        "It was unbelievable",
+        "It was unbearable",
+        "It was forgettable"
+      ],
+      "correctAnswer": "It was unforgettable",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Inoubliable' = unforgettable (in- + oublier). 'Incroyable' = unbelievable, 'insupportable' = unbearable."
+    }
+  ]
+}

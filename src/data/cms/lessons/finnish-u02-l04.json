@@ -1,0 +1,124 @@
+{
+  "language": "finnish",
+  "unit": "fi-unit-2",
+  "order": 4,
+  "id": "fi-u2-l4",
+  "title": "Lesson 4: Time, Weather & City Directions",
+  "description": "Tell the time, discuss seasonal weather, and give simple walking directions in town.",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "fi-u2-l4-q1",
+      "type": "multiple_choice",
+      "prompt": "What time is 'Kello on puoli kolme'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "2:30 (half past two)",
+        "3:30 (half past three)",
+        "3:00 (three o'clock)",
+        "2:15 (quarter past two)"
+      ],
+      "correctAnswer": "2:30 (half past two)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "In Finnish, 'puoli kolme' means half on the way to three (i.e. 2:30)."
+    },
+    {
+      "id": "fi-u2-l4-q2",
+      "type": "matching",
+      "prompt": "Match weather conditions in Finnish:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Aurinko paistaa",
+          "english": "The sun is shining"
+        },
+        {
+          "native": "Sataa vettä",
+          "english": "It is raining"
+        },
+        {
+          "native": "Sataa lunta",
+          "english": "It is snowing"
+        },
+        {
+          "native": "Tuulee kovaa",
+          "english": "The wind is blowing hard"
+        }
+      ],
+      "explanation": "Aurinko paistaa (sun shines), sataa vettä (rain), sataa lunta (snow), tuulee (it’s windy)."
+    },
+    {
+      "id": "fi-u2-l4-q3",
+      "type": "scramble",
+      "prompt": "Assemble: 'Turn left at the church'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Käänny",
+        "vasemmalle",
+        "kirkon",
+        "kohdalla",
+        "oikealle"
+      ],
+      "correctTokens": [
+        "Käänny",
+        "vasemmalle",
+        "kirkon",
+        "kohdalla"
+      ],
+      "pairs": [],
+      "explanation": "'Vasemmalle' = to the left; 'oikealle' = to the right."
+    },
+    {
+      "id": "fi-u2-l4-q4",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Tänään ulkona on kymmenen astetta ___.",
+      "missingWord": "pakkasta",
+      "options": [
+        "pakkasta",
+        "lämmintä",
+        "aurinkoa",
+        "sadetta"
+      ],
+      "correctAnswer": "pakkasta",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Pakkasta' means sub-zero freezing temperature in Finnish."
+    },
+    {
+      "id": "fi-u2-l4-q5",
+      "type": "audio_listen",
+      "prompt": "Listen to the directions and select what it means:",
+      "phrase": "Mene suoraan eteenpäin",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Go straight ahead",
+        "Turn right",
+        "Stop here",
+        "Cross the street"
+      ],
+      "correctAnswer": "Go straight ahead",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Mene suoraan eteenpäin' instructs you to go straight ahead."
+    }
+  ]
+}

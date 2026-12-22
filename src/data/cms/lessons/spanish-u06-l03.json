@@ -1,0 +1,233 @@
+{
+  "language": "spanish",
+  "unit": "es-unit-6",
+  "order": 3,
+  "id": "es-u6-l3",
+  "title": "Lección 3: Comparar opciones (más que, menos que, tan como)",
+  "description": "Compara viajes, precios y planes con más… que, menos… que, tan… como y los irregulares mejor y peor.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "es-u6-l3-q1",
+      "type": "multiple_choice",
+      "prompt": "How do you say 'The train is faster than the bus'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "El tren es más rápido que el autobús.",
+        "El tren es más rápido de el autobús.",
+        "El tren es tan rápido que el autobús.",
+        "El tren es más rápido como el autobús."
+      ],
+      "correctAnswer": "El tren es más rápido que el autobús.",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Comparisons of 'more' use 'más + adjective + que': 'más rápido que' = faster than."
+    },
+    {
+      "id": "es-u6-l3-q2",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Madrid es ___ grande que Sevilla.",
+      "missingWord": "más",
+      "options": [
+        "más",
+        "tan",
+        "muy",
+        "mucho"
+      ],
+      "correctAnswer": "más",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Más grande que' = bigger than. 'Tan' goes with 'como', not 'que'."
+    },
+    {
+      "id": "es-u6-l3-q3",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Este hotel es tan caro ___ el otro.",
+      "missingWord": "como",
+      "options": [
+        "como",
+        "que",
+        "de",
+        "más"
+      ],
+      "correctAnswer": "como",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Equality uses 'tan + adjective + como': 'tan caro como' = as expensive as."
+    },
+    {
+      "id": "es-u6-l3-q4",
+      "type": "matching",
+      "prompt": "Match each comparison with its English meaning:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Más… que",
+          "english": "More… than"
+        },
+        {
+          "native": "Menos… que",
+          "english": "Less… than"
+        },
+        {
+          "native": "Tan… como",
+          "english": "As… as"
+        },
+        {
+          "native": "Tanto… como",
+          "english": "As much… as"
+        }
+      ],
+      "explanation": "'Tan' goes with adjectives ('tan alto como'); 'tanto' goes with nouns or verbs ('tanto dinero como', 'trabaja tanto como yo')."
+    },
+    {
+      "id": "es-u6-l3-q5",
+      "type": "multiple_choice",
+      "prompt": "What is the Spanish for 'better'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Mejor",
+        "Peor",
+        "Mayor",
+        "Buenísimo"
+      ],
+      "correctAnswer": "Mejor",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "bueno → mejor (better), malo → peor (worse). 'Este hotel es mejor que el otro' = This hotel is better than the other one."
+    },
+    {
+      "id": "es-u6-l3-q6",
+      "type": "scramble",
+      "prompt": "Put the words in order to compare two cities:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Valencia",
+        "es",
+        "menos",
+        "cara",
+        "que",
+        "Barcelona."
+      ],
+      "correctTokens": [
+        "Valencia",
+        "es",
+        "menos",
+        "cara",
+        "que",
+        "Barcelona."
+      ],
+      "pairs": [],
+      "explanation": "'Valencia es menos cara que Barcelona.' = Valencia is less expensive than Barcelona. 'Ciudad' is feminine, so 'cara'."
+    },
+    {
+      "id": "es-u6-l3-q7",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Para mí, viajar en autobús es ___ que viajar en tren: es más lento.",
+      "missingWord": "peor",
+      "options": [
+        "peor",
+        "malo",
+        "mal",
+        "bueno"
+      ],
+      "correctAnswer": "peor",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "malo → peor (worse). 'Más malo' is avoided in careful Spanish; 'peor que' = worse than."
+    },
+    {
+      "id": "es-u6-l3-q8",
+      "type": "audio_listen",
+      "prompt": "Listen. Why does Ana prefer the train?",
+      "phrase": "Prefiero el tren porque es más cómodo que el avión y no es tan caro.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "It's more comfortable and not as expensive",
+        "It's faster and cheaper",
+        "It's more comfortable but more expensive",
+        "It's the only option"
+      ],
+      "correctAnswer": "It's more comfortable and not as expensive",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Ana says 'es más cómodo que el avión y no es tan caro' = it's more comfortable than the plane and not as expensive."
+    },
+    {
+      "id": "es-u6-l3-q9",
+      "type": "multiple_choice",
+      "prompt": "Which sentence means 'My brother is older than me'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Mi hermano es mayor que yo.",
+        "Mi hermano es mayor que mí.",
+        "Mi hermano es más viejo de mí.",
+        "Mi hermano es tan mayor que yo."
+      ],
+      "correctAnswer": "Mi hermano es mayor que yo.",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "For age, use 'mayor' (older) and 'menor' (younger). After 'que' use 'yo', 'tú', not 'mí', 'ti'."
+    },
+    {
+      "id": "es-u6-l3-q10",
+      "type": "scramble",
+      "prompt": "Put the words in order to say which plan you prefer:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Prefiero",
+        "la",
+        "playa",
+        "porque",
+        "es",
+        "más",
+        "divertida."
+      ],
+      "correctTokens": [
+        "Prefiero",
+        "la",
+        "playa",
+        "porque",
+        "es",
+        "más",
+        "divertida."
+      ],
+      "pairs": [],
+      "explanation": "'Prefiero la playa porque es más divertida.' = I prefer the beach because it's more fun."
+    }
+  ]
+}

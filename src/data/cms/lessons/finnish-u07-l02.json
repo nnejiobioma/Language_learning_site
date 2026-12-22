@@ -1,0 +1,126 @@
+{
+  "language": "finnish",
+  "unit": "fi-unit-7",
+  "order": 2,
+  "id": "fi-u7-l2",
+  "title": "Lesson 2: The Imperative Mood (Käskymuoto: Tule! Tehkää!)",
+  "description": "Give polite instructions, workplace directives, and handle prohibitions ('Älä tee!').",
+  "xp": 45,
+  "questions": [
+    {
+      "id": "fi-u7-l2-q1",
+      "type": "multiple_choice",
+      "prompt": "How do you form the negative command 'Don't do that!' to one person?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Älä tee sitä!",
+        "Ei tee sitä!",
+        "En tee sitä!",
+        "Älkää tehkö sitä!"
+      ],
+      "correctAnswer": "Älä tee sitä!",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Älä' + basic imperative stem: 'Älä tee!' ('Älkää tehkö!' is for plural/formal)."
+    },
+    {
+      "id": "fi-u7-l2-q2",
+      "type": "matching",
+      "prompt": "Match imperative forms:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Tule tänne!",
+          "english": "Come here! (Singular)"
+        },
+        {
+          "native": "Tulkaa sisään!",
+          "english": "Come in! (Plural / Polite)"
+        },
+        {
+          "native": "Olkaa hyvä ja istukaa",
+          "english": "Please be seated"
+        },
+        {
+          "native": "Älkää unohtako",
+          "english": "Do not forget (Plural)"
+        }
+      ],
+      "explanation": "Singular command = the stem (tule!). Plural or polite = -kaa/-kää (tulkaa!). Negative plural: älkää + -ko (älkää unohtako)."
+    },
+    {
+      "id": "fi-u7-l2-q3",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "___ (Muistaa) ottaa passi mukaan!",
+      "missingWord": "Muista",
+      "options": [
+        "Muista",
+        "Muistat",
+        "Muistakaa",
+        "Muistatko"
+      ],
+      "correctAnswer": "Muista",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "2nd person singular imperative drops the personal ending: muistaa -> 'Muista!'."
+    },
+    {
+      "id": "fi-u7-l2-q4",
+      "type": "scramble",
+      "prompt": "Assemble: 'Please close the door after you'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Sulje",
+        "ovi",
+        "jälkeesi,",
+        "ole",
+        "hyvä",
+        "avaa"
+      ],
+      "correctTokens": [
+        "Sulje",
+        "ovi",
+        "jälkeesi,",
+        "ole",
+        "hyvä"
+      ],
+      "pairs": [],
+      "explanation": "'Sulje ovi jälkeesi' is polite imperative instruction."
+    },
+    {
+      "id": "fi-u7-l2-q5",
+      "type": "audio_listen",
+      "prompt": "Listen to the service instruction and select what it means:",
+      "phrase": "Olkaa hyvät ja ottakaa vuoronumero",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Please take a queue number",
+        "Please show your ID",
+        "The office is now closed",
+        "Wait outside"
+      ],
+      "correctAnswer": "Please take a queue number",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Vuoronumero' is a queue number in Finnish public offices."
+    }
+  ]
+}

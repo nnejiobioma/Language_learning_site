@@ -1,0 +1,198 @@
+{
+  "language": "swedish",
+  "unit": "sv-unit-1",
+  "order": 1,
+  "id": "sv-u1-l1",
+  "title": "Lesson 1.1: Vem är du? (Who are you?)",
+  "description": "Greetings, your personnummer, registering with Skatteverket, and long and short vowels.",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "sv-u1-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "What is the Swedish personnummer, and why does it matter?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "A 10-digit ID number from Skatteverket, needed for healthcare, banking and housing",
+        "A temporary bus pass for Stockholm",
+        "A 4-digit door code for your building",
+        "Your library card number"
+      ],
+      "correctAnswer": "A 10-digit ID number from Skatteverket, needed for healthcare, banking and housing",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "The personnummer (YYMMDD-XXXX) is given by Skatteverket (the Tax Agency) when you register as living in Sweden. You need it almost everywhere."
+    },
+    {
+      "id": "sv-u1-l1-q2",
+      "type": "fill_blank",
+      "prompt": "Choose the verb: 'Hi! I come from Syria.'",
+      "phrase": "",
+      "sentence": "Hej! Jag ___ från Syrien.",
+      "missingWord": "kommer",
+      "options": [
+        "kommer",
+        "kom",
+        "komma",
+        "kommit"
+      ],
+      "correctAnswer": "kommer",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Jag kommer från…' = I come from… Kommer is the present tense of komma (to come)."
+    },
+    {
+      "id": "sv-u1-l1-q3",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'My name is Amina and I speak three languages.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Jag",
+        "heter",
+        "Amina",
+        "och",
+        "talar",
+        "tre",
+        "språk."
+      ],
+      "correctTokens": [
+        "Jag",
+        "heter",
+        "Amina",
+        "och",
+        "talar",
+        "tre",
+        "språk."
+      ],
+      "pairs": [],
+      "explanation": "In a Swedish statement the verb comes second: Jag (1) heter (2) Amina."
+    },
+    {
+      "id": "sv-u1-l1-q4",
+      "type": "matching",
+      "prompt": "Match each subject pronoun with its object form:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "jag",
+          "english": "mig"
+        },
+        {
+          "native": "du",
+          "english": "dig"
+        },
+        {
+          "native": "han",
+          "english": "honom"
+        },
+        {
+          "native": "hon",
+          "english": "henne"
+        }
+      ],
+      "explanation": "Like I → me in English: jag → mig, du → dig, han → honom, hon → henne. Mig and dig are pronounced 'mej' and 'dej'."
+    },
+    {
+      "id": "sv-u1-l1-q5",
+      "type": "multiple_choice",
+      "prompt": "When is a Swedish vowel long, and when is it short?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Long before one consonant, short before two",
+        "Long at the start of a word, short at the end",
+        "Long when you speak loudly",
+        "Swedish vowels are all the same length"
+      ],
+      "correctAnswer": "Long before one consonant, short before two",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "mat (food) has a long a; matt (dull) has a short a. The double consonant shortens the vowel."
+    },
+    {
+      "id": "sv-u1-l1-q6",
+      "type": "audio_listen",
+      "prompt": "Listen to the officer at Skatteverket. What do they ask for?",
+      "phrase": "Hej! Kan du vara snäll och uppge ditt fullständiga namn och personnummer?",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Your full name and personnummer",
+        "Your full name and address",
+        "Your personnummer and phone number",
+        "Your passport and residence permit"
+      ],
+      "correctAnswer": "Your full name and personnummer",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Uppge ditt fullständiga namn och personnummer' = give your full name and personal number."
+    },
+    {
+      "id": "sv-u1-l1-q7",
+      "type": "fill_blank",
+      "prompt": "'What is your marital status? — I'm single.' Choose the word.",
+      "phrase": "",
+      "sentence": "Vad har du för ___? — Jag är ogift.",
+      "missingWord": "civilstånd",
+      "options": [
+        "civilstånd",
+        "yrke",
+        "adress",
+        "telefonnummer"
+      ],
+      "correctAnswer": "civilstånd",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Civilstånd = marital status: ogift (single), gift (married), skild (divorced), änka/änkling (widowed)."
+    },
+    {
+      "id": "sv-u1-l1-q8",
+      "type": "matching",
+      "prompt": "Match each agency with what it does:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Skatteverket",
+          "english": "Registration, personal number and ID card"
+        },
+        {
+          "native": "Migrationsverket",
+          "english": "Residence permits, citizenship and asylum"
+        },
+        {
+          "native": "Försäkringskassan",
+          "english": "Child benefit, parental pay and sick pay"
+        },
+        {
+          "native": "Arbetsförmedlingen",
+          "english": "Job seeking and introduction programmes"
+        }
+      ],
+      "explanation": "The four agencies newcomers meet first: Skatteverket (registration, ID), Migrationsverket (permits), Försäkringskassan (benefits), Arbetsförmedlingen (jobs)."
+    }
+  ]
+}

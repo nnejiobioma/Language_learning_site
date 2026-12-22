@@ -1,0 +1,184 @@
+{
+  "language": "mandarin",
+  "unit": "zh-unit-3",
+  "order": 4,
+  "id": "zh-u3-l4",
+  "title": "Lesson 3.4: 逻辑复句关联词与叙事衔接 (Discourse Connectors & Complex Opinions)",
+  "description": "掌握转折复句（虽然...但是...）、因果复句（因为...所以...）、递进复句（不但...而且...）与承接连词（先...然后...）。",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "zh-u3-l4-q1",
+      "type": "multiple_choice",
+      "prompt": "在现代汉语转折复句中，最经典的成套关联词搭配是哪一组？",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "虽然……但是……",
+        "因为……所以……",
+        "如果……就……",
+        "不但……而且……"
+      ],
+      "correctAnswer": "虽然……但是……",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'虽然……但是……'表示转折：虽然很累，但是很开心。"
+    },
+    {
+      "id": "zh-u3-l4-q2",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "他 ___ 聪明，而且学习态度非常刻苦认真。",
+      "missingWord": "不但",
+      "options": [
+        "不但",
+        "虽然",
+        "因为",
+        "只要"
+      ],
+      "correctAnswer": "不但",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'不但……而且……'构成递进复句，后分句的语意在前分句的基础上有更深一层的递进。"
+    },
+    {
+      "id": "zh-u3-l4-q3",
+      "type": "scramble",
+      "prompt": "连词成句：将词语排列成'因为今天下大雨，所以运动会推迟了'：",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "因为今天下大雨，所以运动会推迟了。",
+      "tokens": [
+        "因为",
+        "今天",
+        "下大雨，",
+        "所以",
+        "运动会",
+        "推迟了。"
+      ],
+      "correctTokens": [
+        "因为",
+        "今天",
+        "下大雨，",
+        "所以",
+        "运动会",
+        "推迟了。"
+      ],
+      "pairs": [],
+      "explanation": "因为……所以……：前面是原因，后面是结果。"
+    },
+    {
+      "id": "zh-u3-l4-q4",
+      "type": "matching",
+      "prompt": "将下列汉语关联词组合与对应的逻辑关系进行匹配：",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "因为……所以…… (Yīnwèi... suǒyǐ...)",
+          "english": "Causal relationship (Cause & Effect)"
+        },
+        {
+          "native": "虽然……但是…… (Suīrán... dànshì...)",
+          "english": "Adversative relationship (Concession & Contrast)"
+        },
+        {
+          "native": "如果……就…… (Rúguǒ... jiù...)",
+          "english": "Conditional hypothesis (Hypothetical condition)"
+        },
+        {
+          "native": "不但……而且…… (Búdàn... érqiě...)",
+          "english": "Progressive relationship (Step further / not only... but also)"
+        }
+      ],
+      "explanation": "因为……所以……（因果）、虽然……但是……（转折）、如果……就……（假设）、不但……而且……（递进）。"
+    },
+    {
+      "id": "zh-u3-l4-q5",
+      "type": "multiple_choice",
+      "prompt": "在叙述多项连续发生的事件顺序时，最自然流畅的时间顺承关联词是哪一组？",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "先……然后……最后……",
+        "一边……一边……",
+        "虽然……但是……",
+        "只要……就……"
+      ],
+      "correctAnswer": "先……然后……最后……",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'先……然后……最后……'说明事情的先后顺序。'一边……一边……'表示同时做两件事。"
+    },
+    {
+      "id": "zh-u3-l4-q6",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "明天的登山活动，___ 下大雨，我们就不去了。",
+      "missingWord": "如果",
+      "options": [
+        "如果",
+        "虽然",
+        "因为",
+        "不但"
+      ],
+      "correctAnswer": "如果",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'如果……就……'用于提出假设条件及相应推论。"
+    },
+    {
+      "id": "zh-u3-l4-q7",
+      "type": "audio_listen",
+      "prompt": "听语音：说话人对学习汉语表达的核心观点是什么？",
+      "phrase": "虽然汉语声调比较难学，但是只要每天坚持开口练习，就一定能说得很流利。",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "声调虽然难，但是每天坚持练习就能说得很流利",
+        "声调太难，应该放弃",
+        "声调不重要，不用练习",
+        "只要看书就能学好声调"
+      ],
+      "correctAnswer": "声调虽然难，但是每天坚持练习就能说得很流利",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'虽然……但是只要……就……'：虽然难，但坚持就能成功。"
+    },
+    {
+      "id": "zh-u3-l4-q8",
+      "type": "multiple_choice",
+      "prompt": "在关联词使用规则中，当前后分句的主语相同时，前关联词（如'因为'、'虽然'）与主语的位置关系是？",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "主语可以在关联词前面，也可以在后面：他虽然忙…… / 虽然他忙……",
+        "主语只能在关联词前面",
+        "主语只能在关联词后面",
+        "主语一定要省略"
+      ],
+      "correctAnswer": "主语可以在关联词前面，也可以在后面：他虽然忙…… / 虽然他忙……",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "两种都对：'他虽然很忙，但是……'和'虽然他很忙，但是……'。"
+    }
+  ]
+}

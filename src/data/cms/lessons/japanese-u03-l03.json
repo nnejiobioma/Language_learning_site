@@ -1,0 +1,182 @@
+{
+  "language": "japanese",
+  "unit": "ja-unit-3",
+  "order": 3,
+  "id": "ja-u3-l3",
+  "title": "Lesson 3.3: 授受動詞（あげる・くれる・もらう）と敬意 (Giving & Receiving)",
+  "description": "物の移動と恩恵の授受（〜てあげる／〜てくれる／〜てもらう）、ウチとソトの人間関係。",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "ja-u3-l3-q1",
+      "type": "multiple_choice",
+      "prompt": "「友人が私に傘を（　）」という文で、他者が『私（または身内）』に何かを授ける場合に用いる動詞はどれですか？",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "くれました",
+        "あげました",
+        "もらいました",
+        "やりました"
+      ],
+      "correctAnswer": "くれました",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "他人が「私」または「私のウチ（身内）」に物や恩恵を与える方向の動作には「くれる／くれます」を用います。「あげる」は私から他者、または第三者間の授与です。"
+    },
+    {
+      "id": "ja-u3-l3-q2",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "私は日本語の先生に推薦状を書いて ___ 。",
+      "missingWord": "いただきました",
+      "options": [
+        "いただきました",
+        "あげました",
+        "やりました",
+        "くれました"
+      ],
+      "correctAnswer": "いただきました",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "目上の人に何かをしてもらったときは「〜ていただく」：先生に推薦状を書いていただきました。"
+    },
+    {
+      "id": "ja-u3-l3-q3",
+      "type": "scramble",
+      "prompt": "単語を並べ替えて「同僚が親切に駅まで車で送ってくれました」という文を作ってください：",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "同僚が",
+        "駅まで",
+        "車で",
+        "送って",
+        "くれました。"
+      ],
+      "correctTokens": [
+        "同僚が",
+        "駅まで",
+        "車で",
+        "送って",
+        "くれました。"
+      ],
+      "pairs": [],
+      "explanation": "他の人が私のために何かをしたとき：〜てくれる。送ってくれました。"
+    },
+    {
+      "id": "ja-u3-l3-q4",
+      "type": "matching",
+      "prompt": "授受動詞の基本形と目上・敬語ペアを結びつけてください：",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "あげる",
+          "english": "さしあげる（謙譲）"
+        },
+        {
+          "native": "もらう",
+          "english": "いただく（謙譲）"
+        },
+        {
+          "native": "くれる",
+          "english": "くださる（尊敬）"
+        },
+        {
+          "native": "やる",
+          "english": "動植物に与える（花に水をやる）"
+        }
+      ],
+      "explanation": "目上の人には敬語の形を使います。「やる」は動物や植物に与えるとき、または親しい目下に使います。"
+    },
+    {
+      "id": "ja-u3-l3-q5",
+      "type": "audio_listen",
+      "prompt": "音声の文が伝えている事実として最も正確なものを選んでください：",
+      "phrase": "せんせいがわかりやすくぶんぽうをせつめいしてくださいました。",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "先生が（私に）文法をわかりやすく説明してくださった",
+        "私が先生に文法を説明した",
+        "先生に説明するように頼んだ",
+        "先生は説明してくれなかった"
+      ],
+      "correctAnswer": "先生が（私に）文法をわかりやすく説明してくださった",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "「〜てくださる」は「〜てくれる」の尊敬語です。"
+    },
+    {
+      "id": "ja-u3-l3-q6",
+      "type": "multiple_choice",
+      "prompt": "「〜ていただく」の構文で、恩恵の提供者（〜に書いてもらう等の相手）を示す助詞は何ですか？",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "に",
+        "を",
+        "で",
+        "へ"
+      ],
+      "correctAnswer": "に",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "「私は［人に］〜てもらう／ていただく」の構文において、行為をしてくれた相手は助詞「に」で表します（例：田中先生に教えていただきました）。"
+    },
+    {
+      "id": "ja-u3-l3-q7",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "重そうな荷物ですね。お持ち ___ しょうか？",
+      "missingWord": "しま",
+      "options": [
+        "しま",
+        "されま",
+        "なさ",
+        "になりま"
+      ],
+      "correctAnswer": "しま",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "相手に対して自分の手助けを申し出る謙譲表現は「お＋動詞語幹＋しましょうか」（お持ちしましょうか = Shall I carry it for you?）です。"
+    },
+    {
+      "id": "ja-u3-l3-q8",
+      "type": "audio_listen",
+      "prompt": "音声の依頼表現の丁寧さのレベルとして正しいものを選んでください：",
+      "phrase": "このコピーき、つかいかたをおしえてもらえませんか。",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "同僚などに丁寧に頼む（〜てもらえませんか）",
+        "上司への命令",
+        "友達へのくだけた頼み（〜て）",
+        "独り言"
+      ],
+      "correctAnswer": "同僚などに丁寧に頼む（〜てもらえませんか）",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "「〜てもらえませんか」＝Could you please…? 職場でよく使う丁寧な依頼です。"
+    }
+  ]
+}

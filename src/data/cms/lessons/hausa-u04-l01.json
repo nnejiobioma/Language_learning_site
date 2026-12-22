@@ -1,0 +1,449 @@
+{
+  "language": "hausa",
+  "unit": "ha-unit-4",
+  "order": 1,
+  "id": "ha-u4-l1",
+  "title": "Lesson 1: Iyalin Hausa & Sashen Gida",
+  "description": "Learn words for immediate family relations (Uba, Uwa, Dan) and domestic household spaces.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "ha-u4-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "What is the Hausa word for 'Father'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Uba / Baba",
+        "Uwa / Mama",
+        "Ɗan uwa",
+        "Kaka"
+      ],
+      "correctAnswer": "Uba / Baba",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Uba' is the formal term for father, commonly addressed colloquially as 'Baba'."
+    },
+    {
+      "id": "ha-u4-l1-q2",
+      "type": "matching",
+      "prompt": "Match the immediate nuclear family members:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Uba",
+          "english": "Father"
+        },
+        {
+          "native": "Uwa",
+          "english": "Mother"
+        },
+        {
+          "native": "Ɗa",
+          "english": "Son"
+        },
+        {
+          "native": "Ɗiya / ʼYa",
+          "english": "Daughter"
+        }
+      ],
+      "explanation": "uba (father), uwa (mother), ɗa (son), ɗiya / ʼya (daughter)."
+    },
+    {
+      "id": "ha-u4-l1-q3",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Grandmother or grandfather in Hausa is called '___'.",
+      "missingWord": "kaka",
+      "options": [
+        "kaka",
+        "aboki",
+        "baba",
+        "yayya"
+      ],
+      "correctAnswer": "kaka",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Kaka' is the reciprocal term for grandparent."
+    },
+    {
+      "id": "ha-u4-l1-q4",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'This is my house.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Wannan",
+        "shi",
+        "ne",
+        "gidana"
+      ],
+      "correctTokens": [
+        "Wannan",
+        "shi",
+        "ne",
+        "gidana"
+      ],
+      "pairs": [],
+      "explanation": "Wannan = this, shi ne = is, gidana = my house (gida + -na)."
+    },
+    {
+      "id": "ha-u4-l1-q5",
+      "type": "audio_listen",
+      "prompt": "Listen to the phrase. What does it describe?",
+      "phrase": "Babban yaya da ƙani",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Elder brother and younger brother",
+        "Father and mother",
+        "Uncle and aunt",
+        "Teacher and student"
+      ],
+      "correctAnswer": "Elder brother and younger brother",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Yaya' = older sibling, 'ƙani' = younger brother."
+    },
+    {
+      "id": "ha-u4-l1-q6",
+      "type": "multiple_choice",
+      "prompt": "What is the Hausa word for 'Younger sister'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Ƙanwa",
+        "Yaya",
+        "Anti",
+        "Mace"
+      ],
+      "correctAnswer": "Ƙanwa",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ƙanwa' is younger sister, while 'ƙani' is younger brother."
+    },
+    {
+      "id": "ha-u4-l1-q7",
+      "type": "multiple_choice",
+      "prompt": "What is the kitchen called in a traditional Hausa household?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Ɗakin girki",
+        "Ɗakin kwana",
+        "Zaure",
+        "Tsakar gida"
+      ],
+      "correctAnswer": "Ɗakin girki",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ɗakin girki' literally means 'room of cooking' (kitchen)."
+    },
+    {
+      "id": "ha-u4-l1-q8",
+      "type": "matching",
+      "prompt": "Match the rooms and spaces of a Hausa house:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Ɗakin kwana",
+          "english": "Bedroom"
+        },
+        {
+          "native": "Tsakar gida",
+          "english": "Courtyard / Compound center"
+        },
+        {
+          "native": "Zaure",
+          "english": "Entrance vestibule / Reception hut"
+        },
+        {
+          "native": "Bayan gida",
+          "english": "Restroom / Latrine"
+        }
+      ],
+      "explanation": "ɗakin kwana (bedroom), tsakar gida (inner courtyard), zaure (entrance hut where visitors wait), bayan gida (toilet)."
+    },
+    {
+      "id": "ha-u4-l1-q9",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "The entrance room where visitors are formally received is called the '___'.",
+      "missingWord": "zaure",
+      "options": [
+        "zaure",
+        "dakin kwana",
+        "kicin",
+        "bayan gida"
+      ],
+      "correctAnswer": "zaure",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "The 'zaure' is the cultural entrance porch where guests are greeted to preserve household privacy."
+    },
+    {
+      "id": "ha-u4-l1-q10",
+      "type": "multiple_choice",
+      "prompt": "What is a 'kujera'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Chair",
+        "Table",
+        "Bed",
+        "Door"
+      ],
+      "correctAnswer": "Chair",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Kujera' means chair, borrowed from Arabic 'kursi'."
+    },
+    {
+      "id": "ha-u4-l1-q11",
+      "type": "multiple_choice",
+      "prompt": "What does 'gado' mean in a bedroom context?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Bed",
+        "Pillow",
+        "Mirror",
+        "Curtain"
+      ],
+      "correctAnswer": "Bed",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Gado' translates to bed."
+    },
+    {
+      "id": "ha-u4-l1-q12",
+      "type": "matching",
+      "prompt": "Match household furniture and items:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Tebur",
+          "english": "Table"
+        },
+        {
+          "native": "Kujera",
+          "english": "Chair"
+        },
+        {
+          "native": "Gado",
+          "english": "Bed"
+        },
+        {
+          "native": "Tabarma",
+          "english": "Woven mat"
+        }
+      ],
+      "explanation": "tebur (table), kujera (chair), gado (bed), tabarma (woven mat)."
+    },
+    {
+      "id": "ha-u4-l1-q13",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "A traditional grass or plastic woven mat used for sitting and prayer is called '___'.",
+      "missingWord": "tabarma",
+      "options": [
+        "tabarma",
+        "tebur",
+        "kujera",
+        "tagar"
+      ],
+      "correctAnswer": "tabarma",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Tabarma' is the ubiquitous mat found in Northern homes for sitting and hospitality."
+    },
+    {
+      "id": "ha-u4-l1-q14",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'My father is at home.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Mahaifina",
+        "yana",
+        "cikin",
+        "gida"
+      ],
+      "correctTokens": [
+        "Mahaifina",
+        "yana",
+        "cikin",
+        "gida"
+      ],
+      "pairs": [],
+      "explanation": "Mahaifina = my father, yana = is, cikin gida = inside the house."
+    },
+    {
+      "id": "ha-u4-l1-q15",
+      "type": "multiple_choice",
+      "prompt": "What is the Hausa term for maternal uncle?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Kawu",
+        "Baffa",
+        "Gwaggo",
+        "Inna"
+      ],
+      "correctAnswer": "Kawu",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Kawu' is the maternal uncle, while 'Baffa' refers to the paternal uncle."
+    },
+    {
+      "id": "ha-u4-l1-q16",
+      "type": "audio_listen",
+      "prompt": "Listen to the host's greeting. What does it mean?",
+      "phrase": "Barka da zuwa gidanmu",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Welcome to our home!",
+        "Goodbye to our village!",
+        "Please sit down on the chair!",
+        "Where is your house located?"
+      ],
+      "correctAnswer": "Welcome to our home!",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Gidanmu' means 'our house/home'."
+    },
+    {
+      "id": "ha-u4-l1-q17",
+      "type": "multiple_choice",
+      "prompt": "What is a 'taga' in a room?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Window",
+        "Roof",
+        "Floor",
+        "Key"
+      ],
+      "correctAnswer": "Window",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Taga = window. Roof is rufin gida, floor is ƙasa, key is mabuɗi."
+    },
+    {
+      "id": "ha-u4-l1-q18",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "The door or entrance gate of a house is called '___'.",
+      "missingWord": "ƙofa",
+      "options": [
+        "ƙofa",
+        "gado",
+        "zaure",
+        "tabarma"
+      ],
+      "correctAnswer": "ƙofa",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ƙofa' means door or portal."
+    },
+    {
+      "id": "ha-u4-l1-q19",
+      "type": "multiple_choice",
+      "prompt": "What is 'makwabci'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Neighbor",
+        "Stranger",
+        "Soldier",
+        "Tailor"
+      ],
+      "correctAnswer": "Neighbor",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Makwabci' is the neighbor; good neighborliness ('makwabtaka') is deeply valued in Hausa culture."
+    },
+    {
+      "id": "ha-u4-l1-q20",
+      "type": "matching",
+      "prompt": "Match extended kinship terms:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Miji",
+          "english": "Husband"
+        },
+        {
+          "native": "Mata",
+          "english": "Wife / Woman"
+        },
+        {
+          "native": "Baffa",
+          "english": "Paternal uncle"
+        },
+        {
+          "native": "Gwaggo",
+          "english": "Paternal aunt"
+        }
+      ],
+      "explanation": "miji (husband), mata (wife), baffa (father’s brother), gwaggo (father’s sister)."
+    }
+  ]
+}

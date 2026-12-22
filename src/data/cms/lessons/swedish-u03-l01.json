@@ -1,0 +1,198 @@
+{
+  "language": "swedish",
+  "unit": "sv-unit-3",
+  "order": 1,
+  "id": "sv-u1-l9",
+  "title": "Lesson 3.1: Academic Synthesis & Macro-Textual Reading",
+  "description": "Textanalys på avancerad nivå (UHR:s texter). Nominaliseringsstrategier, passiva konstruktioner och komplexa prepositionssyntaxer.",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "sv-u1-l9-q1",
+      "type": "multiple_choice",
+      "prompt": "Vad är Tisus (Test i svenska för universitets- och högskolestudier)?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Ett behörighetsprov i svenska på C1-nivå, som ges av Stockholms universitet",
+        "Det nationella provet i SFI kurs D",
+        "Ett prov som krävs för svenskt medborgarskap",
+        "Högskoleprovet"
+      ],
+      "correctAnswer": "Ett behörighetsprov i svenska på C1-nivå, som ges av Stockholms universitet",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Tisus prövar akademisk svenska och ger behörighet i svenska för högskolestudier. Socialstyrelsen godtar det också för legitimation i vårdyrken."
+    },
+    {
+      "id": "sv-u1-l9-q2",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Den snabba ___ av städerna medförde stora påfrestningar på infrastrukturen (av verbet 'urbanisera').",
+      "missingWord": "urbaniseringen",
+      "options": [
+        "urbaniseringen",
+        "urbanisera",
+        "urbaniserad",
+        "urban"
+      ],
+      "correctAnswer": "urbaniseringen",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Nominalisering förvandlar verbala händelseförlopp till abstrakta substantiv med hög informationstäthet: 'urbaniseringen'."
+    },
+    {
+      "id": "sv-u1-l9-q3",
+      "type": "scramble",
+      "prompt": "Ordna den akademiska syntesen med partikelkonstruktion och nominalisering:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Rapporten",
+        "belyser",
+        "sambandet",
+        "mellan",
+        "utbildningsnivå",
+        "och",
+        "livskvalitet."
+      ],
+      "correctTokens": [
+        "Rapporten",
+        "belyser",
+        "sambandet",
+        "mellan",
+        "utbildningsnivå",
+        "och",
+        "livskvalitet."
+      ],
+      "pairs": [],
+      "explanation": "Akademiskt skriftspråk kännetecknas av täta nominalfraser och precisa prepositionsattribut."
+    },
+    {
+      "id": "sv-u1-l9-q4",
+      "type": "matching",
+      "prompt": "Para ihop verb med deras akademiska nominaliseringar:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Undersöka",
+          "english": "Undersökningen / Forskningen"
+        },
+        {
+          "native": "Genomföra",
+          "english": "Genomförandet / Implementeringen"
+        },
+        {
+          "native": "Utveckla",
+          "english": "Utvecklingen / Expansionen"
+        },
+        {
+          "native": "Förändra",
+          "english": "Förändringen / Transformationen"
+        }
+      ],
+      "explanation": "Nominalisering gör verb till substantiv: undersöka → undersökningen, genomföra → genomförandet. Akademisk text blir tätare och mer abstrakt."
+    },
+    {
+      "id": "sv-u1-l9-q5",
+      "type": "multiple_choice",
+      "prompt": "Vad kännetecknar makrotextuell läsning i delprovet Läsförståelse på Tisus?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Att snabbt urskilja teser, premisser och retoriska grepp i facktexter",
+        "Att översätta texten ord för ord",
+        "Att kunna återge texten utantill",
+        "Att hitta grammatiska fel i texten"
+      ],
+      "correctAnswer": "Att snabbt urskilja teser, premisser och retoriska grepp i facktexter",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Tisus läsförståelse testar avancerad förståelse av sakprosa och debattartiklar på universitetsnivå under hård tidspress."
+    },
+    {
+      "id": "sv-u1-l9-q6",
+      "type": "audio_listen",
+      "prompt": "Lyssna på föreläsaren och identifiera kärnan i den demografiska utmaningen:",
+      "phrase": "Sveriges åldrande befolkning i kombination med urbaniseringen ställer kommunerna inför exceptionella utmaningar när det gäller välfärdens långsiktiga finansiering.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "En åldrande befolkning och urbanisering utmanar välfärdens finansiering",
+        "Urbaniseringen leder till brist på bostäder i storstäderna",
+        "Den åldrande befolkningen kräver fler läkare på landsbygden",
+        "Kommunerna har svårt att rekrytera lärare"
+      ],
+      "correctAnswer": "En åldrande befolkning och urbanisering utmanar välfärdens finansiering",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Föreläsaren formulerar sambandet mellan demografi, urbanisering och kommunal välfärdsfinansiering."
+    },
+    {
+      "id": "sv-u1-l9-q7",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Forskarna ställde sig tveksamma ___ studiens metodologiska validitet.",
+      "missingWord": "till",
+      "options": [
+        "till",
+        "på",
+        "om",
+        "för"
+      ],
+      "correctAnswer": "till",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Adjektivet 'tveksam' styr prepositionen 'till': 'tveksam till något'."
+    },
+    {
+      "id": "sv-u1-l9-q8",
+      "type": "matching",
+      "prompt": "Koppla de akademiska sambandsorden till deras diskursfunktion:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Följaktligen / Således",
+          "english": "Logisk slutsats och konklusion"
+        },
+        {
+          "native": "Icke desto mindre",
+          "english": "Starkt medgivande och motargument (likväl)"
+        },
+        {
+          "native": "I synnerhet / Framför allt",
+          "english": "Precision och särskilt framhävande"
+        },
+        {
+          "native": "Vad beträffar / Rörande",
+          "english": "Temaväxling och fokusering"
+        }
+      ],
+      "explanation": "Följaktligen/således drar slutsatser, icke desto mindre medger men håller fast vid sin linje, i synnerhet framhäver och vad beträffar byter tema."
+    }
+  ]
+}

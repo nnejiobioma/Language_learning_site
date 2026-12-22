@@ -1,0 +1,478 @@
+{
+  "language": "igbo",
+  "unit": "ig-unit-10",
+  "order": 1,
+  "id": "ig-u10-l1",
+  "title": "Lesson 1: Akụkọ Ifo Mbe na Ilu Igbo (Tortoise Tales & Proverbs)",
+  "description": "Explore indigenous moral folktales starring Mbe the cunning tortoise, traditional formulaic openings, and classic proverbs.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "ig-u10-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "Who is the legendary trickster protagonist of Igbo folktales (Akụkọ Ifo)?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Mbe (Tortoise)",
+        "Agu (Leopard)",
+        "Ọdụm (Lion)",
+        "Enwe (Monkey)"
+      ],
+      "correctAnswer": "Mbe (Tortoise)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Mbe (the tortoise, affectionately called Mbe Nwaniga or Tortoise the trickster) is the central figure in Igbo folktales."
+    },
+    {
+      "id": "ig-u10-l1-q2",
+      "type": "matching",
+      "prompt": "Match characters in Igbo folktales with their typical personifications:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Mbe",
+          "english": "Cunning, gluttonous trickster tortoise"
+        },
+        {
+          "native": "Anịkọ",
+          "english": "Mbe's long-suffering clever wife"
+        },
+        {
+          "native": "Agu",
+          "english": "Fierce leopard (often tricked by Mbe)"
+        },
+        {
+          "native": "Enyi",
+          "english": "Mighty elephant"
+        }
+      ],
+      "explanation": "Mbe the tortoise is the trickster; Anịkọ is his wife; agu is the leopard, enyi the elephant."
+    },
+    {
+      "id": "ig-u10-l1-q3",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "When an Igbo storyteller opens with the traditional call 'Chakpii!' (or Cakpii!), the listeners eagerly respond: '___!'.",
+      "missingWord": "Woo / Oyoo",
+      "options": [
+        "Woo / Oyoo",
+        "Mba",
+        "Daalụ",
+        "Ka chi foo"
+      ],
+      "correctAnswer": "Woo / Oyoo",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "The traditional call-and-response is 'Chakpii!' -> 'Woo!' or 'Oyoo!'."
+    },
+    {
+      "id": "ig-u10-l1-q4",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'Proverbs are the palm oil with which words are eaten.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Ilu",
+        "bụ",
+        "mmanụ",
+        "e",
+        "ji",
+        "eri",
+        "okwu"
+      ],
+      "correctTokens": [
+        "Ilu",
+        "bụ",
+        "mmanụ",
+        "e",
+        "ji",
+        "eri",
+        "okwu"
+      ],
+      "pairs": [],
+      "explanation": "An Igbo saying made famous by Chinua Achebe in Things Fall Apart."
+    },
+    {
+      "id": "ig-u10-l1-q5",
+      "type": "audio_listen",
+      "prompt": "Listen to the famous Igbo proverb. What philosophical truth does it teach?",
+      "phrase": "Onye kwe, chi ya ekwe",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "If a person commits their will, their personal deity (Chi) affirms it (Determination brings destiny)",
+        "Only rich people have a Chi",
+        "Never speak to strangers at night",
+        "A sleeping man catches fish"
+      ],
+      "correctAnswer": "If a person commits their will, their personal deity (Chi) affirms it (Determination brings destiny)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Onye kwe, chi ya ekwe' is a core Igbo proverb asserting human agency, self-determination, and divine affirmation."
+    },
+    {
+      "id": "ig-u10-l1-q6",
+      "type": "multiple_choice",
+      "prompt": "What moral flaw usually leads to Mbe the tortoise's downfall in Igbo folktales?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Greed (Anya ukwu) and selfishness",
+        "Lack of speed",
+        "Being too kind to strangers",
+        "Refusing to sleep"
+      ],
+      "correctAnswer": "Greed (Anya ukwu) and selfishness",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Despite his cleverness, Mbe's insatiable greed ('anya ukwu') and hubris always precipitate his cracked shell or comical ruin."
+    },
+    {
+      "id": "ig-u10-l1-q7",
+      "type": "matching",
+      "prompt": "Match profound Igbo proverbs with English translations:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Gidi gidi bụ ugwu eze",
+          "english": "Unity and solidarity are the dignity of a leader"
+        },
+        {
+          "native": "Ehi na-enweghị ọdụ, chi ya na-achụrụ ya ijiji",
+          "english": "A tailless cow has its flies chased away by its God (God protects the helpless)"
+        },
+        {
+          "native": "Nwayọọ nwayọọ ka e ji arị elu",
+          "english": "Patience and steady pace are used to climb heights"
+        },
+        {
+          "native": "A naghị eji aka abụọ aracha mmiri ọkụ",
+          "english": "One does not use two hands to lick boiling water (Caution in danger)"
+        }
+      ],
+      "explanation": "Each proverb carries a lesson: unity is a leader’s strength, and God looks after the helpless."
+    },
+    {
+      "id": "ig-u10-l1-q8",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Folktales traditionally conclude with the phrase: 'Akụkọ m kwụsịrị ebe ___' (My story stopped right here).",
+      "missingWord": "a",
+      "options": [
+        "a",
+        "ahụ",
+        "nne",
+        "mbe"
+      ],
+      "correctAnswer": "a",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Akụkọ m kwụsịrị ebe a' is the traditional storyteller's closing signoff."
+    },
+    {
+      "id": "ig-u10-l1-q9",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'If a child washes his hands, he eats with the elders.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Nwata",
+        "kwọọ",
+        "aka,",
+        "ọ",
+        "soro",
+        "okenye",
+        "rie",
+        "nri"
+      ],
+      "correctTokens": [
+        "Nwata",
+        "kwọọ",
+        "aka,",
+        "ọ",
+        "soro",
+        "okenye",
+        "rie",
+        "nri"
+      ],
+      "pairs": [],
+      "explanation": "A proverb about earning respect: behave well and you will be welcomed among elders."
+    },
+    {
+      "id": "ig-u10-l1-q10",
+      "type": "multiple_choice",
+      "prompt": "Why does the tortoise (Mbe) have a cracked, patchwork shell in Igbo folklore?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "He fell from the sky onto rocks after deceiving the birds at their feast in the heavens",
+        "He was hit by lightning during a thunderstorm",
+        "He was born that way by nature",
+        "A hunter stepped on him in the forest"
+      ],
+      "correctAnswer": "He fell from the sky onto rocks after deceiving the birds at their feast in the heavens",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "In the famous folktale, Mbe took the name 'All of You', ate all the sky food, and when the birds took back their feathers, fell and shattered his shell."
+    },
+    {
+      "id": "ig-u10-l1-q11",
+      "type": "audio_listen",
+      "prompt": "Listen to the proverb. What wisdom does it express?",
+      "phrase": "Ihe ehihie hụrụ, abalị agaghị ahụ ya",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "What daylight observes, the night cannot comprehend (Truth is clearer in the light)",
+        "Never travel after dark",
+        "Cows prefer daylight grazing",
+        "Sleep during the afternoon"
+      ],
+      "correctAnswer": "What daylight observes, the night cannot comprehend (Truth is clearer in the light)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "This proverb underscores clarity of vision, honesty, and transparency over secrecy and darkness."
+    },
+    {
+      "id": "ig-u10-l1-q12",
+      "type": "matching",
+      "prompt": "Match oral folklore genres in Igbo:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Akụkọ ifo",
+          "english": "Folk story / Fairy fable (told at night)"
+        },
+        {
+          "native": "Ilu",
+          "english": "Proverb / Parable"
+        },
+        {
+          "native": "Gwam gwam gwam",
+          "english": "Riddle / Brainteaser ('Tell me tell me tell me')"
+        },
+        {
+          "native": "Egwu ọnwa",
+          "english": "Moonlight play / Song-dance games"
+        }
+      ],
+      "explanation": "akụkọ ifo (folk tale), ilu (proverb), gwam gwam gwam (riddle), egwu ọnwa (moonlight play)."
+    },
+    {
+      "id": "ig-u10-l1-q13",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "The Igbo riddle challenge begins with the formula: 'Gwam, gwam, ___' (Tell me, tell me, tell me).",
+      "missingWord": "gwam",
+      "options": [
+        "gwam",
+        "akụkọ",
+        "mbe",
+        "ilu"
+      ],
+      "correctAnswer": "gwam",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Gwam, gwam, gwam' is the iconic Igbo formula for proposing a riddle."
+    },
+    {
+      "id": "ig-u10-l1-q14",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'My father has a small seed that fills the whole house.' (a riddle)",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Nna",
+        "m",
+        "nwere",
+        "obere",
+        "mkpụrụ",
+        "osisi",
+        "nke",
+        "juru",
+        "ụlọ"
+      ],
+      "correctTokens": [
+        "Nna",
+        "m",
+        "nwere",
+        "obere",
+        "mkpụrụ",
+        "osisi",
+        "nke",
+        "juru",
+        "ụlọ"
+      ],
+      "pairs": [],
+      "explanation": "The answer is a lamp: a small flame whose light fills the house."
+    },
+    {
+      "id": "ig-u10-l1-q15",
+      "type": "multiple_choice",
+      "prompt": "What is the answer to the riddle: 'Gwam ihe na-agafe n\\'ihu eze na-adịghị ekele ya' (Tell me what passes before a king without greeting him)?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Ijiji (A fly)",
+        "Nkịta (A dog)",
+        "Mmiri (Water)",
+        "Anwụrụ ọkụ (Smoke)"
+      ],
+      "correctAnswer": "Ijiji (A fly)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Ijiji (a fly) flies past even the greatest monarch without bowing or greeting."
+    },
+    {
+      "id": "ig-u10-l1-q16",
+      "type": "audio_listen",
+      "prompt": "Listen to the philosophical saying. What truth does it offer?",
+      "phrase": "Ụzọ dị ogologo ma nwee ngwụcha",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "The road is long but it has an end (Every journey and difficulty concludes)",
+        "Never start a journey without water",
+        "A short road is always the best",
+        "Walk fast to avoid the rain"
+      ],
+      "correctAnswer": "The road is long but it has an end (Every journey and difficulty concludes)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "This encourages endurance by reminding us that every hardship or path has an ultimate conclusion."
+    },
+    {
+      "id": "ig-u10-l1-q17",
+      "type": "multiple_choice",
+      "prompt": "What does the proverb 'Onye na-amaghị ebe mmiri bidoro mawa ya, agaghị ama ebe ọ kwụsịrị' mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "If you do not know where the rain began to beat you, you will not know where you dried your body (Know your history)",
+        "Always carry an umbrella during rainy season",
+        "Rain brings prosperity to farmers",
+        "Swimming in rivers is dangerous"
+      ],
+      "correctAnswer": "If you do not know where the rain began to beat you, you will not know where you dried your body (Know your history)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Made famous globally by Chinua Achebe, this emphasizes the supreme necessity of historical consciousness and root identity."
+    },
+    {
+      "id": "ig-u10-l1-q18",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Complete the proverb: 'E mee nwata ka e mere ibe ya, obi a dị ya ___' (If a child is treated like peers, their heart is glad).",
+      "missingWord": "mma",
+      "options": [
+        "mma",
+        "ọjọọ",
+        "ndụ",
+        "ọkụ"
+      ],
+      "correctAnswer": "mma",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Obi a dị ya mma' (their heart will be glad) — teaching equity, fair play, and justice among children."
+    },
+    {
+      "id": "ig-u10-l1-q19",
+      "type": "multiple_choice",
+      "prompt": "Why were folktales (akụkọ ifo) strictly told at night under the moonlight (egwu ọnwa) in traditional Igbo society?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "To allow people to finish farmwork during the day, and use nocturnal relaxation for moral and cultural education",
+        "Because spiders sleep during daytime",
+        "Because talking in the afternoon was forbidden by law",
+        "Because people could only see the moon at night"
+      ],
+      "correctAnswer": "To allow people to finish farmwork during the day, and use nocturnal relaxation for moral and cultural education",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Taboos against telling folktales in the day preserved agrarian labor discipline, reserving the night for communal learning."
+    },
+    {
+      "id": "ig-u10-l1-q20",
+      "type": "matching",
+      "prompt": "Match core values instilled through Igbo oral literature:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Eziokwu",
+          "english": "Truthfulness and moral righteousness"
+        },
+        {
+          "native": "Ịdị n'otu",
+          "english": "Communal unity and collective solidarity"
+        },
+        {
+          "native": "Ike ọrụ",
+          "english": "Diligence and hard work (condemning laziness)"
+        },
+        {
+          "native": "Nsọpụrụ",
+          "english": "Deference and honor to parents and elders"
+        }
+      ],
+      "explanation": "Values taught by stories: truthfulness, unity, hard work and respect."
+    }
+  ]
+}

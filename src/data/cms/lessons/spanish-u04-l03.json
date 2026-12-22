@@ -1,0 +1,249 @@
+{
+  "language": "spanish",
+  "unit": "es-unit-4",
+  "order": 3,
+  "id": "es-u4-l3",
+  "title": "Lección 3: El tiempo, los meses y las estaciones",
+  "description": "Habla del tiempo con 'hace', 'llueve' y 'nieva', y aprende los meses y las estaciones del año.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "es-u4-l3-q1",
+      "type": "multiple_choice",
+      "prompt": "How do you say 'It's hot' (the weather)?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Hace calor",
+        "Es calor",
+        "Está calor",
+        "Tiene calor"
+      ],
+      "correctAnswer": "Hace calor",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Weather uses 'hacer': 'hace calor' (it's hot), 'hace frío' (it's cold). 'Tengo calor' means 'I feel hot'."
+    },
+    {
+      "id": "es-u4-l3-q2",
+      "type": "matching",
+      "prompt": "Match each season with its English name:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "La primavera",
+          "english": "Spring"
+        },
+        {
+          "native": "El verano",
+          "english": "Summer"
+        },
+        {
+          "native": "El otoño",
+          "english": "Autumn"
+        },
+        {
+          "native": "El invierno",
+          "english": "Winter"
+        }
+      ],
+      "explanation": "Seasons take 'en': 'en verano' = in summer. Remember: in the southern hemisphere, December is summer!"
+    },
+    {
+      "id": "es-u4-l3-q3",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "En invierno ___ mucho frío en Madrid.",
+      "missingWord": "hace",
+      "options": [
+        "hace",
+        "hay",
+        "es",
+        "está"
+      ],
+      "correctAnswer": "hace",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Hace mucho frío' = it's very cold. With 'frío' and 'calor', use 'hace mucho', not 'muy'."
+    },
+    {
+      "id": "es-u4-l3-q4",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Hoy no podemos ir a la playa porque ___.",
+      "missingWord": "llueve",
+      "options": [
+        "llueve",
+        "lluvia",
+        "llover",
+        "llueven"
+      ],
+      "correctAnswer": "llueve",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Llover' (to rain) changes o → ue: 'llueve' = it's raining / it rains. 'La lluvia' is the noun (the rain)."
+    },
+    {
+      "id": "es-u4-l3-q5",
+      "type": "matching",
+      "prompt": "Match each weather phrase with its English meaning:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Hace sol",
+          "english": "It's sunny"
+        },
+        {
+          "native": "Hace viento",
+          "english": "It's windy"
+        },
+        {
+          "native": "Está nublado",
+          "english": "It's cloudy"
+        },
+        {
+          "native": "Nieva",
+          "english": "It's snowing"
+        }
+      ],
+      "explanation": "Most weather phrases use 'hace', but 'está nublado' uses 'estar', and rain and snow have their own verbs: llueve, nieva."
+    },
+    {
+      "id": "es-u4-l3-q6",
+      "type": "multiple_choice",
+      "prompt": "Which month comes after 'junio'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Julio",
+        "Mayo",
+        "Agosto",
+        "Enero"
+      ],
+      "correctAnswer": "Julio",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "enero, febrero, marzo, abril, mayo, junio, julio, agosto, septiembre, octubre, noviembre, diciembre. Months are not capitalised."
+    },
+    {
+      "id": "es-u4-l3-q7",
+      "type": "scramble",
+      "prompt": "Put the words in order to say when your birthday is:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Mi",
+        "cumpleaños",
+        "es",
+        "el",
+        "tres",
+        "de",
+        "mayo."
+      ],
+      "correctTokens": [
+        "Mi",
+        "cumpleaños",
+        "es",
+        "el",
+        "tres",
+        "de",
+        "mayo."
+      ],
+      "pairs": [],
+      "explanation": "'Mi cumpleaños es el tres de mayo.' = My birthday is on the third of May. Dates: el + number + de + month."
+    },
+    {
+      "id": "es-u4-l3-q8",
+      "type": "audio_listen",
+      "prompt": "Listen to the forecast. What will tomorrow's weather be like?",
+      "phrase": "Mañana va a hacer sol por la mañana, pero por la tarde va a llover.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Sunny in the morning, rain in the afternoon",
+        "Rain all day",
+        "Sunny all day",
+        "Snow in the afternoon"
+      ],
+      "correctAnswer": "Sunny in the morning, rain in the afternoon",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Va a hacer sol por la mañana, pero por la tarde va a llover' = it will be sunny in the morning, but it will rain in the afternoon."
+    },
+    {
+      "id": "es-u4-l3-q9",
+      "type": "multiple_choice",
+      "prompt": "How do you ask 'What's the weather like?'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "¿Qué tiempo hace?",
+        "¿Qué hora es?",
+        "¿Qué día es hoy?",
+        "¿Qué hace usted?"
+      ],
+      "correctAnswer": "¿Qué tiempo hace?",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'¿Qué tiempo hace?' = What's the weather like? 'Tiempo' means both 'weather' and 'time'; '¿Qué hora es?' asks the time."
+    },
+    {
+      "id": "es-u4-l3-q10",
+      "type": "scramble",
+      "prompt": "Put the words in order to describe summer in the south:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "En",
+        "verano",
+        "hace",
+        "mucho",
+        "calor",
+        "en",
+        "el",
+        "sur."
+      ],
+      "correctTokens": [
+        "En",
+        "verano",
+        "hace",
+        "mucho",
+        "calor",
+        "en",
+        "el",
+        "sur."
+      ],
+      "pairs": [],
+      "explanation": "'En verano hace mucho calor en el sur.' = In summer it's very hot in the south."
+    }
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "language": "portuguese",
+  "unit": "pt-unit-5",
+  "order": 2,
+  "id": "pt-u2-l7",
+  "title": "Lesson 5.2: Resumos e Tomada de Notas",
+  "description": "Transformação de textos extensos de manuais em resumos estruturados por tópicos. Palavras-chave e nominalização.",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "pt-u5-l2-q1",
+      "type": "multiple_choice",
+      "prompt": "Qual das seguintes regras é crucial na elaboração de um bom resumo escolar?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Eliminar pormenores e repetições, mantendo-se fiel às ideias do texto original",
+        "Acrescentar a opinião pessoal sobre o tema",
+        "Copiar as frases mais importantes entre aspas",
+        "Manter todos os exemplos do texto original"
+      ],
+      "correctAnswer": "Eliminar pormenores e repetições, mantendo-se fiel às ideias do texto original",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Um resumo reduz o texto às ideias essenciais, por palavras próprias e sem opiniões."
+    },
+    {
+      "id": "pt-u5-l2-q2",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "A ___ do verbo 'evaporar' no resumo científico é 'a evaporação'.",
+      "missingWord": "nominalização",
+      "options": [
+        "nominalização",
+        "conjugação",
+        "tradução",
+        "inversão"
+      ],
+      "correctAnswer": "nominalização",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "A nominalização é a transformação de verbos ou adjetivos em substantivos, recurso típico da síntese textual."
+    },
+    {
+      "id": "pt-u5-l2-q3",
+      "type": "scramble",
+      "prompt": "Ordene o passo metodológico para tomar notas em aula teórica:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Registe",
+        "as",
+        "ideias",
+        "principais",
+        "através",
+        "de",
+        "esquemas",
+        "visuais."
+      ],
+      "correctTokens": [
+        "Registe",
+        "as",
+        "ideias",
+        "principais",
+        "através",
+        "de",
+        "esquemas",
+        "visuais."
+      ],
+      "pairs": [],
+      "explanation": "Uso de mapas conceptuais e tópicos sintéticos para otimização da retenção da matéria."
+    },
+    {
+      "id": "pt-u5-l2-q4",
+      "type": "matching",
+      "prompt": "Ligue os verbos às suas respetivas formas de nominalização em textos expositivos:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Descobrir",
+          "english": "A descoberta"
+        },
+        {
+          "native": "Poluir",
+          "english": "A poluição"
+        },
+        {
+          "native": "Construir",
+          "english": "A construção"
+        },
+        {
+          "native": "Aquecer",
+          "english": "O aquecimento"
+        }
+      ],
+      "explanation": "A nominalização transforma verbos em nomes: descobrir → a descoberta, poluir → a poluição. É muito usada em resumos e títulos."
+    },
+    {
+      "id": "pt-u5-l2-q5",
+      "type": "multiple_choice",
+      "prompt": "Como deve proceder ao resumir um capítulo longo de História antes de um teste sumativo?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Sublinhar as ideias-chave de cada parágrafo e escrever um texto corrido com conectores",
+        "Copiar o primeiro parágrafo de cada secção",
+        "Fazer uma lista de todas as datas sem as explicar",
+        "Ler o capítulo várias vezes sem tomar notas"
+      ],
+      "correctAnswer": "Sublinhar as ideias-chave de cada parágrafo e escrever um texto corrido com conectores",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Sublinhar e depois reescrever com conectores obriga a compreender e ligar as ideias."
+    },
+    {
+      "id": "pt-u5-l2-q6",
+      "type": "audio_listen",
+      "prompt": "Ouça o professor a ditar os pontos essenciais do resumo e aponte a conclusão:",
+      "phrase": "Em conclusão das notas de Ciências: a biodiversidade nos ecossistemas fluviais portugueses encontra-se ameaçada pelas espécies invasoras e pela escassez de água.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "A biodiversidade dos rios está ameaçada por espécies invasoras e pela falta de água",
+        "A biodiversidade dos rios está ameaçada pela poluição industrial",
+        "As espécies invasoras estão a desaparecer por falta de água",
+        "A biodiversidade dos rios aumentou com as barragens"
+      ],
+      "correctAnswer": "A biodiversidade dos rios está ameaçada por espécies invasoras e pela falta de água",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ameaçada pelas espécies invasoras e pela escassez de água' = duas causas: espécies invasoras e seca."
+    },
+    {
+      "id": "pt-u5-l2-q7",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Num esquema síntese, as setas e marcadores gráficos facilitam a visualização da relação de causa e ___.",
+      "missingWord": "efeito",
+      "options": [
+        "efeito",
+        "tempo",
+        "lugar",
+        "modo"
+      ],
+      "correctAnswer": "efeito",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Causa e efeito' (ou causa e consequência) é a relação que as setas de um esquema costumam mostrar."
+    },
+    {
+      "id": "pt-u5-l2-q8",
+      "type": "matching",
+      "prompt": "Associe as técnicas de estudo aos respetivos benefícios pedagógicos:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Mapa mental / conceptual",
+          "english": "Visualização espacial das conexões entre conceitos"
+        },
+        {
+          "native": "Flashcards / Cartões de revisão",
+          "english": "Memorização ativa de vocabulário, datas e fórmulas"
+        },
+        {
+          "native": "Autoexplicação oral",
+          "english": "Verificação da capacidade de explicar a matéria por palavras próprias"
+        },
+        {
+          "native": "Linha do tempo cronológica",
+          "english": "Ordenação dos reinados, tratados e batalhas no tempo histórico"
+        }
+      ],
+      "explanation": "Cada técnica serve um objetivo: mapas mentais ligam conceitos, cartões ajudam a memorizar, explicar em voz alta testa a compreensão, linhas do tempo ordenam factos."
+    }
+  ]
+}

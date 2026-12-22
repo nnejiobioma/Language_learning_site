@@ -1,0 +1,431 @@
+{
+  "language": "pidgin",
+  "unit": "p-unit-1",
+  "order": 3,
+  "id": "p-u1-l3",
+  "title": "Lesson 3: Pronouns",
+  "description": "Subject pronouns (I, you, im/e, we, una, dem) and the object ending -am.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "p-u1-l3-q1",
+      "type": "multiple_choice",
+      "prompt": "What is the 2nd person plural pronoun ('you all' / 'you people') in Nigerian Pidgin?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'Una'",
+        "'Y'all'",
+        "'Dem'",
+        "'Unas'"
+      ],
+      "correctAnswer": "'Una'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Una' (derived from Igbo 'ụnụ') is the universal second person plural pronoun in Nigerian Pidgin."
+    },
+    {
+      "id": "p-u1-l3-q2",
+      "type": "multiple_choice",
+      "prompt": "What pronoun is used for the 3rd person singular subject ('he' or 'she') in Nigerian Pidgin?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'Im' or 'E'",
+        "'She-he'",
+        "'His'",
+        "'It-man'"
+      ],
+      "correctAnswer": "'Im' or 'E'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "NPE has no gender distinction in third person pronouns: 'Im' or 'E' stands for he, she, and it."
+    },
+    {
+      "id": "p-u1-l3-q3",
+      "type": "multiple_choice",
+      "prompt": "In standard Nigerian Pidgin (West Africa) (e.g. broadcast standard), what does the hyphenated suffix '-am' signify in 'use-am' or 'read-am'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "The 3rd person singular object pronoun ('it' or 'him/her')",
+        "A past tense suffix like English '-ed'",
+        "A plural noun ending like '-s'",
+        "A question mark particle"
+      ],
+      "correctAnswer": "The 3rd person singular object pronoun ('it' or 'him/her')",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "The enclitic pronominal suffix '-am' represents the direct or indirect object pronoun 'it', 'him', or 'her' (e.g. read-am = read it, see-am = see it, tell-am = tell him/her)."
+    },
+    {
+      "id": "p-u1-l3-q4",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: '_____ (You all) welcome to our class today.'",
+      "phrase": "",
+      "sentence": "___ (You all) welcome to our class today.",
+      "missingWord": "Una",
+      "options": [
+        "Una",
+        "Dem",
+        "Im",
+        "We"
+      ],
+      "correctAnswer": "Una",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Una welcome' is the standard greeting to a group of people."
+    },
+    {
+      "id": "p-u1-l3-q5",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: 'Take this book and read-_____ (it) well.'",
+      "phrase": "",
+      "sentence": "Take this book and read-___ (it) well.",
+      "missingWord": "am",
+      "options": [
+        "am",
+        "it",
+        "im",
+        "dem"
+      ],
+      "correctAnswer": "am",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "The object pronoun attached to transitive verbs is '-am' (read-am = read it)."
+    },
+    {
+      "id": "p-u1-l3-q6",
+      "type": "multiple_choice",
+      "prompt": "How do you say 'We are here' in Nigerian Pidgin?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'We dey here'",
+        "'Us is here'",
+        "'Una dey here'",
+        "'Dem dey here'"
+      ],
+      "correctAnswer": "'We dey here'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'We' is the first person plural subject pronoun; 'dey' is the locative/stative verb."
+    },
+    {
+      "id": "p-u1-l3-q7",
+      "type": "multiple_choice",
+      "prompt": "How do you translate: 'They told him the truth'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'Dem tell-am the truth'",
+        "'Them told his truth'",
+        "'Dem say him truth'",
+        "'Una tell-am truth'"
+      ],
+      "correctAnswer": "'Dem tell-am the truth'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Dem' = They; 'tell-am' = told him/her; 'the truth' = the truth."
+    },
+    {
+      "id": "p-u1-l3-q8",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: '_____ (He/She) dey cook soup for kitchen.'",
+      "phrase": "",
+      "sentence": "___ (He/She) dey cook soup for kitchen.",
+      "missingWord": "Im",
+      "options": [
+        "Im",
+        "Una",
+        "Dem",
+        "Me"
+      ],
+      "correctAnswer": "Im",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Im' or 'E' is the gender-neutral third person singular subject pronoun."
+    },
+    {
+      "id": "p-u1-l3-q9",
+      "type": "multiple_choice",
+      "prompt": "What does the sentence 'See-am there!' mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'Look at it/him over there!'",
+        "'Sea water is there'",
+        "'He is sleeping'",
+        "'Go away from here'"
+      ],
+      "correctAnswer": "'Look at it/him over there!'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'See-am' = Look at it / Behold it."
+    },
+    {
+      "id": "p-u1-l3-q10",
+      "type": "multiple_choice",
+      "prompt": "Which pronoun represents 1st person plural ('we' / 'us')?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'We'",
+        "'Una'",
+        "'Dem'",
+        "'Im'"
+      ],
+      "correctAnswer": "'We'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'We' serves as the first person plural pronoun in Pidgin."
+    },
+    {
+      "id": "p-u1-l3-q11",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: 'Wetin _____ (you all) dey do here?'",
+      "phrase": "",
+      "sentence": "Wetin ___ (you all) dey do here?",
+      "missingWord": "una",
+      "options": [
+        "una",
+        "im",
+        "am",
+        "me"
+      ],
+      "correctAnswer": "una",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Una' addresses multiple people ('you all')."
+    },
+    {
+      "id": "p-u1-l3-q12",
+      "type": "multiple_choice",
+      "prompt": "How is 'Give it to me' rendered in Pidgin using the enclitic '-am'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'Give-am to me' or 'Give me am'",
+        "'Give it at me'",
+        "'Take me give'",
+        "'Dash to me it'"
+      ],
+      "correctAnswer": "'Give-am to me' or 'Give me am'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Give-am' attaches the object pronoun '-am' directly to the verb."
+    },
+    {
+      "id": "p-u1-l3-q13",
+      "type": "multiple_choice",
+      "prompt": "In standard media Pidgin, which construction is used for 'Watch it now'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'Watch-am Now'",
+        "'Watch it this time'",
+        "'See that video'",
+        "'Look it quick'"
+      ],
+      "correctAnswer": "'Watch-am Now'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Standard media Pidgin uses the enclitic pronoun: 'Watch-am Now' on video action buttons."
+    },
+    {
+      "id": "p-u1-l3-q14",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: 'If you get question, ask-_____ (him/her).'",
+      "phrase": "",
+      "sentence": "If you get question, ask-___ (him/her).",
+      "missingWord": "am",
+      "options": [
+        "am",
+        "im",
+        "dem",
+        "una"
+      ],
+      "correctAnswer": "am",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ask-am' represents 'ask him/her/it'."
+    },
+    {
+      "id": "p-u1-l3-q15",
+      "type": "scramble",
+      "prompt": "Arrange the words to say: 'You all should welcome them nicely.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "una",
+        "well-well",
+        "Make",
+        "welcome",
+        "dem"
+      ],
+      "correctTokens": [
+        "Make",
+        "una",
+        "welcome",
+        "dem",
+        "well-well"
+      ],
+      "pairs": [],
+      "explanation": "'Make una welcome dem well-well' is the standard polite subjunctive construction."
+    },
+    {
+      "id": "p-u1-l3-q16",
+      "type": "scramble",
+      "prompt": "Arrange the words to say: 'He told me to watch it.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "watch-am",
+        "me",
+        "tell",
+        "make",
+        "Im",
+        "I"
+      ],
+      "correctTokens": [
+        "Im",
+        "tell",
+        "me",
+        "make",
+        "I",
+        "watch-am"
+      ],
+      "pairs": [],
+      "explanation": "'Im tell me make I watch-am' represents indirect speech with the enclitic '-am'."
+    },
+    {
+      "id": "p-u1-l3-q17",
+      "type": "matching",
+      "prompt": "Match the Pidgin pronoun to its English meaning:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "You all (plural)",
+          "english": "Una"
+        },
+        {
+          "native": "He / She / It",
+          "english": "Im / E"
+        },
+        {
+          "native": "Him / Her / It (object)",
+          "english": "-am"
+        },
+        {
+          "native": "They / Them",
+          "english": "Dem"
+        }
+      ],
+      "explanation": "Fundamental pronominal mapping of Nigerian Pidgin (West Africa)."
+    },
+    {
+      "id": "p-u1-l3-q18",
+      "type": "matching",
+      "prompt": "Match the verb with its object suffix to its translation:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Eat it",
+          "english": "Chop-am"
+        },
+        {
+          "native": "Read it",
+          "english": "Read-am"
+        },
+        {
+          "native": "Tell him/her",
+          "english": "Tell-am"
+        },
+        {
+          "native": "Watch it",
+          "english": "Watch-am"
+        }
+      ],
+      "explanation": "Enclitic pronominal attachment across transitive verbs."
+    },
+    {
+      "id": "p-u1-l3-q19",
+      "type": "audio_listen",
+      "prompt": "Listen to the audio text: 'Una fit use-am for study.' What does the speaker advise?",
+      "phrase": "Una fit use-am for study.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "You all can use it for studying",
+        "They should sell it for money",
+        "He is studying alone in school",
+        "Nobody can understand the material"
+      ],
+      "correctAnswer": "You all can use it for studying",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Standard media Pidgin: 'Una fit use-am for study' = You all can use it for studying."
+    },
+    {
+      "id": "p-u1-l3-q20",
+      "type": "audio_listen",
+      "prompt": "Listen to the audio text: 'Im don tell dem say make dem come.' What message was sent?",
+      "phrase": "Im don tell dem say make dem come.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "He/She told them that they should come",
+        "They told him to go away",
+        "We are going to meet them now",
+        "Nobody is allowed to come"
+      ],
+      "correctAnswer": "He/She told them that they should come",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Im' = He/she; 'tell dem' = told them; 'make dem come' = to come."
+    }
+  ]
+}

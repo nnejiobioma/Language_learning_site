@@ -1,0 +1,202 @@
+{
+  "language": "german",
+  "unit": "de-unit-6",
+  "order": 3,
+  "id": "de-u6-l3",
+  "title": "Lesson 6.3: Am Arbeitsplatz (Vorgangspassiv)",
+  "description": "Arbeitsschutz und Betriebsabläufe, Vorgangspassiv im Präsens (werden + Partizip II), Kollegiale Zusammenarbeit.",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "de-u6-l3-q1",
+      "type": "multiple_choice",
+      "prompt": "Wie bildet man das deutsche Vorgangspassiv im Präsens?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Konjugiertes 'werden' + Partizip II am Satzende",
+        "Konjugiertes 'sein' + Partizip II am Satzende",
+        "Konjugiertes 'werden' + Infinitiv am Satzende",
+        "Konjugiertes 'haben' + Partizip II am Satzende"
+      ],
+      "correctAnswer": "Konjugiertes 'werden' + Partizip II am Satzende",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Vorgangspassiv: werden + Partizip II ('Die Ware wird geliefert'). 'sein' + Partizip II ist das Zustandspassiv, 'werden' + Infinitiv das Futur."
+    },
+    {
+      "id": "de-u6-l3-q2",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Alle Sicherheitshinweise ___ strikt von den Mitarbeitern beachtet (Passiv Präsens).",
+      "missingWord": "werden",
+      "options": [
+        "werden",
+        "haben",
+        "wurden",
+        "worden"
+      ],
+      "correctAnswer": "werden",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Pluralform von werden im Passiv Präsens: 'Alle Sicherheitshinweise werden... beachtet'."
+    },
+    {
+      "id": "de-u6-l3-q3",
+      "type": "matching",
+      "prompt": "Wandeln Sie Aktivsätze in Passivsätze um:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Der Mechaniker repariert die Maschine.",
+          "english": "Die Maschine wird repariert."
+        },
+        {
+          "native": "Die Kollegin schreibt das Protokoll.",
+          "english": "Das Protokoll wird geschrieben."
+        },
+        {
+          "native": "Der Chef prüft die Rechnungen.",
+          "english": "Die Rechnungen werden geprüft."
+        },
+        {
+          "native": "Das Team plant das Projekt.",
+          "english": "Das Projekt wird geplant."
+        }
+      ],
+      "explanation": "Das Akkusativobjekt des Aktivsatzes wird zum Subjekt des Passivsatzes; werden richtet sich nach diesem neuen Subjekt (die Rechnungen werden geprüft)."
+    },
+    {
+      "id": "de-u6-l3-q4",
+      "type": "scramble",
+      "prompt": "Bringen Sie die betriebliche Sicherheitsanweisung im Passiv in die richtige Reihenfolge:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "In",
+        "der",
+        "Werkstatt",
+        "muss",
+        "stets",
+        "ein",
+        "Schutzhelm",
+        "getragen",
+        "werden."
+      ],
+      "correctTokens": [
+        "In",
+        "der",
+        "Werkstatt",
+        "muss",
+        "stets",
+        "ein",
+        "Schutzhelm",
+        "getragen",
+        "werden."
+      ],
+      "pairs": [],
+      "explanation": "Passiv mit Modalverb: Modalverb 'muss' an Position 2, 'getragen werden' (Partizip II + Infinitiv werden) am Satzende."
+    },
+    {
+      "id": "de-u6-l3-q5",
+      "type": "multiple_choice",
+      "prompt": "Welche Präposition leitet im Passivsatz den Urheber/Akteur ein (z. B. 'vom Vorgesetzten')?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "von (+ Dativ) oder durch (+ Akkusativ)",
+        "mit (+ Dativ)",
+        "bei (+ Dativ)",
+        "über (+ Akkusativ)"
+      ],
+      "correctAnswer": "von (+ Dativ) oder durch (+ Akkusativ)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Der handelnde Akteur wird mit 'von + Dativ' (Personen) oder 'durch + Akkusativ' (Mittel/Vermittler) angegeben."
+    },
+    {
+      "id": "de-u6-l3-q6",
+      "type": "audio_listen",
+      "prompt": "Hören Sie die Sicherheitsunterweisung. Welche Schutzkleidung ist Pflicht?",
+      "phrase": "Achtung: Im gesamten Lagerbereich müssen Sicherheitsschuhe der Schutzklasse S3 getragen werden.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Sicherheitsschuhe der Schutzklasse S3",
+        "Sicherheitsschuhe der Schutzklasse S1",
+        "Eine Warnweste und ein Schutzhelm",
+        "Gehörschutz im gesamten Lager"
+      ],
+      "correctAnswer": "Sicherheitsschuhe der Schutzklasse S3",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Die Durchsage verlangt 'Sicherheitsschuhe der Schutzklasse S3' im gesamten Lagerbereich."
+    },
+    {
+      "id": "de-u6-l3-q7",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Der Mangel wurde sofort ___ unserem Schichtleiter gemeldet.",
+      "missingWord": "von",
+      "options": [
+        "von",
+        "zu",
+        "bei",
+        "mit"
+      ],
+      "correctAnswer": "von",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Akteur im Passiv: 'von unserem Schichtleiter'."
+    },
+    {
+      "id": "de-u6-l3-q8",
+      "type": "matching",
+      "prompt": "Ordnen Sie die arbeitsrechtlichen Gremien ihren Funktionen zu:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "der Betriebsrat",
+          "english": "Gewählte Interessenvertretung der Arbeitnehmer im Betrieb"
+        },
+        {
+          "native": "die Berufsgenossenschaft (BG)",
+          "english": "Gesetzliche Unfallversicherung und Arbeitsschutzaufsicht"
+        },
+        {
+          "native": "die Gewerkschaft",
+          "english": "Organisation der Beschäftigten für Tarifverträge und Löhne"
+        },
+        {
+          "native": "der Datenschutzbeauftragte",
+          "english": "Überwacht die Einhaltung der DSGVO im Unternehmen"
+        }
+      ],
+      "explanation": "Betriebsrat und Gewerkschaft vertreten die Beschäftigten (im Betrieb bzw. bei Tarifverhandlungen); die Berufsgenossenschaft ist die gesetzliche Unfallversicherung, der Datenschutzbeauftragte kontrolliert die DSGVO."
+    }
+  ]
+}

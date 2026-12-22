@@ -1,0 +1,216 @@
+{
+  "language": "french",
+  "unit": "fr-unit-25",
+  "order": 1,
+  "id": "fr-u25-l1",
+  "title": "Lesson 1: Registers of Language (Familier, Courant, Soutenu)",
+  "description": "Translate thoughts seamlessly across familiar, standard, and elevated (soutenu) literary registers.",
+  "xp": 50,
+  "questions": [
+    {
+      "id": "fr-u25-l1-q1",
+      "type": "matching",
+      "prompt": "Match the three registers for the word 'money':",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Le fric / La thune",
+          "english": "Familiar / Slang"
+        },
+        {
+          "native": "L'argent",
+          "english": "Standard (Courant)"
+        },
+        {
+          "native": "Les deniers / Les émoluments",
+          "english": "Elevated / Literary (Soutenu)"
+        },
+        {
+          "native": "Pécuniaire",
+          "english": "Formal adjective relating to money"
+        }
+      ],
+      "explanation": "French has three main registers: familier (fric), courant (argent) and soutenu (deniers). 'Pécuniaire' is the formal adjective (des problèmes pécuniaires)."
+    },
+    {
+      "id": "fr-u25-l1-q2",
+      "type": "matching",
+      "prompt": "Match the three registers for 'car':",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "La bagnole / La caisse",
+          "english": "Slang (Familier)"
+        },
+        {
+          "native": "La voiture",
+          "english": "Standard (Courant)"
+        },
+        {
+          "native": "Le véhicule automobile",
+          "english": "Formal / Administrative"
+        },
+        {
+          "native": "Le bolide",
+          "english": "Poetic / Racing car"
+        }
+      ],
+      "explanation": "'Bagnole' and 'caisse' are slang, 'voiture' is neutral, 'véhicule' is administrative. 'Un bolide' is a fast racing car."
+    },
+    {
+      "id": "fr-u25-l1-q3",
+      "type": "multiple_choice",
+      "prompt": "What is the standard (courant) word for 'bosser'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "travailler",
+        "taffer",
+        "marner",
+        "glander"
+      ],
+      "correctAnswer": "travailler",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Bosser' and 'taffer' are familiar for 'travailler'. 'Glander' means to laze about."
+    },
+    {
+      "id": "fr-u25-l1-q4",
+      "type": "multiple_choice",
+      "prompt": "Which sentence is in a formal (soutenu) register?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Je ne saurais vous dire à quel point je suis navré.",
+        "J'suis trop dégoûté, franchement.",
+        "Je suis vraiment désolé.",
+        "Désolé, hein."
+      ],
+      "correctAnswer": "Je ne saurais vous dire à quel point je suis navré.",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Je ne saurais' (I could not) and 'navré' (deeply sorry) are formal. 'Je suis vraiment désolé' is standard."
+    },
+    {
+      "id": "fr-u25-l1-q5",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Familier : « T'inquiète ! » → Courant : « Ne t'___ pas ! »",
+      "missingWord": "inquiète",
+      "options": [
+        "inquiète",
+        "inquiètes",
+        "inquiéter",
+        "inquiet"
+      ],
+      "correctAnswer": "inquiète",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Informal speech drops 'ne' and even the verb's start: 't'inquiète' stands for 'ne t'inquiète pas' (don't worry). In the imperative, -er verbs lose the -s: inquiète."
+    },
+    {
+      "id": "fr-u25-l1-q6",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'I would be grateful if you would wait a few moments.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Je",
+        "vous",
+        "saurais",
+        "gré",
+        "de",
+        "bien",
+        "vouloir",
+        "patienter",
+        "quelques",
+        "instants."
+      ],
+      "correctTokens": [
+        "Je",
+        "vous",
+        "saurais",
+        "gré",
+        "de",
+        "bien",
+        "vouloir",
+        "patienter",
+        "quelques",
+        "instants."
+      ],
+      "pairs": [],
+      "explanation": "'Je vous saurais gré de…' and 'bien vouloir' are both markers of the soutenu register."
+    },
+    {
+      "id": "fr-u25-l1-q7",
+      "type": "audio_listen",
+      "prompt": "Listen. Which register is this?",
+      "phrase": "Ouais, j'ai pas trop capté ce qu'il a dit, le prof.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Familiar (familier)",
+        "Standard (courant)",
+        "Formal (soutenu)",
+        "Literary"
+      ],
+      "correctAnswer": "Familiar (familier)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ouais', no 'ne', 'capter' (to get it) and 'le prof' are all familiar. Standard: 'Je n'ai pas bien compris ce que le professeur a dit.'"
+    },
+    {
+      "id": "fr-u25-l1-q8",
+      "type": "matching",
+      "prompt": "Match each familiar word with its standard equivalent:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "un bouquin",
+          "english": "un livre"
+        },
+        {
+          "native": "un mec",
+          "english": "un homme"
+        },
+        {
+          "native": "bouffer",
+          "english": "manger"
+        },
+        {
+          "native": "le boulot",
+          "english": "le travail"
+        }
+      ],
+      "explanation": "These familiar words are very common in speech but should be avoided in writing and formal situations."
+    }
+  ]
+}

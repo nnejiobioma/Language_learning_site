@@ -1,0 +1,224 @@
+{
+  "language": "spanish",
+  "unit": "es-unit-17",
+  "order": 1,
+  "id": "es-u17-l1",
+  "title": "Lección 1: Dialectología Panhispánica, Voseo y Fonética",
+  "description": "Comprende el voseo pronominal y verbal (Río de la Plata, Centroamérica), el seseo mayoritario y el rehilamiento fonético.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "es-u17-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "¿En qué consiste el fenómeno del 'voseo' en el español de América?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "En el uso del pronombre 'vos' en lugar de 'tú' para la segunda persona singular de confianza",
+        "En el uso de 'vosotros' en lugar de 'ustedes'",
+        "En el uso de 'usted' con amigos y familiares",
+        "En sustituir 'nosotros' por 'vosotros'"
+      ],
+      "correctAnswer": "En el uso del pronombre 'vos' en lugar de 'tú' para la segunda persona singular de confianza",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "El voseo pronominal y verbal es la norma culta en el Río de la Plata (Argentina y Uruguay) y se extiende por amplias zonas de Centroamérica, Colombia y los Andes."
+    },
+    {
+      "id": "es-u17-l1-q2",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "En Argentina, en lugar de 'tú tienes', se conjuga habitualmente: 'vos ___'.",
+      "missingWord": "tenés",
+      "options": [
+        "tenés",
+        "tienes",
+        "tenéis",
+        "tengas"
+      ],
+      "correctAnswer": "tenés",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "El voseo verbal rioplatense conserva el acento en la última sílaba: vos tenés, vos hablás, vos vivís."
+    },
+    {
+      "id": "es-u17-l1-q3",
+      "type": "matching",
+      "prompt": "Empareja las formas verbales de 'tú' con sus equivalentes de 'vos' en presente:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Tú cantas",
+          "english": "Vos cantás"
+        },
+        {
+          "native": "Tú comes",
+          "english": "Vos comés"
+        },
+        {
+          "native": "Tú sales",
+          "english": "Vos salís"
+        },
+        {
+          "native": "Tú puedes",
+          "english": "Vos podés"
+        }
+      ],
+      "explanation": "En el voseo rioplatense el presente lleva el acento en la terminación: vos cantás, comés, salís, podés. No hay cambio de raíz: 'podés', no 'puedes'."
+    },
+    {
+      "id": "es-u17-l1-q4",
+      "type": "multiple_choice",
+      "prompt": "¿Cuál es el imperativo de 'venir' con voseo rioplatense?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Vení",
+        "Ven",
+        "Venga",
+        "Venid"
+      ],
+      "correctAnswer": "Vení",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "El imperativo de voseo pierde la -d final de vosotros y mantiene la fuerza en la última vocal: vení, sentate, mirá."
+    },
+    {
+      "id": "es-u17-l1-q5",
+      "type": "scramble",
+      "prompt": "Ordena las palabras para formar una frase coloquial con voseo:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Che,",
+        "¿vos",
+        "sabés",
+        "adónde",
+        "vamos",
+        "esta",
+        "noche?"
+      ],
+      "correctTokens": [
+        "Che,",
+        "¿vos",
+        "sabés",
+        "adónde",
+        "vamos",
+        "esta",
+        "noche?"
+      ],
+      "pairs": [],
+      "explanation": "Interjección rioplatense prototípica 'che' con voseo verbal ('vos sabés')."
+    },
+    {
+      "id": "es-u17-l1-q6",
+      "type": "multiple_choice",
+      "prompt": "¿Qué rasgo fonético comparten prácticamente todos los hispanohablantes de América y de las Islas Canarias?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "El seseo (pronunciar 'c' ante e/i y 'z' con el sonido /s/)",
+        "El uso del pronombre vosotros",
+        "La distinción entre los sonidos de 's' y 'z'",
+        "El ceceo andaluz estricto"
+      ],
+      "correctAnswer": "El seseo (pronunciar 'c' ante e/i y 'z' con el sonido /s/)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "El seseo es la norma lingüística compartida por más del 90% de los más de 500 millones de hispanohablantes del planeta."
+    },
+    {
+      "id": "es-u17-l1-q7",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "En el español andaluz y caribeño es muy común la ___ de la 's' al final de sílaba (ej. 'loh niñoh').",
+      "missingWord": "aspiración",
+      "options": [
+        "aspiración",
+        "duplicación",
+        "vocalización",
+        "pérdida"
+      ],
+      "correctAnswer": "aspiración",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "La aspiración fonética de la -s implosiva (/h/) es un rasgo señero de las hablas meridionales y caribeñas."
+    },
+    {
+      "id": "es-u17-l1-q8",
+      "type": "audio_listen",
+      "prompt": "Escucha el testimonio y determina la procedencia dialectal del hablante:",
+      "phrase": "Parce, nosotros nos fuimos a dar una vuelta por el parque antes de empezar a camellar en la oficina.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Colombia (español paisa / andino)",
+        "Castilla y León (España)",
+        "Galicia rural",
+        "Guinea Ecuatorial"
+      ],
+      "correctAnswer": "Colombia (español paisa / andino)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Términos como 'parce' (amigo) y 'camellar' (trabajar) son inequívocamente colombianos."
+    },
+    {
+      "id": "es-u17-l1-q9",
+      "type": "multiple_choice",
+      "prompt": "¿Qué es el 'yeísmo rehilado' característico del Río de la Plata?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "La pronunciación de 'll' e 'y' con fricativa posalveolar sonora o sorda (como 'sh' o 'zh')",
+        "La eliminación completa de la letra 'y'",
+        "Pronunciar la 'r' como una 'l'",
+        "Pronunciar la 's' final como una 'h' aspirada"
+      ],
+      "correctAnswer": "La pronunciación de 'll' e 'y' con fricativa posalveolar sonora o sorda (como 'sh' o 'zh')",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "El rehilamiento porteño y uruguayo convierte 'calle' o 'yo' en sonidos fricativos similares a /ʃ/ o /ʒ/."
+    },
+    {
+      "id": "es-u17-l1-q10",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "El fonema interdental fricativo sordo /θ/ (distinción entre 'caza' y 'casa') es característico del centro y norte de ___.",
+      "missingWord": "España",
+      "options": [
+        "España",
+        "México",
+        "Argentina",
+        "Chile"
+      ],
+      "correctAnswer": "España",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "La distinción fonológica entre /s/ y /θ/ es propia del español peninsular septentrional y central."
+    }
+  ]
+}

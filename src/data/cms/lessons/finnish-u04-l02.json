@@ -1,0 +1,125 @@
+{
+  "language": "finnish",
+  "unit": "fi-unit-4",
+  "order": 2,
+  "id": "fi-u4-l2",
+  "title": "Lesson 2: Necessity Modal Verbs (Täytyy, Pitää, Voi)",
+  "description": "Express obligation and requirement with genitive subjects ('Minun täytyy lähteä').",
+  "xp": 35,
+  "questions": [
+    {
+      "id": "fi-u4-l2-q1",
+      "type": "multiple_choice",
+      "prompt": "In necessity sentences with 'täytyy' (must/have to), what case does the subject take?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Genitiivi (-n ending)",
+        "Nominatiivi (basic form)",
+        "Partitiivi (-a/-ä)",
+        "Illatiivi (-Vn)"
+      ],
+      "correctAnswer": "Genitiivi (-n ending)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Necessity structures require genitive subjects: 'Minun täytyy' (literally: 'of me is necessary')."
+    },
+    {
+      "id": "fi-u4-l2-q2",
+      "type": "matching",
+      "prompt": "Match modal expressions:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Minun täytyy opiskella",
+          "english": "I must / have to study"
+        },
+        {
+          "native": "Sinun pitää levätä",
+          "english": "You ought to / should rest"
+        },
+        {
+          "native": "Hän voi auttaa",
+          "english": "He/She can help (possibility)"
+        },
+        {
+          "native": "Ei tarvitse herätä",
+          "english": "No need to wake up"
+        }
+      ],
+      "explanation": "Täytyy and pitää take a genitive subject (minun, sinun). Ei tarvitse = no need."
+    },
+    {
+      "id": "fi-u4-l2-q3",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "___ (Me) täytyy ostaa junaliput.",
+      "missingWord": "Meidän",
+      "options": [
+        "Meidän",
+        "Me",
+        "Meitä",
+        "Meille"
+      ],
+      "correctAnswer": "Meidän",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Me' becomes genitive 'Meidän' in a necessity sentence: 'Meidän täytyy ostaa'."
+    },
+    {
+      "id": "fi-u4-l2-q4",
+      "type": "scramble",
+      "prompt": "Assemble: 'You must drink a lot of water'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Sinun",
+        "täytyy",
+        "juoda",
+        "paljon",
+        "vettä"
+      ],
+      "correctTokens": [
+        "Sinun",
+        "täytyy",
+        "juoda",
+        "paljon",
+        "vettä"
+      ],
+      "pairs": [],
+      "explanation": "'Sinun täytyy juoda paljon vettä' expresses medical or health necessity."
+    },
+    {
+      "id": "fi-u4-l2-q5",
+      "type": "audio_listen",
+      "prompt": "Listen to the sentence and select what it means:",
+      "phrase": "Minun on pakko lähteä nyt",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "I have to leave right now (urgent)",
+        "I can leave later",
+        "I want to stay",
+        "Why are you leaving?"
+      ],
+      "correctAnswer": "I have to leave right now (urgent)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'On pakko' indicates strong imperative obligation: 'I have to leave now'."
+    }
+  ]
+}

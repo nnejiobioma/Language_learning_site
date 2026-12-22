@@ -1,0 +1,240 @@
+{
+  "language": "spanish",
+  "unit": "es-unit-20",
+  "order": 2,
+  "id": "es-u20-l2",
+  "title": "Lección 2: Registro, matiz y falsos amigos",
+  "description": "Adapta el registro a cada situación, evita los falsos amigos y matiza tus opiniones con cortesía.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "es-u20-l2-q1",
+      "type": "multiple_choice",
+      "prompt": "¿Qué significa 'estar embarazada'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Esperar un bebé",
+        "Sentir vergüenza",
+        "Estar confundida",
+        "Tener mucho trabajo"
+      ],
+      "correctAnswer": "Esperar un bebé",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Falso amigo: 'embarazada' = pregnant. 'Embarrassed' se dice 'avergonzado/a' o 'me da vergüenza'."
+    },
+    {
+      "id": "es-u20-l2-q2",
+      "type": "matching",
+      "prompt": "Empareja cada falso amigo con su significado real:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Actualmente",
+          "english": "En la actualidad (currently)"
+        },
+        {
+          "native": "Constipado",
+          "english": "Resfriado (with a cold)"
+        },
+        {
+          "native": "Librería",
+          "english": "Tienda de libros (bookshop)"
+        },
+        {
+          "native": "Éxito",
+          "english": "Triunfo (success)"
+        }
+      ],
+      "explanation": "Cuidado: 'actually' es 'en realidad'; 'constipated', 'estreñido'; 'library', 'biblioteca'; 'exit', 'salida'."
+    },
+    {
+      "id": "es-u20-l2-q3",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "En un informe oficial, en lugar de 'un montón de quejas', es mejor escribir 'un ___ número de quejas'.",
+      "missingWord": "elevado",
+      "options": [
+        "elevado",
+        "mogollón",
+        "porrón",
+        "montón"
+      ],
+      "correctAnswer": "elevado",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Un elevado número' pertenece al registro formal. 'Montón', 'mogollón' y 'porrón' son coloquiales."
+    },
+    {
+      "id": "es-u20-l2-q4",
+      "type": "multiple_choice",
+      "prompt": "¿Cuál de estas frases pertenece a un registro coloquial?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Estoy hecho polvo después del viaje.",
+        "Me encuentro muy fatigado tras el desplazamiento.",
+        "El viaje me ha resultado agotador.",
+        "Tras el trayecto, necesitaba descansar."
+      ],
+      "correctAnswer": "Estoy hecho polvo después del viaje.",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Estar hecho polvo' = estar agotado; es una expresión coloquial. Las demás son neutras o formales."
+    },
+    {
+      "id": "es-u20-l2-q5",
+      "type": "matching",
+      "prompt": "Empareja cada verbo comodín con una alternativa más precisa:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Hacer una pregunta",
+          "english": "Formular una pregunta"
+        },
+        {
+          "native": "Decir una opinión",
+          "english": "Expresar una opinión"
+        },
+        {
+          "native": "Poner una norma",
+          "english": "Establecer una norma"
+        },
+        {
+          "native": "Dar un premio",
+          "english": "Otorgar un premio"
+        }
+      ],
+      "explanation": "En textos cuidados conviene sustituir los verbos comodín (hacer, decir, poner, dar) por verbos más precisos."
+    },
+    {
+      "id": "es-u20-l2-q6",
+      "type": "scramble",
+      "prompt": "Ordena las palabras para expresar desacuerdo con cortesía:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Entiendo",
+        "tu",
+        "postura,",
+        "aunque",
+        "no",
+        "la",
+        "comparto",
+        "del",
+        "todo."
+      ],
+      "correctTokens": [
+        "Entiendo",
+        "tu",
+        "postura,",
+        "aunque",
+        "no",
+        "la",
+        "comparto",
+        "del",
+        "todo."
+      ],
+      "pairs": [],
+      "explanation": "Reconocer primero la postura del otro y matizar después (\"no del todo\") suaviza el desacuerdo."
+    },
+    {
+      "id": "es-u20-l2-q7",
+      "type": "multiple_choice",
+      "prompt": "¿Qué matiz añade el diminutivo en 'Espera un momentito'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Suaviza la petición y la hace más amable",
+        "Indica que la espera será exactamente de un minuto",
+        "Expresa desprecio hacia el oyente",
+        "Convierte la frase en formal"
+      ],
+      "correctAnswer": "Suaviza la petición y la hace más amable",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "El diminutivo (-ito, -illo) a menudo expresa afecto o cortesía más que tamaño: 'un cafecito', 'un momentito'."
+    },
+    {
+      "id": "es-u20-l2-q8",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "No es que no ___ ayudarte, es que hoy no puedo.",
+      "missingWord": "quiera",
+      "options": [
+        "quiera",
+        "quiero",
+        "querré",
+        "quise"
+      ],
+      "correctAnswer": "quiera",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'No es que' + subjuntivo rechaza una interpretación para dar la verdadera razón: 'No es que no quiera, es que no puedo'."
+    },
+    {
+      "id": "es-u20-l2-q9",
+      "type": "audio_listen",
+      "prompt": "Escucha y elige qué actitud muestra la hablante:",
+      "phrase": "Hombre, la idea no está mal, pero quizá habría que pensarla un poco más, ¿no?",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Expresa reservas de forma suave y cortés",
+        "Rechaza la idea con dureza",
+        "Acepta la idea con entusiasmo",
+        "Se muestra indiferente"
+      ],
+      "correctAnswer": "Expresa reservas de forma suave y cortés",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'No está mal', 'quizá', el condicional 'habría que' y la pregunta final '¿no?' suavizan una crítica."
+    },
+    {
+      "id": "es-u20-l2-q10",
+      "type": "multiple_choice",
+      "prompt": "¿Qué suele significar 'Ya veremos' como respuesta a una invitación?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Que probablemente no acepte, aunque no lo diga directamente",
+        "Que acepta con entusiasmo",
+        "Que quiere ver fotos del lugar",
+        "Que irá seguro, pero tarde"
+      ],
+      "correctAnswer": "Que probablemente no acepte, aunque no lo diga directamente",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ya veremos' deja la respuesta abierta y a menudo es una forma educada de no comprometerse."
+    }
+  ]
+}

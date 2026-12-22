@@ -1,0 +1,198 @@
+{
+  "language": "portuguese",
+  "unit": "pt-unit-2",
+  "order": 4,
+  "id": "pt-u1-l9",
+  "title": "Lesson 2.4: Segurança no Trabalho (EPI)",
+  "description": "Personal protective equipment (EPI), safety signs and preventing accidents. Commands and prohibitions.",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "pt-u2-l4-q1",
+      "type": "multiple_choice",
+      "prompt": "What does 'EPI' mean at work in Portugal?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Personal protective equipment",
+        "Public investment company",
+        "Preventive health check",
+        "Professional IT school"
+      ],
+      "correctAnswer": "Personal protective equipment",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "EPI = Equipamento de Proteção Individual: helmet, gloves, goggles, safety boots…"
+    },
+    {
+      "id": "pt-u2-l4-q2",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Por razões de segurança nesta obra, ___ o capacete de proteção e as botas de biqueira de aço.",
+      "missingWord": "use",
+      "options": [
+        "use",
+        "usa",
+        "usar",
+        "usado"
+      ],
+      "correctAnswer": "use",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Formal command (você): 'use o capacete' = wear the helmet. The formal command uses the same form as the subjunctive."
+    },
+    {
+      "id": "pt-u2-l4-q3",
+      "type": "scramble",
+      "prompt": "Put the words in order: ‘Do not touch the machines without permission.’",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Não",
+        "toque",
+        "nas",
+        "máquinas",
+        "sem",
+        "autorização",
+        "prévia."
+      ],
+      "correctTokens": [
+        "Não",
+        "toque",
+        "nas",
+        "máquinas",
+        "sem",
+        "autorização",
+        "prévia."
+      ],
+      "pairs": [],
+      "explanation": "'Não toque nas máquinas sem autorização prévia.' Negative commands = não + subjunctive (toque)."
+    },
+    {
+      "id": "pt-u2-l4-q4",
+      "type": "matching",
+      "prompt": "Match each safety-sign colour with its meaning:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Vermelho (redondo, barrado)",
+          "english": "Prohibition"
+        },
+        {
+          "native": "Azul (redondo)",
+          "english": "Obligation"
+        },
+        {
+          "native": "Amarelo (triangular)",
+          "english": "Danger warning"
+        },
+        {
+          "native": "Verde (retangular)",
+          "english": "Emergency exit and first aid"
+        }
+      ],
+      "explanation": "These colours are the same across Europe: red = forbidden, blue = must do, yellow = danger, green = safety."
+    },
+    {
+      "id": "pt-u2-l4-q5",
+      "type": "multiple_choice",
+      "prompt": "What must you do if there is an accident at work?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Give first aid and tell your manager and the insurer straight away",
+        "Tell your manager only at the end of the week",
+        "See your own doctor and tell nobody",
+        "Continue working and report it if it gets worse"
+      ],
+      "correctAnswer": "Give first aid and tell your manager and the insurer straight away",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Every employer must have work-accident insurance. Report accidents immediately so the insurer covers treatment."
+    },
+    {
+      "id": "pt-u2-l4-q6",
+      "type": "audio_listen",
+      "prompt": "Listen to the safety officer. What must workers do?",
+      "phrase": "Atenção a todos os operários: durante a manutenção da caldeira é obrigatório desligar o quadro elétrico geral e usar luvas térmicas ignífugas.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Switch off the main electrical panel and wear heat-resistant gloves",
+        "Switch off the boiler and wear safety goggles",
+        "Leave the building and meet outside",
+        "Wear gloves and keep the boiler running"
+      ],
+      "correctAnswer": "Switch off the main electrical panel and wear heat-resistant gloves",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'É obrigatório desligar o quadro elétrico geral e usar luvas térmicas' = you must switch off the main electrical panel and wear heat-resistant gloves."
+    },
+    {
+      "id": "pt-u2-l4-q7",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Em caso de alarme de incêndio, não utilize os elevadores e ___ as escadas de emergência.",
+      "missingWord": "desça",
+      "options": [
+        "desça",
+        "desce",
+        "descer",
+        "descido"
+      ],
+      "correctAnswer": "desça",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Formal command of 'descer' (to go down): 'desça as escadas' = go down the stairs."
+    },
+    {
+      "id": "pt-u2-l4-q8",
+      "type": "matching",
+      "prompt": "Match each piece of equipment with what it protects:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Tampões auditivos",
+          "english": "Hearing (from noise)"
+        },
+        {
+          "native": "Máscara FFP2",
+          "english": "Breathing (from dust and fumes)"
+        },
+        {
+          "native": "Colete refletor",
+          "english": "Being seen on roads and sites"
+        },
+        {
+          "native": "Arnês de segurança",
+          "english": "Falls when working at height"
+        }
+      ],
+      "explanation": "Your employer must provide this equipment for free and train you to use it."
+    }
+  ]
+}

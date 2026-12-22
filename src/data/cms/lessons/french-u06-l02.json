@@ -1,0 +1,198 @@
+{
+  "language": "french",
+  "unit": "fr-unit-6",
+  "order": 2,
+  "id": "fr-u6-l2",
+  "title": "Lesson 2: Passé Composé with 'Être' & Movement",
+  "description": "Master movement verbs (aller, venir, partir, arriver...) and agreement of past participles.",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "fr-u6-l2-q1",
+      "type": "multiple_choice",
+      "prompt": "Which auxiliary verb do verbs of movement and change of state (like 'aller', 'venir', 'partir') use in Passé Composé?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Être",
+        "Avoir",
+        "Faire",
+        "Aller"
+      ],
+      "correctAnswer": "Être",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Movement verbs (often remembered by DR & MRS VANDERTRAMP) take 'être': 'Je suis allé'."
+    },
+    {
+      "id": "fr-u6-l2-q2",
+      "type": "matching",
+      "prompt": "Match movement verbs in Passé Composé:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Je suis allé(e)",
+          "english": "I went"
+        },
+        {
+          "native": "Elle est venue",
+          "english": "She came"
+        },
+        {
+          "native": "Ils sont partis",
+          "english": "They left"
+        },
+        {
+          "native": "Nous sommes arrivés",
+          "english": "We arrived"
+        }
+      ],
+      "explanation": "With être, the participle agrees with the subject: elle est venue (+e), ils sont partis (+s), nous sommes arrivés."
+    },
+    {
+      "id": "fr-u6-l2-q3",
+      "type": "audio_listen",
+      "prompt": "When did the speaker leave to visit Nice?",
+      "phrase": "Dimanche dernier, je suis parti tôt le matin pour visiter Nice.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Early in the morning last Sunday",
+        "Late in the afternoon yesterday",
+        "Next weekend",
+        "On Friday evening"
+      ],
+      "correctAnswer": "Early in the morning last Sunday",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Je suis parti tôt le matin' = 'I left early in the morning'."
+    },
+    {
+      "id": "fr-u6-l2-q4",
+      "type": "scramble",
+      "prompt": "Assemble: 'Elle est allée à Paris en train'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Elle",
+        "est",
+        "allée",
+        "à",
+        "Paris",
+        "en",
+        "train"
+      ],
+      "correctTokens": [
+        "Elle",
+        "est",
+        "allée",
+        "à",
+        "Paris",
+        "en",
+        "train"
+      ],
+      "pairs": [],
+      "explanation": "'Elle est allée à Paris en train' means 'She went to Paris by train'."
+    },
+    {
+      "id": "fr-u6-l2-q5",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Elle est ___ à la gare à huit heures.",
+      "missingWord": "arrivée",
+      "options": [
+        "arrivée",
+        "arrivé",
+        "arrivés",
+        "arriver"
+      ],
+      "correctAnswer": "arrivée",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "With être, the participle agrees with the subject. 'Elle' is feminine singular: arrivée."
+    },
+    {
+      "id": "fr-u6-l2-q6",
+      "type": "multiple_choice",
+      "prompt": "Which verb takes être in the passé composé?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "naître (je suis né)",
+        "manger",
+        "regarder",
+        "finir"
+      ],
+      "correctAnswer": "naître (je suis né)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Verbs of movement and change of state take être: aller, venir, partir, arriver, naître, mourir, rester… Most others take avoir."
+    },
+    {
+      "id": "fr-u6-l2-q7",
+      "type": "matching",
+      "prompt": "Match each sentence with the right form of 'parti':",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Il est ___.",
+          "english": "parti"
+        },
+        {
+          "native": "Elle est ___.",
+          "english": "partie"
+        },
+        {
+          "native": "Ils sont ___.",
+          "english": "partis"
+        },
+        {
+          "native": "Elles sont ___.",
+          "english": "parties"
+        }
+      ],
+      "explanation": "Agreement with être: add -e for feminine, -s for plural, -es for feminine plural. They all sound the same."
+    },
+    {
+      "id": "fr-u6-l2-q8",
+      "type": "audio_listen",
+      "prompt": "Listen. When did they get home?",
+      "phrase": "Nous sommes rentrés très tard après le concert.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Very late, after the concert",
+        "Very early, before the concert",
+        "Late, before the concert",
+        "At midnight, during the concert"
+      ],
+      "correctAnswer": "Very late, after the concert",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Nous sommes rentrés très tard après le concert' = We got home very late after the concert. 'Rentrer' takes être."
+    }
+  ]
+}

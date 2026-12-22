@@ -1,0 +1,180 @@
+{
+  "language": "mandarin",
+  "unit": "zh-unit-1",
+  "order": 4,
+  "id": "zh-u1-l4",
+  "title": "Lesson 1.4: 疑问句型系统与基础语序 (Question Particle Systems & SVO)",
+  "description": "Questions with 吗 and 呢, question words (什么, 谁, 哪儿, 怎么) and the A-not-A question.",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "zh-u1-l4-q1",
+      "type": "multiple_choice",
+      "prompt": "How do you turn a statement into a yes/no question?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Add 吗 at the end; keep the word order",
+        "Swap the subject and the verb",
+        "Put 什么 at the start",
+        "Add 呢 at the end"
+      ],
+      "correctAnswer": "Add 吗 at the end; keep the word order",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "你是老师 (you are a teacher) → 你是老师吗？ (are you a teacher?). The word order never changes."
+    },
+    {
+      "id": "zh-u1-l4-q2",
+      "type": "fill_blank",
+      "prompt": "Choose the word for 'And you?'",
+      "phrase": "",
+      "sentence": "我喝茶，你 ___？",
+      "missingWord": "呢",
+      "options": [
+        "呢",
+        "吗",
+        "吧",
+        "的"
+      ],
+      "correctAnswer": "呢",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "呢 asks 'and you?' about the same topic: 我喝茶，你呢？ = I'm having tea, and you?"
+    },
+    {
+      "id": "zh-u1-l4-q3",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'Excuse me, where is the toilet?'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "请问，洗手间在哪儿？",
+      "tokens": [
+        "请问，",
+        "洗手间",
+        "在",
+        "哪儿？"
+      ],
+      "correctTokens": [
+        "请问，",
+        "洗手间",
+        "在",
+        "哪儿？"
+      ],
+      "pairs": [],
+      "explanation": "请问 (excuse me) + place + 在哪儿 (is where). Question words stay where the answer would go."
+    },
+    {
+      "id": "zh-u1-l4-q4",
+      "type": "matching",
+      "prompt": "Match each question word with its meaning:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "什么 (Shénme)",
+          "english": "What (Things / Objects)"
+        },
+        {
+          "native": "谁 (Shéi / Shuí)",
+          "english": "Who (Person)"
+        },
+        {
+          "native": "哪儿 / 哪里 (Nǎr / Nǎlǐ)",
+          "english": "Where (Location)"
+        },
+        {
+          "native": "怎么 (Zěnme)",
+          "english": "How / In what way (Manner)"
+        }
+      ],
+      "explanation": "Learn these four first: 什么 (what), 谁 (who), 哪儿 (where), 怎么 (how)."
+    },
+    {
+      "id": "zh-u1-l4-q5",
+      "type": "multiple_choice",
+      "prompt": "Which is a correct A-not-A question?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "你今天去不去图书馆？",
+        "你今天去图书馆吗去？",
+        "你去不去图书馆吗？",
+        "你今天去图书馆不？吗"
+      ],
+      "correctAnswer": "你今天去不去图书馆？",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Put the verb, then 不, then the verb again: 去不去 (go or not go). Don't add 吗; the question is already there."
+    },
+    {
+      "id": "zh-u1-l4-q6",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "这本书 ___ 谁的？",
+      "missingWord": "是",
+      "options": [
+        "是",
+        "在",
+        "有",
+        "看"
+      ],
+      "correctAnswer": "是",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "这本书是谁的？ = Whose book is this? Answer: 是王老师的 (it’s Teacher Wang’s)."
+    },
+    {
+      "id": "zh-u1-l4-q7",
+      "type": "audio_listen",
+      "prompt": "Listen. What is the question?",
+      "phrase": "你喜欢吃中国菜吗？",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Do you like Chinese food?",
+        "Can you cook Chinese food?",
+        "When shall we eat Chinese food?",
+        "Where shall we have dinner?"
+      ],
+      "correctAnswer": "Do you like Chinese food?",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "你喜欢吃中国菜吗？ = Do you like (eating) Chinese food? 喜欢 = to like."
+    },
+    {
+      "id": "zh-u1-l4-q8",
+      "type": "multiple_choice",
+      "prompt": "Where does a question word go in a Chinese question?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "In the same place as the answer would be",
+        "Always at the start of the sentence",
+        "Always at the end of the sentence",
+        "Always straight after the subject"
+      ],
+      "correctAnswer": "In the same place as the answer would be",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "你买苹果 (you buy apples) → 你买什么？ (you buy what?). Unlike English, the question word does not move to the front."
+    }
+  ]
+}

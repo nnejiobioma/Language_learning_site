@@ -1,0 +1,124 @@
+{
+  "language": "finnish",
+  "unit": "fi-unit-7",
+  "order": 3,
+  "id": "fi-u7-l3",
+  "title": "Lesson 3: Administrative Services (Kela, Vero & DVV)",
+  "description": "Communicate with authorities, discuss benefits, tax cards, and municipal registration.",
+  "xp": 45,
+  "questions": [
+    {
+      "id": "fi-u7-l3-q1",
+      "type": "multiple_choice",
+      "prompt": "What is 'verokortti' in Finland?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Tax card (specifying your withholding rate)",
+        "Social security card",
+        "Bank debit card",
+        "Driver's license"
+      ],
+      "correctAnswer": "Tax card (specifying your withholding rate)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Verokortti' is delivered to your employer to calculate tax withholding."
+    },
+    {
+      "id": "fi-u7-l3-q2",
+      "type": "matching",
+      "prompt": "Match administrative terms:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Kela",
+          "english": "Social Insurance Institution"
+        },
+        {
+          "native": "Henkilötunnus (hetu)",
+          "english": "Personal identity code"
+        },
+        {
+          "native": "Oleskelulupa",
+          "english": "Residence permit"
+        },
+        {
+          "native": "Vakituinen osoite",
+          "english": "Permanent address"
+        }
+      ],
+      "explanation": "Kela handles benefits, henkilötunnus is your ID number, oleskelulupa is a residence permit."
+    },
+    {
+      "id": "fi-u7-l3-q3",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Olen jättänyt hakemuksen ___ (for a residence permit).",
+      "missingWord": "oleskeluluvasta",
+      "options": [
+        "oleskeluluvasta",
+        "oleskelulupa",
+        "oleskelulupaan",
+        "oleskeluluvalla"
+      ],
+      "correctAnswer": "oleskeluluvasta",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Hakemus' takes the elative case (-sta): 'hakemus oleskeluluvasta'."
+    },
+    {
+      "id": "fi-u7-l3-q4",
+      "type": "scramble",
+      "prompt": "Assemble: 'I am calling regarding my application'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Soitan",
+        "koskien",
+        "omaa",
+        "hakemustani",
+        "taloa"
+      ],
+      "correctTokens": [
+        "Soitan",
+        "koskien",
+        "omaa",
+        "hakemustani"
+      ],
+      "pairs": [],
+      "explanation": "'Koskien' + partitive = concerning/regarding."
+    },
+    {
+      "id": "fi-u7-l3-q5",
+      "type": "audio_listen",
+      "prompt": "Listen to the official notice and select what it means:",
+      "phrase": "Päätös lähetetään teille postitse",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "The decision will be sent to you by mail",
+        "Your application was rejected",
+        "Please call us next week",
+        "You must visit our office"
+      ],
+      "correctAnswer": "The decision will be sent to you by mail",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Päätös lähetetään postitse' = the decision will be mailed."
+    }
+  ]
+}

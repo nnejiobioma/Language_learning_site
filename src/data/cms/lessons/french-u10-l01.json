@@ -1,0 +1,182 @@
+{
+  "language": "french",
+  "unit": "fr-unit-10",
+  "order": 1,
+  "id": "fr-u10-l1",
+  "title": "Lesson 1: Le Futur Simple (Endings & Irregular Stems)",
+  "description": "Form the future simple tense (-ai, -as, -a, -ons, -ez, -ont) with regular and irregular verbs (être -> ser-, avoir -> aur-, aller -> ir-).",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "fr-u10-l1-q1",
+      "type": "matching",
+      "prompt": "Match each verb with its future form:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "être",
+          "english": "je serai"
+        },
+        {
+          "native": "avoir",
+          "english": "j'aurai"
+        },
+        {
+          "native": "aller",
+          "english": "j'irai"
+        },
+        {
+          "native": "faire",
+          "english": "je ferai"
+        }
+      ],
+      "explanation": "These four verbs have irregular future stems (ser-, aur-, ir-, fer-), but the endings are always regular: -ai, -as, -a, -ons, -ez, -ont."
+    },
+    {
+      "id": "fr-u10-l1-q2",
+      "type": "multiple_choice",
+      "prompt": "How do you say 'Next year, I will travel to France' in Futur Simple?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "L'année prochaine, je voyagerai en France",
+        "L'année prochaine, je voyage",
+        "L'année dernière, j'ai voyagé",
+        "Je vais voyager hier"
+      ],
+      "correctAnswer": "L'année prochaine, je voyagerai en France",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Je voyagerai' is the 1st person singular Futur Simple form."
+    },
+    {
+      "id": "fr-u10-l1-q3",
+      "type": "audio_listen",
+      "prompt": "What long-term prediction does the speaker share?",
+      "phrase": "Dans dix ans, nous habiterons dans une grande maison au bord de la mer.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "In ten years, we will live in a big house by the sea.",
+        "Ten years ago, we left our seaside home.",
+        "We are buying a seaside apartment next month.",
+        "We prefer living in a bustling city center."
+      ],
+      "correctAnswer": "In ten years, we will live in a big house by the sea.",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Dans dix ans, nous habiterons dans une grande maison au bord de la mer' expresses a future life vision."
+    },
+    {
+      "id": "fr-u10-l1-q4",
+      "type": "scramble",
+      "prompt": "Assemble: 'Demain, tout ira très bien'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Demain,",
+        "tout",
+        "ira",
+        "très",
+        "bien"
+      ],
+      "correctTokens": [
+        "Demain,",
+        "tout",
+        "ira",
+        "très",
+        "bien"
+      ],
+      "pairs": [],
+      "explanation": "'Demain, tout ira très bien' = 'Tomorrow, everything will go very well'."
+    },
+    {
+      "id": "fr-u10-l1-q5",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Demain, nous ___ à huit heures. (partir, futur simple)",
+      "missingWord": "partirons",
+      "options": [
+        "partirons",
+        "partirions",
+        "partions",
+        "partirez"
+      ],
+      "correctAnswer": "partirons",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Futur simple = infinitive + -ai, -as, -a, -ons, -ez, -ont: nous partirons. 'Partirions' is the conditional."
+    },
+    {
+      "id": "fr-u10-l1-q6",
+      "type": "multiple_choice",
+      "prompt": "Which sentence uses the 'futur proche' (near future)?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Je vais partir demain.",
+        "Je partirai demain.",
+        "Je partais demain.",
+        "Je partirais demain."
+      ],
+      "correctAnswer": "Je vais partir demain.",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Futur proche = aller (present) + infinitive: je vais partir. It's very common in speech for plans."
+    },
+    {
+      "id": "fr-u10-l1-q7",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Quand tu ___ à Paris, appelle-moi !",
+      "missingWord": "seras",
+      "options": [
+        "seras",
+        "es",
+        "serais",
+        "étais"
+      ],
+      "correctAnswer": "seras",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "After 'quand' about the future, French uses the future tense (unlike English): Quand tu seras à Paris…"
+    },
+    {
+      "id": "fr-u10-l1-q8",
+      "type": "audio_listen",
+      "prompt": "Listen. What are the speaker's plans?",
+      "phrase": "Après mes études, je deviendrai ingénieure et je travaillerai à l'étranger.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Become an engineer and work abroad",
+        "Become an engineer and stay in France",
+        "Study engineering abroad",
+        "Become a teacher and work abroad"
+      ],
+      "correctAnswer": "Become an engineer and work abroad",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Je deviendrai ingénieure' = I'll become an engineer; 'je travaillerai à l'étranger' = I'll work abroad."
+    }
+  ]
+}

@@ -1,0 +1,468 @@
+{
+  "language": "hausa",
+  "unit": "ha-unit-14",
+  "order": 1,
+  "id": "ha-u14-l1",
+  "title": "Lesson 1: Adabin Hausa, Wakoki da Wasannin Kwaikwayo (Literature, Poetry & Theatre)",
+  "description": "Analyze legendary literary texts (Abubakar Imam), classical poetry meters (wazan), oral bardic praise, and theatrical plays.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "ha-u14-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "Who authored the monumental Hausa prose trilogy 'Magana Jari Ce' published in 1937?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Alhaji Abubakar Imam",
+        "Sa'adu Zungur",
+        "Mu'azu Hadejia",
+        "Mamman Shata"
+      ],
+      "correctAnswer": "Alhaji Abubakar Imam",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Alhaji Abubakar Imam is the titan of modern Hausa prose literature, authoring 'Magana Jari Ce' and 'Ruwan Bagaja'."
+    },
+    {
+      "id": "ha-u14-l1-q2",
+      "type": "matching",
+      "prompt": "Match classic Hausa literary works with their authors or genres:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Magana Jari Ce",
+          "english": "Abubakar Imam's three-volume storytelling masterpiece"
+        },
+        {
+          "native": "Ruwan Bagaja",
+          "english": "Abubakar Imam's famous picaresque quest novel"
+        },
+        {
+          "native": "Arewa Jamhuriyya Ko Mulkiya",
+          "english": "Sa'adu Zungur's seminal political reform poem"
+        },
+        {
+          "native": "Kulba Na Barna",
+          "english": "Umaru Danjuma Katsina's celebrated social drama play"
+        }
+      ],
+      "explanation": "Abubakar Imam wrote Magana Jari Ce and Ruwan Bagaja; Sa’adu Zungur wrote the political poem Arewa Jumhuriya ko Mulukiya."
+    },
+    {
+      "id": "ha-u14-l1-q3",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Written poetry in Hausa is called 'Wakar rubutu', while oral sung poetry performed by bards is called 'Wakar ___'.",
+      "missingWord": "baka",
+      "options": [
+        "baka",
+        "allo",
+        "littafi",
+        "wasika"
+      ],
+      "correctAnswer": "baka",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Wakar baka' (oral / mouth song) denotes sung/chanted oral poetry performed with traditional instruments."
+    },
+    {
+      "id": "ha-u14-l1-q4",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'Literature is the mirror of society’s life.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Adabi",
+        "madubin",
+        "rayuwar",
+        "al'umma",
+        "ne"
+      ],
+      "correctTokens": [
+        "Adabi",
+        "madubin",
+        "rayuwar",
+        "al'umma",
+        "ne"
+      ],
+      "pairs": [],
+      "explanation": "Adabi = literature, madubin = the mirror of, rayuwar al'umma = the life of society, ne = is."
+    },
+    {
+      "id": "ha-u14-l1-q5",
+      "type": "audio_listen",
+      "prompt": "Listen to the biographical statement. Who was Alhaji (Dr.) Mamman Shata?",
+      "phrase": "Mamman Shata Katsina shahararren mawakin baka ne",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "The most iconic and renowned oral poet/musician in Hausa history",
+        "A colonial surveyor in Kano",
+        "The first printer of newspapers in Kaduna",
+        "A classical Arabic calligrapher"
+      ],
+      "correctAnswer": "The most iconic and renowned oral poet/musician in Hausa history",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Mamman Shata was a legendary griot and musical philosopher awarded an honorary doctorate for his poetic contributions."
+    },
+    {
+      "id": "ha-u14-l1-q6",
+      "type": "multiple_choice",
+      "prompt": "What is 'Wasan kwaikwayo' in Hausa cultural arts?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Drama / Theatrical play",
+        "Horse racing",
+        "Archery contest",
+        "Drum beating"
+      ],
+      "correctAnswer": "Drama / Theatrical play",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Wasan kwaikwayo' (literally: play of imitation/acting) is theatrical drama."
+    },
+    {
+      "id": "ha-u14-l1-q7",
+      "type": "matching",
+      "prompt": "Match traditional Hausa musical instruments with their classifications:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Kalangu",
+          "english": "Talking drum (hourglass shaped, tension pitch drum)"
+        },
+        {
+          "native": "Kakaki",
+          "english": "Long ceremonial brass trumpet of royalty and emirs"
+        },
+        {
+          "native": "Kuntigi",
+          "english": "Single-stringed plucked lute (used by Dan Maraya Jos)"
+        },
+        {
+          "native": "Algaita",
+          "english": "Double-reed oboe-like wind instrument"
+        }
+      ],
+      "explanation": "kalangu (talking drum), kakaki (royal trumpet), kuntigi (one-string lute), and a fourth traditional instrument."
+    },
+    {
+      "id": "ha-u14-l1-q8",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "The metric rhythm and poetic cadence in classical written Hausa poetry is termed '___' (meter/prosody).",
+      "missingWord": "wazan",
+      "options": [
+        "wazan",
+        "sauti",
+        "haruffa",
+        "kalmomi"
+      ],
+      "correctAnswer": "wazan",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Wazan' (from Arabic wazn) designates the poetic meter and syllable balance in classical verses."
+    },
+    {
+      "id": "ha-u14-l1-q9",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'Ɗan Maraya Jos became famous for playing the kuntigi.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Dan",
+        "Maraya",
+        "Jos",
+        "ya",
+        "shahara",
+        "wajen",
+        "kidan",
+        "kuntigi"
+      ],
+      "correctTokens": [
+        "Dan",
+        "Maraya",
+        "Jos",
+        "ya",
+        "shahara",
+        "wajen",
+        "kidan",
+        "kuntigi"
+      ],
+      "pairs": [],
+      "explanation": "Ya shahara = became famous, wajen kiɗan kuntigi = for playing the kuntigi lute."
+    },
+    {
+      "id": "ha-u14-l1-q10",
+      "type": "multiple_choice",
+      "prompt": "In Abubakar Imam's 'Ruwan Bagaja', what does the hero travel far and wide to find?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "The miraculous healing water (Ruwan Bagaja)",
+        "A buried golden crown",
+        "A lost talking horse",
+        "A magical sword"
+      ],
+      "correctAnswer": "The miraculous healing water (Ruwan Bagaja)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "The hero, Alhaji Imam, sets out to find the healing water of Bagaja."
+    },
+    {
+      "id": "ha-u14-l1-q11",
+      "type": "audio_listen",
+      "prompt": "Listen to the literary analysis. What components of poetry are named?",
+      "phrase": "Baitin waka yana dauke da amshi da wazani",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Poetic verse (baiti) contains a chorus/rhyme (amshi) and meter (wazan)",
+        "Poetry only speaks about nature",
+        "Writers should not sing in public",
+        "All poems must be printed in books"
+      ],
+      "correctAnswer": "Poetic verse (baiti) contains a chorus/rhyme (amshi) and meter (wazan)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Baiti' is a stanza/couplet, 'amshi' is rhyme/chorus refrain, and 'wazan' is poetic meter."
+    },
+    {
+      "id": "ha-u14-l1-q12",
+      "type": "matching",
+      "prompt": "Match poetic terminology in Hausa literary criticism:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Baiti",
+          "english": "Stanza / Couplet"
+        },
+        {
+          "native": "Kafiya",
+          "english": "Rhyme scheme / End-rhyme"
+        },
+        {
+          "native": "Amshi",
+          "english": "Chorus / Audience refrain"
+        },
+        {
+          "native": "Mawaki",
+          "english": "Poet / Singer / Bard"
+        }
+      ],
+      "explanation": "baiti (verse), ƙafiya (rhyme), amshi (refrain), mawaƙi (poet / singer)."
+    },
+    {
+      "id": "ha-u14-l1-q13",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "The historic Hausa poetic chronicle of Kano kings composed across centuries is known as 'Wakar ___'.",
+      "missingWord": "Bagauda",
+      "options": [
+        "Bagauda",
+        "Gizo",
+        "Kano",
+        "Rano"
+      ],
+      "correctAnswer": "Bagauda",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Wakar Bagauda' is an epic historic poem detailing the reigns and deeds of Kano rulers."
+    },
+    {
+      "id": "ha-u14-l1-q14",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'Drama educates people.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Wasan",
+        "kwaikwayo",
+        "yana",
+        "ilmantar",
+        "da",
+        "mutane"
+      ],
+      "correctTokens": [
+        "Wasan",
+        "kwaikwayo",
+        "yana",
+        "ilmantar",
+        "da",
+        "mutane"
+      ],
+      "pairs": [],
+      "explanation": "Wasan kwaikwayo = drama, yana ilmantar da = educates, mutane = people."
+    },
+    {
+      "id": "ha-u14-l1-q15",
+      "type": "multiple_choice",
+      "prompt": "What is the central theme of Sa'adu Zungur's classic poem 'Maraba da Soja'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Welcoming Northern soldiers returning from World War II in Burma and India",
+        "Celebrating a royal wedding",
+        "Building railway tracks to the coast",
+        "Farming cotton in Katsina"
+      ],
+      "correctAnswer": "Welcoming Northern soldiers returning from World War II in Burma and India",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Sa'adu Zungur composed 'Maraba da Soja' to welcome demobilized soldiers who fought in the Burma campaign."
+    },
+    {
+      "id": "ha-u14-l1-q16",
+      "type": "audio_listen",
+      "prompt": "Listen to the theatrical requirements. What are the two vital components mentioned?",
+      "phrase": "Wasan kwaikwayo yana bukatar 'yan wasa da dandamali",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Actors ('yan wasa) and a stage/platform (dandamali)",
+        "Horses and warriors",
+        "Cameras and microphones",
+        "Tickets and cash registers"
+      ],
+      "correctAnswer": "Actors ('yan wasa) and a stage/platform (dandamali)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Yan wasa' means actors/players, and 'dandamali' means stage or podium."
+    },
+    {
+      "id": "ha-u14-l1-q17",
+      "type": "multiple_choice",
+      "prompt": "Which Zaria institution, set up in 1930, published the first Hausa novels?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "The Translation Bureau (later Gaskiya Corporation)",
+        "Lagos Weekly Record",
+        "Daily Times of Nigeria",
+        "Ibadan University Press"
+      ],
+      "correctAnswer": "The Translation Bureau (later Gaskiya Corporation)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "The Translation Bureau in Zaria ran the 1933 writing competition that produced Ruwan Bagaja and other early novels; it later became the Gaskiya Corporation."
+    },
+    {
+      "id": "ha-u14-l1-q18",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "The villain of a Hausa story or play is often simply called '___' (the wicked one).",
+      "missingWord": "mugu",
+      "options": [
+        "mugu",
+        "jarumi",
+        "mawaƙi",
+        "alƙali"
+      ],
+      "correctAnswer": "mugu",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Mugu = wicked person / villain. Jarumi is the hero, mawaƙi a singer, alƙali a judge."
+    },
+    {
+      "id": "ha-u14-l1-q19",
+      "type": "multiple_choice",
+      "prompt": "What is 'Adabin baka'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Oral literature (Folklore, bards, songs, proverbs)",
+        "Written school textbooks",
+        "Government gazettes",
+        "Medical prescription charts"
+      ],
+      "correctAnswer": "Oral literature (Folklore, bards, songs, proverbs)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Adabin baka' encompasses all oral literary arts passed from mouth to ear across generations."
+    },
+    {
+      "id": "ha-u14-l1-q20",
+      "type": "matching",
+      "prompt": "Match contemporary Hausa literary mediums:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Littattafan Soyayya",
+          "english": "Kano Market literature (popular romantic and social novella genre)"
+        },
+        {
+          "native": "Kannywood",
+          "english": "The vibrant Hausa-language film industry centered in Kano"
+        },
+        {
+          "native": "Wasan rediyo",
+          "english": "Radio drama series (popularized by BBC Hausa & FRCN)"
+        },
+        {
+          "native": "Zubin labari",
+          "english": "Plot structure and narrative pacing"
+        }
+      ],
+      "explanation": "Littattafan soyayya (Kano market romance novels), Kannywood (Kano film industry), wasan rediyo (radio drama)."
+    }
+  ]
+}

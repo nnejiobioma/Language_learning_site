@@ -1,0 +1,245 @@
+{
+  "language": "spanish",
+  "unit": "es-unit-2",
+  "order": 2,
+  "id": "es-u2-l2",
+  "title": "Lección 2: Hábitos Cotidianos y Verbos con Cambio de Raíz (e➔ie, o➔ue)",
+  "description": "Domina las irregularidades vocálicas del presente indicativo (empezar, volver, poder, dormir) y describe tus hábitos con marcadores de frecuencia.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "es-u2-l2-q1",
+      "type": "multiple_choice",
+      "prompt": "'Empezar' (to begin) changes e → ie. What is its form for 'él' (he)?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Empieza",
+        "Empeza",
+        "Empezará",
+        "Empiezo"
+      ],
+      "correctAnswer": "Empieza",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Él empieza' = he begins. The stem vowel e becomes ie in every form except nosotros and vosotros."
+    },
+    {
+      "id": "es-u2-l2-q2",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "La clase de español ___ a las nueve en punto.",
+      "missingWord": "empieza",
+      "options": [
+        "empieza",
+        "empeza",
+        "empezamos",
+        "empezar"
+      ],
+      "correctAnswer": "empieza",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'La clase empieza a las nueve' = the class begins at nine. 'La clase' is singular, so use the él/ella form, with the e → ie change."
+    },
+    {
+      "id": "es-u2-l2-q3",
+      "type": "matching",
+      "prompt": "Match each verb with the vowel change in its stem:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Querer",
+          "english": "e ➔ ie"
+        },
+        {
+          "native": "Dormir",
+          "english": "o ➔ ue"
+        },
+        {
+          "native": "Jugar",
+          "english": "u ➔ ue"
+        },
+        {
+          "native": "Pedir",
+          "english": "e ➔ i"
+        }
+      ],
+      "explanation": "querer → quiero (e → ie), dormir → duermo (o → ue), jugar → juego (u → ue, the only verb with this change), pedir → pido (e → i)."
+    },
+    {
+      "id": "es-u2-l2-q4",
+      "type": "multiple_choice",
+      "prompt": "In stem-changing verbs, which two forms keep the original vowel?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Nosotros and vosotros",
+        "Yo and tú",
+        "Él and ellos",
+        "Only ellos"
+      ],
+      "correctAnswer": "Nosotros and vosotros",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "In nosotros and vosotros the stress falls on the ending, so the stem does not change: queremos, queréis; dormimos, dormís."
+    },
+    {
+      "id": "es-u2-l2-q5",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Nosotros ___ ocho horas cada noche.",
+      "missingWord": "dormimos",
+      "options": [
+        "dormimos",
+        "duermimos",
+        "duermen",
+        "duermo"
+      ],
+      "correctAnswer": "dormimos",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Nosotros dormimos' = we sleep. 'Nosotros' keeps the original o (no 'ue')."
+    },
+    {
+      "id": "es-u2-l2-q6",
+      "type": "scramble",
+      "prompt": "Put the words in order to say how often you do something:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Siempre",
+        "desayuno",
+        "café",
+        "con",
+        "tostadas."
+      ],
+      "correctTokens": [
+        "Siempre",
+        "desayuno",
+        "café",
+        "con",
+        "tostadas."
+      ],
+      "pairs": [],
+      "explanation": "'Siempre desayuno café con tostadas.' = I always have coffee and toast for breakfast. 'Siempre' = always."
+    },
+    {
+      "id": "es-u2-l2-q7",
+      "type": "matching",
+      "prompt": "Match each frequency word with its English meaning:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Siempre",
+          "english": "Always"
+        },
+        {
+          "native": "A menudo",
+          "english": "Often"
+        },
+        {
+          "native": "A veces",
+          "english": "Sometimes"
+        },
+        {
+          "native": "Nunca",
+          "english": "Never"
+        }
+      ],
+      "explanation": "From most to least often: siempre, a menudo, a veces, nunca."
+    },
+    {
+      "id": "es-u2-l2-q8",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "¿A qué hora ___ tú del trabajo a casa?",
+      "missingWord": "vuelves",
+      "options": [
+        "vuelves",
+        "volves",
+        "volver",
+        "vuelve"
+      ],
+      "correctAnswer": "vuelves",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Volver' (to come back) changes o → ue: 'tú vuelves' = you come back."
+    },
+    {
+      "id": "es-u2-l2-q9",
+      "type": "multiple_choice",
+      "prompt": "How do you say 'I can't go tonight'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "No puedo ir esta noche",
+        "No podo ir esta noche",
+        "No pudir esta noche",
+        "No poder ir esta noche"
+      ],
+      "correctAnswer": "No puedo ir esta noche",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Poder' (can) changes o → ue: 'yo puedo'. Put 'no' before the verb: 'No puedo ir esta noche.'"
+    },
+    {
+      "id": "es-u2-l2-q10",
+      "type": "scramble",
+      "prompt": "Put the words in order to describe an evening habit:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Por",
+        "las",
+        "tardes",
+        "hago",
+        "deporte",
+        "en",
+        "el",
+        "parque."
+      ],
+      "correctTokens": [
+        "Por",
+        "las",
+        "tardes",
+        "hago",
+        "deporte",
+        "en",
+        "el",
+        "parque."
+      ],
+      "pairs": [],
+      "explanation": "'Por las tardes hago deporte en el parque.' = In the afternoons/evenings I do sport in the park."
+    }
+  ]
+}

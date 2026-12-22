@@ -1,0 +1,461 @@
+{
+  "language": "finnish",
+  "unit": "fi-unit-1",
+  "order": 9,
+  "id": "fi-u1-l6",
+  "title": "Lesson 9: Everyday Verbs",
+  "description": "Practice essential core action verbs: speaking, eating, drinking, moving, living, and desiring.",
+  "xp": 30,
+  "questions": [
+    {
+      "id": "fi-l6-q1",
+      "type": "multiple_choice",
+      "prompt": "What does 'syödä' mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "To eat",
+        "To drink",
+        "To go",
+        "To speak"
+      ],
+      "correctAnswer": "To eat",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Syödä' is the infinitive verb meaning 'to eat'."
+    },
+    {
+      "id": "fi-l6-q2",
+      "type": "matching",
+      "prompt": "Match core Finnish verbs:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Mennä",
+          "english": "To go"
+        },
+        {
+          "native": "Juoda",
+          "english": "To drink"
+        },
+        {
+          "native": "Puhua",
+          "english": "To speak"
+        },
+        {
+          "native": "Asua",
+          "english": "To live / dwell"
+        }
+      ],
+      "explanation": "mennä (to go), juoda (to drink), puhua (to speak), asua (to live)."
+    },
+    {
+      "id": "fi-l6-q3",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'I speak a little Finnish.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Minä",
+        "puhun",
+        "vähän",
+        "suomea."
+      ],
+      "correctTokens": [
+        "Minä",
+        "puhun",
+        "vähän",
+        "suomea."
+      ],
+      "pairs": [],
+      "explanation": "Puhua → minä puhun. Languages take the partitive: suomea."
+    },
+    {
+      "id": "fi-l6-q4",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Minä ___ vettä.",
+      "missingWord": "juon",
+      "options": [
+        "juon",
+        "syön",
+        "menen",
+        "asun"
+      ],
+      "correctAnswer": "juon",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Minä juon vettä' means 'I drink water'."
+    },
+    {
+      "id": "fi-l6-q5",
+      "type": "multiple_choice",
+      "prompt": "What verb means 'to sleep'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Nukkua",
+        "Herätä",
+        "Syödä",
+        "Juoda"
+      ],
+      "correctAnswer": "Nukkua",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Nukkua' means to sleep ('Minä nukun' = I sleep)."
+    },
+    {
+      "id": "fi-l6-q6",
+      "type": "matching",
+      "prompt": "Match activity verbs:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Lukea",
+          "english": "To read"
+        },
+        {
+          "native": "Kirjoittaa",
+          "english": "To write"
+        },
+        {
+          "native": "Ostaa",
+          "english": "To buy"
+        },
+        {
+          "native": "Katsoa",
+          "english": "To watch / look"
+        }
+      ],
+      "explanation": "lukea (to read), kirjoittaa (to write), ostaa (to buy), katsoa (to watch)."
+    },
+    {
+      "id": "fi-l6-q7",
+      "type": "audio_listen",
+      "prompt": "Listen to the verb and select what it means:",
+      "phrase": "Kuunnella",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "To listen",
+        "To hear",
+        "To speak",
+        "To sing"
+      ],
+      "correctAnswer": "To listen",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Kuunnella' means to listen ('Kuuntelen musiikkia' = I listen to music)."
+    },
+    {
+      "id": "fi-l6-q8",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Minä ___ Helsingissä.",
+      "missingWord": "asun",
+      "options": [
+        "asun",
+        "syön",
+        "juon",
+        "nukun"
+      ],
+      "correctAnswer": "asun",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Minä asun Helsingissä' means 'I live in Helsinki'."
+    },
+    {
+      "id": "fi-l6-q9",
+      "type": "multiple_choice",
+      "prompt": "What does 'tulla' mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "To come",
+        "To leave",
+        "To run",
+        "To stay"
+      ],
+      "correctAnswer": "To come",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Tulla' means to come ('Tulen huomenna' = I will come tomorrow)."
+    },
+    {
+      "id": "fi-l6-q10",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'Do you want to eat an apple now?'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Haluatko",
+        "sinä",
+        "syödä",
+        "omenan",
+        "nyt?"
+      ],
+      "correctTokens": [
+        "Haluatko",
+        "sinä",
+        "syödä",
+        "omenan",
+        "nyt?"
+      ],
+      "pairs": [],
+      "explanation": "Haluta (to want) + infinitive: haluatko syödä. A whole apple takes the -n object: omenan."
+    },
+    {
+      "id": "fi-l6-q11",
+      "type": "matching",
+      "prompt": "Match cognitive and communication verbs:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Ymmärtää",
+          "english": "To understand"
+        },
+        {
+          "native": "Tietää",
+          "english": "To know"
+        },
+        {
+          "native": "Oppia",
+          "english": "To learn"
+        },
+        {
+          "native": "Auttaa",
+          "english": "To help"
+        }
+      ],
+      "explanation": "ymmärtää (to understand), tietää (to know), oppia (to learn), auttaa (to help)."
+    },
+    {
+      "id": "fi-l6-q12",
+      "type": "audio_listen",
+      "prompt": "Listen to the verb and select what it means:",
+      "phrase": "Laulaa",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "To sing",
+        "To play",
+        "To dance",
+        "To laugh"
+      ],
+      "correctAnswer": "To sing",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Laulaa' means to sing."
+    },
+    {
+      "id": "fi-l6-q13",
+      "type": "multiple_choice",
+      "prompt": "What does 'kävellä' mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "To walk",
+        "To run",
+        "To drive",
+        "To swim"
+      ],
+      "correctAnswer": "To walk",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Kävellä' means to walk."
+    },
+    {
+      "id": "fi-l6-q14",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Minä ___ uuden kirjan.",
+      "missingWord": "ostan",
+      "options": [
+        "ostan",
+        "menen",
+        "asun",
+        "nukun"
+      ],
+      "correctAnswer": "ostan",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Minä ostan uuden kirjan' means 'I buy a new book'."
+    },
+    {
+      "id": "fi-l6-q15",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'Tomorrow I go to work by bus.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Huomenna",
+        "menen",
+        "töihin",
+        "bussilla."
+      ],
+      "correctTokens": [
+        "Huomenna",
+        "menen",
+        "töihin",
+        "bussilla."
+      ],
+      "pairs": [],
+      "explanation": "Töihin = to work. Bussilla = by bus (adessive -lla for means of transport)."
+    },
+    {
+      "id": "fi-l6-q16",
+      "type": "matching",
+      "prompt": "Match action verbs:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Avata",
+          "english": "To open"
+        },
+        {
+          "native": "Sulkea",
+          "english": "To close"
+        },
+        {
+          "native": "Tavata",
+          "english": "To meet"
+        },
+        {
+          "native": "Soittaa",
+          "english": "To call / play instrument"
+        }
+      ],
+      "explanation": "avata (to open), sulkea (to close), tavata (to meet), soittaa (to call or play an instrument)."
+    },
+    {
+      "id": "fi-l6-q17",
+      "type": "audio_listen",
+      "prompt": "Listen to the verb and select what it means:",
+      "phrase": "Ajaa",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "To drive",
+        "To walk",
+        "To fly",
+        "To cycle"
+      ],
+      "correctAnswer": "To drive",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ajaa' means to drive (e.g., 'ajaa autoa' = drive a car)."
+    },
+    {
+      "id": "fi-l6-q18",
+      "type": "multiple_choice",
+      "prompt": "How do you say 'I love' in Finnish?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Minä rakastan",
+        "Minä tykkään",
+        "Minä haluan",
+        "Minä tiedän"
+      ],
+      "correctAnswer": "Minä rakastan",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Minä rakastan' means 'I love' ('Rakastan sinua' = I love you)."
+    },
+    {
+      "id": "fi-l6-q19",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Me ___ kaunista musiikkia.",
+      "missingWord": "kuuntelemme",
+      "options": [
+        "kuuntelemme",
+        "syömme",
+        "asumme",
+        "menemme"
+      ],
+      "correctAnswer": "kuuntelemme",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Me kuuntelemme kaunista musiikkia' means 'We listen to beautiful music'."
+    },
+    {
+      "id": "fi-l6-q20",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'I read a book every evening.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Luen",
+        "kirjaa",
+        "joka",
+        "ilta."
+      ],
+      "correctTokens": [
+        "Luen",
+        "kirjaa",
+        "joka",
+        "ilta."
+      ],
+      "pairs": [],
+      "explanation": "Reading an ongoing book takes the partitive: luen kirjaa."
+    }
+  ]
+}

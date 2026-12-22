@@ -1,0 +1,127 @@
+{
+  "language": "finnish",
+  "unit": "fi-unit-10",
+  "order": 2,
+  "id": "fi-u10-l2",
+  "title": "Lesson 2: Legal, Legislative & Scientific Terminology",
+  "description": "Analyze statutory legislation, administrative acts, constitutional statutes, and peer-reviewed papers.",
+  "xp": 60,
+  "questions": [
+    {
+      "id": "fi-u10-l2-q1",
+      "type": "multiple_choice",
+      "prompt": "What does 'perustuslaki' mean in Finnish legal framework?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "The Constitution of Finland",
+        "Criminal Code",
+        "Civil Law",
+        "Municipal By-law"
+      ],
+      "correctAnswer": "The Constitution of Finland",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Perustuslaki' is the fundamental constitutional law of the state."
+    },
+    {
+      "id": "fi-u10-l2-q2",
+      "type": "matching",
+      "prompt": "Match advanced statutory terms:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Lainsäädäntö",
+          "english": "Legislation"
+        },
+        {
+          "native": "Valituskelpoinen",
+          "english": "Appealable (legal decision)"
+        },
+        {
+          "native": "Oikeusturva",
+          "english": "Legal protection / Due process"
+        },
+        {
+          "native": "Sovellettava laki",
+          "english": "Applicable law"
+        }
+      ],
+      "explanation": "lainsäädäntö (legislation), valituskelpoinen (open to appeal), oikeusturva (legal protection), sovellettava laki (applicable law)."
+    },
+    {
+      "id": "fi-u10-l2-q3",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Laki tulee voimaan heti sen ___ jälkeen.",
+      "missingWord": "julkaisemisen",
+      "options": [
+        "julkaisemisen",
+        "julkaista",
+        "julkaistu",
+        "julkaisu"
+      ],
+      "correctAnswer": "julkaisemisen",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Jälkeen takes the genitive: julkaiseminen → julkaisemisen (after its publication)."
+    },
+    {
+      "id": "fi-u10-l2-q4",
+      "type": "scramble",
+      "prompt": "Assemble: 'The law guarantees equal treatment for all citizens'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Laki",
+        "takaa",
+        "yhdenvertaisen",
+        "kohtelun",
+        "kaikille",
+        "kansalaisille"
+      ],
+      "correctTokens": [
+        "Laki",
+        "takaa",
+        "yhdenvertaisen",
+        "kohtelun",
+        "kaikille",
+        "kansalaisille"
+      ],
+      "pairs": [],
+      "explanation": "'Yhdenvertainen kohtelu' = equal treatment under the law."
+    },
+    {
+      "id": "fi-u10-l2-q5",
+      "type": "audio_listen",
+      "prompt": "Listen to the statutory announcement and select what it means:",
+      "phrase": "Tämä asetus astuu voimaan ensi vuoden alusta",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "This decree enters into force from the beginning of next year",
+        "The decree was repealed",
+        "The law was submitted for debate",
+        "The proposal was postponed"
+      ],
+      "correctAnswer": "This decree enters into force from the beginning of next year",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Asetus astuu voimaan...' is standard legal decree enactment phrasing."
+    }
+  ]
+}

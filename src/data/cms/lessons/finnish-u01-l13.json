@@ -1,0 +1,473 @@
+{
+  "language": "finnish",
+  "unit": "fi-unit-1",
+  "order": 13,
+  "id": "fi-u1-review",
+  "title": "Unit 1 Review: Introduce Yourself & Foundations Checkpoint",
+  "description": "Comprehensive checkpoint reviewing pronunciation, greetings, pronouns, household items, verbs, tenses, and places from Unit 1.",
+  "xp": 50,
+  "questions": [
+    {
+      "id": "fi-u1-rev-q1",
+      "type": "multiple_choice",
+      "prompt": "Which Finnish vowel harmony group includes front vowels only?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "ä, ö, y",
+        "a, o, u",
+        "e, i only",
+        "a, ä, o"
+      ],
+      "correctAnswer": "ä, ö, y",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Front vowels in Finnish are 'ä', 'ö', and 'y'. Back vowels are 'a', 'o', and 'u'."
+    },
+    {
+      "id": "fi-u1-rev-q2",
+      "type": "matching",
+      "prompt": "Match basic greetings and courtesy phrases:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Moi / Hei",
+          "english": "Hello / Hi"
+        },
+        {
+          "native": "Kiitos paljon",
+          "english": "Thank you very much"
+        },
+        {
+          "native": "Ole hyvä",
+          "english": "You're welcome / Here you go"
+        },
+        {
+          "native": "Näkemiin",
+          "english": "Goodbye"
+        }
+      ],
+      "explanation": "Moi/hei (hi), kiitos paljon (thanks a lot), ole hyvä (you’re welcome), näkemiin (goodbye)."
+    },
+    {
+      "id": "fi-u1-rev-q3",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Hei! Minun ___ on Laura.",
+      "missingWord": "nimeni",
+      "options": [
+        "nimeni",
+        "talo",
+        "kissa",
+        "päivä"
+      ],
+      "correctAnswer": "nimeni",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Minun nimeni on...' means 'My name is...'."
+    },
+    {
+      "id": "fi-u1-rev-q4",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'Hi! How are you today?'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Hei!",
+        "Mitä",
+        "sinulle",
+        "kuuluu",
+        "tänään?"
+      ],
+      "correctTokens": [
+        "Hei!",
+        "Mitä",
+        "sinulle",
+        "kuuluu",
+        "tänään?"
+      ],
+      "pairs": [],
+      "explanation": "Mitä sinulle kuuluu? = How are you? (literally: what is heard to you?)"
+    },
+    {
+      "id": "fi-u1-rev-q5",
+      "type": "audio_listen",
+      "prompt": "Listen to the phrase and select what it means:",
+      "phrase": "Minä puhun suomea",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "I speak Finnish",
+        "I live in Finland",
+        "I study Finnish",
+        "I love Finland"
+      ],
+      "correctAnswer": "I speak Finnish",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Puhun suomea' means 'I speak Finnish'."
+    },
+    {
+      "id": "fi-u1-rev-q6",
+      "type": "matching",
+      "prompt": "Match personal pronouns with English:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Minä",
+          "english": "I"
+        },
+        {
+          "native": "Sinä",
+          "english": "You (singular)"
+        },
+        {
+          "native": "Hän",
+          "english": "He / She"
+        },
+        {
+          "native": "Me",
+          "english": "We"
+        }
+      ],
+      "explanation": "minä (I), sinä (you), hän (he or she), me (we)."
+    },
+    {
+      "id": "fi-u1-rev-q7",
+      "type": "multiple_choice",
+      "prompt": "How do you conjugate 'olla' (to be) for 'me' (we)?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "olemme",
+        "olen",
+        "olet",
+        "ovat"
+      ],
+      "correctAnswer": "olemme",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Me olemme' means 'We are'."
+    },
+    {
+      "id": "fi-u1-rev-q8",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Olen kotoisin ___.",
+      "missingWord": "Suomesta",
+      "options": [
+        "Suomesta",
+        "Suomi",
+        "Suomessa",
+        "Suomeen"
+      ],
+      "correctAnswer": "Suomesta",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Origin uses the elative case (-sta/-stä): 'kotoisin Suomesta' (originally from Finland)."
+    },
+    {
+      "id": "fi-u1-rev-q9",
+      "type": "matching",
+      "prompt": "Match household items with English:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Pöytä",
+          "english": "Table"
+        },
+        {
+          "native": "Tuoli",
+          "english": "Chair"
+        },
+        {
+          "native": "Sänky",
+          "english": "Bed"
+        },
+        {
+          "native": "Keittiö",
+          "english": "Kitchen"
+        }
+      ],
+      "explanation": "pöytä (table), tuoli (chair), sänky (bed), keittiö (kitchen)."
+    },
+    {
+      "id": "fi-u1-rev-q10",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'The book is on the kitchen table.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Kirja",
+        "on",
+        "keittiön",
+        "pöydällä."
+      ],
+      "correctTokens": [
+        "Kirja",
+        "on",
+        "keittiön",
+        "pöydällä."
+      ],
+      "pairs": [],
+      "explanation": "Pöydällä = on the table (adessive -llä). Keittiön = the kitchen's."
+    },
+    {
+      "id": "fi-u1-rev-q11",
+      "type": "multiple_choice",
+      "prompt": "What is the present tense of 'puhua' for 'he/she' (hän)?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "puhuu",
+        "puhun",
+        "puhut",
+        "puhu"
+      ],
+      "correctAnswer": "puhuu",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Verb Type 1 lengthens the final vowel: 'hän puhuu' (he/she speaks)."
+    },
+    {
+      "id": "fi-u1-rev-q12",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Eilen minä ___ suomea.",
+      "missingWord": "opiskelin",
+      "options": [
+        "opiskelin",
+        "opiskelen",
+        "opiskella",
+        "opiskellut"
+      ],
+      "correctAnswer": "opiskelin",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Eilen' (yesterday) takes the past imperfect tense: 'opiskelin' (I studied)."
+    },
+    {
+      "id": "fi-u1-rev-q13",
+      "type": "matching",
+      "prompt": "Match present tense with its past imperfect equivalent:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Olen (I am)",
+          "english": "Olin (I was)"
+        },
+        {
+          "native": "Menen (I go)",
+          "english": "Menin (I went)"
+        },
+        {
+          "native": "Syön (I eat)",
+          "english": "Söin (I ate)"
+        },
+        {
+          "native": "Sanon (I say)",
+          "english": "Sanoin (I said)"
+        }
+      ],
+      "explanation": "Present → past: olen → olin, menen → menin, syön → söin, sanon → sanoin."
+    },
+    {
+      "id": "fi-u1-rev-q14",
+      "type": "multiple_choice",
+      "prompt": "How do you say 'I live in Helsinki' in Finnish?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Asun Helsingissä",
+        "Asun Helsinkiin",
+        "Asun Helsingistä",
+        "Asun Helsinki"
+      ],
+      "correctAnswer": "Asun Helsingissä",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Living 'in' a city takes the inessive case (-ssa/-ssä): 'Asun Helsingissä'."
+    },
+    {
+      "id": "fi-u1-rev-q15",
+      "type": "audio_listen",
+      "prompt": "Listen to the question and select the correct translation:",
+      "phrase": "Missä kirjasto on?",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Where is the library?",
+        "Where is the train station?",
+        "Where is the school?",
+        "Where is the museum?"
+      ],
+      "correctAnswer": "Where is the library?",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Missä kirjasto on?' asks where the library is."
+    },
+    {
+      "id": "fi-u1-rev-q16",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'Sorry, I do not speak Finnish.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Anteeksi,",
+        "en",
+        "puhu",
+        "suomea."
+      ],
+      "correctTokens": [
+        "Anteeksi,",
+        "en",
+        "puhu",
+        "suomea."
+      ],
+      "pairs": [],
+      "explanation": "Negative: en + verb stem: en puhu. Suomea stays partitive."
+    },
+    {
+      "id": "fi-u1-rev-q17",
+      "type": "matching",
+      "prompt": "Match places and services with English:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Kauppa",
+          "english": "Shop / Store"
+        },
+        {
+          "native": "Apteekki",
+          "english": "Pharmacy"
+        },
+        {
+          "native": "Sairaala",
+          "english": "Hospital"
+        },
+        {
+          "native": "Ravintola",
+          "english": "Restaurant"
+        }
+      ],
+      "explanation": "kauppa (shop), apteekki (pharmacy), sairaala (hospital), ravintola (restaurant)."
+    },
+    {
+      "id": "fi-u1-rev-q18",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Tämä talo on hyvin ___.",
+      "missingWord": "vanha",
+      "options": [
+        "vanha",
+        "vanhassa",
+        "vanhalle",
+        "vanhaa"
+      ],
+      "correctAnswer": "vanha",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Predicate adjective in the basic nominative form: 'Tämä talo on hyvin vanha' (This house is very old)."
+    },
+    {
+      "id": "fi-u1-rev-q19",
+      "type": "multiple_choice",
+      "prompt": "What does 'Hyvää päivänjatkoa!' mean when parting ways?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Have a nice rest of the day!",
+        "Good night!",
+        "See you tomorrow!",
+        "Welcome!"
+      ],
+      "correctAnswer": "Have a nice rest of the day!",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Hyvää päivänjatkoa!' is a courteous wish for the remainder of someone's day."
+    },
+    {
+      "id": "fi-u1-rev-q20",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'Welcome to Finland and Helsinki!'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Tervetuloa",
+        "Suomeen",
+        "ja",
+        "Helsinkiin!"
+      ],
+      "correctTokens": [
+        "Tervetuloa",
+        "Suomeen",
+        "ja",
+        "Helsinkiin!"
+      ],
+      "pairs": [],
+      "explanation": "Tervetuloa takes the illative (into): Suomeen, Helsinkiin."
+    }
+  ]
+}

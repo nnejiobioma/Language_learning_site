@@ -1,0 +1,200 @@
+{
+  "language": "french",
+  "unit": "fr-unit-27",
+  "order": 1,
+  "id": "fr-u27-l1",
+  "title": "Lesson 1: Native Rapid Speech & Global Francophone Dialects",
+  "description": "Master rapid liaisons, elisions ('t'as vu' -> 'ta vu'), Canadian Québécois, Belgian/Swiss French, and West African idioms.",
+  "xp": 50,
+  "questions": [
+    {
+      "id": "fr-u27-l1-q1",
+      "type": "matching",
+      "prompt": "Match global Francophone regional expressions with standard equivalents:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "C'est le fun / Magasiner (Québec)",
+          "english": "It's fun / To go shopping"
+        },
+        {
+          "native": "Septante et Nonante (Suisse & Belgique)",
+          "english": "70 and 90 (simpler decimal counting)"
+        },
+        {
+          "native": "S'enjailler (Côte d'Ivoire)",
+          "english": "To have fun / party / enjoy oneself"
+        },
+        {
+          "native": "Avoir bon (Belgique)",
+          "english": "To feel comfortable / enjoy a pleasant situation"
+        }
+      ],
+      "explanation": "French varies by region: Quebec says 'magasiner' (to shop), Belgium and Switzerland say septante (70) and nonante (90), Côte d'Ivoire 's'enjailler' (to have fun)."
+    },
+    {
+      "id": "fr-u27-l1-q2",
+      "type": "audio_listen",
+      "prompt": "Listen to the philosophical maxim on bilingual proficiency. What embodies total mastery?",
+      "phrase": "La maîtrise totale d'une langue réside dans la capacité à en saisir les silences et les sous-entendus.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "The ability to grasp its silences and underlying subtleties",
+        "Knowing every word in the dictionary",
+        "Speaking without any accent at all times",
+        "Translating word for word immediately"
+      ],
+      "correctAnswer": "The ability to grasp its silences and underlying subtleties",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'La maîtrise totale d'une langue réside dans la capacité à en saisir les silences et les sous-entendus'."
+    },
+    {
+      "id": "fr-u27-l1-q3",
+      "type": "multiple_choice",
+      "prompt": "In fast speech, what does 'chais pas' stand for?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Je ne sais pas",
+        "Je ne chasse pas",
+        "J'ai pas",
+        "C'est pas"
+      ],
+      "correctAnswer": "Je ne sais pas",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "In rapid speech 'je ne sais pas' becomes 'j'sais pas', then 'chais pas'."
+    },
+    {
+      "id": "fr-u27-l1-q4",
+      "type": "multiple_choice",
+      "prompt": "In Quebec, what does 'un char' mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "A car",
+        "A tank",
+        "A chair",
+        "A cart"
+      ],
+      "correctAnswer": "A car",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "In Quebec 'un char' is a car (in France it's a tank or a float). Quebec French has many such false friends."
+    },
+    {
+      "id": "fr-u27-l1-q5",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "En Belgique et en Suisse, 90 se dit « ___ ».",
+      "missingWord": "nonante",
+      "options": [
+        "nonante",
+        "neunante",
+        "quatre-vingt-dix",
+        "novante"
+      ],
+      "correctAnswer": "nonante",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Belgium and Switzerland use septante (70) and nonante (90). Some Swiss regions also say huitante (80)."
+    },
+    {
+      "id": "fr-u27-l1-q6",
+      "type": "audio_listen",
+      "prompt": "Listen. What will the speaker do?",
+      "phrase": "Y a pas de souci, j'te rappelle tout d'suite.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Call back straight away",
+        "Call back tomorrow",
+        "Send a message",
+        "Not call back"
+      ],
+      "correctAnswer": "Call back straight away",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Y a pas de souci' (no problem), 'j'te rappelle tout d'suite' = je te rappelle tout de suite (I'll call you back right away)."
+    },
+    {
+      "id": "fr-u27-l1-q7",
+      "type": "scramble",
+      "prompt": "Put the words in order (the full form of 'T'as vu l'match hier soir ?'):",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Tu",
+        "as",
+        "vu",
+        "le",
+        "match",
+        "hier",
+        "soir",
+        "?"
+      ],
+      "correctTokens": [
+        "Tu",
+        "as",
+        "vu",
+        "le",
+        "match",
+        "hier",
+        "soir",
+        "?"
+      ],
+      "pairs": [],
+      "explanation": "In speech, 'tu as' often becomes 't'as' and 'le' becomes 'l''. The written form keeps every word."
+    },
+    {
+      "id": "fr-u27-l1-q8",
+      "type": "matching",
+      "prompt": "Match the Quebec words with their meaning:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "le dépanneur",
+          "english": "A corner shop"
+        },
+        {
+          "native": "la fin de semaine",
+          "english": "The weekend"
+        },
+        {
+          "native": "le courriel",
+          "english": "Email"
+        },
+        {
+          "native": "une blonde",
+          "english": "A girlfriend"
+        }
+      ],
+      "explanation": "Quebec French prefers French-made words (courriel, fin de semaine) where France often uses English ones (mail, week-end)."
+    }
+  ]
+}

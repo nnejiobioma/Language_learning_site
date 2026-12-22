@@ -1,0 +1,222 @@
+{
+  "language": "spanish",
+  "unit": "es-unit-8",
+  "order": 1,
+  "id": "es-u8-l1",
+  "title": "Lección 1: Pronombres de Objeto Directo e Indirecto (OD / OI / Se lo)",
+  "description": "Domina el sistema pronominal de 3ª persona (lo, la, le, les) y la regla de transformación de le/les a 'se' al combinarse con objeto directo.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "es-u8-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "Which pronouns mean 'it' or 'them' when they are the direct object?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Lo, la, los, las",
+        "Le, les",
+        "Me, te, nos, os",
+        "Se, sí, consigo"
+      ],
+      "correctAnswer": "Lo, la, los, las",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "lo (masculine), la (feminine), los, las (plural): '¿El libro? Lo leo.' = The book? I'm reading it."
+    },
+    {
+      "id": "es-u8-l1-q2",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "¿Has comprado la camisa nueva? Sí, ya ___ he comprado.",
+      "missingWord": "la",
+      "options": [
+        "la",
+        "lo",
+        "le",
+        "las"
+      ],
+      "correctAnswer": "la",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'La camisa' is feminine singular, so 'it' is 'la': 'Sí, ya la he comprado' = Yes, I've already bought it."
+    },
+    {
+      "id": "es-u8-l1-q3",
+      "type": "multiple_choice",
+      "prompt": "Which pronouns mean 'to him/her/them' (indirect object)?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Le, les",
+        "Lo, la, los, las",
+        "Mío, tuyo, suyo",
+        "Este, ese, aquel"
+      ],
+      "correctAnswer": "Le, les",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Le' (to him/her/you) and 'les' (to them). They are the same for masculine and feminine: 'Le doy el libro' = I give him/her the book."
+    },
+    {
+      "id": "es-u8-l1-q4",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "¿Escribiste a tus abuelos? Sí, ___ escribí una carta ayer.",
+      "missingWord": "les",
+      "options": [
+        "les",
+        "los",
+        "las",
+        "le"
+      ],
+      "correctAnswer": "les",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'A tus abuelos' (to your grandparents) is plural, so 'to them' = 'les': 'les escribí una carta' = I wrote them a letter."
+    },
+    {
+      "id": "es-u8-l1-q5",
+      "type": "matching",
+      "prompt": "Match each sentence with its pronoun version:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Compro el pan",
+          "english": "Lo compro"
+        },
+        {
+          "native": "Veo las películas",
+          "english": "Las veo"
+        },
+        {
+          "native": "Leo el libro",
+          "english": "Lo leo"
+        },
+        {
+          "native": "Bebo la limonada",
+          "english": "La bebo"
+        }
+      ],
+      "explanation": "Compro el pan → Lo compro (I buy it). Veo las películas → Las veo (I watch them). Leo el libro → Lo leo. Bebo la limonada → La bebo."
+    },
+    {
+      "id": "es-u8-l1-q6",
+      "type": "multiple_choice",
+      "prompt": "When 'le/les' comes before 'lo/la/los/las', what does 'le/les' become?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Se",
+        "Me",
+        "Te",
+        "Nos"
+      ],
+      "correctAnswer": "Se",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Le lo' is never used; it becomes 'se lo': 'Se lo dije' = I told him/her."
+    },
+    {
+      "id": "es-u8-l1-q7",
+      "type": "scramble",
+      "prompt": "Put the words in order to say 'I'll give it to him right now':",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Yo",
+        "se",
+        "lo",
+        "doy",
+        "ahora",
+        "mismo."
+      ],
+      "correctTokens": [
+        "Yo",
+        "se",
+        "lo",
+        "doy",
+        "ahora",
+        "mismo."
+      ],
+      "pairs": [],
+      "explanation": "'Yo se lo doy ahora mismo.' Order: se (to him) + lo (it) + verb."
+    },
+    {
+      "id": "es-u8-l1-q8",
+      "type": "multiple_choice",
+      "prompt": "With a verb plus an infinitive (like 'quiero comprar'), where can the pronoun go?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Before the first verb OR attached to the infinitive",
+        "Only before the first verb",
+        "Only after the infinitive",
+        "Between the two verbs"
+      ],
+      "correctAnswer": "Before the first verb OR attached to the infinitive",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Both are correct: 'Lo quiero comprar' and 'Quiero comprarlo' = I want to buy it."
+    },
+    {
+      "id": "es-u8-l1-q9",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "¿Le diste el regalo a María? Sí, ___ lo di esta mañana.",
+      "missingWord": "se",
+      "options": [
+        "se",
+        "le",
+        "la",
+        "me"
+      ],
+      "correctAnswer": "se",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Le' + 'lo' becomes 'se lo': 'Sí, se lo di esta mañana' = Yes, I gave it to her this morning."
+    },
+    {
+      "id": "es-u8-l1-q10",
+      "type": "multiple_choice",
+      "prompt": "Which sentence is grammatically WRONG?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Le lo dije ayer",
+        "Se lo dije ayer",
+        "Se la compré a mi madre",
+        "Nos lo enviaron por correo"
+      ],
+      "correctAnswer": "Le lo dije ayer",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Le lo dije ayer' is wrong: 'le' + 'lo' must become 'se lo' ('Se lo dije ayer')."
+    }
+  ]
+}

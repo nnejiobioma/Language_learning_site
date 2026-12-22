@@ -1,0 +1,180 @@
+{
+  "language": "japanese",
+  "unit": "ja-unit-2",
+  "order": 1,
+  "id": "ja-u2-l1",
+  "title": "Lesson 2.1: て形（接続・依頼）と道案内 (Te-Form & Giving Directions)",
+  "description": "Making the te-form, asking with 〜てください, asking permission and giving directions.",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "ja-u2-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "What is the te-form of 書く (to write)?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "書いて",
+        "書きて",
+        "書って",
+        "書いで"
+      ],
+      "correctAnswer": "書いて",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Verbs ending in く change to 〜いて: 書く → 書いて. The one exception is 行く → 行って."
+    },
+    {
+      "id": "ja-u2-l1-q2",
+      "type": "fill_blank",
+      "prompt": "'Turn right at the next crossing, then go straight on.' Choose the form.",
+      "phrase": "",
+      "sentence": "次の交差点を右へ ___、まっすぐ行ってください。",
+      "missingWord": "曲がって",
+      "options": [
+        "曲がって",
+        "曲がる",
+        "曲がり",
+        "曲がった"
+      ],
+      "correctAnswer": "曲がって",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "The te-form links actions in order: 曲がって、まっすぐ行ってください = turn, and then go straight."
+    },
+    {
+      "id": "ja-u2-l1-q3",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'Excuse me, may I open the window?'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "すみません、",
+        "窓を",
+        "開けても",
+        "いいですか。"
+      ],
+      "correctTokens": [
+        "すみません、",
+        "窓を",
+        "開けても",
+        "いいですか。"
+      ],
+      "pairs": [],
+      "explanation": "Te-form + もいいですか = may I…? 開けてもいいですか = may I open (it)?"
+    },
+    {
+      "id": "ja-u2-l1-q4",
+      "type": "matching",
+      "prompt": "Match each verb with its te-form:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "待つ（まつ）",
+          "english": "待って（促音便）"
+        },
+        {
+          "native": "飲む（のむ）",
+          "english": "飲んで（撥音便）"
+        },
+        {
+          "native": "話す（はなす）",
+          "english": "話して（サ行）"
+        },
+        {
+          "native": "食べる（たべる）",
+          "english": "食べて（一段動詞）"
+        }
+      ],
+      "explanation": "つ → って (待って), む → んで (飲んで), す → して (話して), and る-verbs just drop る: 食べて."
+    },
+    {
+      "id": "ja-u2-l1-q5",
+      "type": "audio_listen",
+      "prompt": "Listen. What is the speaker asking for?",
+      "phrase": "すみませんが、もういちどゆっくりいってください。",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "To say it again, more slowly",
+        "To leave the room",
+        "To write their name down",
+        "To speak more loudly"
+      ],
+      "correctAnswer": "To say it again, more slowly",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "もう一度ゆっくり言ってください = please say it once more, slowly. A very useful phrase!"
+    },
+    {
+      "id": "ja-u2-l1-q6",
+      "type": "multiple_choice",
+      "prompt": "What does 〜てはいけません mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Must not (it is forbidden)",
+        "Please do (a polite request)",
+        "Have already done",
+        "Cannot (not able to)"
+      ],
+      "correctAnswer": "Must not (it is forbidden)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Te-form + はいけません = must not: ここでタバコを吸ってはいけません = you must not smoke here."
+    },
+    {
+      "id": "ja-u2-l1-q7",
+      "type": "fill_blank",
+      "prompt": "'Ms Tanaka is reading documents in the meeting room now.' Choose the form.",
+      "phrase": "",
+      "sentence": "今、田中さんは会議室で資料を ___ います。",
+      "missingWord": "読んで",
+      "options": [
+        "読んで",
+        "読む",
+        "読まない",
+        "読み"
+      ],
+      "correctAnswer": "読んで",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Te-form + います = is doing (right now): 読んでいます = is reading."
+    },
+    {
+      "id": "ja-u2-l1-q8",
+      "type": "audio_listen",
+      "prompt": "Listen. What does the passenger want to know?",
+      "phrase": "このバスはびょういんのまえをとおりますか。",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "If the bus goes past the hospital",
+        "When the hospital opens",
+        "How much the fare is",
+        "When the next bus comes"
+      ],
+      "correctAnswer": "If the bus goes past the hospital",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "このバスは病院の前を通りますか？ = Does this bus go past the hospital?"
+    }
+  ]
+}

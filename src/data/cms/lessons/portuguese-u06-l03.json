@@ -1,0 +1,202 @@
+{
+  "language": "portuguese",
+  "unit": "pt-unit-5",
+  "order": 3,
+  "id": "pt-u2-l8",
+  "title": "Lesson 5.3: Expressão de Hipóteses Científicas",
+  "description": "Formulação de hipóteses laboratoriais no método científico. Frases condicionais (se + Pretérito Imperfeito do Indicativo / Conjuntivo).",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "pt-u5-l3-q1",
+      "type": "multiple_choice",
+      "prompt": "No método científico escolar, como se define uma 'hipótese'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Uma explicação provisória que tem de ser testada pela experiência",
+        "Uma conclusão já confirmada pela experiência",
+        "Uma descrição dos materiais usados",
+        "Uma lei científica universal"
+      ],
+      "correctAnswer": "Uma explicação provisória que tem de ser testada pela experiência",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "A hipótese é uma resposta provisória ao problema; a experiência confirma-a ou refuta-a."
+    },
+    {
+      "id": "pt-u5-l3-q2",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Se aumentássemos a temperatura do reator químico, a velocidade da reação ___ mais rápida.",
+      "missingWord": "seria",
+      "options": [
+        "seria",
+        "é",
+        "foi",
+        "será"
+      ],
+      "correctAnswer": "seria",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Correlação condicional: 'Se aumentássemos' (Imperfeito do Conjuntivo) pede 'seria' (Condicional presente)."
+    },
+    {
+      "id": "pt-u5-l3-q3",
+      "type": "scramble",
+      "prompt": "Ordene a formulação de uma hipótese experimental de biologia:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Se",
+        "a",
+        "planta",
+        "não",
+        "receber",
+        "luz,",
+        "ela",
+        "não",
+        "crescerá."
+      ],
+      "correctTokens": [
+        "Se",
+        "a",
+        "planta",
+        "não",
+        "receber",
+        "luz,",
+        "ela",
+        "não",
+        "crescerá."
+      ],
+      "pairs": [],
+      "explanation": "Condicional real: 'Se' + Futuro do Conjuntivo ('receber') + Futuro do Indicativo ('não crescerá')."
+    },
+    {
+      "id": "pt-u5-l3-q4",
+      "type": "matching",
+      "prompt": "Associe os tipos de condição aos respetivos tempos verbais em português:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Condição real / provável",
+          "english": "Se estudares (Futuro Conjuntivo), terás sucesso (Futuro Indicativo)."
+        },
+        {
+          "native": "Condição hipotética / incerta",
+          "english": "Se tivéssemos recursos (Imperfeito Conj.), criaríamos o projeto (Condicional)."
+        },
+        {
+          "native": "Condição irreal no passado",
+          "english": "Se tivesses avisado (Mais-que-perfeito), eu teria ido (Condicional composto)."
+        },
+        {
+          "native": "Condição habitual no presente",
+          "english": "Se chove (Presente Indicativo), a terra fica húmida (Presente Indicativo)."
+        }
+      ],
+      "explanation": "Cada tipo de condição pede tempos verbais próprios: futuro do conjuntivo (real), imperfeito do conjuntivo + condicional (hipotética), mais-que-perfeito + condicional composto (irreal no passado)."
+    },
+    {
+      "id": "pt-u5-l3-q5",
+      "type": "multiple_choice",
+      "prompt": "Num relatório de laboratório de Ciências, qual secção descreve passo a passo a forma como o ensaio foi realizado?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "O procedimento experimental",
+        "A introdução",
+        "A discussão dos resultados",
+        "A conclusão"
+      ],
+      "correctAnswer": "O procedimento experimental",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "O procedimento experimental descreve passo a passo como a experiência foi feita, para que possa ser repetida."
+    },
+    {
+      "id": "pt-u5-l3-q6",
+      "type": "audio_listen",
+      "prompt": "Ouça a conclusão do relatório de Físico-Química e identifique a confirmação:",
+      "phrase": "Os resultados obtidos no ensaio corroboram integralmente a hipótese inicial: a densidade do líquido varia na razão inversa da sua temperatura.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Os resultados confirmaram a hipótese inicial",
+        "Os resultados refutaram a hipótese inicial",
+        "Os resultados foram inconclusivos",
+        "A experiência terá de ser repetida"
+      ],
+      "correctAnswer": "Os resultados confirmaram a hipótese inicial",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Corroboram integralmente a hipótese' = confirmam totalmente a hipótese."
+    },
+    {
+      "id": "pt-u5-l3-q7",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Caso a experiência ___ negativa, teremos de reformular a hipótese de partida.",
+      "missingWord": "seja",
+      "options": [
+        "seja",
+        "é",
+        "foi",
+        "será"
+      ],
+      "correctAnswer": "seja",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "A conjunção 'caso' exige obrigatoriamente o modo Conjuntivo: 'Caso a experiência seja negativa'."
+    },
+    {
+      "id": "pt-u5-l3-q8",
+      "type": "matching",
+      "prompt": "Ligue as etapas do método científico à sua ordem sequencial:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "1.º Passo",
+          "english": "Observação de um fenómeno natural e formulação do problema"
+        },
+        {
+          "native": "2.º Passo",
+          "english": "Formulação de uma hipótese explicativa"
+        },
+        {
+          "native": "3.º Passo",
+          "english": "Realização da experiência e recolha de dados quantitativos"
+        },
+        {
+          "native": "4.º Passo",
+          "english": "Análise dos resultados e conclusão / teorização"
+        }
+      ],
+      "explanation": "O método científico segue uma ordem: observar e formular o problema, propor uma hipótese, experimentar e recolher dados, analisar e concluir."
+    }
+  ]
+}

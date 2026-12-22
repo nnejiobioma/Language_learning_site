@@ -1,0 +1,488 @@
+{
+  "language": "french",
+  "unit": "fr-unit-5",
+  "order": 2,
+  "id": "fr-u5-l2",
+  "title": "Lesson 2: City Navigation & Asking for Directions",
+  "description": "Ask where landmarks are located, understand directions (tournez, tout droit, traversez), and navigate streets.",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "fr-u5-l2-q1",
+      "type": "matching",
+      "prompt": "Match French directional instructions with English:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Tournez à droite",
+          "english": "Turn right"
+        },
+        {
+          "native": "Tournez à gauche",
+          "english": "Turn left"
+        },
+        {
+          "native": "Allez tout droit",
+          "english": "Go straight ahead"
+        },
+        {
+          "native": "C'est juste en face",
+          "english": "It is right across / opposite"
+        }
+      ],
+      "explanation": "'Tournez à droite' (right) and 'à gauche' (left); 'tout droit' means straight on. Don't confuse 'droite' (right) and 'droit' (straight)."
+    },
+    {
+      "id": "fr-u5-l2-q2",
+      "type": "multiple_choice",
+      "prompt": "How do you politely ask 'Excuse me, where is the train station?' in French?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Pardon, où est la gare, s'il vous plaît ?",
+        "Où va le train maintenant ?",
+        "Combien pour le train ?",
+        "Est-ce que la gare est ouverte ?"
+      ],
+      "correctAnswer": "Pardon, où est la gare, s'il vous plaît ?",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Pardon, où est la gare, s'il vous plaît ?' is the polite standard way to ask for the railway station."
+    },
+    {
+      "id": "fr-u5-l2-q3",
+      "type": "audio_listen",
+      "prompt": "Listen to the directions given. What should you do first?",
+      "phrase": "Prenez la première rue à droite, puis allez tout droit.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Take the first street on the right",
+        "Take the second street on the left",
+        "Cross the street at the red light",
+        "Turn around immediately"
+      ],
+      "correctAnswer": "Take the first street on the right",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Prenez la première rue à droite' means 'Take the first street on the right'."
+    },
+    {
+      "id": "fr-u5-l2-q4",
+      "type": "scramble",
+      "prompt": "Assemble: 'Le musée est à côté de la pharmacie'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Le",
+        "musée",
+        "est",
+        "à",
+        "côté",
+        "de",
+        "la",
+        "pharmacie"
+      ],
+      "correctTokens": [
+        "Le",
+        "musée",
+        "est",
+        "à",
+        "côté",
+        "de",
+        "la",
+        "pharmacie"
+      ],
+      "pairs": [],
+      "explanation": "'Le musée est à côté de la pharmacie' means 'The museum is next to the pharmacy'."
+    },
+    {
+      "id": "fr-u5-l2-q5",
+      "type": "matching",
+      "prompt": "Match city landmarks with their English translations:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "La mairie / L'hôtel de ville",
+          "english": "City hall / town hall"
+        },
+        {
+          "native": "Le bureau de poste",
+          "english": "Post office"
+        },
+        {
+          "native": "L'hôpital",
+          "english": "Hospital"
+        },
+        {
+          "native": "La station de métro",
+          "english": "Metro / subway station"
+        }
+      ],
+      "explanation": "'La mairie' or 'l'hôtel de ville' is the town hall, not a hotel. 'La poste' is the usual word for the post office."
+    },
+    {
+      "id": "fr-u5-l2-q6",
+      "type": "multiple_choice",
+      "prompt": "What does the verb 'Traverser' mean when following directions?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "To cross (e.g. cross the street / bridge)",
+        "To stop",
+        "To enter",
+        "To look for"
+      ],
+      "correctAnswer": "To cross (e.g. cross the street / bridge)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Traverser' means to cross: 'Traversez le boulevard' = Cross the boulevard."
+    },
+    {
+      "id": "fr-u5-l2-q7",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Continuez tout droit jusqu'au ___ rouge, puis tournez à gauche.",
+      "missingWord": "feu",
+      "options": [
+        "feu",
+        "pont",
+        "quai",
+        "coin"
+      ],
+      "correctAnswer": "feu",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Le feu rouge' is the traffic light (literally 'red fire'). People say 'au feu rouge' even when the light is green."
+    },
+    {
+      "id": "fr-u5-l2-q8",
+      "type": "audio_listen",
+      "prompt": "Where is the pharmacy located according to the speaker?",
+      "phrase": "La pharmacie est au coin de la rue, à côté de la boulangerie.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "At the corner of the street, next to the bakery",
+        "Inside the train station",
+        "Far outside the city center",
+        "Across the river on the left"
+      ],
+      "correctAnswer": "At the corner of the street, next to the bakery",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Au coin de la rue, à côté de la boulangerie' = At the corner of the street, next to the bakery."
+    },
+    {
+      "id": "fr-u5-l2-q9",
+      "type": "matching",
+      "prompt": "Match French road and transit words:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Le carrefour / le rond-point",
+          "english": "Crossroads / roundabout"
+        },
+        {
+          "native": "Le pont",
+          "english": "Bridge"
+        },
+        {
+          "native": "Le trottoir",
+          "english": "Sidewalk / pavement"
+        },
+        {
+          "native": "Le passage piéton",
+          "english": "Pedestrian crossing / zebra crossing"
+        }
+      ],
+      "explanation": "'Le passage piéton' is a pedestrian crossing; 'le trottoir' is the pavement. 'Le rond-point' is a roundabout."
+    },
+    {
+      "id": "fr-u5-l2-q10",
+      "type": "scramble",
+      "prompt": "Assemble: 'Est-ce que c'est loin d'ici ?'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Est-ce",
+        "que",
+        "c'est",
+        "loin",
+        "d'ici",
+        "?"
+      ],
+      "correctTokens": [
+        "Est-ce",
+        "que",
+        "c'est",
+        "loin",
+        "d'ici",
+        "?"
+      ],
+      "pairs": [],
+      "explanation": "'Est-ce que c'est loin d'ici ?' means 'Is it far from here?'."
+    },
+    {
+      "id": "fr-u5-l2-q11",
+      "type": "multiple_choice",
+      "prompt": "How do you say 'It is very close, five minutes on foot'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "C'est tout près, à cinq minutes à pied",
+        "C'est assez loin, à cinq minutes en voiture",
+        "C'est tout près, à cinq minutes en bus",
+        "C'est à cinquante minutes à pied"
+      ],
+      "correctAnswer": "C'est tout près, à cinq minutes à pied",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Tout près' = very close; 'à pied' = on foot."
+    },
+    {
+      "id": "fr-u5-l2-q12",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Pour aller au musée, prenez la deuxième rue à ___ (left).",
+      "missingWord": "gauche",
+      "options": [
+        "gauche",
+        "droite",
+        "demie",
+        "loin"
+      ],
+      "correctAnswer": "gauche",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'À gauche' means on/to the left."
+    },
+    {
+      "id": "fr-u5-l2-q13",
+      "type": "audio_listen",
+      "prompt": "What does this metro instruction instruct you to do?",
+      "phrase": "Vous devez descendre à la troisième station de métro.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Get off at the third subway station",
+        "Change trains at the central station",
+        "Buy three metro tickets",
+        "Stay on the train until the terminus"
+      ],
+      "correctAnswer": "Get off at the third subway station",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Descendre à la troisième station' means get off at the 3rd station."
+    },
+    {
+      "id": "fr-u5-l2-q14",
+      "type": "matching",
+      "prompt": "Match French prepositions indicating distance & location:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Près de",
+          "english": "Near / close to"
+        },
+        {
+          "native": "Loin de",
+          "english": "Far from"
+        },
+        {
+          "native": "Au bout de la rue",
+          "english": "At the end of the street"
+        },
+        {
+          "native": "En face de",
+          "english": "Facing / opposite"
+        }
+      ],
+      "explanation": "'Près de' and 'loin de' change to 'près du' / 'loin du' before a masculine noun: près du parc."
+    },
+    {
+      "id": "fr-u5-l2-q15",
+      "type": "multiple_choice",
+      "prompt": "What is 'l'arrêt de bus'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "The bus stop",
+        "The train platform",
+        "The bicycle rental rack",
+        "The taxi rank"
+      ],
+      "correctAnswer": "The bus stop",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'L'arrêt de bus' is the bus stop."
+    },
+    {
+      "id": "fr-u5-l2-q16",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Pour aller à la cathédrale, ___ le pont au-dessus du fleuve.",
+      "missingWord": "traversez",
+      "options": [
+        "traversez",
+        "tournez",
+        "descendez",
+        "arrêtez"
+      ],
+      "correctAnswer": "traversez",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Traversez le pont' = cross the bridge. 'Traverser' is used for streets, squares and bridges."
+    },
+    {
+      "id": "fr-u5-l2-q17",
+      "type": "audio_listen",
+      "prompt": "Listen to the navigation prompt. What action should the driver take?",
+      "phrase": "Au rond-point, prenez la deuxième sortie vers le centre-ville.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "At the roundabout, take the second exit towards downtown",
+        "At the crossroads, turn left immediately",
+        "Park near the roundabout",
+        "Make a U-turn at the traffic light"
+      ],
+      "correctAnswer": "At the roundabout, take the second exit towards downtown",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Au rond-point, prenez la deuxième sortie' = At the roundabout, take the second exit."
+    },
+    {
+      "id": "fr-u5-l2-q18",
+      "type": "scramble",
+      "prompt": "Assemble: 'L'hôtel de ville se trouve au bout de l'avenue'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "L'hôtel",
+        "de",
+        "ville",
+        "se",
+        "trouve",
+        "au",
+        "bout",
+        "de",
+        "l'avenue"
+      ],
+      "correctTokens": [
+        "L'hôtel",
+        "de",
+        "ville",
+        "se",
+        "trouve",
+        "au",
+        "bout",
+        "de",
+        "l'avenue"
+      ],
+      "pairs": [],
+      "explanation": "'L'hôtel de ville se trouve au bout de l'avenue' = 'The city hall is at the end of the avenue'."
+    },
+    {
+      "id": "fr-u5-l2-q19",
+      "type": "matching",
+      "prompt": "Match French city public transport vocabulary:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Le ticket de métro",
+          "english": "Subway / transit ticket"
+        },
+        {
+          "native": "La correspondance",
+          "english": "Transfer / connection (between lines)"
+        },
+        {
+          "native": "Le quai",
+          "english": "Train / metro platform"
+        },
+        {
+          "native": "La voie",
+          "english": "Track (e.g. Voie A / Track 1)"
+        }
+      ],
+      "explanation": "'Une correspondance' is a change between metro or train lines; 'le quai' is the platform; 'la voie' is the track."
+    },
+    {
+      "id": "fr-u5-l2-q20",
+      "type": "multiple_choice",
+      "prompt": "How do you say 'You cannot miss it!' when giving directions in French?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Vous ne pouvez pas le rater !",
+        "Vous devez partir !",
+        "Ne marchez pas là !",
+        "C'est impossible à voir !"
+      ],
+      "correctAnswer": "Vous ne pouvez pas le rater !",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Vous ne pouvez pas le rater !' (or 'Vous ne pouvez pas le manquer !') means 'You can't miss it!'."
+    }
+  ]
+}

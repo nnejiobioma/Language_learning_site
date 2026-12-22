@@ -1,0 +1,200 @@
+{
+  "language": "swedish",
+  "unit": "sv-unit-3",
+  "order": 3,
+  "id": "sv-u1-l11",
+  "title": "Lesson 3.3: Structured Advanced Seminars",
+  "description": "Muntlig interaktion på Tisus (Pratdelen). Den svenska välfärdsmodellen, försvara ståndpunkter, akademisk turtagning och modala nyanser.",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "sv-u1-l11-q1",
+      "type": "multiple_choice",
+      "prompt": "Hur går det muntliga delprovet (Prat) till vid den officiella Tisus-examinationen?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Ett samtal med examinatorer om ett samhälls- eller kulturämne, efter förberedelsetid",
+        "En förberedd presentation utan frågor",
+        "Ett telefonsamtal med en annan kandidat",
+        "En inspelad monolog som bedöms i efterhand"
+      ],
+      "correctAnswer": "Ett samtal med examinatorer om ett samhälls- eller kulturämne, efter förberedelsetid",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "På Tisus muntliga prov bedömer två examinatorer kandidatens förmåga att spontant och nyanserat utveckla och fördjupa resonemang."
+    },
+    {
+      "id": "sv-u1-l11-q2",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Får jag be om ordet och göra ett kort ___ till det som nyss sades?",
+      "missingWord": "inlägg",
+      "options": [
+        "inlägg",
+        "utlägg",
+        "tillägg",
+        "avbrott"
+      ],
+      "correctAnswer": "inlägg",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Man ber om ordet för att göra ett inlägg. Ett tillägg är något man lägger till efteråt; ett utlägg är en utgift."
+    },
+    {
+      "id": "sv-u1-l11-q3",
+      "type": "scramble",
+      "prompt": "Ordna den eleganta frasen för att invända artigt i ett seminarium:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Jag",
+        "delar",
+        "inte",
+        "helt",
+        "och",
+        "hållet",
+        "den",
+        "uppfattningen."
+      ],
+      "correctTokens": [
+        "Jag",
+        "delar",
+        "inte",
+        "helt",
+        "och",
+        "hållet",
+        "den",
+        "uppfattningen."
+      ],
+      "pairs": [],
+      "explanation": "Diplomatiskt akademiskt bemötande av en motståndares ståndpunkt."
+    },
+    {
+      "id": "sv-u1-l11-q4",
+      "type": "matching",
+      "prompt": "Para ihop begrepp ur den svenska samhällsmodellen med deras innebörd:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Den svenska modellen",
+          "english": "Parterna på arbetsmarknaden sluter kollektivavtal utan statlig lagstiftning om minimilöner"
+        },
+        {
+          "native": "Folkhemmet",
+          "english": "Den politiska visionen om ett jämlikt samhälle byggt på trygghet och samförstånd"
+        },
+        {
+          "native": "Offentlighetsprincipen",
+          "english": "Rätten för alla medborgare att ta del av allmänna handlingar hos myndigheter"
+        },
+        {
+          "native": "Allemansrätten",
+          "english": "Den unika lagstadgade rätten att vistas fritt i naturen under ansvar ('inte störa, inte förstöra')"
+        }
+      ],
+      "explanation": "Den svenska modellen bygger på kollektivavtal, folkhemmet var visionen om ett jämlikt samhälle, offentlighetsprincipen ger insyn i myndigheter och allemansrätten ger tillgång till naturen."
+    },
+    {
+      "id": "sv-u1-l11-q5",
+      "type": "multiple_choice",
+      "prompt": "Vad innebär 'turtagning' i ett seminarium på C1-nivå?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Att smidigt ta ordet, bjuda in andra och bygga vidare på deras inlägg",
+        "Att alla talar lika länge enligt en klocka",
+        "Att examinatorn fördelar ordet",
+        "Att man väntar tills någon ställer en direkt fråga"
+      ],
+      "correctAnswer": "Att smidigt ta ordet, bjuda in andra och bygga vidare på deras inlägg",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Smidig samtalsdynamik, aktivt lyssnande och följsam turtagning premieras högt i Tisus matris."
+    },
+    {
+      "id": "sv-u1-l11-q6",
+      "type": "audio_listen",
+      "prompt": "Lyssna på examinatorns fråga och välj det bäst strukturerade svaret:",
+      "phrase": "Hur anser du att digitaliseringen påverkar det personliga mötet i framtidens hälso- och sjukvård?",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Ett svar som väger tillgänglighet mot risker för äldre patienter",
+        "Ett svar som bara lyfter fördelarna med digital vård",
+        "Ett svar som beskriver hur ett digitalt vårdbesök går till",
+        "Ett svar som jämför vården i olika länder"
+      ],
+      "correctAnswer": "Ett svar som väger tillgänglighet mot risker för äldre patienter",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Ett godkänt Tisus-svar väger för- och nackdelar mot varandra på ett reflekterat sätt."
+    },
+    {
+      "id": "sv-u1-l11-q7",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Låt mig få ___ detta med ett konkret exempel från den senaste rapporten.",
+      "missingWord": "illustrera",
+      "options": [
+        "illustrera",
+        "åskådliggöra sig",
+        "redovisa om",
+        "exemplifiera med"
+      ],
+      "correctAnswer": "illustrera",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Illustrera detta med ett exempel' är korrekt. Exemplifiera tar direkt objekt (exemplifiera detta), inte 'med'."
+    },
+    {
+      "id": "sv-u1-l11-q8",
+      "type": "matching",
+      "prompt": "Koppla seminariefraser till deras funktion i samtalet:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Om jag förstår dig rätt menar du att...",
+          "english": "Spegling och kontroll av samtalspartnerns ståndpunkt"
+        },
+        {
+          "native": "Det ligger mycket i det du säger, men...",
+          "english": "Delvis medhåll följt av invändning"
+        },
+        {
+          "native": "För att återknyta till den ursprungliga frågan...",
+          "english": "Styr diskussionen tillbaka till huvudspåret"
+        },
+        {
+          "native": "Hur ställer du dig till påståendet att...",
+          "english": "Inbjudan av motparten till fördjupat resonemang"
+        }
+      ],
+      "explanation": "Frasen speglar, medger delvis, styr tillbaka eller bjuder in. Att kunna alla fyra visar god samtalsförmåga."
+    }
+  ]
+}

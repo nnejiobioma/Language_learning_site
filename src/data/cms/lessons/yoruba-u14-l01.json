@@ -1,0 +1,472 @@
+{
+  "language": "yoruba",
+  "unit": "y-unit-14",
+  "order": 1,
+  "id": "y-u14-l1",
+  "title": "Lesson 1: Lítíréṣọ̀ Aláfọwọ́kọ àti Ti-Ẹnu (Written & Oral Literary Masterpieces)",
+  "description": "Analyze seminal fantasy epics by D.O. Fagunwa, historical drama (Ẹfúnṣetán Aníwúrà), hunters’ poetry (Ìjálá), and divination verses (Ẹsẹ Ifá).",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "y-u14-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "Who authored the monumental fantasy-quest epic 'Ògbójú Ọdẹ nínú Igbó Irúnmọlẹ̀' published in 1938?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Chief D.O. Fagunwa",
+        "Adebayo Faleti",
+        "Akinwumi Isola",
+        "Wole Soyinka"
+      ],
+      "correctAnswer": "Chief D.O. Fagunwa",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Chief Daniel Olorunfemi Fagunwa wrote 'Ògbójú Ọdẹ nínú Igbó Irúnmọlẹ̀' (translated by Wole Soyinka as 'The Forest of a Thousand Daemons')."
+    },
+    {
+      "id": "y-u14-l1-q2",
+      "type": "matching",
+      "prompt": "Match classic Yoruba literary masterworks with their celebrated authors:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Ògbójú Ọdẹ nínú Igbó Irúnmọlẹ̀",
+          "english": "D.O. Fagunwa's pioneer mythological adventure epic"
+        },
+        {
+          "native": "Ọmọ Olókùn Ẹṣin",
+          "english": "Adebayo Faleti's novel of freedom and resistance against oppression"
+        },
+        {
+          "native": "Ẹfúnṣetán Aníwúrà",
+          "english": "Prof. Akinwumi Isola's powerful historical tragedy play"
+        },
+        {
+          "native": "Àyànmọ́",
+          "english": "D.O. Fagunwa's celebrated philosophical novel of human destiny"
+        }
+      ],
+      "explanation": "Fagunwa wrote Ògbójú Ọdẹ, Faleti wrote Ọmọ Olókùn Ẹṣin, Akinwumi Isola wrote Ẹfúnṣetán Aníwúrà."
+    },
+    {
+      "id": "y-u14-l1-q3",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Hunters' specialized oral poetry chanted in adoration of Ògún and heroic forest exploits is known as '___'.",
+      "missingWord": "Ìjálá",
+      "options": [
+        "Ìjálá",
+        "Ẹsẹ Ifá",
+        "Rárà",
+        "Àlọ́"
+      ],
+      "correctAnswer": "Ìjálá",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ìjálá' (or Ìjálá Ọdẹ) is the energetic poetic chant of Yoruba guild hunters."
+    },
+    {
+      "id": "y-u14-l1-q4",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'D.O. Fagunwa is a pioneer of Yoruba fiction.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "D.O.",
+        "Fagunwa",
+        "jẹ́",
+        "aṣáájú",
+        "nínú",
+        "ìwé",
+        "àròsọ",
+        "Yorùbá"
+      ],
+      "correctTokens": [
+        "D.O.",
+        "Fagunwa",
+        "jẹ́",
+        "aṣáájú",
+        "nínú",
+        "ìwé",
+        "àròsọ",
+        "Yorùbá"
+      ],
+      "pairs": [],
+      "explanation": "Aṣáájú = pioneer; ìwé àròsọ = novel/fiction."
+    },
+    {
+      "id": "y-u14-l1-q5",
+      "type": "audio_listen",
+      "prompt": "Listen to the genre description. What is 'Ẹsẹ Ifá'?",
+      "phrase": "Ẹsẹ Ifá jẹ́ ọ̀rọ̀ ọgbọ́n àti ìmọ̀ àtijọ́",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "The sacred divination poetic corpus containing ancient wisdom, philosophy, and history",
+        "War songs sung by youths",
+        "Lullabies sung to babies",
+        "Market bargaining songs"
+      ],
+      "correctAnswer": "The sacred divination poetic corpus containing ancient wisdom, philosophy, and history",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Ẹsẹ Ifá is a monumental encyclopedic oral poetry corpus recognized by UNESCO as intangible cultural heritage."
+    },
+    {
+      "id": "y-u14-l1-q6",
+      "type": "multiple_choice",
+      "prompt": "What historical title did Ẹfúnṣetán Aníwúrà hold in 19th-century Ibadan before her tragic defiance of Ààrẹ Látòósà?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Ìyálójà of Ibadan",
+        "Iyalode of Ibadan (Supreme leader of women)",
+        "Ọba",
+        "Balógun"
+      ],
+      "correctAnswer": "Iyalode of Ibadan (Supreme leader of women)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Ẹfúnṣetán Aníwúrà was the formidable, wealthy second Iyalode of Ibadan dramatized in Akinwumi Isola's classic play."
+    },
+    {
+      "id": "y-u14-l1-q7",
+      "type": "matching",
+      "prompt": "Match Yoruba traditional musical and poetic drums with descriptions:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Dùndún (Gángan)",
+          "english": "Talking drum capable of mimicking speech tones and singing proverbs"
+        },
+        {
+          "native": "Bàtá",
+          "english": "Athletic sacred conico-cylindrical drums of Ṣàngó and Egúngún"
+        },
+        {
+          "native": "Gbedu",
+          "english": "Gigantic state drum reserved strictly for the Ọba and Ògbóni royal council"
+        },
+        {
+          "native": "Sẹ̀kẹ̀rẹ̀",
+          "english": "Beaded gourd rattle producing bright shaking percussive polyrhythms"
+        }
+      ],
+      "explanation": "Dùndún (talking drum), bàtá (drums of Ṣàngó), gbẹ̀du (royal drum), and others used for specific occasions."
+    },
+    {
+      "id": "y-u14-l1-q8",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "The foundational matrix of the Ifá literary divination corpus consists of ___ principal Odù (Odù Méjì).",
+      "missingWord": "16 (Mẹ́rìndínlógún)",
+      "options": [
+        "16 (Mẹ́rìndínlógún)",
+        "256",
+        "10",
+        "4"
+      ],
+      "correctAnswer": "16 (Mẹ́rìndínlógún)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "There are 16 major Odù (Òjìyàkò / Ojú Odù), which combine to form the 256 Odù Ifá."
+    },
+    {
+      "id": "y-u14-l1-q9",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'Àkàrà-ògùn is the hero of Fagunwa’s book.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Àkàrà-ògùn",
+        "jẹ́",
+        "akọni",
+        "nínú",
+        "ìwé",
+        "Fagunwa"
+      ],
+      "correctTokens": [
+        "Àkàrà-ògùn",
+        "jẹ́",
+        "akọni",
+        "nínú",
+        "ìwé",
+        "Fagunwa"
+      ],
+      "pairs": [],
+      "explanation": "Àkàrà-ògùn is the hunter-hero of Fagunwa’s Ògbójú Ọdẹ nínú Igbó Irúnmọlẹ̀. Akọni = hero."
+    },
+    {
+      "id": "y-u14-l1-q10",
+      "type": "multiple_choice",
+      "prompt": "What is 'Oríkì' in Yoruba oral poetry?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Praise poetry and ancestral panegyrics celebrating an individual, lineage, town, or Orisa",
+        "A bedtime ghost story",
+        "A funeral prayer book",
+        "A political newspaper"
+      ],
+      "correctAnswer": "Praise poetry and ancestral panegyrics celebrating an individual, lineage, town, or Orisa",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Oríkì' is the most ubiquitous and emotionally powerful genre of Yoruba praise chanting."
+    },
+    {
+      "id": "y-u14-l1-q11",
+      "type": "audio_listen",
+      "prompt": "Listen to the saying. How does a person feel when their Oríkì (praise poetry) is chanted?",
+      "phrase": "Ẹni tí ń gbọ́ oríkì rẹ̀, orí rẹ̀ a wú",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Their inner head/spirit swells with profound ancestral pride and valor",
+        "They become confused and angry",
+        "They fall asleep immediately",
+        "They forget their home town"
+      ],
+      "correctAnswer": "Their inner head/spirit swells with profound ancestral pride and valor",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Orí rẹ̀ a wú' (their head swells) metaphorically describes being transported with pride and inspiration."
+    },
+    {
+      "id": "y-u14-l1-q12",
+      "type": "matching",
+      "prompt": "Match Yoruba poetic classifications:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Oríkì",
+          "english": "Panegyric praise chanting"
+        },
+        {
+          "native": "Ìjálá",
+          "english": "Hunters' heroic chants to Ògún"
+        },
+        {
+          "native": "Ẹsẹ Ifá",
+          "english": "Divination verses of Ọ̀rúnmìlà"
+        },
+        {
+          "native": "Ẹwì",
+          "english": "Modern written and spoken word poetry"
+        }
+      ],
+      "explanation": "oríkì (praise poetry), ìjálá (hunters’ chants), ẹsẹ Ifá (Ifá verses), ewì (poetry in general)."
+    },
+    {
+      "id": "y-u14-l1-q13",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "The talking drum whose pitch mimics human speech to chant Oríkì and royal proverbs is the '___'.",
+      "missingWord": "Gángan / Dùndún",
+      "options": [
+        "Gángan / Dùndún",
+        "Bàtá",
+        "Sẹ̀kẹ̀rẹ̀",
+        "Ọ̀pá"
+      ],
+      "correctAnswer": "Gángan / Dùndún",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "The 'Dùndún' or 'Gángan' tension hourglass drum talks by tightening strings to adjust pitch."
+    },
+    {
+      "id": "y-u14-l1-q14",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'Akinwumi Isola wrote famous plays.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Akinwumi",
+        "Isọla",
+        "kọ",
+        "eré",
+        "oníṣe",
+        "tó",
+        "gbajúmọ̀"
+      ],
+      "correctTokens": [
+        "Akinwumi",
+        "Isọla",
+        "kọ",
+        "eré",
+        "oníṣe",
+        "tó",
+        "gbajúmọ̀"
+      ],
+      "pairs": [],
+      "explanation": "Kọ = wrote; eré oníṣe = play; tó gbajúmọ̀ = that is famous."
+    },
+    {
+      "id": "y-u14-l1-q15",
+      "type": "multiple_choice",
+      "prompt": "What is theatrical drama called in Yoruba literary studies?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Eré oníṣe / Tíátà",
+        "Ìtàn àròsọ",
+        "Ẹwì",
+        "Àlọ́"
+      ],
+      "correctAnswer": "Eré oníṣe / Tíátà",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Eré oníṣe' (literally: play of actors) is theatrical drama."
+    },
+    {
+      "id": "y-u14-l1-q16",
+      "type": "audio_listen",
+      "prompt": "Listen to the description. Who are performing on stage?",
+      "phrase": "Àwọn òṣèré orí ìtàgé ń ṣe eré oníṣe",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Actors and performers on the theatrical stage",
+        "Hunters chasing wild animals in the forest",
+        "Market women selling fruits",
+        "Fishermen mending nets by the sea"
+      ],
+      "correctAnswer": "Actors and performers on the theatrical stage",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Àwọn òṣèré orí ìtàgé' = stage actors/performers; 'eré oníṣe' = theatrical drama."
+    },
+    {
+      "id": "y-u14-l1-q17",
+      "type": "multiple_choice",
+      "prompt": "Who was the renowned pioneering father of modern Yoruba travelling theatre (Alárìnjó) and folk opera?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Chief Hubert Ogunde",
+        "D.O. Fagunwa",
+        "Kola Ogunmola",
+        "Duro Ladipo"
+      ],
+      "correctAnswer": "Chief Hubert Ogunde",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Chief Hubert Ogunde (1916–1990) was the legendary founder of modern professional Nigerian and Yoruba theatre."
+    },
+    {
+      "id": "y-u14-l1-q18",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "In literature, the main hero or central protagonist of a story is termed '___' (akọni).",
+      "missingWord": "Olú-ẹ̀dá",
+      "options": [
+        "Olú-ẹ̀dá",
+        "Oǹkọ̀wé",
+        "Adájọ́",
+        "Ọ̀tá"
+      ],
+      "correctAnswer": "Olú-ẹ̀dá",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Olú-ẹ̀dá' is the central character/protagonist of a literary work."
+    },
+    {
+      "id": "y-u14-l1-q19",
+      "type": "multiple_choice",
+      "prompt": "Which Duro Ladipo play about Ṣàngó won international acclaim, including at the 1964 Berlin festival?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Ọba Kò So (The King Did Not Hang)",
+        "Ẹfúnṣetán Aníwúrà",
+        "Ògbójú Ọdẹ",
+        "Aiye"
+      ],
+      "correctAnswer": "Ọba Kò So (The King Did Not Hang)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Duro Ladipo's masterwork 'Ọba Kò So' portrays the tragic apotheosis of Alaafin Ṣàngó into the thunder divinity."
+    },
+    {
+      "id": "y-u14-l1-q20",
+      "type": "matching",
+      "prompt": "Match literary critical terms in Yoruba:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Olú-ẹ̀dá",
+          "english": "Protagonist / Central character"
+        },
+        {
+          "native": "Ẹ̀dá-ìtàn",
+          "english": "Characters in a play or novel"
+        },
+        {
+          "native": "Ibùdó ìtàn",
+          "english": "Setting of the story (time and place)"
+        },
+        {
+          "native": "Kókó ọ̀rọ̀",
+          "english": "Central theme / Moral motif"
+        }
+      ],
+      "explanation": "Terms for discussing a story: main character, characters, setting and theme."
+    }
+  ]
+}

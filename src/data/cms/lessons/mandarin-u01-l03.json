@@ -1,0 +1,182 @@
+{
+  "language": "mandarin",
+  "unit": "zh-unit-1",
+  "order": 3,
+  "id": "zh-u1-l3",
+  "title": "Lesson 1.3: 自我介绍、国籍与家庭 (Self-Introduction, Nationality & Family)",
+  "description": "Saying who you are with 是, nationality (country + 人), family members and the measure word 口.",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "zh-u1-l3-q1",
+      "type": "multiple_choice",
+      "prompt": "Which sentence uses 是 to say what someone is?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "我是美国人。",
+        "我在美国。",
+        "我有美国朋友。",
+        "我去美国。"
+      ],
+      "correctAnswer": "我是美国人。",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "是 (shì) links two nouns: 我是美国人 = I am American. 在 = to be at a place; 有 = to have; 去 = to go."
+    },
+    {
+      "id": "zh-u1-l3-q2",
+      "type": "fill_blank",
+      "prompt": "Which measure word counts the people in a family?",
+      "phrase": "",
+      "sentence": "我家有五 ___ 人。",
+      "missingWord": "口",
+      "options": [
+        "口",
+        "只",
+        "张",
+        "本"
+      ],
+      "correctAnswer": "口",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "我家有五口人 = there are five people in my family. 口 (mouth) is used only for counting family members; 个 is the general measure word."
+    },
+    {
+      "id": "zh-u1-l3-q3",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'She is our Chinese teacher.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "她是我们的中文老师。",
+      "tokens": [
+        "她",
+        "是",
+        "我们的",
+        "中文",
+        "老师。"
+      ],
+      "correctTokens": [
+        "她",
+        "是",
+        "我们的",
+        "中文",
+        "老师。"
+      ],
+      "pairs": [],
+      "explanation": "Subject + 是 + description: 她是我们的中文老师."
+    },
+    {
+      "id": "zh-u1-l3-q4",
+      "type": "matching",
+      "prompt": "Match each pair of family words with its meaning:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "爸爸 (Bàba) / 妈妈 (Māma)",
+          "english": "Father / Mother"
+        },
+        {
+          "native": "哥哥 (Gēge) / 弟弟 (Dìdi)",
+          "english": "Elder Brother / Younger Brother"
+        },
+        {
+          "native": "姐姐 (Jiějie) / 妹妹 (Mèimei)",
+          "english": "Elder Sister / Younger Sister"
+        },
+        {
+          "native": "爷爷 (Yéye) / 奶奶 (Nǎinai)",
+          "english": "Paternal Grandfather / Grandmother"
+        }
+      ],
+      "explanation": "Chinese has separate words for older and younger siblings: 哥哥 (older brother), 弟弟 (younger brother), 姐姐 (older sister), 妹妹 (younger sister)."
+    },
+    {
+      "id": "zh-u1-l3-q5",
+      "type": "multiple_choice",
+      "prompt": "How do you ask 'What nationality are you?'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "你是哪国人？",
+        "你是谁？",
+        "你住在哪儿？",
+        "你会说中文吗？"
+      ],
+      "correctAnswer": "你是哪国人？",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "哪国人 = which-country person. Answer with country + 人: 我是英国人 (I am British)."
+    },
+    {
+      "id": "zh-u1-l3-q6",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "我不是学生，我 ___ 医生。",
+      "missingWord": "是",
+      "options": [
+        "是",
+        "在",
+        "有",
+        "去"
+      ],
+      "correctAnswer": "是",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "我不是学生，我是医生 = I am not a student, I am a doctor. The negative of 是 is 不是."
+    },
+    {
+      "id": "zh-u1-l3-q7",
+      "type": "audio_listen",
+      "prompt": "Listen. What is the speaker's brother's job?",
+      "phrase": "这是我哥哥，他是一名大学教授。",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "University professor",
+        "Secondary-school teacher",
+        "Hospital doctor",
+        "University student"
+      ],
+      "correctAnswer": "University professor",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "大学教授 (dàxué jiàoshòu) = university professor. 大学生 would be a university student."
+    },
+    {
+      "id": "zh-u1-l3-q8",
+      "type": "multiple_choice",
+      "prompt": "When can you leave out 的 ('s / of)?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Before close family and your own group: 我妈妈, 我们学校",
+        "Never: 的 is always required",
+        "Only with plural subjects",
+        "Only after adjectives"
+      ],
+      "correctAnswer": "Before close family and your own group: 我妈妈, 我们学校",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "的 shows possession (我的书 = my book), but with family members and close groups it is usually dropped: 我妈妈 (my mum)."
+    }
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "language": "portuguese",
+  "unit": "pt-unit-3",
+  "order": 2,
+  "id": "pt-u1-l12",
+  "title": "Lesson 3.2: O Recibo de Vencimento",
+  "description": "Cálculo do salário ilíquido vs. líquido, descontos para a Segurança Social (TSU 11%), retenção na fonte de IRS e subsídio de alimentação.",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "pt-u3-l2-q1",
+      "type": "multiple_choice",
+      "prompt": "Qual é a taxa percentual de desconto obrigatório para a Segurança Social que é deduzida diretamente do salário do trabalhador por conta de outrem?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "11%",
+        "23,75%",
+        "6%",
+        "25%"
+      ],
+      "correctAnswer": "11%",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "O trabalhador desconta 11% do salário para a Segurança Social; a entidade empregadora paga mais 23,75% (a TSU total é 34,75%)."
+    },
+    {
+      "id": "pt-u3-l2-q2",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "O vencimento ___ é o valor total antes dos descontos de IRS e Segurança Social.",
+      "missingWord": "ilíquido",
+      "options": [
+        "ilíquido",
+        "líquido",
+        "mínimo",
+        "anual"
+      ],
+      "correctAnswer": "ilíquido",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Vencimento ilíquido (bruto) = antes dos descontos; vencimento líquido = o que entra na conta depois dos descontos."
+    },
+    {
+      "id": "pt-u3-l2-q3",
+      "type": "scramble",
+      "prompt": "Ordene os elementos do cálculo da remuneração disponível:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "O",
+        "salário",
+        "líquido",
+        "é",
+        "depositado",
+        "por",
+        "transferência",
+        "bancária."
+      ],
+      "correctTokens": [
+        "O",
+        "salário",
+        "líquido",
+        "é",
+        "depositado",
+        "por",
+        "transferência",
+        "bancária."
+      ],
+      "pairs": [],
+      "explanation": "A empresa é obrigada a pagar a retribuição por transferência para o IBAN indicado pelo trabalhador."
+    },
+    {
+      "id": "pt-u3-l2-q4",
+      "type": "matching",
+      "prompt": "Associe as rubricas do recibo de ordenado às respetivas descrições financeiras:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Vencimento base",
+          "english": "Retribuição nuclear mensal"
+        },
+        {
+          "native": "Subsídio de refeição / alimentação",
+          "english": "Compensação diária paga por cada dia de trabalho efetivo"
+        },
+        {
+          "native": "Retenção na fonte de IRS",
+          "english": "Adiantamento do imposto sobre rendimento retido pelo patrão"
+        },
+        {
+          "native": "Taxa Social Única (11%)",
+          "english": "Quota do trabalhador para pensões, doença e desemprego"
+        }
+      ],
+      "explanation": "Num recibo de vencimento, o vencimento base e o subsídio de refeição somam-se; a retenção de IRS e os 11% da Segurança Social descontam-se."
+    },
+    {
+      "id": "pt-u3-l2-q5",
+      "type": "multiple_choice",
+      "prompt": "Em Portugal, a quantos subsídios extraordinários anuais têm direito os trabalhadores por conta de outrem (regime geral de 14 meses)?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Dois: o Subsídio de Férias e o Subsídio de Natal",
+        "Um: apenas o Subsídio de Natal",
+        "Três: Férias, Natal e Páscoa",
+        "Nenhum: os subsídios são opcionais para a empresa"
+      ],
+      "correctAnswer": "Dois: o Subsídio de Férias e o Subsídio de Natal",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Em Portugal recebem-se 14 pagamentos por ano: 12 salários mais o subsídio de férias e o subsídio de Natal (por vezes pagos em duodécimos)."
+    },
+    {
+      "id": "pt-u3-l2-q6",
+      "type": "audio_listen",
+      "prompt": "Ouça a explicação do contabilista sobre o cartão de refeição:",
+      "phrase": "Se o subsídio de alimentação for pago em cartão eletrónico de refeição, o valor fica isento de IRS e Segurança Social até ao limite legal diário fixado em Diário da República.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Pago em cartão de refeição, o subsídio tem um limite de isenção mais alto do que pago em dinheiro",
+        "Pago em cartão de refeição, o subsídio paga sempre IRS",
+        "O subsídio de refeição só pode ser pago em dinheiro",
+        "O cartão de refeição substitui o salário base"
+      ],
+      "correctAnswer": "Pago em cartão de refeição, o subsídio tem um limite de isenção mais alto do que pago em dinheiro",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "O limite diário isento de IRS e Segurança Social é maior quando o subsídio é pago em cartão ou vales de refeição do que em numerário."
+    },
+    {
+      "id": "pt-u3-l2-q7",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "No recibo de vencimento, o montante total auferido em duodécimos ___ o valor mensal dos subsídios diluídos.",
+      "missingWord": "inclui",
+      "options": [
+        "inclui",
+        "exclui",
+        "retira",
+        "deve"
+      ],
+      "correctAnswer": "inclui",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "O pagamento em 'duodécimos' significa que os subsídios de férias e Natal são pagos parcelados a cada mês."
+    },
+    {
+      "id": "pt-u3-l2-q8",
+      "type": "matching",
+      "prompt": "Ligue os conceitos fiscais aos seus impactos no recibo de vencimento:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Tabela de retenção de IRS",
+          "english": "Varia consoante o número de dependentes e estado civil"
+        },
+        {
+          "native": "Subsídio de turno",
+          "english": "Acréscimo compensatório por horários rotativos"
+        },
+        {
+          "native": "Horas noturnas (22h às 07h)",
+          "english": "Majoração salarial de 25%"
+        },
+        {
+          "native": "Isenção de horário de trabalho (IHT)",
+          "english": "Suplemento para cargos sem controlo de picagem de ponto"
+        }
+      ],
+      "explanation": "O IRS retido depende do agregado familiar; os turnos e as horas noturnas (22h–7h, mais 25%) aumentam o salário; a isenção de horário paga um suplemento."
+    }
+  ]
+}

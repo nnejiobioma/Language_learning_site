@@ -1,0 +1,460 @@
+{
+  "language": "hausa",
+  "unit": "ha-unit-9",
+  "order": 1,
+  "id": "ha-u9-l1",
+  "title": "Lesson 1: Lokuta da Hadin Jumla (Tenses, Aspects & Conjunctions)",
+  "description": "Master the aspectual markers in Hausa (progressive yana/tana, future zai/za ta, perfective ya/ta) and narrative conjunctions.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "ha-u9-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "Which marker indicates the continuous (progressive) aspect for a 3rd person masculine subject ('he is doing')?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Yana",
+        "Zai",
+        "Ya",
+        "Ya kan"
+      ],
+      "correctAnswer": "Yana",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Yana' denotes progressive/continuous aspect for 3rd person masculine ('Yana tafiya' = He is walking)."
+    },
+    {
+      "id": "ha-u9-l1-q2",
+      "type": "matching",
+      "prompt": "Match the 3rd person masculine aspectual pronoun markers:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Yana karatu",
+          "english": "He is reading (Continuous)"
+        },
+        {
+          "native": "Ya karanta",
+          "english": "He read / has read (Completive / Perfective)"
+        },
+        {
+          "native": "Zai karanta",
+          "english": "He will read (Future I)"
+        },
+        {
+          "native": "Ya kan karanta",
+          "english": "He usually reads (Habitual)"
+        }
+      ],
+      "explanation": "yana (is doing), ya (did), zai (will do), yakan (usually does): the marker before the verb shows the aspect."
+    },
+    {
+      "id": "ha-u9-l1-q3",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "To express the future for a female subject ('She will come tomorrow'), you say: '___ zo gobe'.",
+      "missingWord": "Za ta",
+      "options": [
+        "Za ta",
+        "Tana",
+        "Ta",
+        "Za su"
+      ],
+      "correctAnswer": "Za ta",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Za ta' is the future aspect marker for 3rd person feminine singular."
+    },
+    {
+      "id": "ha-u9-l1-q4",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'They went to school in the morning.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Sun",
+        "tafi",
+        "makaranta",
+        "da",
+        "safe"
+      ],
+      "correctTokens": [
+        "Sun",
+        "tafi",
+        "makaranta",
+        "da",
+        "safe"
+      ],
+      "pairs": [],
+      "explanation": "Sun = they (completed), tafi = went, makaranta = school, da safe = in the morning."
+    },
+    {
+      "id": "ha-u9-l1-q5",
+      "type": "audio_listen",
+      "prompt": "Listen to the complex statement. What does the conjunction 'amma' express?",
+      "phrase": "Ina aiki a asibiti amma ina zaune a gida",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Contrast / 'But'",
+        "Addition / 'And'",
+        "Reason / 'Because'",
+        "Condition / 'If'"
+      ],
+      "correctAnswer": "Contrast / 'But'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Amma' means 'but' and introduces a contrasting clause."
+    },
+    {
+      "id": "ha-u9-l1-q6",
+      "type": "multiple_choice",
+      "prompt": "Which conjunction means 'because' or 'in order that' in Hausa?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Domin / Saboda",
+        "Kuma",
+        "Amma",
+        "Kafin"
+      ],
+      "correctAnswer": "Domin / Saboda",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Domin' and 'Saboda' both mean 'because / in order to'."
+    },
+    {
+      "id": "ha-u9-l1-q7",
+      "type": "matching",
+      "prompt": "Match Hausa coordinating and subordinating conjunctions:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Kuma",
+          "english": "And / also"
+        },
+        {
+          "native": "Amma",
+          "english": "But / however"
+        },
+        {
+          "native": "Domin / Don",
+          "english": "Because / so that"
+        },
+        {
+          "native": "Kafin",
+          "english": "Before"
+        }
+      ],
+      "explanation": "kuma (and), amma (but), domin / don (because, so that), kafin (before)."
+    },
+    {
+      "id": "ha-u9-l1-q8",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "To say 'After we ate, we slept', you say: '___ mun ci abinci, muka kwanta'.",
+      "missingWord": "Bayan",
+      "options": [
+        "Bayan",
+        "Kafin",
+        "Domin",
+        "Amma"
+      ],
+      "correctAnswer": "Bayan",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Bayan' means 'after' in narrative sequencing."
+    },
+    {
+      "id": "ha-u9-l1-q9",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'I will go home because I am tired.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Zan",
+        "tafi",
+        "gida",
+        "saboda",
+        "na",
+        "gaji"
+      ],
+      "correctTokens": [
+        "Zan",
+        "tafi",
+        "gida",
+        "saboda",
+        "na",
+        "gaji"
+      ],
+      "pairs": [],
+      "explanation": "Zan = I will, tafi gida = go home, saboda = because, na gaji = I am tired."
+    },
+    {
+      "id": "ha-u9-l1-q10",
+      "type": "multiple_choice",
+      "prompt": "What is the negative completive particle in Hausa (e.g., 'He did not go')?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Ba ya tafi ba",
+        "Bai tafi ba",
+        "Ba zai tafi ba",
+        "Kada ya tafi"
+      ],
+      "correctAnswer": "Bai tafi ba",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Bai ... ba' is the discontinuous negative completive/past marker for 3rd person masculine."
+    },
+    {
+      "id": "ha-u9-l1-q11",
+      "type": "audio_listen",
+      "prompt": "Listen to the sentence. What tense/aspect and polarity is expressed?",
+      "phrase": "Ba za su zo ba gobe",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Negative future ('They will not come tomorrow')",
+        "Positive past ('They came yesterday')",
+        "Present continuous ('They are coming')",
+        "Past habitual ('They used to come')"
+      ],
+      "correctAnswer": "Negative future ('They will not come tomorrow')",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ba za su ... ba' indicates negative future: 'They will not come tomorrow'."
+    },
+    {
+      "id": "ha-u9-l1-q12",
+      "type": "matching",
+      "prompt": "Match negative aspect markers:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Ba na so",
+          "english": "I do not want / like (Neg. Continuous/State)"
+        },
+        {
+          "native": "Ban sani ba",
+          "english": "I did not know / do not know (Neg. Completive)"
+        },
+        {
+          "native": "Ba zan je ba",
+          "english": "I will not go (Neg. Future)"
+        },
+        {
+          "native": "Kada ka yi",
+          "english": "Do not do it! (Negative Imperative)"
+        }
+      ],
+      "explanation": "ba na… (not doing), ban… ba (did not), ba zan… ba (will not), kada (don’t!)."
+    },
+    {
+      "id": "ha-u9-l1-q13",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "In storytelling, 'sun' (they did) changes form: 'Sai ___ tafi kasuwa' (then they went to market).",
+      "missingWord": "suka",
+      "options": [
+        "suka",
+        "sun",
+        "suna",
+        "za su"
+      ],
+      "correctAnswer": "suka",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "In narrative and relative clauses mun, kun, sun become muka, kuka, suka. Singular forms (na, ka, ya, ta) stay the same."
+    },
+    {
+      "id": "ha-u9-l1-q14",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'Ali is writing a letter.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Ali",
+        "yana",
+        "rubuta",
+        "wasika"
+      ],
+      "correctTokens": [
+        "Ali",
+        "yana",
+        "rubuta",
+        "wasika"
+      ],
+      "pairs": [],
+      "explanation": "Ali yana = Ali is, rubuta = writing, wasiƙa = letter."
+    },
+    {
+      "id": "ha-u9-l1-q15",
+      "type": "multiple_choice",
+      "prompt": "What does 'Har yanzu' mean in time reference?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Still / Up until now / Yet",
+        "Long ago",
+        "Tomorrow morning",
+        "Never again"
+      ],
+      "correctAnswer": "Still / Up until now / Yet",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Har yanzu' means 'still' or 'even now'."
+    },
+    {
+      "id": "ha-u9-l1-q16",
+      "type": "audio_listen",
+      "prompt": "Listen to the temporal sentence. What does it mean?",
+      "phrase": "Lokacin da na isa gida, ruwa ya dauke",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "When I arrived home, the rain had stopped",
+        "When I left home, the sun was shining",
+        "Before I reached home, rain was pouring",
+        "I stayed home until the rain started"
+      ],
+      "correctAnswer": "When I arrived home, the rain had stopped",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Lokacin da...' = When / At the time that; 'ruwa ya dauke' = the rain stopped."
+    },
+    {
+      "id": "ha-u9-l1-q17",
+      "type": "multiple_choice",
+      "prompt": "How do you say 'We will learn together' in Hausa?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Za mu koya tare",
+        "Mun koya tare",
+        "Muna koya jiya",
+        "Ba za mu koya ba"
+      ],
+      "correctAnswer": "Za mu koya tare",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Za mu' = we will; 'koya tare' = learn together."
+    },
+    {
+      "id": "ha-u9-l1-q18",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "To express habitual action ('Birds fly in the sky'), Hausa uses the habitual aspect: 'Tsuntsaye ___ tashi a sama'.",
+      "missingWord": "kan",
+      "options": [
+        "kan",
+        "za",
+        "ba",
+        "amma"
+      ],
+      "correctAnswer": "kan",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Su kan' or 'kan' expresses the habitual aspect (tend to / customarily do)."
+    },
+    {
+      "id": "ha-u9-l1-q19",
+      "type": "multiple_choice",
+      "prompt": "What does 'Tun da' indicate in a narrative sentence?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Since / Ever since",
+        "Later on",
+        "Immediately after",
+        "Without delay"
+      ],
+      "correctAnswer": "Since / Ever since",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Tun da' signifies 'since' (e.g. 'Tun da safe' = since morning)."
+    },
+    {
+      "id": "ha-u9-l1-q20",
+      "type": "matching",
+      "prompt": "Match time clauses with logical transitions:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Tun da safe",
+          "english": "Ever since morning"
+        },
+        {
+          "native": "Daga baya",
+          "english": "Later on / Afterwards"
+        },
+        {
+          "native": "A karshe",
+          "english": "Finally / In the end"
+        },
+        {
+          "native": "A halin yanzu",
+          "english": "Currently / At present"
+        }
+      ],
+      "explanation": "tun da safe (since morning), daga baya (afterwards), a ƙarshe (finally), a halin yanzu (at present)."
+    }
+  ]
+}

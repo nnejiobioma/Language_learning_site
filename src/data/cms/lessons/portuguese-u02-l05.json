@@ -1,0 +1,202 @@
+{
+  "language": "portuguese",
+  "unit": "pt-unit-1",
+  "order": 5,
+  "id": "pt-u1-l5",
+  "title": "Lesson 1.5: Revisão Prática (Review)",
+  "description": "Review: filling in health, tax and official forms on your own.",
+  "xp": 30,
+  "questions": [
+    {
+      "id": "pt-u1-l5-q1",
+      "type": "multiple_choice",
+      "prompt": "On an official form, what does 'Morada de Domicílio Fiscal' mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Your official address registered with the tax office",
+        "The address of your employer",
+        "Your email address",
+        "Your address in your home country"
+      ],
+      "correctAnswer": "Your official address registered with the tax office",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Domicílio fiscal' is your official address for the tax office. Official letters are sent there, so keep it up to date."
+    },
+    {
+      "id": "pt-u1-l5-q2",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "No campo 'Código Postal', o formato numérico em Portugal é constituído por ___ dígitos (exemplo: 1000-001).",
+      "missingWord": "sete",
+      "options": [
+        "sete",
+        "cinco",
+        "seis",
+        "oito"
+      ],
+      "correctAnswer": "sete",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Portuguese postcodes have 4 + 3 digits, seven in total: 1000-001 Lisboa."
+    },
+    {
+      "id": "pt-u1-l5-q3",
+      "type": "scramble",
+      "prompt": "Put the words in order: ‘I declare on my honour that the information is true.’",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Declaro",
+        "por",
+        "minha",
+        "honra",
+        "que",
+        "as",
+        "informações",
+        "são",
+        "verdadeiras."
+      ],
+      "correctTokens": [
+        "Declaro",
+        "por",
+        "minha",
+        "honra",
+        "que",
+        "as",
+        "informações",
+        "são",
+        "verdadeiras."
+      ],
+      "pairs": [],
+      "explanation": "'Declaro por minha honra que as informações são verdadeiras.' This sentence appears at the end of many official forms."
+    },
+    {
+      "id": "pt-u1-l5-q4",
+      "type": "matching",
+      "prompt": "Match each section of a health form with what you write there:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Alergias conhecidas",
+          "english": "Known allergies (e.g. penicillin)"
+        },
+        {
+          "native": "Contacto de emergência",
+          "english": "A relative and their phone number"
+        },
+        {
+          "native": "Médico de família",
+          "english": "Your assigned family doctor"
+        },
+        {
+          "native": "Isenção de taxa moderadora",
+          "english": "Exemption from health fees"
+        }
+      ],
+      "explanation": "Most visits to the SNS are now free, but forms still ask about fee exemptions (isenção)."
+    },
+    {
+      "id": "pt-u1-l5-q5",
+      "type": "multiple_choice",
+      "prompt": "What can you do with the 'Chave Móvel Digital' (CMD)?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Log in securely and sign documents on official websites",
+        "Pay for public transport",
+        "Unlock Wi-Fi at airports",
+        "Use it as a bank card"
+      ],
+      "correctAnswer": "Log in securely and sign documents on official websites",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "The Chave Móvel Digital links your phone to your ID or residence card. You can use it to log in to public portals and sign documents digitally."
+    },
+    {
+      "id": "pt-u1-l5-q6",
+      "type": "audio_listen",
+      "prompt": "Listen. What happened at the health centre?",
+      "phrase": "O seu registo no Centro de Saúde foi concluído com sucesso. Guarde o comprovativo carimbado com o seu número provisório de utente.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "The registration is complete and they have a stamped receipt",
+        "The registration was refused",
+        "They must come back in six months",
+        "They must pay a fine"
+      ],
+      "correctAnswer": "The registration is complete and they have a stamped receipt",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'O seu registo… foi concluído com sucesso. Guarde o comprovativo carimbado' = your registration is complete; keep the stamped receipt."
+    },
+    {
+      "id": "pt-u1-l5-q7",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Para validar a submissão do formulário, deve assinar no campo reservado à ___ do requerente.",
+      "missingWord": "assinatura",
+      "options": [
+        "assinatura",
+        "morada",
+        "nacionalidade",
+        "profissão"
+      ],
+      "correctAnswer": "assinatura",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'A assinatura' = signature. A form is only valid when it is signed."
+    },
+    {
+      "id": "pt-u1-l5-q8",
+      "type": "matching",
+      "prompt": "Match each document with how long you should keep it:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Declaração de IRS submetida",
+          "english": "Guardar durante 4 a 5 anos"
+        },
+        {
+          "native": "Comprovativo de renda",
+          "english": "Guardar durante o período contratual"
+        },
+        {
+          "native": "Título de Residência / Cartão",
+          "english": "Renovar antes da data de caducidade"
+        },
+        {
+          "native": "Faturas de eletricidade pagas",
+          "english": "Conservar por um período mínimo de 6 meses"
+        }
+      ],
+      "explanation": "Keep tax returns for at least 4 years (the tax office can check them). Renew residence cards before they expire."
+    }
+  ]
+}

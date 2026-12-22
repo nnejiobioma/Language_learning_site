@@ -1,0 +1,456 @@
+{
+  "language": "igbo",
+  "unit": "ig-unit-5",
+  "order": 1,
+  "id": "ig-u5-l1",
+  "title": "Lesson 1: Ngwaa Ndị Dị Mkpa na Iwu Ahịrịokwu (Action Verbs & SVO Sentences)",
+  "description": "Master root action verbs, conjugate simple present actions, structure basic SVO declarative sentences, and issue polite commands.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "ig-u5-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "What is the Igbo verb root for 'to come'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Bịa",
+        "Gaa",
+        "Rie",
+        "Mụọ"
+      ],
+      "correctAnswer": "Bịa",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Bịa' means come; 'Gaa' means go."
+    },
+    {
+      "id": "ig-u5-l1-q2",
+      "type": "matching",
+      "prompt": "Match basic Igbo verb roots with English actions:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Bịa",
+          "english": "To come"
+        },
+        {
+          "native": "Gaa",
+          "english": "To go"
+        },
+        {
+          "native": "Rie",
+          "english": "To eat"
+        },
+        {
+          "native": "Ṅụọ",
+          "english": "To drink"
+        }
+      ],
+      "explanation": "bịa (come), gaa (go), rie (eat), ṅụọ (drink)."
+    },
+    {
+      "id": "ig-u5-l1-q3",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "To command someone 'Come here!', you say: 'Bịa ebe ___!'.",
+      "missingWord": "a",
+      "options": [
+        "a",
+        "ahụ",
+        "ebe",
+        "nọ"
+      ],
+      "correctAnswer": "a",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ebe a' means here; 'Bịa ebe a!' = Come here!"
+    },
+    {
+      "id": "ig-u5-l1-q4",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'Ada is eating food now.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Ada",
+        "na-eri",
+        "nri",
+        "ugbu",
+        "a"
+      ],
+      "correctTokens": [
+        "Ada",
+        "na-eri",
+        "nri",
+        "ugbu",
+        "a"
+      ],
+      "pairs": [],
+      "explanation": "Na- + verb = is doing; ugbu a = now."
+    },
+    {
+      "id": "ig-u5-l1-q5",
+      "type": "audio_listen",
+      "prompt": "Listen to the command. What does 'Gaa n'ụlọ gị' mean?",
+      "phrase": "Gaa n'ụlọ gị",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Go to your house",
+        "Come inside the house",
+        "Sit down in your seat",
+        "Look at the window"
+      ],
+      "correctAnswer": "Go to your house",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Gaa' = go; 'n'ụlọ gị' = to your house."
+    },
+    {
+      "id": "ig-u5-l1-q6",
+      "type": "multiple_choice",
+      "prompt": "What does the auxiliary verb marker 'na-' indicate when attached to a verb (e.g., 'na-ede')?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Ongoing continuous action (Present progressive)",
+        "Completed past action",
+        "Future action",
+        "Negative command"
+      ],
+      "correctAnswer": "Ongoing continuous action (Present progressive)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Na-' marks progressive/continuous aspect in Igbo (na-ede = writing, na-agụ = reading)."
+    },
+    {
+      "id": "ig-u5-l1-q7",
+      "type": "matching",
+      "prompt": "Match educational action verbs:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Mụọ",
+          "english": "To learn"
+        },
+        {
+          "native": "Kụzie",
+          "english": "To teach"
+        },
+        {
+          "native": "Gụọ",
+          "english": "To read / count"
+        },
+        {
+          "native": "Dee",
+          "english": "To write"
+        }
+      ],
+      "explanation": "mụọ (learn), kụzie (teach), gụọ (read), dee (write)."
+    },
+    {
+      "id": "ig-u5-l1-q8",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "To say 'I am drinking water', you say: 'M na-aṅụ ___'.",
+      "missingWord": "mmiri",
+      "options": [
+        "mmiri",
+        "nri",
+        "ọkụ",
+        "ite"
+      ],
+      "correctAnswer": "mmiri",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Mmiri' is water; 'na-aṅụ mmiri' = drinking water."
+    },
+    {
+      "id": "ig-u5-l1-q9",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'Chidi is reading a new book.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Chidi",
+        "na-agụ",
+        "akwụkwọ",
+        "ọhụrụ"
+      ],
+      "correctTokens": [
+        "Chidi",
+        "na-agụ",
+        "akwụkwọ",
+        "ọhụrụ"
+      ],
+      "pairs": [],
+      "explanation": "Na-agụ = is reading; ọhụrụ = new."
+    },
+    {
+      "id": "ig-u5-l1-q10",
+      "type": "multiple_choice",
+      "prompt": "What is the standard canonical word order in an Igbo simple declarative sentence?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Subject - Verb - Object (SVO)",
+        "Verb - Subject - Object (VSO)",
+        "Object - Subject - Verb (OSV)",
+        "Subject - Object - Verb (SOV)"
+      ],
+      "correctAnswer": "Subject - Verb - Object (SVO)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Igbo adheres strictly to Subject - Verb - Object (SVO) syntax in declarative statements."
+    },
+    {
+      "id": "ig-u5-l1-q11",
+      "type": "audio_listen",
+      "prompt": "Listen to the instruction. What does 'Nọdụ ala ma gee ntị' command?",
+      "phrase": "Nọdụ ala ma gee ntị",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Sit down and listen attentively",
+        "Stand up and clap hands",
+        "Run quickly outside",
+        "Write in your notebook"
+      ],
+      "correctAnswer": "Sit down and listen attentively",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Nọdụ ala' = sit down; 'ma gee ntị' = and listen."
+    },
+    {
+      "id": "ig-u5-l1-q12",
+      "type": "matching",
+      "prompt": "Match physical movement verbs:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Gbaa ọsọ",
+          "english": "To run"
+        },
+        {
+          "native": "Guzo ọtọ",
+          "english": "To stand up"
+        },
+        {
+          "native": "Nọdụ ala",
+          "english": "To sit down"
+        },
+        {
+          "native": "Kwụsị",
+          "english": "To stop / halt"
+        }
+      ],
+      "explanation": "gbaa ọsọ (run), guzo ọtọ (stand up), nọdụ ala (sit down), kwụsị (stop)."
+    },
+    {
+      "id": "ig-u5-l1-q13",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "To say 'Do not go!', you say: '___!'",
+      "missingWord": "Agala",
+      "options": [
+        "Agala",
+        "Gaa",
+        "Bịa",
+        "Nọrọ"
+      ],
+      "correctAnswer": "Agala",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "A- … -la makes a negative command: gaa (go) → agala (don’t go)."
+    },
+    {
+      "id": "ig-u5-l1-q14",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'Please close your book.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Biko",
+        "mechie",
+        "akwụkwọ",
+        "gị"
+      ],
+      "correctTokens": [
+        "Biko",
+        "mechie",
+        "akwụkwọ",
+        "gị"
+      ],
+      "pairs": [],
+      "explanation": "Mechie = close; akwụkwọ gị = your book."
+    },
+    {
+      "id": "ig-u5-l1-q15",
+      "type": "multiple_choice",
+      "prompt": "What does 'Hụ' mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "To see / to perceive",
+        "To hit",
+        "To burn",
+        "To cook"
+      ],
+      "correctAnswer": "To see / to perceive",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Hụ' means to see or notice (e.g. 'Ahụrụ m ya' = I saw it)."
+    },
+    {
+      "id": "ig-u5-l1-q16",
+      "type": "audio_listen",
+      "prompt": "Listen to the statement. What are we doing?",
+      "phrase": "Anyị na-amụ asụsụ Igbo",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "We are learning the Igbo language",
+        "We are speaking English",
+        "We are dancing traditional dance",
+        "We are cooking dinner"
+      ],
+      "correctAnswer": "We are learning the Igbo language",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Anyị' = we; 'na-amụ' = are learning; 'asụsụ Igbo' = Igbo language."
+    },
+    {
+      "id": "ig-u5-l1-q17",
+      "type": "multiple_choice",
+      "prompt": "What is 'Nyere m aka'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Help me / Assist me (Give me a hand)",
+        "Shake my hand",
+        "Show me the way",
+        "Give me money"
+      ],
+      "correctAnswer": "Help me / Assist me (Give me a hand)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Nyere m aka' literally means 'give me a hand' (help me)."
+    },
+    {
+      "id": "ig-u5-l1-q18",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "When commanding someone to listen, you say: '___ ntị!' (Pay ear).",
+      "missingWord": "Gee",
+      "options": [
+        "Gee",
+        "Rie",
+        "Bịa",
+        "Hụ"
+      ],
+      "correctAnswer": "Gee",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Gee ntị' means listen / pay ear."
+    },
+    {
+      "id": "ig-u5-l1-q19",
+      "type": "multiple_choice",
+      "prompt": "What does 'Ụmụaka na-egwu egwu' mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "The children are playing / dancing",
+        "The children are crying",
+        "The children are sleeping",
+        "The children are eating"
+      ],
+      "correctAnswer": "The children are playing / dancing",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Egwu' = play, music, or dance; 'na-egwu egwu' = playing or dancing."
+    },
+    {
+      "id": "ig-u5-l1-q20",
+      "type": "matching",
+      "prompt": "Match sensory perception verbs in Igbo:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Hụ",
+          "english": "To see"
+        },
+        {
+          "native": "Nụ",
+          "english": "To hear / smell"
+        },
+        {
+          "native": "Metụ",
+          "english": "To touch"
+        },
+        {
+          "native": "Detụ ire",
+          "english": "To taste (touch tongue)"
+        }
+      ],
+      "explanation": "hụ (see), nụ (hear), metụ (touch), detụ ire (taste — touch with the tongue)."
+    }
+  ]
+}

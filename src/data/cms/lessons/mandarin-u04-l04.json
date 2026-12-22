@@ -1,0 +1,186 @@
+{
+  "language": "mandarin",
+  "unit": "zh-unit-4",
+  "order": 4,
+  "id": "zh-u4-l4",
+  "title": "Lesson 4.4: 可能补语与职场谈判协作 (Potential Complements & Workplace Negotiation)",
+  "description": "掌握可能补语（做得了/做不了、听得懂/听不懂、来得及/来不及）及职场沟通、任务排期与解决冲突表达。",
+  "xp": 30,
+  "questions": [
+    {
+      "id": "zh-u4-l4-q1",
+      "type": "multiple_choice",
+      "prompt": "在职场时间节点管理中，表达'距离会议开始还有足够时间，不会迟到'，最常用的可能补语短语是？",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "来得及",
+        "来不及",
+        "回得去",
+        "买得到"
+      ],
+      "correctAnswer": "来得及",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "来得及 = there's still time；来不及 = too late。"
+    },
+    {
+      "id": "zh-u4-l4-q2",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "这个项目工期很紧，仅靠两个人根本做不 ___，必须增加人手。",
+      "missingWord": "完",
+      "options": [
+        "完",
+        "好",
+        "走",
+        "看"
+      ],
+      "correctAnswer": "完",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'做不完'（Cannot finish）为可能补语否定式，表示在客观限制下无法完成既定工作量。"
+    },
+    {
+      "id": "zh-u4-l4-q3",
+      "type": "scramble",
+      "prompt": "连词成句：将词语排列成'只要大家同心协力，困难就一定解决得了'：",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "只要大家同心协力，困难就一定解决得了。",
+      "tokens": [
+        "只要",
+        "大家",
+        "同心协力，",
+        "困难",
+        "就",
+        "一定",
+        "解决得了。"
+      ],
+      "correctTokens": [
+        "只要",
+        "大家",
+        "同心协力，",
+        "困难",
+        "就",
+        "一定",
+        "解决得了。"
+      ],
+      "pairs": [],
+      "explanation": "'解决得了' = 能解决。只要……就……表示条件。"
+    },
+    {
+      "id": "zh-u4-l4-q4",
+      "type": "matching",
+      "prompt": "将下列常用可能补语与对应的职场实际含义进行匹配：",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "吃得消 (Chī de xiāo)",
+          "english": "Able to bear the physical/mental workload (吃得消/吃不消)"
+        },
+        {
+          "native": "合得来 (Hé de lái)",
+          "english": "Get along well with team members (和同事合得来)"
+        },
+        {
+          "native": "靠得住 (Kào de zhù)",
+          "english": "Trustworthy and reliable (这个人工作很靠得住)"
+        },
+        {
+          "native": "顾得上 (Gù de shàng)",
+          "english": "Able to attend to / take care of (太忙了顾不上)"
+        }
+      ],
+      "explanation": "这些可能补语已经成了固定说法：吃得消（受得了）、合得来（相处得好）、靠得住（可靠）、顾得上（有时间照顾）。"
+    },
+    {
+      "id": "zh-u4-l4-q5",
+      "type": "multiple_choice",
+      "prompt": "当'把'字句与可能补语（如'看得完'）相遇时，现代汉语语法有何严格限制？",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "把字句里一般不用可能补语：要说'我能把书看完'",
+        "把字句一定要用可能补语",
+        "两个可以随便组合",
+        "只有否定时才能一起用"
+      ],
+      "correctAnswer": "把字句里一般不用可能补语：要说'我能把书看完'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "不说'我把书看得完'，要说'我能把书看完'。"
+    },
+    {
+      "id": "zh-u4-l4-q6",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "主讲人麦克风声音太小了，坐在最后一排的观众完全听不 ___。",
+      "missingWord": "清",
+      "options": [
+        "清",
+        "去",
+        "开",
+        "起"
+      ],
+      "correctAnswer": "清",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'听不清'（Tīng bu qīng）表示受外界声音阻隔无法清晰辨别话语。"
+    },
+    {
+      "id": "zh-u4-l4-q7",
+      "type": "audio_listen",
+      "prompt": "听语音：发言员工对方案交付给出的进度判断是什么？",
+      "phrase": "张经理，下周二的方案交付，如果今天能敲定设计图纸，我们组绝对赶得出来！",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "如果今天定下图纸，下周二一定能交方案",
+        "即使定下图纸也来不及",
+        "要求推迟到下个月",
+        "设计图纸有大问题"
+      ],
+      "correctAnswer": "如果今天定下图纸，下周二一定能交方案",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'如果今天能敲定设计图纸，我们组绝对赶得出来'。"
+    },
+    {
+      "id": "zh-u4-l4-q8",
+      "type": "multiple_choice",
+      "prompt": "可能补语'看得起 / 看不起'在现代汉语中的特化含义是？",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "尊重某人 / 轻视某人",
+        "视力好 / 视力不好",
+        "买得起票 / 买不起票",
+        "看得完书 / 看不完书"
+      ],
+      "correctAnswer": "尊重某人 / 轻视某人",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "看得起 = to respect；看不起 = to look down on。"
+    }
+  ]
+}

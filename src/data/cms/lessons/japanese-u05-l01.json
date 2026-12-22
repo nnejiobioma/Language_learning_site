@@ -1,0 +1,180 @@
+{
+  "language": "japanese",
+  "unit": "ja-unit-5",
+  "order": 1,
+  "id": "ja-u5-l1",
+  "title": "Lesson 5.1: 評論文・説明文の論理構造 (Expository Text Architecture)",
+  "description": "段落相互の関係性（問題提起・具体例・対比・結論）、形式段落と意味段落、主張の見抜き方。",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "ja-u5-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "現代文・評論文において、筆者が最も伝えたい「主張（テーゼ）」が置かれる典型的な位置として正しいものはどれですか？",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "最後の段落（尾括型）、または最初と最後の両方（双括型）",
+        "具体例の中だけ",
+        "図表の説明の中だけ",
+        "タイトルの中だけ"
+      ],
+      "correctAnswer": "最後の段落（尾括型）、または最初と最後の両方（双括型）",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "評論文の主張は多くの場合、最後に、または最初と最後に書かれます。"
+    },
+    {
+      "id": "ja-u5-l1-q2",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "確かに利便性は高まった。___ 、人と人との直接的な触れ合いは希薄化している。",
+      "missingWord": "しかしながら",
+      "options": [
+        "しかしながら",
+        "したがって",
+        "たとえば",
+        "あるいは"
+      ],
+      "correctAnswer": "しかしながら",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "「確かに〜（譲歩）」の後に自説を展開する際、逆接の接続詞「しかしながら／だが」を置くのが論理の王道です。"
+    },
+    {
+      "id": "ja-u5-l1-q3",
+      "type": "scramble",
+      "prompt": "論理的文章の展開順序として正しい並びを作ってください：",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "問題提起",
+        "具体例の提示",
+        "対比と分析",
+        "結論と展望"
+      ],
+      "correctTokens": [
+        "問題提起",
+        "具体例の提示",
+        "対比と分析",
+        "結論と展望"
+      ],
+      "pairs": [],
+      "explanation": "論理的文章の標準的フローは：1.問題提起 → 2.具体例の提示 → 3.対比・考察 → 4.結論と今後の展望です。"
+    },
+    {
+      "id": "ja-u5-l1-q4",
+      "type": "matching",
+      "prompt": "学術論文や評論文の段落構成要素と役割を結びつけてください：",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "問題提起（もんだいていき）",
+          "english": "Raising the central research question or dilemma"
+        },
+        {
+          "native": "論拠（ろんきょ）",
+          "english": "Empirical reasons, data and backing evidence"
+        },
+        {
+          "native": "反論への配慮（譲歩）",
+          "english": "Acknowledging counter-arguments ('Certainly, but...')"
+        },
+        {
+          "native": "結語（けつご）",
+          "english": "Final synthesis and assertive thesis statement"
+        }
+      ],
+      "explanation": "論理的な文章の部品：問題提起、論拠、反論への配慮（譲歩）、結語。"
+    },
+    {
+      "id": "ja-u5-l1-q5",
+      "type": "audio_listen",
+      "prompt": "学術発表の音声が提示している目的として正しいものを選んでください：",
+      "phrase": "ほんろんぶんでは、ちいきコミュニティのさいせいにむけたぐたいてきなほうさくをていあんする。",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "地域コミュニティを再生するための具体的な方法を提案すること",
+        "地域コミュニティの歴史を説明すること",
+        "他国の失敗を批判すること",
+        "アンケートの結果だけを報告すること"
+      ],
+      "correctAnswer": "地域コミュニティを再生するための具体的な方法を提案すること",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "「本論文では〜方策を提案する」＝この論文の目的。"
+    },
+    {
+      "id": "ja-u5-l1-q6",
+      "type": "multiple_choice",
+      "prompt": "評論文における「具体例」の文脈的役割は何ですか？",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "抽象的な主張をわかりやすくするための補助",
+        "筆者の最も大切な主張そのもの",
+        "話題を変えるための余談",
+        "反対意見の紹介"
+      ],
+      "correctAnswer": "抽象的な主張をわかりやすくするための補助",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "具体例は主張を支えるもの。問題の正解は、具体例ではなく抽象的な主張にあることが多いです。"
+    },
+    {
+      "id": "ja-u5-l1-q7",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "著者は現代文化の変容を、言語の使い方の変化に ___ 論じている。",
+      "missingWord": "着目して",
+      "options": [
+        "着目して",
+        "目指して",
+        "左右して",
+        "反して"
+      ],
+      "correctAnswer": "着目して",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "論理文で分析の焦点や視点を明示する表現は「〜に着目して (focusing on ~ / paying attention to ~)」です。"
+    },
+    {
+      "id": "ja-u5-l1-q8",
+      "type": "audio_listen",
+      "prompt": "学術講義の結びとして話者が述べようとしている内容を選んでください：",
+      "phrase": "いじょうのてんをふまえ、こんごのけんきゅうかだいについてけんとうしたい。",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "これまでの点を踏まえて、今後の研究課題を考えたい",
+        "最初からやり直したい",
+        "研究をすべて取り消したい",
+        "質問は受け付けない"
+      ],
+      "correctAnswer": "これまでの点を踏まえて、今後の研究課題を考えたい",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "「以上の点を踏まえ」＝これまで述べたことを基にして。"
+    }
+  ]
+}

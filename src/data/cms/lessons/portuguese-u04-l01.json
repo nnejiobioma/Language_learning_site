@@ -1,0 +1,198 @@
+{
+  "language": "portuguese",
+  "unit": "pt-unit-3",
+  "order": 1,
+  "id": "pt-u1-l11",
+  "title": "Lesson 3.1: Análise do Contrato de Trabalho",
+  "description": "Tipos de contrato (Sem termo / A termo certo ou incerto), período experimental e voz passiva.",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "pt-u3-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "Qual é a diferença jurídica entre um contrato de trabalho 'A termo certo' e 'Sem termo' em Portugal?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "O contrato a termo tem data de fim; o contrato sem termo é por tempo indeterminado (efetivo)",
+        "O contrato sem termo tem data de fim; o contrato a termo é por tempo indeterminado",
+        "O contrato a termo é só para trabalho a tempo parcial",
+        "O contrato sem termo não tem período experimental"
+      ],
+      "correctAnswer": "O contrato a termo tem data de fim; o contrato sem termo é por tempo indeterminado (efetivo)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "O contrato 'sem termo' é permanente ('ficar efetivo'); o contrato 'a termo certo' acaba na data acordada e o 'a termo incerto' acaba quando termina a tarefa."
+    },
+    {
+      "id": "pt-u3-l1-q2",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "O trabalhador ___ contratado pela empresa de engenharia após o período experimental.",
+      "missingWord": "foi",
+      "options": [
+        "foi",
+        "esteve",
+        "teve",
+        "havia"
+      ],
+      "correctAnswer": "foi",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Voz passiva no passado com o verbo ser: o trabalhador 'foi contratado'."
+    },
+    {
+      "id": "pt-u3-l1-q3",
+      "type": "scramble",
+      "prompt": "Ordene os termos relativos ao período experimental inicial do contrato:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "O",
+        "período",
+        "experimental",
+        "permite",
+        "avaliar",
+        "o",
+        "desempenho."
+      ],
+      "correctTokens": [
+        "O",
+        "período",
+        "experimental",
+        "permite",
+        "avaliar",
+        "o",
+        "desempenho."
+      ],
+      "pairs": [],
+      "explanation": "O período experimental destina-se à mútua adaptação e avaliação de competências de parte a parte."
+    },
+    {
+      "id": "pt-u3-l1-q4",
+      "type": "matching",
+      "prompt": "Associe as cláusulas contratuais essenciais às suas definições:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Retribuição base",
+          "english": "Valor salarial ilíquido acordado por mês de trabalho"
+        },
+        {
+          "native": "Local de trabalho",
+          "english": "Instalações onde o trabalhador desempenha funções"
+        },
+        {
+          "native": "Período experimental",
+          "english": "Tempo inicial em que qualquer das partes pode rescindir sem indemnização"
+        },
+        {
+          "native": "Cláusula de confidencialidade",
+          "english": "Dever de guardar segredo sobre dados e clientes da entidade patronal"
+        }
+      ],
+      "explanation": "Estas quatro cláusulas aparecem em quase todos os contratos: quanto se ganha (ilíquido), onde se trabalha, o período de experiência e o dever de sigilo."
+    },
+    {
+      "id": "pt-u3-l1-q5",
+      "type": "multiple_choice",
+      "prompt": "Qual a duração padrão do período experimental num contrato de trabalho sem termo para a generalidade dos trabalhadores?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "90 dias para a generalidade dos trabalhadores (180 a 240 dias para cargos técnicos ou de direção)",
+        "30 dias para todos os trabalhadores",
+        "180 dias para a generalidade dos trabalhadores",
+        "15 dias, apenas nos contratos a termo"
+      ],
+      "correctAnswer": "90 dias para a generalidade dos trabalhadores (180 a 240 dias para cargos técnicos ou de direção)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "O art. 112.º do Código do Trabalho prevê 90 dias para a generalidade dos trabalhadores, 180 dias para cargos complexos ou de confiança e 240 dias para cargos de direção."
+    },
+    {
+      "id": "pt-u3-l1-q6",
+      "type": "audio_listen",
+      "prompt": "Ouça a leitura da cláusula rescisória pelo advogado da empresa:",
+      "phrase": "Em caso de denúncia do contrato pelo trabalhador com mais de dois anos de antiguidade, este obriga-se a cumprir o pré-aviso de sessenta dias.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "O trabalhador com mais de dois anos de casa tem de avisar com 60 dias de antecedência",
+        "O trabalhador com mais de dois anos de casa tem de avisar com 30 dias de antecedência",
+        "A empresa tem de avisar o trabalhador com 60 dias de antecedência",
+        "O trabalhador pode sair sem aviso depois de dois anos"
+      ],
+      "correctAnswer": "O trabalhador com mais de dois anos de casa tem de avisar com 60 dias de antecedência",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "A denúncia pelo trabalhador exige 30 dias de aviso prévio até dois anos de antiguidade e 60 dias a partir daí."
+    },
+    {
+      "id": "pt-u3-l1-q7",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "As horas extraordinárias são ___ com um acréscimo legal sobre a retribuição horária normal.",
+      "missingWord": "pagas",
+      "options": [
+        "pagas",
+        "pago",
+        "pagam",
+        "pagar"
+      ],
+      "correctAnswer": "pagas",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Concordância da forma passiva no particípio: 'as horas extraordinárias são pagas'."
+    },
+    {
+      "id": "pt-u3-l1-q8",
+      "type": "matching",
+      "prompt": "Associe a denominação do contrato à respetiva modalidade de trabalho:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Trabalho a tempo parcial (Part-time)",
+          "english": "Carga horária inferior às 40 horas semanais"
+        },
+        {
+          "native": "Teletrabalho",
+          "english": "Prestação de trabalho com recurso a meios telemáticos a partir do domicílio"
+        },
+        {
+          "native": "Trabalho temporário",
+          "english": "Cedência de colaborador através de agência certificada"
+        },
+        {
+          "native": "Prestação de serviços (Recibos Verdes)",
+          "english": "Trabalhador independente com regime fiscal próprio"
+        }
+      ],
+      "explanation": "Part-time = menos horas; teletrabalho = a partir de casa; trabalho temporário = através de uma agência; 'recibos verdes' = trabalhador independente que passa recibos eletrónicos."
+    }
+  ]
+}

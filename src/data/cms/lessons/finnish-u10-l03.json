@@ -1,0 +1,129 @@
+{
+  "language": "finnish",
+  "unit": "fi-unit-10",
+  "order": 3,
+  "id": "fi-u10-l3",
+  "title": "Lesson 3: Rhetorical Public Speaking & Keynote Delivery",
+  "description": "Craft persuasive speeches, handle media inquiries at press conferences, and deliver academic keynotes.",
+  "xp": 60,
+  "questions": [
+    {
+      "id": "fi-u10-l3-q1",
+      "type": "multiple_choice",
+      "prompt": "What is an impactful Finnish phrase to mark an imperative milestone in a keynote address?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Olemme saapuneet merkittävään käännekohtaan",
+        "Tässä vähän asiaa tästä aiheesta",
+        "No niin, aloitetaanpa",
+        "Kiitos, siinä kaikki"
+      ],
+      "correctAnswer": "Olemme saapuneet merkittävään käännekohtaan",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Merkittävä käännekohta' = a significant turning point."
+    },
+    {
+      "id": "fi-u10-l3-q2",
+      "type": "matching",
+      "prompt": "Match rhetorical oratory phrases:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Arvoisa yleisö",
+          "english": "Honored audience / Distinguished guests"
+        },
+        {
+          "native": "Haluaisin tähdentää",
+          "english": "I would like to emphasize"
+        },
+        {
+          "native": "Kiistaton tosiasia",
+          "english": "An indisputable fact"
+        },
+        {
+          "native": "Kaiken kaikkiaan",
+          "english": "All things considered"
+        }
+      ],
+      "explanation": "arvoisa yleisö (esteemed audience), haluaisin tähdentää (I want to stress), kiistaton tosiasia (undeniable fact), kaiken kaikkiaan (all in all)."
+    },
+    {
+      "id": "fi-u10-l3-q3",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Arvoisat kuulijat, kiitän teitä saamastani ___ (honor/kunnia).",
+      "missingWord": "kunniasta",
+      "options": [
+        "kunniasta",
+        "kunnia",
+        "kunnian",
+        "kunniaa"
+      ],
+      "correctAnswer": "kunniasta",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Kiittää' takes the elative case: 'kiitän kunniasta' (thank you for the honor)."
+    },
+    {
+      "id": "fi-u10-l3-q4",
+      "type": "scramble",
+      "prompt": "Assemble: 'We must face these challenges together with courage'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Meidän",
+        "on",
+        "kohdattava",
+        "nämä",
+        "haasteet",
+        "yhdessä",
+        "rohkeasti"
+      ],
+      "correctTokens": [
+        "Meidän",
+        "on",
+        "kohdattava",
+        "nämä",
+        "haasteet",
+        "yhdessä",
+        "rohkeasti"
+      ],
+      "pairs": [],
+      "explanation": "Passive 1st participle necessity structure: 'on kohdattava'."
+    },
+    {
+      "id": "fi-u10-l3-q5",
+      "type": "audio_listen",
+      "prompt": "Listen to the formal speech line and select what it means:",
+      "phrase": "Sallikaa minun esittää vilpittömät kiitokseni",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Allow me to express my sincere gratitude",
+        "I must decline this request",
+        "Please stop applauding",
+        "I will now introduce our next speaker"
+      ],
+      "correctAnswer": "Allow me to express my sincere gratitude",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Sallikaa minun esittää...' = Allow me to present/express..."
+    }
+  ]
+}

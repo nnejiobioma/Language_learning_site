@@ -1,0 +1,237 @@
+{
+  "language": "finnish",
+  "unit": "fi-unit-9",
+  "order": 5,
+  "id": "fi-u9-review",
+  "title": "Unit 9 Review: Puhekieli, Slang & Dialects Checkpoint",
+  "description": "Checkpoint reviewing marginal Finnish cases (abessiivi/instruktiivi), spoken contractions, regional dialects, and Finnish understatement.",
+  "xp": 50,
+  "questions": [
+    {
+      "id": "fi-u9-rev-q1",
+      "type": "multiple_choice",
+      "prompt": "What does the rare abessive case (-tta/-ttä) express without needing 'ilman'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Absence or lack of something (e.g. rahatta = without money)",
+        "Accompaniment with someone",
+        "The means of doing an action",
+        "Direction towards an object"
+      ],
+      "correctAnswer": "Absence or lack of something (e.g. rahatta = without money)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "The abessive case indicates 'without': 'rahatta' = ilman rahaa."
+    },
+    {
+      "id": "fi-u9-rev-q2",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Todistin tapahtuneen omin ___.",
+      "missingWord": "silmin",
+      "options": [
+        "silmin",
+        "silmät",
+        "silmillä",
+        "silmissä"
+      ],
+      "correctAnswer": "silmin",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Omin silmin' is the instructive plural meaning 'with my own eyes'."
+    },
+    {
+      "id": "fi-u9-rev-q3",
+      "type": "matching",
+      "prompt": "Match standard Finnish (kirjakieli) with spoken contractions (puhekieli):",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Minä olen",
+          "english": "Mä oon"
+        },
+        {
+          "native": "Me menemme",
+          "english": "Me mennään"
+        },
+        {
+          "native": "Yksitoista",
+          "english": "Ykstoist"
+        },
+        {
+          "native": "Televisio",
+          "english": "Telkkari"
+        }
+      ],
+      "explanation": "minä olen → mä oon, me menemme → me mennään, yksitoista → ykstoist, televisio → telkkari."
+    },
+    {
+      "id": "fi-u9-rev-q4",
+      "type": "multiple_choice",
+      "prompt": "In everyday Helsinki slang, what do 'dösä' and 'fillari' mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Bus and bicycle",
+        "Car and train",
+        "Coffee and donut",
+        "Apartment and room"
+      ],
+      "correctAnswer": "Bus and bicycle",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Dösä' is bus (bussi) and 'fillari' is bicycle (polkupyörä)."
+    },
+    {
+      "id": "fi-u9-rev-q5",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'I'm heading home now.' (spoken Finnish)",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Mä",
+        "lähen",
+        "nyt",
+        "himaan",
+        "kotiin"
+      ],
+      "correctTokens": [
+        "Mä",
+        "lähen",
+        "nyt",
+        "himaan"
+      ],
+      "pairs": [],
+      "explanation": "Spoken Finnish: mä = minä, lähen = lähden, himaan = kotiin (slang for 'home')."
+    },
+    {
+      "id": "fi-u9-rev-q6",
+      "type": "audio_listen",
+      "prompt": "Listen to the typical Finnish deadpan evaluation and choose what it culturally conveys:",
+      "phrase": "Ei paha ollenkaan",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "High praise and enthusiastic approval ('Really good / Impressive!')",
+        "Severe dissatisfaction",
+        "Total confusion",
+        "A neutral warning"
+      ],
+      "correctAnswer": "High praise and enthusiastic approval ('Really good / Impressive!')",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "In Finnish culture, litotes/understatement like 'Ei paha' (Not bad at all) conveys hearty praise."
+    },
+    {
+      "id": "fi-u9-rev-q7",
+      "type": "matching",
+      "prompt": "Match regional dialect features with their Finnish regions:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Mie ja sie",
+          "english": "Eastern dialects (Karelia, Savo)"
+        },
+        {
+          "native": "Mää ja sää",
+          "english": "South-western dialect (Turku)"
+        },
+        {
+          "native": "Nääs ja moro",
+          "english": "Tampere area"
+        },
+        {
+          "native": "Spora ja skidi",
+          "english": "Helsinki slang"
+        }
+      ],
+      "explanation": "Each region has typical words: mie/sie in the east, mää/sää in the south-west, nääs and moro in Tampere, Swedish-based slang in Helsinki."
+    },
+    {
+      "id": "fi-u9-rev-q8",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Tota noin, mä en ___ tienny tästä.",
+      "missingWord": "oikein",
+      "options": [
+        "oikein",
+        "hyvin",
+        "paljon",
+        "oikea"
+      ],
+      "correctAnswer": "oikein",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'En oikein tienny' = 'I didn't really know' in casual conversation."
+    },
+    {
+      "id": "fi-u9-rev-q9",
+      "type": "multiple_choice",
+      "prompt": "What does the common conversational filler 'niinku' correspond to in English?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'Like' / 'You know'",
+        "'Therefore'",
+        "'Consequently'",
+        "'Nevertheless'"
+      ],
+      "correctAnswer": "'Like' / 'You know'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Niinku' is the universal spoken filler equivalent to English 'like'."
+    },
+    {
+      "id": "fi-u9-rev-q10",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'Have you seen my phone?' (spoken Finnish)",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Ootsä",
+        "nähny",
+        "mun",
+        "puhelinta?",
+        "sun"
+      ],
+      "correctTokens": [
+        "Ootsä",
+        "nähny",
+        "mun",
+        "puhelinta?"
+      ],
+      "pairs": [],
+      "explanation": "Ootsä = oletko sinä, nähny = nähnyt, mun = minun."
+    }
+  ]
+}

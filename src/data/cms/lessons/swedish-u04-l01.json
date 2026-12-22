@@ -1,0 +1,202 @@
+{
+  "language": "swedish",
+  "unit": "sv-unit-4",
+  "order": 1,
+  "id": "sv-u2-l1",
+  "title": "Lesson 4.1: Ord och berättelser (Words & Stories)",
+  "description": "Compound words, reading a short story, and full stops and question marks.",
+  "xp": 25,
+  "questions": [
+    {
+      "id": "sv-u4-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "How do you write a compound word like 'fotboll' or 'skolbänk'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "As one word, with no space",
+        "With a hyphen: fot-boll",
+        "As two words: fot boll",
+        "With the first word in capitals"
+      ],
+      "correctAnswer": "As one word, with no space",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Swedish compounds are written together. Splitting them can change the meaning: 'sjuksköterska' (nurse) vs 'sjuk sköterska' (a nurse who is ill)."
+    },
+    {
+      "id": "sv-u4-l1-q2",
+      "type": "fill_blank",
+      "prompt": "'Emma found a little red school bag in the playground.' Choose the correct spelling.",
+      "phrase": "",
+      "sentence": "Emma hittade en liten röd ___ på skolgården och gav den till läraren.",
+      "missingWord": "skolväska",
+      "options": [
+        "skolväska",
+        "skol väska",
+        "skolväskor",
+        "väska skol"
+      ],
+      "correctAnswer": "skolväska",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Skolväska (school bag) is one word. 'Skol väska' is a spelling mistake."
+    },
+    {
+      "id": "sv-u4-l1-q3",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'Pelle and Lisa read an exciting book in the library.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Pelle",
+        "och",
+        "Lisa",
+        "läste",
+        "en",
+        "spännande",
+        "bok",
+        "i",
+        "biblioteket."
+      ],
+      "correctTokens": [
+        "Pelle",
+        "och",
+        "Lisa",
+        "läste",
+        "en",
+        "spännande",
+        "bok",
+        "i",
+        "biblioteket."
+      ],
+      "pairs": [],
+      "explanation": "Subject (Pelle och Lisa) + verb (läste) + object (en spännande bok) + place (i biblioteket)."
+    },
+    {
+      "id": "sv-u4-l1-q4",
+      "type": "matching",
+      "prompt": "Match each punctuation mark with its use:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Punkt (.)",
+          "english": "Ends a statement"
+        },
+        {
+          "native": "Frågetecken (?)",
+          "english": "Ends a question"
+        },
+        {
+          "native": "Utropstecken (!)",
+          "english": "Shows a command or strong feeling"
+        },
+        {
+          "native": "Kommatecken (,)",
+          "english": "Makes a pause in a list or between clauses"
+        }
+      ],
+      "explanation": "punkt (.), frågetecken (?), utropstecken (!), kommatecken (,)."
+    },
+    {
+      "id": "sv-u4-l1-q5",
+      "type": "multiple_choice",
+      "prompt": "What is 'den röda tråden' (the red thread) in a story?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "The main storyline that connects the beginning, middle and end",
+        "A red bookmark",
+        "A character who wears red",
+        "The title of the story"
+      ],
+      "correctAnswer": "The main storyline that connects the beginning, middle and end",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Den röda tråden' is the common thread: the logic that holds a text together. Teachers use the phrase a lot."
+    },
+    {
+      "id": "sv-u4-l1-q6",
+      "type": "audio_listen",
+      "prompt": "Listen. What did the children find?",
+      "phrase": "I skogsbacken bakom skolan fann barnen söta blåbär och en liten igelkott.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Blueberries and a little hedgehog",
+        "Blueberries and a little squirrel",
+        "Mushrooms and a little hedgehog",
+        "An old bicycle"
+      ],
+      "correctAnswer": "Blueberries and a little hedgehog",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Fann barnen söta blåbär och en liten igelkott' = the children found sweet blueberries and a little hedgehog."
+    },
+    {
+      "id": "sv-u4-l1-q7",
+      "type": "fill_blank",
+      "prompt": "'When you write a question, you must put a ___ at the end.'",
+      "phrase": "",
+      "sentence": "När du skriver en fråga måste du sätta ett ___ i slutet.",
+      "missingWord": "frågetecken",
+      "options": [
+        "frågetecken",
+        "utropstecken",
+        "kommatecken",
+        "kolon"
+      ],
+      "correctAnswer": "frågetecken",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Frågetecken = question mark."
+    },
+    {
+      "id": "sv-u4-l1-q8",
+      "type": "matching",
+      "prompt": "Match each pair of words with the compound they make:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "sommar + lov",
+          "english": "sommarlov (summer holiday)"
+        },
+        {
+          "native": "sol + glasögon",
+          "english": "solglasögon (sunglasses)"
+        },
+        {
+          "native": "cykel + hjälm",
+          "english": "cykelhjälm (bike helmet)"
+        },
+        {
+          "native": "bok + hylla",
+          "english": "bokhylla (bookcase)"
+        }
+      ],
+      "explanation": "sommar + lov = sommarlov (summer holiday), sol + glasögon = solglasögon (sunglasses), cykel + hjälm = cykelhjälm, bok + hylla = bokhylla."
+    }
+  ]
+}

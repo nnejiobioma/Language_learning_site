@@ -1,0 +1,439 @@
+{
+  "language": "pidgin",
+  "unit": "p-unit-5",
+  "order": 1,
+  "id": "p-u5-l1",
+  "title": "Lesson 1: Future 'Go' & Compound 'Go Don'",
+  "description": "Master the future auxiliary particle 'Go' and the future perfect compound construction 'Go Don' ('will have done').",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "p-u5-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "What auxiliary particle marks future tense ('will' / 'shall') in Nigerian Pidgin?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'Go' (e.g. 'I go come tomorrow')",
+        "'Will' only",
+        "'Shall' only",
+        "'Dey' only"
+      ],
+      "correctAnswer": "'Go' (e.g. 'I go come tomorrow')",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Go' functions as the future tense auxiliary particle in Nigerian Pidgin."
+    },
+    {
+      "id": "p-u5-l1-q2",
+      "type": "multiple_choice",
+      "prompt": "In Nigerian Pidgin (West Africa) proverbial media, what does 'Dey give and you go happy' express?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'Keep giving and you will be happy'",
+        "'Go away and never return'",
+        "'Give your money to the bank'",
+        "'Happiness is difficult to find'"
+      ],
+      "correctAnswer": "'Keep giving and you will be happy'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Proverbial media: 'Dey Give and You Go Happy' pairs continuous giving ('dey give') with future happiness ('you go happy')."
+    },
+    {
+      "id": "p-u5-l1-q3",
+      "type": "multiple_choice",
+      "prompt": "How is the English Future Perfect tense 'I will have eaten by 4 PM' constructed in advanced Nigerian Pidgin?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'By 4 o'clock, I go don chop' (compound auxiliary 'go' + 'don')",
+        "'By 4 o'clock, I go will eat'",
+        "'I go eating have finished by 4 o'clock'",
+        "'4 o'clock shall meet my eating'"
+      ],
+      "correctAnswer": "'By 4 o'clock, I go don chop' (compound auxiliary 'go' + 'don')",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "The combination of 'go' (future) and 'don' (completive) represents future perfect aspect ('will have completed')."
+    },
+    {
+      "id": "p-u5-l1-q4",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: 'Tomorrow morning, we _____ (will go) to market.'",
+      "phrase": "",
+      "sentence": "Tomorrow morning, we ___ (will go) to market.",
+      "missingWord": "go go",
+      "options": [
+        "go go",
+        "dey go",
+        "don go",
+        "never go"
+      ],
+      "correctAnswer": "go go",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'We go go' combines auxiliary future 'go' with the lexical verb 'go' (we will go)."
+    },
+    {
+      "id": "p-u5-l1-q5",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: 'By next year, I _____ (will have built) my house.'",
+      "phrase": "",
+      "sentence": "By next year, I ___ (will have built) my house.",
+      "missingWord": "go don build",
+      "options": [
+        "go don build",
+        "dey build",
+        "don build",
+        "for build"
+      ],
+      "correctAnswer": "go don build",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Go don build' = will have built."
+    },
+    {
+      "id": "p-u5-l1-q6",
+      "type": "multiple_choice",
+      "prompt": "How do you negate future tense in Pidgin ('I will not go')?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'I no go go'",
+        "'I will no go'",
+        "'I not go'",
+        "'No go me'"
+      ],
+      "correctAnswer": "'I no go go'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Negator 'no' precedes future auxiliary 'go': 'I no go go' = I will not go."
+    },
+    {
+      "id": "p-u5-l1-q7",
+      "type": "multiple_choice",
+      "prompt": "What does 'E go better' express in Nigerian popular culture and philosophy?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "An optimistic expression of resilient hope: 'Things will improve / It shall be well'",
+        "Things are getting worse",
+        "A request for more medicine",
+        "A complaint about the weather"
+      ],
+      "correctAnswer": "An optimistic expression of resilient hope: 'Things will improve / It shall be well'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'E go better' is Nigeria's national motto of endurance and optimism."
+    },
+    {
+      "id": "p-u5-l1-q8",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: 'If you study hard, you _____ (will) pass your exam.'",
+      "phrase": "",
+      "sentence": "If you study hard, you ___ (will) pass your exam.",
+      "missingWord": "go",
+      "options": [
+        "go",
+        "don",
+        "bin",
+        "never"
+      ],
+      "correctAnswer": "go",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'You go pass' expresses future consequence."
+    },
+    {
+      "id": "p-u5-l1-q9",
+      "type": "multiple_choice",
+      "prompt": "What does 'By the time you reach there, the meeting go don start' mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "By the time you arrive, the meeting will have already begun",
+        "The meeting will wait for your arrival",
+        "The meeting is cancelled",
+        "You arrived yesterday"
+      ],
+      "correctAnswer": "By the time you arrive, the meeting will have already begun",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Compound future perfect 'go don start' = will have begun."
+    },
+    {
+      "id": "p-u5-l1-q10",
+      "type": "multiple_choice",
+      "prompt": "How do you say 'We will see tomorrow'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "'We go see tomorrow'",
+        "'We are seeing tomorrow'",
+        "'Tomorrow sees us'",
+        "'We don see tomorrow'"
+      ],
+      "correctAnswer": "'We go see tomorrow'",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'We go see tomorrow' is the standard parting farewell."
+    },
+    {
+      "id": "p-u5-l1-q11",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: 'Tomorrow, we ___ start the work early.' (will)",
+      "phrase": "",
+      "sentence": "Tomorrow, we ___ start the work early.",
+      "missingWord": "go",
+      "options": [
+        "go",
+        "don",
+        "never",
+        "bin"
+      ],
+      "correctAnswer": "go",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Go' marks the future: we go start = we will start."
+    },
+    {
+      "id": "p-u5-l1-q12",
+      "type": "multiple_choice",
+      "prompt": "In the sentence 'I go dey call you', what does 'go dey' express?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Future continuous aspect ('I will be calling you continuously')",
+        "Past completed action",
+        "Negative refusal",
+        "Physical walking"
+      ],
+      "correctAnswer": "Future continuous aspect ('I will be calling you continuously')",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Go' (future) + 'dey' (continuous) = future ongoing activity ('will be doing')."
+    },
+    {
+      "id": "p-u5-l1-q13",
+      "type": "multiple_choice",
+      "prompt": "What does 'Nobody go fit stop us' mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "No one will be able to hinder or stop us",
+        "Everyone will stop together",
+        "We have already stopped",
+        "Stopping is forbidden"
+      ],
+      "correctAnswer": "No one will be able to hinder or stop us",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Go fit' = will be able to."
+    },
+    {
+      "id": "p-u5-l1-q14",
+      "type": "fill_blank",
+      "prompt": "Fill in the blank: 'By sunset, the rain _____ (will have stopped).' ",
+      "phrase": "",
+      "sentence": "By sunset, the rain ___ (will have stopped).",
+      "missingWord": "go don stop",
+      "options": [
+        "go don stop",
+        "dey stop",
+        "don stop",
+        "never stop"
+      ],
+      "correctAnswer": "go don stop",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Go don stop' = will have ceased."
+    },
+    {
+      "id": "p-u5-l1-q15",
+      "type": "scramble",
+      "prompt": "Arrange the words to say: 'Give and you will surely be happy.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "happy",
+        "go",
+        "you",
+        "Dey",
+        "give",
+        "and"
+      ],
+      "correctTokens": [
+        "Dey",
+        "give",
+        "and",
+        "you",
+        "go",
+        "happy"
+      ],
+      "pairs": [],
+      "explanation": "Proverbial theme: 'Dey give and you go happy'."
+    },
+    {
+      "id": "p-u5-l1-q16",
+      "type": "scramble",
+      "prompt": "Arrange the words to say: 'By 5 PM, they will have finished the work.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "don",
+        "work",
+        "5",
+        "By",
+        "finish",
+        "go",
+        "PM,",
+        "dem",
+        "the"
+      ],
+      "correctTokens": [
+        "By",
+        "5",
+        "PM,",
+        "dem",
+        "go",
+        "don",
+        "finish",
+        "the",
+        "work"
+      ],
+      "pairs": [],
+      "explanation": "Future perfect ordering: 'dem go don finish the work'."
+    },
+    {
+      "id": "p-u5-l1-q17",
+      "type": "matching",
+      "prompt": "Match the auxiliary combination with its temporal interpretation:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Simple Future (will eat)",
+          "english": "Go chop"
+        },
+        {
+          "native": "Future Continuous (will be eating)",
+          "english": "Go dey chop"
+        },
+        {
+          "native": "Future Perfect (will have eaten)",
+          "english": "Go don chop"
+        },
+        {
+          "native": "Future Negative (will not eat)",
+          "english": "No go chop"
+        }
+      ],
+      "explanation": "Complete paradigm of future aspectual combinations."
+    },
+    {
+      "id": "p-u5-l1-q18",
+      "type": "matching",
+      "prompt": "Match the Pidgin phrase to its English translation:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Things will improve",
+          "english": "E go better"
+        },
+        {
+          "native": "We shall meet another time",
+          "english": "We go meet again"
+        },
+        {
+          "native": "It will rain",
+          "english": "Rain go fall"
+        },
+        {
+          "native": "I will telephone you afterwards",
+          "english": "I go call you later"
+        }
+      ],
+      "explanation": "Everyday expressions featuring 'go'."
+    },
+    {
+      "id": "p-u5-l1-q19",
+      "type": "audio_listen",
+      "prompt": "Listen to the audio text: 'By the time the bus go arrive, we go don pack all our luggage.' What will be finished before the bus arrives?",
+      "phrase": "By the time the bus go arrive, we go don pack all our luggage.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "All the luggage will have been packed",
+        "The bus will leave without luggage",
+        "They will still be looking for their bags",
+        "The bus is broken"
+      ],
+      "correctAnswer": "All the luggage will have been packed",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'We go don pack all our luggage' marks completion before the bus arrives."
+    },
+    {
+      "id": "p-u5-l1-q20",
+      "type": "audio_listen",
+      "prompt": "Listen to the audio text: 'No fear, tomorrow go bring better news.' What comfort is offered?",
+      "phrase": "No fear, tomorrow go bring better news.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Do not fear, tomorrow will bring better tidings",
+        "Tomorrow will bring disaster",
+        "Stay inside the house forever",
+        "News broadcasts are turned off"
+      ],
+      "correctAnswer": "Do not fear, tomorrow will bring better tidings",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Tomorrow go bring better news' asserts confident future hope."
+    }
+  ]
+}

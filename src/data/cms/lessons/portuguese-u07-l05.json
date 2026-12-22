@@ -1,0 +1,200 @@
+{
+  "language": "portuguese",
+  "unit": "pt-unit-6",
+  "order": 5,
+  "id": "pt-u2-l15",
+  "title": "Lesson 6.5: Ensaio de Avaliação Final",
+  "description": "Composição dissertativa avançada e cronometrada segundo a matriz oficial do Ministério da Educação e IAVE (Exame Nacional de Português).",
+  "xp": 30,
+  "questions": [
+    {
+      "id": "pt-u6-l5-q1",
+      "type": "multiple_choice",
+      "prompt": "Como se classifica a oração 'Embora a civilização tecnológica progrida' na frase: 'Embora a civilização tecnológica progrida, o ser humano continua a questionar o sentido da vida'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Oração subordinada adverbial concessiva",
+        "Oração coordenada sindética adversativa",
+        "Oração subordinada substantiva relativa",
+        "Oração subordinada adjetiva explicativa"
+      ],
+      "correctAnswer": "Oração subordinada adverbial concessiva",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Embora' introduz uma oração subordinada adverbial concessiva: admite um facto que contrasta com a oração principal."
+    },
+    {
+      "id": "pt-u6-l5-q2",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "No Grupo de Gramática, a função sintática desempenhada pelo termo 'a Camões' em 'Os portugueses ergueram um monumento a Camões' é de complemento ___.",
+      "missingWord": "indireto",
+      "options": [
+        "indireto",
+        "direto",
+        "agente da passiva",
+        "oblíquo"
+      ],
+      "correctAnswer": "indireto",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "O constituinte preposicionado introduzido por 'a' e substituível pelo pronome 'lhe' ('ergueram-lhe um monumento') é complemento indireto."
+    },
+    {
+      "id": "pt-u6-l5-q3",
+      "type": "scramble",
+      "prompt": "Ordene a síntese conclusiva de elevada maturidade ensaística:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "A",
+        "cultura",
+        "humanista",
+        "constitui",
+        "o",
+        "alicerce",
+        "da",
+        "dignidade."
+      ],
+      "correctTokens": [
+        "A",
+        "cultura",
+        "humanista",
+        "constitui",
+        "o",
+        "alicerce",
+        "da",
+        "dignidade."
+      ],
+      "pairs": [],
+      "explanation": "Remate reflexivo de excelência adequado a provas de nível C1/C2 e acesso ao ensino superior."
+    },
+    {
+      "id": "pt-u6-l5-q4",
+      "type": "matching",
+      "prompt": "Associe as funções sintáticas aos respetivos constituintes frásicos (Dicionário Terminológico / DT):",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Modificador da frase",
+          "english": "Felizmente, todos concluíram a prova a tempo."
+        },
+        {
+          "native": "Predicativo do sujeito",
+          "english": "Fernando Pessoa era um génio universal."
+        },
+        {
+          "native": "Complemento oblíquo",
+          "english": "Os navegadores partiram de Belém rumo ao Índico."
+        },
+        {
+          "native": "Complemento do nome",
+          "english": "A leitura dos Lusíadas é memorável."
+        }
+      ],
+      "explanation": "Modificador da frase ('Felizmente'), predicativo do sujeito ('um génio'), complemento oblíquo ('de Belém') e complemento do nome ('dos Lusíadas')."
+    },
+    {
+      "id": "pt-u6-l5-q5",
+      "type": "multiple_choice",
+      "prompt": "No Exame Nacional, qual a consequência regulamentar caso um candidato copie integralmente um texto não da sua autoria ou consulte cábulas?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "A prova é anulada",
+        "Descontam-se dois valores na nota final",
+        "O aluno recebe um aviso e continua",
+        "A prova é corrigida, mas sem o texto copiado"
+      ],
+      "correctAnswer": "A prova é anulada",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "A fraude num exame nacional leva à anulação da prova."
+    },
+    {
+      "id": "pt-u6-l5-q6",
+      "type": "audio_listen",
+      "prompt": "Ouça a proclamação das pautas de exame na escola secundária:",
+      "phrase": "Informa-se que as pautas definitivas do Exame Nacional de Português foram afixadas no átrio principal. Os alunos admitidos obtiveram a qualificação necessária para a candidatura ao Ensino Superior.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "As pautas foram afixadas e os alunos admitidos podem candidatar-se ao Ensino Superior",
+        "As pautas foram adiadas para a 2.ª fase",
+        "Os alunos têm de repetir o exame na 2.ª fase",
+        "As pautas só estão disponíveis online"
+      ],
+      "correctAnswer": "As pautas foram afixadas e os alunos admitidos podem candidatar-se ao Ensino Superior",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'As pautas definitivas… foram afixadas' e os admitidos podem candidatar-se ao Ensino Superior."
+    },
+    {
+      "id": "pt-u6-l5-q7",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "A aprovação no Exame Nacional de Português abre as portas para o ingresso nas ___ públicas e politécnicos de Portugal.",
+      "missingWord": "universidades",
+      "options": [
+        "universidades",
+        "escolas secundárias",
+        "academias militares",
+        "escolas profissionais"
+      ],
+      "correctAnswer": "universidades",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "O exame de Português é uma das provas de ingresso no Concurso Nacional de Acesso às universidades e politécnicos públicos."
+    },
+    {
+      "id": "pt-u6-l5-q8",
+      "type": "matching",
+      "prompt": "Associe as classificações quantitativas do ensino secundário aos respetivos escalões de mérito (escala 0 a 20 valores):",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "18 a 20 valores",
+          "english": "Excelente / Notável (nota de elite para cursos de alta competitividade)"
+        },
+        {
+          "native": "14 a 17 valores",
+          "english": "Bom a Muito Bom (sólida aprovação com folga académica)"
+        },
+        {
+          "native": "10 a 13 valores",
+          "english": "Suficiente (nota mínima positiva para aprovação e diploma)"
+        },
+        {
+          "native": "0 a 9 valores",
+          "english": "Insuficiente / Reprovado (obriga a recurso na 2.ª fase de exames)"
+        }
+      ],
+      "explanation": "No secundário a escala vai de 0 a 20 valores; 10 é a nota mínima de aprovação."
+    }
+  ]
+}

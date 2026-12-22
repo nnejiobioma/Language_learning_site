@@ -44,21 +44,29 @@ import swedishCms from './cms/curricula/swedish.json';
 import finnishCms from './cms/curricula/finnish.json';
 import igboCms from './cms/curricula/igbo.json';
 import hausaCms from './cms/curricula/hausa.json';
+import { attachLessons } from './courseLessons';
 
-export const CMS_CURRICULA = {
-  spanish: spanishCms,
-  french: frenchCms,
-  german: germanCms,
-  japanese: japaneseCms,
-  mandarin: mandarinCms,
-  pidgin: pidginCms,
-  yoruba: yorubaCms,
-  portuguese: portugueseCms,
-  swedish: swedishCms,
-  finnish: finnishCms,
-  igbo: igboCms,
-  hausa: hausaCms
-};
+// One file per lesson (see courseLessons.js), read at build time.
+const LESSON_FILES = Object.values(
+  import.meta.glob('./cms/lessons/*.json', { eager: true, import: 'default' })
+);
+
+export const CMS_CURRICULA = Object.fromEntries(
+  Object.entries({
+    spanish: spanishCms,
+    french: frenchCms,
+    german: germanCms,
+    japanese: japaneseCms,
+    mandarin: mandarinCms,
+    pidgin: pidginCms,
+    yoruba: yorubaCms,
+    portuguese: portugueseCms,
+    swedish: swedishCms,
+    finnish: finnishCms,
+    igbo: igboCms,
+    hausa: hausaCms
+  }).map(([id, doc]) => [id, attachLessons(doc, LESSON_FILES)])
+);
 
 const RAW_LANGUAGES = {
   spanish: {

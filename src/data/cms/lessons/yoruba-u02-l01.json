@@ -1,0 +1,458 @@
+{
+  "language": "yoruba",
+  "unit": "y-unit-2",
+  "order": 1,
+  "id": "y-u2-l1",
+  "title": "Lesson 1: Ìkíni, Ọ̀wọ̀ àti Ìwà Ọmọlúwàbí (Greetings, Respect & Character)",
+  "description": "Master respectful time-of-day greetings, situational courtesies (ẹ kú iṣẹ́), honorific \"Ẹ\", and physical postures of respect.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "y-u2-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "What is the respectful Yoruba greeting for 'Good morning' addressed to an elder?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Ẹ kú àárọ̀ / Ẹ kárọ̀",
+        "Ẹ káàsán",
+        "Ẹ kúalẹ́",
+        "O dábọ̀"
+      ],
+      "correctAnswer": "Ẹ kú àárọ̀ / Ẹ kárọ̀",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ẹ kú àárọ̀' (shortened as 'Ẹ kárọ̀') is the respectful morning greeting, with 'Ẹ' honoring the senior."
+    },
+    {
+      "id": "y-u2-l1-q2",
+      "type": "matching",
+      "prompt": "Match time-of-day Yoruba greetings with English periods:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Ẹ kú àárọ̀",
+          "english": "Good morning"
+        },
+        {
+          "native": "Ẹ káàsán",
+          "english": "Good afternoon (midday)"
+        },
+        {
+          "native": "Ẹ kú ìrọ̀lẹ́",
+          "english": "Good evening"
+        },
+        {
+          "native": "Ẹ kú alẹ́",
+          "english": "Good night"
+        }
+      ],
+      "explanation": "Ẹ kú + time of day: àárọ̀ (morning), ọ̀sán (afternoon), ìrọ̀lẹ́ (evening), alẹ́ (night). Ẹ is the respectful \"you\"."
+    },
+    {
+      "id": "y-u2-l1-q3",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "The physical gesture of respect where a male prostrates completely on the ground before elders is called '___'.",
+      "missingWord": "Ìdọ̀bálẹ̀",
+      "options": [
+        "Ìdọ̀bálẹ̀",
+        "Ìkúnlẹ̀",
+        "Ìkíni",
+        "Ẹsẹ"
+      ],
+      "correctAnswer": "Ìdọ̀bálẹ̀",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ìdọ̀bálẹ̀' is the quintessential traditional Yoruba gesture of male prostration before elders."
+    },
+    {
+      "id": "y-u2-l1-q4",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'Well done with your work.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Ẹ",
+        "kú",
+        "iṣẹ́",
+        "o"
+      ],
+      "correctTokens": [
+        "Ẹ",
+        "kú",
+        "iṣẹ́",
+        "o"
+      ],
+      "pairs": [],
+      "explanation": "Ẹ kú iṣẹ́ o: greeting someone at work. O at the end adds warmth."
+    },
+    {
+      "id": "y-u2-l1-q5",
+      "type": "audio_listen",
+      "prompt": "Listen to the warm welcome. What does 'Ẹ kú àbọ̀ sí ilé wa' mean?",
+      "phrase": "Ẹ kú àbọ̀ sí ilé wa",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Welcome to our home",
+        "Goodbye, travel safely",
+        "Good morning my brother",
+        "Come and eat our food"
+      ],
+      "correctAnswer": "Welcome to our home",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ẹ kú àbọ̀' = Welcome; 'sí ilé wa' = to our home."
+    },
+    {
+      "id": "y-u2-l1-q6",
+      "type": "multiple_choice",
+      "prompt": "What physical posture of respect is traditionally performed by females when greeting elders in Yoruba culture?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Ìkúnlẹ̀ (Kneeling down on both knees)",
+        "Ìdọ̀bálẹ̀ (Prostrating flat)",
+        "Waving from a distance",
+        "High-fiving"
+      ],
+      "correctAnswer": "Ìkúnlẹ̀ (Kneeling down on both knees)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ìkúnlẹ̀' is the respectful traditional posture of kneeling down performed by females."
+    },
+    {
+      "id": "y-u2-l1-q7",
+      "type": "matching",
+      "prompt": "Match situational greetings in Yoruba with occasions:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Ẹ kú iṣẹ́",
+          "english": "Greeting someone working / Well done"
+        },
+        {
+          "native": "Ẹ kú àbọ̀",
+          "english": "Welcome back from a journey"
+        },
+        {
+          "native": "Ẹ kú ilé",
+          "english": "Greeting those met at home when arriving"
+        },
+        {
+          "native": "Ẹ kú oríire",
+          "english": "Congratulations on a triumph or good fortune"
+        }
+      ],
+      "explanation": "Yoruba has a greeting for almost every situation: work (iṣẹ́), return (àbọ̀), home (ilé), good fortune (oríire)."
+    },
+    {
+      "id": "y-u2-l1-q8",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "When speaking to an elder or person of status, the honorific pronoun '___' must replace the casual 'O'.",
+      "missingWord": "Ẹ",
+      "options": [
+        "Ẹ",
+        "A",
+        "Ó",
+        "Wọ́n"
+      ],
+      "correctAnswer": "Ẹ",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ẹ' is the 2nd person plural pronoun used honorifically to address individual elders with supreme respect."
+    },
+    {
+      "id": "y-u2-l1-q9",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'Thank you very much for the food.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Ẹ",
+        "ṣeé",
+        "púpọ̀",
+        "fún",
+        "oúnjẹ"
+      ],
+      "correctTokens": [
+        "Ẹ",
+        "ṣeé",
+        "púpọ̀",
+        "fún",
+        "oúnjẹ"
+      ],
+      "pairs": [],
+      "explanation": "Ẹ ṣé = thank you (respectful), púpọ̀ = very much, fún oúnjẹ = for the food."
+    },
+    {
+      "id": "y-u2-l1-q10",
+      "type": "multiple_choice",
+      "prompt": "What philosophical concept embodies the ideal Yoruba persona of integrity, honor, benevolence, and humility?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Ọmọlúwàbí",
+        "Ọlọ́rọ̀",
+        "Jagunjagun",
+        "Oníṣòwò"
+      ],
+      "correctAnswer": "Ọmọlúwàbí",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ọmọlúwàbí' (Ọmọ tí Olú-ìwà bí: child of character) is the philosophical epitome of moral rectitude."
+    },
+    {
+      "id": "y-u2-l1-q11",
+      "type": "audio_listen",
+      "prompt": "Listen to the parting phrase. What does 'O dábọ̀, títí di ọ̀la' mean?",
+      "phrase": "O dábọ̀, títí di ọ̀la",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Goodbye, until tomorrow",
+        "Good evening, sleep well",
+        "Welcome, come inside",
+        "Have a blessed journey"
+      ],
+      "correctAnswer": "Goodbye, until tomorrow",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'O dábọ̀' = Goodbye; 'títí di ọ̀la' = until tomorrow."
+    },
+    {
+      "id": "y-u2-l1-q12",
+      "type": "matching",
+      "prompt": "Match responses to common Yoruba greetings:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Ẹ kú àárọ̀ ->",
+          "english": "Oòjíire bi? (Did you awake well?)"
+        },
+        {
+          "native": "Ẹ kú iṣẹ́ ->",
+          "english": "Ẹ ṣé o / Oòkú (Thank you)"
+        },
+        {
+          "native": "Báwo ni? ->",
+          "english": "Àlàáfíà ni / Mo wà dáadáa (Peace / I am well)"
+        },
+        {
+          "native": "Ẹ kú àbọ̀ ->",
+          "english": "Ẹ kú ilé (Greeting you who are at home)"
+        }
+      ],
+      "explanation": "Each greeting has a usual reply: morning → \"Did you wake well?\", well done → \"Thank you\", how are you → \"I am well\", welcome → greeting the person at home."
+    },
+    {
+      "id": "y-u2-l1-q13",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "To say 'Please' when making a polite request, the Yoruba word is 'Ẹ ___'.",
+      "missingWord": "dákun",
+      "options": [
+        "dákun",
+        "kú",
+        "ṣeé",
+        "bọ̀"
+      ],
+      "correctAnswer": "dákun",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ẹ dákun' (or casually 'Dákun') means 'Please'."
+    },
+    {
+      "id": "y-u2-l1-q14",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'Please don’t be angry with me.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Ẹ",
+        "má",
+        "bínú",
+        "sí",
+        "mi"
+      ],
+      "correctTokens": [
+        "Ẹ",
+        "má",
+        "bínú",
+        "sí",
+        "mi"
+      ],
+      "pairs": [],
+      "explanation": "Ẹ má = please don’t (respectful), bínú = be angry, sí mi = with me."
+    },
+    {
+      "id": "y-u2-l1-q15",
+      "type": "multiple_choice",
+      "prompt": "What does 'Pẹ̀lẹ́ o' express when someone stumbles, feels unwell, or works hard?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Sorry / Take heart / Sympathy / Gentle greeting",
+        "Hurry up quickly",
+        "Get out of the way",
+        "Stand up immediately"
+      ],
+      "correctAnswer": "Sorry / Take heart / Sympathy / Gentle greeting",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Pẹ̀lẹ́' expresses empathy, soothing sympathy, and gentle courtesy."
+    },
+    {
+      "id": "y-u2-l1-q16",
+      "type": "audio_listen",
+      "prompt": "Listen to the polite inquiry. What does 'Àlàáfíà kọ́ lẹ wà?' mean?",
+      "phrase": "Àlàáfíà kọ́ lẹ wà?",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Are you in good health and peace?",
+        "Where did you buy your clothes?",
+        "Who cooked this meal?",
+        "What is your name?"
+      ],
+      "correctAnswer": "Are you in good health and peace?",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Àlàáfíà' means peace/good health; 'Àlàáfíà kọ́ lẹ wà?' = Are you in good health?"
+    },
+    {
+      "id": "y-u2-l1-q17",
+      "type": "multiple_choice",
+      "prompt": "How does one say 'Thank you' in standard Yoruba?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Ẹ ṣeé / Mo dúpẹ́",
+        "O dábọ̀",
+        "Ẹ kú iṣẹ́",
+        "Ẹ kárọ̀"
+      ],
+      "correctAnswer": "Ẹ ṣeé / Mo dúpẹ́",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ẹ ṣeé' (Thank you) or 'Mo dúpẹ́' (I give thanks) express gratitude."
+    },
+    {
+      "id": "y-u2-l1-q18",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "When someone suffers a bereavement, the appropriate condolence greeting is: 'Ẹ kú ___' (May you bear the loss).",
+      "missingWord": "ọ̀fọ̀",
+      "options": [
+        "ọ̀fọ̀",
+        "iṣẹ́",
+        "ilé",
+        "àbọ̀"
+      ],
+      "correctAnswer": "ọ̀fọ̀",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ẹ kú ọ̀fọ̀' is the condolence greeting for bereavement/mourning."
+    },
+    {
+      "id": "y-u2-l1-q19",
+      "type": "multiple_choice",
+      "prompt": "Why is greeting so elaborate and omnipresent in Yoruba daily life?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "It establishes social harmony, affirms humanity, and demonstrates upbringing (Ẹ̀kọ́ ilé)",
+        "It is a legal penalty if you don't greet",
+        "Because people have nothing else to say",
+        "To know who has money"
+      ],
+      "correctAnswer": "It establishes social harmony, affirms humanity, and demonstrates upbringing (Ẹ̀kọ́ ilé)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "In Yoruba culture, greeting is the foundational pillar of communal harmony and good breeding (Ẹ̀kọ́ ilé)."
+    },
+    {
+      "id": "y-u2-l1-q20",
+      "type": "matching",
+      "prompt": "Match core moral pillars of Ọmọlúwàbí character:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Ọ̀wọ̀",
+          "english": "Respect and deference to seniors and elders"
+        },
+        {
+          "native": "Òtítọ́",
+          "english": "Truthfulness and unbending honesty"
+        },
+        {
+          "native": "Ìrẹ̀lẹ̀",
+          "english": "Humility and modest deportment"
+        },
+        {
+          "native": "Inú rere",
+          "english": "Kindness, generosity, and pure goodwill"
+        }
+      ],
+      "explanation": "The Ọmọlúwàbí ideal rests on respect (ọ̀wọ̀), truthfulness (òtítọ́), humility (ìrẹ̀lẹ̀) and kindness (inú rere)."
+    }
+  ]
+}

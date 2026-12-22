@@ -1,0 +1,449 @@
+{
+  "language": "french",
+  "unit": "fr-unit-2",
+  "order": 1,
+  "id": "fr-u2-l1",
+  "title": "Lesson 1: Age & The Verb 'Avoir'",
+  "description": "Master the essential irregular verb 'Avoir' (to have) and express age, possession, and bodily sensations.",
+  "xp": 20,
+  "questions": [
+    {
+      "id": "fr-u2-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "Which auxiliary verb is used to express age in French (e.g. 'I am 25 years old')?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Avoir (to have)",
+        "Être (to be)",
+        "Faire (to do/make)",
+        "Aller (to go)"
+      ],
+      "correctAnswer": "Avoir (to have)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "In French, you 'have years' using avoir: 'J'ai 25 ans' (literally: I have 25 years)."
+    },
+    {
+      "id": "fr-u2-l1-q2",
+      "type": "matching",
+      "prompt": "Match subject pronouns with 'Avoir' conjugations:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "J' (Je)",
+          "english": "ai"
+        },
+        {
+          "native": "Tu",
+          "english": "as"
+        },
+        {
+          "native": "Il / Elle / On",
+          "english": "a"
+        },
+        {
+          "native": "Nous",
+          "english": "avons"
+        }
+      ],
+      "explanation": "Avoir is irregular: j'ai, tu as, il/elle/on a, nous avons, vous avez, ils/elles ont. Note the elision: je + ai = j'ai."
+    },
+    {
+      "id": "fr-u2-l1-q3",
+      "type": "matching",
+      "prompt": "Match each sentence with the missing form of 'avoir':",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Vous ___ un chien ?",
+          "english": "avez"
+        },
+        {
+          "native": "Ils ___ deux enfants.",
+          "english": "ont"
+        },
+        {
+          "native": "Tu ___ quel âge ?",
+          "english": "as"
+        },
+        {
+          "native": "Elle ___ faim.",
+          "english": "a"
+        }
+      ],
+      "explanation": "vous avez, ils ont, tu as, elle a. Don't confuse 'ils ont' (they have) with 'ils sont' (they are)."
+    },
+    {
+      "id": "fr-u2-l1-q4",
+      "type": "audio_listen",
+      "prompt": "Listen to the audio. How old is the speaker?",
+      "phrase": "J'ai trente ans.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "30 years old",
+        "13 years old",
+        "3 years old",
+        "33 years old"
+      ],
+      "correctAnswer": "30 years old",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Trente' means 30: 'J'ai trente ans' = I am 30 years old."
+    },
+    {
+      "id": "fr-u2-l1-q5",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Quel âge ___-tu ?",
+      "missingWord": "as",
+      "options": [
+        "as",
+        "es",
+        "ai",
+        "a"
+      ],
+      "correctAnswer": "as",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "With 'tu', the verb avoir is 'as': 'Quel âge as-tu ?' (How old are you?)."
+    },
+    {
+      "id": "fr-u2-l1-q6",
+      "type": "multiple_choice",
+      "prompt": "How do you say 'We are hungry' using the verb avoir?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Nous avons faim",
+        "Nous sommes faim",
+        "Nous faisons faim",
+        "Nous avons soif"
+      ],
+      "correctAnswer": "Nous avons faim",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Avoir faim' expresses hunger in French: 'Nous avons faim'."
+    },
+    {
+      "id": "fr-u2-l1-q7",
+      "type": "matching",
+      "prompt": "Match French bodily sensations using 'Avoir':",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Avoir faim",
+          "english": "To be hungry"
+        },
+        {
+          "native": "Avoir soif",
+          "english": "To be thirsty"
+        },
+        {
+          "native": "Avoir chaud",
+          "english": "To be hot / warm"
+        },
+        {
+          "native": "Avoir froid",
+          "english": "To be cold"
+        }
+      ],
+      "explanation": "French uses 'avoir' for these feelings: 'J'ai faim' = I'm hungry (literally 'I have hunger'). Saying 'Je suis faim' is a common mistake."
+    },
+    {
+      "id": "fr-u2-l1-q8",
+      "type": "audio_listen",
+      "prompt": "Listen to the sentence. What does he need?",
+      "phrase": "Il a soif.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Something to drink (he is thirsty)",
+        "Something to eat",
+        "A warm jacket",
+        "A place to sleep"
+      ],
+      "correctAnswer": "Something to drink (he is thirsty)",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Avoir soif' means to be thirsty."
+    },
+    {
+      "id": "fr-u2-l1-q9",
+      "type": "scramble",
+      "prompt": "Assemble: 'Quel âge avez-vous ?' (formal)",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Quel",
+        "âge",
+        "avez-vous",
+        "?"
+      ],
+      "correctTokens": [
+        "Quel",
+        "âge",
+        "avez-vous",
+        "?"
+      ],
+      "pairs": [],
+      "explanation": "'Quel âge avez-vous ?' is the polite way to ask someone's age."
+    },
+    {
+      "id": "fr-u2-l1-q10",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Elle ___ un beau chat noir.",
+      "missingWord": "a",
+      "options": [
+        "a",
+        "est",
+        "as",
+        "ont"
+      ],
+      "correctAnswer": "a",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "With 'Elle', the present tense of avoir is 'a': 'Elle a un chat'."
+    },
+    {
+      "id": "fr-u2-l1-q11",
+      "type": "multiple_choice",
+      "prompt": "How do you say 'I am sleepy' in French?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "J'ai sommeil",
+        "Je suis dormi",
+        "J'ai nuit",
+        "Je fais sommeil"
+      ],
+      "correctAnswer": "J'ai sommeil",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Avoir sommeil' means to feel sleepy/tired."
+    },
+    {
+      "id": "fr-u2-l1-q12",
+      "type": "matching",
+      "prompt": "Match idiomatic expressions with 'Avoir':",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Avoir peur",
+          "english": "To be afraid / scared"
+        },
+        {
+          "native": "Avoir besoin de",
+          "english": "To need"
+        },
+        {
+          "native": "Avoir envie de",
+          "english": "To feel like / fancy"
+        },
+        {
+          "native": "Avoir raison",
+          "english": "To be right"
+        }
+      ],
+      "explanation": "More 'avoir' expressions: avoir peur (to be afraid), avoir besoin de (to need), avoir envie de (to feel like), avoir raison (to be right)."
+    },
+    {
+      "id": "fr-u2-l1-q13",
+      "type": "audio_listen",
+      "prompt": "Listen to the phrase. What do they need?",
+      "phrase": "Nous avons besoin d'aide.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "They need help",
+        "They want money",
+        "They are cold",
+        "They are leaving"
+      ],
+      "correctAnswer": "They need help",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Avoir besoin d'aide' means to need assistance/help."
+    },
+    {
+      "id": "fr-u2-l1-q14",
+      "type": "multiple_choice",
+      "prompt": "What happens to indefinite articles (un, une, des) in a negative sentence with 'avoir'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "They turn into 'de' or 'd'' (e.g. 'Je n'ai pas de voiture')",
+        "They double in length",
+        "They remain unchanged",
+        "They turn into 'le' or 'la'"
+      ],
+      "correctAnswer": "They turn into 'de' or 'd'' (e.g. 'Je n'ai pas de voiture')",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "In negative sentences, un/une/des become 'de' (or 'd'' before vowels)."
+    },
+    {
+      "id": "fr-u2-l1-q15",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Je n'ai pas ___ frères ni sœurs.",
+      "missingWord": "de",
+      "options": [
+        "de",
+        "des",
+        "un",
+        "le"
+      ],
+      "correctAnswer": "de",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Negative form: 'pas de' replaces 'des': 'Je n'ai pas de frères'."
+    },
+    {
+      "id": "fr-u2-l1-q16",
+      "type": "scramble",
+      "prompt": "Assemble: 'Ils ont deux enfants'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Ils",
+        "ont",
+        "deux",
+        "enfants"
+      ],
+      "correctTokens": [
+        "Ils",
+        "ont",
+        "deux",
+        "enfants"
+      ],
+      "pairs": [],
+      "explanation": "'Ils ont deux enfants' means 'They have two children'."
+    },
+    {
+      "id": "fr-u2-l1-q17",
+      "type": "multiple_choice",
+      "prompt": "How do you say 'You are lucky' in French?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Tu as de la chance",
+        "Tu es chance",
+        "Tu fais de la chance",
+        "Tu as heureux"
+      ],
+      "correctAnswer": "Tu as de la chance",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Avoir de la chance' is the idiom for being lucky."
+    },
+    {
+      "id": "fr-u2-l1-q18",
+      "type": "audio_listen",
+      "prompt": "Listen to the question. What does it ask?",
+      "phrase": "Vous avez quel âge ?",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "How old are you?",
+        "What time is it?",
+        "How many children do you have?",
+        "Where are you going?"
+      ],
+      "correctAnswer": "How old are you?",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Vous avez quel âge ?' asks someone their age."
+    },
+    {
+      "id": "fr-u2-l1-q19",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Mon fils ___ huit ans aujourd'hui.",
+      "missingWord": "a",
+      "options": [
+        "a",
+        "est",
+        "ont",
+        "as"
+      ],
+      "correctAnswer": "a",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Subject is 'Mon fils' (he) -> 'a': 'Mon fils a huit ans'."
+    },
+    {
+      "id": "fr-u2-l1-q20",
+      "type": "multiple_choice",
+      "prompt": "Which sentence is grammatically INCORRECT in French?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Je suis vingt ans (Incorrect - must use 'avoir')",
+        "J'ai vingt ans",
+        "Elle a faim",
+        "Nous avons chaud"
+      ],
+      "correctAnswer": "Je suis vingt ans (Incorrect - must use 'avoir')",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Saying 'Je suis vingt ans' is a classic mistake. You must say 'J'ai vingt ans'."
+    }
+  ]
+}

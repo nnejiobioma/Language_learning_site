@@ -1,0 +1,204 @@
+{
+  "language": "french",
+  "unit": "fr-unit-21",
+  "order": 1,
+  "id": "fr-u21-l1",
+  "title": "Lesson 1: French Idioms, Verlan & Everyday Argot",
+  "description": "Decipher iconic colloquialisms ('poser un lapin', 'avoir le coup de foudre', 'tomber dans les pommes') and modern urban verlan ('chelou', 'ouf', 'relou').",
+  "xp": 40,
+  "questions": [
+    {
+      "id": "fr-u21-l1-q1",
+      "type": "matching",
+      "prompt": "Match colorful French idioms with their true meanings:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Poser un lapin à quelqu'un",
+          "english": "To stand someone up / not show up to a date"
+        },
+        {
+          "native": "Tomber dans les pommes",
+          "english": "To faint / pass out"
+        },
+        {
+          "native": "Avoir le cafard",
+          "english": "To feel depressed / have the blues"
+        },
+        {
+          "native": "Coûter les yeux de la tête",
+          "english": "To cost an arm and a leg / extremely expensive"
+        }
+      ],
+      "explanation": "Idioms don't translate word for word: 'poser un lapin' (to put down a rabbit) means to stand someone up."
+    },
+    {
+      "id": "fr-u21-l1-q2",
+      "type": "matching",
+      "prompt": "Match French verlan (inverted slang) words with standard French:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "C'est ouf (fou)",
+          "english": "That's crazy / incredible"
+        },
+        {
+          "native": "C'est chelou (louche)",
+          "english": "That's sketchy / suspicious / weird"
+        },
+        {
+          "native": "C'est relou (lourd)",
+          "english": "That's annoying / burdensome"
+        },
+        {
+          "native": "Une meuf (femme)",
+          "english": "A woman / girl"
+        }
+      ],
+      "explanation": "Verlan reverses syllables: fou → ouf, louche → chelou, lourd → relou, femme → meuf. It's very informal."
+    },
+    {
+      "id": "fr-u21-l1-q3",
+      "type": "audio_listen",
+      "prompt": "What does the idiom 'simple comme bonjour' mean?",
+      "phrase": "Ne t'inquiète pas, c'est simple comme bonjour !",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "As easy as pie / very simple",
+        "Complicated and polite",
+        "Takes all morning to do",
+        "Requires a formal greeting"
+      ],
+      "correctAnswer": "As easy as pie / very simple",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Simple comme bonjour' is the French equivalent of 'as easy as pie'."
+    },
+    {
+      "id": "fr-u21-l1-q4",
+      "type": "multiple_choice",
+      "prompt": "What does 'avoir le coup de foudre' mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "To fall in love at first sight",
+        "To be struck by lightning",
+        "To get angry suddenly",
+        "To have a brilliant idea"
+      ],
+      "correctAnswer": "To fall in love at first sight",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Un coup de foudre' is literally a lightning strike, but 'avoir le coup de foudre' means love at first sight."
+    },
+    {
+      "id": "fr-u21-l1-q5",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Prends un parapluie, il pleut des ___ !",
+      "missingWord": "cordes",
+      "options": [
+        "cordes",
+        "chiens",
+        "chats",
+        "pierres"
+      ],
+      "correctAnswer": "cordes",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Il pleut des cordes' (it's raining ropes) = it's pouring. The English 'cats and dogs' doesn't work in French."
+    },
+    {
+      "id": "fr-u21-l1-q6",
+      "type": "multiple_choice",
+      "prompt": "What does 'casser les pieds à quelqu'un' mean?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "To annoy someone",
+        "To injure someone",
+        "To make someone dance",
+        "To wake someone up"
+      ],
+      "correctAnswer": "To annoy someone",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Tu me casses les pieds !' = You're getting on my nerves! (literally 'you're breaking my feet')."
+    },
+    {
+      "id": "fr-u21-l1-q7",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'Stop beating around the bush and tell me the truth.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Arrête",
+        "de",
+        "tourner",
+        "autour",
+        "du",
+        "pot",
+        "et",
+        "dis-moi",
+        "la",
+        "vérité."
+      ],
+      "correctTokens": [
+        "Arrête",
+        "de",
+        "tourner",
+        "autour",
+        "du",
+        "pot",
+        "et",
+        "dis-moi",
+        "la",
+        "vérité."
+      ],
+      "pairs": [],
+      "explanation": "'Tourner autour du pot' (to turn around the pot) = to beat around the bush."
+    },
+    {
+      "id": "fr-u21-l1-q8",
+      "type": "audio_listen",
+      "prompt": "Listen. What does the speaker mean?",
+      "phrase": "Ce n'est pas la mer à boire, tu vas y arriver !",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "It's not that difficult",
+        "It's impossible",
+        "It will take a long time",
+        "It's very expensive"
+      ],
+      "correctAnswer": "It's not that difficult",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Ce n'est pas la mer à boire' (it's not like drinking the sea) = it's not that hard."
+    }
+  ]
+}

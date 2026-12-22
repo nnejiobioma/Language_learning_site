@@ -1,0 +1,124 @@
+{
+  "language": "finnish",
+  "unit": "fi-unit-3",
+  "order": 1,
+  "id": "fi-u3-l1",
+  "title": "Lesson 1: The 5 Finnish Verb Types (Verbityypit 1–5)",
+  "description": "Classify verbs by infinitive endings and conjugate their stems systematically.",
+  "xp": 30,
+  "questions": [
+    {
+      "id": "fi-u3-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "Which verb type does 'puhua' (ending in two vowels: -ua) belong to?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Verbityyppi 1",
+        "Verbityyppi 2",
+        "Verbityyppi 3",
+        "Verbityyppi 4"
+      ],
+      "correctAnswer": "Verbityyppi 1",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Type 1 verbs end in two vowels (-aa/-ää, -oa/-öä, -ua/-yä) like puhua, asua, tietää."
+    },
+    {
+      "id": "fi-u3-l1-q2",
+      "type": "matching",
+      "prompt": "Match verb types with their infinitive ending patterns:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Tyyppi 1: Asua, Puhua",
+          "english": "Ends in -Va / -Vä"
+        },
+        {
+          "native": "Tyyppi 2: Syödä, Juoda",
+          "english": "Ends in -da / -dä"
+        },
+        {
+          "native": "Tyyppi 3: Tulla, Mennä",
+          "english": "Ends in consonant + -la/-na/-ra/-sta"
+        },
+        {
+          "native": "Tyyppi 4: Haluta, Tavata",
+          "english": "Ends in -ata / -ota / -uta"
+        }
+      ],
+      "explanation": "The infinitive ending tells you the verb type: -Va (asua), -da (syödä), -la/-na/-ra/-sta (tulla), -ata/-ota/-uta (haluta)."
+    },
+    {
+      "id": "fi-u3-l1-q3",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Minä ___ (haluta) matkustaa Lappiin.",
+      "missingWord": "haluan",
+      "options": [
+        "haluan",
+        "haluta",
+        "haluut",
+        "haluamme"
+      ],
+      "correctAnswer": "haluan",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Type 4 verbs drop -t- and add personal endings: haluta -> halua- + n = haluan."
+    },
+    {
+      "id": "fi-u3-l1-q4",
+      "type": "scramble",
+      "prompt": "Assemble: 'I come from work at five'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Tulen",
+        "töistä",
+        "kello",
+        "viisi",
+        "menen"
+      ],
+      "correctTokens": [
+        "Tulen",
+        "töistä",
+        "kello",
+        "viisi"
+      ],
+      "pairs": [],
+      "explanation": "'Tulla' (Type 3) conjugates as: minä tulen, sinä tulet, hän tulee."
+    },
+    {
+      "id": "fi-u3-l1-q5",
+      "type": "audio_listen",
+      "prompt": "Listen to the question and select what it means:",
+      "phrase": "Mitä sinä haluat tehdä tänään?",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "What do you want to do today?",
+        "Where are you going today?",
+        "Who are you meeting?",
+        "What time do you wake up?"
+      ],
+      "correctAnswer": "What do you want to do today?",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Mitä sinä haluat tehdä tänään?' asks what you want to do today."
+    }
+  ]
+}

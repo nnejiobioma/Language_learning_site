@@ -1,0 +1,182 @@
+{
+  "language": "japanese",
+  "unit": "ja-unit-6",
+  "order": 4,
+  "id": "ja-u6-l4",
+  "title": "Lesson 6.4: 日本社会の暗黙知（本音と建前・空気を読む） (Social Codes & Etiquette)",
+  "description": "本音と建前（調和を保つ知恵）、空気を読む（非言語コミュニケーション）、おもてなしの精神と名刺交換。",
+  "xp": 30,
+  "questions": [
+    {
+      "id": "ja-u6-l4-q1",
+      "type": "multiple_choice",
+      "prompt": "日本の社会規範である「本音（ほんね）」と「建前（たてまえ）」の真の機能として最も正確な理解はどれですか？",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "対立を避けて、集団の調和を保つための社会的な知恵",
+        "単なる嘘",
+        "法律の用語",
+        "家族だけの秘密の言葉"
+      ],
+      "correctAnswer": "対立を避けて、集団の調和を保つための社会的な知恵",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "本音（本当の気持ち）と建前（公の場での態度）を使い分けて、人間関係を円滑にします。"
+    },
+    {
+      "id": "ja-u6-l4-q2",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "言葉に出されなくても、その場の雰囲気や他者の表情から状況を推し量ることを「___ を読む」という。",
+      "missingWord": "空気",
+      "options": [
+        "空気",
+        "文字",
+        "本",
+        "天気"
+      ],
+      "correctAnswer": "空気",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "「空気を読む (Kūki o yomu - reading the air)」は、明示的な言葉のない文脈（ハイコンテクスト文化）で周囲の意図を察する日本社会の暗黙の作法です。"
+    },
+    {
+      "id": "ja-u6-l4-q3",
+      "type": "scramble",
+      "prompt": "名刺交換の正しいマナーを並べてください：",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "名刺は",
+        "両手で",
+        "受け取り、",
+        "丁寧に",
+        "扱う。"
+      ],
+      "correctTokens": [
+        "名刺は",
+        "両手で",
+        "受け取り、",
+        "丁寧に",
+        "扱う。"
+      ],
+      "pairs": [],
+      "explanation": "名刺はその人の「顔」と考えられているので、両手で受け取り、丁寧に扱います。"
+    },
+    {
+      "id": "ja-u6-l4-q4",
+      "type": "matching",
+      "prompt": "日本のビジネス・社会作法の重要概念を結びつけてください：",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "おもてなし",
+          "english": "Selfless, meticulous hospitality anticipating guest needs"
+        },
+        {
+          "native": "報連相（ほうれんそう）",
+          "english": "Workplace communication: Report, Communicate, Consult"
+        },
+        {
+          "native": "上座と下座（かみざ・しもざ）",
+          "english": "Seating etiquette hierarchy in rooms, cars and elevators"
+        },
+        {
+          "native": "もったいない (Mottainai)",
+          "english": "Regret over wastefulness; deep reverence for resources"
+        }
+      ],
+      "explanation": "日本の職場の大切な考え方：おもてなし、報連相、上座と下座、もったいない。"
+    },
+    {
+      "id": "ja-u6-l4-q5",
+      "type": "audio_listen",
+      "prompt": "取引先の「善処いたしますが…」という返答が示唆している実際のニュアンス（建前と本音）は何ですか：",
+      "phrase": "ぜんしょいたしますが、じょうきょうによってむずかしいばあいもございます。",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "前向きな姿勢を見せながら、実際には難しいという遠回しな断り",
+        "必ず引き受けるという約束",
+        "すぐに支払ってほしいという要求",
+        "担当者を変えるという知らせ"
+      ],
+      "correctAnswer": "前向きな姿勢を見せながら、実際には難しいという遠回しな断り",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "「善処します」に「難しい場合も」が続くと、多くの場合やんわりとした断りです。"
+    },
+    {
+      "id": "ja-u6-l4-q6",
+      "type": "multiple_choice",
+      "prompt": "日本のビジネスシーンにおける「報・連・相（ほうれんそう）」の3つの要素として正しいものはどれですか？",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "報告（ほうこく）・連絡（れんらく）・相談（そうだん）",
+        "訪問（ほうもん）・練習（れんしゅう）・掃除（そうじ）",
+        "放送（ほうそう）・連帯（れんたい）・創立（そうりつ）",
+        "法律（ほうりつ）・連続（れんぞく）・操縦（そうじゅう）"
+      ],
+      "correctAnswer": "報告（ほうこく）・連絡（れんらく）・相談（そうだん）",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "「報連相」は日本の組織運営の基本です。仕事の進捗を【報告】し、情報を共有【連絡】し、困りごとを事前に【相談】することでミスを未然に防ぎます。"
+    },
+    {
+      "id": "ja-u6-l4-q7",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "訪問先の部屋に入ったら、最も入り口から遠い奥の席が ___ であり、目上の人が座る。",
+      "missingWord": "上座",
+      "options": [
+        "上座",
+        "下座",
+        "受付",
+        "末席"
+      ],
+      "correctAnswer": "上座",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "日本の座席マナーでは、出入口から最も遠く安全で落ち着く奥の席が「上座（かみざ）」となり、お客様や上位者が着席します。"
+    },
+    {
+      "id": "ja-u6-l4-q8",
+      "type": "audio_listen",
+      "prompt": "会食を終えた後の退室時の挨拶として話者が表明している礼儀は何ですか：",
+      "phrase": "きょうはいろいろとごちそうになり、まことにありがとうございました。",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "ご馳走になったことへのお礼",
+        "料理への不満",
+        "割り勘の提案",
+        "次の約束"
+      ],
+      "correctAnswer": "ご馳走になったことへのお礼",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "「ご馳走になり、ありがとうございました」＝食事をおごってもらったお礼。"
+    }
+  ]
+}

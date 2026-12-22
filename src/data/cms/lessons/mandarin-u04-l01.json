@@ -1,0 +1,184 @@
+{
+  "language": "mandarin",
+  "unit": "zh-unit-4",
+  "order": 1,
+  "id": "zh-u4-l1",
+  "title": "Lesson 4.1: 处置式'把'字句语法解构 (The Disposal 'Ba' Construction)",
+  "description": "系统掌握把字句黄金结构：主语 + 把 + 宾语 + 谓语动词 + 其他成分（结果/趋向/了），以及否定词和能愿动词置于'把'前的强制规则。",
+  "xp": 30,
+  "questions": [
+    {
+      "id": "zh-u4-l1-q1",
+      "type": "multiple_choice",
+      "prompt": "在现代汉语语法中，触发处置式'把'字句的核心交际动因是什么？",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "强调主语对宾语做了什么、宾语有了什么结果或变化",
+        "只是把宾语提前，意思不变",
+        "表示主语受到了损害",
+        "只用于问句"
+      ],
+      "correctAnswer": "强调主语对宾语做了什么、宾语有了什么结果或变化",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "把字句强调处置和结果：我把作业写完了（作业完成了）。"
+    },
+    {
+      "id": "zh-u4-l1-q2",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "出门前，你一定要记得把门窗关 ___。",
+      "missingWord": "好",
+      "options": [
+        "好",
+        "在",
+        "过",
+        "把"
+      ],
+      "correctAnswer": "好",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "把字句的动词后面要有其他成分：把门窗关好。只说'把门窗关'不完整。"
+    },
+    {
+      "id": "zh-u4-l1-q3",
+      "type": "scramble",
+      "prompt": "连词成句：'我还没把报告写完。'（否定词放在'把'前面）",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "我还没把报告写完。",
+      "tokens": [
+        "我",
+        "还",
+        "没",
+        "把",
+        "报告",
+        "写完。"
+      ],
+      "correctTokens": [
+        "我",
+        "还",
+        "没",
+        "把",
+        "报告",
+        "写完。"
+      ],
+      "pairs": [],
+      "explanation": "否定词（没、不、别）和能愿动词（能、想）放在'把'前面：我还没把报告写完。"
+    },
+    {
+      "id": "zh-u4-l1-q4",
+      "type": "matching",
+      "prompt": "将下列把字句例句与对应的'其他成分'处置类型进行匹配：",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "他把护照放进包里了 (Fàng jìn bāo lǐ)",
+          "english": "Spatial relocation (动词+趋向/处所补语)"
+        },
+        {
+          "native": "我把那个复杂问题解决了 (Jiějué le)",
+          "english": "State transformation / completion (动词+结果/了)"
+        },
+        {
+          "native": "请把这封邮件发给张总 (Fā gěi Zhāng zǒng)",
+          "english": "Object transfer (动词+给+对象)"
+        },
+        {
+          "native": "服务员把桌子擦得干干净净 (Cā de gāngānjìngjìng)",
+          "english": "Degree assessment (动词+得+程度补语)"
+        }
+      ],
+      "explanation": "把字句的动词后面可以是：位置（放进包里）、结果（解决了）、对象（发给…）或程度（擦得干干净净）。"
+    },
+    {
+      "id": "zh-u4-l1-q5",
+      "type": "multiple_choice",
+      "prompt": "下列哪类动词一般不能用在'把'字句中？",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "是、有、喜欢、知道这类不表示处置的动词",
+        "搬、洗、卖这类动作动词",
+        "拿、寄、放这类位置变化动词",
+        "弄坏、修好这类结果动词"
+      ],
+      "correctAnswer": "是、有、喜欢、知道这类不表示处置的动词",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "把字句要求动词能'处置'宾语。'是、有、喜欢、知道'不能，所以不能说'我把妈妈喜欢'。"
+    },
+    {
+      "id": "zh-u4-l1-q6",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "小王，你能不能 ___ 刚才讨论的会议记录整理一下？",
+      "missingWord": "把",
+      "options": [
+        "把",
+        "被",
+        "在",
+        "给"
+      ],
+      "correctAnswer": "把",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'把 + 会议记录（确定宾语） + 整理一下（动作+其他成分）'是职场高效布置任务的标准把字句。"
+    },
+    {
+      "id": "zh-u4-l1-q7",
+      "type": "audio_listen",
+      "prompt": "听语音：说话人在下班前对部门员工提出的具体工作要求是什么？",
+      "phrase": "请大家在下班之前，把今天统计好的数据报表发到总监的邮箱里。",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "下班前把今天的数据报表发到总监邮箱",
+        "把报表打印出来送到前台",
+        "把今天的数据全部删除",
+        "明天上午开会检查报表"
+      ],
+      "correctAnswer": "下班前把今天的数据报表发到总监邮箱",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "把 + 今天统计好的数据报表 + 发到总监的邮箱里。"
+    },
+    {
+      "id": "zh-u4-l1-q8",
+      "type": "multiple_choice",
+      "prompt": "在把字句中，被'把'字提前的宾语（受事对象）必须具备什么语义认知特征？",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "双方都知道的、确定的事物",
+        "不确定的任何事物",
+        "只能是抽象的东西",
+        "只能是人"
+      ],
+      "correctAnswer": "双方都知道的、确定的事物",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "把的宾语要确定：可以说'把那本书看完了'，一般不说'把一本书看完了'。"
+    }
+  ]
+}

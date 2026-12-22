@@ -1,0 +1,126 @@
+{
+  "language": "finnish",
+  "unit": "fi-unit-6",
+  "order": 2,
+  "id": "fi-u6-l2",
+  "title": "Lesson 2: Perfect & Pluperfect Tenses (Perfekti & Pluskvamperfekti)",
+  "description": "Express completed actions connected to the present ('olen asunut') or prior past ('olin tehnyt').",
+  "xp": 45,
+  "questions": [
+    {
+      "id": "fi-u6-l2-q1",
+      "type": "multiple_choice",
+      "prompt": "How is the present perfect formed in Finnish?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Present of olla (olen/olet/on...) + nut/nyt/neet participle",
+        "Imperfect verb + kin",
+        "Verb stem + -nut",
+        "Olin + infinitive"
+      ],
+      "correctAnswer": "Present of olla (olen/olet/on...) + nut/nyt/neet participle",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Olen asunut' = I have lived; 'He ovat nähneet' = They have seen."
+    },
+    {
+      "id": "fi-u6-l2-q2",
+      "type": "matching",
+      "prompt": "Match compound past tenses:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "Olen oppinut",
+          "english": "I have learned (Perfekti)"
+        },
+        {
+          "native": "En ole käynyt",
+          "english": "I have not visited (Neg. Perfekti)"
+        },
+        {
+          "native": "Olin jo syönyt",
+          "english": "I had already eaten (Pluskvamperfekti)"
+        },
+        {
+          "native": "Emme olleet nähneet",
+          "english": "We had not seen (Neg. Pluskvamperfekti)"
+        }
+      ],
+      "explanation": "Perfect = olla (present) + -nut/-neet; pluperfect = olla (past) + -nut/-neet."
+    },
+    {
+      "id": "fi-u6-l2-q3",
+      "type": "fill_blank",
+      "prompt": "",
+      "phrase": "",
+      "sentence": "Kuinka kauan olet ___ (asua) Suomessa?",
+      "missingWord": "asunut",
+      "options": [
+        "asunut",
+        "asui",
+        "asua",
+        "asut"
+      ],
+      "correctAnswer": "asunut",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Olet asunut' is the 2nd person present perfect."
+    },
+    {
+      "id": "fi-u6-l2-q4",
+      "type": "scramble",
+      "prompt": "Assemble: 'I have never been to Lapland'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "En",
+        "ole",
+        "koskaan",
+        "käynyt",
+        "Lapissa",
+        "olin"
+      ],
+      "correctTokens": [
+        "En",
+        "ole",
+        "koskaan",
+        "käynyt",
+        "Lapissa"
+      ],
+      "pairs": [],
+      "explanation": "Negative perfect uses 'en ole' + participle: 'En ole käynyt'."
+    },
+    {
+      "id": "fi-u6-l2-q5",
+      "type": "audio_listen",
+      "prompt": "Listen to the statement and select what it means:",
+      "phrase": "Olen asunut täällä viisi vuotta",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "I have lived here for five years",
+        "I lived here five years ago",
+        "I will stay for five years",
+        "Five years passed quickly"
+      ],
+      "correctAnswer": "I have lived here for five years",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Olen asunut täällä viisi vuotta' denotes an ongoing span since the past."
+    }
+  ]
+}

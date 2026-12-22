@@ -1,0 +1,200 @@
+{
+  "language": "french",
+  "unit": "fr-unit-20",
+  "order": 1,
+  "id": "fr-u20-l1",
+  "title": "Lesson 1: Institutions & Socio-Economic Dynamics",
+  "description": "Analyze the Fifth Republic's governance (Président, Premier ministre, Assemblée nationale) and economic policies.",
+  "xp": 35,
+  "questions": [
+    {
+      "id": "fr-u20-l1-q1",
+      "type": "matching",
+      "prompt": "Match French political institutions with roles:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "L'Assemblée nationale",
+          "english": "Lower chamber of the French Parliament"
+        },
+        {
+          "native": "Le Palais de l'Élysée",
+          "english": "Official residence of the French President"
+        },
+        {
+          "native": "Le pouvoir exécutif",
+          "english": "Executive power (President & Cabinet)"
+        },
+        {
+          "native": "Le pouvoir législatif",
+          "english": "Legislative branch"
+        }
+      ],
+      "explanation": "France has a President (executive, at the Élysée) and a Prime Minister. Parliament has two chambers: the Assemblée nationale and the Sénat."
+    },
+    {
+      "id": "fr-u20-l1-q2",
+      "type": "multiple_choice",
+      "prompt": "Who appoints the Prime Minister in France?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "The President of the Republic",
+        "The National Assembly",
+        "The Senate",
+        "The Constitutional Council"
+      ],
+      "correctAnswer": "The President of the Republic",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "The President appoints the Prime Minister, who leads the government. The government is answerable to the National Assembly."
+    },
+    {
+      "id": "fr-u20-l1-q3",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Le Parlement français est composé de l'Assemblée nationale et du ___.",
+      "missingWord": "Sénat",
+      "options": [
+        "Sénat",
+        "Conseil",
+        "Gouvernement",
+        "Président"
+      ],
+      "correctAnswer": "Sénat",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "The French Parliament has two chambers: the Assemblée nationale (elected directly) and the Sénat (elected indirectly)."
+    },
+    {
+      "id": "fr-u20-l1-q4",
+      "type": "multiple_choice",
+      "prompt": "What is 'le chômage'?",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "Unemployment",
+        "Inflation",
+        "Taxation",
+        "Retirement"
+      ],
+      "correctAnswer": "Unemployment",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'Le chômage' = unemployment; 'un chômeur' is an unemployed person. Retirement is 'la retraite'."
+    },
+    {
+      "id": "fr-u20-l1-q5",
+      "type": "audio_listen",
+      "prompt": "Listen. What happened to inflation?",
+      "phrase": "Le taux d'inflation a reculé à deux pour cent sur un an.",
+      "sentence": "",
+      "missingWord": "",
+      "options": [
+        "It fell to 2% over a year",
+        "It rose to 2% over a year",
+        "It fell by 20% over a year",
+        "It stayed at 2%"
+      ],
+      "correctAnswer": "It fell to 2% over a year",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "'A reculé à deux pour cent' = fell back to 2%. 'Reculer' = to go back, decrease."
+    },
+    {
+      "id": "fr-u20-l1-q6",
+      "type": "scramble",
+      "prompt": "Put the words in order: 'The government presented a pension reform.'",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [
+        "Le",
+        "gouvernement",
+        "a",
+        "présenté",
+        "une",
+        "réforme",
+        "des",
+        "retraites."
+      ],
+      "correctTokens": [
+        "Le",
+        "gouvernement",
+        "a",
+        "présenté",
+        "une",
+        "réforme",
+        "des",
+        "retraites."
+      ],
+      "pairs": [],
+      "explanation": "'Une réforme des retraites' (pension reform) has been one of the most debated topics in French politics."
+    },
+    {
+      "id": "fr-u20-l1-q7",
+      "type": "matching",
+      "prompt": "Match the economy and politics words with their meaning:",
+      "phrase": "",
+      "sentence": "",
+      "missingWord": "",
+      "options": [],
+      "correctAnswer": "",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [
+        {
+          "native": "une grève",
+          "english": "A strike"
+        },
+        {
+          "native": "un impôt",
+          "english": "A tax"
+        },
+        {
+          "native": "le pouvoir d'achat",
+          "english": "Purchasing power"
+        },
+        {
+          "native": "un référendum",
+          "english": "A direct vote by citizens on a question"
+        }
+      ],
+      "explanation": "'Faire grève' = to go on strike. 'Le pouvoir d'achat' is what your income can buy."
+    },
+    {
+      "id": "fr-u20-l1-q8",
+      "type": "fill_blank",
+      "prompt": "Choose the word that completes the sentence.",
+      "phrase": "",
+      "sentence": "Les Français élisent leur président pour un mandat de ___ ans.",
+      "missingWord": "cinq",
+      "options": [
+        "cinq",
+        "sept",
+        "quatre",
+        "six"
+      ],
+      "correctAnswer": "cinq",
+      "tokens": [],
+      "correctTokens": [],
+      "pairs": [],
+      "explanation": "Since 2002 the presidential term (le quinquennat) is five years. Before that it was seven (le septennat)."
+    }
+  ]
+}
