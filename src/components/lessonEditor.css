@@ -1122,3 +1122,23 @@
 .contact-edit-row .home-edit-btn {
   position: static;
 }
+
+/* Tutoring card on the Learn page */
+.tutoring-card .home-edit-btn,
+.tutoring-card-hidden .home-edit-btn {
+  position: relative;
+  top: auto;
+  right: auto;
+  margin-top: 10px;
+  align-self: flex-start;
+}
+
+.tutoring-card-hidden {
+  border: 1px dashed var(--border);
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+}
+
+.tutoring-card-hidden p {
+  margin: 0;
+}

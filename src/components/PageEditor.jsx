@@ -200,10 +200,26 @@ const CONTACT_SECTIONS = {
   },
 };
 
+const LEARN_SECTIONS = {
+  tutoringBanner: {
+    label: 'Tutoring card',
+    block: 'tutoringBanner',
+    fields: [
+      t('enabled', 'Show the tutoring card on the Learn page', { toggle: true }),
+      t('tag', 'Small label in the corner', { optional: true, placeholder: '1-on-1 · Live', hint: 'Leave empty to show “1-on-1 · Live”.' }),
+      t('titlePrefix', 'Title, first word(s)'),
+      t('titleHighlight', 'Title, rest (a “?” is added after it)'),
+      t('description', 'Text', { area: true }),
+      t('ctaText', 'Button text'),
+    ],
+  },
+};
+
 export const PAGES = {
   home: { path: 'src/data/cms/site_settings.json', name: 'home page', sections: HOME_SECTIONS, live: false },
   about: { path: 'src/data/cms/about.json', name: 'About page', sections: ABOUT_SECTIONS, live: true },
   contact: { path: 'src/data/cms/contact.json', name: 'Contact page', sections: CONTACT_SECTIONS, live: true },
+  learn: { path: 'src/data/cms/site_settings.json', name: 'Learn page', sections: LEARN_SECTIONS, live: true },
 };
 
 const fieldsOf = (spec, data) => (spec.block ? data?.[spec.block] : data) || {};
@@ -256,6 +272,11 @@ export function PageEditProvider({ page, data, children }) {
   );
 }
 
+// Whether the visitor can edit this page (inside a PageEditProvider).
+export function useCanEditPage() {
+  return !!useContext(PageEditContext)?.canEdit;
+}
+
 export function PageEditButton({ section, className = '' }) {
   const ctx = useContext(PageEditContext);
   if (!ctx?.canEdit) return null;
@@ -295,7 +316,8 @@ function sectionProblems(spec, block) {
       continue;
     }
     const s = String(v || '').trim();
-    if (!s && !f.optional && !(spec === HOME_SECTIONS.announcement && !block.enabled)) problems.push(`Fill in “${f.label}”.`);
+    const switchedOff = spec.fields.some((x) => x.toggle) && !block.enabled;
+    if (!s && !f.optional && !switchedOff) problems.push(`Fill in “${f.label}”.`);
     if (s && f.url && !/^(\/|https?:\/\/|mailto:|#)/.test(s)) problems.push(`“${f.label}” must start with / (a page on this site) or https://.`);
     if (s && f.email && !EMAIL_RE.test(s)) problems.push(`“${f.label}” is not a valid email address.`);
   }
@@ -473,9 +495,10 @@ function PageSectionEditor({ page, sectionKey, initial, onClose, onSaved }) {
                   {f.area ? (
                     <textarea rows={3} value={block[f.key]} onChange={(e) => set(f.key, e.target.value)} />
                   ) : (
-                    <input value={block[f.key]} onChange={(e) => set(f.key, e.target.value)} placeholder={f.url ? 'e.g. /signup' : undefined} />
+                    <input value={block[f.key]} onChange={(e) => set(f.key, e.target.value)} placeholder={f.placeholder || (f.url ? 'e.g. /signup' : undefined)} />
                   )}
                   {f.url && <span className="le-hint">A page on this site starts with /, for example /signup or /about.</span>}
+                  {f.hint && !f.list && <span className="le-hint">{f.hint}</span>}
                 </label>
               )
             )}
