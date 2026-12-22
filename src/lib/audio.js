@@ -2,6 +2,7 @@
 class SoundEngine {
   constructor() {
     this.ctx = null;
+    this.out = null;
     this.enabled = true;
   }
 
@@ -11,6 +12,19 @@ class SoundEngine {
       const AudioCtx = window.AudioContext || window.webkitAudioContext;
       if (AudioCtx) {
         this.ctx = new AudioCtx();
+        // Everything plays through a limiter and a make-up gain: loud enough to hear
+        // on laptop and phone speakers, without distorting when sounds overlap.
+        const limiter = this.ctx.createDynamicsCompressor();
+        limiter.threshold.value = -10;
+        limiter.knee.value = 6;
+        limiter.ratio.value = 6;
+        limiter.attack.value = 0.003;
+        limiter.release.value = 0.15;
+        const master = this.ctx.createGain();
+        master.gain.value = 1.5;
+        limiter.connect(master);
+        master.connect(this.ctx.destination);
+        this.out = limiter;
       }
     }
     if (this.ctx && this.ctx.state === 'suspended') {
@@ -22,114 +36,73 @@ class SoundEngine {
     this.enabled = state;
   }
 
+  // One note: a main oscillator plus a quieter overtone, with a quick attack and a smooth fade.
+  note(freq, start, length, { type = 'triangle', level = 0.5, overtone = 2, overtoneLevel = 0.3, slideTo } = {}) {
+    const t = this.ctx.currentTime + start;
+    const voices = [[type, 1, level]];
+    if (overtone) voices.push(['sine', overtone, level * overtoneLevel]);
+    for (const [wave, mult, peak] of voices) {
+      const osc = this.ctx.createOscillator();
+      const gain = this.ctx.createGain();
+      osc.type = wave;
+      osc.frequency.setValueAtTime(freq * mult, t);
+      if (slideTo) osc.frequency.exponentialRampToValueAtTime(slideTo * mult, t + length * 0.8);
+      gain.gain.setValueAtTime(0.0001, t);
+      gain.gain.exponentialRampToValueAtTime(peak, t + 0.01);
+      gain.gain.exponentialRampToValueAtTime(0.0001, t + length);
+      osc.connect(gain);
+      gain.connect(this.out);
+      osc.start(t);
+      osc.stop(t + length + 0.05);
+    }
+  }
+
+  play(fn) {
+    if (!this.enabled) return;
+    try {
+      this.init();
+      if (!this.ctx) return;
+      if (this.ctx.state !== 'running') {
+        this.ctx.resume().then(fn).catch(() => {});
+        return;
+      }
+      fn();
+    } catch {
+      // Audio may be unavailable until the user interacts with the page
+    }
+  }
+
+  // Correct answer: a bright two-note "ding-ding".
   playSuccess() {
-    if (!this.enabled) return;
-    try {
-      this.init();
-      if (!this.ctx) return;
-      const now = this.ctx.currentTime;
-      const osc = this.ctx.createOscillator();
-      const gain = this.ctx.createGain();
-
-      osc.type = 'triangle';
-      osc.frequency.setValueAtTime(523.25, now); // C5
-      osc.frequency.exponentialRampToValueAtTime(783.99, now + 0.12); // G5
-
-      gain.gain.setValueAtTime(0.2, now);
-      gain.gain.exponentialRampToValueAtTime(0.001, now + 0.35);
-
-      osc.connect(gain);
-      gain.connect(this.ctx.destination);
-
-      osc.start(now);
-      osc.stop(now + 0.35);
-    } catch {
-      // Audio context may require user gesture
-    }
+    this.play(() => {
+      this.note(880, 0, 0.22, { level: 0.55 });
+      this.note(1318.5, 0.09, 0.4, { level: 0.6 });
+    });
   }
 
+  // Wrong answer: a clear falling "bonk", pitched high enough for small speakers.
   playError() {
-    if (!this.enabled) return;
-    try {
-      this.init();
-      if (!this.ctx) return;
-      const now = this.ctx.currentTime;
-      const osc = this.ctx.createOscillator();
-      const gain = this.ctx.createGain();
-
-      osc.type = 'sawtooth';
-      osc.frequency.setValueAtTime(196, now); // G3
-      osc.frequency.linearRampToValueAtTime(146.83, now + 0.2); // D3
-
-      gain.gain.setValueAtTime(0.18, now);
-      gain.gain.exponentialRampToValueAtTime(0.001, now + 0.28);
-
-      osc.connect(gain);
-      gain.connect(this.ctx.destination);
-
-      osc.start(now);
-      osc.stop(now + 0.28);
-    } catch {
-      // Ignore
-    }
+    this.play(() => {
+      this.note(392, 0, 0.18, { type: 'square', level: 0.32, overtone: 1.5, overtoneLevel: 0.4 });
+      this.note(311.1, 0.14, 0.38, { type: 'square', level: 0.32, overtone: 1.5, overtoneLevel: 0.4, slideTo: 261.6 });
+    });
   }
 
+  // Three or more right in a row: a quick rising run.
   playStreak() {
-    if (!this.enabled) return;
-    try {
-      this.init();
-      if (!this.ctx) return;
-      const notes = [523.25, 659.25, 783.99, 1046.5]; // C, E, G, High C
-      notes.forEach((freq, idx) => {
-        const osc = this.ctx.createOscillator();
-        const gain = this.ctx.createGain();
-        const t = this.ctx.currentTime + idx * 0.08;
-
-        osc.type = 'sine';
-        osc.frequency.setValueAtTime(freq, t);
-
-        gain.gain.setValueAtTime(0.15, t);
-        gain.gain.exponentialRampToValueAtTime(0.001, t + 0.2);
-
-        osc.connect(gain);
-        gain.connect(this.ctx.destination);
-
-        osc.start(t);
-        osc.stop(t + 0.2);
-      });
-    } catch {
-      // Ignore
-    }
+    this.play(() => {
+      [659.25, 783.99, 987.77, 1318.5].forEach((f, i) => this.note(f, i * 0.07, 0.28, { level: 0.5 }));
+    });
   }
 
+  // Lesson complete: a short fanfare that ends on a held chord with a sparkle on top.
   playFanfare() {
-    if (!this.enabled) return;
-    try {
-      this.init();
-      if (!this.ctx) return;
-      const melody = [
-        { f: 440, d: 0.1 },
-        { f: 554.37, d: 0.1 },
-        { f: 659.25, d: 0.1 },
-        { f: 880, d: 0.4 },
-      ];
-      let t = this.ctx.currentTime;
-      melody.forEach((item) => {
-        const osc = this.ctx.createOscillator();
-        const gain = this.ctx.createGain();
-        osc.type = 'triangle';
-        osc.frequency.setValueAtTime(item.f, t);
-        gain.gain.setValueAtTime(0.2, t);
-        gain.gain.exponentialRampToValueAtTime(0.001, t + item.d + 0.1);
-        osc.connect(gain);
-        gain.connect(this.ctx.destination);
-        osc.start(t);
-        osc.stop(t + item.d + 0.1);
-        t += item.d;
-      });
-    } catch {
-      // Ignore
-    }
+    this.play(() => {
+      const run = [523.25, 659.25, 783.99, 1046.5];
+      run.forEach((f, i) => this.note(f, i * 0.11, 0.3, { level: 0.5 }));
+      [523.25, 659.25, 783.99, 1046.5].forEach((f) => this.note(f, 0.5, 1.3, { level: 0.28, overtoneLevel: 0.15 }));
+      [2093, 2637, 3136, 2637, 3136].forEach((f, i) => this.note(f, 0.6 + i * 0.09, 0.25, { type: 'sine', level: 0.16, overtone: 0 }));
+    });
   }
 
   // options: { rate, onEnd } — onEnd runs when speech finishes or fails.

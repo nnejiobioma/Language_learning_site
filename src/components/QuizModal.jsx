@@ -4,6 +4,12 @@ import React, { useState, useEffect, useMemo, useRef } from 'react';
 import { useGame } from '../context/GameContext';
 import { soundEngine } from '../lib/audio';
 import { LANGUAGES } from '../data/languages';
+import confetti from 'canvas-confetti';
+
+// Confetti must sit above the lesson window (z-index 200).
+const CONFETTI = { zIndex: 1000, disableForReducedMotion: true, colors: ['#22c55e', '#facc15', '#38bdf8', '#f472b6', '#a78bfa', '#fb923c'] };
+const fire = (opts) => { try { confetti({ ...CONFETTI, ...opts }); } catch { /* no canvas */ } };
+const PRAISE = ['Correct!', 'Great job!', 'Nailed it!', 'Brilliant!', 'Well done!', 'Spot on!'];
 
 // Chinese and Japanese are written without spaces between words.
 const CJK = /[\u3040-\u30ff\u3400-\u9fff]/;
@@ -103,6 +109,11 @@ export default function QuizModal() {
   const [selectedEnglish, setSelectedEnglish] = useState(null);
   const [feedbackStatus, setFeedbackStatus] = useState(null); // 'correct' | 'wrong' | null
   const [isFinished, setIsFinished] = useState(false);
+  const [praise, setPraise] = useState(PRAISE[0]);
+  const [shakeKey, setShakeKey] = useState(0);
+  const [streakNow, setStreakNow] = useState(0);
+  const [lastGain, setLastGain] = useState(0);
+  const [shownXp, setShownXp] = useState(0);
   const [earnedLessonXp, setEarnedLessonXp] = useState(0);
   const [confirmQuit, setConfirmQuit] = useState(false);
   const [wrongIds, setWrongIds] = useState([]); // questions missed at least once
@@ -173,6 +184,29 @@ export default function QuizModal() {
   useEffect(() => {
     if (combo > bestCombo) setBestCombo(combo);
   }, [combo, bestCombo]);
+
+  // Lesson complete: confetti from both sides, a few bursts, and the XP counting up.
+  useEffect(() => {
+    if (!isFinished) return;
+    const total = earnedLessonXp + (activeLesson?.xp || 20);
+    const timers = [];
+    fire({ particleCount: 140, spread: 110, startVelocity: 50, origin: { x: 0.5, y: 0.45 } });
+    [250, 650, 1050, 1450].forEach((ms, i) => timers.push(setTimeout(() => {
+      fire({ particleCount: 60, angle: 60, spread: 60, startVelocity: 55, origin: { x: 0, y: 0.75 } });
+      fire({ particleCount: 60, angle: 120, spread: 60, startVelocity: 55, origin: { x: 1, y: 0.75 } });
+      if (i % 2) fire({ particleCount: 40, spread: 360, startVelocity: 30, shapes: ['star'], scalar: 1.3, origin: { x: 0.5, y: 0.3 } });
+    }, ms)));
+    const start = performance.now();
+    let raf = 0;
+    const tick = (now) => {
+      const p = Math.min(1, (now - start) / 1100);
+      setShownXp(Math.round(total * (1 - Math.pow(1 - p, 3))));
+      if (p < 1) raf = requestAnimationFrame(tick);
+    };
+    raf = requestAnimationFrame(tick);
+    return () => { timers.forEach(clearTimeout); cancelAnimationFrame(raf); };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [isFinished]);
 
   // Keyboard shortcuts: 1-4 pick an option, Enter checks or continues, Esc asks to leave
   useEffect(() => {
@@ -279,6 +313,13 @@ export default function QuizModal() {
       const gained = onAnswerCorrect(15);
       setEarnedLessonXp(prev => prev + gained);
       setFeedbackStatus('correct');
+      setLastGain(gained);
+      const run = (combo || 0) + 1;
+      setStreakNow(run);
+      setPraise(run >= 3 ? `${run} in a row!` : PRAISE[Math.floor(Math.random() * PRAISE.length)]);
+      // A burst of confetti from the answer tray; bigger on a streak.
+      const big = run >= 3;
+      fire({ particleCount: big ? 90 : 45, spread: big ? 100 : 70, startVelocity: big ? 45 : 35, origin: { x: 0.5, y: 0.85 }, scalar: 0.9, ticks: 120 });
       // If in review mode, mark this missed question as successfully mastered
       if (isReviewPhase) {
         setMissedQuestionIds(prev => prev.filter(id => id !== currentQ.id));
@@ -286,6 +327,8 @@ export default function QuizModal() {
     } else {
       onAnswerWrong();
       setFeedbackStatus('wrong');
+      setStreakNow(0);
+      setShakeKey(k => k + 1);
       if (!isReviewPhase) {
         setWrongIds(prev => (prev.includes(currentQ.id) ? prev : [...prev, currentQ.id]));
       }
@@ -375,7 +418,7 @@ export default function QuizModal() {
 
   return (
     <div className="quiz-modal-overlay" role="dialog" aria-modal="true" aria-label={`Lesson: ${lessonText.title}`}>
-      <div className="quiz-modal-container">
+      <div className={`quiz-modal-container${shakeKey ? (shakeKey % 2 ? ' shake-a' : ' shake-b') : ''}`}>
         {/* Top bar */}
         <div className="quiz-top-bar">
           <button
@@ -433,8 +476,14 @@ export default function QuizModal() {
         {isFinished ? (
           /* Finished screen */
           <div className="lesson-finished-screen">
-            <div className="finish-badge" aria-hidden="true">
-              <Trophy size={44} />
+            <div className="finish-hero" aria-hidden="true">
+              <span className="finish-rays" />
+              <span className="finish-star s1">★</span>
+              <span className="finish-star s2">★</span>
+              <span className="finish-star s3">★</span>
+              <div className="finish-badge">
+                <Trophy size={44} />
+              </div>
             </div>
             <h2 className="finish-title">Lesson complete!</h2>
             <p className="finish-subtitle">
@@ -451,7 +500,7 @@ export default function QuizModal() {
             <div className="finish-metrics-grid">
               <div className="finish-metric-card is-xp">
                 <span className="metric-icon"><Zap size={18} /></span>
-                <span className="metric-val">+{earnedLessonXp + (activeLesson.xp || 20)}</span>
+                <span className="metric-val">+{shownXp}</span>
                 <span className="metric-label">XP earned</span>
               </div>
               <div className="finish-metric-card is-accuracy">
@@ -649,6 +698,11 @@ export default function QuizModal() {
         {/* Bottom tray: check button, then feedback */}
         {!isFinished && (
           <div className={`quiz-footer-tray ${feedbackStatus || ''}`} aria-live="polite">
+            {feedbackStatus === 'correct' && lastGain > 0 && (
+              <span key={currentIndex + (isReviewPhase ? 'r' : '')} className={`feedback-xp${streakNow >= 3 ? ' is-streak' : ''}`} aria-hidden="true">
+                +{lastGain} XP{streakNow >= 3 ? ' 🔥' : ''}
+              </span>
+            )}
             <div className="footer-tray-inner">
               {feedbackStatus ? (
                 <div className={`feedback-message ${feedbackStatus}`}>
@@ -658,7 +712,7 @@ export default function QuizModal() {
                   <div className="feedback-text">
                     <strong className="feedback-title">
                       {feedbackStatus === 'correct'
-                        ? (isReviewPhase ? 'Got it this time!' : 'Correct!')
+                        ? (isReviewPhase ? 'Got it this time!' : praise)
                         : 'Not quite'}
                     </strong>
                     {feedbackStatus === 'wrong' && currentQ.correctAnswer && (

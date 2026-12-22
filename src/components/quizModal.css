@@ -543,6 +543,7 @@
 /* ---------- Bottom tray ---------- */
 
 .quiz-footer-tray {
+  position: relative;
   flex-shrink: 0;
   padding: var(--space-4) var(--space-6);
   padding-bottom: max(var(--space-4), env(safe-area-inset-bottom));
@@ -864,11 +865,185 @@
   }
 }
 
+/* ---------- Celebrations ---------- */
+
+/* Right answer: the tray pops, the tick bounces and the XP floats up */
+.quiz-footer-tray.correct {
+  animation: trayPop 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.feedback-message.correct .feedback-icon {
+  animation: iconBounce 0.55s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.feedback-xp {
+  position: absolute;
+  right: var(--space-6);
+  top: -0.5rem;
+  padding: 0.3rem 0.75rem;
+  border-radius: 999px;
+  background: var(--brand, #22c55e);
+  color: #fff;
+  font-family: var(--font-heading);
+  font-weight: var(--weight-heavy, 800);
+  font-size: var(--text-sm);
+  box-shadow: 0 6px 16px -4px rgba(34, 197, 94, 0.6);
+  pointer-events: none;
+  animation: xpFloat 1.4s ease-out forwards;
+}
+
+.feedback-xp.is-streak {
+  background: linear-gradient(90deg, #f97316, #facc15);
+  box-shadow: 0 6px 16px -4px rgba(249, 115, 22, 0.6);
+}
+
+/* Wrong answer: a short shake of the whole window */
+.quiz-modal-container.shake-a { animation: quizShakeA 0.45s ease; }
+.quiz-modal-container.shake-b { animation: quizShakeB 0.45s ease; }
+
+.feedback-message.wrong .feedback-icon {
+  animation: iconWobble 0.5s ease;
+}
+
+@keyframes trayPop {
+  0% { transform: translateY(10px); }
+  60% { transform: translateY(-3px); }
+  100% { transform: none; }
+}
+
+@keyframes iconBounce {
+  0% { transform: scale(0.3) rotate(-30deg); }
+  60% { transform: scale(1.35) rotate(8deg); }
+  100% { transform: none; }
+}
+
+@keyframes iconWobble {
+  0%, 100% { transform: none; }
+  25% { transform: rotate(-14deg); }
+  75% { transform: rotate(14deg); }
+}
+
+@keyframes xpFloat {
+  0% { opacity: 0; transform: translateY(14px) scale(0.6); }
+  20% { opacity: 1; transform: translateY(-14px) scale(1.12); }
+  35% { transform: translateY(-18px) scale(1); }
+  80% { opacity: 1; transform: translateY(-26px); }
+  100% { opacity: 0; transform: translateY(-40px); }
+}
+
+@keyframes quizShakeA {
+  0%, 100% { transform: none; }
+  15% { transform: translateX(-10px); }
+  30% { transform: translateX(9px); }
+  45% { transform: translateX(-7px); }
+  60% { transform: translateX(5px); }
+  75% { transform: translateX(-3px); }
+}
+
+@keyframes quizShakeB {
+  0%, 100% { transform: none; }
+  15% { transform: translateX(-10px); }
+  30% { transform: translateX(9px); }
+  45% { transform: translateX(-7px); }
+  60% { transform: translateX(5px); }
+  75% { transform: translateX(-3px); }
+}
+
+/* Lesson complete: spinning rays and twinkling stars behind a bouncing trophy */
+.finish-hero {
+  position: relative;
+  width: 180px;
+  height: 150px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: var(--space-3);
+}
+
+.finish-hero .finish-badge {
+  position: relative;
+  margin-bottom: 0;
+  animation: finishPop 0.6s cubic-bezier(0.34, 1.56, 0.64, 1), trophyBob 2.4s ease-in-out 0.8s infinite;
+  box-shadow: 0 0 0 8px var(--gold-soft), 0 12px 30px -8px rgba(234, 179, 8, 0.7);
+}
+
+.finish-rays {
+  position: absolute;
+  width: 170px;
+  height: 170px;
+  border-radius: 50%;
+  background: repeating-conic-gradient(from 0deg, rgba(250, 204, 21, 0.35) 0deg 12deg, transparent 12deg 30deg);
+  -webkit-mask: radial-gradient(circle, #000 30%, transparent 70%);
+  mask: radial-gradient(circle, #000 30%, transparent 70%);
+  animation: raysIn 0.6s ease-out, raysSpin 12s linear infinite;
+}
+
+.finish-star {
+  position: absolute;
+  color: #facc15;
+  font-size: 1.4rem;
+  text-shadow: 0 0 10px rgba(250, 204, 21, 0.8);
+  opacity: 0;
+  animation: starTwinkle 1.8s ease-in-out infinite;
+}
+
+.finish-star.s1 { top: 4px; left: 18px; animation-delay: 0.3s; }
+.finish-star.s2 { top: 18px; right: 10px; font-size: 1.1rem; animation-delay: 0.8s; }
+.finish-star.s3 { bottom: 6px; left: 34px; font-size: 1rem; animation-delay: 1.3s; }
+
+.finish-title {
+  animation: quizRise 0.5s ease 0.2s both;
+}
+
+.finish-metric-card {
+  animation: metricIn 0.5s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+
+.finish-metric-card:nth-child(1) { animation-delay: 0.35s; }
+.finish-metric-card:nth-child(2) { animation-delay: 0.5s; }
+.finish-metric-card:nth-child(3) { animation-delay: 0.65s; }
+
+@keyframes trophyBob {
+  0%, 100% { transform: translateY(0) rotate(0); }
+  25% { transform: translateY(-6px) rotate(-5deg); }
+  75% { transform: translateY(-6px) rotate(5deg); }
+}
+
+@keyframes raysIn {
+  from { opacity: 0; transform: scale(0.3); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes raysSpin {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes starTwinkle {
+  0%, 100% { opacity: 0; transform: scale(0.4) rotate(0); }
+  50% { opacity: 1; transform: scale(1.2) rotate(30deg); }
+}
+
+@keyframes metricIn {
+  from { opacity: 0; transform: translateY(14px) scale(0.85); }
+  to { opacity: 1; transform: none; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .quiz-modal-overlay,
   .quiz-modal-container,
+  .quiz-modal-container.shake-a,
+  .quiz-modal-container.shake-b,
   .feedback-message,
-  .finish-badge {
+  .feedback-message.correct .feedback-icon,
+  .feedback-message.wrong .feedback-icon,
+  .quiz-footer-tray.correct,
+  .feedback-xp,
+  .finish-badge,
+  .finish-hero .finish-badge,
+  .finish-rays,
+  .finish-title,
+  .finish-metric-card {
     animation: none;
   }
+  .finish-star { display: none; }
 }

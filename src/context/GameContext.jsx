@@ -3,7 +3,6 @@
 import React, { createContext, useContext, useState, useEffect } from 'react';
 import { useAuth } from './AuthContext';
 import { soundEngine } from '../lib/audio';
-import confetti from 'canvas-confetti';
 import { getSavedLanguage, saveLanguagePreference } from '../lib/cookies';
 
 const GameContext = createContext(null);
@@ -113,16 +112,8 @@ export function GameProvider({ children }) {
   };
 
   const completeLesson = (lessonId, earnedXp = 20) => {
+    // The celebration (fanfare and confetti) is played by the lesson window itself.
     soundEngine.playFanfare();
-    try {
-      confetti({
-        particleCount: 80,
-        spread: 70,
-        origin: { y: 0.6 }
-      });
-    } catch {
-      // Confetti fallback
-    }
 
     const nextCompleted = completedLessons.includes(lessonId)
       ? completedLessons
