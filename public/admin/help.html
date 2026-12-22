@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex" />
+  <title>How to edit FliksLingo</title>
+  <link rel="icon" href="/images/mascot.jpg" />
+  <style>
+    body { margin: 0; font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; background: #f8fafc; color: #0f172a; line-height: 1.6; }
+    main { max-width: 760px; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+    h1 { font-size: 1.8rem; margin: 0 0 0.25rem; }
+    h2 { font-size: 1.2rem; margin: 2rem 0 0.5rem; padding-top: 1rem; border-top: 1px solid #e2e8f0; }
+    p, li { font-size: 0.98rem; }
+    .lead { color: #475569; margin-top: 0; }
+    .card { background: #fff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 1rem 1.25rem; margin: 1rem 0; }
+    .warn { background: #fffbeb; border-color: #fde68a; }
+    table { width: 100%; border-collapse: collapse; background: #fff; border: 1px solid #e2e8f0; border-radius: 12px; overflow: hidden; font-size: 0.95rem; }
+    th, td { text-align: left; padding: 0.6rem 0.8rem; border-bottom: 1px solid #e2e8f0; vertical-align: top; }
+    th { background: #f1f5f9; }
+    kbd { background: #f1f5f9; border: 1px solid #cbd5e1; border-radius: 4px; padding: 0 0.35rem; font-size: 0.88em; }
+    a { color: #059669; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>How to edit FliksLingo</h1>
+  <p class="lead">A short guide to the content editor. <a href="/admin">Back to the editor</a></p>
+
+  <h2>Where things are</h2>
+  <table>
+    <tr><th>To change…</th><th>Open</th></tr>
+    <tr><td>Home page text, pictures, the announcement bar, the tutoring card</td><td>📄 Website pages → Home page</td></tr>
+    <tr><td>About us or Contact us</td><td>📄 Website pages → About us / Contact us</td></tr>
+    <tr><td>Lessons, questions, flashcards, culture tips for a language</td><td>📚 Courses → the language</td></tr>
+    <tr><td>A language's name, greeting, badge picture or colours</td><td>🌍 Language list</td></tr>
+    <tr><td>Newsletter subscribers</td><td>🗂️ Subscribers &amp; extras</td></tr>
+  </table>
+
+  <h2>Making a change</h2>
+  <ol>
+    <li>Open the page or course. Sections start folded up: click the <strong>›</strong> arrow beside a section to open it.</li>
+    <li>Change the text.</li>
+    <li>Click <strong>Publish</strong> (at the top, beside the page name), then <strong>Publish now</strong>.</li>
+    <li>The live site updates a few minutes later, once it has rebuilt.</li>
+  </ol>
+  <div class="card">Nothing is saved until you publish. If you leave the page first, the editor asks before throwing your changes away.</div>
+
+  <h2>Editing a course</h2>
+  <p>A course is laid out the same way as the Learn page: <strong>units → lessons → questions</strong>. Open a unit, then a lesson, then a question.</p>
+  <ul>
+    <li><strong>Add a question:</strong> open the lesson, click <em>Add questions</em> under “Questions”, and choose the type. Each type only asks for what it needs.</li>
+    <li><strong>Reorder:</strong> drag the <kbd>≡</kbd> handle on the left of an item.</li>
+    <li><strong>Remove:</strong> the <kbd>×</kbd> on the right of an item.</li>
+  </ul>
+
+  <table>
+    <tr><th>Question type</th><th>What to fill in</th></tr>
+    <tr><td>Multiple choice</td><td>The question, 3–4 answers (including the right one), and the correct answer typed exactly as in the list.</td></tr>
+    <tr><td>Fill in the blank</td><td>A sentence with <code>___</code> where the missing word goes, the words to choose from, and the correct word.</td></tr>
+    <tr><td>Listening</td><td>The sentence the site reads aloud, the answers to choose from, and the correct answer.</td></tr>
+    <tr><td>Build the sentence</td><td>The correct sentence one word at a time, then the word tiles: the same words plus one or two extra.</td></tr>
+    <tr><td>Match the pairs</td><td>About 4 pairs, such as a word and its meaning.</td></tr>
+  </table>
+  <p>Answers, tiles and pairs are shuffled for learners, so the order you type them in doesn't matter.</p>
+
+  <div class="card">
+    <strong>Good questions</strong>
+    <ul>
+      <li>Wrong answers should be believable mistakes, not jokes, so learners have to know the answer.</li>
+      <li>Make sure only one answer is right.</li>
+      <li>Add a one-line explanation: learners see it after they answer.</li>
+      <li>For beginner levels, write the instructions and explanations in English.</li>
+    </ul>
+  </div>
+
+  <h2>Things to know</h2>
+  <div class="card warn">
+    <ul>
+      <li><strong>IDs</strong> (grey, “set automatically”) can't be edited. Learners' progress is saved against them. New items get one automatically.</li>
+      <li><strong>Deleting a lesson</strong> removes it for everyone, and learners who finished it lose that tick. Prefer editing a lesson to deleting it.</li>
+      <li><strong>Level</strong> on a unit groups units on the Learn page. Copy the exact wording from another unit at the same level.</li>
+      <li><strong>New languages</strong> can't be added here. That needs a developer.</li>
+      <li><strong>Pictures</strong> must be JPG, PNG, GIF, WebP or AVIF.</li>
+    </ul>
+  </div>
+
+  <h2>Signing out</h2>
+  <p>Use <strong>🔒 Sign out</strong> in the top bar. Sign-ins last 8 hours, after which you'll be asked to sign in again. Publish your changes before that, or they may not save.</p>
+</main>
+</body>
+</html>
