@@ -29,7 +29,7 @@ import { mandarinAllUnits } from './mandarinCurriculum';
 import { mandarinFlashcards } from './mandarinFlashcards';
 import { mandarinCultureVault } from './mandarinCultureVault';
 
-// Decap CMS Managed Data Sources
+// Editable content (changed through the in-app editors)
 import languagesMetaCms from './cms/languages_meta.json';
 import leaderboardCms from './cms/leaderboard.json';
 import spanishCms from './cms/curricula/spanish.json';
@@ -341,9 +341,9 @@ const RAW_LANGUAGES = {
 };
 
 /**
- * Merges a base language definition with Decap CMS metadata and curriculum JSON.
+ * Merges a base language definition with the editable language list and course JSON.
  * Preserves full curriculum banks while applying edits or newly added units, lessons,
- * questions, flashcards, and culture vault items authored in Decap CMS.
+ * questions, flashcards, and culture vault items made in the in-app editors.
  */
 export function mergeLanguageWithCmsData(baseLang, metaOverride = null, cmsDoc = null) {
   if (!baseLang) return null;

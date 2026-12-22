@@ -1,8 +1,8 @@
 'use client';
 
 // Everything the in-app lesson editor needs apart from its screen:
-// who may edit, reading/saving/deleting lesson files (through the same
-// admin-only /api/decap backend as the /admin editor), checking a lesson for
+// who may edit, reading/saving/deleting lesson files (through the
+// admin-only /api/content backend), checking a lesson for
 // mistakes, and showing just-saved lessons on the Learn page while the live
 // site rebuilds.
 
@@ -166,7 +166,10 @@ export function useCanEditLessons() {
     if (sessionStorage.getItem(notEditorKey)) return undefined;
     (async () => {
       try {
-        let ok = (await fetch('/api/admin/session', { credentials: 'same-origin' })).ok;
+        // A session left by someone else on this browser doesn't count.
+        const res = await fetch('/api/admin/session', { credentials: 'same-origin' });
+        const held = res.ok ? (await res.json()).email : '';
+        let ok = Boolean(held) && (held === 'local-dev' || held === String(user.email || '').toLowerCase());
         if (!ok) ok = await startEditorSession(user);
         if (cancelled) return;
         if (ok) setCanEdit(true);
@@ -188,7 +191,7 @@ export function useCanEditLessons() {
 
 async function editorApi(user, action, params) {
   const call = () =>
-    fetch('/api/decap', {
+    fetch('/api/content', {
       method: 'POST',
       credentials: 'same-origin',
       headers: { 'Content-Type': 'application/json' },

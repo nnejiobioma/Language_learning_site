@@ -1,9 +1,9 @@
-// Server-side admin sign-in for the content editor (/admin) and other
-// admin-only endpoints. Used by src/proxy.js and by API route handlers.
+// Server-side admin sign-in for the in-app editors and other admin-only
+// endpoints (/api/content, the subscriber list). Used by API route handlers.
 //
 // How it works:
-// 1. /admin/login signs the person in with Firebase (Google or email) and
-//    sends their Firebase ID token to POST /api/admin/session.
+// 1. When an editor signs in to the site, the app sends their Firebase ID
+//    token to POST /api/admin/session (see useCanEditLessons).
 // 2. That route asks Google to confirm the token, checks the email is on
 //    the admin list, and sets a signed, HttpOnly session cookie.
 // 3. Every admin request checks that cookie's signature, expiry and email.

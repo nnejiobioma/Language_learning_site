@@ -6,7 +6,7 @@ import {
 
 export const dynamic = 'force-dynamic';
 
-// Who is signed in to the editor (used by /admin/login).
+// Who holds the editor session (used by the in-app editors).
 export async function GET(request) {
   const email = await getAdmin(request);
   return email

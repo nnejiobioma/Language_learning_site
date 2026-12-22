@@ -279,6 +279,8 @@ export function AuthProvider({ children }) {
   };
 
   const logout = async () => {
+    // End any editor session too, so the next person on this browser can't edit.
+    fetch('/api/admin/session', { method: 'DELETE', credentials: 'same-origin' }).catch(() => {});
     if (isFirebaseConfigured && auth) {
       await fbSignOut(auth);
     } else {
