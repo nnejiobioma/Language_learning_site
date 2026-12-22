@@ -33,22 +33,10 @@ export default function LandingPage() {
   return (
     <div className="lp-root">
       {announcement.enabled && announcement.text && (
-        <div
-          style={{
-            background: 'linear-gradient(90deg, #059669 0%, #10b981 100%)',
-            color: '#ffffff',
-            textAlign: 'center',
-            padding: '0.5rem 1rem',
-            fontSize: '0.85rem',
-            fontWeight: 600
-          }}
-        >
+        <div className="lp-announcement">
           <span>{announcement.text} </span>
           {announcement.linkUrl && (
-            <Link
-              href={announcement.linkUrl}
-              style={{ color: '#ffffff', textDecoration: 'underline', fontWeight: 800, marginLeft: 8 }}
-            >
+            <Link href={announcement.linkUrl} className="lp-announcement-link">
               {announcement.linkText || 'Learn more →'}
             </Link>
           )}

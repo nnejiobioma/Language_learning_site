@@ -1,19 +1,20 @@
-/* FliksLingo landing page — light theme (emerald + warm yellow). Scoped with .lp- prefix. */
+/* FliksLingo landing page. Scoped with the .lp- prefix; colours come from styles/tokens.css. */
 
 .lp-root {
-  --lp-bg: #ffffff;
-  --lp-card-bg: #ffffff;
-  --lp-nav-bg: rgba(255, 255, 255, 0.88);
-  --lp-tint: #f0fdf4;
-  --lp-ink: #0f172a;
-  --lp-muted: #475569;
-  --lp-line: #e2e8f0;
-  --lp-green: #059669;
-  --lp-green-bright: #10b981;
-  --lp-green-soft: #d1fae5;
+  /* Landing aliases for the shared tokens in styles/tokens.css */
+  --lp-bg: var(--surface);
+  --lp-card-bg: var(--surface);
+  --lp-nav-bg: var(--surface);
+  --lp-tint: var(--brand-soft);
+  --lp-ink: var(--text);
+  --lp-muted: var(--text-2);
+  --lp-line: var(--border);
+  --lp-green: var(--brand-strong);
+  --lp-green-bright: var(--brand);
+  --lp-green-soft: var(--brand-soft);
   --lp-yellow: #facc15;
-  --lp-yellow-deep: #f59e0b;
-  --lp-yellow-soft: #fef9c3;
+  --lp-yellow-deep: var(--gold);
+  --lp-yellow-soft: var(--gold-soft);
 
   background: var(--lp-bg);
   color: var(--lp-ink);
@@ -26,38 +27,10 @@
   box-sizing: border-box;
 }
 
-/* Dark theme overrides for landing page */
-html.dark .lp-root,
-html[data-theme="dark"] .lp-root {
-  --lp-bg: #090d16;
-  --lp-card-bg: #111827;
-  --lp-nav-bg: rgba(9, 13, 22, 0.88);
-  --lp-tint: rgba(15, 23, 42, 0.7);
-  --lp-ink: #f8fafc;
-  --lp-muted: #94a3b8;
-  --lp-line: rgba(255, 255, 255, 0.08);
-  --lp-green-soft: rgba(16, 185, 129, 0.15);
-  --lp-yellow-soft: rgba(245, 158, 11, 0.15);
-}
-
-@media (prefers-color-scheme: dark) {
-  html:not(.light) .lp-root {
-    --lp-bg: #090d16;
-    --lp-card-bg: #111827;
-    --lp-nav-bg: rgba(9, 13, 22, 0.88);
-    --lp-tint: rgba(15, 23, 42, 0.7);
-    --lp-ink: #f8fafc;
-    --lp-muted: #94a3b8;
-    --lp-line: rgba(255, 255, 255, 0.08);
-    --lp-green-soft: rgba(16, 185, 129, 0.15);
-    --lp-yellow-soft: rgba(245, 158, 11, 0.15);
-  }
-}
-
 .lp-root h1,
 .lp-root h2,
 .lp-root h3 {
-  font-family: var(--font-primary), system-ui, sans-serif;
+  font-family: var(--font-heading), system-ui, sans-serif;
   line-height: 1.15;
   letter-spacing: -0.02em;
 }
@@ -75,11 +48,9 @@ html[data-theme="dark"] .lp-root {
   top: 0;
   z-index: 50;
   background: var(--lp-nav-bg);
-  backdrop-filter: blur(20px);
-  -webkit-backdrop-filter: blur(20px);
   border-bottom: 1px solid var(--lp-line);
   padding: 0.65rem 0;
-  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  box-shadow: var(--shadow-md);
   transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
@@ -109,15 +80,15 @@ html[data-theme="dark"] .lp-root {
   border-radius: 13px;
   object-fit: cover;
   border: 2.5px solid var(--lp-yellow-deep);
-  box-shadow: 0 0 16px rgba(245, 158, 11, 0.35);
-  background: #1e293b;
+  box-shadow: none;
+  background: var(--surface);
   flex-shrink: 0;
   transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
 
 .lp-brand:hover .lp-brand-img {
   transform: scale(1.03);
-  box-shadow: 0 0 22px rgba(245, 158, 11, 0.45);
+  box-shadow: none;
 }
 
 .lp-brand-text {
@@ -127,14 +98,11 @@ html[data-theme="dark"] .lp-root {
 }
 
 .lp-brand-name {
-  font-family: var(--font-primary), sans-serif;
+  font-family: var(--font-heading), sans-serif;
   font-size: 1.7rem;
-  font-weight: 850;
+  font-weight: 800;
   letter-spacing: -0.03em;
-  background: linear-gradient(135deg, #10b981 0%, #34d399 45%, #fbbf24 100%);
-  -webkit-background-clip: text;
-  background-clip: text;
-  -webkit-text-fill-color: transparent;
+  color: var(--brand-text);
   line-height: 1.08;
 }
 
@@ -170,7 +138,7 @@ html[data-theme="dark"] .lp-root {
   justify-content: center;
   padding: 0.9rem 1.8rem;
   border-radius: 14px;
-  font-family: var(--font-primary), sans-serif;
+  font-family: var(--font-heading), sans-serif;
   font-weight: 700;
   font-size: 1.02rem;
   text-decoration: none;
@@ -200,8 +168,8 @@ html[data-theme="dark"] .lp-root {
 
 .lp-btn-primary {
   background: var(--lp-green-bright);
-  color: #ffffff;
-  box-shadow: 0 5px 0 var(--lp-green);
+  color: var(--text);
+  box-shadow: 0 5px 0 var(--shadow-press);
 }
 
 .lp-btn-primary:hover {
@@ -209,7 +177,7 @@ html[data-theme="dark"] .lp-root {
 }
 
 .lp-btn-ghost {
-  background: #ffffff;
+  background: var(--surface);
   color: var(--lp-green);
   border: 2px solid var(--lp-green-soft);
 }
@@ -221,7 +189,7 @@ html[data-theme="dark"] .lp-root {
 .lp-btn-light {
   background: var(--lp-yellow);
   color: #422006;
-  box-shadow: 0 5px 0 var(--lp-yellow-deep);
+  box-shadow: 0 5px 0 var(--shadow-press);
 }
 
 /* Hero */
@@ -229,10 +197,7 @@ html[data-theme="dark"] .lp-root {
   position: relative;
   overflow: hidden;
   padding: 2.25rem 0 3.5rem;
-  background:
-    radial-gradient(circle at 85% 10%, var(--lp-yellow-soft), transparent 45%),
-    radial-gradient(circle at 5% 90%, var(--lp-green-soft), transparent 45%),
-    var(--lp-bg);
+  background: var(--surface);
 }
 
 .lp-hero-grid {
@@ -260,14 +225,8 @@ html[data-theme="dark"] .lp-root {
 }
 
 .lp-highlight {
-  color: #047857;
-  background: linear-gradient(transparent 62%, var(--lp-yellow) 62%);
-}
-
-html.dark .lp-highlight,
-html[data-theme="dark"] .lp-highlight {
-  color: #34d399;
-  background: linear-gradient(transparent 62%, rgba(245, 158, 11, 0.4) 62%);
+  color: var(--brand-text);
+  background: linear-gradient(transparent 62%, var(--highlight-mark) 62%);
 }
 
 .lp-lead {
@@ -292,7 +251,7 @@ html[data-theme="dark"] .lp-highlight {
 
 .lp-stats strong {
   display: block;
-  font-family: var(--font-primary), sans-serif;
+  font-family: var(--font-heading), sans-serif;
   font-size: 1.75rem;
   color: var(--lp-green);
 }
@@ -323,8 +282,8 @@ html[data-theme="dark"] .lp-highlight {
   aspect-ratio: 1;
   object-fit: cover;
   border-radius: 32px;
-  border: 5px solid #ffffff;
-  box-shadow: 0 25px 50px -12px rgba(5, 150, 105, 0.35);
+  border: 5px solid var(--border-strong);
+  box-shadow: none;
 }
 
 .lp-float {
@@ -335,7 +294,7 @@ html[data-theme="dark"] .lp-highlight {
   border-radius: 14px;
   font-weight: 700;
   font-size: 0.9rem;
-  box-shadow: 0 10px 25px -8px rgba(15, 23, 42, 0.18);
+  box-shadow: var(--shadow-md);
   animation: lp-bob 4s ease-in-out infinite alternate;
 }
 
@@ -389,7 +348,7 @@ html[data-theme="dark"] .lp-highlight {
 .lp-lang-card:hover {
   transform: translateY(-5px);
   border-color: var(--lp-green-bright);
-  box-shadow: 0 18px 30px -12px rgba(16, 185, 129, 0.35);
+  box-shadow: none;
 }
 
 .lp-lang-img {
@@ -406,7 +365,7 @@ html[data-theme="dark"] .lp-highlight {
 }
 
 .lp-lang-name {
-  font-family: var(--font-primary), sans-serif;
+  font-family: var(--font-heading), sans-serif;
   font-weight: 800;
   font-size: 1.1rem;
 }
@@ -478,12 +437,12 @@ html[data-theme="dark"] .lp-highlight {
   height: 56px;
   border-radius: 50%;
   background: var(--lp-green-bright);
-  color: #ffffff;
-  font-family: var(--font-primary), sans-serif;
+  color: var(--text);
+  font-family: var(--font-heading), sans-serif;
   font-weight: 800;
   font-size: 1.4rem;
   margin-bottom: 1rem;
-  box-shadow: 0 5px 0 var(--lp-green);
+  box-shadow: 0 5px 0 var(--shadow-press);
 }
 
 .lp-step h3 {
@@ -500,8 +459,8 @@ html[data-theme="dark"] .lp-highlight {
   text-align: center;
   padding: 4rem 2rem;
   border-radius: 32px;
-  background: linear-gradient(135deg, var(--lp-green-bright), var(--lp-green));
-  color: #ffffff;
+  background: var(--brand-strong);
+  color: var(--text);
 }
 
 .lp-final-cta h2 {
@@ -622,6 +581,23 @@ html[data-theme="dark"] .lp-highlight {
   .lp-btn-sm { padding: 0.4rem 0.7rem; font-size: 0.8rem; }
 }
 
-.lp-nav-actions{display:flex;align-items:center;gap:16px}
-.lp-nav-login{color:#4b5563;font-weight:600;text-decoration:none}
-.lp-nav-login:hover{color:#059669}
+.lp-nav-actions{display: flex;align-items: center;gap: 16px}
+.lp-nav-login{color: var(--text-2);font-weight: 600;text-decoration: none}
+.lp-nav-login:hover{color: var(--brand-text)}
+
+/* CMS announcement bar */
+.lp-announcement {
+  background: var(--brand-strong);
+  color: var(--text-on-accent);
+  text-align: center;
+  padding: 0.5rem 1rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.lp-announcement-link {
+  color: var(--text-on-accent);
+  text-decoration: underline;
+  font-weight: 700;
+  margin-left: 8px;
+}

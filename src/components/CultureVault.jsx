@@ -22,6 +22,7 @@ import {
   Check,
   FolderOpen
 } from 'lucide-react';
+import './cultureVault.css';
 
 // Helper icon selector based on subsection name
 function getSubSectionIcon(categoryName) {

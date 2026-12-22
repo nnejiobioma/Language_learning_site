@@ -2,22 +2,24 @@
 
 import React, { useEffect } from 'react';
 import Link from 'next/link';
-import { useRouter } from 'next/navigation';
-import Header from '../../components/Header';
-import LessonPath from '../../components/LessonPath';
-import FlashcardsView from '../../components/FlashcardsView';
-import CultureVault from '../../components/CultureVault';
-import CBTExamView from '../../components/CBTExamView';
-import LeaderboardView from '../../components/LeaderboardView';
-import QuizModal from '../../components/QuizModal';
-import HeartModal from '../../components/HeartModal';
-import SubscribeButton from '../../components/SubscribeButton';
-import { useGame } from '../../context/GameContext';
-import { useAuth } from '../../context/AuthContext';
+import { useRouter, usePathname } from 'next/navigation';
+import Header from './Header';
+import LessonPath from './LessonPath';
+import FlashcardsView from './FlashcardsView';
+import CultureVault from './CultureVault';
+import CBTExamView from './CBTExamView';
+import LeaderboardView from './LeaderboardView';
+import QuizModal from './QuizModal';
+import HeartModal from './HeartModal';
+import SubscribeButton from './SubscribeButton';
+import { useAuth } from '../context/AuthContext';
+import { tabFromPath } from '../lib/learnTabs';
+import './learnScreen.css';
 
-export default function LearnPage() {
+// The signed-in app shell for /learn and its sections. The active section comes from the URL.
+export default function LearnScreen() {
   const router = useRouter();
-  const { activeTab } = useGame();
+  const activeTab = tabFromPath(usePathname()) || 'learn';
   const { user, loading } = useAuth();
 
   // Every learner must have an account: send visitors without one to sign up.

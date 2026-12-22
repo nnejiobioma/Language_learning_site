@@ -1,9 +1,15 @@
+import { Outfit, Plus_Jakarta_Sans } from 'next/font/google';
+import '../styles/tokens.css';
 import './globals.css';
 import './landing.css';
 import { AuthProvider } from '../context/AuthContext';
 import { GameProvider } from '../context/GameContext';
 import { ThemeProvider } from '../context/ThemeContext';
 import CookieBanner from '../components/CookieBanner';
+
+// Self-hosted by next/font and exposed as CSS variables (used in styles/tokens.css)
+const outfit = Outfit({ subsets: ['latin'], variable: '--font-outfit', display: 'swap' });
+const jakarta = Plus_Jakarta_Sans({ subsets: ['latin'], variable: '--font-jakarta', display: 'swap' });
 
 export const metadata = {
   title: 'FliksLingo — Master World Languages with Gamified Learning',
@@ -41,16 +47,10 @@ const themeInitScript = `
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" suppressHydrationWarning>
+    <html lang="en" className={`${outfit.variable} ${jakarta.variable}`} suppressHydrationWarning>
       <head>
         <meta name="color-scheme" content="light dark" />
         <script dangerouslySetInnerHTML={{ __html: themeInitScript }} />
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-        <link 
-          href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" 
-          rel="stylesheet" 
-        />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <link rel="icon" href="/images/mascot.jpg" />
       </head>

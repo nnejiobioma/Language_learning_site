@@ -1,6 +1,7 @@
 'use client';
 
 import React from 'react';
+import './avatar.css';
 
 // Fun built-in avatars: an emoji on a coloured gradient.
 export const AVATARS = [

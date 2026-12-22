@@ -1,0 +1,407 @@
+/* Styles for FlashcardsView.jsx.
+   Colours, spacing and type come from styles/tokens.css. */
+
+.flashcards-container {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.flashcards-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+.view-title {
+  font-family: var(--font-heading);
+  font-size: 1.85rem;
+  font-weight: 800;
+}
+
+.view-subtitle {
+  font-size: 0.95rem;
+  color: var(--text-2);
+  max-width: 600px;
+  margin-top: 0.25rem;
+}
+
+.mastery-stat-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 1rem 1.5rem;
+  min-width: 220px;
+}
+
+.mastery-label {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--text-3);
+}
+
+.mastery-progress-row {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 0.4rem;
+}
+
+.mastery-score {
+  font-family: var(--font-heading);
+  font-size: 1.25rem;
+  font-weight: 800;
+}
+
+.mastery-bar-track {
+  flex: 1;
+  height: 8px;
+  background: var(--surface-3);
+  border-radius: 9999px;
+  overflow: hidden;
+}
+
+.mastery-bar-fill {
+  height: 100%;
+  background: var(--brand-strong);
+  border-radius: 9999px;
+}
+
+.category-filter-bar {
+  display: flex;
+  gap: 0.65rem;
+  flex-wrap: wrap;
+}
+
+.filter-cat-pill {
+  padding: 0.5rem 1.15rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 9999px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--text-2);
+}
+
+.filter-cat-pill:hover {
+  color: var(--text);
+  border-color: var(--border-strong);
+}
+
+.filter-cat-pill.active {
+  background: var(--brand-strong);
+  color: #ffffff;
+  border-color: #34d399;
+  box-shadow: none;
+}
+
+/* 3D Flashcard Scene */
+.card-stage-wrapper {
+  perspective: 1200px;
+  max-width: 680px;
+  width: 100%;
+  margin: 1.5rem auto;
+}
+
+.flashcard-3d-scene {
+  width: 100%;
+  min-height: 380px;
+  position: relative;
+  transform-style: preserve-3d;
+  transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+  cursor: pointer;
+}
+
+.flashcard-3d-scene.flipped {
+  transform: rotateY(180deg);
+}
+
+.flashcard-face {
+  position: absolute;
+  inset: 0;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  background: var(--surface);
+  border: 2px solid var(--border-strong);
+  border-radius: 28px;
+  padding: 2.2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: var(--shadow-md);
+}
+
+.flashcard-back {
+  transform: rotateY(180deg);
+  background: var(--surface);
+  border-color: var(--brand-border);
+}
+
+.card-top-tags {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.card-cat-tag {
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--gold);
+  background: var(--gold-soft);
+  padding: 0.3rem 0.75rem;
+  border-radius: 8px;
+}
+
+.mastery-star-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.35rem 0.8rem;
+  background: var(--surface-3);
+  border-radius: 8px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--text-2);
+}
+
+.mastery-star-btn.mastered {
+  background: var(--brand-soft);
+  color: var(--brand-text);
+  border: 1px solid var(--brand-border);
+}
+
+.card-main-word-area {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 0.75rem;
+}
+
+.card-word-native {
+  font-family: var(--font-heading);
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: var(--text);
+}
+
+.phonetic-break {
+  display: block;
+  content: "";
+  margin: 0.15rem 0;
+}
+
+.card-phonetic-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  background: var(--surface);
+  border: 1px solid var(--info-border);
+  box-shadow: var(--shadow-sm);
+  padding: 0.4rem 1.1rem;
+  border-radius: 9999px;
+  margin-top: 0.4rem;
+  margin-bottom: 0.35rem;
+}
+
+.card-phonetic-badge.back-phonetic-badge {
+  background: var(--select-soft);
+  border-color: var(--select-border);
+}
+
+.phonetic-lead-label {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  color: var(--info-text);
+}
+
+.card-phonetic {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--text);
+  letter-spacing: 0.04em;
+  font-family: monospace;
+}
+
+.card-audio-speaker-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: var(--brand-soft);
+  border: 1px solid var(--brand-border);
+  color: var(--brand-text);
+  padding: 0.6rem 1.25rem;
+  border-radius: 9999px;
+  font-size: 0.92rem;
+  font-weight: 700;
+  margin-top: 0.5rem;
+}
+
+.card-audio-speaker-btn:hover {
+  background: rgba(16, 185, 129, 0.3);
+}
+
+.card-translation-text {
+  font-family: var(--font-heading);
+  font-size: 1.85rem;
+  font-weight: 800;
+  color: var(--brand-text);
+}
+
+.card-example-box {
+  background: var(--surface-2);
+  border-radius: 14px;
+  padding: 1rem 1.5rem;
+  max-width: 480px;
+}
+
+.example-label {
+  font-size: 0.75rem;
+  color: var(--text-3);
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+.example-quote {
+  font-style: italic;
+  font-size: 1rem;
+  color: var(--text);
+  margin-top: 0.2rem;
+}
+
+.card-bottom-hint {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  font-size: 0.82rem;
+  color: var(--text-3);
+}
+
+.flashcards-controls-row {
+  max-width: 680px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.card-nav-arrow-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.5rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+.card-nav-arrow-btn.next {
+  background: var(--brand-strong);
+  color: #ffffff;
+  border-color: #34d399;
+}
+
+.card-counter-indicator {
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--text-3);
+}
+
+.shuffle-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.65rem 1rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-2);
+}
+
+@media (max-width: 768px) {
+  .flashcard-3d-scene {
+    min-height: 340px;
+  }
+
+  .flashcard-face {
+    padding: 1.5rem;
+  }
+
+  .card-word-native {
+    font-size: 2rem;
+  }
+
+  .flashcards-controls-row {
+    max-width: 100%;
+    box-sizing: border-box;
+    padding: 0 0.25rem;
+  }
+
+  .card-nav-arrow-btn {
+    padding: 0.6rem 0.95rem;
+    font-size: 0.85rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .card-stage-wrapper {
+    margin: 1rem auto;
+  }
+
+  .flashcard-3d-scene {
+    min-height: 320px;
+  }
+
+  .flashcard-face {
+    padding: 1.25rem 1rem;
+    border-radius: 20px;
+  }
+
+  .card-word-native {
+    font-size: 1.75rem;
+  }
+
+  .card-translation-text {
+    font-size: 1.35rem;
+  }
+
+  .card-example-box {
+    padding: 0.75rem 1rem;
+  }
+
+  .flashcards-controls-row {
+    flex-wrap: wrap;
+    gap: 0.65rem;
+    justify-content: space-between;
+  }
+
+  .card-counter-indicator {
+    order: -1;
+    width: 100%;
+    text-align: center;
+    margin-bottom: 0.15rem;
+  }
+
+  .card-nav-arrow-btn {
+    padding: 0.55rem 0.85rem;
+    font-size: 0.84rem;
+    gap: 0.35rem;
+  }
+
+  .shuffle-btn {
+    padding: 0.55rem 0.75rem;
+    font-size: 0.82rem;
+  }
+}

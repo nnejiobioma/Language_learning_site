@@ -1,0 +1,122 @@
+/* Styles for HeartModal.jsx.
+   Colours, spacing and type come from styles/tokens.css. */
+
+.heart-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: var(--overlay);
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+  z-index: 210;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+}
+
+.heart-modal-card {
+  width: 100%;
+  max-width: 480px;
+  background: var(--surface);
+  border: 1px solid var(--border-strong);
+  border-radius: 28px;
+  padding: 2.2rem;
+  position: relative;
+  box-shadow: var(--shadow-md);
+  animation: modalScale 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.heart-close-btn {
+  position: absolute;
+  top: 1.25rem;
+  right: 1.25rem;
+  color: var(--text-3);
+}
+
+.heart-close-btn:hover {
+  color: var(--text);
+}
+
+/* Light mode overrides for Auth inputs */
+
+/* Heart Modal */
+.heart-graphic-area {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 1.25rem;
+}
+
+.giant-heart.pulsing {
+  animation: pulseHeart 1.5s infinite ease-in-out;
+}
+
+.current-hearts-count {
+  font-family: var(--font-heading);
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: var(--danger-text);
+  margin-top: 0.75rem;
+}
+
+.heart-modal-title {
+  font-family: var(--font-heading);
+  font-size: 1.5rem;
+  font-weight: 800;
+  text-align: center;
+  margin-bottom: 0.5rem;
+}
+
+.heart-modal-desc {
+  font-size: 0.9rem;
+  color: var(--text-2);
+  text-align: center;
+  line-height: 1.5;
+  margin-bottom: 1.5rem;
+}
+
+.full-refill-btn {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  padding: 0.95rem;
+  background: var(--danger);
+  color: #ffffff;
+  border-radius: 14px;
+  font-size: 1rem;
+  font-weight: 800;
+  box-shadow: 0 6px 0 #b91c1c;
+}
+
+.heart-tip-box {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: var(--surface-2);
+  border-radius: 12px;
+  padding: 0.75rem 1rem;
+  margin-top: 1.2rem;
+  font-size: 0.8rem;
+  color: var(--text-3);
+}
+
+@media (max-width: 640px) {
+  .heart-modal-card {
+    max-width: calc(100vw - 1.5rem);
+    width: 100%;
+    max-height: 90vh;
+    overflow-y: auto;
+    padding: 1.25rem;
+    border-radius: 20px;
+    box-sizing: border-box;
+  }
+}
+
+@media (max-width: 400px) {
+  .heart-modal-card {
+    max-width: calc(100vw - 1rem);
+    padding: 1.1rem 0.85rem;
+  }
+}

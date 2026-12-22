@@ -12,6 +12,7 @@ import {
   TrendingUp,
   ShieldCheck
 } from 'lucide-react';
+import './leaderboard.css';
 
 export default function LeaderboardView() {
   const { xp, streak, currentLanguage } = useGame();

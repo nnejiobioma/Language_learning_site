@@ -1,0 +1,171 @@
+/* ==========================================================================
+   FliksLingo design tokens — the single source of colour, type, spacing,
+   radius and shadow values. Every stylesheet should use these variables
+   instead of hard-coded values.
+
+   Theme switching: the theme script in app/layout.jsx always puts either
+   `light` or `dark` on <html>. Light values are the default; `html.dark`
+   swaps the colour tokens. The media query only applies before that script
+   has run (or if it fails).
+   ========================================================================== */
+
+:root {
+  /* Typography — families are loaded with next/font in app/layout.jsx */
+  --font-heading: var(--font-outfit), system-ui, -apple-system, sans-serif;
+  --font-body: var(--font-jakarta), system-ui, -apple-system, sans-serif;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.375rem;
+  --text-2xl: 1.75rem;
+  --text-3xl: 2.25rem;
+
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+  --weight-heavy: 800;
+
+  /* Spacing scale (4px base) */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+
+  /* Corner radius */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+  --radius-full: 9999px;
+
+  /* Layout */
+  --content-width: 1240px;
+  --header-height: 64px;
+
+  /* ---- Colour: light theme (default) ---- */
+  --bg: #f8fafc;
+  --surface: #ffffff;
+  --surface-2: #f1f5f9;
+  --surface-3: #e2e8f0;
+  --border: #e2e8f0;
+  --border-strong: #cbd5e1;
+
+  --text: #0f172a;
+  --text-2: #475569;
+  --text-3: #64748b;
+  --text-on-accent: #ffffff;
+
+  --brand: #10b981;
+  --brand-strong: #059669;
+  --brand-text: #047857;
+  --brand-soft: #ecfdf5;
+  --brand-border: #a7f3d0;
+
+  --gold: #f59e0b;
+  --gold-text: #b45309;
+  --gold-soft: #fffbeb;
+  --gold-border: #fde68a;
+
+  --danger: #ef4444;
+  --danger-text: #dc2626;
+  --danger-soft: #fef2f2;
+  --danger-border: #fecaca;
+
+  --orange-text: #c2410c;
+
+  --info-text: #0369a1;
+  --info-soft: #f0f9ff;
+  --info-border: #bae6fd;
+
+  /* "Selected" state (answers, palette) — kept distinct from brand green = correct */
+  --select: #3b82f6;
+  --select-text: #1d4ed8;
+  --select-soft: #eff6ff;
+  --select-border: #93c5fd;
+
+  /* Marker-pen highlight behind key words (landing hero) */
+  --highlight-mark: #facc15;
+
+  --overlay: rgba(15, 23, 42, 0.55);
+
+  --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.06), 0 1px 3px rgba(15, 23, 42, 0.04);
+  --shadow-md: 0 8px 24px -8px rgba(15, 23, 42, 0.14);
+  --shadow-press: var(--border-strong);
+
+  color-scheme: light;
+}
+
+html.dark {
+  --bg: #0b1120;
+  --surface: #131b2b;
+  --surface-2: #1a2436;
+  --surface-3: #243045;
+  --border: #233047;
+  --border-strong: #334155;
+
+  --text: #f1f5f9;
+  --text-2: #94a3b8;
+  --text-3: #64748b;
+
+  --brand-text: #34d399;
+  --brand-soft: rgba(16, 185, 129, 0.12);
+  --brand-border: rgba(16, 185, 129, 0.35);
+
+  --gold-text: #fbbf24;
+  --gold-soft: rgba(245, 158, 11, 0.12);
+  --gold-border: rgba(245, 158, 11, 0.35);
+
+  --danger-text: #f87171;
+  --danger-soft: rgba(239, 68, 68, 0.12);
+  --danger-border: rgba(239, 68, 68, 0.35);
+
+  --orange-text: #fb923c;
+
+  --info-text: #38bdf8;
+  --info-soft: rgba(56, 189, 248, 0.12);
+  --info-border: rgba(56, 189, 248, 0.35);
+
+  --select-text: #60a5fa;
+  --select-soft: rgba(59, 130, 246, 0.14);
+  --select-border: rgba(59, 130, 246, 0.5);
+
+  --highlight-mark: rgba(245, 158, 11, 0.4);
+
+  --overlay: rgba(2, 6, 23, 0.75);
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 12px 32px -12px rgba(0, 0, 0, 0.6);
+  --shadow-press: #0b1120;
+
+  color-scheme: dark;
+}
+
+/* Before the theme script runs: follow the device setting */
+@media (prefers-color-scheme: dark) {
+  html:not(.light):not(.dark) {
+    --bg: #0b1120;
+    --surface: #131b2b;
+    --surface-2: #1a2436;
+    --surface-3: #243045;
+    --border: #233047;
+    --border-strong: #334155;
+    --text: #f1f5f9;
+    --text-2: #94a3b8;
+    --text-3: #64748b;
+    color-scheme: dark;
+  }
+}
+
+@media (max-width: 768px) {
+  :root {
+    --header-height: 56px;
+  }
+}

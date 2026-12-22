@@ -9,12 +9,12 @@
   transform: translateX(-50%);
   width: min(680px, calc(100vw - 1.5rem));
   z-index: 1000;
-  background: var(--bg-dropdown);
-  color: var(--text-primary);
-  border: 1px solid var(--border-subtle);
+  background: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--border);
   border-radius: 14px;
   padding: 0.75rem 0.75rem 0.75rem 1rem;
-  box-shadow: 0 12px 32px -8px rgba(15, 23, 42, 0.3);
+  box-shadow: var(--shadow-md);
   animation: cookieBarIn 0.25s ease-out;
 }
 
@@ -30,7 +30,7 @@
 }
 
 .cookie-bar-icon {
-  color: var(--emerald);
+  color: var(--brand);
   flex-shrink: 0;
 }
 
@@ -38,11 +38,11 @@
   flex: 1;
   font-size: 0.88rem;
   line-height: 1.45;
-  color: var(--text-secondary);
+  color: var(--text-2);
 }
 
 .cookie-bar-text a {
-  color: var(--text-primary);
+  color: var(--text);
   font-weight: 600;
   text-decoration: underline;
   text-underline-offset: 2px;
@@ -64,26 +64,26 @@
   border-radius: 9px;
   font-size: 0.82rem;
   font-weight: 600;
-  color: var(--text-secondary);
+  color: var(--text-2);
 }
 
 .cookie-bar-details-btn:hover {
-  background: var(--bg-dropdown-item-hover);
-  color: var(--text-primary);
+  background: var(--surface-2);
+  color: var(--text);
 }
 
 .cookie-bar-accept {
   height: 34px;
   padding: 0 1.1rem;
   border-radius: 9px;
-  background: #059669;
+  background: var(--brand-strong);
   color: #ffffff;
   font-size: 0.85rem;
   font-weight: 700;
 }
 
 .cookie-bar-accept:hover {
-  background: #047857;
+  background: var(--brand-strong);
 }
 
 .cookie-bar-table {
@@ -91,25 +91,25 @@
   margin-top: 0.75rem;
   border-collapse: collapse;
   font-size: 0.78rem;
-  color: var(--text-secondary);
+  color: var(--text-2);
 }
 
 .cookie-bar-table th,
 .cookie-bar-table td {
   text-align: left;
   padding: 0.4rem 0.5rem;
-  border-top: 1px solid var(--border-subtle);
+  border-top: 1px solid var(--border);
   vertical-align: top;
 }
 
 .cookie-bar-table th {
   font-weight: 700;
-  color: var(--text-primary);
+  color: var(--text);
 }
 
 .cookie-bar-table code {
   font-size: 0.74rem;
-  color: var(--text-primary);
+  color: var(--text);
 }
 
 @media (max-width: 640px) {

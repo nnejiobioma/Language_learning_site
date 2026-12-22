@@ -49,6 +49,7 @@ import {
   Square,
   UserCheck
 } from 'lucide-react';
+import './cbtExam.css';
 
 export default function CBTExamView() {
   const { currentLanguage } = useGame();
@@ -1317,7 +1318,7 @@ export default function CBTExamView() {
                 className={`cbt-tier-card ${selectedLevelKey === 'tcfTefDcl' ? 'active' : ''}`}
                 onClick={() => setSelectedLevelKey('tcfTefDcl')}
               >
-                <div className="tier-tag" style={{ background: 'rgba(168, 85, 247, 0.2)', color: '#c084fc', border: '1px solid rgba(168, 85, 247, 0.4)' }}>CECR A1–C2 • Mobilité & Pro</div>
+                <div className="tier-tag tier-tag-pro">CECR A1–C2 • Mobilité & Pro</div>
                 <h4>TCF • TEF • DCL</h4>
                 <p className="tier-desc">Tests d'Évaluation & Professionnel : TCF IRN, TEF Canada / Québec (CCI Paris) et DCL Affaires pour adultes.</p>
                 <span className="tier-pool-stat">Placement & Emploi en Entreprise</span>

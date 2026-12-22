@@ -261,7 +261,7 @@ export default function TermsPage() {
               <div className="terms-contact-card">
                 <p><strong>FliksLingo Inquiries & Academic Team</strong></p>
                 <p>Direct Inboxes: <a href="mailto:nnejieb@gmail.com">nnejieb@gmail.com</a> &amp; <a href="mailto:nneji.obioma@gmail.com">nneji.obioma@gmail.com</a></p>
-                <p>Online Contact Form: <Link href="/contact" style={{ color: '#10b981', fontWeight: 600 }}>flikslingo.com/contact</Link></p>
+                <p>Online Contact Form: <Link href="/contact" className="legal-link">flikslingo.com/contact</Link></p>
               </div>
             </section>
 

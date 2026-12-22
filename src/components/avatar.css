@@ -1,0 +1,6 @@
+/* Styles for Avatar.jsx.
+   Colours, spacing and type come from styles/tokens.css. */
+
+.fl-avatar {display: inline-flex;align-items: center;justify-content: center;border-radius: 50%;flex-shrink: 0;line-height: 1}
+
+.fl-avatar-photo {object-fit: cover}

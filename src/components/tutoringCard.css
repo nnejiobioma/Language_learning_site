@@ -1,0 +1,28 @@
+/* Styles for TutoringCard.jsx.
+   Colours, spacing and type come from styles/tokens.css. */
+
+/* Tutoring offer (sidebar card; replaces the old floating banner) */
+.tutoring-card-icon {
+  color: var(--brand);
+}
+
+.tutoring-card-desc {
+  font-size: 0.85rem;
+  color: var(--text-2);
+  line-height: 1.5;
+  margin-bottom: 1rem;
+}
+
+.tutoring-card-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--brand);
+  text-decoration: none;
+}
+
+.tutoring-card-link:hover {
+  text-decoration: underline;
+}

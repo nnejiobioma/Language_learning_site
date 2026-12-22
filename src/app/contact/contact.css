@@ -6,8 +6,8 @@
   min-height: 100vh;
   display: flex;
   flex-direction: column;
-  background-color: var(--bg-main);
-  color: var(--text-primary);
+  background-color: var(--bg);
+  color: var(--text);
   font-family: var(--font-body);
   max-width: 100vw;
   width: 100%;
@@ -22,10 +22,8 @@
   position: sticky;
   top: 0;
   z-index: 100;
-  background: var(--bg-header);
-  backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
-  border-bottom: 1px solid var(--border-subtle);
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
   padding: 0.75rem 1.5rem;
   transition: background 0.3s ease, border-color 0.3s ease;
 }
@@ -56,13 +54,11 @@
 }
 
 .contact-brand-text {
-  font-family: var(--font-primary);
+  font-family: var(--font-heading);
   font-size: 1.35rem;
   font-weight: 800;
   letter-spacing: -0.02em;
-  background: linear-gradient(135deg, #10b981 0%, #34d399 45%, #fbbf24 100%);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
+  color: var(--brand-text);
   display: inline-block;
 }
 
@@ -86,28 +82,28 @@
 }
 
 .contact-nav-btn.secondary {
-  background: var(--bg-glass);
-  color: var(--text-primary);
-  border: 1px solid var(--border-subtle);
+  background: var(--surface-2);
+  color: var(--text);
+  border: 1px solid var(--border);
 }
 
 .contact-nav-btn.secondary:hover {
-  background: var(--bg-card-hover);
-  border-color: var(--border-hover);
+  background: var(--surface-2);
+  border-color: var(--border-strong);
   transform: translateY(-1px);
 }
 
 .contact-nav-btn.primary {
-  background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+  background: var(--brand-strong);
   color: #ffffff;
   border: none;
-  box-shadow: 0 4px 14px rgba(16, 185, 129, 0.3);
+  box-shadow: none;
 }
 
 .contact-nav-btn.primary:hover {
   filter: brightness(1.1);
   transform: translateY(-1px);
-  box-shadow: 0 6px 18px rgba(16, 185, 129, 0.4);
+  box-shadow: none;
 }
 
 /* --------------------------------------------------------------------------
@@ -115,8 +111,8 @@
    -------------------------------------------------------------------------- */
 .contact-hero {
   padding: 3.5rem 1.5rem 2.5rem;
-  background: radial-gradient(circle at 50% 20%, rgba(16, 185, 129, 0.12) 0%, transparent 60%);
-  border-bottom: 1px solid var(--border-subtle);
+  background: var(--brand-soft);
+  border-bottom: 1px solid var(--border);
   text-align: center;
   position: relative;
 }
@@ -132,29 +128,29 @@
   gap: 0.5rem;
   padding: 0.4rem 1rem;
   border-radius: 9999px;
-  background: rgba(16, 185, 129, 0.12);
-  border: 1px solid rgba(16, 185, 129, 0.3);
-  color: #10b981;
+  background: var(--brand-soft);
+  border: 1px solid var(--brand-border);
+  color: var(--brand-text);
   font-size: 0.85rem;
   font-weight: 700;
   letter-spacing: 0.04em;
   margin-bottom: 1.25rem;
-  box-shadow: 0 0 20px rgba(16, 185, 129, 0.15);
+  box-shadow: none;
 }
 
 .contact-hero-title {
-  font-family: var(--font-primary);
+  font-family: var(--font-heading);
   font-size: clamp(2rem, 4vw, 3rem);
   font-weight: 800;
   letter-spacing: -0.03em;
   line-height: 1.15;
   margin: 0 0 1rem;
-  color: var(--text-primary);
+  color: var(--text);
 }
 
 .contact-hero-sub {
   font-size: 1.125rem;
-  color: var(--text-secondary);
+  color: var(--text-2);
   max-width: 680px;
   margin: 0 auto;
   line-height: 1.6;
@@ -188,18 +184,16 @@
 }
 
 .contact-info-card {
-  background: var(--bg-card);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  border: 1px solid var(--border-subtle);
+  background: var(--surface);
+  border: 1px solid var(--border);
   border-radius: 18px;
   padding: 1.75rem;
-  box-shadow: var(--shadow-soft);
+  box-shadow: var(--shadow-sm);
   transition: transform 0.25s ease, border-color 0.25s ease;
 }
 
 .contact-info-card:hover {
-  border-color: var(--border-hover);
+  border-color: var(--border-strong);
   transform: translateY(-2px);
 }
 
@@ -217,34 +211,34 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  background: rgba(16, 185, 129, 0.12);
-  color: #10b981;
-  border: 1px solid rgba(16, 185, 129, 0.25);
+  background: var(--brand-soft);
+  color: var(--brand-text);
+  border: 1px solid var(--brand-border);
 }
 
 .info-icon-box.gold {
-  background: rgba(245, 158, 11, 0.12);
-  color: #f59e0b;
-  border-color: rgba(245, 158, 11, 0.25);
+  background: var(--gold-soft);
+  color: var(--gold-text);
+  border-color: var(--gold-border);
 }
 
 .info-icon-box.blue {
-  background: rgba(59, 130, 246, 0.12);
-  color: #3b82f6;
-  border-color: rgba(59, 130, 246, 0.25);
+  background: var(--select-soft);
+  color: var(--select-text);
+  border-color: var(--select-border);
 }
 
 .info-card-header h3 {
-  font-family: var(--font-primary);
+  font-family: var(--font-heading);
   font-size: 1.25rem;
   font-weight: 700;
   margin: 0;
-  color: var(--text-primary);
+  color: var(--text);
 }
 
 .info-card-text {
   font-size: 0.95rem;
-  color: var(--text-secondary);
+  color: var(--text-2);
   line-height: 1.55;
   margin: 0 0 1.25rem;
 }
@@ -260,8 +254,8 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  background: var(--bg-glass);
-  border: 1px solid var(--border-subtle);
+  background: var(--surface-2);
+  border: 1px solid var(--border);
   border-radius: 12px;
   padding: 0.75rem 1rem;
   transition: all 0.2s ease;
@@ -269,8 +263,8 @@
 }
 
 .recipient-row:hover {
-  background: var(--bg-card-hover);
-  border-color: rgba(16, 185, 129, 0.35);
+  background: var(--surface-2);
+  border-color: var(--brand-border);
 }
 
 .recipient-details {
@@ -284,13 +278,13 @@
   text-transform: uppercase;
   letter-spacing: 0.05em;
   font-weight: 700;
-  color: #10b981;
+  color: var(--brand-text);
 }
 
 .recipient-email {
   font-size: 0.95rem;
   font-weight: 600;
-  color: var(--text-primary);
+  color: var(--text);
   text-decoration: none;
   white-space: nowrap;
   overflow: hidden;
@@ -306,8 +300,8 @@
 
 .copy-pill-btn {
   background: transparent;
-  border: 1px solid var(--border-subtle);
-  color: var(--text-secondary);
+  border: 1px solid var(--border);
+  color: var(--text-2);
   border-radius: 8px;
   padding: 0.4rem 0.65rem;
   font-size: 0.78rem;
@@ -319,13 +313,13 @@
 }
 
 .copy-pill-btn:hover {
-  background: rgba(16, 185, 129, 0.12);
-  color: #10b981;
+  background: var(--brand-soft);
+  color: var(--brand-text);
   border-color: #10b981;
 }
 
 .copy-pill-btn.copied {
-  background: #10b981;
+  background: var(--brand-strong);
   color: #ffffff;
   border-color: #10b981;
 }
@@ -345,11 +339,11 @@
   align-items: flex-start;
   gap: 0.65rem;
   font-size: 0.92rem;
-  color: var(--text-secondary);
+  color: var(--text-2);
 }
 
 .topic-icon {
-  color: #10b981;
+  color: var(--brand-text);
   flex-shrink: 0;
   margin-top: 0.15rem;
 }
@@ -361,9 +355,9 @@
   gap: 0.6rem;
   padding: 0.75rem 1rem;
   border-radius: 12px;
-  background: rgba(16, 185, 129, 0.08);
-  border: 1px solid rgba(16, 185, 129, 0.2);
-  color: #10b981;
+  background: var(--brand-soft);
+  border: 1px solid var(--brand-border);
+  color: var(--brand-text);
   font-size: 0.88rem;
   font-weight: 600;
 }
@@ -372,13 +366,11 @@
    Right Column: The Contact Form
    -------------------------------------------------------------------------- */
 .contact-form-wrapper {
-  background: var(--bg-card);
-  backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
-  border: 1px solid var(--border-subtle);
+  background: var(--surface);
+  border: 1px solid var(--border);
   border-radius: 22px;
   padding: 2.25rem;
-  box-shadow: 0 15px 35px -10px rgba(0, 0, 0, 0.4), var(--shadow-glow);
+  box-shadow: var(--shadow-md);
   position: relative;
   overflow: hidden;
 }
@@ -394,17 +386,17 @@
 }
 
 .form-title {
-  font-family: var(--font-primary);
+  font-family: var(--font-heading);
   font-size: 1.65rem;
   font-weight: 800;
   margin: 0 0 0.5rem;
-  color: var(--text-primary);
+  color: var(--text);
   letter-spacing: -0.02em;
 }
 
 .form-subtitle {
   font-size: 0.95rem;
-  color: var(--text-secondary);
+  color: var(--text-2);
   margin: 0;
   line-height: 1.5;
 }
@@ -438,20 +430,20 @@
 .form-label {
   font-size: 0.88rem;
   font-weight: 600;
-  color: var(--text-primary);
+  color: var(--text);
   display: flex;
   align-items: center;
   justify-content: space-between;
 }
 
 .form-label .required-star {
-  color: #ef4444;
+  color: var(--danger-text);
   margin-left: 0.2rem;
 }
 
 .form-hint {
   font-size: 0.78rem;
-  color: var(--text-muted);
+  color: var(--text-3);
 }
 
 .input-with-icon {
@@ -463,7 +455,7 @@
 .input-icon {
   position: absolute;
   left: 0.95rem;
-  color: var(--text-muted);
+  color: var(--text-3);
   pointer-events: none;
   transition: color 0.2s ease;
 }
@@ -476,9 +468,9 @@
   font-family: var(--font-body);
   font-size: 0.95rem;
   padding: 0.75rem 1rem 0.75rem 2.6rem;
-  background: var(--bg-glass);
-  color: var(--text-primary);
-  border: 1px solid var(--border-subtle);
+  background: var(--surface-2);
+  color: var(--text);
+  border: 1px solid var(--border);
   border-radius: 12px;
   outline: none;
   transition: all 0.2s ease;
@@ -495,8 +487,8 @@
 }
 
 .form-select option {
-  background-color: var(--bg-dropdown);
-  color: var(--text-primary);
+  background-color: var(--surface);
+  color: var(--text);
 }
 
 .form-textarea {
@@ -514,7 +506,7 @@
 .form-input:hover,
 .form-select:hover,
 .form-textarea:hover {
-  border-color: var(--border-hover);
+  border-color: var(--border-strong);
 }
 
 .form-input:focus,
@@ -522,11 +514,11 @@
 .form-textarea:focus {
   border-color: #10b981;
   box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.2);
-  background: var(--bg-card-hover);
+  background: var(--surface-2);
 }
 
 .input-with-icon:focus-within .input-icon {
-  color: #10b981;
+  color: var(--brand-text);
 }
 
 /* 
@@ -536,7 +528,7 @@
 .form-input:user-invalid,
 .form-textarea:user-invalid {
   border-color: #ef4444;
-  background-color: rgba(239, 68, 68, 0.05);
+  background-color: var(--danger-soft);
 }
 
 .form-input:user-invalid + .field-error-msg,
@@ -553,7 +545,7 @@
   display: none;
   align-items: center;
   gap: 0.35rem;
-  color: #ef4444;
+  color: var(--danger-text);
   font-size: 0.78rem;
   margin-top: 0.25rem;
 }
@@ -564,7 +556,7 @@
 
 .char-counter {
   font-size: 0.75rem;
-  color: var(--text-muted);
+  color: var(--text-3);
   text-align: right;
   margin-top: 0.2rem;
 }
@@ -580,9 +572,9 @@
 }
 
 .submit-btn {
-  background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+  background: var(--brand-strong);
   color: #ffffff;
-  font-family: var(--font-primary);
+  font-family: var(--font-heading);
   font-size: 1.05rem;
   font-weight: 700;
   padding: 0.9rem 1.75rem;
@@ -594,14 +586,14 @@
   justify-content: center;
   gap: 0.65rem;
   transition: all 0.2s ease;
-  box-shadow: 0 4px 18px rgba(16, 185, 129, 0.35);
+  box-shadow: none;
   width: 100%;
 }
 
 .submit-btn:hover:not(:disabled) {
   transform: translateY(-2px);
   filter: brightness(1.1);
-  box-shadow: 0 8px 25px rgba(16, 185, 129, 0.45);
+  box-shadow: none;
 }
 
 .submit-btn:active:not(:disabled) {
@@ -626,8 +618,8 @@
 /* Direct mailto fallback button */
 .mailto-fallback-btn {
   background: transparent;
-  border: 1px dashed var(--border-subtle);
-  color: var(--text-secondary);
+  border: 1px dashed var(--border);
+  color: var(--text-2);
   font-size: 0.85rem;
   padding: 0.65rem 1rem;
   border-radius: 10px;
@@ -642,8 +634,8 @@
 
 .mailto-fallback-btn:hover {
   border-color: #10b981;
-  color: #10b981;
-  background: rgba(16, 185, 129, 0.05);
+  color: var(--brand-text);
+  background: var(--brand-soft);
 }
 
 /* Success Card */
@@ -660,13 +652,13 @@
   width: 68px;
   height: 68px;
   border-radius: 50%;
-  background: rgba(16, 185, 129, 0.15);
-  color: #10b981;
+  background: var(--brand-soft);
+  color: var(--brand-text);
   display: flex;
   align-items: center;
   justify-content: center;
   border: 2px solid #10b981;
-  box-shadow: 0 0 30px rgba(16, 185, 129, 0.3);
+  box-shadow: none;
   animation: scaleIn 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
 }
 
@@ -676,38 +668,38 @@
 }
 
 .success-title {
-  font-family: var(--font-primary);
+  font-family: var(--font-heading);
   font-size: 1.75rem;
   font-weight: 800;
   margin: 0;
-  color: var(--text-primary);
+  color: var(--text);
 }
 
 .success-message {
   font-size: 1rem;
-  color: var(--text-secondary);
+  color: var(--text-2);
   max-width: 480px;
   margin: 0;
   line-height: 1.6;
 }
 
 .success-recipients-box {
-  background: var(--bg-glass);
-  border: 1px solid var(--border-subtle);
+  background: var(--surface-2);
+  border: 1px solid var(--border);
   border-radius: 12px;
   padding: 0.85rem 1.25rem;
   display: flex;
   align-items: center;
   gap: 0.5rem;
   font-size: 0.85rem;
-  color: #10b981;
+  color: var(--brand-text);
   font-weight: 600;
 }
 
 .send-another-btn {
-  background: var(--bg-glass);
-  border: 1px solid var(--border-subtle);
-  color: var(--text-primary);
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  color: var(--text);
   font-weight: 600;
   padding: 0.65rem 1.4rem;
   border-radius: 9999px;
@@ -716,7 +708,7 @@
 }
 
 .send-another-btn:hover {
-  background: var(--bg-card-hover);
+  background: var(--surface-2);
   border-color: #10b981;
 }
 
@@ -727,9 +719,9 @@
   gap: 0.75rem;
   padding: 0.9rem 1.1rem;
   border-radius: 12px;
-  background: rgba(239, 68, 68, 0.1);
-  border: 1px solid rgba(239, 68, 68, 0.3);
-  color: #f87171;
+  background: var(--danger-soft);
+  border: 1px solid var(--danger-border);
+  color: var(--danger-text);
   font-size: 0.9rem;
   line-height: 1.5;
 }
@@ -739,8 +731,8 @@
    -------------------------------------------------------------------------- */
 .contact-faq-section {
   padding: 3.5rem 1.5rem 4.5rem;
-  background: var(--bg-card);
-  border-top: 1px solid var(--border-subtle);
+  background: var(--surface);
+  border-top: 1px solid var(--border);
 }
 
 .faq-header {
@@ -750,16 +742,16 @@
 }
 
 .faq-title {
-  font-family: var(--font-primary);
+  font-family: var(--font-heading);
   font-size: 2rem;
   font-weight: 800;
   margin: 0 0 0.5rem;
-  color: var(--text-primary);
+  color: var(--text);
 }
 
 .faq-sub {
   font-size: 1rem;
-  color: var(--text-secondary);
+  color: var(--text-2);
   margin: 0;
 }
 
@@ -772,15 +764,15 @@
 }
 
 .faq-item {
-  background: var(--bg-glass);
-  border: 1px solid var(--border-subtle);
+  background: var(--surface-2);
+  border: 1px solid var(--border);
   border-radius: 14px;
   overflow: hidden;
   transition: all 0.2s ease;
 }
 
 .faq-item:hover {
-  border-color: var(--border-hover);
+  border-color: var(--border-strong);
 }
 
 .faq-question-btn {
@@ -793,28 +785,28 @@
   align-items: center;
   justify-content: space-between;
   gap: 1rem;
-  font-family: var(--font-primary);
+  font-family: var(--font-heading);
   font-size: 1.05rem;
   font-weight: 700;
-  color: var(--text-primary);
+  color: var(--text);
   cursor: pointer;
 }
 
 .faq-chevron {
-  color: var(--text-muted);
+  color: var(--text-3);
   transition: transform 0.25s ease;
   flex-shrink: 0;
 }
 
 .faq-chevron.open {
   transform: rotate(180deg);
-  color: #10b981;
+  color: var(--brand-text);
 }
 
 .faq-answer {
   padding: 0 1.5rem 1.25rem;
   font-size: 0.95rem;
-  color: var(--text-secondary);
+  color: var(--text-2);
   line-height: 1.6;
 }
 
@@ -822,11 +814,11 @@
    Footer
    -------------------------------------------------------------------------- */
 .contact-footer {
-  border-top: 1px solid var(--border-subtle);
-  background: var(--bg-main);
+  border-top: 1px solid var(--border);
+  background: var(--bg);
   padding: 2.25rem 1.5rem;
   font-size: 0.88rem;
-  color: var(--text-muted);
+  color: var(--text-3);
 }
 
 .contact-footer-inner {
@@ -845,11 +837,37 @@
 }
 
 .contact-footer-links a {
-  color: var(--text-secondary);
+  color: var(--text-2);
   text-decoration: none;
   transition: color 0.2s ease;
 }
 
 .contact-footer-links a:hover {
-  color: #10b981;
+  color: var(--brand-text);
+}
+
+/* Small helpers (moved from inline styles) */
+.form-subtitle-email {
+  color: var(--text);
+}
+
+.form-alert-icon {
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.form-alert-fallback {
+  margin-top: 6px;
+}
+
+.form-alert-link {
+  color: inherit;
+  text-decoration: underline;
+  font-weight: 600;
+}
+
+.form-field-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
 }

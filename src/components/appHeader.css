@@ -1,33 +1,19 @@
 /* ==========================================================================
    App header (/learn) — one slim row on desktop; tabs become a bottom bar
-   on small screens. Colours come from the theme variables in globals.css.
+   on small screens. Colours come from styles/tokens.css.
    ========================================================================== */
 
 .ah {
-  --ah-accent: #34d399;
-  --ah-accent-bg: rgba(16, 185, 129, 0.14);
-  --ah-control-bg: rgba(255, 255, 255, 0.05);
-  --ah-height: 64px;
-
   position: sticky;
   top: 0;
   z-index: 100;
-  background: var(--bg-header);
-  backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
-  border-bottom: 1px solid var(--border-subtle);
-}
-
-html.light .ah,
-html[data-theme="light"] .ah {
-  --ah-accent: #047857;
-  --ah-accent-bg: #ecfdf5;
-  --ah-control-bg: #f1f5f9;
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
 }
 
 .ah-inner {
   max-width: 1240px;
-  height: var(--ah-height);
+  height: var(--header-height);
   margin: 0 auto;
   padding: 0 1.5rem;
   display: flex;
@@ -38,6 +24,7 @@ html[data-theme="light"] .ah {
 /* Brand ----------------------------------------------------------------- */
 .ah-brand {
   display: flex;
+  text-decoration: none;
   align-items: center;
   gap: 0.55rem;
   padding: 0;
@@ -52,11 +39,11 @@ html[data-theme="light"] .ah {
 }
 
 .ah-brand-name {
-  font-family: var(--font-primary);
+  font-family: var(--font-heading);
   font-size: 1.2rem;
   font-weight: 800;
   letter-spacing: -0.02em;
-  color: var(--text-primary);
+  color: var(--text);
 }
 
 /* Shared control look ------------------------------------------------------ */
@@ -65,8 +52,8 @@ html[data-theme="light"] .ah {
 .ah-avatar-btn {
   height: 36px;
   border-radius: 10px;
-  background: var(--ah-control-bg);
-  color: var(--text-primary);
+  background: var(--surface-2);
+  color: var(--text);
 }
 
 .ah-menu-anchor {
@@ -85,7 +72,7 @@ html[data-theme="light"] .ah {
 
 .ah-lang-btn:hover,
 .ah-avatar-btn:hover {
-  background: var(--bg-dropdown-item-hover);
+  background: var(--surface-2);
 }
 
 .ah-lang-flag {
@@ -94,7 +81,7 @@ html[data-theme="light"] .ah {
 }
 
 .ah-chevron {
-  color: var(--text-muted);
+  color: var(--text-3);
   transition: transform 0.2s ease;
 }
 
@@ -107,11 +94,11 @@ html[data-theme="light"] .ah {
   position: absolute;
   top: calc(100% + 8px);
   z-index: 110;
-  background: var(--bg-dropdown);
-  border: 1px solid var(--border-subtle);
+  background: var(--surface);
+  border: 1px solid var(--border);
   border-radius: 14px;
   padding: 0.4rem;
-  box-shadow: 0 12px 32px -8px rgba(15, 23, 42, 0.25);
+  box-shadow: var(--shadow-md);
   animation: fadeInDown 0.15s ease-out;
 }
 
@@ -130,16 +117,16 @@ html[data-theme="light"] .ah {
   padding: 0.5rem 0.65rem;
   border-radius: 9px;
   text-align: left;
-  color: var(--text-primary);
+  color: var(--text);
 }
 
 .ah-lang-option:hover {
-  background: var(--bg-dropdown-item-hover);
+  background: var(--surface-2);
 }
 
 .ah-lang-option.is-active {
-  background: var(--ah-accent-bg);
-  color: var(--ah-accent);
+  background: var(--brand-soft);
+  color: var(--brand-text);
 }
 
 .ah-lang-option-text {
@@ -152,7 +139,7 @@ html[data-theme="light"] .ah {
 .ah-lang-option-text small {
   font-size: 0.74rem;
   font-weight: 500;
-  color: var(--text-muted);
+  color: var(--text-3);
 }
 
 /* Tabs --------------------------------------------------------------------- */
@@ -165,6 +152,7 @@ html[data-theme="light"] .ah {
 
 .ah-tab {
   display: flex;
+  text-decoration: none;
   align-items: center;
   gap: 0.45rem;
   height: 36px;
@@ -172,18 +160,18 @@ html[data-theme="light"] .ah {
   border-radius: 10px;
   font-size: 0.9rem;
   font-weight: 600;
-  color: var(--text-secondary);
+  color: var(--text-2);
   white-space: nowrap;
 }
 
 .ah-tab:hover {
-  color: var(--text-primary);
-  background: var(--ah-control-bg);
+  color: var(--text);
+  background: var(--surface-2);
 }
 
 .ah-tab.is-active {
-  color: var(--ah-accent);
-  background: var(--ah-accent-bg);
+  color: var(--brand-text);
+  background: var(--brand-soft);
 }
 
 /* Right side: stats + account --------------------------------------------- */
@@ -208,12 +196,12 @@ html[data-theme="light"] .ah {
   font-size: 0.88rem;
   font-weight: 700;
   font-variant-numeric: tabular-nums;
-  color: var(--text-primary);
+  color: var(--text);
 }
 
-.ah-stat-streak svg { color: #f97316; }
-.ah-stat-hearts svg { color: #ef4444; fill: #ef4444; }
-.ah-stat-xp svg { color: #eab308; }
+.ah-stat-streak svg { color: var(--orange-text); }
+.ah-stat-hearts svg { color: var(--danger-text); fill: var(--danger-text); }
+.ah-stat-xp svg { color: var(--gold-text); }
 
 .ah-stat-hearts {
   height: 28px;
@@ -221,7 +209,7 @@ html[data-theme="light"] .ah {
 }
 
 .ah-stat-hearts:hover {
-  background: var(--bg-dropdown-item-hover);
+  background: var(--surface-2);
 }
 
 .ah-avatar-btn {
@@ -246,13 +234,13 @@ html[data-theme="light"] .ah {
 .ah-account-name {
   font-weight: 700;
   font-size: 0.95rem;
-  color: var(--text-primary);
+  color: var(--text);
 }
 
 .ah-account-email,
 .ah-account-sync {
   font-size: 0.78rem;
-  color: var(--text-muted);
+  color: var(--text-3);
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
@@ -263,7 +251,7 @@ html[data-theme="light"] .ah {
 }
 
 .ah-menu-section {
-  border-top: 1px solid var(--border-subtle);
+  border-top: 1px solid var(--border);
   padding: 0.3rem 0;
 }
 
@@ -276,27 +264,27 @@ html[data-theme="light"] .ah {
   border-radius: 8px;
   font-size: 0.88rem;
   font-weight: 500;
-  color: var(--text-primary);
+  color: var(--text);
   text-align: left;
 }
 
 .ah-menu-item svg {
-  color: var(--text-muted);
+  color: var(--text-3);
 }
 
 .ah-menu-item:hover {
-  background: var(--bg-dropdown-item-hover);
+  background: var(--surface-2);
 }
 
 .ah-menu-value {
   margin-left: auto;
   font-size: 0.8rem;
-  color: var(--text-muted);
+  color: var(--text-3);
 }
 
 .ah-menu-danger,
 .ah-menu-danger svg {
-  color: #ef4444;
+  color: var(--danger-text);
 }
 
 .ah-theme-row {
@@ -306,7 +294,7 @@ html[data-theme="light"] .ah {
   margin: 0.25rem 0.6rem 0.35rem;
   padding: 0.2rem;
   border-radius: 9px;
-  background: var(--ah-control-bg);
+  background: var(--surface-2);
 }
 
 .ah-theme-btn {
@@ -318,13 +306,13 @@ html[data-theme="light"] .ah {
   border-radius: 7px;
   font-size: 0.78rem;
   font-weight: 600;
-  color: var(--text-secondary);
+  color: var(--text-2);
 }
 
 .ah-theme-btn.is-active {
-  background: var(--bg-dropdown);
-  color: var(--text-primary);
-  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.15);
+  background: var(--surface);
+  color: var(--text);
+  box-shadow: var(--shadow-sm);
 }
 
 /* Medium screens: icon-only tabs ------------------------------------------- */
@@ -339,10 +327,6 @@ html[data-theme="light"] .ah {
 
 /* Small screens: tabs move to a bottom bar --------------------------------- */
 @media (max-width: 768px) {
-  .ah {
-    --ah-height: 56px;
-  }
-
   .ah-inner {
     padding: 0 0.75rem;
     gap: 0.5rem;
@@ -367,8 +351,8 @@ html[data-theme="light"] .ah {
     justify-content: space-around;
     gap: 0;
     padding: 0.35rem 0.25rem calc(0.35rem + env(safe-area-inset-bottom));
-    background: var(--bg-dropdown);
-    border-top: 1px solid var(--border-subtle);
+    background: var(--surface);
+    border-top: 1px solid var(--border);
   }
 
   .ah-tab {

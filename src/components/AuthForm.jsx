@@ -7,6 +7,7 @@ import { useAuth } from '../context/AuthContext';
 import { Mail, Lock, User, AlertCircle, ShieldCheck, CheckCircle2, ArrowLeft, BellRing, KeyRound } from 'lucide-react';
 import SubscribeModal from './SubscribeModal';
 import { getRememberedLogin } from '../lib/cookies';
+import './authForm.css';
 
 const FRIENDLY_ERRORS = {
   'auth/email-already-in-use': 'An account with this email already exists. Try signing in instead.',
@@ -188,9 +189,9 @@ export default function AuthForm({ initialMode = 'signup' }) {
 
         {successMsg && (
           <div className="auth-success-banner" role="status">
-            <CheckCircle2 size={18} className="success-icon" style={{ flexShrink: 0, marginTop: '2px' }} />
+            <CheckCircle2 size={18} className="success-icon" />
             <div>
-              <strong style={{ display: 'block', marginBottom: '0.2rem' }}>Reset Link Sent</strong>
+              <strong className="auth-success-title">Reset Link Sent</strong>
               <span>{successMsg}</span>
             </div>
           </div>

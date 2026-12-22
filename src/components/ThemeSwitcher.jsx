@@ -3,6 +3,7 @@
 import React, { useState, useRef, useEffect } from 'react';
 import { useTheme } from '../context/ThemeContext';
 import { Sun, Moon, Laptop, Check, ChevronDown } from 'lucide-react';
+import './themeSwitcher.css';
 
 export default function ThemeSwitcher({ variant = 'dropdown', className = '' }) {
   const { themePreference, resolvedTheme, systemTheme, setThemePreference } = useTheme();

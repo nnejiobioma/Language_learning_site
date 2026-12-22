@@ -1,12 +1,14 @@
 'use client';
 
 import React, { useState, useRef, useEffect } from 'react';
-import { useRouter } from 'next/navigation';
+import Link from 'next/link';
+import { useRouter, usePathname } from 'next/navigation';
 import { useGame } from '../context/GameContext';
 import { useAuth } from '../context/AuthContext';
 import { useTheme } from '../context/ThemeContext';
 import Avatar from './Avatar';
 import { LANGUAGES } from '../data/languages';
+import { LEARN_TABS, learnPath, tabFromPath } from '../lib/learnTabs';
 import {
   Flame,
   Heart,
@@ -29,13 +31,13 @@ import {
 } from 'lucide-react';
 import './appHeader.css';
 
-const TABS = [
-  { id: 'learn', label: 'Learn', title: 'Curriculum', Icon: BookOpen },
-  { id: 'flashcards', label: 'Cards', title: 'Flashcards', Icon: Layers },
-  { id: 'culture', label: 'Culture', title: 'Culture Vault', Icon: Globe2 },
-  { id: 'cbt', label: 'Exams', title: 'CBT Exams', Icon: GraduationCap },
-  { id: 'leaderboard', label: 'Ranks', title: 'Leaderboard', Icon: Crown },
-];
+const TAB_ICONS = {
+  learn: BookOpen,
+  flashcards: Layers,
+  culture: Globe2,
+  cbt: GraduationCap,
+  leaderboard: Crown,
+};
 
 const THEME_OPTIONS = [
   { id: 'light', label: 'Light', Icon: Sun },
@@ -52,12 +54,11 @@ export default function Header() {
     streak,
     soundEnabled,
     toggleSound,
-    activeTab,
-    setActiveTab,
     setShowHeartModal,
   } = useGame();
 
   const router = useRouter();
+  const activeTab = tabFromPath(usePathname()) || 'learn';
   const { user, profile, isFirebaseConfigured, logout } = useAuth();
   const { themePreference, setThemePreference } = useTheme();
   const [langOpen, setLangOpen] = useState(false);
@@ -101,15 +102,10 @@ export default function Header() {
   return (
     <header className="ah">
       <div className="ah-inner">
-        <button
-          type="button"
-          className="ah-brand"
-          onClick={() => setActiveTab('learn')}
-          aria-label="FliksLingo — go to your curriculum"
-        >
+        <Link href="/learn" className="ah-brand" aria-label="FliksLingo — go to your curriculum">
           <img src="/images/mascot.jpg" alt="" className="ah-brand-img" />
           <span className="ah-brand-name">FliksLingo</span>
-        </button>
+        </Link>
 
         {/* Language picker */}
         <div className="ah-menu-anchor" ref={langRef}>
@@ -154,20 +150,22 @@ export default function Header() {
 
         {/* Section tabs (bottom bar on small screens) */}
         <nav className="ah-tabs" aria-label="Main navigation">
-          {TABS.map(({ id, label, title, Icon }) => (
-            <button
-              key={id}
-              type="button"
-              className={`ah-tab ${activeTab === id ? 'is-active' : ''}`}
-              onClick={() => setActiveTab(id)}
-              aria-current={activeTab === id ? 'page' : undefined}
-              title={title}
-              id={`nav-tab-${id}`}
-            >
-              <Icon size={18} />
-              <span>{label}</span>
-            </button>
-          ))}
+          {LEARN_TABS.map(({ id, label, title }) => {
+            const Icon = TAB_ICONS[id];
+            return (
+              <Link
+                key={id}
+                href={learnPath(id)}
+                className={`ah-tab ${activeTab === id ? 'is-active' : ''}`}
+                aria-current={activeTab === id ? 'page' : undefined}
+                title={title}
+                id={`nav-tab-${id}`}
+              >
+                <Icon size={18} />
+                <span>{label}</span>
+              </Link>
+            );
+          })}
         </nav>
 
         <div className="ah-right">

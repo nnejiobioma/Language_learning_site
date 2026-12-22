@@ -15,6 +15,7 @@ import {
   RotateCcw,
   Award
 } from 'lucide-react';
+import './quizModal.css';
 
 // Helper to safely get native/foreign term from a pair
 function getPairNative(p) {

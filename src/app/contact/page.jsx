@@ -339,22 +339,19 @@ export default function ContactPage() {
                   <h2 id="form-heading" className="form-title">Send a Request</h2>
                   <p className="form-subtitle">
                     Fill out the form below. Your message will be routed directly to 
-                    <strong style={{ color: 'var(--text-primary)' }}> nnejieb@gmail.com</strong> and 
-                    <strong style={{ color: 'var(--text-primary)' }}> nneji.obioma@gmail.com</strong>.
+                    <strong className="form-subtitle-email"> nnejieb@gmail.com</strong> and 
+                    <strong className="form-subtitle-email"> nneji.obioma@gmail.com</strong>.
                   </p>
                 </div>
 
                 {status === 'error' && (
                   <div className="form-alert-error" role="alert">
-                    <AlertCircle size={20} style={{ flexShrink: 0, marginTop: 2 }} />
+                    <AlertCircle size={20} className="form-alert-icon" />
                     <div>
                       <strong>Unable to deliver form:</strong> {errorMessage}
-                      <div style={{ marginTop: 6 }}>
+                      <div className="form-alert-fallback">
                         You can also write to us directly at{' '}
-                        <a 
-                          href={mailtoHref} 
-                          style={{ color: '#ffffff', textDecoration: 'underline', fontWeight: 600 }}
-                        >
+                        <a href={mailtoHref} className="form-alert-link">
                           nnejieb@gmail.com & nneji.obioma@gmail.com
                         </a>.
                       </div>
@@ -539,7 +536,7 @@ export default function ContactPage() {
                         aria-required="true"
                       />
                     </div>
-                    <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+                    <div className="form-field-footer">
                       {touched.message && formData.message.trim().length < 10 ? (
                         <div className="field-error-msg visible">
                           <AlertCircle size={13} /> Please enter at least 10 characters.

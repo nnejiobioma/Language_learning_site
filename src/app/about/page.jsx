@@ -208,7 +208,7 @@ export default function AboutUsPage() {
                       <a href={`mailto:${member.email}`} className="team-email-pill" title={`Email ${member.name}`}>
                         <Mail size={14} /> {member.email}
                       </a>
-                      <Link href="/contact" className="team-email-pill" style={{ color: member.roleClass === 'gold' ? '#f59e0b' : '#10b981' }}>
+                      <Link href="/contact" className={`team-email-pill team-contact-link ${member.roleClass === 'gold' ? 'is-gold' : ''}`}>
                         <ArrowRight size={14} /> Contact Team
                       </Link>
                     </div>

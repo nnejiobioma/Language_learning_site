@@ -18,7 +18,6 @@ export function GameProvider({ children }) {
     return typeof window !== 'undefined' ? getSavedLanguage('spanish') : 'spanish';
   });
   const [activeLesson, setActiveLesson] = useState(null);
-  const [activeTab, setActiveTab] = useState('learn'); // 'learn' | 'flashcards' | 'culture' | 'leaderboard'
   const [soundEnabled, setSoundEnabled] = useState(true);
   const [showAuthModal, setShowAuthModal] = useState(false);
   const [showHeartModal, setShowHeartModal] = useState(false);
@@ -154,8 +153,6 @@ export function GameProvider({ children }) {
       activeLesson,
       startLesson,
       closeLesson,
-      activeTab,
-      setActiveTab,
       soundEnabled,
       toggleSound,
       hearts,

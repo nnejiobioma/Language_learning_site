@@ -23,7 +23,10 @@ import {
   GraduationCap
 } from 'lucide-react';
 import { soundEngine } from '../lib/audio';
+import Link from 'next/link';
 import TutoringCard from './TutoringCard';
+import { learnPath } from '../lib/learnTabs';
+import './lessonPath.css';
 
 // Map icon strings to Lucide components
 const iconMap = {
@@ -46,8 +49,7 @@ export default function LessonPath() {
     startLesson, 
     completedLessons, 
     streak, 
-    xp,
-    setActiveTab 
+    xp
   } = useGame();
 
   const langData = LANGUAGES[currentLanguage] || LANGUAGES.pidgin;
@@ -150,13 +152,7 @@ export default function LessonPath() {
               onClick={toggleAllUnits}
               aria-label={openUnitIds.size > 0 ? "Collapse all units" : "Expand all units"}
             >
-              <ChevronDown 
-                size={14} 
-                style={{ 
-                  transform: openUnitIds.size === 0 ? 'rotate(-90deg)' : 'rotate(0deg)', 
-                  transition: 'transform 0.2s ease' 
-                }} 
-              />
+              <ChevronDown size={14} className={`roadmap-toggle-icon ${openUnitIds.size === 0 ? 'is-collapsed' : ''}`} />
               <span>{openUnitIds.size > 0 ? 'Collapse all units' : 'Expand all units'}</span>
             </button>
           </div>
@@ -328,7 +324,7 @@ export default function LessonPath() {
                   <div className="quest-progress-bar">
                     <div 
                       className="quest-fill" 
-                      style={{ width: `${Math.min(100, (xp % 100))} %` }} 
+                      style={{ width: `${Math.min(100, xp % 100)}%` }} 
                     />
                   </div>
                 </div>
@@ -364,12 +360,9 @@ export default function LessonPath() {
             <p className="proverb-meaning">
               <strong>Meaning:</strong> {langData.cultureVault.proverbOfDay.translation}
             </p>
-            <button 
-              className="view-vault-btn"
-              onClick={() => setActiveTab('culture')}
-            >
+            <Link href={learnPath('culture')} className="view-vault-btn">
               Explore Culture Vault <ChevronRight size={15} />
-            </button>
+            </Link>
           </div>
         </aside>
       </div>

@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import { GraduationCap, ArrowRight } from 'lucide-react';
 import siteSettings from '../data/cms/site_settings.json';
+import './tutoringCard.css';
 
 // Quiet sidebar card offering 1-on-1 tutoring. Content comes from the CMS
 // (Site Settings → tutoringBanner); hidden when the CMS toggle is off.

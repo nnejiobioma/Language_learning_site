@@ -3,6 +3,7 @@
 import React from 'react';
 import { useGame } from '../context/GameContext';
 import { Heart, X, Sparkles, Zap, ShieldAlert } from 'lucide-react';
+import './heartModal.css';
 
 export default function HeartModal() {
   const { showHeartModal, setShowHeartModal, hearts, refillHearts, currentLanguage } = useGame();

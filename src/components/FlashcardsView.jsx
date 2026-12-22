@@ -12,6 +12,7 @@ import {
   Check, 
   Shuffle
 } from 'lucide-react';
+import './flashcards.css';
 
 export default function FlashcardsView() {
   const { currentLanguage } = useGame();
