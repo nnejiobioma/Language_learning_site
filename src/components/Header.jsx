@@ -58,7 +58,9 @@ export default function Header() {
   } = useGame();
 
   const router = useRouter();
-  const activeTab = tabFromPath(usePathname()) || 'learn';
+  const pathname = usePathname() || '';
+  // Highlight a tab only on /learn pages (not on /profile)
+  const activeTab = tabFromPath(pathname) || (pathname.startsWith('/learn') ? 'learn' : null);
   const { user, profile, isFirebaseConfigured, logout } = useAuth();
   const { themePreference, setThemePreference } = useTheme();
   const [langOpen, setLangOpen] = useState(false);

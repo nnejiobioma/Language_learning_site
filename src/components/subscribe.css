@@ -300,11 +300,10 @@
 
 /* Footer Placements */
 .lp-footer-sub-btn,
-.terms-footer-sub-btn,
-.app-footer-sub-btn {
+.site-footer-sub-btn {
   background: var(--brand-soft);
   border: 1px solid var(--brand-border);
-  color: var(--brand-text) !important;
+  color: var(--brand-text);
   padding: 0.38rem 0.85rem;
   border-radius: 9999px;
   font-size: 0.82rem;
@@ -313,11 +312,10 @@
 }
 
 .lp-footer-sub-btn:hover,
-.terms-footer-sub-btn:hover,
-.app-footer-sub-btn:hover {
+.site-footer-sub-btn:hover {
   background: var(--brand-strong);
-  color: #ffffff !important;
-  border-color: #10b981;
+  color: var(--text-on-accent);
+  border-color: var(--brand-strong);
   box-shadow: none;
 }
 

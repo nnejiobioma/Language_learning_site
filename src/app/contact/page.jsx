@@ -1,10 +1,9 @@
 'use client';
 
 import React, { useState, useEffect } from 'react';
-import Link from 'next/link';
 import confetti from 'canvas-confetti';
-import ThemeSwitcher from '../../components/ThemeSwitcher';
-import SubscribeButton from '../../components/SubscribeButton';
+import PublicHeader from '../../components/PublicHeader';
+import SiteFooter from '../../components/SiteFooter';
 import { LANGUAGES } from '../../data/languages';
 import contactData from '../../data/cms/contact.json';
 import { 
@@ -18,8 +17,7 @@ import {
   Clock, 
   Globe2, 
   Tag, 
-  Phone,
-  ChevronDown
+  Phone
 } from 'lucide-react';
 import './contact.css';
 
@@ -65,7 +63,6 @@ export default function ContactPage() {
 
   const [touched, setTouched] = useState({});
   const [status, setStatus] = useState('idle'); // 'idle' | 'opened'
-  const [openFaqIndex, setOpenFaqIndex] = useState(0);
 
   const languagesList = Object.values(LANGUAGES);
 
@@ -159,88 +156,20 @@ export default function ContactPage() {
   };
 
   return (
-    <div className="contact-page-root">
-      {/* Top Navbar */}
-      <header className="contact-nav">
-        <div className="contact-nav-container">
-          <Link href="/" className="contact-brand" aria-label="FliksLingo Home">
-            <img 
-              src="/images/mascot.jpg" 
-              alt="FliksLingo Mascot" 
-              className="contact-brand-img" 
-            />
-            <span className="contact-brand-text">FliksLingo</span>
-          </Link>
+    <div className="pp-root">
+      <PublicHeader />
 
-          <div className="contact-nav-right">
-            <ThemeSwitcher />
-            <Link href="/learn" className="contact-nav-btn secondary">
-              Curriculum
-            </Link>
-            <Link href="/signup" className="contact-nav-btn primary">
-              Sign Up
-            </Link>
-          </div>
-        </div>
-      </header>
+      <main className="pp-main">
+        <div className="pp-container">
+          <section className="pp-intro">
+            <span className="pp-eyebrow">{contactData.heroBadge || 'We are here to help'}</span>
+            <h1 className="pp-title">{contactData.heroTitle || 'Get in Touch with FliksLingo'}</h1>
+            <p className="pp-lead">
+              {contactData.heroSubtitle || 'Questions, feedback or partnership ideas? Send us a message below.'}
+            </p>
+          </section>
 
-      {/* Hero Header */}
-      <section className="contact-hero">
-        <div className="contact-container">
-          <div className="contact-hero-badge">
-            <Mail size={16} />
-            <span>{contactData.heroBadge || 'We are here to support your learning journey'}</span>
-          </div>
-          <h1 className="contact-hero-title">{contactData.heroTitle || 'Get in Touch with FliksLingo'}</h1>
-          <p className="contact-hero-sub">
-            {contactData.heroSubtitle || 'Have questions about our 12 world languages, feedback on quizzes, suggestions for new dialects, or want to partner with us? Reach our dedicated team directly below.'}
-          </p>
-        </div>
-      </section>
-
-      {/* Main Content Area */}
-      <main className="contact-container">
         <div className="contact-main-grid">
-          {/* Left Column: Direct Contact Info & Support */}
-          <aside className="contact-info-col">
-            {/* What you can reach out for */}
-            <div className="contact-info-card">
-              <div className="info-card-header">
-                <div className="info-icon-box gold">
-                  <Sparkles size={22} />
-                </div>
-                <div>
-                  <h3>How We Can Help</h3>
-                  <span className="form-hint">Dedicated learner & community support</span>
-                </div>
-              </div>
-              <ul className="topics-list">
-                <li className="topic-item">
-                  <span className="topic-icon">✦</span>
-                  <span><strong>Language & Curriculum:</strong> Clarifications on grammar, idioms, or cultural proverbs.</span>
-                </li>
-                <li className="topic-item">
-                  <span className="topic-icon">✦</span>
-                  <span><strong>New Dialects:</strong> Request new regional dialects or language tracks to be added.</span>
-                </li>
-                <li className="topic-item">
-                  <span className="topic-icon">✦</span>
-                  <span><strong>Translation Feedback:</strong> Help us refine native audio phonetics or vocabulary nuances.</span>
-                </li>
-                <li className="topic-item">
-                  <span className="topic-icon">✦</span>
-                  <span><strong>Schools & Organizations:</strong> Bring FliksLingo gamified learning to your classroom.</span>
-                </li>
-              </ul>
-            </div>
-
-            {/* Quick Response Time */}
-            <div className="response-time-chip">
-              <Clock size={18} />
-              <span>Fast Response: We typically reply within 12 - 24 hours.</span>
-            </div>
-          </aside>
-
           {/* Right Column: Contact Form */}
           <section className="contact-form-wrapper" aria-labelledby="form-heading">
             {status === 'opened' ? (
@@ -480,62 +409,64 @@ export default function ContactPage() {
               </>
             )}
           </section>
+
+          {/* Left Column: Direct Contact Info & Support */}
+          <aside className="contact-info-col">
+            {/* What you can reach out for */}
+            <div className="contact-info-card">
+              <div className="info-card-header">
+                <div className="info-icon-box gold">
+                  <Sparkles size={22} />
+                </div>
+                <div>
+                  <h3>How We Can Help</h3>
+                  <span className="form-hint">Dedicated learner & community support</span>
+                </div>
+              </div>
+              <ul className="topics-list">
+                <li className="topic-item">
+                  <span className="topic-icon">✦</span>
+                  <span><strong>Language & Curriculum:</strong> Clarifications on grammar, idioms, or cultural proverbs.</span>
+                </li>
+                <li className="topic-item">
+                  <span className="topic-icon">✦</span>
+                  <span><strong>New Dialects:</strong> Request new regional dialects or language tracks to be added.</span>
+                </li>
+                <li className="topic-item">
+                  <span className="topic-icon">✦</span>
+                  <span><strong>Translation Feedback:</strong> Help us refine native audio phonetics or vocabulary nuances.</span>
+                </li>
+                <li className="topic-item">
+                  <span className="topic-icon">✦</span>
+                  <span><strong>Schools & Organizations:</strong> Bring FliksLingo gamified learning to your classroom.</span>
+                </li>
+              </ul>
+            </div>
+
+            {/* Quick Response Time */}
+            <div className="response-time-chip">
+              <Clock size={18} />
+              <span>Fast Response: We typically reply within 12 - 24 hours.</span>
+            </div>
+          </aside>
         </div>
 
         {/* FAQ Section */}
         <section className="contact-faq-section" aria-labelledby="faq-heading">
-          <div className="faq-header">
-            <h2 id="faq-heading" className="faq-title">Frequently Asked Questions</h2>
-            <p className="faq-sub">Quick answers about reaching out, language suggestions, and responses.</p>
-          </div>
-
-          <div className="faq-grid">
-            {FAQ_ITEMS.map((item, idx) => {
-              const isOpen = openFaqIndex === idx;
-              return (
-                <div key={idx} className="faq-item">
-                  <button
-                    type="button"
-                    className="faq-question-btn"
-                    onClick={() => setOpenFaqIndex(isOpen ? -1 : idx)}
-                    aria-expanded={isOpen}
-                    id={`faq-btn-${idx}`}
-                  >
-                    <span>{item.question}</span>
-                    <ChevronDown size={18} className={`faq-chevron ${isOpen ? 'open' : ''}`} />
-                  </button>
-                  {isOpen && (
-                    <div className="faq-answer">
-                      <p>{item.answer}</p>
-                    </div>
-                  )}
-                </div>
-              );
-            })}
+          <h2 id="faq-heading" className="pp-section-title">Frequently asked questions</h2>
+          <div className="faq-list">
+            {FAQ_ITEMS.map((item, idx) => (
+              <details key={idx} className="faq-item" open={idx === 0}>
+                <summary className="faq-question">{item.question}</summary>
+                <p className="faq-answer">{item.answer}</p>
+              </details>
+            ))}
           </div>
         </section>
+        </div>
       </main>
 
-      {/* Footer */}
-      <footer className="contact-footer">
-        <div className="contact-container contact-footer-inner">
-          <p>© {new Date().getFullYear()} FliksLingo. Master 12 World Languages. All rights reserved.</p>
-          <div className="contact-footer-links">
-            <SubscribeButton
-              source="contact_footer"
-              label="Subscribe to Newsletter"
-              icon="bell"
-              buttonId="contact-footer-subscribe-btn"
-            />
-            <Link href="/" id="contact-footer-home-link">Home</Link>
-            <Link href="/learn" id="contact-footer-curriculum-link">Curriculum</Link>
-            <Link href="/about" id="contact-footer-about-link">About Us</Link>
-            <Link href="/contact" id="contact-footer-contact-link">Contact Us</Link>
-            <Link href="/terms" id="contact-footer-terms-link">Terms of Use</Link>
-            <Link href="/privacy" id="contact-footer-privacy-link">Privacy Policy</Link>
-          </div>
-        </div>
-      </footer>
+      <SiteFooter source="contact_footer" />
     </div>
   );
 }

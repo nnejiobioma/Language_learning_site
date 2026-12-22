@@ -3,11 +3,13 @@
 import React, { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
-import { ArrowLeft, Camera, Trash2, Check } from 'lucide-react';
+import { Camera, Trash2, Check } from 'lucide-react';
 import { useAuth } from '../../context/AuthContext';
 import { LANGUAGES } from '../../data/languages';
 import Avatar, { AVATARS } from '../../components/Avatar';
 import ThemeSwitcher from '../../components/ThemeSwitcher';
+import Header from '../../components/Header';
+import SiteFooter from '../../components/SiteFooter';
 import './profile.css';
 
 const EMPTY_FORM = {
@@ -167,181 +169,189 @@ export default function ProfilePage() {
   };
 
   const preview = { avatar, photoURL };
+  const shownName = form.displayName.trim() || user.displayName || 'Learner';
 
   return (
-    <div className="profile-page">
-      <div className="profile-container">
-        <Link href="/learn" className="profile-back">
-          <ArrowLeft size={16} /> Back to lessons
-        </Link>
+    <div className="app-shell">
+      <Header />
 
-        <h1 className="profile-title">My Profile</h1>
+      <main className="profile-page">
+        <div className="profile-container">
+          <div className="profile-head">
+            <Avatar profile={preview} size={64} />
+            <div>
+              <h1 className="profile-title">Profile &amp; settings</h1>
+              <p className="profile-subtitle">{shownName} · {user.email}</p>
+            </div>
+          </div>
 
-        <form onSubmit={handleSave} className="profile-form" noValidate>
-          <section className="profile-card">
-            <h2>Picture &amp; avatar</h2>
-            <div className="profile-avatar-row">
-              <Avatar profile={preview} size={96} />
-              <div className="profile-avatar-actions">
-                <button type="button" className="profile-btn" onClick={() => fileRef.current?.click()} disabled={saving}>
-                  <Camera size={16} /> Upload photo
+          <form onSubmit={handleSave} className="profile-form" noValidate>
+            <section className="profile-section">
+              <div className="profile-section-head">
+                <h2>Picture</h2>
+                <p>Upload a photo or pick an avatar. Photos are saved right away.</p>
+              </div>
+              <div className="profile-section-body">
+                <div className="profile-avatar-row">
+                  <Avatar profile={preview} size={80} />
+                  <div className="profile-avatar-actions">
+                    <button type="button" className="profile-btn" onClick={() => fileRef.current?.click()} disabled={saving}>
+                      <Camera size={16} /> Upload photo
+                    </button>
+                    {photoURL && (
+                      <button type="button" className="profile-btn ghost" onClick={() => persistPhoto(null)} disabled={saving}>
+                        <Trash2 size={16} /> Remove photo
+                      </button>
+                    )}
+                    <input
+                      ref={fileRef}
+                      type="file"
+                      accept="image/*"
+                      hidden
+                      onChange={handlePhoto}
+                      id="profile-photo-input"
+                    />
+                  </div>
+                </div>
+
+                <p className="profile-hint">Or pick an avatar{photoURL ? ' (remove your photo to use it)' : ''}:</p>
+                <div className="avatar-grid" role="radiogroup" aria-label="Choose an avatar">
+                  {AVATARS.map((a) => (
+                    <button
+                      key={a.id}
+                      type="button"
+                      role="radio"
+                      aria-checked={avatar === a.id}
+                      aria-label={a.id}
+                      className={`avatar-choice ${avatar === a.id ? 'selected' : ''}`}
+                      style={{ background: a.bg }}
+                      onClick={() => setAvatar(a.id)}
+                    >
+                      {a.emoji}
+                      {avatar === a.id && <Check size={12} className="avatar-check" />}
+                    </button>
+                  ))}
+                </div>
+              </div>
+            </section>
+
+            <section className="profile-section">
+              <div className="profile-section-head">
+                <h2>About you</h2>
+                <p>Your name and bio are shown to other learners on the leaderboard.</p>
+              </div>
+              <div className="profile-section-body profile-grid">
+                <label className="profile-field">
+                  Display name
+                  <input value={form.displayName} onChange={update('displayName')} maxLength={40} />
+                </label>
+                <label className="profile-field">
+                  Date of birth
+                  <input type="date" value={form.dateOfBirth} onChange={update('dateOfBirth')} />
+                </label>
+                <label className="profile-field">
+                  Native language
+                  <select value={form.nativeLanguage} onChange={update('nativeLanguage')}>
+                    <option value="">Select…</option>
+                    {Object.values(LANGUAGES).map((l) => (
+                      <option key={l.id} value={l.name}>{l.name}</option>
+                    ))}
+                    <option value="English">English</option>
+                    <option value="Other">Other</option>
+                  </select>
+                </label>
+                <label className="profile-field">
+                  Daily goal
+                  <select value={form.dailyGoal} onChange={update('dailyGoal')}>
+                    <option value={10}>Casual — 10 XP</option>
+                    <option value={20}>Regular — 20 XP</option>
+                    <option value={30}>Serious — 30 XP</option>
+                    <option value={50}>Intense — 50 XP</option>
+                  </select>
+                </label>
+                <label className="profile-field full">
+                  Bio
+                  <textarea rows={3} maxLength={200} value={form.bio} onChange={update('bio')} placeholder="Tell other learners about yourself" />
+                </label>
+              </div>
+            </section>
+
+            <section className="profile-section">
+              <div className="profile-section-head">
+                <h2>Appearance</h2>
+                <p>Light, dark, or follow your device.</p>
+              </div>
+              <div className="profile-section-body">
+                <ThemeSwitcher variant="segmented" />
+              </div>
+            </section>
+
+            <section className="profile-section">
+              <div className="profile-section-head">
+                <h2>Contact details</h2>
+                <p>Only used to reach you about your account. Never shown publicly.</p>
+              </div>
+              <div className="profile-section-body profile-grid">
+                <label className="profile-field">
+                  Login email
+                  <input value={user.email || ''} disabled />
+                </label>
+                <label className="profile-field">
+                  Contact email
+                  <input type="email" value={form.contactEmail} onChange={update('contactEmail')} />
+                </label>
+                <label className="profile-field">
+                  Phone number
+                  <input type="tel" value={form.phone} onChange={update('phone')} placeholder="+358 40 123 4567" />
+                </label>
+              </div>
+            </section>
+
+            <section className="profile-section">
+              <div className="profile-section-head">
+                <h2>Home address</h2>
+                <p>Optional.</p>
+              </div>
+              <div className="profile-section-body profile-grid">
+                <label className="profile-field full">
+                  Street address
+                  <input value={form.street} onChange={update('street')} />
+                </label>
+                <label className="profile-field">
+                  City
+                  <input value={form.city} onChange={update('city')} />
+                </label>
+                <label className="profile-field">
+                  State / region
+                  <input value={form.region} onChange={update('region')} />
+                </label>
+                <label className="profile-field">
+                  Postal code
+                  <input value={form.postalCode} onChange={update('postalCode')} />
+                </label>
+                <label className="profile-field">
+                  Country
+                  <input value={form.country} onChange={update('country')} />
+                </label>
+              </div>
+            </section>
+
+            <div className="profile-actions">
+              {message ? (
+                <p className={`profile-message ${message.type}`} role="status">{message.text}</p>
+              ) : <span />}
+              <div className="profile-actions-buttons">
+                <Link href="/learn" className="profile-btn ghost">Cancel</Link>
+                <button type="submit" className="profile-btn primary" disabled={saving} id="profile-save-btn">
+                  {saving ? 'Saving…' : 'Save changes'}
                 </button>
-                {photoURL && (
-                  <button type="button" className="profile-btn ghost" onClick={() => persistPhoto(null)} disabled={saving}>
-                    <Trash2 size={16} /> Remove photo
-                  </button>
-                )}
-                <input
-                  ref={fileRef}
-                  type="file"
-                  accept="image/*"
-                  hidden
-                  onChange={handlePhoto}
-                  id="profile-photo-input"
-                />
               </div>
             </div>
-
-            <p className="profile-hint">Or pick a fun avatar{photoURL ? ' (remove your photo to use it)' : ''}:</p>
-            <div className="avatar-grid" role="radiogroup" aria-label="Choose an avatar">
-              {AVATARS.map((a) => (
-                <button
-                  key={a.id}
-                  type="button"
-                  role="radio"
-                  aria-checked={avatar === a.id}
-                  aria-label={a.id}
-                  className={`avatar-choice ${avatar === a.id ? 'selected' : ''}`}
-                  style={{ background: a.bg }}
-                  onClick={() => setAvatar(a.id)}
-                >
-                  {a.emoji}
-                  {avatar === a.id && <Check size={14} className="avatar-check" />}
-                </button>
-              ))}
-            </div>
-          </section>
-
-          <section className="profile-card">
-            <h2>About you</h2>
-            <div className="profile-grid">
-              <label className="profile-field">
-                Display name
-                <input value={form.displayName} onChange={update('displayName')} maxLength={40} />
-              </label>
-              <label className="profile-field">
-                Date of birth
-                <input type="date" value={form.dateOfBirth} onChange={update('dateOfBirth')} />
-              </label>
-              <label className="profile-field">
-                Native language
-                <select value={form.nativeLanguage} onChange={update('nativeLanguage')}>
-                  <option value="">Select…</option>
-                  {Object.values(LANGUAGES).map((l) => (
-                    <option key={l.id} value={l.name}>{l.name}</option>
-                  ))}
-                  <option value="English">English</option>
-                  <option value="Other">Other</option>
-                </select>
-              </label>
-              <label className="profile-field">
-                Daily goal
-                <select value={form.dailyGoal} onChange={update('dailyGoal')}>
-                  <option value={10}>Casual — 10 XP</option>
-                  <option value={20}>Regular — 20 XP</option>
-                  <option value={30}>Serious — 30 XP</option>
-                  <option value={50}>Intense — 50 XP</option>
-                </select>
-              </label>
-              <label className="profile-field full">
-                Bio
-                <textarea rows={3} maxLength={200} value={form.bio} onChange={update('bio')} placeholder="Tell other learners about yourself" />
-              </label>
-            </div>
-          </section>
-
-          <section className="profile-card">
-            <h2>Appearance & Theme</h2>
-            <p className="profile-hint">Choose your preferred site appearance:</p>
-            <ThemeSwitcher variant="segmented" />
-          </section>
-
-          <section className="profile-card">
-            <h2>Contact details</h2>
-            <div className="profile-grid">
-              <label className="profile-field">
-                Login email
-                <input value={user.email || ''} disabled />
-              </label>
-              <label className="profile-field">
-                Contact email
-                <input type="email" value={form.contactEmail} onChange={update('contactEmail')} />
-              </label>
-              <label className="profile-field">
-                Phone number
-                <input type="tel" value={form.phone} onChange={update('phone')} placeholder="+358 40 123 4567" />
-              </label>
-            </div>
-          </section>
-
-          <section className="profile-card">
-            <h2>Home address</h2>
-            <div className="profile-grid">
-              <label className="profile-field full">
-                Street address
-                <input value={form.street} onChange={update('street')} />
-              </label>
-              <label className="profile-field">
-                City
-                <input value={form.city} onChange={update('city')} />
-              </label>
-              <label className="profile-field">
-                State / region
-                <input value={form.region} onChange={update('region')} />
-              </label>
-              <label className="profile-field">
-                Postal code
-                <input value={form.postalCode} onChange={update('postalCode')} />
-              </label>
-              <label className="profile-field">
-                Country
-                <input value={form.country} onChange={update('country')} />
-              </label>
-            </div>
-          </section>
-
-          {message && (
-            <p className={`profile-message ${message.type}`} role="status">{message.text}</p>
-          )}
-
-          <div className="profile-actions">
-            <Link href="/learn" className="profile-btn ghost">Cancel</Link>
-            <button type="submit" className="profile-btn primary" disabled={saving} id="profile-save-btn">
-              {saving ? 'Saving…' : 'Save changes'}
-            </button>
-          </div>
-        </form>
-
-        <div className="profile-legal-footer">
-          <Link href="/about" id="profile-footer-about-link">
-            About Us
-          </Link>
-          <span className="dot-sep">·</span>
-          <Link href="/contact" id="profile-footer-contact-link">
-            Contact Us
-          </Link>
-          <span className="dot-sep">·</span>
-          <Link href="/terms" target="_blank" rel="noopener noreferrer">
-            Terms of Use
-          </Link>
-          <span className="dot-sep">·</span>
-          <Link href="/privacy" target="_blank" rel="noopener noreferrer">
-            Privacy Policy
-          </Link>
-          <span className="dot-sep">·</span>
-          <span>© {new Date().getFullYear()} FliksLingo</span>
+          </form>
         </div>
-      </div>
+      </main>
+
+      <SiteFooter source="profile_footer" />
     </div>
   );
 }

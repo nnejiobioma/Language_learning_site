@@ -2,264 +2,174 @@
 
 import React from 'react';
 import Link from 'next/link';
-import ThemeSwitcher from '../../components/ThemeSwitcher';
-import SubscribeButton from '../../components/SubscribeButton';
+import PublicHeader from '../../components/PublicHeader';
+import SiteFooter from '../../components/SiteFooter';
 import { LANGUAGES } from '../../data/languages';
 import aboutData from '../../data/cms/about.json';
-import { 
-  Globe2, 
-  Sparkles, 
-  Award, 
-  Heart, 
-  BookOpen, 
-  ShieldCheck, 
-  GraduationCap, 
-  Users, 
-  Compass, 
-  Mail, 
-  ArrowRight,
-  Flame,
-  CheckCircle2
-} from 'lucide-react';
+import { Globe2, Sparkles, Award, Heart, BookOpen, GraduationCap, Compass, Mail } from 'lucide-react';
 import './about.css';
 
-const PILLAR_ICONS = {
-  Sparkles: <Sparkles size={26} />,
-  Globe2: <Globe2 size={26} />,
-  Compass: <Compass size={26} />,
-  GraduationCap: <GraduationCap size={26} />,
-  Heart: <Heart size={26} />,
-  Award: <Award size={26} />,
-  BookOpen: <BookOpen size={26} />
-};
+const PILLAR_ICONS = { Sparkles, Globe2, Compass, GraduationCap, Heart, Award, BookOpen };
+
+const DEFAULT_METRICS = [
+  { value: '12', label: 'World Languages' },
+  { value: '2,400+', label: 'Vocabulary & Questions' },
+  { value: '5', label: 'Quiz Styles & Audio' },
+  { value: '100%', label: 'Free to Learn' },
+];
 
 export default function AboutUsPage() {
-  const languagesList = Object.values(LANGUAGES);
-  const PILLARS = (aboutData.pillars || []).map((p) => ({
-    ...p,
-    icon: typeof p.icon === 'string' ? (PILLAR_ICONS[p.icon] || <Sparkles size={26} />) : p.icon
-  }));
+  const languages = Object.values(LANGUAGES);
+  const story = aboutData.story || {};
+  const cta = aboutData.cta || {};
 
   return (
-    <div className="about-page-root">
-      {/* Top Navbar */}
-      <header className="about-nav">
-        <div className="about-nav-container">
-          <Link href="/" className="about-brand" aria-label="FliksLingo Home">
-            <img 
-              src="/images/mascot.jpg" 
-              alt="FliksLingo Mascot" 
-              className="about-brand-img" 
-            />
-            <span className="about-brand-text">FliksLingo</span>
-          </Link>
+    <div className="pp-root">
+      <PublicHeader />
 
-          <div className="about-nav-right">
-            <ThemeSwitcher />
-            <Link href="/learn" className="about-nav-btn secondary">
-              Curriculum
-            </Link>
-            <Link href="/contact" className="about-nav-btn secondary">
-              Contact
-            </Link>
-            <Link href="/signup" className="about-nav-btn primary">
-              Sign Up Free
-            </Link>
-          </div>
-        </div>
-      </header>
+      <main className="pp-main">
+        <div className="pp-container">
+          {/* Intro */}
+          <section className="pp-intro">
+            <span className="pp-eyebrow">{aboutData.heroBadge || 'Our Mission & Story'}</span>
+            <h1 className="pp-title">
+              {aboutData.heroTitle || 'Bridging Cultures,'}{' '}
+              <span className="pp-title-accent">{aboutData.heroHighlight || 'One Language at a Time.'}</span>
+            </h1>
+            <p className="pp-lead">
+              {aboutData.heroSubtitle ||
+                'FliksLingo is a modern, gamified language learning platform built to celebrate linguistic diversity.'}
+            </p>
+          </section>
 
-      {/* Hero Section */}
-      <section className="about-hero">
-        <div className="about-container">
-          <div className="about-hero-badge">
-            <Sparkles size={16} />
-            <span>{aboutData.heroBadge || 'Our Mission & Story'}</span>
-          </div>
-          <h1 className="about-hero-title">
-            {aboutData.heroTitle || 'Bridging Cultures,'} <br />
-            <span className="about-hero-highlight">{aboutData.heroHighlight || 'One Language at a Time.'}</span>
-          </h1>
-          <p className="about-hero-sub">
-            {aboutData.heroSubtitle ||
-              'FliksLingo is a modern, gamified language learning platform built to celebrate linguistic diversity. We empower learners across the globe to speak authentically, appreciate rich traditions, and build lifelong fluency.'}
-          </p>
-
-          {/* Key Metrics */}
-          <div className="about-stats-grid">
-            {(aboutData.metrics || [
-              { value: '12', label: 'World Languages' },
-              { value: '2,400+', label: 'Vocabulary & Questions' },
-              { value: '5', label: 'Quiz Styles & Audio' },
-              { value: '100%', label: 'Free to Learn' }
-            ]).map((m, idx) => (
-              <div key={idx} className="about-stat-box">
-                <span className="about-stat-number">{m.value}</span>
-                <span className="about-stat-label">{m.label}</span>
+          <dl className="about-stats">
+            {(aboutData.metrics || DEFAULT_METRICS).map((m) => (
+              <div key={m.label} className="about-stat">
+                <dt>{m.label}</dt>
+                <dd>{m.value}</dd>
               </div>
             ))}
-          </div>
+          </dl>
         </div>
-      </section>
 
-      {/* Narrative: Our Story */}
-      <section className="about-section">
-        <div className="about-container">
-          <div className="about-story-grid">
-            <div className="story-copy">
-              <h2>{aboutData.story?.heading || 'Why We Built FliksLingo'}</h2>
-              <p className="story-lead">
-                {aboutData.story?.lead || 'We believe that learning a new language is the most powerful way to build empathy, expand horizons, and discover new cultures.'}
+        {/* Story */}
+        <section className="pp-section">
+          <div className="pp-container about-story">
+            <div>
+              <h2 className="pp-section-title">{story.heading || 'Why We Built FliksLingo'}</h2>
+              <p className="about-story-lead">
+                {story.lead || 'We believe that learning a new language is the most powerful way to build empathy, expand horizons, and discover new cultures.'}
               </p>
-              <p className="story-p">
-                {aboutData.story?.paragraph1 || 'Most traditional language apps have two major flaws: they force you through tedious mechanical grammar drills that don’t reflect real everyday speech, and they routinely ignore African and regional heritage languages that millions of people want and need to learn.'}
-              </p>
-              <p className="story-p">
-                {aboutData.story?.paragraph2 || 'FliksLingo was created to break those boundaries. We paired modern gamification—streaks, XP, and multi-format quizzes—with native pronunciation audio, cultural proverbs, street slang, and Computer-Based Testing. Whether you are learning Spanish for travel, Mandarin for business, Japanese for anime, or Yoruba to connect with ancestral heritage, FliksLingo gives you the tools to succeed.'}
-              </p>
+              {story.paragraph1 && <p className="about-story-p">{story.paragraph1}</p>}
+              {story.paragraph2 && <p className="about-story-p">{story.paragraph2}</p>}
             </div>
 
-            <div className="story-card-visual">
-              <div className="mascot-feature-box">
-                <img 
-                  src={aboutData.story?.image || '/images/mascot.jpg'} 
-                  alt="FliksLingo mascot" 
-                  className="mascot-feature-img" 
-                />
-                <blockquote className="mascot-feature-quote">
-                  &ldquo;{aboutData.story?.quoteText || 'A different language is a different vision of life.'}&rdquo;
-                </blockquote>
-                <span className="mascot-feature-author">— {aboutData.story?.quoteAuthor || 'Federico Fellini'}</span>
-              </div>
+            <figure className="about-quote">
+              <img src={story.image || '/images/mascot.jpg'} alt="" className="about-quote-img" />
+              <blockquote>&ldquo;{story.quoteText || 'A different language is a different vision of life.'}&rdquo;</blockquote>
+              <figcaption>— {story.quoteAuthor || 'Federico Fellini'}</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        {/* What makes it different */}
+        <section className="pp-section">
+          <div className="pp-container">
+            <div className="pp-section-head">
+              <h2 className="pp-section-title">{aboutData.pillarsHeading || 'The FliksLingo Difference'}</h2>
+              <p className="pp-section-sub">
+                {aboutData.pillarsSubheading || 'Built from the ground up for modern polyglots, students, and culture enthusiasts.'}
+              </p>
+            </div>
+            <div className="about-pillars">
+              {(aboutData.pillars || []).map((p) => {
+                const Icon = PILLAR_ICONS[p.icon] || Sparkles;
+                return (
+                  <article key={p.title} className="about-pillar">
+                    <span className="about-pillar-icon" aria-hidden="true"><Icon size={20} /></span>
+                    <h3>{p.title}</h3>
+                    <p>{p.desc}</p>
+                  </article>
+                );
+              })}
             </div>
           </div>
-        </div>
-      </section>
+        </section>
 
-      {/* The Four Pillars */}
-      <section className="about-section tint">
-        <div className="about-container">
-          <div className="section-header-centered">
-            <h2>{aboutData.pillarsHeading || 'The FliksLingo Difference'}</h2>
-            <p>{aboutData.pillarsSubheading || 'Built from the ground up for modern polyglots, students, and culture enthusiasts.'}</p>
+        {/* Languages */}
+        <section className="pp-section">
+          <div className="pp-container">
+            <div className="pp-section-head">
+              <h2 className="pp-section-title">12 languages across 3 continents</h2>
+              <p className="pp-section-sub">From European favourites and Asian powerhouses to African heritage languages.</p>
+            </div>
+            <div className="about-langs">
+              {languages.map((lang) => (
+                <Link key={lang.id} href={`/learn?lang=${lang.id}`} className="about-lang">
+                  <img src={lang.badge} alt="" className="about-lang-img" loading="lazy" />
+                  <span className="about-lang-text">
+                    <span className="about-lang-name">{lang.name}</span>
+                    <span className="about-lang-native">{lang.nativeName}</span>
+                  </span>
+                </Link>
+              ))}
+            </div>
           </div>
+        </section>
 
-          <div className="pillars-grid">
-            {PILLARS.map((p, i) => (
-              <div key={i} className="pillar-card">
-                <div className={`pillar-icon-box ${p.colorClass}`}>
-                  {p.icon}
-                </div>
-                <h3>{p.title}</h3>
-                <p>{p.desc}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* The 12 Languages Showcase */}
-      <section className="about-section">
-        <div className="about-container">
-          <div className="section-header-centered">
-            <h2>12 Languages Across 3 Continents</h2>
-            <p>From European favorites and Asian powerhouses to rich African heritage languages.</p>
-          </div>
-
-          <div className="language-matrix-grid">
-            {languagesList.map((lang) => (
-              <Link 
-                key={lang.id} 
-                href={`/learn?lang=${lang.id}`} 
-                className="lang-cluster-card"
-                title={`Explore ${lang.name} curriculum`}
-              >
-                <div className="lang-cluster-flag">{lang.flag}</div>
-                <div className="lang-cluster-info">
-                  <span className="lang-cluster-title">{lang.name}</span>
-                  <span className="lang-cluster-native">{lang.nativeName}</span>
-                </div>
-              </Link>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Team & Leadership */}
-      <section className="about-section tint">
-        <div className="about-container">
-          <div className="section-header-centered">
-            <h2>{aboutData.teamHeading || 'Leadership & Academic Team'}</h2>
-            <p>{aboutData.teamSubheading || 'Driven by passionate polyglots, educators, and software engineers.'}</p>
-          </div>
-
-          <div className="team-cards-grid">
-            {(aboutData.teamMembers || []).map((member, mIdx) => (
-              <div key={mIdx} className="team-showcase-card">
-                <div className="team-lead-grid">
-                  <div className={`team-avatar-lead ${member.avatarClass || 'obioma'}`}>
-                    <span>{member.initials}</span>
-                  </div>
-                  <div className="team-lead-copy">
-                    <h3>{member.name}</h3>
-                    <span className={`team-lead-role ${member.roleClass || ''}`}>{member.role}</span>
-                    <p className="team-lead-bio">{member.bio}</p>
-                    <div className="team-contact-actions">
-                      <a href={`mailto:${member.email}`} className="team-email-pill">
-                        <Mail size={14} /> Email {member.name.split(' ')[0]}
-                      </a>
-                      <Link href="/contact" className={`team-email-pill team-contact-link ${member.roleClass === 'gold' ? 'is-gold' : ''}`}>
-                        <ArrowRight size={14} /> Contact Team
-                      </Link>
+        {/* Team */}
+        <section className="pp-section">
+          <div className="pp-container">
+            <div className="pp-section-head">
+              <h2 className="pp-section-title">{aboutData.teamHeading || 'Leadership & Academic Team'}</h2>
+              <p className="pp-section-sub">
+                {aboutData.teamSubheading || 'Driven by passionate polyglots, educators, and software engineers.'}
+              </p>
+            </div>
+            <div className="about-team">
+              {(aboutData.teamMembers || []).map((member) => (
+                <article key={member.name} className="about-member">
+                  <div className="about-member-head">
+                    <span className={`about-member-avatar ${member.roleClass === 'gold' ? 'is-gold' : ''}`} aria-hidden="true">
+                      {member.initials}
+                    </span>
+                    <div>
+                      <h3>{member.name}</h3>
+                      <span className="about-member-role">{member.role}</span>
                     </div>
                   </div>
-                </div>
-              </div>
-            ))}
+                  <p className="about-member-bio">{member.bio}</p>
+                  {member.email && (
+                    <a href={`mailto:${member.email}`} className="pp-btn pp-btn-outline about-member-email">
+                      <Mail size={15} /> Email {member.name.split(' ')[0]}
+                    </a>
+                  )}
+                </article>
+              ))}
+            </div>
           </div>
-        </div>
-      </section>
+        </section>
 
-      {/* Final Call to Action */}
-      <section className="about-cta-section">
-        <div className="about-container">
-          <div className="about-cta-box">
-            <h2>{aboutData.cta?.heading || 'Ready to Speak a New Language?'}</h2>
-            <p>
-              {aboutData.cta?.subheading || 'Join thousands of learners discovering the beauty of world languages. Start today with bite-sized lessons, native audio, and interactive quizzes.'}
-            </p>
-            <div className="about-cta-btns">
-              <Link href={aboutData.cta?.primaryBtnUrl || '/signup'} className="cta-white-btn" id="about-cta-signup">
-                {aboutData.cta?.primaryBtnText || 'Start Learning Free'}
+        {/* Call to action */}
+        <section className="pp-container">
+          <div className="about-cta">
+            <div>
+              <h2>{cta.heading || 'Ready to Speak a New Language?'}</h2>
+              <p>{cta.subheading || 'Start today with bite-sized lessons, native audio, and interactive quizzes.'}</p>
+            </div>
+            <div className="about-cta-actions">
+              <Link href={cta.primaryBtnUrl || '/signup'} className="pp-btn pp-btn-primary pp-btn-lg" id="about-cta-signup">
+                {cta.primaryBtnText || 'Start Learning Free'}
               </Link>
-              <Link href={aboutData.cta?.secondaryBtnUrl || '/learn'} className="cta-outline-btn" id="about-cta-explore">
-                {aboutData.cta?.secondaryBtnText || 'Explore Curriculum'}
+              <Link href={cta.secondaryBtnUrl || '/learn'} className="pp-btn pp-btn-outline pp-btn-lg" id="about-cta-explore">
+                {cta.secondaryBtnText || 'Explore Curriculum'}
               </Link>
             </div>
           </div>
-        </div>
-      </section>
+        </section>
+      </main>
 
-      {/* Footer */}
-      <footer className="about-footer">
-        <div className="about-container about-footer-inner">
-          <p>© {new Date().getFullYear()} FliksLingo. Master 12 World Languages. All rights reserved.</p>
-          <div className="about-footer-links">
-            <SubscribeButton
-              source="about_footer"
-              label="Subscribe to Newsletter"
-              icon="bell"
-              buttonId="about-footer-subscribe-btn"
-            />
-            <Link href="/" id="about-footer-home-link">Home</Link>
-            <Link href="/learn" id="about-footer-curriculum-link">Curriculum</Link>
-            <Link href="/about" id="about-footer-about-link">About Us</Link>
-            <Link href="/contact" id="about-footer-contact-link">Contact Us</Link>
-            <Link href="/terms" id="about-footer-terms-link">Terms of Use</Link>
-            <Link href="/privacy" id="about-footer-privacy-link">Privacy Policy</Link>
-          </div>
-        </div>
-      </footer>
+      <SiteFooter source="about_footer" />
     </div>
   );
 }

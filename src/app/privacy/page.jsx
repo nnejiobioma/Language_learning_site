@@ -2,8 +2,8 @@
 
 import React from 'react';
 import Link from 'next/link';
-import ThemeSwitcher from '../../components/ThemeSwitcher';
-import SubscribeButton from '../../components/SubscribeButton';
+import PublicHeader from '../../components/PublicHeader';
+import SiteFooter from '../../components/SiteFooter';
 import { 
   Shield, 
   Lock, 
@@ -23,44 +23,21 @@ import '../terms/terms.css';
 
 export default function PrivacyPolicyPage() {
   return (
-    <div className="terms-page-root">
-      {/* Top Navbar */}
-      <header className="terms-nav">
-        <div className="terms-nav-container">
-          <Link href="/" className="terms-brand" aria-label="FliksLingo Home">
-            <img src="/images/mascot.jpg" alt="FliksLingo Mascot" className="terms-brand-img" />
-            <span className="terms-brand-text">FliksLingo</span>
-          </Link>
-
-          <div className="terms-nav-right">
-            <ThemeSwitcher />
-            <Link href="/learn" className="terms-nav-btn secondary">
-              Curriculum
-            </Link>
-            <Link href="/signup" className="terms-nav-btn primary">
-              Sign Up
-            </Link>
-          </div>
-        </div>
-      </header>
-
-      {/* Hero Header */}
-      <section className="terms-hero">
-        <div className="terms-container">
-          <div className="terms-hero-badge">
-            <Shield size={16} />
-            <span>Official Policy · Effective Date: October 2026</span>
-          </div>
-          <h1 className="terms-hero-title">Privacy Policy</h1>
-          <p className="terms-hero-sub">
-            At FliksLingo, we believe learning a world language should be fun, safe, and private. This policy outlines how we collect, protect, and respect your personal information across all 12 languages.
-          </p>
-        </div>
-      </section>
+    <div className="pp-root">
+      <PublicHeader />
 
       {/* Main Document Content */}
-      <main className="terms-main-wrapper">
-        <div className="terms-container terms-layout-grid">
+      <main className="pp-main">
+        <div className="pp-container">
+          <section className="pp-intro">
+            <span className="pp-eyebrow">Effective October 2026</span>
+            <h1 className="pp-title">Privacy Policy</h1>
+            <p className="pp-lead">
+              At FliksLingo, we believe learning a world language should be fun, safe, and private. This policy outlines how we collect, protect, and respect your personal information across all 12 languages.
+            </p>
+          </section>
+
+          <div className="terms-layout-grid">
           {/* Quick Navigation Sidebar */}
           <aside className="terms-sidebar" aria-label="Table of Contents">
             <div className="terms-toc-card">
@@ -85,7 +62,7 @@ export default function PrivacyPolicyPage() {
             {/* Section 1 */}
             <section id="overview" className="terms-section-block">
               <div className="terms-section-header">
-                <span className="section-num-pill">Section 1</span>
+                <span className="section-num-pill">1</span>
                 <h2>Overview & Privacy Commitment</h2>
               </div>
               <p>
@@ -102,7 +79,7 @@ export default function PrivacyPolicyPage() {
             {/* Section 2 */}
             <section id="collection" className="terms-section-block">
               <div className="terms-section-header">
-                <span className="section-num-pill">Section 2</span>
+                <span className="section-num-pill">2</span>
                 <h2>Information We Collect</h2>
               </div>
               <p>We collect information in three ways: information you provide directly, data generated through lesson study, and device storage technologies:</p>
@@ -117,7 +94,7 @@ export default function PrivacyPolicyPage() {
             {/* Section 3 */}
             <section id="usage" className="terms-section-block">
               <div className="terms-section-header">
-                <span className="section-num-pill">Section 3</span>
+                <span className="section-num-pill">3</span>
                 <h2>How We Use Your Information</h2>
               </div>
               <p>We use your information exclusively to power your language learning journey:</p>
@@ -133,7 +110,7 @@ export default function PrivacyPolicyPage() {
             {/* Section 4 */}
             <section id="cookies" className="terms-section-block">
               <div className="terms-section-header">
-                <span className="section-num-pill">Section 4</span>
+                <span className="section-num-pill">4</span>
                 <h2>Persistent Cookies & Local Storage</h2>
               </div>
               <p>
@@ -160,7 +137,7 @@ export default function PrivacyPolicyPage() {
             {/* Section 5 */}
             <section id="audio" className="terms-section-block">
               <div className="terms-section-header">
-                <span className="section-num-pill">Section 5</span>
+                <span className="section-num-pill">5</span>
                 <h2>Speech, Audio Pronunciation & Microphone Data</h2>
               </div>
               <p>
@@ -175,7 +152,7 @@ export default function PrivacyPolicyPage() {
             {/* Section 6 */}
             <section id="third-party" className="terms-section-block">
               <div className="terms-section-header">
-                <span className="section-num-pill">Section 6</span>
+                <span className="section-num-pill">6</span>
                 <h2>Third-Party Service Providers</h2>
               </div>
               <p>
@@ -193,7 +170,7 @@ export default function PrivacyPolicyPage() {
             {/* Section 7 */}
             <section id="security" className="terms-section-block">
               <div className="terms-section-header">
-                <span className="section-num-pill">Section 7</span>
+                <span className="section-num-pill">7</span>
                 <h2>Data Security & Retention</h2>
               </div>
               <p>
@@ -209,7 +186,7 @@ export default function PrivacyPolicyPage() {
             {/* Section 8 */}
             <section id="rights" className="terms-section-block">
               <div className="terms-section-header">
-                <span className="section-num-pill">Section 8</span>
+                <span className="section-num-pill">8</span>
                 <h2>Your Rights & Data Control (GDPR & CCPA)</h2>
               </div>
               <p>
@@ -226,7 +203,7 @@ export default function PrivacyPolicyPage() {
             {/* Section 9 */}
             <section id="children" className="terms-section-block">
               <div className="terms-section-header">
-                <span className="section-num-pill">Section 9</span>
+                <span className="section-num-pill">9</span>
                 <h2>Children&apos;s Privacy (COPPA Compliance)</h2>
               </div>
               <p>
@@ -240,7 +217,7 @@ export default function PrivacyPolicyPage() {
             {/* Section 10 */}
             <section id="contact" className="terms-section-block">
               <div className="terms-section-header">
-                <span className="section-num-pill">Section 10</span>
+                <span className="section-num-pill">10</span>
                 <h2>Policy Updates & Contact Information</h2>
               </div>
               <p>
@@ -252,48 +229,12 @@ export default function PrivacyPolicyPage() {
                 <p>Online Contact Form: <Link href="/contact" className="legal-link">flikslingo.com/contact</Link></p>
               </div>
             </section>
-
-            {/* Bottom Actions */}
-            <div className="terms-bottom-banner">
-              <div className="terms-bottom-text">
-                <h3>Ready to master a new language?</h3>
-                <p>Join thousands of learners building fluency every day.</p>
-              </div>
-              <div className="terms-bottom-buttons">
-                <Link href="/signup" className="terms-nav-btn primary">
-                  Agree & Sign Up
-                </Link>
-                <Link href="/" className="terms-nav-btn secondary">
-                  Return to Home
-                </Link>
-              </div>
-            </div>
           </article>
+        </div>
         </div>
       </main>
 
-      {/* Footer */}
-      <footer className="terms-footer">
-        <div className="terms-container terms-footer-inner">
-          <p>© {new Date().getFullYear()} FliksLingo. All rights reserved. Master 12 World Languages.</p>
-          <div className="terms-footer-links">
-            <SubscribeButton
-              source="privacy_footer"
-              label="Subscribe"
-              icon="bell"
-              className="terms-footer-sub-btn"
-              buttonId="privacy-footer-subscribe-btn"
-            />
-            <Link href="/">Home</Link>
-            <Link href="/about">About Us</Link>
-            <Link href="/contact">Contact Us</Link>
-            <Link href="/terms">Terms of Use</Link>
-            <Link href="/privacy">Privacy Policy</Link>
-            <Link href="/signup">Sign Up</Link>
-            <Link href="/login">Log In</Link>
-          </div>
-        </div>
-      </footer>
+      <SiteFooter source="privacy_footer" />
     </div>
   );
 }
