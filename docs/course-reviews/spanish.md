@@ -1,7 +1,7 @@
 # Spanish course review
 
 Reviewed: 22 December 2026
-Status: steps 1–5 of the plan below are done (see section 4). Step 6 needs approval.
+Status: all six steps of the plan below are done (see sections 4–7).
 Source reviewed: `src/data/cms/curricula/spanish.json`. This is the version the site actually serves: when the CMS file has units, it replaces the `spanishLessons*.js` files.
 
 | | |
@@ -184,7 +184,7 @@ From B1 onwards, many cards are grammar terms instead of vocabulary (e.g. "Pret�
 | 3 | Fix the content errors in section 2 | Spanish CMS file | Done (21 edits) |
 | 4 | English instructions and explanations for A1–A2 (Units 1–8, 160 questions) | Rewrite | Done. All 160 A1–A2 questions have English instructions and explanations |
 | 5 | Add explanations to all 75 matching questions; replace joke wrong options | Rewrite | Done. 75 matching explanations; joke options replaced in 43 questions |
-| 6 | Expand A1–A2 to 3–4 lessons per unit; rebalance C1/C2 | New content | Larger change; approve separately |
+| 6 | Expand A1–A2 to 3–4 lessons per unit; rebalance C1/C2 | New content | Done. 8 new A1–A2 lessons; Units 19–20 rebalanced |
 
 Steps 1–3 are fixes with no judgement calls. Steps 4–5 rewrite existing content without changing the course's structure. Step 6 adds new lessons, so it needs your approval.
 
@@ -203,3 +203,14 @@ Steps 1–3 are fixes with no judgement calls. Steps 4–5 rewrite existing cont
 - **B1 and above.** Explanations stay in Spanish, as at that level the learner is expected to read them. New matching explanations at these levels are in Spanish too, and shorter than the old ones.
 - **Wrong options.** Joke options were replaced with mistakes a learner could plausibly make: the wrong tense (*Preferiré / Prefería / Prefiera* instead of *Preferiría*), the opposite meaning, or a near-miss (*2030* instead of *2050*). Options that are obviously wrong but test a literal misreading (for example *Leer saltándose una línea* for *leer entre líneas*) were kept.
 - **Checks.** After the rewrite every question has an explanation, every correct answer is among its options, and every sentence-builder has matching word tiles.
+
+## 7. Notes from carrying out step 6
+
+- **A1–A2.** Units 1–8 now have three lessons each (80 new questions, all with English instructions and explanations). New topics: *estar* and *tener* (age, family, feelings); meals and the irregular verbs *ir*, *hacer*, *tener*; adjectives, colours and agreement; weather, months and seasons; the present perfect; comparisons; *estar* + gerund and obligations; demonstratives and possessives.
+- **Unit 1 not split.** Instead of splitting Unit 1 into two units, it gained a third lesson. Splitting would have renumbered every later unit and reset learners' progress.
+- **Existing learners.** The new lessons are added after each unit's Lesson 2. Learners who already passed a unit keep their progress; the new lesson simply shows as the next thing to do, and nothing after it is locked.
+- **Unit 19.** Lesson 2 (legal procedure: *recurso de alzada*, *condena en costas*) is now everyday formal writing: complaints, requests and formal emails. Lesson 1 (formal and administrative language) is unchanged.
+- **Unit 20** is now *Matices y Estilo* (Nuance and Style): Lesson 1 idioms, Lesson 2 register, false friends and polite hedging, Lesson 3 the ten best literature questions from the old unit (Quijote, Manrique, García Márquez, Lorca, Borges, Nobel laureates). The rest of the literature is already covered in the Culture section.
+- **Unit 20 flashcards.** 30 literature cards were removed; 10 were kept with short descriptions, and 24 idiom, register and false-friend cards were added (40 → 34 cards).
+- **Two matching fixes.** *u2-l2-q3* had two identical answers ("o ➔ ue" for both *dormir* and *poder*); *poder* is now *jugar* (u ➔ ue). *u5-l1-q4* also had repeated answers and now pairs each sentence with the reason for its tense.
+- **Checks.** Every lesson has 10 questions, every ID is unique, every correct answer is among its options, every matching set has four different answers, and every listening question has audio text.

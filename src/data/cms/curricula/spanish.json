@@ -6168,321 +6168,273 @@
       "id": "es-fc-u20-01",
       "front": "Don Quijote de la Mancha: polifonía cervantina",
       "phonetic": "don kee-KHO-te de la MAN-cha",
-      "back": "Masterpiece by Miguel de Cervantes (1605/1615), introducing modern psychological novel, metaliterary games, and the contrast between idealism and realism.",
-      "category": "Unidad 20: Alta Literatura y Ensayo",
+      "back": "Cervantes’s novel (1605/1615): the idealist knight and the down-to-earth Sancho Panza.",
+      "category": "Unidad 20: Matices y Estilo",
       "example": "En un lugar de la Mancha, de cuyo nombre no quiero acordarme, no ha mucho tiempo que vivía un hidalgo de los de lanza en astillero."
-    },
-    {
-      "id": "es-fc-u20-02",
-      "front": "El Siglo de Oro: Culteranismo (gongorismo)",
-      "phonetic": "kul-te-ra-NEES-mo",
-      "back": "Baroque poetic style championed by Luis de Góngora, emphasizing complex Latinate syntax (hipérbaton), mythological allusions, and ornate sensory metaphors.",
-      "category": "Unidad 20: Alta Literatura y Ensayo",
-      "example": "Góngora deslumbró con las Soledades, cumbre del culteranismo donde la sintaxis hispánica se latiniza con audaz maestría."
     },
     {
       "id": "es-fc-u20-03",
       "front": "El Siglo de Oro: Conceptismo",
       "phonetic": "kon-thep-TEES-mo",
-      "back": "Baroque literary movement led by Francisco de Quevedo, prioritizing wit, concision, double entendres, paradoxes, and sharp intellectual puns ('conceptos').",
-      "category": "Unidad 20: Alta Literatura y Ensayo",
+      "back": "Baroque style of Quevedo based on wit, wordplay and concise ideas.",
+      "category": "Unidad 20: Matices y Estilo",
       "example": "«Érase un hombre a una nariz pegado»: Quevedo convierte una exageración en un juego de ingenio, rasgo típico del conceptismo."
-    },
-    {
-      "id": "es-fc-u20-04",
-      "front": "La vida es sueño y el teatro calderoniano",
-      "phonetic": "la BEE-da es SWE-nyo",
-      "back": "Calderón de la Barca's philosophical drama (1635) questioning free will versus destiny and the illusory nature of worldly existence.",
-      "category": "Unidad 20: Alta Literatura y Ensayo",
-      "example": "«¿Qué es la vida? Un frenesí. ¿Qué es la vida? Una ilusión, una sombra, una ficción... que toda la vida es sueño, y los sueños, sueños son»."
-    },
-    {
-      "id": "es-fc-u20-05",
-      "front": "El honor y el deshonor en Lope de Vega",
-      "phonetic": "LO-pe de VE-ga / Fwen-te-o-be-KHOO-na",
-      "back": "Collective dignity and peasant honor against tyrannical feudal lords, dramatized in 'Fuenteovejuna' (1619) with the iconic '¿Quién mató al Comendador? ¡Fuenteovejuna, Señor!'.",
-      "category": "Unidad 20: Alta Literatura y Ensayo",
-      "example": "Fuenteovejuna personifica la rebelión popular unida frente a los abusos del poder nobiliario tiránico."
-    },
-    {
-      "id": "es-fc-u20-06",
-      "front": "La mística española: San Juan de la Cruz",
-      "phonetic": "san KHWAN de la KROOTH",
-      "back": "High spiritual poetry expressing the soul's union with God using pastoral love metaphors ('Cántico espiritual', 'Noche oscura del alma').",
-      "category": "Unidad 20: Alta Literatura y Ensayo",
-      "example": "«¡Oh llama de amor viva, / que tiernamente hieres / de mi alma en el más profundo centro!»."
     },
     {
       "id": "es-fc-u20-07",
       "front": "La novela picaresca: Lazarillo de Tormes",
       "phonetic": "la-tha-REE-yo de TOR-mes",
-      "back": "Foundational anonymous 1554 novel creating the anti-hero 'pícaro', satirizing Spanish society, hypocrisy, false honor, and clerical corruption.",
-      "category": "Unidad 20: Alta Literatura y Ensayo",
+      "back": "Anonymous 1554 novel that created the pícaro, a poor anti-hero who survives by his wits.",
+      "category": "Unidad 20: Matices y Estilo",
       "example": "Lázaro de Tormes relata sus desventuras sirviendo a un ciego avaro, fundando el género inmortal de la picaresca."
-    },
-    {
-      "id": "es-fc-u20-08",
-      "front": "La Generación del 98: El desastre y la identidad",
-      "phonetic": "khe-ne-ra-SYON del no-ben-ta-y-O-cho",
-      "back": "Intellectual movement sparked by Spain's 1898 loss of its last overseas colonies (Cuba, PR, Philippines), led by Unamuno, Baroja, and Machado, searching for Spain's soul.",
-      "category": "Unidad 20: Alta Literatura y Ensayo",
-      "example": "La Generación del 98 reflexionó dolorosamente sobre la decadencia histórica y el paisaje sobrio de Castilla."
-    },
-    {
-      "id": "es-fc-u20-09",
-      "front": "Miguel de Unamuno y el sentimiento trágico de la vida",
-      "phonetic": "mee-GYEL de oo-na-MOO-no",
-      "back": "Existentialist philosopher and novelist who invented the 'nivola' (Niebla), exploring human mortality, faith vs. reason, and hunger for immortality.",
-      "category": "Unidad 20: Alta Literatura y Ensayo",
-      "example": "Unamuno plasmó la angustia de la finitud humana en su obra cumbre «Del sentimiento trágico de la vida»."
-    },
-    {
-      "id": "es-fc-u20-10",
-      "front": "Antonio Machado: Poesía intimista y cívica",
-      "phonetic": "an-TO-nyo ma-CHA-do",
-      "back": "One of Spain's most beloved poets ('Campos de Castilla'), blending lyrical contemplation of landscape with universal existential wisdom.",
-      "category": "Unidad 20: Alta Literatura y Ensayo",
-      "example": "«Caminante, son tus huellas el camino y nada más; caminante, no hay camino, se hace camino al andar»."
     },
     {
       "id": "es-fc-u20-11",
       "front": "Federico García Lorca y el Romancero gitano",
       "phonetic": "fe-de-REE-ko gar-THEE-a LOR-ka",
-      "back": "Poet and playwright of the Generación del 27 blending Andalusian folk traditions, flamenco mystery ('duende'), and avant-garde surrealism.",
-      "category": "Unidad 20: Alta Literatura y Ensayo",
+      "back": "Lorca’s 1928 ballads mixing Andalusian folk song with bold modern imagery.",
+      "category": "Unidad 20: Matices y Estilo",
       "example": "«Verde que te quiero verde. Verde viento. Verdes ramas. El barco sobre la mar y el caballo en la montaña»."
-    },
-    {
-      "id": "es-fc-u20-12",
-      "front": "La teoría del 'Duende' lorquiano",
-      "phonetic": "te-o-REE-a del DWEN-de",
-      "back": "Lorca's poetic aesthetic: authentic artistic brilliance born not from intellectual geometry or technique, but from struggle, vulnerability, and intimate awareness of death.",
-      "category": "Unidad 20: Alta Literatura y Ensayo",
-      "example": "Para Lorca, el duende no está en la garganta; el duende sube por dentro, desde las plantas de los pies."
-    },
-    {
-      "id": "es-fc-u20-13",
-      "front": "El Boom Latinoamericano de los años 60",
-      "phonetic": "el BOOM la-tee-no-a-me-ri-KA-no",
-      "back": "Literary explosion that brought Latin American fiction to world prominence through García Márquez, Cortázar, Vargas Llosa, and Fuentes.",
-      "category": "Unidad 20: Alta Literatura y Ensayo",
-      "example": "El Boom revolucionó la novela universal combinando experimentalismo formal con la convulsa realidad latinoamericana."
     },
     {
       "id": "es-fc-u20-14",
       "front": "Cien años de soledad y Macondo",
       "phonetic": "thyen A-nyos de so-le-DAD",
-      "back": "Gabriel García Márquez's 1967 magnum opus portraying seven generations of the Buendía family in the mythical village of Macondo.",
-      "category": "Unidad 20: Alta Literatura y Ensayo",
+      "back": "García Márquez’s 1967 novel about the Buendía family in the town of Macondo.",
+      "category": "Unidad 20: Matices y Estilo",
       "example": "«Muchos años después, frente al pelotón de fusilamiento, el coronel Aureliano Buendía había de recordar aquella tarde remota en que su padre lo llevó a conocer el hielo»."
-    },
-    {
-      "id": "es-fc-u20-15",
-      "front": "Gustavo Adolfo Bécquer y las Rimas",
-      "phonetic": "gus-TA-bo a-DOL-fo BEK-ker",
-      "back": "Late-Romantic poet whose 'Rimas' (1871) are short, intimate poems about love, longing and the mystery of poetry; they bridge Romanticism and modern Spanish lyric.",
-      "category": "Unidad 20: Alta Literatura y Ensayo",
-      "example": "«¿Qué es poesía?, dices mientras clavas / en mi pupila tu pupila azul. / ¿Qué es poesía? ¿Y tú me lo preguntas? / Poesía... eres tú.»"
     },
     {
       "id": "es-fc-u20-16",
       "front": "Jorge Luis Borges: Ficciones y El Aleph",
       "phonetic": "KHOR-khe lwees BOR-khes",
-      "back": "Argentine master of philosophical fantasy, metafiction, labyrinths, mirrors, infinity, imaginary encyclopedias, and detective metaphysics.",
-      "category": "Unidad 20: Alta Literatura y Ensayo",
+      "back": "Borges’s short-story collections: labyrinths, mirrors and infinite libraries.",
+      "category": "Unidad 20: Matices y Estilo",
       "example": "Borges concibió el Aleph como un punto en el espacio que contiene todos los puntos del universo simultáneamente."
     },
     {
       "id": "es-fc-u20-17",
       "front": "Julio Cortázar y 'Rayuela' (1963)",
       "phonetic": "KHOO-lyo kor-TA-zar / ra-YWE-la",
-      "back": "Counter-novel providing multiple reading sequences (the hopscotch structure), revolutionizing literary form and character psychology in Paris and Buenos Aires.",
-      "category": "Unidad 20: Alta Literatura y Ensayo",
+      "back": "Cortázar’s 1963 novel that can be read in more than one order.",
+      "category": "Unidad 20: Matices y Estilo",
       "example": "Rayuela dinamitó la lectura pasiva invitando al lector cómplice a elegir su propio itinerario capitular."
-    },
-    {
-      "id": "es-fc-u20-18",
-      "front": "Mario Vargas Llosa: Polifonía y realismo total",
-      "phonetic": "MA-ryo BAR-gas YO-sa",
-      "back": "Peruvian Nobel laureate known for complex structural architecture ('La ciudad y los perros', 'Conversación en La Catedral', 'La fiesta del Chivo').",
-      "category": "Unidad 20: Alta Literatura y Ensayo",
-      "example": "En «Conversación en La Catedral» resuena la célebre pregunta: «¿En qué momento se había jodido el Perú?»."
-    },
-    {
-      "id": "es-fc-u20-19",
-      "front": "Alejo Carpentier y 'Lo real maravilloso'",
-      "phonetic": "a-LE-kho kar-pen-TYER",
-      "back": "Cuban novelist's theoretical manifesto ('El reino de este mundo') arguing that America's history and nature are inherently wondrous without needing surrealist trickery.",
-      "category": "Unidad 20: Alta Literatura y Ensayo",
-      "example": "Carpentier afirmó que lo real maravilloso es patrimonio genuino de la historia convulsa y la geografía desmesurada de América."
     },
     {
       "id": "es-fc-u20-20",
       "front": "Juan Rulfo: Pedro Páramo y Comala",
       "phonetic": "khwan ROOL-fo / PE-dro PA-ra-mo",
-      "back": "Mexican masterpiece (1955) of sparse, haunting beauty where a son seeks his father in a spectral ghost village inhabited by dead voices.",
-      "category": "Unidad 20: Alta Literatura y Ensayo",
+      "back": "Rulfo’s 1955 novel set in Comala, a village of ghosts and whispers.",
+      "category": "Unidad 20: Matices y Estilo",
       "example": "«Vine a Comala porque me dijeron que acá vivía mi padre, un tal Pedro Páramo»."
-    },
-    {
-      "id": "es-fc-u20-21",
-      "front": "José Ortega y Gasset: La deshumanización del arte",
-      "phonetic": "khe-o-SE or-TE-ga y ga-SET",
-      "back": "1925 foundational essay examining the rise of modern avant-garde art, its rejection of romantic sentimentality, and aesthetic purity.",
-      "category": "Unidad 20: Alta Literatura y Ensayo",
-      "example": "Ortega y Gasset postuló la metáfora del vidrio transparente: el arte nuevo mira el vidrio en lugar del paisaje exterior."
     },
     {
       "id": "es-fc-u20-22",
       "front": "Octavio Paz: El laberinto de la soledad (1950)",
       "phonetic": "ok-TA-byo PATH",
-      "back": "Seminal philosophical essay analyzing Mexican identity, historical masks, solitude, and national rituals (the Fiesta, the Day of the Dead).",
-      "category": "Unidad 20: Alta Literatura y Ensayo",
+      "back": "Octavio Paz’s 1950 essay on Mexican identity.",
+      "category": "Unidad 20: Matices y Estilo",
       "example": "Octavio Paz explora la dialéctica de la soledad y la comunión en el ser histórico y espiritual del mexicano."
-    },
-    {
-      "id": "es-fc-u20-23",
-      "front": "Sor Juana Inés de la Cruz y 'Primero sueño'",
-      "phonetic": "sor KHOO-a-na ee-NES de la KROOTH",
-      "back": "17th-century Mexican Baroque nun and genius poet/essayist; 'Primero sueño' is a monumental philosophical poem on the intellect's journey to embrace universal knowledge.",
-      "category": "Unidad 20: Alta Literatura y Ensayo",
-      "example": "Sor Juana defendió con lucidez precursora el derecho universal de la mujer a la educación y a las ciencias."
-    },
-    {
-      "id": "es-fc-u20-24",
-      "front": "Rubén Darío y el Modernismo hispanoamericano",
-      "phonetic": "roo-BEN da-REE-o / mo-der-NEES-mo",
-      "back": "Nicaraguan poet whose 1888 book 'Azul...' founded Modernism, modernizing Spanish verse through rhythmic innovation, musicality, and cosmopolitan refinement.",
-      "category": "Unidad 20: Alta Literatura y Ensayo",
-      "example": "Rubén Darío proclamó: «La poesía tendrá siempre un rincón para los cisnes», renovando el ritmo de la métrica castellana."
-    },
-    {
-      "id": "es-fc-u20-25",
-      "front": "César Vallejo: 'Los heraldos negros' y 'Trilce'",
-      "phonetic": "THE-sar ba-YE-kho",
-      "back": "Peruvian avant-garde poetic genius confronting human suffering, linguistic experimentation, and emotional destitution with unmatched honesty.",
-      "category": "Unidad 20: Alta Literatura y Ensayo",
-      "example": "«Hay golpes en la vida, tan fuertes... ¡Yo no sé! Golpes como del odio de Dios; como si ante ellos, la resaca de todo lo sufrido se empozara en el alma»."
     },
     {
       "id": "es-fc-u20-26",
       "front": "Pablo Neruda: Veinte poemas y Canto General",
       "phonetic": "PA-blo ne-ROO-da",
-      "back": "Chilean Nobel laureate whose work spans melancholic romantic youth ('Puedo escribir los versos más tristes esta noche') to monumental epic Latin American history.",
-      "category": "Unidad 20: Alta Literatura y Ensayo",
+      "back": "Neruda’s love poems (1924) and his epic of the Americas (1950).",
+      "category": "Unidad 20: Matices y Estilo",
       "example": "En las «Alturas de Macchu Picchu», Neruda canta a las manos anónimas que levantaron los sillares de la ciudad de piedra."
     },
     {
-      "id": "es-fc-u20-27",
-      "front": "El hipérbaton gongorino",
-      "phonetic": "ee-PER-ba-ton gon-go-REE-no",
-      "back": "Syntactic figure disrupting normal word order to emulate Latin syntax and create lyrical suspense or highlight key metaphors.",
-      "category": "Unidad 20: Alta Literatura y Ensayo",
-      "example": "«De este, pues, formidable de la tierra bostezo» (refiriéndose a una cueva oscura en el Polifemo de Góngora)."
+      "id": "es-fc-u20-41",
+      "front": "Meter la pata",
+      "phonetic": "meh-TEHR lah PAH-tah",
+      "back": "To put your foot in it; to make a blunder.",
+      "category": "Unidad 20: Matices y Estilo",
+      "example": "Metí la pata cuando le pregunté por su exnovia."
     },
     {
-      "id": "es-fc-u20-28",
-      "front": "Juan Ramón Jiménez y Platero y yo",
-      "phonetic": "khwan ra-MON khee-MEH-neth",
-      "back": "Andalusian poet (Nobel Prize 1956) whose prose poem 'Platero y yo' (1914) and search for 'pure poetry' shaped modern Spanish verse.",
-      "category": "Unidad 20: Alta Literatura y Ensayo",
-      "example": "«Platero es pequeño, peludo, suave; tan blando por fuera, que se diría todo de algodón, que no lleva huesos.»"
+      "id": "es-fc-u20-42",
+      "front": "Ser pan comido",
+      "phonetic": "sehr pahn koh-MEE-doh",
+      "back": "To be a piece of cake; very easy.",
+      "category": "Unidad 20: Matices y Estilo",
+      "example": "El examen de conducir fue pan comido."
     },
     {
-      "id": "es-fc-u20-29",
-      "front": "El políptoton (o polípote)",
-      "phonetic": "po-LEEP-to-ton",
-      "back": "Rhetorical repetition of the same lexical root in different grammatical forms or grammatical cases.",
-      "category": "Unidad 20: Alta Literatura y Ensayo",
-      "example": "«No me mueve, mi Dios, para quererte / el cielo que me tienes prometido... muéveme el verte / clavado en una cruz»."
+      "id": "es-fc-u20-43",
+      "front": "Tomar el pelo",
+      "phonetic": "toh-MAHR el PEH-loh",
+      "back": "To pull someone’s leg; to tease.",
+      "category": "Unidad 20: Matices y Estilo",
+      "example": "¿Me estás tomando el pelo o lo dices en serio?"
     },
     {
-      "id": "es-fc-u20-30",
-      "front": "La anáfora y la epífrasis",
-      "phonetic": "a-NA-fo-ra y e-PEE-fra-sis",
-      "back": "Repetition of words at the beginning of successive verses, followed by an amplifying final thought.",
-      "category": "Unidad 20: Alta Literatura y Ensayo",
-      "example": "«Temprano levantó la muerte el vuelo, / temprano madrugó la madrugada...» (Miguel Hernández en la Elegía a Ramón Sijé)."
+      "id": "es-fc-u20-44",
+      "front": "Costar un ojo de la cara",
+      "phonetic": "kohs-TAHR oon OH-khoh deh lah KAH-rah",
+      "back": "To cost an arm and a leg.",
+      "category": "Unidad 20: Matices y Estilo",
+      "example": "Las entradas del concierto cuestan un ojo de la cara."
     },
     {
-      "id": "es-fc-u20-31",
-      "front": "La alegoría filosófica",
-      "phonetic": "a-le-go-REE-a fi-lo-SO-fi-ka",
-      "back": "Extended metaphor sustained throughout an entire literary work representing deeper moral, philosophical, or spiritual truths.",
-      "category": "Unidad 20: Alta Literatura y Ensayo",
-      "example": "En «El criticón» de Baltasar Gracián, el viaje de Andrenio y Critilo constituye una magna alegoría de la vida humana."
+      "id": "es-fc-u20-45",
+      "front": "Echar una mano",
+      "phonetic": "eh-CHAHR OO-nah MAH-noh",
+      "back": "To give someone a hand; to help.",
+      "category": "Unidad 20: Matices y Estilo",
+      "example": "¿Me echas una mano con estas cajas?"
     },
     {
-      "id": "es-fc-u20-32",
-      "front": "El monólogo interior y el flujo de conciencia",
-      "phonetic": "mo-NO-lo-go in-te-RYOR",
-      "back": "Technique reproducing characters' uninterrupted associative thoughts, memories, and sensory reactions.",
-      "category": "Unidad 20: Alta Literatura y Ensayo",
-      "example": "Luis Martín-Santos empleó el flujo de conciencia torrencial en «Tiempo de silencio» (1962)."
+      "id": "es-fc-u20-46",
+      "front": "Estar en las nubes",
+      "phonetic": "ehs-TAHR en lahs NOO-behs",
+      "back": "To have your head in the clouds; to be distracted.",
+      "category": "Unidad 20: Matices y Estilo",
+      "example": "Perdona, no te he oído: estaba en las nubes."
     },
     {
-      "id": "es-fc-u20-33",
-      "front": "La metaficción y la autorreferencialidad",
-      "phonetic": "me-ta-fik-SYON",
-      "back": "Literary self-awareness where a work consciously draws attention to its own status as a constructed artifact.",
-      "category": "Unidad 20: Alta Literatura y Ensayo",
-      "example": "En la segunda parte del Quijote, Don Quijote y Sancho debaten con personas que ya han leído la primera parte del libro."
+      "id": "es-fc-u20-47",
+      "front": "No tener pelos en la lengua",
+      "phonetic": "noh teh-NEHR PEH-lohs en lah LEN-gwah",
+      "back": "To speak your mind; not to mince your words.",
+      "category": "Unidad 20: Matices y Estilo",
+      "example": "Mi abuela no tiene pelos en la lengua."
     },
     {
-      "id": "es-fc-u20-34",
-      "front": "El drama lorquiano: Las tragedias rurales",
-      "phonetic": "DRA-ma lor-KYA-no",
-      "back": "Lorca's theatrical trilogy ('Bodas de sangre', 'Yerma', 'La casa de Bernarda Alba') dramatizing repression, authoritarian matriarchy, and tragic passion.",
-      "category": "Unidad 20: Alta Literatura y Ensayo",
-      "example": "El bastón de Bernarda Alba simboliza la autoridad implacable y tiránica que condena al silencio a sus cinco hijas."
+      "id": "es-fc-u20-48",
+      "front": "Andarse con pies de plomo",
+      "phonetic": "ahn-DAHR-seh kohn pyehs deh PLOH-moh",
+      "back": "To tread carefully.",
+      "category": "Unidad 20: Matices y Estilo",
+      "example": "En esta negociación hay que andarse con pies de plomo."
     },
     {
-      "id": "es-fc-u20-35",
-      "front": "El 'Esperpento' de Valle-Inclán",
-      "phonetic": "es-per-PEN-to de BA-ye in-KLAN",
-      "back": "Avant-garde aesthetic distorting reality through concave mirrors ('Luces de Bohemia') to reveal the grotesque tragedy of contemporary Spain.",
-      "category": "Unidad 20: Alta Literatura y Ensayo",
-      "example": "Valle-Inclán proclamó que «el sentido trágico de la vida española solo puede darse con una estética sistemáticamente deformada»."
+      "id": "es-fc-u20-49",
+      "front": "Tirar la casa por la ventana",
+      "phonetic": "tee-RAHR lah KAH-sah pohr lah ven-TAH-nah",
+      "back": "To spare no expense; to splash out.",
+      "category": "Unidad 20: Matices y Estilo",
+      "example": "Para su boda tiraron la casa por la ventana."
     },
     {
-      "id": "es-fc-u20-36",
-      "front": "El ensayo novomundista y la identidad criolla",
-      "phonetic": "en-SA-yo no-bo-mun-DEES-ta",
-      "back": "Literary and philosophical tradition debating continental autonomy, anti-imperialism, and hybridization ('Nuestra América' by José Martí).",
-      "category": "Unidad 20: Alta Literatura y Ensayo",
-      "example": "José Martí sentenció en 1891: «Injértese en nuestras repúblicas el mundo; pero el tronco ha de ser el de nuestras repúblicas»."
+      "id": "es-fc-u20-50",
+      "front": "Dar en el clavo",
+      "phonetic": "dahr en el KLAH-boh",
+      "back": "To hit the nail on the head.",
+      "category": "Unidad 20: Matices y Estilo",
+      "example": "Con ese comentario has dado en el clavo."
     },
     {
-      "id": "es-fc-u20-37",
-      "front": "El conceptismo borgeano: la biblioteca y el laberinto",
-      "phonetic": "kon-thep-TEES-mo bor-khe-A-no",
-      "back": "Borges' recurrent archetypes representing universe as infinite combinations of letters and labyrinthine corridors of time.",
-      "category": "Unidad 20: Alta Literatura y Ensayo",
-      "example": "«La biblioteca de Babel» postula que el universo es una biblioteca infinita que contiene todos los libros posibles."
+      "id": "es-fc-u20-51",
+      "front": "Hacer la vista gorda",
+      "phonetic": "ah-SEHR lah BEES-tah GOR-dah",
+      "back": "To turn a blind eye.",
+      "category": "Unidad 20: Matices y Estilo",
+      "example": "El profesor hizo la vista gorda con el retraso."
     },
     {
-      "id": "es-fc-u20-38",
-      "front": "La prosa modernista y el decadentismo",
-      "phonetic": "PRO-sa mo-der-NEES-ta",
-      "back": "Sensuous, refined, and melancholic prose style exploring art for art's sake, aristocratic weariness, and exotic textures ('Sonatas' de Valle-Inclán).",
-      "category": "Unidad 20: Alta Literatura y Ensayo",
-      "example": "Las Sonatas del Marqués de Bradomín despliegan una prosa sinfónica imbuida de elegancia decadente y nostalgia otoñal."
+      "id": "es-fc-u20-52",
+      "front": "Ponerse las pilas",
+      "phonetic": "poh-NEHR-seh lahs PEE-lahs",
+      "back": "To get your act together; to get going.",
+      "category": "Unidad 20: Matices y Estilo",
+      "example": "Si quieres aprobar, tienes que ponerte las pilas."
     },
     {
-      "id": "es-fc-u20-39",
-      "front": "El soneto clásico petrarquista en español",
-      "phonetic": "so-NE-to KLA-si-ko pe-trar-KEES-ta",
-      "back": "Fixed 14-verse hendecasyllabic form (two quatrains, two tercets with consonant rhyme: ABBA ABBA CDE CDE), perfected by Garcilaso de la Vega and Lope.",
-      "category": "Unidad 20: Alta Literatura y Ensayo",
-      "example": "«Un soneto me manda hacer Violante / que en mi vida me he visto en tanto aprieto...» (Lope de Vega)."
+      "id": "es-fc-u20-53",
+      "front": "Llover a cántaros",
+      "phonetic": "yoh-BEHR ah KAHN-tah-rohs",
+      "back": "To pour with rain.",
+      "category": "Unidad 20: Matices y Estilo",
+      "example": "No salgas ahora, está lloviendo a cántaros."
     },
     {
-      "id": "es-fc-u20-40",
-      "front": "El canon literario hispánico universal",
-      "phonetic": "KA-non li-te-RA-ryo is-PA-ni-ko",
-      "back": "The collective corpus of timeless texts spanning five continents that define the linguistic, aesthetic, and philosophical heritage of the Spanish language.",
-      "category": "Unidad 20: Alta Literatura y Ensayo",
-      "example": "Desde el Poema de Mio Cid hasta las ficciones contemporáneas, el canon hispánico constituye un diálogo milenario inagotable."
+      "id": "es-fc-u20-54",
+      "front": "Al mal tiempo, buena cara",
+      "phonetic": "ahl mahl TYEM-poh BWEH-nah KAH-rah",
+      "back": "Keep your chin up; make the best of a bad situation.",
+      "category": "Unidad 20: Matices y Estilo",
+      "example": "Hemos perdido el tren, pero al mal tiempo, buena cara."
+    },
+    {
+      "id": "es-fc-u20-55",
+      "front": "Estar hecho polvo",
+      "phonetic": "ehs-TAHR EH-choh POHL-boh",
+      "back": "To be shattered; exhausted (colloquial).",
+      "category": "Unidad 20: Matices y Estilo",
+      "example": "Después de la mudanza estoy hecho polvo."
+    },
+    {
+      "id": "es-fc-u20-56",
+      "front": "Ya veremos",
+      "phonetic": "yah beh-REH-mohs",
+      "back": "We’ll see; often a polite way of not committing.",
+      "category": "Unidad 20: Matices y Estilo",
+      "example": "—¿Vienes a la fiesta? —Ya veremos."
+    },
+    {
+      "id": "es-fc-u20-57",
+      "front": "Embarazada (falso amigo)",
+      "phonetic": "em-bah-rah-SAH-dah",
+      "back": "Pregnant. ‘Embarrassed’ is avergonzado/a.",
+      "category": "Unidad 20: Matices y Estilo",
+      "example": "Mi hermana está embarazada de seis meses."
+    },
+    {
+      "id": "es-fc-u20-58",
+      "front": "Actualmente (falso amigo)",
+      "phonetic": "ahk-twahl-MEN-teh",
+      "back": "Currently, at present. ‘Actually’ is en realidad.",
+      "category": "Unidad 20: Matices y Estilo",
+      "example": "Actualmente trabajo en una empresa de diseño."
+    },
+    {
+      "id": "es-fc-u20-59",
+      "front": "Constipado (falso amigo)",
+      "phonetic": "kohns-tee-PAH-doh",
+      "back": "Having a cold. ‘Constipated’ is estreñido.",
+      "category": "Unidad 20: Matices y Estilo",
+      "example": "No voy a clase porque estoy muy constipado."
+    },
+    {
+      "id": "es-fc-u20-60",
+      "front": "Librería (falso amigo)",
+      "phonetic": "lee-breh-REE-ah",
+      "back": "Bookshop. ‘Library’ is biblioteca.",
+      "category": "Unidad 20: Matices y Estilo",
+      "example": "Compré la novela en la librería de la esquina."
+    },
+    {
+      "id": "es-fc-u20-61",
+      "front": "Éxito (falso amigo)",
+      "phonetic": "EK-see-toh",
+      "back": "Success. ‘Exit’ is salida.",
+      "category": "Unidad 20: Matices y Estilo",
+      "example": "La obra fue un éxito de público."
+    },
+    {
+      "id": "es-fc-u20-62",
+      "front": "A la mayor brevedad",
+      "phonetic": "ah lah mah-YOR breh-beh-DAHD",
+      "back": "As soon as possible (formal).",
+      "category": "Unidad 20: Matices y Estilo",
+      "example": "Les ruego que respondan a la mayor brevedad."
+    },
+    {
+      "id": "es-fc-u20-63",
+      "front": "No es que… es que…",
+      "phonetic": "noh es keh… es keh",
+      "back": "It’s not that… it’s that… (the first verb goes in the subjunctive).",
+      "category": "Unidad 20: Matices y Estilo",
+      "example": "No es que no quiera ir, es que no tengo tiempo."
+    },
+    {
+      "id": "es-fc-u20-64",
+      "front": "El diminutivo afectivo (-ito)",
+      "phonetic": "deh-mee-noo-TEE-boh",
+      "back": "The -ito ending often adds warmth or politeness, not just smallness.",
+      "category": "Unidad 20: Matices y Estilo",
+      "example": "¿Me esperas un momentito?"
     }
   ],
   "customUnits": [
@@ -6959,6 +6911,248 @@
               "explanation": "'Usted' (formal 'you') takes the same verb form as 'él/ella': '¿De dónde es usted?' With a friend you'd say '¿De dónde eres?'."
             }
           ]
+        },
+        {
+          "id": "es-u1-l3",
+          "title": "Lección 3: ¿Dónde y cómo estás? (Estar y tener)",
+          "description": "Usa 'estar' para decir dónde estás y cómo te sientes, y 'tener' para la edad y la familia.",
+          "xp": 20,
+          "questions": [
+            {
+              "id": "es-u1-l3-q1",
+              "type": "multiple_choice",
+              "prompt": "Which form of 'estar' (to be) goes with 'yo' (I)?",
+              "phrase": "",
+              "sentence": "",
+              "missingWord": "",
+              "options": [
+                "Estoy",
+                "Soy",
+                "Esto",
+                "Está"
+              ],
+              "correctAnswer": "Estoy",
+              "tokens": [],
+              "correctTokens": [],
+              "pairs": [],
+              "explanation": "'Yo estoy' = I am (location or feeling). Present of 'estar': estoy, estás, está, estamos, estáis, están."
+            },
+            {
+              "id": "es-u1-l3-q2",
+              "type": "fill_blank",
+              "prompt": "Choose the word that completes the sentence.",
+              "phrase": "",
+              "sentence": "Madrid ___ en el centro de España.",
+              "missingWord": "está",
+              "options": [
+                "está",
+                "es",
+                "hay",
+                "están"
+              ],
+              "correctAnswer": "está",
+              "tokens": [],
+              "correctTokens": [],
+              "pairs": [],
+              "explanation": "Where a place is located uses 'estar': 'Madrid está en el centro de España' = Madrid is in the centre of Spain."
+            },
+            {
+              "id": "es-u1-l3-q3",
+              "type": "matching",
+              "prompt": "Match each feeling with its English meaning:",
+              "phrase": "",
+              "sentence": "",
+              "missingWord": "",
+              "options": [],
+              "correctAnswer": "",
+              "tokens": [],
+              "correctTokens": [],
+              "pairs": [
+                {
+                  "native": "Cansado",
+                  "english": "Tired"
+                },
+                {
+                  "native": "Contento",
+                  "english": "Happy"
+                },
+                {
+                  "native": "Triste",
+                  "english": "Sad"
+                },
+                {
+                  "native": "Nervioso",
+                  "english": "Nervous"
+                }
+              ],
+              "explanation": "Feelings use 'estar': 'Estoy cansado', 'Está triste'. A woman says 'cansada', 'contenta', 'nerviosa'."
+            },
+            {
+              "id": "es-u1-l3-q4",
+              "type": "fill_blank",
+              "prompt": "Choose the word that completes the sentence.",
+              "phrase": "",
+              "sentence": "Hoy mi hermana ___ muy cansada.",
+              "missingWord": "está",
+              "options": [
+                "está",
+                "es",
+                "tiene",
+                "hay"
+              ],
+              "correctAnswer": "está",
+              "tokens": [],
+              "correctTokens": [],
+              "pairs": [],
+              "explanation": "How someone feels right now uses 'estar': 'Hoy mi hermana está muy cansada' = My sister is very tired today."
+            },
+            {
+              "id": "es-u1-l3-q5",
+              "type": "multiple_choice",
+              "prompt": "How do you say 'I am 25 years old'?",
+              "phrase": "",
+              "sentence": "",
+              "missingWord": "",
+              "options": [
+                "Tengo veinticinco años",
+                "Soy veinticinco años",
+                "Estoy veinticinco años",
+                "Hay veinticinco años"
+              ],
+              "correctAnswer": "Tengo veinticinco años",
+              "tokens": [],
+              "correctTokens": [],
+              "pairs": [],
+              "explanation": "Age uses 'tener' (to have): 'Tengo veinticinco años', literally 'I have twenty-five years'."
+            },
+            {
+              "id": "es-u1-l3-q6",
+              "type": "scramble",
+              "prompt": "Put the words in order to talk about your family:",
+              "phrase": "",
+              "sentence": "",
+              "missingWord": "",
+              "options": [],
+              "correctAnswer": "",
+              "tokens": [
+                "Tengo",
+                "dos",
+                "hermanos",
+                "y",
+                "una",
+                "hermana."
+              ],
+              "correctTokens": [
+                "Tengo",
+                "dos",
+                "hermanos",
+                "y",
+                "una",
+                "hermana."
+              ],
+              "pairs": [],
+              "explanation": "'Tengo dos hermanos y una hermana.' = I have two brothers and a sister. 'Hermanos' can also mean 'brothers and sisters'."
+            },
+            {
+              "id": "es-u1-l3-q7",
+              "type": "matching",
+              "prompt": "Match each family member with its English name:",
+              "phrase": "",
+              "sentence": "",
+              "missingWord": "",
+              "options": [],
+              "correctAnswer": "",
+              "tokens": [],
+              "correctTokens": [],
+              "pairs": [
+                {
+                  "native": "El padre",
+                  "english": "Father"
+                },
+                {
+                  "native": "La madre",
+                  "english": "Mother"
+                },
+                {
+                  "native": "El hermano",
+                  "english": "Brother"
+                },
+                {
+                  "native": "La abuela",
+                  "english": "Grandmother"
+                }
+              ],
+              "explanation": "'Los padres' = parents, 'los abuelos' = grandparents, 'los hermanos' = brothers and sisters."
+            },
+            {
+              "id": "es-u1-l3-q8",
+              "type": "fill_blank",
+              "prompt": "Choose the word that completes the sentence.",
+              "phrase": "",
+              "sentence": "¿Cuántos años ___ tu padre?",
+              "missingWord": "tiene",
+              "options": [
+                "tiene",
+                "es",
+                "está",
+                "tienes"
+              ],
+              "correctAnswer": "tiene",
+              "tokens": [],
+              "correctTokens": [],
+              "pairs": [],
+              "explanation": "'Tu padre' is 'él', so use 'tiene': '¿Cuántos años tiene tu padre?' = How old is your father?"
+            },
+            {
+              "id": "es-u1-l3-q9",
+              "type": "audio_listen",
+              "prompt": "Listen. How does Carlos feel today?",
+              "phrase": "Hola, soy Carlos. Hoy estoy muy contento porque es mi cumpleaños.",
+              "sentence": "",
+              "missingWord": "",
+              "options": [
+                "Happy",
+                "Tired",
+                "Sad",
+                "Sick"
+              ],
+              "correctAnswer": "Happy",
+              "tokens": [],
+              "correctTokens": [],
+              "pairs": [],
+              "explanation": "Carlos says 'estoy muy contento porque es mi cumpleaños' = I'm very happy because it's my birthday."
+            },
+            {
+              "id": "es-u1-l3-q10",
+              "type": "scramble",
+              "prompt": "Put the words in order to say where you are:",
+              "phrase": "",
+              "sentence": "",
+              "missingWord": "",
+              "options": [],
+              "correctAnswer": "",
+              "tokens": [
+                "Estamos",
+                "en",
+                "la",
+                "cafetería",
+                "de",
+                "la",
+                "universidad."
+              ],
+              "correctTokens": [
+                "Estamos",
+                "en",
+                "la",
+                "cafetería",
+                "de",
+                "la",
+                "universidad."
+              ],
+              "pairs": [],
+              "explanation": "'Estamos en la cafetería de la universidad.' = We're in the university café. Location uses 'estar'."
+            }
+          ]
         }
       ]
     },
@@ -7280,15 +7474,15 @@
                   "english": "o ➔ ue"
                 },
                 {
-                  "native": "Poder",
-                  "english": "o ➔ ue"
+                  "native": "Jugar",
+                  "english": "u ➔ ue"
                 },
                 {
                   "native": "Pedir",
                   "english": "e ➔ i"
                 }
               ],
-              "explanation": "querer → quiero (e → ie), dormir → duermo (o → ue), poder → puedo (o → ue), pedir → pido (e → i)."
+              "explanation": "querer → quiero (e → ie), dormir → duermo (o → ue), jugar → juego (u → ue, the only verb with this change), pedir → pido (e → i)."
             },
             {
               "id": "es-u2-l2-q4",
@@ -7454,6 +7648,254 @@
               ],
               "pairs": [],
               "explanation": "'Por las tardes hago deporte en el parque.' = In the afternoons/evenings I do sport in the park."
+            }
+          ]
+        },
+        {
+          "id": "es-u2-l3",
+          "title": "Lección 3: Las comidas del día (ir, hacer y tener)",
+          "description": "Habla del desayuno, la comida y la cena, y usa los verbos irregulares 'ir', 'hacer' y 'tener' en presente.",
+          "xp": 20,
+          "questions": [
+            {
+              "id": "es-u2-l3-q1",
+              "type": "matching",
+              "prompt": "Match each meal with its English name:",
+              "phrase": "",
+              "sentence": "",
+              "missingWord": "",
+              "options": [],
+              "correctAnswer": "",
+              "tokens": [],
+              "correctTokens": [],
+              "pairs": [
+                {
+                  "native": "El desayuno",
+                  "english": "Breakfast"
+                },
+                {
+                  "native": "La comida",
+                  "english": "Lunch"
+                },
+                {
+                  "native": "La merienda",
+                  "english": "Afternoon snack"
+                },
+                {
+                  "native": "La cena",
+                  "english": "Dinner"
+                }
+              ],
+              "explanation": "In Spain lunch ('la comida' or 'el almuerzo') is usually around 2–3 pm and dinner around 9–10 pm."
+            },
+            {
+              "id": "es-u2-l3-q2",
+              "type": "multiple_choice",
+              "prompt": "What is the 'yo' form of 'hacer' (to do/make)?",
+              "phrase": "",
+              "sentence": "",
+              "missingWord": "",
+              "options": [
+                "Hago",
+                "Hazo",
+                "Haco",
+                "Hace"
+              ],
+              "correctAnswer": "Hago",
+              "tokens": [],
+              "correctTokens": [],
+              "pairs": [],
+              "explanation": "'Hacer' is irregular only in the 'yo' form: hago, haces, hace, hacemos, hacéis, hacen."
+            },
+            {
+              "id": "es-u2-l3-q3",
+              "type": "fill_blank",
+              "prompt": "Choose the word that completes the sentence.",
+              "phrase": "",
+              "sentence": "Los domingos yo ___ al mercado con mi madre.",
+              "missingWord": "voy",
+              "options": [
+                "voy",
+                "vas",
+                "va",
+                "ir"
+              ],
+              "correctAnswer": "voy",
+              "tokens": [],
+              "correctTokens": [],
+              "pairs": [],
+              "explanation": "'Ir' (to go) is irregular: voy, vas, va, vamos, vais, van. 'Voy al mercado' = I go to the market."
+            },
+            {
+              "id": "es-u2-l3-q4",
+              "type": "multiple_choice",
+              "prompt": "How do you say 'I'm hungry'?",
+              "phrase": "",
+              "sentence": "",
+              "missingWord": "",
+              "options": [
+                "Tengo hambre",
+                "Estoy hambre",
+                "Soy hambre",
+                "Hago hambre"
+              ],
+              "correctAnswer": "Tengo hambre",
+              "tokens": [],
+              "correctTokens": [],
+              "pairs": [],
+              "explanation": "Spanish says 'I have hunger': 'Tengo hambre'. Also 'tengo sed' (thirsty), 'tengo frío' (cold), 'tengo sueño' (sleepy)."
+            },
+            {
+              "id": "es-u2-l3-q5",
+              "type": "fill_blank",
+              "prompt": "Choose the word that completes the sentence.",
+              "phrase": "",
+              "sentence": "Mis hijos ___ los deberes después de cenar.",
+              "missingWord": "hacen",
+              "options": [
+                "hacen",
+                "hacemos",
+                "hace",
+                "hago"
+              ],
+              "correctAnswer": "hacen",
+              "tokens": [],
+              "correctTokens": [],
+              "pairs": [],
+              "explanation": "'Mis hijos' = ellos, so 'hacen': 'Mis hijos hacen los deberes' = My children do their homework."
+            },
+            {
+              "id": "es-u2-l3-q6",
+              "type": "scramble",
+              "prompt": "Put the words in order to describe your breakfast:",
+              "phrase": "",
+              "sentence": "",
+              "missingWord": "",
+              "options": [],
+              "correctAnswer": "",
+              "tokens": [
+                "Para",
+                "desayunar",
+                "tomo",
+                "café",
+                "con",
+                "leche",
+                "y",
+                "pan."
+              ],
+              "correctTokens": [
+                "Para",
+                "desayunar",
+                "tomo",
+                "café",
+                "con",
+                "leche",
+                "y",
+                "pan."
+              ],
+              "pairs": [],
+              "explanation": "'Para desayunar tomo café con leche y pan.' = For breakfast I have milky coffee and bread. 'Tomar' is often used for food and drink."
+            },
+            {
+              "id": "es-u2-l3-q7",
+              "type": "audio_listen",
+              "prompt": "Listen. What does Elena have for dinner?",
+              "phrase": "Normalmente ceno a las nueve: una ensalada y un poco de pescado.",
+              "sentence": "",
+              "missingWord": "",
+              "options": [
+                "A salad and some fish",
+                "Soup and bread",
+                "Chicken and rice",
+                "Fruit and yogurt"
+              ],
+              "correctAnswer": "A salad and some fish",
+              "tokens": [],
+              "correctTokens": [],
+              "pairs": [],
+              "explanation": "Elena says 'una ensalada y un poco de pescado' = a salad and a little fish. 'Cenar' = to have dinner."
+            },
+            {
+              "id": "es-u2-l3-q8",
+              "type": "matching",
+              "prompt": "Match each 'tener' expression with its meaning:",
+              "phrase": "",
+              "sentence": "",
+              "missingWord": "",
+              "options": [],
+              "correctAnswer": "",
+              "tokens": [],
+              "correctTokens": [],
+              "pairs": [
+                {
+                  "native": "Tener hambre",
+                  "english": "To be hungry"
+                },
+                {
+                  "native": "Tener sed",
+                  "english": "To be thirsty"
+                },
+                {
+                  "native": "Tener sueño",
+                  "english": "To be sleepy"
+                },
+                {
+                  "native": "Tener frío",
+                  "english": "To be cold"
+                }
+              ],
+              "explanation": "Where English uses 'to be', Spanish often uses 'tener': 'Tengo sed' = I'm thirsty."
+            },
+            {
+              "id": "es-u2-l3-q9",
+              "type": "fill_blank",
+              "prompt": "Choose the word that completes the sentence.",
+              "phrase": "",
+              "sentence": "¿Adónde ___ tú después de clase?",
+              "missingWord": "vas",
+              "options": [
+                "vas",
+                "va",
+                "voy",
+                "vais"
+              ],
+              "correctAnswer": "vas",
+              "tokens": [],
+              "correctTokens": [],
+              "pairs": [],
+              "explanation": "'Tú vas' = you go. '¿Adónde vas?' = Where are you going?"
+            },
+            {
+              "id": "es-u2-l3-q10",
+              "type": "scramble",
+              "prompt": "Put the words in order to say what you do on Saturdays:",
+              "phrase": "",
+              "sentence": "",
+              "missingWord": "",
+              "options": [],
+              "correctAnswer": "",
+              "tokens": [
+                "Los",
+                "sábados",
+                "hago",
+                "la",
+                "compra",
+                "por",
+                "la",
+                "mañana."
+              ],
+              "correctTokens": [
+                "Los",
+                "sábados",
+                "hago",
+                "la",
+                "compra",
+                "por",
+                "la",
+                "mañana."
+              ],
+              "pairs": [],
+              "explanation": "'Los sábados hago la compra por la mañana.' = On Saturdays I do the shopping in the morning."
             }
           ]
         }
@@ -7959,6 +8401,252 @@
               "explanation": "'Nada más, gracias. ¿Cuánto es?' = Nothing else, thanks. How much is it? 'De nada' means 'you're welcome', not 'no thanks'."
             }
           ]
+        },
+        {
+          "id": "es-u3-l3",
+          "title": "Lección 3: Describir personas y cosas (adjetivos y colores)",
+          "description": "Describe personas y objetos con 'ser' + adjetivo, los colores y la concordancia de género y número.",
+          "xp": 20,
+          "questions": [
+            {
+              "id": "es-u3-l3-q1",
+              "type": "multiple_choice",
+              "prompt": "Which sentence is correct?",
+              "phrase": "",
+              "sentence": "",
+              "missingWord": "",
+              "options": [
+                "La casa es blanca.",
+                "La casa es blanco.",
+                "La casa son blancas.",
+                "La casa está blanco."
+              ],
+              "correctAnswer": "La casa es blanca.",
+              "tokens": [],
+              "correctTokens": [],
+              "pairs": [],
+              "explanation": "Adjectives agree with the noun: 'casa' is feminine singular, so 'blanca'. 'La casa es blanca' = The house is white."
+            },
+            {
+              "id": "es-u3-l3-q2",
+              "type": "matching",
+              "prompt": "Match each colour with its English name:",
+              "phrase": "",
+              "sentence": "",
+              "missingWord": "",
+              "options": [],
+              "correctAnswer": "",
+              "tokens": [],
+              "correctTokens": [],
+              "pairs": [
+                {
+                  "native": "Rojo",
+                  "english": "Red"
+                },
+                {
+                  "native": "Azul",
+                  "english": "Blue"
+                },
+                {
+                  "native": "Verde",
+                  "english": "Green"
+                },
+                {
+                  "native": "Amarillo",
+                  "english": "Yellow"
+                }
+              ],
+              "explanation": "Colours ending in -o change for feminine: 'un coche rojo', 'una casa roja'. 'Azul' and 'verde' don't change."
+            },
+            {
+              "id": "es-u3-l3-q3",
+              "type": "fill_blank",
+              "prompt": "Choose the word that completes the sentence.",
+              "phrase": "",
+              "sentence": "Mis hermanos son muy ___.",
+              "missingWord": "altos",
+              "options": [
+                "altos",
+                "alto",
+                "alta",
+                "altas"
+              ],
+              "correctAnswer": "altos",
+              "tokens": [],
+              "correctTokens": [],
+              "pairs": [],
+              "explanation": "'Mis hermanos' is masculine plural, so the adjective is 'altos' = tall."
+            },
+            {
+              "id": "es-u3-l3-q4",
+              "type": "multiple_choice",
+              "prompt": "Where does a describing adjective usually go in Spanish?",
+              "phrase": "",
+              "sentence": "",
+              "missingWord": "",
+              "options": [
+                "After the noun (un coche rojo)",
+                "Before the noun (un rojo coche)",
+                "At the end of the sentence",
+                "It never matters"
+              ],
+              "correctAnswer": "After the noun (un coche rojo)",
+              "tokens": [],
+              "correctTokens": [],
+              "pairs": [],
+              "explanation": "Most adjectives follow the noun: 'un coche rojo' = a red car, 'una ciudad bonita' = a pretty city."
+            },
+            {
+              "id": "es-u3-l3-q5",
+              "type": "scramble",
+              "prompt": "Put the words in order to describe a friend:",
+              "phrase": "",
+              "sentence": "",
+              "missingWord": "",
+              "options": [],
+              "correctAnswer": "",
+              "tokens": [
+                "Mi",
+                "amiga",
+                "Lucía",
+                "es",
+                "simpática",
+                "y",
+                "muy",
+                "inteligente."
+              ],
+              "correctTokens": [
+                "Mi",
+                "amiga",
+                "Lucía",
+                "es",
+                "simpática",
+                "y",
+                "muy",
+                "inteligente."
+              ],
+              "pairs": [],
+              "explanation": "'Mi amiga Lucía es simpática y muy inteligente.' = My friend Lucía is friendly and very clever. Personality uses 'ser'."
+            },
+            {
+              "id": "es-u3-l3-q6",
+              "type": "matching",
+              "prompt": "Match each adjective with its opposite:",
+              "phrase": "",
+              "sentence": "",
+              "missingWord": "",
+              "options": [],
+              "correctAnswer": "",
+              "tokens": [],
+              "correctTokens": [],
+              "pairs": [
+                {
+                  "native": "Alto",
+                  "english": "Bajo"
+                },
+                {
+                  "native": "Grande",
+                  "english": "Pequeño"
+                },
+                {
+                  "native": "Joven",
+                  "english": "Mayor"
+                },
+                {
+                  "native": "Simpático",
+                  "english": "Antipático"
+                }
+              ],
+              "explanation": "alto (tall) ↔ bajo (short), grande (big) ↔ pequeño (small), joven (young) ↔ mayor (older), simpático (nice) ↔ antipático (unpleasant)."
+            },
+            {
+              "id": "es-u3-l3-q7",
+              "type": "fill_blank",
+              "prompt": "Choose the word that completes the sentence.",
+              "phrase": "",
+              "sentence": "Tengo dos camisas ___ para la fiesta.",
+              "missingWord": "nuevas",
+              "options": [
+                "nuevas",
+                "nuevos",
+                "nueva",
+                "nuevo"
+              ],
+              "correctAnswer": "nuevas",
+              "tokens": [],
+              "correctTokens": [],
+              "pairs": [],
+              "explanation": "'Camisas' is feminine plural, so 'nuevas': 'dos camisas nuevas' = two new shirts."
+            },
+            {
+              "id": "es-u3-l3-q8",
+              "type": "audio_listen",
+              "prompt": "Listen. Who is being described?",
+              "phrase": "Mi padre es alto y delgado, tiene el pelo corto y lleva gafas.",
+              "sentence": "",
+              "missingWord": "",
+              "options": [
+                "A tall, thin man with short hair and glasses",
+                "A short man with long hair",
+                "A tall woman with glasses",
+                "A thin man with a beard"
+              ],
+              "correctAnswer": "A tall, thin man with short hair and glasses",
+              "tokens": [],
+              "correctTokens": [],
+              "pairs": [],
+              "explanation": "'Alto y delgado' = tall and thin, 'pelo corto' = short hair, 'lleva gafas' = wears glasses."
+            },
+            {
+              "id": "es-u3-l3-q9",
+              "type": "multiple_choice",
+              "prompt": "What is the feminine form of 'inteligente'?",
+              "phrase": "",
+              "sentence": "",
+              "missingWord": "",
+              "options": [
+                "Inteligente",
+                "Inteligenta",
+                "Inteligentes",
+                "Intelligenta"
+              ],
+              "correctAnswer": "Inteligente",
+              "tokens": [],
+              "correctTokens": [],
+              "pairs": [],
+              "explanation": "Adjectives ending in -e (and most ending in a consonant) are the same for masculine and feminine: 'un chico inteligente', 'una chica inteligente'."
+            },
+            {
+              "id": "es-u3-l3-q10",
+              "type": "scramble",
+              "prompt": "Put the words in order to describe your flat:",
+              "phrase": "",
+              "sentence": "",
+              "missingWord": "",
+              "options": [],
+              "correctAnswer": "",
+              "tokens": [
+                "Mi",
+                "piso",
+                "es",
+                "pequeño",
+                "pero",
+                "muy",
+                "bonito."
+              ],
+              "correctTokens": [
+                "Mi",
+                "piso",
+                "es",
+                "pequeño",
+                "pero",
+                "muy",
+                "bonito."
+              ],
+              "pairs": [],
+              "explanation": "'Mi piso es pequeño pero muy bonito.' = My flat is small but very nice. 'Pero' = but."
+            }
+          ]
         }
       ]
     },
@@ -8445,6 +9133,252 @@
               "explanation": "'Vosotros' (you, plural, used in Spain) takes the pronoun 'os': '¿A vosotros os gusta viajar?' = Do you (all) like travelling?"
             }
           ]
+        },
+        {
+          "id": "es-u4-l3",
+          "title": "Lección 3: El tiempo, los meses y las estaciones",
+          "description": "Habla del tiempo con 'hace', 'llueve' y 'nieva', y aprende los meses y las estaciones del año.",
+          "xp": 20,
+          "questions": [
+            {
+              "id": "es-u4-l3-q1",
+              "type": "multiple_choice",
+              "prompt": "How do you say 'It's hot' (the weather)?",
+              "phrase": "",
+              "sentence": "",
+              "missingWord": "",
+              "options": [
+                "Hace calor",
+                "Es calor",
+                "Está calor",
+                "Tiene calor"
+              ],
+              "correctAnswer": "Hace calor",
+              "tokens": [],
+              "correctTokens": [],
+              "pairs": [],
+              "explanation": "Weather uses 'hacer': 'hace calor' (it's hot), 'hace frío' (it's cold). 'Tengo calor' means 'I feel hot'."
+            },
+            {
+              "id": "es-u4-l3-q2",
+              "type": "matching",
+              "prompt": "Match each season with its English name:",
+              "phrase": "",
+              "sentence": "",
+              "missingWord": "",
+              "options": [],
+              "correctAnswer": "",
+              "tokens": [],
+              "correctTokens": [],
+              "pairs": [
+                {
+                  "native": "La primavera",
+                  "english": "Spring"
+                },
+                {
+                  "native": "El verano",
+                  "english": "Summer"
+                },
+                {
+                  "native": "El otoño",
+                  "english": "Autumn"
+                },
+                {
+                  "native": "El invierno",
+                  "english": "Winter"
+                }
+              ],
+              "explanation": "Seasons take 'en': 'en verano' = in summer. Remember: in the southern hemisphere, December is summer!"
+            },
+            {
+              "id": "es-u4-l3-q3",
+              "type": "fill_blank",
+              "prompt": "Choose the word that completes the sentence.",
+              "phrase": "",
+              "sentence": "En invierno ___ mucho frío en Madrid.",
+              "missingWord": "hace",
+              "options": [
+                "hace",
+                "hay",
+                "es",
+                "está"
+              ],
+              "correctAnswer": "hace",
+              "tokens": [],
+              "correctTokens": [],
+              "pairs": [],
+              "explanation": "'Hace mucho frío' = it's very cold. With 'frío' and 'calor', use 'hace mucho', not 'muy'."
+            },
+            {
+              "id": "es-u4-l3-q4",
+              "type": "fill_blank",
+              "prompt": "Choose the word that completes the sentence.",
+              "phrase": "",
+              "sentence": "Hoy no podemos ir a la playa porque ___.",
+              "missingWord": "llueve",
+              "options": [
+                "llueve",
+                "lluvia",
+                "llover",
+                "llueven"
+              ],
+              "correctAnswer": "llueve",
+              "tokens": [],
+              "correctTokens": [],
+              "pairs": [],
+              "explanation": "'Llover' (to rain) changes o → ue: 'llueve' = it's raining / it rains. 'La lluvia' is the noun (the rain)."
+            },
+            {
+              "id": "es-u4-l3-q5",
+              "type": "matching",
+              "prompt": "Match each weather phrase with its English meaning:",
+              "phrase": "",
+              "sentence": "",
+              "missingWord": "",
+              "options": [],
+              "correctAnswer": "",
+              "tokens": [],
+              "correctTokens": [],
+              "pairs": [
+                {
+                  "native": "Hace sol",
+                  "english": "It's sunny"
+                },
+                {
+                  "native": "Hace viento",
+                  "english": "It's windy"
+                },
+                {
+                  "native": "Está nublado",
+                  "english": "It's cloudy"
+                },
+                {
+                  "native": "Nieva",
+                  "english": "It's snowing"
+                }
+              ],
+              "explanation": "Most weather phrases use 'hace', but 'está nublado' uses 'estar', and rain and snow have their own verbs: llueve, nieva."
+            },
+            {
+              "id": "es-u4-l3-q6",
+              "type": "multiple_choice",
+              "prompt": "Which month comes after 'junio'?",
+              "phrase": "",
+              "sentence": "",
+              "missingWord": "",
+              "options": [
+                "Julio",
+                "Mayo",
+                "Agosto",
+                "Enero"
+              ],
+              "correctAnswer": "Julio",
+              "tokens": [],
+              "correctTokens": [],
+              "pairs": [],
+              "explanation": "enero, febrero, marzo, abril, mayo, junio, julio, agosto, septiembre, octubre, noviembre, diciembre. Months are not capitalised."
+            },
+            {
+              "id": "es-u4-l3-q7",
+              "type": "scramble",
+              "prompt": "Put the words in order to say when your birthday is:",
+              "phrase": "",
+              "sentence": "",
+              "missingWord": "",
+              "options": [],
+              "correctAnswer": "",
+              "tokens": [
+                "Mi",
+                "cumpleaños",
+                "es",
+                "el",
+                "tres",
+                "de",
+                "mayo."
+              ],
+              "correctTokens": [
+                "Mi",
+                "cumpleaños",
+                "es",
+                "el",
+                "tres",
+                "de",
+                "mayo."
+              ],
+              "pairs": [],
+              "explanation": "'Mi cumpleaños es el tres de mayo.' = My birthday is on the third of May. Dates: el + number + de + month."
+            },
+            {
+              "id": "es-u4-l3-q8",
+              "type": "audio_listen",
+              "prompt": "Listen to the forecast. What will tomorrow's weather be like?",
+              "phrase": "Mañana va a hacer sol por la mañana, pero por la tarde va a llover.",
+              "sentence": "",
+              "missingWord": "",
+              "options": [
+                "Sunny in the morning, rain in the afternoon",
+                "Rain all day",
+                "Sunny all day",
+                "Snow in the afternoon"
+              ],
+              "correctAnswer": "Sunny in the morning, rain in the afternoon",
+              "tokens": [],
+              "correctTokens": [],
+              "pairs": [],
+              "explanation": "'Va a hacer sol por la mañana, pero por la tarde va a llover' = it will be sunny in the morning, but it will rain in the afternoon."
+            },
+            {
+              "id": "es-u4-l3-q9",
+              "type": "multiple_choice",
+              "prompt": "How do you ask 'What's the weather like?'",
+              "phrase": "",
+              "sentence": "",
+              "missingWord": "",
+              "options": [
+                "¿Qué tiempo hace?",
+                "¿Qué hora es?",
+                "¿Qué día es hoy?",
+                "¿Qué hace usted?"
+              ],
+              "correctAnswer": "¿Qué tiempo hace?",
+              "tokens": [],
+              "correctTokens": [],
+              "pairs": [],
+              "explanation": "'¿Qué tiempo hace?' = What's the weather like? 'Tiempo' means both 'weather' and 'time'; '¿Qué hora es?' asks the time."
+            },
+            {
+              "id": "es-u4-l3-q10",
+              "type": "scramble",
+              "prompt": "Put the words in order to describe summer in the south:",
+              "phrase": "",
+              "sentence": "",
+              "missingWord": "",
+              "options": [],
+              "correctAnswer": "",
+              "tokens": [
+                "En",
+                "verano",
+                "hace",
+                "mucho",
+                "calor",
+                "en",
+                "el",
+                "sur."
+              ],
+              "correctTokens": [
+                "En",
+                "verano",
+                "hace",
+                "mucho",
+                "calor",
+                "en",
+                "el",
+                "sur."
+              ],
+              "pairs": [],
+              "explanation": "'En verano hace mucho calor en el sur.' = In summer it's very hot in the south."
+            }
+          ]
         }
       ]
     },
@@ -8523,7 +9457,7 @@
             {
               "id": "es-u5-l1-q4",
               "type": "matching",
-              "prompt": "Match each time expression with the past tense it usually goes with:",
+              "prompt": "Match each sentence with the reason for its past tense:",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -8533,23 +9467,23 @@
               "correctTokens": [],
               "pairs": [
                 {
-                  "native": "Ayer / El año pasado",
-                  "english": "Preterite (hablé)"
+                  "native": "Ayer comí paella.",
+                  "english": "A finished event (preterite)"
                 },
                 {
-                  "native": "Siempre / De niño",
-                  "english": "Imperfect (hablaba)"
+                  "native": "De niño comía paella.",
+                  "english": "A past habit (imperfect)"
                 },
                 {
-                  "native": "De repente",
-                  "english": "Preterite (hablé)"
+                  "native": "De repente sonó el teléfono.",
+                  "english": "A sudden event (preterite)"
                 },
                 {
-                  "native": "Mientras",
-                  "english": "Imperfect (hablaba)"
+                  "native": "Mientras comía, llovía.",
+                  "english": "Background, at the same time (imperfect)"
                 }
               ],
-              "explanation": "Single, finished events (ayer = yesterday, de repente = suddenly) take the preterite. Habits and background (de niño = as a child, mientras = while) take the imperfect."
+              "explanation": "Finished or sudden events (ayer = yesterday, de repente = suddenly) take the preterite. Habits and background (de niño = as a child, mientras = while) take the imperfect."
             },
             {
               "id": "es-u5-l1-q5",
@@ -8917,6 +9851,248 @@
               "correctTokens": [],
               "pairs": [],
               "explanation": "In the preterite, 'conocer' means 'to meet for the first time'. In the imperfect ('conocía') it means 'to know'."
+            }
+          ]
+        },
+        {
+          "id": "es-u5-l3",
+          "title": "Lección 3: El pretérito perfecto (hoy, esta semana, ya, todavía no)",
+          "description": "Cuenta lo que has hecho hoy o esta semana con 'haber' + participio: he comido, has viajado.",
+          "xp": 20,
+          "questions": [
+            {
+              "id": "es-u5-l3-q1",
+              "type": "multiple_choice",
+              "prompt": "How do you form the present perfect ('I have eaten')?",
+              "phrase": "",
+              "sentence": "",
+              "missingWord": "",
+              "options": [
+                "'Haber' in the present + past participle (he comido)",
+                "'Ser' + past participle",
+                "'Tener' + past participle",
+                "'Estar' + gerund"
+              ],
+              "correctAnswer": "'Haber' in the present + past participle (he comido)",
+              "tokens": [],
+              "correctTokens": [],
+              "pairs": [],
+              "explanation": "Present perfect = he/has/ha/hemos/habéis/han + participle (-ado/-ido): 'He comido' = I have eaten."
+            },
+            {
+              "id": "es-u5-l3-q2",
+              "type": "matching",
+              "prompt": "Match each subject with its form of 'haber':",
+              "phrase": "",
+              "sentence": "",
+              "missingWord": "",
+              "options": [],
+              "correctAnswer": "",
+              "tokens": [],
+              "correctTokens": [],
+              "pairs": [
+                {
+                  "native": "Yo",
+                  "english": "he"
+                },
+                {
+                  "native": "Tú",
+                  "english": "has"
+                },
+                {
+                  "native": "Él / Ella",
+                  "english": "ha"
+                },
+                {
+                  "native": "Nosotros",
+                  "english": "hemos"
+                }
+              ],
+              "explanation": "'Haber' only works as a helper verb here: he, has, ha, hemos, habéis, han + participle."
+            },
+            {
+              "id": "es-u5-l3-q3",
+              "type": "fill_blank",
+              "prompt": "Choose the word that completes the sentence.",
+              "phrase": "",
+              "sentence": "Esta mañana yo ___ desayunado muy tarde.",
+              "missingWord": "he",
+              "options": [
+                "he",
+                "ha",
+                "has",
+                "hemos"
+              ],
+              "correctAnswer": "he",
+              "tokens": [],
+              "correctTokens": [],
+              "pairs": [],
+              "explanation": "With 'yo' the helper is 'he': 'Yo he desayunado' = I have had breakfast."
+            },
+            {
+              "id": "es-u5-l3-q4",
+              "type": "fill_blank",
+              "prompt": "Choose the word that completes the sentence.",
+              "phrase": "",
+              "sentence": "¿Has ___ alguna vez a México?",
+              "missingWord": "viajado",
+              "options": [
+                "viajado",
+                "viajando",
+                "viajar",
+                "viajó"
+              ],
+              "correctAnswer": "viajado",
+              "tokens": [],
+              "correctTokens": [],
+              "pairs": [],
+              "explanation": "The participle of an -ar verb ends in -ado: viajar → viajado. '¿Has viajado alguna vez…?' = Have you ever travelled…?"
+            },
+            {
+              "id": "es-u5-l3-q5",
+              "type": "multiple_choice",
+              "prompt": "What is the past participle of 'hacer'?",
+              "phrase": "",
+              "sentence": "",
+              "missingWord": "",
+              "options": [
+                "Hecho",
+                "Hacido",
+                "Hizo",
+                "Haciendo"
+              ],
+              "correctAnswer": "Hecho",
+              "tokens": [],
+              "correctTokens": [],
+              "pairs": [],
+              "explanation": "'Hacer' has an irregular participle: 'hecho'. '¿Qué has hecho hoy?' = What have you done today?"
+            },
+            {
+              "id": "es-u5-l3-q6",
+              "type": "scramble",
+              "prompt": "Put the words in order to say what you haven't done yet:",
+              "phrase": "",
+              "sentence": "",
+              "missingWord": "",
+              "options": [],
+              "correctAnswer": "",
+              "tokens": [
+                "Todavía",
+                "no",
+                "he",
+                "terminado",
+                "los",
+                "deberes."
+              ],
+              "correctTokens": [
+                "Todavía",
+                "no",
+                "he",
+                "terminado",
+                "los",
+                "deberes."
+              ],
+              "pairs": [],
+              "explanation": "'Todavía no he terminado los deberes.' = I haven't finished my homework yet. 'Todavía no' = not yet; 'ya' = already."
+            },
+            {
+              "id": "es-u5-l3-q7",
+              "type": "matching",
+              "prompt": "Match each verb with its irregular past participle:",
+              "phrase": "",
+              "sentence": "",
+              "missingWord": "",
+              "options": [],
+              "correctAnswer": "",
+              "tokens": [],
+              "correctTokens": [],
+              "pairs": [
+                {
+                  "native": "Ver",
+                  "english": "visto"
+                },
+                {
+                  "native": "Decir",
+                  "english": "dicho"
+                },
+                {
+                  "native": "Escribir",
+                  "english": "escrito"
+                },
+                {
+                  "native": "Poner",
+                  "english": "puesto"
+                }
+              ],
+              "explanation": "These participles must be learned: ver → visto (seen), decir → dicho (said), escribir → escrito (written), poner → puesto (put)."
+            },
+            {
+              "id": "es-u5-l3-q8",
+              "type": "multiple_choice",
+              "prompt": "In Spain, which time expression usually goes with the present perfect?",
+              "phrase": "",
+              "sentence": "",
+              "missingWord": "",
+              "options": [
+                "Esta semana",
+                "Ayer",
+                "El año pasado",
+                "En 2010"
+              ],
+              "correctAnswer": "Esta semana",
+              "tokens": [],
+              "correctTokens": [],
+              "pairs": [],
+              "explanation": "In Spain the present perfect is used for time that includes now: 'esta semana he trabajado mucho'. 'Ayer' and 'el año pasado' take the preterite. Much of Latin America uses the preterite in both cases."
+            },
+            {
+              "id": "es-u5-l3-q9",
+              "type": "audio_listen",
+              "prompt": "Listen. What has Marta done today?",
+              "phrase": "Hoy he trabajado mucho: he escrito tres informes y he hablado con cinco clientes.",
+              "sentence": "",
+              "missingWord": "",
+              "options": [
+                "Written three reports and talked to five clients",
+                "Written five reports and talked to three clients",
+                "Read three reports and visited five clients",
+                "Taken the day off"
+              ],
+              "correctAnswer": "Written three reports and talked to five clients",
+              "tokens": [],
+              "correctTokens": [],
+              "pairs": [],
+              "explanation": "Marta says 'he escrito tres informes y he hablado con cinco clientes' = I've written three reports and talked to five clients."
+            },
+            {
+              "id": "es-u5-l3-q10",
+              "type": "scramble",
+              "prompt": "Put the words in order to ask about someone's day at work:",
+              "phrase": "",
+              "sentence": "",
+              "missingWord": "",
+              "options": [],
+              "correctAnswer": "",
+              "tokens": [
+                "¿Qué",
+                "has",
+                "hecho",
+                "hoy",
+                "en",
+                "el",
+                "trabajo?"
+              ],
+              "correctTokens": [
+                "¿Qué",
+                "has",
+                "hecho",
+                "hoy",
+                "en",
+                "el",
+                "trabajo?"
+              ],
+              "pairs": [],
+              "explanation": "'¿Qué has hecho hoy en el trabajo?' = What have you done at work today?"
             }
           ]
         }
@@ -9407,6 +10583,236 @@
               "explanation": "In Latin America a visa is usually 'la visa' rather than 'el visado'."
             }
           ]
+        },
+        {
+          "id": "es-u6-l3",
+          "title": "Lección 3: Comparar opciones (más que, menos que, tan como)",
+          "description": "Compara viajes, precios y planes con más… que, menos… que, tan… como y los irregulares mejor y peor.",
+          "xp": 20,
+          "questions": [
+            {
+              "id": "es-u6-l3-q1",
+              "type": "multiple_choice",
+              "prompt": "How do you say 'The train is faster than the bus'?",
+              "phrase": "",
+              "sentence": "",
+              "missingWord": "",
+              "options": [
+                "El tren es más rápido que el autobús.",
+                "El tren es más rápido de el autobús.",
+                "El tren es tan rápido que el autobús.",
+                "El tren es más rápido como el autobús."
+              ],
+              "correctAnswer": "El tren es más rápido que el autobús.",
+              "tokens": [],
+              "correctTokens": [],
+              "pairs": [],
+              "explanation": "Comparisons of 'more' use 'más + adjective + que': 'más rápido que' = faster than."
+            },
+            {
+              "id": "es-u6-l3-q2",
+              "type": "fill_blank",
+              "prompt": "Choose the word that completes the sentence.",
+              "phrase": "",
+              "sentence": "Madrid es ___ grande que Sevilla.",
+              "missingWord": "más",
+              "options": [
+                "más",
+                "tan",
+                "muy",
+                "mucho"
+              ],
+              "correctAnswer": "más",
+              "tokens": [],
+              "correctTokens": [],
+              "pairs": [],
+              "explanation": "'Más grande que' = bigger than. 'Tan' goes with 'como', not 'que'."
+            },
+            {
+              "id": "es-u6-l3-q3",
+              "type": "fill_blank",
+              "prompt": "Choose the word that completes the sentence.",
+              "phrase": "",
+              "sentence": "Este hotel es tan caro ___ el otro.",
+              "missingWord": "como",
+              "options": [
+                "como",
+                "que",
+                "de",
+                "más"
+              ],
+              "correctAnswer": "como",
+              "tokens": [],
+              "correctTokens": [],
+              "pairs": [],
+              "explanation": "Equality uses 'tan + adjective + como': 'tan caro como' = as expensive as."
+            },
+            {
+              "id": "es-u6-l3-q4",
+              "type": "matching",
+              "prompt": "Match each comparison with its English meaning:",
+              "phrase": "",
+              "sentence": "",
+              "missingWord": "",
+              "options": [],
+              "correctAnswer": "",
+              "tokens": [],
+              "correctTokens": [],
+              "pairs": [
+                {
+                  "native": "Más… que",
+                  "english": "More… than"
+                },
+                {
+                  "native": "Menos… que",
+                  "english": "Less… than"
+                },
+                {
+                  "native": "Tan… como",
+                  "english": "As… as"
+                },
+                {
+                  "native": "Tanto… como",
+                  "english": "As much… as"
+                }
+              ],
+              "explanation": "'Tan' goes with adjectives ('tan alto como'); 'tanto' goes with nouns or verbs ('tanto dinero como', 'trabaja tanto como yo')."
+            },
+            {
+              "id": "es-u6-l3-q5",
+              "type": "multiple_choice",
+              "prompt": "What is the Spanish for 'better'?",
+              "phrase": "",
+              "sentence": "",
+              "missingWord": "",
+              "options": [
+                "Mejor",
+                "Peor",
+                "Mayor",
+                "Buenísimo"
+              ],
+              "correctAnswer": "Mejor",
+              "tokens": [],
+              "correctTokens": [],
+              "pairs": [],
+              "explanation": "bueno → mejor (better), malo → peor (worse). 'Este hotel es mejor que el otro' = This hotel is better than the other one."
+            },
+            {
+              "id": "es-u6-l3-q6",
+              "type": "scramble",
+              "prompt": "Put the words in order to compare two cities:",
+              "phrase": "",
+              "sentence": "",
+              "missingWord": "",
+              "options": [],
+              "correctAnswer": "",
+              "tokens": [
+                "Valencia",
+                "es",
+                "menos",
+                "cara",
+                "que",
+                "Barcelona."
+              ],
+              "correctTokens": [
+                "Valencia",
+                "es",
+                "menos",
+                "cara",
+                "que",
+                "Barcelona."
+              ],
+              "pairs": [],
+              "explanation": "'Valencia es menos cara que Barcelona.' = Valencia is less expensive than Barcelona. 'Ciudad' is feminine, so 'cara'."
+            },
+            {
+              "id": "es-u6-l3-q7",
+              "type": "fill_blank",
+              "prompt": "Choose the word that completes the sentence.",
+              "phrase": "",
+              "sentence": "Para mí, viajar en autobús es ___ que viajar en tren: es más lento.",
+              "missingWord": "peor",
+              "options": [
+                "peor",
+                "malo",
+                "mal",
+                "bueno"
+              ],
+              "correctAnswer": "peor",
+              "tokens": [],
+              "correctTokens": [],
+              "pairs": [],
+              "explanation": "malo → peor (worse). 'Más malo' is avoided in careful Spanish; 'peor que' = worse than."
+            },
+            {
+              "id": "es-u6-l3-q8",
+              "type": "audio_listen",
+              "prompt": "Listen. Why does Ana prefer the train?",
+              "phrase": "Prefiero el tren porque es más cómodo que el avión y no es tan caro.",
+              "sentence": "",
+              "missingWord": "",
+              "options": [
+                "It's more comfortable and not as expensive",
+                "It's faster and cheaper",
+                "It's more comfortable but more expensive",
+                "It's the only option"
+              ],
+              "correctAnswer": "It's more comfortable and not as expensive",
+              "tokens": [],
+              "correctTokens": [],
+              "pairs": [],
+              "explanation": "Ana says 'es más cómodo que el avión y no es tan caro' = it's more comfortable than the plane and not as expensive."
+            },
+            {
+              "id": "es-u6-l3-q9",
+              "type": "multiple_choice",
+              "prompt": "Which sentence means 'My brother is older than me'?",
+              "phrase": "",
+              "sentence": "",
+              "missingWord": "",
+              "options": [
+                "Mi hermano es mayor que yo.",
+                "Mi hermano es mayor que mí.",
+                "Mi hermano es más viejo de mí.",
+                "Mi hermano es tan mayor que yo."
+              ],
+              "correctAnswer": "Mi hermano es mayor que yo.",
+              "tokens": [],
+              "correctTokens": [],
+              "pairs": [],
+              "explanation": "For age, use 'mayor' (older) and 'menor' (younger). After 'que' use 'yo', 'tú', not 'mí', 'ti'."
+            },
+            {
+              "id": "es-u6-l3-q10",
+              "type": "scramble",
+              "prompt": "Put the words in order to say which plan you prefer:",
+              "phrase": "",
+              "sentence": "",
+              "missingWord": "",
+              "options": [],
+              "correctAnswer": "",
+              "tokens": [
+                "Prefiero",
+                "la",
+                "playa",
+                "porque",
+                "es",
+                "más",
+                "divertida."
+              ],
+              "correctTokens": [
+                "Prefiero",
+                "la",
+                "playa",
+                "porque",
+                "es",
+                "más",
+                "divertida."
+              ],
+              "pairs": [],
+              "explanation": "'Prefiero la playa porque es más divertida.' = I prefer the beach because it's more fun."
+            }
+          ]
         }
       ]
     },
@@ -9881,6 +11287,258 @@
               "explanation": "'¡Di!' = Say! / Tell! 'Dime la verdad' = Tell me the truth."
             }
           ]
+        },
+        {
+          "id": "es-u7-l3",
+          "title": "Lección 3: Ahora mismo (estar + gerundio) y obligaciones",
+          "description": "Di lo que está pasando ahora con 'estar' + gerundio y expresa obligaciones con 'tener que' y 'deber'.",
+          "xp": 20,
+          "questions": [
+            {
+              "id": "es-u7-l3-q1",
+              "type": "multiple_choice",
+              "prompt": "How do you say 'I am reading' (right now)?",
+              "phrase": "",
+              "sentence": "",
+              "missingWord": "",
+              "options": [
+                "Estoy leyendo",
+                "Soy leyendo",
+                "Estoy leer",
+                "Estoy leído"
+              ],
+              "correctAnswer": "Estoy leyendo",
+              "tokens": [],
+              "correctTokens": [],
+              "pairs": [],
+              "explanation": "Actions happening now use 'estar' + gerund (-ando/-iendo): 'Estoy leyendo' = I'm reading."
+            },
+            {
+              "id": "es-u7-l3-q2",
+              "type": "matching",
+              "prompt": "Match each verb with its gerund (-ing form):",
+              "phrase": "",
+              "sentence": "",
+              "missingWord": "",
+              "options": [],
+              "correctAnswer": "",
+              "tokens": [],
+              "correctTokens": [],
+              "pairs": [
+                {
+                  "native": "Hablar",
+                  "english": "hablando"
+                },
+                {
+                  "native": "Comer",
+                  "english": "comiendo"
+                },
+                {
+                  "native": "Escribir",
+                  "english": "escribiendo"
+                },
+                {
+                  "native": "Leer",
+                  "english": "leyendo"
+                }
+              ],
+              "explanation": "-ar verbs → -ando; -er/-ir verbs → -iendo. Between two vowels the i becomes y: leer → leyendo."
+            },
+            {
+              "id": "es-u7-l3-q3",
+              "type": "fill_blank",
+              "prompt": "Choose the word that completes the sentence.",
+              "phrase": "",
+              "sentence": "No puedo hablar ahora, estoy ___ la cena.",
+              "missingWord": "preparando",
+              "options": [
+                "preparando",
+                "preparar",
+                "preparado",
+                "preparo"
+              ],
+              "correctAnswer": "preparando",
+              "tokens": [],
+              "correctTokens": [],
+              "pairs": [],
+              "explanation": "'Estoy preparando la cena' = I'm making dinner. After 'estar', use the gerund."
+            },
+            {
+              "id": "es-u7-l3-q4",
+              "type": "multiple_choice",
+              "prompt": "What is the gerund of 'dormir' (to sleep)?",
+              "phrase": "",
+              "sentence": "",
+              "missingWord": "",
+              "options": [
+                "Durmiendo",
+                "Dormiendo",
+                "Duermiendo",
+                "Dormido"
+              ],
+              "correctAnswer": "Durmiendo",
+              "tokens": [],
+              "correctTokens": [],
+              "pairs": [],
+              "explanation": "Some -ir verbs change their stem vowel in the gerund: dormir → durmiendo, pedir → pidiendo. 'Dormido' means 'asleep'."
+            },
+            {
+              "id": "es-u7-l3-q5",
+              "type": "fill_blank",
+              "prompt": "Choose the word that completes the sentence.",
+              "phrase": "",
+              "sentence": "Para curarte, ___ que descansar mucho.",
+              "missingWord": "tienes",
+              "options": [
+                "tienes",
+                "debes",
+                "eres",
+                "estás"
+              ],
+              "correctAnswer": "tienes",
+              "tokens": [],
+              "correctTokens": [],
+              "pairs": [],
+              "explanation": "'Tener que + infinitive' = to have to: 'Tienes que descansar'. 'Deber' never takes 'que': 'Debes descansar'."
+            },
+            {
+              "id": "es-u7-l3-q6",
+              "type": "multiple_choice",
+              "prompt": "Which sentence gives advice correctly?",
+              "phrase": "",
+              "sentence": "",
+              "missingWord": "",
+              "options": [
+                "Debes beber más agua.",
+                "Debes que beber más agua.",
+                "Tienes beber más agua.",
+                "Tienes de beber más agua."
+              ],
+              "correctAnswer": "Debes beber más agua.",
+              "tokens": [],
+              "correctTokens": [],
+              "pairs": [],
+              "explanation": "'Debes beber más agua' = You should drink more water. Use 'deber + infinitive' or 'tener que + infinitive'."
+            },
+            {
+              "id": "es-u7-l3-q7",
+              "type": "scramble",
+              "prompt": "Put the words in order to say what your friends are doing:",
+              "phrase": "",
+              "sentence": "",
+              "missingWord": "",
+              "options": [],
+              "correctAnswer": "",
+              "tokens": [
+                "Mis",
+                "amigos",
+                "están",
+                "jugando",
+                "al",
+                "fútbol",
+                "en",
+                "el",
+                "parque."
+              ],
+              "correctTokens": [
+                "Mis",
+                "amigos",
+                "están",
+                "jugando",
+                "al",
+                "fútbol",
+                "en",
+                "el",
+                "parque."
+              ],
+              "pairs": [],
+              "explanation": "'Mis amigos están jugando al fútbol en el parque.' = My friends are playing football in the park."
+            },
+            {
+              "id": "es-u7-l3-q8",
+              "type": "audio_listen",
+              "prompt": "Listen. What is Pablo doing right now?",
+              "phrase": "Ahora no puedo salir, estoy estudiando para el examen de mañana.",
+              "sentence": "",
+              "missingWord": "",
+              "options": [
+                "Studying for an exam",
+                "Taking an exam",
+                "Going out with friends",
+                "Sleeping"
+              ],
+              "correctAnswer": "Studying for an exam",
+              "tokens": [],
+              "correctTokens": [],
+              "pairs": [],
+              "explanation": "Pablo says 'estoy estudiando para el examen de mañana' = I'm studying for tomorrow's exam."
+            },
+            {
+              "id": "es-u7-l3-q9",
+              "type": "matching",
+              "prompt": "Match each obligation phrase with its English meaning:",
+              "phrase": "",
+              "sentence": "",
+              "missingWord": "",
+              "options": [],
+              "correctAnswer": "",
+              "tokens": [],
+              "correctTokens": [],
+              "pairs": [
+                {
+                  "native": "Tengo que trabajar",
+                  "english": "I have to work"
+                },
+                {
+                  "native": "Debo estudiar",
+                  "english": "I should study"
+                },
+                {
+                  "native": "Hay que reciclar",
+                  "english": "People have to recycle"
+                },
+                {
+                  "native": "No tienes que venir",
+                  "english": "You don't have to come"
+                }
+              ],
+              "explanation": "'Hay que' is impersonal (for everyone). 'No tener que' means 'not have to', not 'must not'."
+            },
+            {
+              "id": "es-u7-l3-q10",
+              "type": "scramble",
+              "prompt": "Put the words in order to say what you have to do today:",
+              "phrase": "",
+              "sentence": "",
+              "missingWord": "",
+              "options": [],
+              "correctAnswer": "",
+              "tokens": [
+                "Hoy",
+                "tengo",
+                "que",
+                "ir",
+                "al",
+                "médico",
+                "a",
+                "las",
+                "cinco."
+              ],
+              "correctTokens": [
+                "Hoy",
+                "tengo",
+                "que",
+                "ir",
+                "al",
+                "médico",
+                "a",
+                "las",
+                "cinco."
+              ],
+              "pairs": [],
+              "explanation": "'Hoy tengo que ir al médico a las cinco.' = Today I have to go to the doctor's at five."
+            }
+          ]
         }
       ]
     },
@@ -10349,6 +12007,250 @@
               "correctTokens": [],
               "pairs": [],
               "explanation": "'Les recomiendo la sopa de marisco' = I recommend the house seafood soup. 'De primero' means the first course, so a dessert ('de postre') doesn't answer the question."
+            }
+          ]
+        },
+        {
+          "id": "es-u8-l3",
+          "title": "Lección 3: Este, ese, aquel y los posesivos",
+          "description": "Señala objetos con 'este', 'ese' y 'aquel', y di de quién son con mi, tu, su, nuestro, mío y suyo.",
+          "xp": 20,
+          "questions": [
+            {
+              "id": "es-u8-l3-q1",
+              "type": "multiple_choice",
+              "prompt": "Which word means 'this' for a masculine noun near you?",
+              "phrase": "",
+              "sentence": "",
+              "missingWord": "",
+              "options": [
+                "Este",
+                "Esta",
+                "Ese",
+                "Aquel"
+              ],
+              "correctAnswer": "Este",
+              "tokens": [],
+              "correctTokens": [],
+              "pairs": [],
+              "explanation": "este (this, masc.), esta (this, fem.), ese/esa (that, near you), aquel/aquella (that, far away)."
+            },
+            {
+              "id": "es-u8-l3-q2",
+              "type": "fill_blank",
+              "prompt": "Choose the word that completes the sentence.",
+              "phrase": "",
+              "sentence": "¿Cuánto cuesta ___ camisa que tengo en la mano?",
+              "missingWord": "esta",
+              "options": [
+                "esta",
+                "este",
+                "esa",
+                "aquel"
+              ],
+              "correctAnswer": "esta",
+              "tokens": [],
+              "correctTokens": [],
+              "pairs": [],
+              "explanation": "The shirt is in your hand (near you) and feminine, so 'esta': 'esta camisa' = this shirt."
+            },
+            {
+              "id": "es-u8-l3-q3",
+              "type": "matching",
+              "prompt": "Match each demonstrative with how far away the thing is:",
+              "phrase": "",
+              "sentence": "",
+              "missingWord": "",
+              "options": [],
+              "correctAnswer": "",
+              "tokens": [],
+              "correctTokens": [],
+              "pairs": [
+                {
+                  "native": "Este libro",
+                  "english": "This book (near me)"
+                },
+                {
+                  "native": "Ese libro",
+                  "english": "That book (near you)"
+                },
+                {
+                  "native": "Aquel libro",
+                  "english": "That book (over there)"
+                },
+                {
+                  "native": "Estos libros",
+                  "english": "These books (near me)"
+                }
+              ],
+              "explanation": "Spanish has three distances: este (here), ese (there, near you), aquel (over there, far from both)."
+            },
+            {
+              "id": "es-u8-l3-q4",
+              "type": "multiple_choice",
+              "prompt": "How do you say 'our house'?",
+              "phrase": "",
+              "sentence": "",
+              "missingWord": "",
+              "options": [
+                "Nuestra casa",
+                "Nuestro casa",
+                "Nuestras casa",
+                "Nos casa"
+              ],
+              "correctAnswer": "Nuestra casa",
+              "tokens": [],
+              "correctTokens": [],
+              "pairs": [],
+              "explanation": "'Nuestro' agrees with the thing owned: 'casa' is feminine singular, so 'nuestra casa'."
+            },
+            {
+              "id": "es-u8-l3-q5",
+              "type": "fill_blank",
+              "prompt": "Choose the word that completes the sentence.",
+              "phrase": "",
+              "sentence": "Perdone, señora, ¿es ___ este paraguas?",
+              "missingWord": "suyo",
+              "options": [
+                "suyo",
+                "tuyo",
+                "nuestro",
+                "su"
+              ],
+              "correctAnswer": "suyo",
+              "tokens": [],
+              "correctTokens": [],
+              "pairs": [],
+              "explanation": "Talking politely to 'usted', 'yours' is 'suyo': '¿Es suyo?' = Is it yours? 'Su' needs a noun after it ('su paraguas')."
+            },
+            {
+              "id": "es-u8-l3-q6",
+              "type": "matching",
+              "prompt": "Match each possessive with its English meaning:",
+              "phrase": "",
+              "sentence": "",
+              "missingWord": "",
+              "options": [],
+              "correctAnswer": "",
+              "tokens": [],
+              "correctTokens": [],
+              "pairs": [
+                {
+                  "native": "Mi coche",
+                  "english": "My car"
+                },
+                {
+                  "native": "Tu coche",
+                  "english": "Your car (informal)"
+                },
+                {
+                  "native": "Su coche",
+                  "english": "His/her/your (formal) car"
+                },
+                {
+                  "native": "Nuestro coche",
+                  "english": "Our car"
+                }
+              ],
+              "explanation": "'Su' can mean his, her, its, their or your (usted). Context tells you which."
+            },
+            {
+              "id": "es-u8-l3-q7",
+              "type": "scramble",
+              "prompt": "Put the words in order to point to something far away:",
+              "phrase": "",
+              "sentence": "",
+              "missingWord": "",
+              "options": [],
+              "correctAnswer": "",
+              "tokens": [
+                "Me",
+                "gusta",
+                "más",
+                "aquella",
+                "chaqueta",
+                "azul."
+              ],
+              "correctTokens": [
+                "Me",
+                "gusta",
+                "más",
+                "aquella",
+                "chaqueta",
+                "azul."
+              ],
+              "pairs": [],
+              "explanation": "'Me gusta más aquella chaqueta azul.' = I prefer that blue jacket (over there)."
+            },
+            {
+              "id": "es-u8-l3-q8",
+              "type": "fill_blank",
+              "prompt": "Choose the word that completes the sentence.",
+              "phrase": "",
+              "sentence": "Mis padres viven en Lima y ___ casa es muy grande.",
+              "missingWord": "su",
+              "options": [
+                "su",
+                "sus",
+                "tu",
+                "suyo"
+              ],
+              "correctAnswer": "su",
+              "tokens": [],
+              "correctTokens": [],
+              "pairs": [],
+              "explanation": "'Their house' = 'su casa'. The possessive agrees with 'casa' (singular), not with 'padres'."
+            },
+            {
+              "id": "es-u8-l3-q9",
+              "type": "audio_listen",
+              "prompt": "Listen. Which bag does the customer want?",
+              "phrase": "No, esa no. Quiero aquella mochila negra del escaparate.",
+              "sentence": "",
+              "missingWord": "",
+              "options": [
+                "The black backpack in the shop window",
+                "The backpack the assistant is holding",
+                "The black handbag on the counter",
+                "The red backpack in the window"
+              ],
+              "correctAnswer": "The black backpack in the shop window",
+              "tokens": [],
+              "correctTokens": [],
+              "pairs": [],
+              "explanation": "The customer says 'aquella mochila negra del escaparate' = that black backpack (over there) in the shop window."
+            },
+            {
+              "id": "es-u8-l3-q10",
+              "type": "scramble",
+              "prompt": "Put the words in order to say whose glasses are whose:",
+              "phrase": "",
+              "sentence": "",
+              "missingWord": "",
+              "options": [],
+              "correctAnswer": "",
+              "tokens": [
+                "Estas",
+                "gafas",
+                "son",
+                "mías",
+                "y",
+                "esas",
+                "son",
+                "tuyas."
+              ],
+              "correctTokens": [
+                "Estas",
+                "gafas",
+                "son",
+                "mías",
+                "y",
+                "esas",
+                "son",
+                "tuyas."
+              ],
+              "pairs": [],
+              "explanation": "'Estas gafas son mías y esas son tuyas.' = These glasses are mine and those are yours. 'Gafas' is feminine plural: mías, tuyas."
             }
           ]
         }
@@ -15681,33 +17583,52 @@
         },
         {
           "id": "es-u19-l2",
-          "title": "Lección 2: Redacción de Instancias, Recursos Oficiales y Tecnicismos Legales",
-          "description": "Domina la tramitación procesal: recurso de alzada, plazos de firmeza administrativa, documentos notariales y cláusulas contractuales.",
+          "title": "Lección 2: Escritos formales de la vida diaria (reclamaciones, solicitudes y correos)",
+          "description": "Redacta reclamaciones, solicitudes y correos formales con el tono, las fórmulas y la cortesía adecuados.",
           "xp": 20,
           "questions": [
             {
               "id": "es-u19-l2-q1",
-              "type": "fill_blank",
-              "prompt": "",
+              "type": "multiple_choice",
+              "prompt": "¿Qué fórmula es la más adecuada para iniciar un correo formal a una empresa?",
               "phrase": "",
-              "sentence": "Por medio de la presente, interpongo recurso de ___ contra la resolución dictada el pasado 4 de mayo.",
-              "missingWord": "alzada",
+              "sentence": "",
+              "missingWord": "",
               "options": [
-                "alzada",
-                "desalojo",
-                "despido",
-                "renuncia"
+                "Estimados señores:",
+                "Querida empresa:",
+                "Hola, ¿qué tal?",
+                "Buenas, chicos:"
               ],
-              "correctAnswer": "alzada",
+              "correctAnswer": "Estimados señores:",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "El 'recurso de alzada' es el medio de impugnación formal ante el órgano administrativo jerárquicamente superior."
+              "explanation": "'Estimados señores:' (o 'Estimado/a + nombre:') es el saludo formal estándar. En español el saludo va seguido de dos puntos, no de coma."
             },
             {
               "id": "es-u19-l2-q2",
+              "type": "fill_blank",
+              "prompt": "",
+              "phrase": "",
+              "sentence": "Les ruego que me ___ el importe íntegro a la mayor brevedad.",
+              "missingWord": "reembolsen",
+              "options": [
+                "reembolsen",
+                "reembolsan",
+                "reembolsarán",
+                "reembolsaran"
+              ],
+              "correctAnswer": "reembolsen",
+              "tokens": [],
+              "correctTokens": [],
+              "pairs": [],
+              "explanation": "'Rogar que' es un verbo de petición y exige subjuntivo: 'Les ruego que me reembolsen…'. El presente de subjuntivo va con un verbo principal en presente."
+            },
+            {
+              "id": "es-u19-l2-q3",
               "type": "matching",
-              "prompt": "Empareja el léxico contractual con su definición exacta:",
+              "prompt": "Empareja cada expresión informal con su equivalente formal:",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -15717,154 +17638,119 @@
               "correctTokens": [],
               "pairs": [
                 {
-                  "native": "Cláusula rescisoria",
-                  "english": "Condición que permite anular o finalizar el contrato"
+                  "native": "Te escribo por…",
+                  "english": "Me dirijo a ustedes para…"
                 },
                 {
-                  "native": "Fuerza mayor",
-                  "english": "Acontecimiento imprevisible e inevitable que exime de culpa"
+                  "native": "Lo antes posible",
+                  "english": "A la mayor brevedad"
                 },
                 {
-                  "native": "Vicios ocultos",
-                  "english": "Defectos graves no perceptibles a simple vista en una compra"
+                  "native": "Te mando el archivo",
+                  "english": "Le adjunto el documento"
                 },
                 {
-                  "native": "Daños y perjuicios",
-                  "english": "Perjuicio material o moral evaluable para indemnización"
+                  "native": "Un abrazo",
+                  "english": "Atentamente"
                 }
               ],
-              "explanation": "Una cláusula rescisoria permite terminar el contrato; la fuerza mayor es un hecho imprevisible que exime de culpa; los vicios ocultos son defectos no visibles al comprar; los daños y perjuicios se indemnizan."
-            },
-            {
-              "id": "es-u19-l2-q3",
-              "type": "audio_listen",
-              "prompt": "Escucha el fallo judicial y determina el veredicto del tribunal:",
-              "phrase": "El tribunal falla desestimar íntegramente la demanda interpuesta y condenar a la parte actora al pago de las costas procesales.",
-              "sentence": "",
-              "missingWord": "",
-              "options": [
-                "Desestimación de la demanda y condena en costas procesales",
-                "Aceptación plena de todas las pretensiones",
-                "Suspensión provisional del juicio",
-                "Nulidad absoluta de las actuaciones previas"
-              ],
-              "correctAnswer": "Desestimación de la demanda y condena en costas procesales",
-              "tokens": [],
-              "correctTokens": [],
-              "pairs": [],
-              "explanation": "El fallo es rotundo: 'desestimar íntegramente la demanda... y condenar en costas'."
+              "explanation": "En un escrito formal se usa usted/ustedes y fórmulas fijas: dirigirse a, a la mayor brevedad, adjuntar, atentamente."
             },
             {
               "id": "es-u19-l2-q4",
-              "type": "fill_blank",
-              "prompt": "",
+              "type": "scramble",
+              "prompt": "Ordena las palabras para justificar una reclamación:",
               "phrase": "",
-              "sentence": "El contrato quedará rescindido de pleno ___ si se incumple el plazo fijado.",
-              "missingWord": "derecho",
-              "options": [
-                "derecho",
-                "hecho",
-                "vigor",
-                "oficio"
+              "sentence": "",
+              "missingWord": "",
+              "options": [],
+              "correctAnswer": "",
+              "tokens": [
+                "El",
+                "producto",
+                "llegó",
+                "dañado",
+                "y",
+                "fuera",
+                "del",
+                "plazo",
+                "acordado."
               ],
-              "correctAnswer": "derecho",
-              "tokens": [],
-              "correctTokens": [],
+              "correctTokens": [
+                "El",
+                "producto",
+                "llegó",
+                "dañado",
+                "y",
+                "fuera",
+                "del",
+                "plazo",
+                "acordado."
+              ],
               "pairs": [],
-              "explanation": "'De pleno derecho' es la locución jurídica que indica que una consecuencia se produce automáticamente por imperio de la ley."
+              "explanation": "Una reclamación eficaz expone hechos concretos y comprobables: qué ocurrió y qué se incumplió (el estado del producto y el plazo)."
             },
             {
               "id": "es-u19-l2-q5",
               "type": "multiple_choice",
-              "prompt": "¿Qué expresa la locución 'Sin perjuicio de' en un texto legislativo?",
+              "prompt": "En una reclamación formal, ¿qué tono es el más eficaz?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "Que lo dispuesto se aplica sin menoscabo o anulación de lo previsto en otra norma",
-                "Que lo dispuesto sustituye y anula la otra norma",
-                "Que el documento queda anulado",
-                "Que se declara culpable al acusado"
+                "Firme y objetivo, con hechos, fechas y una petición concreta",
+                "Emotivo, para mostrar lo enfadado que estás",
+                "Irónico, para dejar en evidencia a la empresa",
+                "Muy breve y sin datos, para no extenderse"
               ],
-              "correctAnswer": "Que lo dispuesto se aplica sin menoscabo o anulación de lo previsto en otra norma",
+              "correctAnswer": "Firme y objetivo, con hechos, fechas y una petición concreta",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'Sin perjuicio de...' preserva la plena vigencia de preceptos concurrentes o superiores."
+              "explanation": "Los hechos, las fechas, los números de pedido y una petición clara dan fuerza a la reclamación. La ironía o el enfado restan credibilidad."
             },
             {
               "id": "es-u19-l2-q6",
-              "type": "matching",
-              "prompt": "Empareja los documentos notariales con su función pública:",
-              "phrase": "",
-              "sentence": "",
-              "missingWord": "",
-              "options": [],
-              "correctAnswer": "",
-              "tokens": [],
-              "correctTokens": [],
-              "pairs": [
-                {
-                  "native": "Poder notarial",
-                  "english": "Facultad legal otorgada a un tercero para actuar en su nombre"
-                },
-                {
-                  "native": "Escritura pública",
-                  "english": "Documento oficial redactado y fedatado por notario"
-                },
-                {
-                  "native": "Testamento ológrafo",
-                  "english": "Testamento redactado a mano de puño y letra por el testador"
-                },
-                {
-                  "native": "Acta de notoriedad",
-                  "english": "Constatación notarial de hechos públicos conocidos"
-                }
-              ],
-              "explanation": "El poder notarial autoriza a otra persona a actuar en tu nombre; la escritura pública la redacta y certifica un notario; el testamento ológrafo está escrito a mano por el testador; el acta de notoriedad constata hechos conocidos."
-            },
-            {
-              "id": "es-u19-l2-q7",
-              "type": "multiple_choice",
-              "prompt": "¿Por qué en la prosa administrativa se desaconseja el abuso del gerundio de posterioridad ('Sufrió un accidente siendo trasladado al hospital')?",
-              "phrase": "",
-              "sentence": "",
-              "missingWord": "",
-              "options": [
-                "Porque es una incorrección sintáctica: el gerundio solo denota simultaneidad o anterioridad",
-                "Porque solo se admite en textos literarios",
-                "Porque el gerundio está prohibido en las leyes",
-                "Porque el gerundio siempre debe ir al principio de la oración"
-              ],
-              "correctAnswer": "Porque es una incorrección sintáctica: el gerundio solo denota simultaneidad o anterioridad",
-              "tokens": [],
-              "correctTokens": [],
-              "pairs": [],
-              "explanation": "La norma académica censura el 'gerundio de posterioridad'; debe escribirse: 'Sufrió un accidente y fue trasladado al hospital'."
-            },
-            {
-              "id": "es-u19-l2-q8",
               "type": "fill_blank",
               "prompt": "",
               "phrase": "",
-              "sentence": "La presente notificación surtirá efectos a partir del día ___ a su recepción fehaciente.",
-              "missingWord": "siguiente",
+              "sentence": "Quedo a la ___ de su respuesta.",
+              "missingWord": "espera",
               "options": [
-                "siguiente",
-                "anterior",
-                "mismo",
-                "último"
+                "espera",
+                "esperanza",
+                "esperando",
+                "espero"
               ],
-              "correctAnswer": "siguiente",
+              "correctAnswer": "espera",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "Regla canónica de cómputo de plazos administrativos: 'a partir del día siguiente a su notificación'."
+              "explanation": "'Quedo a la espera de su respuesta' es una fórmula fija de cierre: indica que esperas una contestación."
             },
             {
-              "id": "es-u19-l2-q9",
+              "id": "es-u19-l2-q7",
+              "type": "audio_listen",
+              "prompt": "Escucha el mensaje y señala qué solicita la clienta:",
+              "phrase": "Buenos días. Llamo porque me han cobrado dos veces la factura de marzo y quisiera que me devolvieran uno de los cargos.",
+              "sentence": "",
+              "missingWord": "",
+              "options": [
+                "La devolución de un cobro duplicado",
+                "Un descuento en la próxima factura",
+                "La anulación del contrato",
+                "Una copia de la factura de marzo"
+              ],
+              "correctAnswer": "La devolución de un cobro duplicado",
+              "tokens": [],
+              "correctTokens": [],
+              "pairs": [],
+              "explanation": "La clienta explica que le han cobrado dos veces y pide 'que me devolvieran uno de los cargos': quiere recuperar el cobro duplicado."
+            },
+            {
+              "id": "es-u19-l2-q8",
               "type": "matching",
-              "prompt": "Empareja los términos de derecho procesal:",
+              "prompt": "Empareja cada tipo de escrito con su propósito:",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -15874,42 +17760,70 @@
               "correctTokens": [],
               "pairs": [
                 {
-                  "native": "Demandante",
-                  "english": "Sujeto que inicia la acción judicial y ejercita la pretensión"
+                  "native": "Solicitud",
+                  "english": "Pedir algo a una institución o empresa"
                 },
                 {
-                  "native": "Demandado",
-                  "english": "Sujeto contra quien se dirige la acción procesal"
+                  "native": "Reclamación",
+                  "english": "Exponer un problema y exigir una solución"
                 },
                 {
-                  "native": "Medidas cautelares",
-                  "english": "Garantías provisionales para asegurar el cumplimiento del fallo"
+                  "native": "Carta de presentación",
+                  "english": "Ofrecerse para un puesto de trabajo"
                 },
                 {
-                  "native": "Cosa juzgada",
-                  "english": "Efecto definitivo que impide reabrir un pleito ya resuelto"
+                  "native": "Carta de recomendación",
+                  "english": "Avalar las cualidades de otra persona"
                 }
               ],
-              "explanation": "El demandante inicia el juicio y el demandado es contra quien se dirige; las medidas cautelares aseguran provisionalmente el resultado; la cosa juzgada impide volver a juzgar un asunto ya resuelto."
+              "explanation": "Cada escrito tiene su estructura: la solicitud pide, la reclamación exige, la carta de presentación ofrece y la de recomendación avala."
             },
             {
-              "id": "es-u19-l2-q10",
+              "id": "es-u19-l2-q9",
               "type": "multiple_choice",
-              "prompt": "¿Qué significa que una resolución administrativa ha ganado firmeza ('es firme')?",
+              "prompt": "¿Cuál es la forma más cortés de pedir algo por escrito?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "Que contra ella ya no cabe ningún recurso ordinario en vía administrativa",
-                "Que el documento fue firmado con tinta indeleble",
-                "Que el funcionario ha cambiado de opinión",
-                "Que todavía puede recurrirse ante el mismo órgano"
+                "Le agradecería que me enviara la información.",
+                "Envíeme la información.",
+                "Quiero que me envíe la información ya.",
+                "Tiene que enviarme la información."
               ],
-              "correctAnswer": "Que contra ella ya no cabe ningún recurso ordinario en vía administrativa",
+              "correctAnswer": "Le agradecería que me enviara la información.",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "Un acto administrativo es firme cuando han expirado los plazos legales de recurso o ha sido confirmado irrevocablemente."
+              "explanation": "El condicional ('agradecería') seguido de imperfecto de subjuntivo ('enviara') suaviza la petición. El imperativo o 'tiene que' suenan exigentes."
+            },
+            {
+              "id": "es-u19-l2-q10",
+              "type": "scramble",
+              "prompt": "Ordena las palabras para cerrar un correo formal:",
+              "phrase": "",
+              "sentence": "",
+              "missingWord": "",
+              "options": [],
+              "correctAnswer": "",
+              "tokens": [
+                "Sin",
+                "otro",
+                "particular,",
+                "les",
+                "saluda",
+                "atentamente."
+              ],
+              "correctTokens": [
+                "Sin",
+                "otro",
+                "particular,",
+                "les",
+                "saluda",
+                "atentamente."
+              ],
+              "pairs": [],
+              "explanation": "'Sin otro particular' indica que no hay nada más que añadir; 'les saluda atentamente' es la despedida formal habitual."
             }
           ]
         }
@@ -15919,19 +17833,485 @@
       "id": "es-unit-20",
       "unitNumber": 20,
       "level": "Nivel C1/C2: Maestría (Avanzado Superior)",
-      "title": "Unidad 20: Alta Literatura y Ensayo (High Literature and Essay)",
-      "subtitle": "Figuras retóricas avanzadas, estilística barroca, lírica moderna y hermenéutica del texto clásico.",
+      "title": "Unidad 20: Matices y Estilo (Nuance and Style)",
+      "subtitle": "Modismos, registro, falsos amigos, matices de cortesía y lectura de grandes textos.",
       "icon": "Award",
       "color": "#ef4444",
       "lessons": [
         {
           "id": "es-u20-l1",
-          "title": "Lección 1: Canon Clásico (Cervantes, Siglo de Oro y Realismo Mágico)",
-          "description": "Analiza el arranque cumbre del Quijote, la dialéctica quijotesca, la prolepsis de Cien años de soledad y la dualidad conceptismo/culteranismo.",
+          "title": "Lección 1: Modismos y expresiones idiomáticas",
+          "description": "Comprende y usa con naturalidad modismos frecuentes del español: meter la pata, ser pan comido, tomar el pelo…",
           "xp": 20,
           "questions": [
             {
               "id": "es-u20-l1-q1",
+              "type": "multiple_choice",
+              "prompt": "¿Qué significa 'meter la pata'?",
+              "phrase": "",
+              "sentence": "",
+              "missingWord": "",
+              "options": [
+                "Equivocarse o decir algo inoportuno",
+                "Caminar con dificultad",
+                "Entrometerse en asuntos ajenos",
+                "Trabajar muchísimo"
+              ],
+              "correctAnswer": "Equivocarse o decir algo inoportuno",
+              "tokens": [],
+              "correctTokens": [],
+              "pairs": [],
+              "explanation": "'Meter la pata' = cometer un error o una indiscreción. Entrometerse sería 'meter las narices'."
+            },
+            {
+              "id": "es-u20-l1-q2",
+              "type": "fill_blank",
+              "prompt": "",
+              "phrase": "",
+              "sentence": "No te preocupes por el examen: para ti va a ser pan ___.",
+              "missingWord": "comido",
+              "options": [
+                "comido",
+                "cocido",
+                "duro",
+                "tostado"
+              ],
+              "correctAnswer": "comido",
+              "tokens": [],
+              "correctTokens": [],
+              "pairs": [],
+              "explanation": "'Ser pan comido' = ser muy fácil. Equivale al inglés 'a piece of cake'."
+            },
+            {
+              "id": "es-u20-l1-q3",
+              "type": "matching",
+              "prompt": "Empareja cada modismo con su significado:",
+              "phrase": "",
+              "sentence": "",
+              "missingWord": "",
+              "options": [],
+              "correctAnswer": "",
+              "tokens": [],
+              "correctTokens": [],
+              "pairs": [
+                {
+                  "native": "Estar en las nubes",
+                  "english": "Estar distraído"
+                },
+                {
+                  "native": "Tomar el pelo",
+                  "english": "Burlarse de alguien"
+                },
+                {
+                  "native": "Costar un ojo de la cara",
+                  "english": "Ser carísimo"
+                },
+                {
+                  "native": "Echar una mano",
+                  "english": "Ayudar"
+                }
+              ],
+              "explanation": "Ej.: 'No me tomes el pelo', 'Este piso cuesta un ojo de la cara', '¿Me echas una mano con la mudanza?'"
+            },
+            {
+              "id": "es-u20-l1-q4",
+              "type": "multiple_choice",
+              "prompt": "Si alguien 'no tiene pelos en la lengua', es una persona…",
+              "phrase": "",
+              "sentence": "",
+              "missingWord": "",
+              "options": [
+                "que dice lo que piensa sin rodeos",
+                "que habla muy poco",
+                "que miente con frecuencia",
+                "que habla muy deprisa"
+              ],
+              "correctAnswer": "que dice lo que piensa sin rodeos",
+              "tokens": [],
+              "correctTokens": [],
+              "pairs": [],
+              "explanation": "'No tener pelos en la lengua' = hablar con total franqueza, aunque resulte incómodo."
+            },
+            {
+              "id": "es-u20-l1-q5",
+              "type": "scramble",
+              "prompt": "Ordena las palabras para formar el refrán:",
+              "phrase": "",
+              "sentence": "",
+              "missingWord": "",
+              "options": [],
+              "correctAnswer": "",
+              "tokens": [
+                "Al",
+                "mal",
+                "tiempo,",
+                "buena",
+                "cara."
+              ],
+              "correctTokens": [
+                "Al",
+                "mal",
+                "tiempo,",
+                "buena",
+                "cara."
+              ],
+              "pairs": [],
+              "explanation": "'Al mal tiempo, buena cara' = hay que afrontar las dificultades con optimismo."
+            },
+            {
+              "id": "es-u20-l1-q6",
+              "type": "fill_blank",
+              "prompt": "",
+              "phrase": "",
+              "sentence": "Llevaba meses ahorrando y, para la boda, tiró la casa por la ___.",
+              "missingWord": "ventana",
+              "options": [
+                "ventana",
+                "puerta",
+                "borda",
+                "calle"
+              ],
+              "correctAnswer": "ventana",
+              "tokens": [],
+              "correctTokens": [],
+              "pairs": [],
+              "explanation": "'Tirar la casa por la ventana' = gastar sin medida en una ocasión especial. 'Echar por la borda' significa desperdiciar una oportunidad."
+            },
+            {
+              "id": "es-u20-l1-q7",
+              "type": "audio_listen",
+              "prompt": "Escucha y elige qué quiere decir el hablante:",
+              "phrase": "Con este jefe hay que andarse con pies de plomo: cualquier error le molesta.",
+              "sentence": "",
+              "missingWord": "",
+              "options": [
+                "Que hay que actuar con mucha cautela",
+                "Que hay que trabajar más deprisa",
+                "Que el jefe es muy lento",
+                "Que conviene evitar al jefe"
+              ],
+              "correctAnswer": "Que hay que actuar con mucha cautela",
+              "tokens": [],
+              "correctTokens": [],
+              "pairs": [],
+              "explanation": "'Andarse con pies de plomo' = actuar con mucha prudencia para no cometer errores."
+            },
+            {
+              "id": "es-u20-l1-q8",
+              "type": "matching",
+              "prompt": "Empareja cada expresión española con su equivalente en inglés:",
+              "phrase": "",
+              "sentence": "",
+              "missingWord": "",
+              "options": [],
+              "correctAnswer": "",
+              "tokens": [],
+              "correctTokens": [],
+              "pairs": [
+                {
+                  "native": "Ser pan comido",
+                  "english": "A piece of cake"
+                },
+                {
+                  "native": "Llover a cántaros",
+                  "english": "To rain cats and dogs"
+                },
+                {
+                  "native": "Ponerse las pilas",
+                  "english": "To get your act together"
+                },
+                {
+                  "native": "Dar en el clavo",
+                  "english": "To hit the nail on the head"
+                }
+              ],
+              "explanation": "Los modismos rara vez se traducen palabra por palabra: hay que buscar la expresión equivalente en la otra lengua."
+            },
+            {
+              "id": "es-u20-l1-q9",
+              "type": "multiple_choice",
+              "prompt": "¿Cuál de estas frases usa correctamente 'dar en el clavo'?",
+              "phrase": "",
+              "sentence": "",
+              "missingWord": "",
+              "options": [
+                "Con tu análisis has dado en el clavo: ese era el problema.",
+                "Me di en el clavo y me hice daño en el pie.",
+                "Dio en el clavo y por eso suspendió el examen.",
+                "Vamos a dar en el clavo mañana a las diez."
+              ],
+              "correctAnswer": "Con tu análisis has dado en el clavo: ese era el problema.",
+              "tokens": [],
+              "correctTokens": [],
+              "pairs": [],
+              "explanation": "'Dar en el clavo' = acertar plenamente. Solo la primera frase lo usa con ese sentido."
+            },
+            {
+              "id": "es-u20-l1-q10",
+              "type": "multiple_choice",
+              "prompt": "¿Qué significa 'hacer la vista gorda'?",
+              "phrase": "",
+              "sentence": "",
+              "missingWord": "",
+              "options": [
+                "Fingir que no se ha visto algo",
+                "Mirar algo con mucha atención",
+                "Juzgar a alguien por su aspecto",
+                "No reconocer a un conocido"
+              ],
+              "correctAnswer": "Fingir que no se ha visto algo",
+              "tokens": [],
+              "correctTokens": [],
+              "pairs": [],
+              "explanation": "'Hacer la vista gorda' = tolerar algo indebido fingiendo no haberlo notado: 'El árbitro hizo la vista gorda'."
+            }
+          ]
+        },
+        {
+          "id": "es-u20-l2",
+          "title": "Lección 2: Registro, matiz y falsos amigos",
+          "description": "Adapta el registro a cada situación, evita los falsos amigos y matiza tus opiniones con cortesía.",
+          "xp": 20,
+          "questions": [
+            {
+              "id": "es-u20-l2-q1",
+              "type": "multiple_choice",
+              "prompt": "¿Qué significa 'estar embarazada'?",
+              "phrase": "",
+              "sentence": "",
+              "missingWord": "",
+              "options": [
+                "Esperar un bebé",
+                "Sentir vergüenza",
+                "Estar confundida",
+                "Tener mucho trabajo"
+              ],
+              "correctAnswer": "Esperar un bebé",
+              "tokens": [],
+              "correctTokens": [],
+              "pairs": [],
+              "explanation": "Falso amigo: 'embarazada' = pregnant. 'Embarrassed' se dice 'avergonzado/a' o 'me da vergüenza'."
+            },
+            {
+              "id": "es-u20-l2-q2",
+              "type": "matching",
+              "prompt": "Empareja cada falso amigo con su significado real:",
+              "phrase": "",
+              "sentence": "",
+              "missingWord": "",
+              "options": [],
+              "correctAnswer": "",
+              "tokens": [],
+              "correctTokens": [],
+              "pairs": [
+                {
+                  "native": "Actualmente",
+                  "english": "En la actualidad (currently)"
+                },
+                {
+                  "native": "Constipado",
+                  "english": "Resfriado (with a cold)"
+                },
+                {
+                  "native": "Librería",
+                  "english": "Tienda de libros (bookshop)"
+                },
+                {
+                  "native": "Éxito",
+                  "english": "Triunfo (success)"
+                }
+              ],
+              "explanation": "Cuidado: 'actually' es 'en realidad'; 'constipated', 'estreñido'; 'library', 'biblioteca'; 'exit', 'salida'."
+            },
+            {
+              "id": "es-u20-l2-q3",
+              "type": "fill_blank",
+              "prompt": "",
+              "phrase": "",
+              "sentence": "En un informe oficial, en lugar de 'un montón de quejas', es mejor escribir 'un ___ número de quejas'.",
+              "missingWord": "elevado",
+              "options": [
+                "elevado",
+                "mogollón",
+                "porrón",
+                "montón"
+              ],
+              "correctAnswer": "elevado",
+              "tokens": [],
+              "correctTokens": [],
+              "pairs": [],
+              "explanation": "'Un elevado número' pertenece al registro formal. 'Montón', 'mogollón' y 'porrón' son coloquiales."
+            },
+            {
+              "id": "es-u20-l2-q4",
+              "type": "multiple_choice",
+              "prompt": "¿Cuál de estas frases pertenece a un registro coloquial?",
+              "phrase": "",
+              "sentence": "",
+              "missingWord": "",
+              "options": [
+                "Estoy hecho polvo después del viaje.",
+                "Me encuentro muy fatigado tras el desplazamiento.",
+                "El viaje me ha resultado agotador.",
+                "Tras el trayecto, necesitaba descansar."
+              ],
+              "correctAnswer": "Estoy hecho polvo después del viaje.",
+              "tokens": [],
+              "correctTokens": [],
+              "pairs": [],
+              "explanation": "'Estar hecho polvo' = estar agotado; es una expresión coloquial. Las demás son neutras o formales."
+            },
+            {
+              "id": "es-u20-l2-q5",
+              "type": "matching",
+              "prompt": "Empareja cada verbo comodín con una alternativa más precisa:",
+              "phrase": "",
+              "sentence": "",
+              "missingWord": "",
+              "options": [],
+              "correctAnswer": "",
+              "tokens": [],
+              "correctTokens": [],
+              "pairs": [
+                {
+                  "native": "Hacer una pregunta",
+                  "english": "Formular una pregunta"
+                },
+                {
+                  "native": "Decir una opinión",
+                  "english": "Expresar una opinión"
+                },
+                {
+                  "native": "Poner una norma",
+                  "english": "Establecer una norma"
+                },
+                {
+                  "native": "Dar un premio",
+                  "english": "Otorgar un premio"
+                }
+              ],
+              "explanation": "En textos cuidados conviene sustituir los verbos comodín (hacer, decir, poner, dar) por verbos más precisos."
+            },
+            {
+              "id": "es-u20-l2-q6",
+              "type": "scramble",
+              "prompt": "Ordena las palabras para expresar desacuerdo con cortesía:",
+              "phrase": "",
+              "sentence": "",
+              "missingWord": "",
+              "options": [],
+              "correctAnswer": "",
+              "tokens": [
+                "Entiendo",
+                "tu",
+                "postura,",
+                "aunque",
+                "no",
+                "la",
+                "comparto",
+                "del",
+                "todo."
+              ],
+              "correctTokens": [
+                "Entiendo",
+                "tu",
+                "postura,",
+                "aunque",
+                "no",
+                "la",
+                "comparto",
+                "del",
+                "todo."
+              ],
+              "pairs": [],
+              "explanation": "Reconocer primero la postura del otro y matizar después (\"no del todo\") suaviza el desacuerdo."
+            },
+            {
+              "id": "es-u20-l2-q7",
+              "type": "multiple_choice",
+              "prompt": "¿Qué matiz añade el diminutivo en 'Espera un momentito'?",
+              "phrase": "",
+              "sentence": "",
+              "missingWord": "",
+              "options": [
+                "Suaviza la petición y la hace más amable",
+                "Indica que la espera será exactamente de un minuto",
+                "Expresa desprecio hacia el oyente",
+                "Convierte la frase en formal"
+              ],
+              "correctAnswer": "Suaviza la petición y la hace más amable",
+              "tokens": [],
+              "correctTokens": [],
+              "pairs": [],
+              "explanation": "El diminutivo (-ito, -illo) a menudo expresa afecto o cortesía más que tamaño: 'un cafecito', 'un momentito'."
+            },
+            {
+              "id": "es-u20-l2-q8",
+              "type": "fill_blank",
+              "prompt": "",
+              "phrase": "",
+              "sentence": "No es que no ___ ayudarte, es que hoy no puedo.",
+              "missingWord": "quiera",
+              "options": [
+                "quiera",
+                "quiero",
+                "querré",
+                "quise"
+              ],
+              "correctAnswer": "quiera",
+              "tokens": [],
+              "correctTokens": [],
+              "pairs": [],
+              "explanation": "'No es que' + subjuntivo rechaza una interpretación para dar la verdadera razón: 'No es que no quiera, es que no puedo'."
+            },
+            {
+              "id": "es-u20-l2-q9",
+              "type": "audio_listen",
+              "prompt": "Escucha y elige qué actitud muestra la hablante:",
+              "phrase": "Hombre, la idea no está mal, pero quizá habría que pensarla un poco más, ¿no?",
+              "sentence": "",
+              "missingWord": "",
+              "options": [
+                "Expresa reservas de forma suave y cortés",
+                "Rechaza la idea con dureza",
+                "Acepta la idea con entusiasmo",
+                "Se muestra indiferente"
+              ],
+              "correctAnswer": "Expresa reservas de forma suave y cortés",
+              "tokens": [],
+              "correctTokens": [],
+              "pairs": [],
+              "explanation": "'No está mal', 'quizá', el condicional 'habría que' y la pregunta final '¿no?' suavizan una crítica."
+            },
+            {
+              "id": "es-u20-l2-q10",
+              "type": "multiple_choice",
+              "prompt": "¿Qué suele significar 'Ya veremos' como respuesta a una invitación?",
+              "phrase": "",
+              "sentence": "",
+              "missingWord": "",
+              "options": [
+                "Que probablemente no acepte, aunque no lo diga directamente",
+                "Que acepta con entusiasmo",
+                "Que quiere ver fotos del lugar",
+                "Que irá seguro, pero tarde"
+              ],
+              "correctAnswer": "Que probablemente no acepte, aunque no lo diga directamente",
+              "tokens": [],
+              "correctTokens": [],
+              "pairs": [],
+              "explanation": "'Ya veremos' deja la respuesta abierta y a menudo es una forma educada de no comprometerse."
+            }
+          ]
+        },
+        {
+          "id": "es-u20-l3",
+          "title": "Lección 3: Grandes textos en español (Cervantes, Manrique, García Márquez y Lorca)",
+          "description": "Lee y reconoce fragmentos célebres de la literatura en español y las figuras que los hacen memorables.",
+          "xp": 20,
+          "questions": [
+            {
+              "id": "es-u20-l3-q1",
               "type": "multiple_choice",
               "prompt": "¿Cuál es la célebre frase con la que da comienzo 'Don Quijote de la Mancha' de Miguel de Cervantes (1605)?",
               "phrase": "",
@@ -15950,7 +18330,7 @@
               "explanation": "Es el arranque cumbre de la literatura universal en español que inaugura la novela moderna polifónica."
             },
             {
-              "id": "es-u20-l1-q2",
+              "id": "es-u20-l3-q2",
               "type": "fill_blank",
               "prompt": "",
               "phrase": "",
@@ -15969,38 +18349,7 @@
               "explanation": "Macondo es el mítico territorio alegórico del Realismo Mágico creado por Gabriel García Márquez."
             },
             {
-              "id": "es-u20-l1-q3",
-              "type": "matching",
-              "prompt": "Empareja las obras cumbres con sus autores fundamentales:",
-              "phrase": "",
-              "sentence": "",
-              "missingWord": "",
-              "options": [],
-              "correctAnswer": "",
-              "tokens": [],
-              "correctTokens": [],
-              "pairs": [
-                {
-                  "native": "Don Quijote de la Mancha",
-                  "english": "Miguel de Cervantes"
-                },
-                {
-                  "native": "Cien años de soledad",
-                  "english": "Gabriel García Márquez"
-                },
-                {
-                  "native": "El Aleph y Ficciones",
-                  "english": "Jorge Luis Borges"
-                },
-                {
-                  "native": "Poeta en Nueva York",
-                  "english": "Federico García Lorca"
-                }
-              ],
-              "explanation": "Obras clave: el Quijote (Cervantes, 1605), Cien años de soledad (García Márquez, 1967), Ficciones y El Aleph (Borges, años 40) y Poeta en Nueva York (García Lorca, publicado en 1940)."
-            },
-            {
-              "id": "es-u20-l1-q4",
+              "id": "es-u20-l3-q3",
               "type": "scramble",
               "prompt": "Ordena las palabras del célebre arranque de 'Cien años de soledad':",
               "phrase": "",
@@ -16032,148 +18381,7 @@
               "explanation": "El arranque maestro de prolepsis narrativa más celebrado de la narrativa hispanoamericana."
             },
             {
-              "id": "es-u20-l1-q5",
-              "type": "multiple_choice",
-              "prompt": "¿En qué consiste la técnica narrativa de la 'prolepsis' o anticipación?",
-              "phrase": "",
-              "sentence": "",
-              "missingWord": "",
-              "options": [
-                "En relatar acontecimientos futuros adelantándose al orden cronológico de la historia",
-                "En retroceder a la infancia del personaje",
-                "En narrar la misma escena desde varios puntos de vista",
-                "En dirigirse directamente al lector"
-              ],
-              "correctAnswer": "En relatar acontecimientos futuros adelantándose al orden cronológico de la historia",
-              "tokens": [],
-              "correctTokens": [],
-              "pairs": [],
-              "explanation": "La prolepsis (flash-forward) rompe la secuencia cronológica anticipando desenlaces que se explicarán después."
-            },
-            {
-              "id": "es-u20-l1-q6",
-              "type": "fill_blank",
-              "prompt": "",
-              "phrase": "",
-              "sentence": "La corriente barroca del Siglo de Oro liderada por Luis de Góngora, centrada en la forma poética y el hipérbaton, se denomina ___.",
-              "missingWord": "Culteranismo",
-              "options": [
-                "Culteranismo",
-                "Conceptismo",
-                "Romanticismo",
-                "Costumbrismo"
-              ],
-              "correctAnswer": "Culteranismo",
-              "tokens": [],
-              "correctTokens": [],
-              "pairs": [],
-              "explanation": "El Culteranismo (o Gongorismo) intensifica la metáfora sensorial, los latinismos léxicos y la sintaxis oracional compleja."
-            },
-            {
-              "id": "es-u20-l1-q7",
-              "type": "matching",
-              "prompt": "Empareja los dos polos estéticos del Barroco español:",
-              "phrase": "",
-              "sentence": "",
-              "missingWord": "",
-              "options": [],
-              "correctAnswer": "",
-              "tokens": [],
-              "correctTokens": [],
-              "pairs": [
-                {
-                  "native": "Culteranismo",
-                  "english": "Exuberancia formal, mitología y latinismos sintácticos"
-                },
-                {
-                  "native": "Conceptismo",
-                  "english": "Agudeza mental, concisión, polisemia y juego de ideas"
-                },
-                {
-                  "native": "Poesía Mística",
-                  "english": "Unión extática del alma con la divinidad"
-                },
-                {
-                  "native": "Comedia Nueva",
-                  "english": "Ruptura de las tres unidades clásicas en verso polimétrico"
-                }
-              ],
-              "explanation": "El culteranismo (Góngora) busca la belleza formal; el conceptismo (Quevedo), la agudeza y el juego de ideas; la poesía mística (San Juan de la Cruz), la unión del alma con Dios; la Comedia Nueva (Lope de Vega) rompe las tres unidades clásicas."
-            },
-            {
-              "id": "es-u20-l1-q8",
-              "type": "scramble",
-              "prompt": "Ordena los versos de Francisco de Quevedo sobre la eternidad del amor más allá de la muerte:",
-              "phrase": "",
-              "sentence": "",
-              "missingWord": "",
-              "options": [],
-              "correctAnswer": "",
-              "tokens": [
-                "Polvo",
-                "serán,",
-                "mas",
-                "polvo",
-                "enamorado."
-              ],
-              "correctTokens": [
-                "Polvo",
-                "serán,",
-                "mas",
-                "polvo",
-                "enamorado."
-              ],
-              "pairs": [],
-              "explanation": "El verso final del soneto 'Amor constante más allá de la muerte', cumbre del Barroco español."
-            },
-            {
-              "id": "es-u20-l1-q9",
-              "type": "multiple_choice",
-              "prompt": "¿Qué rasgo caracteriza fundamentalmente al 'Realismo Mágico' hispanoamericano?",
-              "phrase": "",
-              "sentence": "",
-              "missingWord": "",
-              "options": [
-                "La integración de elementos sobrenaturales o inverosímiles con absoluta naturalidad en la realidad cotidiana",
-                "La descripción científica exacta y fría de experimentos",
-                "La crítica social mediante la sátira y la caricatura",
-                "La narración en verso de hazañas heroicas"
-              ],
-              "correctAnswer": "La integración de elementos sobrenaturales o inverosímiles con absoluta naturalidad en la realidad cotidiana",
-              "tokens": [],
-              "correctTokens": [],
-              "pairs": [],
-              "explanation": "En el Realismo Mágico lo insólito y portentoso se percibe y narra sin asombro por los personajes y el narrador."
-            },
-            {
-              "id": "es-u20-l1-q10",
-              "type": "multiple_choice",
-              "prompt": "¿Qué representa la figura de Sancho Panza en dialéctica con Don Quijote?",
-              "phrase": "",
-              "sentence": "",
-              "missingWord": "",
-              "options": [
-                "El apego a la realidad empírica, el sentido común y la sabiduría popular frente al idealismo trascendente",
-                "Un enemigo que intenta destruir al caballero andante",
-                "Un caballero rival que compite por el amor de Dulcinea",
-                "El narrador omnisciente de la historia"
-              ],
-              "correctAnswer": "El apego a la realidad empírica, el sentido común y la sabiduría popular frente al idealismo trascendente",
-              "tokens": [],
-              "correctTokens": [],
-              "pairs": [],
-              "explanation": "La 'quijotización' de Sancho y la 'sanchificación' de Don Quijote constituyen uno de los diálogos humanos más ricos de la historia de la literatura."
-            }
-          ]
-        },
-        {
-          "id": "es-u20-l2",
-          "title": "Lección 2: Vanguardias, Lírica Moderna y Hermenéutica Textual",
-          "description": "Explora la revolución de Cortázar (Rayuela), la metafísica de Borges, el simbolismo lírico de Lorca y las figuras retóricas avanzadas.",
-          "xp": 20,
-          "questions": [
-            {
-              "id": "es-u20-l2-q1",
+              "id": "es-u20-l3-q4",
               "type": "audio_listen",
               "prompt": "Escucha el poema lírico y selecciona la metáfora nuclear de la composición:",
               "phrase": "Nuestras vidas son los ríos que van a dar en la mar, que es el morir.",
@@ -16192,47 +18400,9 @@
               "explanation": "Versos inmortales de Jorge Manrique en las 'Coplas a la muerte de su padre' (siglo XV)."
             },
             {
-              "id": "es-u20-l2-q2",
-              "type": "fill_blank",
-              "prompt": "",
-              "phrase": "",
-              "sentence": "El ensayo literario se define por su voluntad de estilo, libertad temática y carácter ___ y no dogmático.",
-              "missingWord": "reflexivo",
-              "options": [
-                "reflexivo",
-                "matemático",
-                "jurídico",
-                "anónimo"
-              ],
-              "correctAnswer": "reflexivo",
-              "tokens": [],
-              "correctTokens": [],
-              "pairs": [],
-              "explanation": "El ensayo es un género humanístico libre, dialógico, reflexivo e interpretativo."
-            },
-            {
-              "id": "es-u20-l2-q3",
-              "type": "multiple_choice",
-              "prompt": "¿A qué autor argentino pertenece el cuento 'El jardín de senderos que se bifurcan', precursor conceptual del hipertexto y los laberintos temporales?",
-              "phrase": "",
-              "sentence": "",
-              "missingWord": "",
-              "options": [
-                "Jorge Luis Borges",
-                "Julio Cortázar",
-                "Ernesto Sabato",
-                "Adolfo Bioy Casares"
-              ],
-              "correctAnswer": "Jorge Luis Borges",
-              "tokens": [],
-              "correctTokens": [],
-              "pairs": [],
-              "explanation": "Borges concibió universos laberínticos, bibliotecas infinitas y bifurcaciones temporales con rigor metafísico deslumbrante."
-            },
-            {
-              "id": "es-u20-l2-q4",
+              "id": "es-u20-l3-q5",
               "type": "matching",
-              "prompt": "Empareja las figuras poéticas avanzadas con su definición filológica:",
+              "prompt": "Empareja las obras cumbres con sus autores fundamentales:",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -16242,26 +18412,45 @@
               "correctTokens": [],
               "pairs": [
                 {
-                  "native": "Sinestesia",
-                  "english": "Cruce de impresiones sensoriales distintas ('dulce fragancia dorada')"
+                  "native": "Don Quijote de la Mancha",
+                  "english": "Miguel de Cervantes"
                 },
                 {
-                  "native": "Encabalgamiento",
-                  "english": "Desajuste entre la pausa versal y la sintaxis gramatical"
+                  "native": "Cien años de soledad",
+                  "english": "Gabriel García Márquez"
                 },
                 {
-                  "native": "Metonimia",
-                  "english": "Designar una realidad con el nombre de otra contigua"
+                  "native": "El Aleph y Ficciones",
+                  "english": "Jorge Luis Borges"
                 },
                 {
-                  "native": "Anáfora",
-                  "english": "Repetición intencionada de palabras al inicio de verso o frase"
+                  "native": "Poeta en Nueva York",
+                  "english": "Federico García Lorca"
                 }
               ],
-              "explanation": "Sinestesia: mezclar sentidos ('dulce fragancia dorada'). Encabalgamiento: la frase continúa en el verso siguiente. Metonimia: nombrar algo por otra cosa cercana ('leer a Cervantes'). Anáfora: repetir palabras al inicio de versos."
+              "explanation": "Obras clave: el Quijote (Cervantes, 1605), Cien años de soledad (García Márquez, 1967), Ficciones y El Aleph (Borges, años 40) y Poeta en Nueva York (García Lorca, publicado en 1940)."
             },
             {
-              "id": "es-u20-l2-q5",
+              "id": "es-u20-l3-q6",
+              "type": "multiple_choice",
+              "prompt": "¿Qué rasgo caracteriza fundamentalmente al 'Realismo Mágico' hispanoamericano?",
+              "phrase": "",
+              "sentence": "",
+              "missingWord": "",
+              "options": [
+                "La integración de elementos sobrenaturales o inverosímiles con absoluta naturalidad en la realidad cotidiana",
+                "La descripción científica exacta y fría de experimentos",
+                "La crítica social mediante la sátira y la caricatura",
+                "La narración en verso de hazañas heroicas"
+              ],
+              "correctAnswer": "La integración de elementos sobrenaturales o inverosímiles con absoluta naturalidad en la realidad cotidiana",
+              "tokens": [],
+              "correctTokens": [],
+              "pairs": [],
+              "explanation": "En el Realismo Mágico lo insólito y portentoso se percibe y narra sin asombro por los personajes y el narrador."
+            },
+            {
+              "id": "es-u20-l3-q7",
               "type": "scramble",
               "prompt": "Ordena los versos de Federico García Lorca en 'Romancero Gitano':",
               "phrase": "",
@@ -16295,45 +18484,57 @@
               "explanation": "Comienzo del legendario 'Romance Sonámbulo' lorquiano impregnado de simbolismo vanguardista."
             },
             {
-              "id": "es-u20-l2-q6",
+              "id": "es-u20-l3-q8",
               "type": "multiple_choice",
-              "prompt": "¿Qué obra revolucionó la novela vanguardista en español en 1963 proponiendo un 'tablero de dirección' para ser leída en múltiples órdenes?",
+              "prompt": "¿Qué representa la figura de Sancho Panza en dialéctica con Don Quijote?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "Rayuela de Julio Cortázar",
-                "La colmena de Camilo José Cela",
-                "Pedro Páramo de Juan Rulfo",
-                "Sobre héroes y tumbas de Ernesto Sabato"
+                "El apego a la realidad empírica, el sentido común y la sabiduría popular frente al idealismo trascendente",
+                "Un enemigo que intenta destruir al caballero andante",
+                "Un caballero rival que compite por el amor de Dulcinea",
+                "El narrador omnisciente de la historia"
               ],
-              "correctAnswer": "Rayuela de Julio Cortázar",
+              "correctAnswer": "El apego a la realidad empírica, el sentido común y la sabiduría popular frente al idealismo trascendente",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'Rayuela' de Cortázar dinamitó la linealidad de la lectura convirtiendo al lector en cómplice activo."
+              "explanation": "La 'quijotización' de Sancho y la 'sanchificación' de Don Quijote constituyen uno de los diálogos humanos más ricos de la historia de la literatura."
             },
             {
-              "id": "es-u20-l2-q7",
-              "type": "fill_blank",
-              "prompt": "",
+              "id": "es-u20-l3-q9",
+              "type": "matching",
+              "prompt": "Empareja las figuras poéticas avanzadas con su definición filológica:",
               "phrase": "",
-              "sentence": "La gran novela del escritor mexicano Juan Rulfo que transcurre en el pueblo fantasmal de Comala se titula 'Pedro ___'.",
-              "missingWord": "Páramo",
-              "options": [
-                "Páramo",
-                "Martínez",
-                "Crespo",
-                "Navarro"
-              ],
-              "correctAnswer": "Páramo",
+              "sentence": "",
+              "missingWord": "",
+              "options": [],
+              "correctAnswer": "",
               "tokens": [],
               "correctTokens": [],
-              "pairs": [],
-              "explanation": "'Pedro Páramo' (1955) es una de las obras maestras absolutas de la literatura universal en español."
+              "pairs": [
+                {
+                  "native": "Sinestesia",
+                  "english": "Cruce de impresiones sensoriales distintas ('dulce fragancia dorada')"
+                },
+                {
+                  "native": "Encabalgamiento",
+                  "english": "Desajuste entre la pausa versal y la sintaxis gramatical"
+                },
+                {
+                  "native": "Metonimia",
+                  "english": "Designar una realidad con el nombre de otra contigua"
+                },
+                {
+                  "native": "Anáfora",
+                  "english": "Repetición intencionada de palabras al inicio de verso o frase"
+                }
+              ],
+              "explanation": "Sinestesia: mezclar sentidos ('dulce fragancia dorada'). Encabalgamiento: la frase continúa en el verso siguiente. Metonimia: nombrar algo por otra cosa cercana ('leer a Cervantes'). Anáfora: repetir palabras al inicio de versos."
             },
             {
-              "id": "es-u20-l2-q8",
+              "id": "es-u20-l3-q10",
               "type": "matching",
               "prompt": "Empareja los Premios Nobel de Literatura en lengua española con su nacionalidad:",
               "phrase": "",
@@ -16362,59 +18563,6 @@
                 }
               ],
               "explanation": "Gabriela Mistral (Chile, 1945) fue la primera latinoamericana premiada; Octavio Paz (México, 1990); Mario Vargas Llosa (Perú, 2010; también nacionalidad española); Vicente Aleixandre (España, 1977)."
-            },
-            {
-              "id": "es-u20-l2-q9",
-              "type": "scramble",
-              "prompt": "Ordena las palabras para sintetizar una conclusión de crítica hermenéutica:",
-              "phrase": "",
-              "sentence": "",
-              "missingWord": "",
-              "options": [],
-              "correctAnswer": "",
-              "tokens": [
-                "El",
-                "texto",
-                "abre",
-                "múltiples",
-                "lecturas",
-                "interpretativas",
-                "en",
-                "el",
-                "lector."
-              ],
-              "correctTokens": [
-                "El",
-                "texto",
-                "abre",
-                "múltiples",
-                "lecturas",
-                "interpretativas",
-                "en",
-                "el",
-                "lector."
-              ],
-              "pairs": [],
-              "explanation": "Concepto de polisemia y apertura estética en la hermenéutica literaria contemporánea."
-            },
-            {
-              "id": "es-u20-l2-q10",
-              "type": "multiple_choice",
-              "prompt": "¿Cuál es el tema primordial del ensayo 'El laberinto de la soledad' de Octavio Paz?",
-              "phrase": "",
-              "sentence": "",
-              "missingWord": "",
-              "options": [
-                "La indagación ontológica, psicológica e histórica sobre la identidad y máscaras del mexicano",
-                "Una crónica de la Revolución mexicana",
-                "Un tratado sobre la poesía amorosa del Siglo de Oro",
-                "Una biografía de Sor Juana Inés de la Cruz"
-              ],
-              "correctAnswer": "La indagación ontológica, psicológica e histórica sobre la identidad y máscaras del mexicano",
-              "tokens": [],
-              "correctTokens": [],
-              "pairs": [],
-              "explanation": "Paz desentraña el alma colectiva, las heridas de la Conquista y los ritos de la mexicanidad con excelsa prosa ensayística."
             }
           ]
         }
