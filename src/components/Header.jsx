@@ -4,65 +4,79 @@ import React, { useState, useRef, useEffect } from 'react';
 import { useRouter } from 'next/navigation';
 import { useGame } from '../context/GameContext';
 import { useAuth } from '../context/AuthContext';
+import { useTheme } from '../context/ThemeContext';
 import Avatar from './Avatar';
-import ThemeSwitcher from './ThemeSwitcher';
 import { LANGUAGES } from '../data/languages';
-import { 
-  Flame, 
-  Heart, 
-  Sparkles, 
-  Volume2, 
-  VolumeX, 
-  User, 
-  BookOpen, 
-  Layers, 
-  Crown, 
-  Globe2, 
+import {
+  Flame,
+  Heart,
+  Sparkles,
+  Volume2,
+  VolumeX,
+  User,
+  BookOpen,
+  Layers,
+  Crown,
+  Globe2,
   GraduationCap,
   ChevronDown,
-  CloudCheck,
-  CloudOff,
   Mail,
-  Info
+  Info,
+  LogOut,
+  Sun,
+  Moon,
+  Laptop,
 } from 'lucide-react';
+import './appHeader.css';
+
+const TABS = [
+  { id: 'learn', label: 'Learn', title: 'Curriculum', Icon: BookOpen },
+  { id: 'flashcards', label: 'Cards', title: 'Flashcards', Icon: Layers },
+  { id: 'culture', label: 'Culture', title: 'Culture Vault', Icon: Globe2 },
+  { id: 'cbt', label: 'Exams', title: 'CBT Exams', Icon: GraduationCap },
+  { id: 'leaderboard', label: 'Ranks', title: 'Leaderboard', Icon: Crown },
+];
+
+const THEME_OPTIONS = [
+  { id: 'light', label: 'Light', Icon: Sun },
+  { id: 'dark', label: 'Dark', Icon: Moon },
+  { id: 'system', label: 'Auto', Icon: Laptop },
+];
 
 export default function Header() {
-  const { 
-    currentLanguage, 
-    switchLanguage, 
-    hearts, 
-    xp, 
-    streak, 
-    soundEnabled, 
+  const {
+    currentLanguage,
+    switchLanguage,
+    hearts,
+    xp,
+    streak,
+    soundEnabled,
     toggleSound,
     activeTab,
     setActiveTab,
-    setShowHeartModal
+    setShowHeartModal,
   } = useGame();
 
   const router = useRouter();
   const { user, profile, isFirebaseConfigured, logout } = useAuth();
-  const [langDropdownOpen, setLangDropdownOpen] = useState(false);
-  const [userDropdownOpen, setUserDropdownOpen] = useState(false);
+  const { themePreference, setThemePreference } = useTheme();
+  const [langOpen, setLangOpen] = useState(false);
+  const [menuOpen, setMenuOpen] = useState(false);
   const langRef = useRef(null);
-  const userRef = useRef(null);
+  const menuRef = useRef(null);
 
-  // Close the language / account menus on outside tap or Escape (mobile-friendly)
+  // Close the language / account menus on outside tap or Escape
   useEffect(() => {
-    if (!langDropdownOpen && !userDropdownOpen) return;
+    if (!langOpen && !menuOpen) return;
 
     function handlePointerDown(e) {
-      if (langRef.current && !langRef.current.contains(e.target)) {
-        setLangDropdownOpen(false);
-      }
-      if (userRef.current && !userRef.current.contains(e.target)) {
-        setUserDropdownOpen(false);
-      }
+      if (langRef.current && !langRef.current.contains(e.target)) setLangOpen(false);
+      if (menuRef.current && !menuRef.current.contains(e.target)) setMenuOpen(false);
     }
     function handleKeyDown(e) {
       if (e.key === 'Escape') {
-        setLangDropdownOpen(false);
-        setUserDropdownOpen(false);
+        setLangOpen(false);
+        setMenuOpen(false);
       }
     }
 
@@ -74,237 +88,190 @@ export default function Header() {
       document.removeEventListener('touchstart', handlePointerDown);
       document.removeEventListener('keydown', handleKeyDown);
     };
-  }, [langDropdownOpen, userDropdownOpen]);
+  }, [langOpen, menuOpen]);
 
-  const activeLangData = LANGUAGES[currentLanguage] || LANGUAGES.pidgin;
+  const activeLang = LANGUAGES[currentLanguage] || LANGUAGES.pidgin;
+  const displayName = profile?.displayName || user?.displayName || 'Learner';
+
+  const go = (path) => {
+    setMenuOpen(false);
+    router.push(path);
+  };
 
   return (
-    <header className="header-root">
-      <div className="header-container">
-        {/* Logo and Brand */}
-        <div className="logo-group">
-          <div className="logo-badge" onClick={() => setActiveTab('learn')}>
-            <div className="mascot-avatar-small">
-              <img 
-                src="/images/mascot.jpg" 
-                alt="FliksLingo Mascot" 
-                className="mascot-img"
-              />
-            </div>
-            <div className="brand-text">
-              <span className="brand-name">FliksLingo</span>
-              <span className="brand-tagline">Master World Languages</span>
-            </div>
-          </div>
+    <header className="ah">
+      <div className="ah-inner">
+        <button
+          type="button"
+          className="ah-brand"
+          onClick={() => setActiveTab('learn')}
+          aria-label="FliksLingo — go to your curriculum"
+        >
+          <img src="/images/mascot.jpg" alt="" className="ah-brand-img" />
+          <span className="ah-brand-name">FliksLingo</span>
+        </button>
 
-          {/* Language Switcher Dropdown */}
-          <div className="lang-switcher-wrapper" ref={langRef}>
-            <button 
-              className="lang-pill-btn"
-              onClick={() => {
-                setLangDropdownOpen(!langDropdownOpen);
-                setUserDropdownOpen(false);
-              }}
-              aria-label="Select Learning Language"
-              aria-expanded={langDropdownOpen}
-              id="lang-select-button"
-            >
-              <span className="lang-flag">{activeLangData.flag}</span>
-              <span className="lang-name-display">{activeLangData.name}</span>
-              <ChevronDown size={15} className={`chevron-icon ${langDropdownOpen ? 'rotated' : ''}`} />
-            </button>
+        {/* Language picker */}
+        <div className="ah-menu-anchor" ref={langRef}>
+          <button
+            type="button"
+            className="ah-lang-btn"
+            onClick={() => {
+              setLangOpen(!langOpen);
+              setMenuOpen(false);
+            }}
+            aria-label={`Learning ${activeLang.name}. Change language`}
+            aria-expanded={langOpen}
+            id="lang-select-button"
+          >
+            <span className="ah-lang-flag">{activeLang.flag}</span>
+            <span className="ah-lang-name">{activeLang.name}</span>
+            <ChevronDown size={14} className={`ah-chevron ${langOpen ? 'is-open' : ''}`} />
+          </button>
 
-            {langDropdownOpen && (
-              <div className="lang-dropdown-menu">
-                <div className="dropdown-label">SELECT LANGUAGE</div>
-                {Object.values(LANGUAGES).map((lang) => (
-                  <button
-                    key={lang.id}
-                    className={`lang-option-item ${currentLanguage === lang.id ? 'active' : ''}`}
-                    onClick={() => {
-                      switchLanguage(lang.id);
-                      setLangDropdownOpen(false);
-                    }}
-                  >
-                    <div className="option-flag">{lang.flag}</div>
-                    <div className="option-info">
-                      <span className="option-title">{lang.name}</span>
-                      <span className="option-native">{lang.nativeName}</span>
-                    </div>
-                    {currentLanguage === lang.id && (
-                      <span className="active-badge">Active</span>
-                    )}
-                  </button>
-                ))}
-              </div>
-            )}
-          </div>
+          {langOpen && (
+            <div className="ah-popover ah-lang-menu">
+              {Object.values(LANGUAGES).map((lang) => (
+                <button
+                  key={lang.id}
+                  type="button"
+                  className={`ah-lang-option ${currentLanguage === lang.id ? 'is-active' : ''}`}
+                  onClick={() => {
+                    switchLanguage(lang.id);
+                    setLangOpen(false);
+                  }}
+                >
+                  <span className="ah-lang-flag">{lang.flag}</span>
+                  <span className="ah-lang-option-text">
+                    <span>{lang.name}</span>
+                    <small>{lang.nativeName}</small>
+                  </span>
+                </button>
+              ))}
+            </div>
+          )}
         </div>
 
-        {/* Navigation Tabs */}
-        <nav className="nav-tabs" aria-label="Main Navigation">
-          <button 
-            className={`nav-tab-btn ${activeTab === 'learn' ? 'active' : ''}`}
-            onClick={() => setActiveTab('learn')}
-            id="nav-tab-learn"
-          >
-            <BookOpen size={18} />
-            <span>Curriculum</span>
-          </button>
-
-          <button 
-            className={`nav-tab-btn ${activeTab === 'flashcards' ? 'active' : ''}`}
-            onClick={() => setActiveTab('flashcards')}
-            id="nav-tab-flashcards"
-          >
-            <Layers size={18} />
-            <span>Flashcards</span>
-          </button>
-
-          <button 
-            className={`nav-tab-btn ${activeTab === 'culture' ? 'active' : ''}`}
-            onClick={() => setActiveTab('culture')}
-            id="nav-tab-culture"
-          >
-            <Globe2 size={18} />
-            <span>Culture Vault</span>
-          </button>
-
-          <button 
-            className={`nav-tab-btn ${activeTab === 'cbt' ? 'active' : ''}`}
-            onClick={() => setActiveTab('cbt')}
-            id="nav-tab-cbt"
-          >
-            <GraduationCap size={18} />
-            <span>CBT Exams</span>
-          </button>
-
-          <button 
-            className={`nav-tab-btn ${activeTab === 'leaderboard' ? 'active' : ''}`}
-            onClick={() => setActiveTab('leaderboard')}
-            id="nav-tab-leaderboard"
-          >
-            <Crown size={18} />
-            <span>Leaderboard</span>
-          </button>
+        {/* Section tabs (bottom bar on small screens) */}
+        <nav className="ah-tabs" aria-label="Main navigation">
+          {TABS.map(({ id, label, title, Icon }) => (
+            <button
+              key={id}
+              type="button"
+              className={`ah-tab ${activeTab === id ? 'is-active' : ''}`}
+              onClick={() => setActiveTab(id)}
+              aria-current={activeTab === id ? 'page' : undefined}
+              title={title}
+              id={`nav-tab-${id}`}
+            >
+              <Icon size={18} />
+              <span>{label}</span>
+            </button>
+          ))}
         </nav>
 
-        {/* Stats and User Controls */}
-        <div className="stats-controls-group">
-          {/* Daily Streak */}
-          <div className="stat-chip streak-chip" title="Daily Streak">
-            <Flame size={18} className="flame-icon pulsing" />
-            <span className="stat-value">{streak}</span>
+        <div className="ah-right">
+          {/* Progress: streak, hearts, XP in one compact group */}
+          <div className="ah-stats" aria-label="Your progress">
+            <span className="ah-stat ah-stat-streak" title={`${streak} day streak`}>
+              <Flame size={16} />
+              {streak}
+            </span>
+            <button
+              type="button"
+              className="ah-stat ah-stat-hearts"
+              onClick={() => setShowHeartModal(true)}
+              title={`${hearts} hearts left. Click to refill.`}
+              aria-label={`${hearts} hearts left. Refill hearts`}
+            >
+              <Heart size={16} />
+              {hearts}
+            </button>
+            <span className="ah-stat ah-stat-xp" title={`${xp} XP earned`}>
+              <Sparkles size={16} />
+              {xp}
+            </span>
           </div>
 
-          {/* Hearts */}
-          <div 
-            className="stat-chip heart-chip" 
-            onClick={() => setShowHeartModal(true)}
-            role="button"
-            tabIndex={0}
-            title="Hearts remaining. Click to refill."
-          >
-            <Heart size={18} className="heart-icon" />
-            <span className="stat-value">{hearts}</span>
-          </div>
-
-          {/* XP */}
-          <div className="stat-chip xp-chip" title="Total XP Earned">
-            <Sparkles size={18} className="xp-icon" />
-            <span className="stat-value">{xp} XP</span>
-          </div>
-
-          {/* Audio Sound Toggle */}
-          <button 
-            className="icon-circle-btn" 
-            onClick={toggleSound}
-            aria-label={soundEnabled ? "Mute audio sound effects" : "Unmute audio"}
-            title={soundEnabled ? "Sound enabled" : "Sound muted"}
-          >
-            {soundEnabled ? <Volume2 size={18} /> : <VolumeX size={18} className="muted-icon" />}
-          </button>
-
-          {/* Theme Switcher (Light / Dark / System) */}
-          <ThemeSwitcher />
-
-          {/* User Account / Profile */}
-          <div className="user-profile-wrapper" ref={userRef}>
-            <button 
-              className="user-profile-btn"
+          {/* Account menu: profile, sound, theme, links, sign out */}
+          <div className="ah-menu-anchor" ref={menuRef}>
+            <button
+              type="button"
+              className="ah-avatar-btn"
               onClick={() => {
-                setUserDropdownOpen(!userDropdownOpen);
-                setLangDropdownOpen(false);
+                setMenuOpen(!menuOpen);
+                setLangOpen(false);
               }}
-              aria-label="User Account"
-              aria-expanded={userDropdownOpen}
+              aria-label="Account and settings"
+              aria-expanded={menuOpen}
               id="user-account-button"
             >
-              <Avatar profile={profile} size={30} />
-              <span className="user-name-text">
-                {profile?.displayName || user?.displayName || 'Learner'}
-              </span>
+              <Avatar profile={profile} size={32} />
             </button>
 
-            {userDropdownOpen && (
-              <div className="user-dropdown-card">
-                <div className="user-card-header">
-                  <p className="card-name">{profile?.displayName || user?.displayName || 'Learner'}</p>
-                  <p className="card-email">{user?.email || 'Signed in'}</p>
-                  <div className="cloud-status-badge">
-                    {isFirebaseConfigured ? (
-                      <span className="cloud-connected">🟢 Progress synced</span>
-                    ) : (
-                      <span className="cloud-demo">🟡 Demo mode (this browser only)</span>
-                    )}
+            {menuOpen && (
+              <div className="ah-popover ah-account-menu">
+                <div className="ah-account-head">
+                  <p className="ah-account-name">{displayName}</p>
+                  <p className="ah-account-email">{user?.email || 'Signed in'}</p>
+                  <p className="ah-account-sync">
+                    {isFirebaseConfigured ? 'Progress synced' : 'Demo mode · saved in this browser'}
+                  </p>
+                </div>
+
+                <div className="ah-menu-section">
+                  <button type="button" className="ah-menu-item" onClick={toggleSound}>
+                    {soundEnabled ? <Volume2 size={16} /> : <VolumeX size={16} />}
+                    <span>Sound</span>
+                    <span className="ah-menu-value">{soundEnabled ? 'On' : 'Off'}</span>
+                  </button>
+
+                  <div className="ah-theme-row" role="radiogroup" aria-label="Theme">
+                    {THEME_OPTIONS.map(({ id, label, Icon }) => (
+                      <button
+                        key={id}
+                        type="button"
+                        role="radio"
+                        aria-checked={themePreference === id}
+                        className={`ah-theme-btn ${themePreference === id ? 'is-active' : ''}`}
+                        onClick={() => setThemePreference(id)}
+                      >
+                        <Icon size={14} />
+                        {label}
+                      </button>
+                    ))}
                   </div>
                 </div>
 
-                <button 
-                  className="dropdown-signout-btn"
-                  style={{ marginBottom: 8 }}
-                  onClick={() => {
-                    setUserDropdownOpen(false);
-                    router.push('/profile');
-                  }}
-                >
-                  <User size={14} style={{ marginRight: 6, verticalAlign: '-2px' }} />
-                  My Profile
-                </button>
-                <button 
-                  className="dropdown-signout-btn"
-                  style={{ marginBottom: 8 }}
-                  onClick={() => {
-                    setUserDropdownOpen(false);
-                    router.push('/about');
-                  }}
-                  id="header-about-btn"
-                >
-                  <Info size={14} style={{ marginRight: 6, verticalAlign: '-2px' }} />
-                  About FliksLingo
-                </button>
-                <button 
-                  className="dropdown-signout-btn"
-                  style={{ marginBottom: 8 }}
-                  onClick={() => {
-                    setUserDropdownOpen(false);
-                    router.push('/contact');
-                  }}
-                  id="header-contact-btn"
-                >
-                  <Mail size={14} style={{ marginRight: 6, verticalAlign: '-2px' }} />
-                  Contact Support
-                </button>
-                <button 
-                  className="dropdown-signout-btn"
-                  onClick={async () => {
-                    setUserDropdownOpen(false);
-                    await logout();
-                    router.replace('/');
-                  }}
-                >
-                  Sign Out
-                </button>
+                <div className="ah-menu-section">
+                  <button type="button" className="ah-menu-item" onClick={() => go('/profile')}>
+                    <User size={16} />
+                    <span>Profile & settings</span>
+                  </button>
+                  <button type="button" className="ah-menu-item" onClick={() => go('/about')} id="header-about-btn">
+                    <Info size={16} />
+                    <span>About FliksLingo</span>
+                  </button>
+                  <button type="button" className="ah-menu-item" onClick={() => go('/contact')} id="header-contact-btn">
+                    <Mail size={16} />
+                    <span>Contact support</span>
+                  </button>
+                </div>
+
+                <div className="ah-menu-section">
+                  <button
+                    type="button"
+                    className="ah-menu-item ah-menu-danger"
+                    onClick={async () => {
+                      setMenuOpen(false);
+                      await logout();
+                      router.replace('/');
+                    }}
+                  >
+                    <LogOut size={16} />
+                    <span>Sign out</span>
+                  </button>
+                </div>
               </div>
             )}
           </div>

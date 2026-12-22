@@ -3,9 +3,7 @@ import './landing.css';
 import { AuthProvider } from '../context/AuthContext';
 import { GameProvider } from '../context/GameContext';
 import { ThemeProvider } from '../context/ThemeContext';
-import TimedSubscribePopup from '../components/TimedSubscribePopup';
 import CookieBanner from '../components/CookieBanner';
-import TutoringSideBanner from '../components/TutoringSideBanner';
 
 export const metadata = {
   title: 'FliksLingo — Master World Languages with Gamified Learning',
@@ -61,9 +59,7 @@ export default function RootLayout({ children }) {
           <AuthProvider>
             <GameProvider>
               {children}
-              <TimedSubscribePopup />
               <CookieBanner />
-              <TutoringSideBanner />
             </GameProvider>
           </AuthProvider>
         </ThemeProvider>

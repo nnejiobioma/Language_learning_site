@@ -410,7 +410,7 @@ export default function CBTExamView() {
     return (
       <div className="cbt-container">
         {/* Banner */}
-        <section className="cbt-hero-banner" style={{ '--accent': langData.accentColor }}>
+        <section className="cbt-hero-banner">
           <div className="cbt-hero-badge">
             <GraduationCap size={28} />
             <span>

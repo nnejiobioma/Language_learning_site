@@ -5,8 +5,7 @@ import { useGame } from '../context/GameContext';
 import { useAuth } from '../context/AuthContext';
 import { LEADERBOARD_DATA } from '../data/languages';
 import { 
-  Trophy, 
-  Crown, 
+  Crown,
   Flame, 
   Sparkles, 
   Medal, 
@@ -41,10 +40,6 @@ export default function LeaderboardView() {
     <div className="leaderboard-container">
       {/* Header */}
       <div className="leaderboard-header">
-        <div className="league-badge-pill">
-          <Trophy size={16} />
-          <span>Premier African Linguists League</span>
-        </div>
         <h2 className="leaderboard-title">Weekly Champions Leaderboard</h2>
         <p className="leaderboard-subtitle">
           Complete daily lessons, maintain your streaks, and climb up the league ranks!

@@ -10,9 +10,7 @@ import {
   ChevronLeft, 
   ChevronRight, 
   Check, 
-  Shuffle, 
-  Sparkles,
-  BookOpen
+  Shuffle
 } from 'lucide-react';
 
 export default function FlashcardsView() {
@@ -78,10 +76,6 @@ export default function FlashcardsView() {
       {/* View Header */}
       <div className="flashcards-header">
         <div className="header-meta">
-          <div className="category-pill-active">
-            <BookOpen size={16} />
-            <span>Interactive SRS Flashcard Deck</span>
-          </div>
           <h2 className="view-title">Master Essential {langData.name} Vocabulary</h2>
           <p className="view-subtitle">
             Tap the card to flip between native phrases and English definitions. Listen to authentic pronunciations!

@@ -23,6 +23,7 @@ import {
   GraduationCap
 } from 'lucide-react';
 import { soundEngine } from '../lib/audio';
+import TutoringCard from './TutoringCard';
 
 // Map icon strings to Lucide components
 const iconMap = {
@@ -88,7 +89,7 @@ export default function LessonPath() {
   return (
     <div className="curriculum-container">
       {/* Hero Language Banner */}
-      <section className="course-hero-banner" style={{ '--accent': langData.accentColor }}>
+      <section className="course-hero-banner">
         <div className="hero-content">
           <div className="hero-badge-container">
             <img 
@@ -182,11 +183,8 @@ export default function LessonPath() {
                       toggleUnit(unitKey);
                     }
                   }}
-                  style={{ 
-                    borderLeftColor: unit.color 
-                  }}
                 >
-                  <div className="unit-icon-badge" style={{ backgroundColor: unit.color }}>
+                  <div className="unit-icon-badge">
                     <UnitIcon size={22} color="#ffffff" />
                   </div>
                   <div className="unit-header-text">
@@ -351,6 +349,8 @@ export default function LessonPath() {
               </div>
             </div>
           </div>
+
+          <TutoringCard />
 
           {/* Culture Snack Widget */}
           <div className="sidebar-widget culture-snack-widget">

@@ -2,9 +2,17 @@
 
 import React, { useState, useEffect } from 'react';
 import Link from 'next/link';
-import { Cookie, ShieldCheck, Check, ChevronDown, ChevronUp, X } from 'lucide-react';
+import { Cookie, ChevronDown, ChevronUp } from 'lucide-react';
 import { hasCookieConsent, saveCookieConsent } from '../lib/cookies';
 import './cookieBanner.css';
+
+const COOKIES = [
+  ['flikslingo_lang', '365 days', 'Remembers your learning language'],
+  ['flikslingo_remember_me', '30 days', 'Keeps you signed in on this device when checked'],
+  ['flikslingo_saved_email', '30 days', 'Pre-fills your email on the login screen'],
+  ['flikslingo_theme', '365 days', 'Remembers your Light, Dark or System theme'],
+  ['flikslingo_cookie_consent', '365 days', 'Remembers that you accepted this notice'],
+];
 
 export default function CookieBanner() {
   const [visible, setVisible] = useState(false);
@@ -14,9 +22,7 @@ export default function CookieBanner() {
     // Only show if the user hasn't already given consent via persistent cookie
     try {
       if (!hasCookieConsent()) {
-        const timer = setTimeout(() => {
-          setVisible(true);
-        }, 1200); // Gentle entry delay
+        const timer = setTimeout(() => setVisible(true), 1200);
         return () => clearTimeout(timer);
       }
     } catch {}
@@ -27,116 +33,56 @@ export default function CookieBanner() {
     setVisible(false);
   };
 
-  const handleDismiss = () => {
-    saveCookieConsent(true);
-    setVisible(false);
-  };
-
   if (!visible) return null;
 
   return (
-    <aside className="cookie-banner-wrapper" aria-label="Cookie Preferences">
-      <div className="cookie-banner-card">
-        <div className="cookie-banner-main">
-          <div className="cookie-banner-icon-col">
-            <div className="cookie-icon-bubble">
-              <Cookie size={30} className="cookie-icon" />
-            </div>
-          </div>
-
-          <div className="cookie-banner-content">
-            <div className="cookie-banner-header">
-              <h3 className="cookie-banner-title">
-                Persistent Cookies & Preferences
-              </h3>
-              <span className="cookie-banner-badge">Long-Term Storage</span>
-            </div>
-
-            <p className="cookie-banner-text">
-              We use <strong>persistent cookies</strong> — files featuring an expiration date that stay saved on your hard drive even after you close your browser. They are used for long-term settings like your saved language preferences, dark/light theme, and &ldquo;Remember me&rdquo; sign-in options.
-            </p>
-
-            {showDetails && (
-              <div className="cookie-details-drawer">
-                <div className="cookie-table">
-                  <div className="cookie-row header">
-                    <span>Cookie Name</span>
-                    <span>Duration</span>
-                    <span>Purpose</span>
-                  </div>
-                  <div className="cookie-row">
-                    <code>flikslingo_lang</code>
-                    <span>365 days</span>
-                    <span>Saves your selected learning language across browser sessions</span>
-                  </div>
-                  <div className="cookie-row">
-                    <code>flikslingo_remember_me</code>
-                    <span>30 days</span>
-                    <span>Maintains persistent sign-in on this device when checked</span>
-                  </div>
-                  <div className="cookie-row">
-                    <code>flikslingo_saved_email</code>
-                    <span>30 days</span>
-                    <span>Pre-fills your email on the login screen for easy access</span>
-                  </div>
-                  <div className="cookie-row">
-                    <code>flikslingo_theme</code>
-                    <span>365 days</span>
-                    <span>Preserves your Light, Dark, or System theme preference</span>
-                  </div>
-                  <div className="cookie-row">
-                    <code>flikslingo_cookie_consent</code>
-                    <span>365 days</span>
-                    <span>Remembers your persistent cookie agreement</span>
-                  </div>
-                </div>
-              </div>
-            )}
-
-            <div className="cookie-banner-footer">
-              <Link href="/privacy" className="cookie-policy-link">
-                Privacy Policy
-              </Link>
-              <span className="cookie-policy-dot">·</span>
-              <Link href="/terms" className="cookie-policy-link">
-                Terms of Use
-              </Link>
-
-              <button 
-                type="button" 
-                className="cookie-details-toggle"
-                onClick={() => setShowDetails(!showDetails)}
-              >
-                {showDetails ? (
-                  <>Hide Cookie Details <ChevronUp size={16} /></>
-                ) : (
-                  <>View Cookie Details <ChevronDown size={16} /></>
-                )}
-              </button>
-            </div>
-          </div>
-
-          <div className="cookie-banner-actions">
-            <button
-              type="button"
-              className="cookie-accept-btn"
-              onClick={handleAccept}
-              id="cookie-consent-accept-btn"
-            >
-              <Check size={19} />
-              <span>Accept & Save Preferences</span>
-            </button>
-            <button
-              type="button"
-              className="cookie-close-btn"
-              onClick={handleDismiss}
-              aria-label="Dismiss cookie notice"
-            >
-              <X size={20} />
-            </button>
-          </div>
+    <aside className="cookie-bar" aria-label="Cookie notice">
+      <div className="cookie-bar-main">
+        <Cookie size={20} className="cookie-bar-icon" aria-hidden="true" />
+        <p className="cookie-bar-text">
+          We use cookies to remember your language, theme and sign-in.{' '}
+          <Link href="/privacy">Privacy policy</Link>
+        </p>
+        <div className="cookie-bar-actions">
+          <button
+            type="button"
+            className="cookie-bar-details-btn"
+            onClick={() => setShowDetails(!showDetails)}
+            aria-expanded={showDetails}
+          >
+            Details {showDetails ? <ChevronUp size={14} /> : <ChevronDown size={14} />}
+          </button>
+          <button
+            type="button"
+            className="cookie-bar-accept"
+            onClick={handleAccept}
+            id="cookie-consent-accept-btn"
+          >
+            OK
+          </button>
         </div>
       </div>
+
+      {showDetails && (
+        <table className="cookie-bar-table">
+          <thead>
+            <tr>
+              <th>Cookie</th>
+              <th>Kept for</th>
+              <th>Purpose</th>
+            </tr>
+          </thead>
+          <tbody>
+            {COOKIES.map(([name, duration, purpose]) => (
+              <tr key={name}>
+                <td><code>{name}</code></td>
+                <td>{duration}</td>
+                <td>{purpose}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      )}
     </aside>
   );
 }

@@ -162,10 +162,6 @@ export default function CultureVault() {
       {/* Vault Hero Banner */}
       <div className="vault-hero-card">
         <div className="vault-hero-left">
-          <div className="vault-pill-badge">
-            <Compass size={16} />
-            <span>Cultural Wisdom & Street Etiquette</span>
-          </div>
           <h2 className="vault-title">The {langData.name} Culture Vault</h2>
           <p className="vault-desc">
             Language is the heartbeat of culture. Explore {totalTipsCount} cultural etiquette social codes and {totalSlangsCount} street slangs, neatly grouped into interactive subsections. Tap any subsection to drop it down or collapse!
