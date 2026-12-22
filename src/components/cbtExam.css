@@ -145,36 +145,20 @@
 }
 
 .cbt-hero-banner {
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-left: 5px solid var(--brand);
-  border-radius: 20px;
-  padding: 2.25rem 2rem;
-  box-shadow: var(--shadow-sm);
-  position: relative;
-  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-3);
 }
 
-.cbt-hero-badge {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.5rem;
-  color: var(--brand-text);
-  font-size: 0.85rem;
-  font-weight: 700;
-  margin-bottom: 0.75rem;
-}
 
-.cbt-hero-badge svg {
-  width: 18px;
-  height: 18px;
-}
 
 .cbt-hero-title {
-  font-size: 2.25rem;
+  font-size: var(--text-2xl);
   font-weight: 800;
+  line-height: 1.25;
   color: var(--text);
-  margin-bottom: 0.75rem;
+  max-width: 900px;
   font-family: var(--font-heading);
   letter-spacing: -0.02em;
 }
@@ -970,20 +954,11 @@
 }
 
 .control-title-box h3 {
-  font-size: 1.25rem;
-  font-weight: 800;
+  font-size: 1.1rem;
+  font-weight: 700;
   color: var(--text);
 }
 
-.control-badge {
-  font-size: 0.8rem;
-  font-weight: 700;
-  color: var(--info-text);
-  background: var(--info-soft);
-  padding: 0.25rem 0.65rem;
-  border-radius: 9999px;
-  border: 1px solid var(--info-border);
-}
 
 .cbt-tier-selector-grid {
   display: grid;
@@ -1057,12 +1032,6 @@
   line-height: 1.45;
 }
 
-.tier-pool-stat {
-  font-size: 0.76rem;
-  color: var(--brand-text);
-  font-weight: 700;
-  margin-top: auto;
-}
 
 /* Subtest Mode Selector */
 .subtest-mode-selector-section {
@@ -1125,13 +1094,6 @@
   max-width: 720px;
 }
 
-.launch-sub-tag {
-  font-size: 0.78rem;
-  font-weight: 800;
-  text-transform: uppercase;
-  color: var(--brand-text);
-  letter-spacing: 0.05em;
-}
 
 .launch-exam-title {
   font-size: 1.35rem;
@@ -1149,24 +1111,7 @@
   color: var(--brand-text);
 }
 
-.launch-pills-row {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.75rem;
-  margin-top: 0.4rem;
-}
 
-.launch-info-chip {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.35rem;
-  font-size: 0.78rem;
-  font-weight: 700;
-  color: var(--text-2);
-  background: var(--surface-2);
-  padding: 0.25rem 0.6rem;
-  border-radius: 6px;
-}
 
 .cbt-start-hero-btn {
   display: inline-flex;
@@ -2105,5 +2050,119 @@
 
   .results-hero-title {
     font-size: 1.4rem;
+  }
+}
+
+/* ==========================================================================
+   Exam hub: three numbered steps (level -> test -> start)
+   ========================================================================== */
+
+.cbt-level-control-panel {
+  counter-reset: cbt-step;
+}
+
+.control-title-box .sparkle-icon {
+  display: none;
+}
+
+.control-title-box::before,
+.cbt-launch-card::before {
+  counter-increment: cbt-step;
+  content: counter(cbt-step);
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  background: var(--brand-soft);
+  color: var(--brand-text);
+  font-family: var(--font-heading);
+  font-size: var(--text-sm);
+  font-weight: 700;
+}
+
+.cbt-launch-card {
+  border-color: var(--brand-border);
+  background: var(--brand-soft);
+  box-shadow: none;
+  flex-wrap: nowrap;
+}
+
+.cbt-launch-card::before {
+  background: var(--brand-strong);
+  color: var(--text-on-accent);
+  align-self: flex-start;
+}
+
+.cbt-launch-card .launch-left {
+  flex: 1;
+  min-width: 0;
+}
+
+/* Exam format and rules fold away until needed */
+.cbt-info-details {
+  padding: 0;
+  gap: 0;
+}
+
+.cbt-info-details > summary {
+  list-style: none;
+  cursor: pointer;
+  margin: 0;
+  padding: var(--space-4) var(--space-5);
+  border-radius: inherit;
+}
+
+.cbt-info-details > summary::-webkit-details-marker {
+  display: none;
+}
+
+.cbt-info-details > summary::after {
+  content: '';
+  width: 8px;
+  height: 8px;
+  margin-left: auto;
+  flex-shrink: 0;
+  border-right: 2px solid var(--text-3);
+  border-bottom: 2px solid var(--text-3);
+  transform: rotate(45deg);
+  transition: transform 0.2s ease;
+}
+
+.cbt-info-details[open] > summary::after {
+  transform: rotate(-135deg);
+}
+
+.cbt-info-details > summary:hover {
+  background: var(--surface-2);
+}
+
+.cbt-info-details > summary h3 {
+  font-size: 1rem;
+}
+
+.cbt-info-details[open] > summary {
+  margin-bottom: var(--space-2);
+}
+
+.cbt-info-details[open] > :not(summary) {
+  margin: 0 var(--space-5) var(--space-5);
+}
+
+.cbt-about-text {
+  font-size: 0.96rem;
+}
+
+@media (max-width: 640px) {
+  .cbt-launch-card {
+    flex-wrap: wrap;
+  }
+
+  .cbt-launch-card .launch-right,
+  .cbt-launch-card .cbt-start-hero-btn {
+    width: 100%;
+    justify-content: center;
   }
 }

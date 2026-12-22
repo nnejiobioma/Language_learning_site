@@ -23,7 +23,6 @@ import { LANGUAGES } from '../data/languages';
 import { soundEngine } from '../lib/audio';
 import confetti from 'canvas-confetti';
 import { 
-  GraduationCap, 
   Clock, 
   CheckCircle2, 
   AlertCircle, 
@@ -46,8 +45,7 @@ import {
   Shuffle,
   Eye,
   Radio,
-  Square,
-  UserCheck
+  Square
 } from 'lucide-react';
 import './cbtExam.css';
 
@@ -412,27 +410,6 @@ export default function CBTExamView() {
       <div className="cbt-container">
         {/* Banner */}
         <section className="cbt-hero-banner">
-          <div className="cbt-hero-badge">
-            <GraduationCap size={28} />
-            <span>
-              {isMandarin
-                ? "HSK & HSKK 国际中文水平考试 · 官方CBT机考中心"
-                : isJapanese
-                ? "JLPT 日本語能力試験 & JFスタンダード 公式CBT試験センター"
-                : isSwedish
-                ? "Officiellt Svenskt CBT-Examenscenter (Skolverket & Stockholms Universitet)"
-                : isPortuguese
-                ? "Centro Oficial de Exames CAPLE & PLA de Português (Universidade de Lisboa)"
-                : isGerman
-                ? "Offizielles CBT-Prüfungszentrum für Deutsch (BAMF & Goethe-Institut)"
-                : isSpanish
-                ? "Centro Oficial de Evaluación CBT & SIELE de Español (Instituto Cervantes)"
-                : isFrench 
-                  ? "Centre Officiel d'Examen CRT & CBT de Français" 
-                  : "Official Computer Based Testing (CBT) Center"}
-            </span>
-          </div>
-
           <h1 className="cbt-hero-title">
             {isMandarin
               ? "HSK 国际中文水平考试 · 官方CBT机考模拟系统 (HSK 1–6级 / 教育部语合中心)"
@@ -454,50 +431,6 @@ export default function CBTExamView() {
                     ? "NERDC Nigerian Pidgin Standardized CBT Examination Center"
                     : `${langData.name} Standardized Language Examination Center`}
           </h1>
-
-          <p className="cbt-hero-subtitle">
-            {isMandarin ? (
-              <>
-                严格对标中华人民共和国教育部与中外语言交流合作中心（CLEC）颁布的<strong>《国际中文教育中文水平等级标准》（GF 0025-2021）</strong>及新HSK机考规范。全面涵盖<strong>听力、阅读、书写（笔试）</strong>与<strong>HSKK口语（口试）</strong>四项核心交际技能，深度整合音节、汉字、词汇与语法三维评价指标。登录考生每次模拟均自动从题库中抽取<strong>100%全新未作答真题集</strong>！
-              </>
-            ) : isJapanese ? (
-              <>
-                国際交流基金（JF）および文部科学省（MEXT）策定の<strong>JF日本語教育スタンダード</strong>、ならびに<strong>日本語能力試験（JLPT）</strong>の厳格な評価基準に完全準拠した公式デジタルCBT試験シミュレーター。<strong>言語知識（文字・語彙・文法）</strong>、<strong>読解（ドキュメント・論説・情報検索）</strong>、<strong>聴解（音声理解・即時応答）</strong>、および<strong>記述・口頭表現ラボ</strong>の全領域を完全網羅。ログイン中の受験者には、受験ごとに<strong>100%完全新規の未出題問題セット</strong>が自動生成されます！
-              </>
-            ) : isSwedish ? (
-              <>
-                Officiell digital provsimulator kalibrerad mot <strong>Skolverkets nationella prov i SFI (Kurs D / SeQF 3 / B1)</strong> för uppehållstillstånd, medborgarskap och arbetsliv, samt <strong>Tisus (Test i svenska för universitets- och högskolestudier / SeQF 6 / C1)</strong> administrerat av Stockholms universitet för högskolebehörighet och Socialstyrelsens legitimation. Träna alla fyra officiella delprov: <strong>Läsa</strong>, <strong>Skriva</strong>, <strong>Höra</strong> och <strong>Tala</strong> i språklaboratoriet. Varje provomgång för inloggade kandidater genererar en <strong>garanterat helt ny och unik uppsättning</strong>!
-              </>
-            ) : isPortuguese ? (
-              <>
-                Simulador oficial de exames de proficiência estritamente alinhado com o <strong>Quadro Europeu Comum de Referência (QECR)</strong>, as matrizes oficiais do <strong>CAPLE (Universidade de Lisboa)</strong> e as normas do <strong>IEFP / DGE (Português Língua de Acolhimento PLA)</strong>. Prepare a certificação exigida para a <strong>Nacionalidade Portuguesa</strong> e <strong>Autorização de Residência Permanente</strong> através das quatro provas oficiais: <strong>Compreensão da Leitura</strong>, <strong>Produção Escrita</strong>, <strong>Compreensão do Oral</strong> e <strong>Expressão Oral</strong> no laboratório interativo. Cada tentativa de utilizador autenticado gera um <strong>conjunto de exame 100% novo e inédito</strong>!
-              </>
-            ) : isGerman ? (
-              <>
-                Offizieller computergestützter Prüfungssimulator, streng ausgerichtet nach dem <strong>BAMF-Rahmencurriculum für Integrationskurse (DaZ)</strong>, den Richtlinien des <strong>Goethe-Instituts</strong> und dem <strong>GER (Gemeinsamer Europäischer Referenzrahmen)</strong>. Trainieren Sie alle 4 Fertigkeiten: <strong>Leseverstehen</strong>, <strong>Schriftlicher Ausdruck</strong>, <strong>Hörverstehen</strong> und <strong>Mündliche Paarprüfung</strong>. Jeder angemeldete Durchgang liefert einen <strong>garantiert neuen Aufgabensatz</strong>!
-              </>
-            ) : isSpanish ? (
-              <>
-                Simulador de exámenes de alto rendimiento estrictamente alineado con el <strong>Marco Común Europeo de Referencia (MCER)</strong> y los estándares del <strong>Instituto Cervantes</strong>. Practique las 4 pruebas oficiales: <strong>Comprensión de lectura</strong>, <strong>Expresión e interacción escritas</strong>, <strong>Comprensión auditiva</strong> y <strong>Expresión e interacción orales</strong>. ¡Cada intento de un usuario registrado genera un <strong>conjunto de examen 100% nuevo</strong>!
-              </>
-            ) : isFrench ? (
-              <>
-                Simulateur certifié complet aligné sur le <strong>Cadre Européen Commun de Référence pour les Langues (CECR A1 à C2)</strong>. Préparez avec rigueur les diplômes d'État à vie du Ministère de l'Éducation Nationale (<strong>DELF A1–B2 & DALF C1–C2</strong> par France Éducation International), les épreuves officielles de <strong>naturalisation et titre de séjour (B1/B2)</strong>, les tests informatisés de mobilité internationale (<strong>TCF IRN</strong>, <strong>TEF Canada / Québec</strong> par la Chambre de Commerce et d'Industrie de Paris IdF) et les diplômes professionnels pour adultes (<strong>DCL</strong>). Génération aléatoire et dynamique d'épreuves authentiques à chaque tentative !
-              </>
-            ) : isFinnish ? (
-              <>
-                Simulate real standardized language examinations (such as the official Finnish <strong>YKI (Yleinen kielitutkinto)</strong> National Certificate for citizenship and professional qualification). Dynamic random test generation ensures a brand new set of authentic questions on every attempt!
-              </>
-            ) : isPidgin ? (
-              <>
-                Standardized Computer-Based Testing (CBT) for Nigerian Pidgin aligned with the <strong>NERDC 4-Tier Language Framework</strong> and Nigerian Pidgin (West Africa) literature standards. Practice <strong>60 Questions in each distinct section</strong>, or undertake the comprehensive 180-Question Certification!
-              </>
-            ) : (
-              <>
-                Simulate authentic standardized language examinations testing reading comprehension, grammar structures, listening and situational responses.
-              </>
-            )}
-          </p>
 
           {/* User Attempt Status Badge */}
           <div className="cbt-learner-status-pill">
@@ -548,9 +481,8 @@ export default function CBTExamView() {
             <div className="level-control-header">
               <div className="control-title-box">
                 <Sparkles size={20} className="sparkle-icon" />
-                <h3>1. 选择标准中文测试等级 (GF 0025-2021 / HSK & HSKK)</h3>
+                <h3>选择标准中文测试等级 (GF 0025-2021 / HSK & HSKK)</h3>
               </div>
-              <span className="control-badge">教育部中外语言交流合作中心 (CLEC) 官方标准</span>
             </div>
 
             <div className="cbt-tier-selector-grid">
@@ -561,7 +493,6 @@ export default function CBTExamView() {
                 <div className="tier-tag badge-citizenship">初等一级至二级 / HSK 1-2 • 基础生存交际</div>
                 <h4>HSK 1-2 (初等中文水平测试)</h4>
                 <p className="tier-desc">考查汉语拼音声调、汉字认读与基础日常生活社交用语（自我介绍、数字时间、问路出行、超市购物与餐厅点餐）。</p>
-                <span className="tier-pool-stat">初等四技全测评 • 4科目覆盖 (80分钟)</span>
               </button>
 
               <button
@@ -571,7 +502,6 @@ export default function CBTExamView() {
                 <div className="tier-tag badge-mastery">中等三级至四级 / HSK 3-4 • 社会交际自理</div>
                 <h4>HSK 3-4 (中等中文水平测试)</h4>
                 <p className="tier-desc">考查较为复杂的社会生活会话、职场办公协调、处置式把字句、被字句与结构助词的地得运用（词汇量2,200–3,500词）。</p>
-                <span className="tier-pool-stat">留学工作核心标准 • 4科目覆盖 (105分钟)</span>
               </button>
 
               <button
@@ -581,7 +511,6 @@ export default function CBTExamView() {
                 <div className="tier-tag badge-c1">高等五级至六级 / HSK 5-6 • 学术与商务精通</div>
                 <h4>HSK 5-6 (高等中文水平测试)</h4>
                 <p className="tier-desc">考查宏观政经社论深度研读、新闻视听理解、抽象成语典故恰切表达与逻辑严密的学术小论文书写（词汇量5,400词以上）。</p>
-                <span className="tier-pool-stat">大学升学·涉外法律 • 4科目覆盖 (135分钟)</span>
               </button>
             </div>
 
@@ -589,7 +518,7 @@ export default function CBTExamView() {
             <div className="subtest-mode-selector-section">
               <div className="control-title-box">
                 <BookOpen size={20} className="sparkle-icon" />
-                <h3>2. 选择单项测试或全科目全真模拟考</h3>
+                <h3>选择单项测试或全科目全真模拟考</h3>
               </div>
 
               <div className="subtest-pills-row">
@@ -598,7 +527,7 @@ export default function CBTExamView() {
                   onClick={() => setSelectedSubtestFilter('all')}
                 >
                   <Sparkles size={16} />
-                  <span>🌟 全科目综合模考 (听力 + 阅读 + 书写 + HSKK口试)</span>
+                  <span>全科目综合模考 (听力 + 阅读 + 书写 + HSKK口试)</span>
                 </button>
 
                 <button
@@ -606,7 +535,7 @@ export default function CBTExamView() {
                   onClick={() => setSelectedSubtestFilter('reading')}
                 >
                   <BookOpen size={16} />
-                  <span>📖 阅读理解 ({selectedLevelKey === 'hsk5_6' ? '55分钟' : selectedLevelKey === 'hsk3_4' ? '45分钟' : '35分钟'})</span>
+                  <span>阅读理解 ({selectedLevelKey === 'hsk5_6' ? '55分钟' : selectedLevelKey === 'hsk3_4' ? '45分钟' : '35分钟'})</span>
                 </button>
 
                 <button
@@ -614,7 +543,7 @@ export default function CBTExamView() {
                   onClick={() => setSelectedSubtestFilter('writing')}
                 >
                   <PenTool size={16} />
-                  <span>✍️ 书写表达 ({selectedLevelKey === 'hsk5_6' ? '35分钟' : selectedLevelKey === 'hsk3_4' ? '25分钟' : '15分钟'})</span>
+                  <span>书写表达 ({selectedLevelKey === 'hsk5_6' ? '35分钟' : selectedLevelKey === 'hsk3_4' ? '25分钟' : '15分钟'})</span>
                 </button>
 
                 <button
@@ -622,7 +551,7 @@ export default function CBTExamView() {
                   onClick={() => setSelectedSubtestFilter('listening')}
                 >
                   <Headphones size={16} />
-                  <span>🎧 听力理解 ({selectedLevelKey === 'hsk5_6' ? '30分钟' : selectedLevelKey === 'hsk3_4' ? '25分钟' : '20分钟'})</span>
+                  <span>听力理解 ({selectedLevelKey === 'hsk5_6' ? '30分钟' : selectedLevelKey === 'hsk3_4' ? '25分钟' : '20分钟'})</span>
                 </button>
 
                 <button
@@ -630,7 +559,7 @@ export default function CBTExamView() {
                   onClick={() => setSelectedSubtestFilter('speaking')}
                 >
                   <Mic size={16} />
-                  <span>🗣️ HSKK口语实验室 ({selectedLevelKey === 'hsk5_6' ? '15分钟' : selectedLevelKey === 'hsk3_4' ? '10分钟' : '10分钟'})</span>
+                  <span>HSKK口语实验室 ({selectedLevelKey === 'hsk5_6' ? '15分钟' : selectedLevelKey === 'hsk3_4' ? '10分钟' : '10分钟'})</span>
                 </button>
               </div>
             </div>
@@ -638,7 +567,6 @@ export default function CBTExamView() {
             {/* Launch Banner Card */}
             <div className="cbt-launch-card">
               <div className="launch-left">
-                <span className="launch-sub-tag">智能CBT机考模考平台就绪</span>
                 <h3 className="launch-exam-title">
                   {mandarinExamPools[selectedLevelKey]?.title || "HSK 国际中文水平测试"}
                 </h3>
@@ -651,11 +579,6 @@ export default function CBTExamView() {
                     "HSKK口语实验室（听后复述・观点阐述・即兴学术演讲）"
                   }</strong>
                 </p>
-                <div className="launch-pills-row">
-                  <span className="launch-info-chip"><Shuffle size={14} /> 每次模考动态抽取100%全新试题</span>
-                  <span className="launch-info-chip"><ShieldCheck size={14} /> 教育部中外语言合作中心 (CLEC) 规范</span>
-                  {user && <span className="launch-info-chip"><UserCheck size={14} /> 已登录 ({user.displayName || user.email})</span>}
-                </div>
               </div>
 
               <div className="launch-right">
@@ -678,9 +601,8 @@ export default function CBTExamView() {
             <div className="level-control-header">
               <div className="control-title-box">
                 <Sparkles size={20} className="sparkle-icon" />
-                <h3>1. 受験レベルを選択 (JFスタンダード / JLPT 日本語能力試験)</h3>
+                <h3>受験レベルを選択 (JFスタンダード / JLPT 日本語能力試験)</h3>
               </div>
-              <span className="control-badge">国際交流基金 (JF) & 文部科学省 (MEXT) 基準</span>
             </div>
 
             <div className="cbt-tier-selector-grid">
@@ -691,7 +613,6 @@ export default function CBTExamView() {
                 <div className="tier-tag badge-citizenship">JF A1 / JLPT N5 • 基礎リテラシー</div>
                 <h4>JLPT N5 (基礎日本語能力)</h4>
                 <p className="tier-desc">ひらがな・カタカナ・基本漢字100字と初歩的な日常生活表現（教室・買い物・スケジュール）を判定する基礎級。</p>
-                <span className="tier-pool-stat">JLPT基準 • 4科目網羅 (115分)</span>
               </button>
 
               <button
@@ -701,7 +622,6 @@ export default function CBTExamView() {
                 <div className="tier-tag badge-mastery">JF B1 / JLPT N3 • 日常生活自立 & 就業</div>
                 <h4>JLPT N3 (中級日本語能力)</h4>
                 <p className="tier-desc">日常的な場面で使われる日本語をある程度理解し、職場や地域社会で円滑に行動できる自立レベル（漢字650字）。</p>
-                <span className="tier-pool-stat">特定技能・実務標準 • 4科目網羅 (160分)</span>
               </button>
 
               <button
@@ -711,7 +631,6 @@ export default function CBTExamView() {
                 <div className="tier-tag badge-c1">JF B2 / JLPT N2 • 学術 & ビジネス高度運用</div>
                 <h4>JLPT N2 (上級プレビジネス)</h4>
                 <p className="tier-desc">幅広い場面で使われる日本語を深く理解し、日本の大学・大学院進学や日系グローバル企業で通用する高度な読解・敬語運用（漢字1,000字）。</p>
-                <span className="tier-pool-stat">大学進学・高度人材 • 4科目網羅 (215分)</span>
               </button>
             </div>
 
@@ -719,7 +638,7 @@ export default function CBTExamView() {
             <div className="subtest-mode-selector-section">
               <div className="control-title-box">
                 <BookOpen size={20} className="sparkle-icon" />
-                <h3>2. 受験科目（単科・総合模試）を選択</h3>
+                <h3>受験科目（単科・総合模試）を選択</h3>
               </div>
 
               <div className="subtest-pills-row">
@@ -728,7 +647,7 @@ export default function CBTExamView() {
                   onClick={() => setSelectedSubtestFilter('all')}
                 >
                   <Sparkles size={16} />
-                  <span>🌟 全科目総合模擬試験 (4科目フルセッション)</span>
+                  <span>全科目総合模擬試験 (4科目フルセッション)</span>
                 </button>
 
                 <button
@@ -736,7 +655,7 @@ export default function CBTExamView() {
                   onClick={() => setSelectedSubtestFilter('reading')}
                 >
                   <BookOpen size={16} />
-                  <span>📖 読解・言語知識 ({selectedLevelKey === 'jlptN2' ? '105分' : selectedLevelKey === 'jlptN3' ? '70分' : '50分'})</span>
+                  <span>読解・言語知識 ({selectedLevelKey === 'jlptN2' ? '105分' : selectedLevelKey === 'jlptN3' ? '70分' : '50分'})</span>
                 </button>
 
                 <button
@@ -744,7 +663,7 @@ export default function CBTExamView() {
                   onClick={() => setSelectedSubtestFilter('writing')}
                 >
                   <PenTool size={16} />
-                  <span>✍️ 記述・作文表現 ({selectedLevelKey === 'jlptN2' ? '35分' : selectedLevelKey === 'jlptN3' ? '30分' : '20分'})</span>
+                  <span>記述・作文表現 ({selectedLevelKey === 'jlptN2' ? '35分' : selectedLevelKey === 'jlptN3' ? '30分' : '20分'})</span>
                 </button>
 
                 <button
@@ -752,7 +671,7 @@ export default function CBTExamView() {
                   onClick={() => setSelectedSubtestFilter('listening')}
                 >
                   <Headphones size={16} />
-                  <span>🎧 聴解 ({selectedLevelKey === 'jlptN2' ? '50分' : selectedLevelKey === 'jlptN3' ? '40分' : '30分'})</span>
+                  <span>聴解 ({selectedLevelKey === 'jlptN2' ? '50分' : selectedLevelKey === 'jlptN3' ? '40分' : '30分'})</span>
                 </button>
 
                 <button
@@ -760,7 +679,7 @@ export default function CBTExamView() {
                   onClick={() => setSelectedSubtestFilter('speaking')}
                 >
                   <Mic size={16} />
-                  <span>🗣️ 口頭表現・言語ラボ ({selectedLevelKey === 'jlptN2' ? '25分' : selectedLevelKey === 'jlptN3' ? '20分' : '15分'})</span>
+                  <span>口頭表現・言語ラボ ({selectedLevelKey === 'jlptN2' ? '25分' : selectedLevelKey === 'jlptN3' ? '20分' : '15分'})</span>
                 </button>
               </div>
             </div>
@@ -768,7 +687,6 @@ export default function CBTExamView() {
             {/* Launch Banner Card */}
             <div className="cbt-launch-card">
               <div className="launch-left">
-                <span className="launch-sub-tag">デジタルCBT試験プラットフォーム準備完了</span>
                 <h3 className="launch-exam-title">
                   {japaneseExamPools[selectedLevelKey]?.title || "JLPT 日本語能力試験"}
                 </h3>
@@ -781,11 +699,6 @@ export default function CBTExamView() {
                     "口頭表現・発話ラボ（面接シミュレーション・プレゼンテーション・意見開陳）"
                   }</strong>
                 </p>
-                <div className="launch-pills-row">
-                  <span className="launch-info-chip"><Shuffle size={14} /> 毎回100%完全新規問題抽出</span>
-                  <span className="launch-info-chip"><ShieldCheck size={14} /> 国際交流基金 & MEXT公式準拠</span>
-                  {user && <span className="launch-info-chip"><UserCheck size={14} /> ログイン中 ({user.displayName || user.email})</span>}
-                </div>
               </div>
 
               <div className="launch-right">
@@ -808,9 +721,8 @@ export default function CBTExamView() {
             <div className="level-control-header">
               <div className="control-title-box">
                 <Sparkles size={20} className="sparkle-icon" />
-                <h3>1. Välj officiell svensk examensnivå (Skolverket / UHR)</h3>
+                <h3>Välj officiell svensk examensnivå (Skolverket / UHR)</h3>
               </div>
-              <span className="control-badge">SeQF / Skolverket & Stockholms Universitet</span>
             </div>
 
             <div className="cbt-tier-selector-grid">
@@ -821,7 +733,6 @@ export default function CBTExamView() {
                 <div className="tier-tag badge-citizenship">SeQF 3 / CEFR B1 • Uppehållstillstånd & Arbete</div>
                 <h4>SFI Kurs D (Nationellt prov)</h4>
                 <p className="tier-desc">Nationellt prov i Svenska för invandrare. Standardkrav för permanent uppehållstillstånd, medborgarskap och yrkesutbildningar.</p>
-                <span className="tier-pool-stat">Skolverket Standard • 4 Delprov</span>
               </button>
 
               <button
@@ -831,7 +742,6 @@ export default function CBTExamView() {
                 <div className="tier-tag badge-mastery">SeQF 6 / CEFR C1 • Högskola & Legitimation</div>
                 <h4>Tisus (Test i svenska för universitetsstudier)</h4>
                 <p className="tier-desc">Akademisk behörighetsexamen administrerad av Stockholms universitet för universitetsantagning och Socialstyrelsens legitimation.</p>
-                <span className="tier-pool-stat">Stockholms Universitet & Socialstyrelsen</span>
               </button>
             </div>
 
@@ -839,7 +749,7 @@ export default function CBTExamView() {
             <div className="subtest-mode-selector-section">
               <div className="control-title-box">
                 <BookOpen size={20} className="sparkle-icon" />
-                <h3>2. Välj delprov eller fullständig provsimulering</h3>
+                <h3>Välj delprov eller fullständig provsimulering</h3>
               </div>
 
               <div className="subtest-pills-row">
@@ -848,7 +758,7 @@ export default function CBTExamView() {
                   onClick={() => setSelectedSubtestFilter('all')}
                 >
                   <Sparkles size={16} />
-                  <span>🌟 Fullständig provsimulering (4 delprov)</span>
+                  <span>Fullständig provsimulering (4 delprov)</span>
                 </button>
 
                 <button
@@ -856,7 +766,7 @@ export default function CBTExamView() {
                   onClick={() => setSelectedSubtestFilter('reading')}
                 >
                   <BookOpen size={16} />
-                  <span>📖 Delprov Läsa / Läsförståelse ({selectedLevelKey === 'tisusC1' ? '75 min' : '45 min'})</span>
+                  <span>Delprov Läsa / Läsförståelse ({selectedLevelKey === 'tisusC1' ? '75 min' : '45 min'})</span>
                 </button>
 
                 <button
@@ -864,7 +774,7 @@ export default function CBTExamView() {
                   onClick={() => setSelectedSubtestFilter('writing')}
                 >
                   <PenTool size={16} />
-                  <span>✍️ Delprov Skriva ({selectedLevelKey === 'tisusC1' ? '150 min' : '50 min'})</span>
+                  <span>Delprov Skriva ({selectedLevelKey === 'tisusC1' ? '150 min' : '50 min'})</span>
                 </button>
 
                 <button
@@ -872,7 +782,7 @@ export default function CBTExamView() {
                   onClick={() => setSelectedSubtestFilter('listening')}
                 >
                   <Headphones size={16} />
-                  <span>🎧 Delprov Höra / Hörförståelse ({selectedLevelKey === 'tisusC1' ? '40 min' : '30 min'})</span>
+                  <span>Delprov Höra / Hörförståelse ({selectedLevelKey === 'tisusC1' ? '40 min' : '30 min'})</span>
                 </button>
 
                 <button
@@ -880,7 +790,7 @@ export default function CBTExamView() {
                   onClick={() => setSelectedSubtestFilter('speaking')}
                 >
                   <Mic size={16} />
-                  <span>🗣️ Delprov Tala / Språklaboratorium ({selectedLevelKey === 'tisusC1' ? '30 min' : '15 min'})</span>
+                  <span>Delprov Tala / Språklaboratorium ({selectedLevelKey === 'tisusC1' ? '30 min' : '15 min'})</span>
                 </button>
               </div>
             </div>
@@ -888,7 +798,6 @@ export default function CBTExamView() {
             {/* Launch Banner Card */}
             <div className="cbt-launch-card">
               <div className="launch-left">
-                <span className="launch-sub-tag">Digital provplattform redo</span>
                 <h3 className="launch-exam-title">
                   {swedishExamPools[selectedLevelKey]?.title || "Skolverket SFI Kurs D"}
                 </h3>
@@ -901,11 +810,6 @@ export default function CBTExamView() {
                     "Delprov Tala i språklaboratoriet (Muntlig interaktion & anförande)"
                   }</strong>
                 </p>
-                <div className="launch-pills-row">
-                  <span className="launch-info-chip"><Shuffle size={14} /> 100% Unika uppgifter vid varje försök</span>
-                  <span className="launch-info-chip"><ShieldCheck size={14} /> Skolverket & Tisus Standard</span>
-                  {user && <span className="launch-info-chip"><UserCheck size={14} /> Inloggad som ({user.displayName || user.email})</span>}
-                </div>
               </div>
 
               <div className="launch-right">
@@ -928,9 +832,8 @@ export default function CBTExamView() {
             <div className="level-control-header">
               <div className="control-title-box">
                 <Sparkles size={20} className="sparkle-icon" />
-                <h3>1. Selecione o Exame Oficial de Certificação (CAPLE / IEFP)</h3>
+                <h3>Selecione o Exame Oficial de Certificação (CAPLE / IEFP)</h3>
               </div>
-              <span className="control-badge">Normas Oficiais QECR • CAPLE / Universidade de Lisboa</span>
             </div>
 
             <div className="cbt-tier-selector-grid">
@@ -941,7 +844,6 @@ export default function CBTExamView() {
                 <div className="tier-tag badge-citizenship">QECR A2 • Nacionalidade & Residência</div>
                 <h4>CAPLE CIPLE (A2)</h4>
                 <p className="tier-desc">Certificado Inicial de Português Língua Estrangeira: Exame oficial exigido pelo Ministério da Justiça para a Nacionalidade Portuguesa e Visto Permanente.</p>
-                <span className="tier-pool-stat">Requisito Oficial de Cidadania Portuguesa</span>
               </button>
             </div>
 
@@ -949,7 +851,7 @@ export default function CBTExamView() {
             <div className="subtest-mode-selector-section">
               <div className="control-title-box">
                 <BookOpen size={20} className="sparkle-icon" />
-                <h3>2. Escolha uma Componente Específica ou a Simulação Completa</h3>
+                <h3>Escolha uma Componente Específica ou a Simulação Completa</h3>
               </div>
 
               <div className="subtest-pills-row">
@@ -958,7 +860,7 @@ export default function CBTExamView() {
                   onClick={() => setSelectedSubtestFilter('all')}
                 >
                   <Sparkles size={16} />
-                  <span>🌟 Simulação Oficial Completa (4 Componentes • 120 min)</span>
+                  <span>Simulação Oficial Completa (4 Componentes • 120 min)</span>
                 </button>
 
                 <button
@@ -966,7 +868,7 @@ export default function CBTExamView() {
                   onClick={() => setSelectedSubtestFilter('reading')}
                 >
                   <BookOpen size={16} />
-                  <span>📖 Compreensão da Leitura (45 min)</span>
+                  <span>Compreensão da Leitura (45 min)</span>
                 </button>
 
                 <button
@@ -974,7 +876,7 @@ export default function CBTExamView() {
                   onClick={() => setSelectedSubtestFilter('writing')}
                 >
                   <PenTool size={16} />
-                  <span>✍️ Produção Escrita (45 min)</span>
+                  <span>Produção Escrita (45 min)</span>
                 </button>
 
                 <button
@@ -982,7 +884,7 @@ export default function CBTExamView() {
                   onClick={() => setSelectedSubtestFilter('listening')}
                 >
                   <Headphones size={16} />
-                  <span>🎧 Compreensão do Oral (30 min)</span>
+                  <span>Compreensão do Oral (30 min)</span>
                 </button>
 
                 <button
@@ -990,7 +892,7 @@ export default function CBTExamView() {
                   onClick={() => setSelectedSubtestFilter('speaking')}
                 >
                   <Mic size={16} />
-                  <span>🗣️ Expressão Oral (Laboratório de Voz • 15 min)</span>
+                  <span>Expressão Oral (Laboratório de Voz • 15 min)</span>
                 </button>
               </div>
             </div>
@@ -998,7 +900,6 @@ export default function CBTExamView() {
             {/* Launch Banner Card */}
             <div className="cbt-launch-card">
               <div className="launch-left">
-                <span className="launch-sub-tag">Gerador Dinâmico CAPLE CIPLE Pronto</span>
                 <h3 className="launch-exam-title">
                   {portugueseExamPools[selectedLevelKey]?.title || "CAPLE CIPLE (A2 • Nacionalidade Portuguesa)"}
                 </h3>
@@ -1011,11 +912,6 @@ export default function CBTExamView() {
                     "Expressão Oral no Laboratório (Diálogo com examinador e monólogo)"
                   }</strong>
                 </p>
-                <div className="launch-pills-row">
-                  <span className="launch-info-chip"><Shuffle size={14} /> Conjunto 100% Inédito a Cada Tentativa</span>
-                  <span className="launch-info-chip"><ShieldCheck size={14} /> Padrão Oficial CAPLE / Universidade de Lisboa</span>
-                  {user && <span className="launch-info-chip"><UserCheck size={14} /> Conta Ativa ({user.displayName || user.email})</span>}
-                </div>
               </div>
 
               <div className="launch-right">
@@ -1038,9 +934,8 @@ export default function CBTExamView() {
             <div className="level-control-header">
               <div className="control-title-box">
                 <Sparkles size={20} className="sparkle-icon" />
-                <h3>1. Offizielles Prüfungsformat auswählen (BAMF / Goethe-Institut)</h3>
+                <h3>Offizielles Prüfungsformat auswählen (BAMF / Goethe-Institut)</h3>
               </div>
-              <span className="control-badge">BAMF Rahmencurriculum • GER A2–B1</span>
             </div>
 
             <div className="cbt-tier-selector-grid">
@@ -1051,7 +946,6 @@ export default function CBTExamView() {
                 <div className="tier-tag badge-citizenship">BAMF DTZ • Staatsbürgerschaft & Niederlassung</div>
                 <h4>Deutsch-Test für Zuwanderer (A2–B1)</h4>
                 <p className="tier-desc">Gesetzlich vorgeschriebene Abschlussprüfung für den Integrationskurs, Einbürgerung und unbefristete Niederlassungserlaubnis.</p>
-                <span className="tier-pool-stat">BAMF / telc / Goethe-Zertifikat Standard</span>
               </button>
             </div>
 
@@ -1059,7 +953,7 @@ export default function CBTExamView() {
             <div className="subtest-mode-selector-section">
               <div className="control-title-box">
                 <BookOpen size={20} className="sparkle-icon" />
-                <h3>2. Prüfungsteil wählen oder Gesamtsimulation starten</h3>
+                <h3>Prüfungsteil wählen oder Gesamtsimulation starten</h3>
               </div>
 
               <div className="subtest-pills-row">
@@ -1068,7 +962,7 @@ export default function CBTExamView() {
                   onClick={() => setSelectedSubtestFilter('all')}
                 >
                   <Sparkles size={16} />
-                  <span>🌟 Offizielle Gesamtsimulation (4 Prüfungsteile • 116 Min)</span>
+                  <span>Offizielle Gesamtsimulation (4 Prüfungsteile • 116 Min)</span>
                 </button>
 
                 <button
@@ -1076,7 +970,7 @@ export default function CBTExamView() {
                   onClick={() => setSelectedSubtestFilter('reading')}
                 >
                   <BookOpen size={16} />
-                  <span>📖 Leseverstehen (Behörden, Anzeigen, Briefe • 45 Min)</span>
+                  <span>Leseverstehen (Behörden, Anzeigen, Briefe • 45 Min)</span>
                 </button>
 
                 <button
@@ -1084,7 +978,7 @@ export default function CBTExamView() {
                   onClick={() => setSelectedSubtestFilter('writing')}
                 >
                   <PenTool size={16} />
-                  <span>✍️ Schriftlicher Ausdruck (Formelle Behördenbriefe • 30 Min)</span>
+                  <span>Schriftlicher Ausdruck (Formelle Behördenbriefe • 30 Min)</span>
                 </button>
 
                 <button
@@ -1092,7 +986,7 @@ export default function CBTExamView() {
                   onClick={() => setSelectedSubtestFilter('listening')}
                 >
                   <Headphones size={16} />
-                  <span>🎧 Hörverstehen (Durchsagen & Telefonate • 25 Min)</span>
+                  <span>Hörverstehen (Durchsagen & Telefonate • 25 Min)</span>
                 </button>
 
                 <button
@@ -1100,7 +994,7 @@ export default function CBTExamView() {
                   onClick={() => setSelectedSubtestFilter('speaking')}
                 >
                   <Mic size={16} />
-                  <span>🗣️ Mündliche Prüfung (Sprachlabor • 16 Min)</span>
+                  <span>Mündliche Prüfung (Sprachlabor • 16 Min)</span>
                 </button>
               </div>
             </div>
@@ -1108,7 +1002,6 @@ export default function CBTExamView() {
             {/* Launch Banner Card */}
             <div className="cbt-launch-card">
               <div className="launch-left">
-                <span className="launch-sub-tag">BAMF DTZ Prüfungsgenerator Bereit</span>
                 <h3 className="launch-exam-title">
                   {germanExamPools[selectedLevelKey]?.title || "BAMF Deutsch-Test für Zuwanderer (DTZ A2–B1)"}
                 </h3>
@@ -1121,11 +1014,6 @@ export default function CBTExamView() {
                     "Mündliche Prüfung im Sprachlabor (Paardialog & Bildpräsentation)"
                   }</strong>
                 </p>
-                <div className="launch-pills-row">
-                  <span className="launch-info-chip"><Shuffle size={14} /> 100% Neue Aufgaben bei jedem Versuch</span>
-                  <span className="launch-info-chip"><ShieldCheck size={14} /> BAMF & Goethe-Institut Standard</span>
-                  {user && <span className="launch-info-chip"><UserCheck size={14} /> Angemeldet ({user.displayName || user.email})</span>}
-                </div>
               </div>
 
               <div className="launch-right">
@@ -1148,9 +1036,8 @@ export default function CBTExamView() {
             <div className="level-control-header">
               <div className="control-title-box">
                 <Sparkles size={20} className="sparkle-icon" />
-                <h3>1. Seleccione el Nivel o Diploma Oficial (Instituto Cervantes)</h3>
+                <h3>Seleccione el Nivel o Diploma Oficial (Instituto Cervantes)</h3>
               </div>
-              <span className="control-badge">Normas Oficiales MCER / DELE / SIELE</span>
             </div>
 
             <div className="cbt-tier-selector-grid">
@@ -1161,7 +1048,6 @@ export default function CBTExamView() {
                 <div className="tier-tag">MCER A1–A2 • Inicial</div>
                 <h4>DELE A1–A2</h4>
                 <p className="tier-desc">Usuario Básico: Situaciones de supervivencia cotidiana, direcciones, compras, formularios y notas breves.</p>
-                <span className="tier-pool-stat">Acceso & Plataforma</span>
               </button>
 
               <button
@@ -1171,7 +1057,6 @@ export default function CBTExamView() {
                 <div className="tier-tag badge-citizenship">MCER B1–B2 • Ciudadanía & Empleo</div>
                 <h4>DELE B1–B2</h4>
                 <p className="tier-desc">Usuario Independiente: Exigido para la Nacionalidad Española por Residencia y habilitación profesional.</p>
-                <span className="tier-pool-stat">Requisito Oficial Nacionalidad</span>
               </button>
 
               <button
@@ -1181,7 +1066,6 @@ export default function CBTExamView() {
                 <div className="tier-tag badge-mastery">MCER C1–C2 • Superior & Académico</div>
                 <h4>DELE / SIELE C1–C2</h4>
                 <p className="tier-desc">Usuario Competente: Dominio operativo eficaz y maestría para universidades, oposiciones y ámbito jurídico.</p>
-                <span className="tier-pool-stat">Elocuencia & Maestría Total</span>
               </button>
             </div>
 
@@ -1189,7 +1073,7 @@ export default function CBTExamView() {
             <div className="subtest-mode-selector-section">
               <div className="control-title-box">
                 <BookOpen size={20} className="sparkle-icon" />
-                <h3>2. Elija una Subprueba Específica o la Simulación Completa</h3>
+                <h3>Elija una Subprueba Específica o la Simulación Completa</h3>
               </div>
 
               <div className="subtest-pills-row">
@@ -1198,7 +1082,7 @@ export default function CBTExamView() {
                   onClick={() => setSelectedSubtestFilter('all')}
                 >
                   <Sparkles size={16} />
-                  <span>🌟 Simulación Oficial Completa (4 Pruebas • 175 min)</span>
+                  <span>Simulación Oficial Completa (4 Pruebas • 175 min)</span>
                 </button>
 
                 <button
@@ -1206,7 +1090,7 @@ export default function CBTExamView() {
                   onClick={() => setSelectedSubtestFilter('reading')}
                 >
                   <BookOpen size={16} />
-                  <span>📖 Comprensión de lectura (60 min)</span>
+                  <span>Comprensión de lectura (60 min)</span>
                 </button>
 
                 <button
@@ -1214,7 +1098,7 @@ export default function CBTExamView() {
                   onClick={() => setSelectedSubtestFilter('writing')}
                 >
                   <PenTool size={16} />
-                  <span>✍️ Expresión e interacción escritas (60 min)</span>
+                  <span>Expresión e interacción escritas (60 min)</span>
                 </button>
 
                 <button
@@ -1222,7 +1106,7 @@ export default function CBTExamView() {
                   onClick={() => setSelectedSubtestFilter('listening')}
                 >
                   <Headphones size={16} />
-                  <span>🎧 Comprensión auditiva (35 min)</span>
+                  <span>Comprensión auditiva (35 min)</span>
                 </button>
 
                 <button
@@ -1230,7 +1114,7 @@ export default function CBTExamView() {
                   onClick={() => setSelectedSubtestFilter('speaking')}
                 >
                   <Mic size={16} />
-                  <span>🗣️ Expresión e interacción orales (Lab • 20 min)</span>
+                  <span>Expresión e interacción orales (Lab • 20 min)</span>
                 </button>
               </div>
             </div>
@@ -1238,7 +1122,6 @@ export default function CBTExamView() {
             {/* Launch Banner Card */}
             <div className="cbt-launch-card">
               <div className="launch-left">
-                <span className="launch-sub-tag">Generador Dinámico DELE / SIELE Listo</span>
                 <h3 className="launch-exam-title">
                   {spanishExamPools[selectedLevelKey]?.title}
                 </h3>
@@ -1251,11 +1134,6 @@ export default function CBTExamView() {
                     "Expresión oral interactiva (Diálogos simulados + Monólogo)"
                   }</strong>
                 </p>
-                <div className="launch-pills-row">
-                  <span className="launch-info-chip"><Shuffle size={14} /> Conjunto 100% Nuevo en Cada Intento</span>
-                  <span className="launch-info-chip"><ShieldCheck size={14} /> Estándares Oficiales Instituto Cervantes</span>
-                  {user && <span className="launch-info-chip"><UserCheck size={14} /> Historial Activo ({user.displayName || user.email})</span>}
-                </div>
               </div>
 
               <div className="launch-right">
@@ -1278,9 +1156,8 @@ export default function CBTExamView() {
             <div className="level-control-header">
               <div className="control-title-box">
                 <Sparkles size={20} className="sparkle-icon" />
-                <h3>1. Choisissez l'Échelon ou le Type d'Examen Officiel</h3>
+                <h3>Choisissez l'Échelon ou le Type d'Examen Officiel</h3>
               </div>
-              <span className="control-badge">Normes Officielles CECR / France Éducation / CCI</span>
             </div>
 
             <div className="cbt-tier-selector-grid">
@@ -1291,7 +1168,6 @@ export default function CBTExamView() {
                 <div className="tier-tag">CECR A1–A2 • Survie</div>
                 <h4>DELF A1–A2</h4>
                 <p className="tier-desc">Utilisateur Élémentaire : Échanges quotidiens, transports, achats, formulaires & expressions familières.</p>
-                <span className="tier-pool-stat">France Éducation International</span>
               </button>
 
               <button
@@ -1301,7 +1177,6 @@ export default function CBTExamView() {
                 <div className="tier-tag badge-citizenship">CECR B1–B2 • Nationalité & Séjour</div>
                 <h4>DELF B1–B2</h4>
                 <p className="tier-desc">Utilisateur Indépendant : Exigé pour la nationalité française et carte de résident. Articles de presse, réclamations & débats.</p>
-                <span className="tier-pool-stat">Obligatoire Naturalisation Française</span>
               </button>
 
               <button
@@ -1311,7 +1186,6 @@ export default function CBTExamView() {
                 <div className="tier-tag badge-mastery">CECR C1–C2 • Supérieur & Recherche</div>
                 <h4>DALF C1–C2</h4>
                 <p className="tier-desc">Utilisateur Expérimenté : Diplôme Approfondi pour universités, doctorats, synthèses académiques et éloquence critique.</p>
-                <span className="tier-pool-stat">Autonomie & Maîtrise Complète</span>
               </button>
 
               <button
@@ -1321,7 +1195,6 @@ export default function CBTExamView() {
                 <div className="tier-tag tier-tag-pro">CECR A1–C2 • Mobilité & Pro</div>
                 <h4>TCF • TEF • DCL</h4>
                 <p className="tier-desc">Tests d'Évaluation & Professionnel : TCF IRN, TEF Canada / Québec (CCI Paris) et DCL Affaires pour adultes.</p>
-                <span className="tier-pool-stat">Placement & Emploi en Entreprise</span>
               </button>
             </div>
 
@@ -1329,7 +1202,7 @@ export default function CBTExamView() {
             <div className="subtest-mode-selector-section">
               <div className="control-title-box">
                 <BookOpen size={20} className="sparkle-icon" />
-                <h3>2. Choisissez une Compétence Ciblée ou la Simulation Complète</h3>
+                <h3>Choisissez une Compétence Ciblée ou la Simulation Complète</h3>
               </div>
 
               <div className="subtest-pills-row">
@@ -1338,7 +1211,7 @@ export default function CBTExamView() {
                   onClick={() => setSelectedSubtestFilter('all')}
                 >
                   <Sparkles size={16} />
-                  <span>🌟 Simulation Complète (4 Épreuves • 175 min)</span>
+                  <span>Simulation Complète (4 Épreuves • 175 min)</span>
                 </button>
 
                 <button
@@ -1346,7 +1219,7 @@ export default function CBTExamView() {
                   onClick={() => setSelectedSubtestFilter('reading')}
                 >
                   <BookOpen size={16} />
-                  <span>📖 Compréhension des écrits (60 min)</span>
+                  <span>Compréhension des écrits (60 min)</span>
                 </button>
 
                 <button
@@ -1354,7 +1227,7 @@ export default function CBTExamView() {
                   onClick={() => setSelectedSubtestFilter('writing')}
                 >
                   <PenTool size={16} />
-                  <span>✍️ Production écrite (60 min)</span>
+                  <span>Production écrite (60 min)</span>
                 </button>
 
                 <button
@@ -1362,7 +1235,7 @@ export default function CBTExamView() {
                   onClick={() => setSelectedSubtestFilter('listening')}
                 >
                   <Headphones size={16} />
-                  <span>🎧 Compréhension de l'oral (35 min)</span>
+                  <span>Compréhension de l'oral (35 min)</span>
                 </button>
 
                 <button
@@ -1370,7 +1243,7 @@ export default function CBTExamView() {
                   onClick={() => setSelectedSubtestFilter('speaking')}
                 >
                   <Mic size={16} />
-                  <span>🗣️ Production orale (Lab Audio • 20 min)</span>
+                  <span>Production orale (Lab Audio • 20 min)</span>
                 </button>
               </div>
             </div>
@@ -1378,7 +1251,6 @@ export default function CBTExamView() {
             {/* Launch Banner Card */}
             <div className="cbt-launch-card">
               <div className="launch-left">
-                <span className="launch-sub-tag">Générateur Aléatoire CRT Prêt</span>
                 <h3 className="launch-exam-title">
                   {frenchExamPools[selectedLevelKey]?.title}
                 </h3>
@@ -1391,11 +1263,6 @@ export default function CBTExamView() {
                     "Production orale en Laboratoire Audio"
                   }</strong>
                 </p>
-                <div className="launch-pills-row">
-                  <span className="launch-info-chip"><Shuffle size={14} /> Questions Inédites à Chaque Tentative</span>
-                  <span className="launch-info-chip"><ShieldCheck size={14} /> Normes France Éducation International</span>
-                  {user && <span className="launch-info-chip"><UserCheck size={14} /> Compte Actif ({user.displayName || user.email})</span>}
-                </div>
               </div>
 
               <div className="launch-right">
@@ -1418,9 +1285,8 @@ export default function CBTExamView() {
             <div className="level-control-header">
               <div className="control-title-box">
                 <Sparkles size={20} className="sparkle-icon" />
-                <h3>1. Select Examination Tier</h3>
+                <h3>Select Examination Tier</h3>
               </div>
-              <span className="control-badge">Official CEFR Proficiency Scales</span>
             </div>
 
             <div className="cbt-tier-selector-grid">
@@ -1431,7 +1297,6 @@ export default function CBTExamView() {
                 <div className="tier-tag">CEFR A1–A2</div>
                 <h4>YKI Perustaso</h4>
                 <p className="tier-desc">Beginner Survival Exam: Daily errands, shopping, local transport & family.</p>
-                <span className="tier-pool-stat">30 items in each subtest pool (120 total)</span>
               </button>
 
               <button
@@ -1441,7 +1306,6 @@ export default function CBTExamView() {
                 <div className="tier-tag badge-citizenship">CEFR B1–B2 • Citizenship</div>
                 <h4>YKI Keskitaso</h4>
                 <p className="tier-desc">Finnish Citizenship & Workplace Exam: Complaints, formal emails, news & opinions.</p>
-                <span className="tier-pool-stat">30 items in each subtest pool (120 total)</span>
               </button>
 
               <button
@@ -1451,7 +1315,6 @@ export default function CBTExamView() {
                 <div className="tier-tag badge-mastery">CEFR C1–C2 • Academic</div>
                 <h4>YKI Ylintaso</h4>
                 <p className="tier-desc">Academic & Literary Mastery: Jurisprudence, philosophy, policy & speeches.</p>
-                <span className="tier-pool-stat">30 items in each subtest pool (120 total)</span>
               </button>
             </div>
 
@@ -1459,7 +1322,7 @@ export default function CBTExamView() {
             <div className="subtest-mode-selector-section">
               <div className="control-title-box">
                 <BookOpen size={20} className="sparkle-icon" />
-                <h3>2. Choose Subtest or Full 4-Subtest Simulation</h3>
+                <h3>Choose Subtest or Full 4-Subtest Simulation</h3>
               </div>
 
               <div className="subtest-pills-row">
@@ -1468,7 +1331,7 @@ export default function CBTExamView() {
                   onClick={() => setSelectedSubtestFilter('all')}
                 >
                   <Sparkles size={16} />
-                  <span>🌟 Full 4-Subtest Simulation (19 Tasks • 180 min)</span>
+                  <span>Full 4-Subtest Simulation (19 Tasks • 180 min)</span>
                 </button>
 
                 <button
@@ -1476,7 +1339,7 @@ export default function CBTExamView() {
                   onClick={() => setSelectedSubtestFilter('reading')}
                 >
                   <BookOpen size={16} />
-                  <span>📖 Reading Only (6 Texts • 60 min)</span>
+                  <span>Reading Only (6 Texts • 60 min)</span>
                 </button>
 
                 <button
@@ -1484,7 +1347,7 @@ export default function CBTExamView() {
                   onClick={() => setSelectedSubtestFilter('writing')}
                 >
                   <PenTool size={16} />
-                  <span>✍️ Writing Only (3 Tasks • 55 min)</span>
+                  <span>Writing Only (3 Tasks • 55 min)</span>
                 </button>
 
                 <button
@@ -1492,7 +1355,7 @@ export default function CBTExamView() {
                   onClick={() => setSelectedSubtestFilter('listening')}
                 >
                   <Headphones size={16} />
-                  <span>🎧 Listening Only (6 Tracks • 40 min)</span>
+                  <span>Listening Only (6 Tracks • 40 min)</span>
                 </button>
 
                 <button
@@ -1500,7 +1363,7 @@ export default function CBTExamView() {
                   onClick={() => setSelectedSubtestFilter('speaking')}
                 >
                   <Mic size={16} />
-                  <span>🗣️ Speaking Only (4 Tasks • 25 min)</span>
+                  <span>Speaking Only (4 Tasks • 25 min)</span>
                 </button>
               </div>
             </div>
@@ -1508,7 +1371,6 @@ export default function CBTExamView() {
             {/* Launch Banner Card */}
             <div className="cbt-launch-card">
               <div className="launch-left">
-                <span className="launch-sub-tag">Randomized Exam Generator Ready</span>
                 <h3 className="launch-exam-title">
                   {examPools[selectedLevelKey]?.title}
                 </h3>
@@ -1521,11 +1383,6 @@ export default function CBTExamView() {
                     "Speaking Language Lab (3 Dialogues + 1 Monologue)"
                   }</strong>
                 </p>
-                <div className="launch-pills-row">
-                  <span className="launch-info-chip"><Shuffle size={14} /> Fresh Unseen Set on Every Attempt</span>
-                  <span className="launch-info-chip"><ShieldCheck size={14} /> Official Finnish National Standards</span>
-                  {user && <span className="launch-info-chip"><UserCheck size={14} /> Account Active ({user.displayName || user.email})</span>}
-                </div>
               </div>
 
               <div className="launch-right">
@@ -1552,9 +1409,8 @@ export default function CBTExamView() {
               <div className="level-control-header">
                 <div className="control-title-box">
                   <Sparkles size={20} className="sparkle-icon" />
-                  <h3>1. Select Examination Tier</h3>
+                  <h3>Select Examination Tier</h3>
                 </div>
-                <span className="control-badge">NERDC Nigerian Pidgin Curriculum Standard</span>
               </div>
 
               <div className="cbt-tier-selector-grid">
@@ -1568,7 +1424,6 @@ export default function CBTExamView() {
                   <div className="tier-tag">NERDC Levels 1–2 • Foundational & Street Smart</div>
                   <h4>Foundational Standard (Levels 1–2)</h4>
                   <p className="tier-desc">Phonology & Sound Shifts (ting, dem, ouse), 7-Pronoun Grid (Una, Im, -am), and Serial Verb Aspect.</p>
-                  <span className="tier-pool-stat">3 Sections • 60 Questions Each (180 Total)</span>
                 </button>
 
                 <button
@@ -1581,7 +1436,6 @@ export default function CBTExamView() {
                   <div className="tier-tag badge-citizenship">NERDC Levels 3–4 • Senior Bro/Sis & Oracy</div>
                   <h4>Advanced Standard (Levels 3–4)</h4>
                   <p className="tier-desc">Front-Focus Clefting (Na dem...), Conditionals (Sote/Make), and Oral Literature, Proverbs & Satire.</p>
-                  <span className="tier-pool-stat">3 Sections • 60 Questions Each (180 Total)</span>
                 </button>
               </div>
 
@@ -1589,7 +1443,7 @@ export default function CBTExamView() {
               <div className="subtest-mode-selector-section">
                 <div className="control-title-box">
                   <BookOpen size={20} className="sparkle-icon" />
-                  <h3>2. Select Exam Section or Full Certification Test</h3>
+                  <h3>Select Exam Section or Full Certification Test</h3>
                 </div>
 
                 <div className="subtest-pills-row">
@@ -1598,7 +1452,7 @@ export default function CBTExamView() {
                     onClick={() => setSelectedSubtestFilter('all')}
                   >
                     <Sparkles size={16} />
-                    <span>🌟 Full Certification (All 3 Sections • 60 Mins)</span>
+                    <span>Full Certification (All 3 Sections • 60 Mins)</span>
                   </button>
 
                   {availableSections.map((secName, idx) => {
@@ -1621,7 +1475,6 @@ export default function CBTExamView() {
               {/* Launch Banner Card */}
               <div className="cbt-launch-card">
                 <div className="launch-left">
-                  <span className="launch-sub-tag">NERDC Standard CBT Exam Ready</span>
                   <h3 className="launch-exam-title">
                     {activePidginExam.title}
                   </h3>
@@ -1632,11 +1485,6 @@ export default function CBTExamView() {
                         : `Section: ${selectedSubtestFilter} (30 Fresh Questions • 35 min)`
                     }</strong>
                   </p>
-                  <div className="launch-pills-row">
-                    <span className="launch-info-chip"><ShieldCheck size={14} /> NERDC 4-Tier Language Standard</span>
-                    <span className="launch-info-chip"><BookOpen size={14} /> Nigerian Pidgin (West Africa) Orthography</span>
-                    <span className="launch-info-chip"><Shuffle size={14} /> Brand New Set on Every Attempt</span>
-                  </div>
                 </div>
 
                 <div className="launch-right">
@@ -1665,7 +1513,6 @@ export default function CBTExamView() {
                   <Sparkles size={20} className="sparkle-icon" />
                   <h3>Select Standardized Exam</h3>
                 </div>
-                <span className="control-badge">{langData.name} Assessment Bank</span>
               </div>
 
               <div className="cbt-tier-selector-grid">
@@ -1678,14 +1525,12 @@ export default function CBTExamView() {
                     <div className="tier-tag">{exam.level || 'Standard Level'}</div>
                     <h4>{exam.title}</h4>
                     <p className="tier-desc">{exam.description}</p>
-                    <span className="tier-pool-stat">{exam.questions.length} Questions • {exam.timeLimitMinutes || 25} Mins</span>
                   </button>
                 ))}
               </div>
 
               <div className="cbt-launch-card">
                 <div className="launch-left">
-                  <span className="launch-sub-tag">Standardized Exam Ready</span>
                   <h3 className="launch-exam-title">
                     {activeExam?.title}
                   </h3>
@@ -1708,8 +1553,8 @@ export default function CBTExamView() {
         })()}
 
         {/* Official Examination Structure & Subtests Overview */}
-        <div className="cbt-subtests-overview-card">
-          <div className="instructions-header">
+        <details className="cbt-subtests-overview-card cbt-info-details">
+          <summary className="instructions-header">
             <BookOpen size={22} className="inst-icon" />
             <h3>
               {isMandarin
@@ -1730,7 +1575,50 @@ export default function CBTExamView() {
                     ? "NERDC Nigerian Pidgin 6-Section CBT Structure"
                     : "Official Examination Structure"}
             </h3>
-          </div>
+          </summary>
+          <p className="cbt-hero-subtitle cbt-about-text">
+            {isMandarin ? (
+              <>
+                严格对标中华人民共和国教育部与中外语言交流合作中心（CLEC）颁布的<strong>《国际中文教育中文水平等级标准》（GF 0025-2021）</strong>及新HSK机考规范。全面涵盖<strong>听力、阅读、书写（笔试）</strong>与<strong>HSKK口语（口试）</strong>四项核心交际技能，深度整合音节、汉字、词汇与语法三维评价指标。登录考生每次模拟均自动从题库中抽取<strong>100%全新未作答真题集</strong>！
+              </>
+            ) : isJapanese ? (
+              <>
+                国際交流基金（JF）および文部科学省（MEXT）策定の<strong>JF日本語教育スタンダード</strong>、ならびに<strong>日本語能力試験（JLPT）</strong>の厳格な評価基準に完全準拠した公式デジタルCBT試験シミュレーター。<strong>言語知識（文字・語彙・文法）</strong>、<strong>読解（ドキュメント・論説・情報検索）</strong>、<strong>聴解（音声理解・即時応答）</strong>、および<strong>記述・口頭表現ラボ</strong>の全領域を完全網羅。ログイン中の受験者には、受験ごとに<strong>100%完全新規の未出題問題セット</strong>が自動生成されます！
+              </>
+            ) : isSwedish ? (
+              <>
+                Officiell digital provsimulator kalibrerad mot <strong>Skolverkets nationella prov i SFI (Kurs D / SeQF 3 / B1)</strong> för uppehållstillstånd, medborgarskap och arbetsliv, samt <strong>Tisus (Test i svenska för universitets- och högskolestudier / SeQF 6 / C1)</strong> administrerat av Stockholms universitet för högskolebehörighet och Socialstyrelsens legitimation. Träna alla fyra officiella delprov: <strong>Läsa</strong>, <strong>Skriva</strong>, <strong>Höra</strong> och <strong>Tala</strong> i språklaboratoriet. Varje provomgång för inloggade kandidater genererar en <strong>garanterat helt ny och unik uppsättning</strong>!
+              </>
+            ) : isPortuguese ? (
+              <>
+                Simulador oficial de exames de proficiência estritamente alinhado com o <strong>Quadro Europeu Comum de Referência (QECR)</strong>, as matrizes oficiais do <strong>CAPLE (Universidade de Lisboa)</strong> e as normas do <strong>IEFP / DGE (Português Língua de Acolhimento PLA)</strong>. Prepare a certificação exigida para a <strong>Nacionalidade Portuguesa</strong> e <strong>Autorização de Residência Permanente</strong> através das quatro provas oficiais: <strong>Compreensão da Leitura</strong>, <strong>Produção Escrita</strong>, <strong>Compreensão do Oral</strong> e <strong>Expressão Oral</strong> no laboratório interativo. Cada tentativa de utilizador autenticado gera um <strong>conjunto de exame 100% novo e inédito</strong>!
+              </>
+            ) : isGerman ? (
+              <>
+                Offizieller computergestützter Prüfungssimulator, streng ausgerichtet nach dem <strong>BAMF-Rahmencurriculum für Integrationskurse (DaZ)</strong>, den Richtlinien des <strong>Goethe-Instituts</strong> und dem <strong>GER (Gemeinsamer Europäischer Referenzrahmen)</strong>. Trainieren Sie alle 4 Fertigkeiten: <strong>Leseverstehen</strong>, <strong>Schriftlicher Ausdruck</strong>, <strong>Hörverstehen</strong> und <strong>Mündliche Paarprüfung</strong>. Jeder angemeldete Durchgang liefert einen <strong>garantiert neuen Aufgabensatz</strong>!
+              </>
+            ) : isSpanish ? (
+              <>
+                Simulador de exámenes de alto rendimiento estrictamente alineado con el <strong>Marco Común Europeo de Referencia (MCER)</strong> y los estándares del <strong>Instituto Cervantes</strong>. Practique las 4 pruebas oficiales: <strong>Comprensión de lectura</strong>, <strong>Expresión e interacción escritas</strong>, <strong>Comprensión auditiva</strong> y <strong>Expresión e interacción orales</strong>. ¡Cada intento de un usuario registrado genera un <strong>conjunto de examen 100% nuevo</strong>!
+              </>
+            ) : isFrench ? (
+              <>
+                Simulateur certifié complet aligné sur le <strong>Cadre Européen Commun de Référence pour les Langues (CECR A1 à C2)</strong>. Préparez avec rigueur les diplômes d'État à vie du Ministère de l'Éducation Nationale (<strong>DELF A1–B2 & DALF C1–C2</strong> par France Éducation International), les épreuves officielles de <strong>naturalisation et titre de séjour (B1/B2)</strong>, les tests informatisés de mobilité internationale (<strong>TCF IRN</strong>, <strong>TEF Canada / Québec</strong> par la Chambre de Commerce et d'Industrie de Paris IdF) et les diplômes professionnels pour adultes (<strong>DCL</strong>). Génération aléatoire et dynamique d'épreuves authentiques à chaque tentative !
+              </>
+            ) : isFinnish ? (
+              <>
+                Simulate real standardized language examinations (such as the official Finnish <strong>YKI (Yleinen kielitutkinto)</strong> National Certificate for citizenship and professional qualification). Dynamic random test generation ensures a brand new set of authentic questions on every attempt!
+              </>
+            ) : isPidgin ? (
+              <>
+                Standardized Computer-Based Testing (CBT) for Nigerian Pidgin aligned with the <strong>NERDC 4-Tier Language Framework</strong> and Nigerian Pidgin (West Africa) literature standards. Practice <strong>60 Questions in each distinct section</strong>, or undertake the comprehensive 180-Question Certification!
+              </>
+            ) : (
+              <>
+                Simulate authentic standardized language examinations testing reading comprehension, grammar structures, listening and situational responses.
+              </>
+            )}
+          </p>
           <p className="cbt-subtests-intro">
             {isMandarin ? (
               <>
@@ -1872,14 +1760,14 @@ export default function CBTExamView() {
               </p>
             </div>
           </div>
-        </div>
+        </details>
 
         {/* Standard Candidate Guidelines & Rules */}
-        <div className="cbt-instructions-card">
-          <div className="instructions-header">
+        <details className="cbt-instructions-card cbt-info-details">
+          <summary className="instructions-header">
             <ShieldCheck size={22} className="inst-icon" />
             <h3>{isMandarin ? "教育部中外语言交流合作中心 (CLEC) 考生考试守则与规程" : isJapanese ? "JLPT / JFスタンダード受験者規律 & 実施要領" : isSwedish ? "Regelverk för Nationella Prov i SFI & Tisus (Garanterat Nya Uppgifter)" : isPortuguese ? "Regulamento do Exame CAPLE e Garantia de Perguntas Inéditas" : isGerman ? "Prüfungsordnung & Garantie für neue Aufgaben" : isSpanish ? "Normativa del Examen y Garantía de Novedad de Preguntas" : isFrench ? "Règlement d'Examen & Consignes aux Candidats" : "Candidate Exam Guidelines & Regulations"}</h3>
-          </div>
+          </summary>
           <ul className="instructions-list">
             {isMandarin ? (
               <>
@@ -1939,7 +1827,7 @@ export default function CBTExamView() {
               </>
             )}
           </ul>
-        </div>
+        </details>
       </div>
     );
   }

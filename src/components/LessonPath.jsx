@@ -3,52 +3,18 @@
 import React, { useState, useEffect } from 'react';
 import { useGame } from '../context/GameContext';
 import { LANGUAGES } from '../data/languages';
-import { 
-  Check, 
-  Lock, 
-  Play, 
-  Sparkles, 
-  BookOpen, 
-  Utensils, 
-  ShoppingBag, 
-  Sun, 
-  Award,
-  ChevronRight,
-  ChevronDown,
-  Flame,
-  Volume2,
-  Shield,
-  Compass,
-  Smile,
-  GraduationCap
-} from 'lucide-react';
+import { Award, Check, ChevronDown, ChevronRight, Flame, Lock, Play, Sparkles, Volume2 } from 'lucide-react';
 import { soundEngine } from '../lib/audio';
 import Link from 'next/link';
 import TutoringCard from './TutoringCard';
 import { learnPath } from '../lib/learnTabs';
 import './lessonPath.css';
 
-// Map icon strings to Lucide components
-const iconMap = {
-  HandMetal: Sparkles,
-  Utensils: Utensils,
-  ShoppingBag: ShoppingBag,
-  Sun: Sun,
-  BookOpen: BookOpen,
-  Award: Award,
-  Flame: Flame,
-  Shield: Shield,
-  Compass: Compass,
-  Smile: Smile,
-  GraduationCap: GraduationCap
-};
-
 export default function LessonPath() {
   const { 
     currentLanguage, 
     startLesson, 
     completedLessons, 
-    streak, 
     xp
   } = useGame();
 
@@ -56,13 +22,20 @@ export default function LessonPath() {
 
   const getUnitKey = (u, idx) => u.id || u.unitId || `unit-${idx}`;
 
-  // Track which units are open/expanded (all open by default)
-  const [openUnitIds, setOpenUnitIds] = useState(() => new Set((langData.units || []).map(getUnitKey)));
+  // Only the unit holding the next lesson starts open.
+  const firstOpenUnitKey = () => {
+    const units = langData.units || [];
+    const idx = units.findIndex((u) => u.lessons.some((l) => !completedLessons.includes(l.id)));
+    const unitIdx = idx === -1 ? 0 : idx;
+    return units[unitIdx] ? getUnitKey(units[unitIdx], unitIdx) : null;
+  };
+  const [openUnitIds, setOpenUnitIds] = useState(() => new Set([firstOpenUnitKey()].filter(Boolean)));
 
-  // Sync open units when language changes
+  // Reset when the language changes
   useEffect(() => {
-    setOpenUnitIds(new Set((langData.units || []).map(getUnitKey)));
-  }, [currentLanguage, langData.units]);
+    setOpenUnitIds(new Set([firstOpenUnitKey()].filter(Boolean)));
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [currentLanguage]);
 
   const toggleUnit = (unitId) => {
     setOpenUnitIds(prev => {
@@ -76,241 +49,171 @@ export default function LessonPath() {
     });
   };
 
-  const toggleAllUnits = () => {
-    if (openUnitIds.size > 0) {
-      setOpenUnitIds(new Set());
-    } else {
-      setOpenUnitIds(new Set((langData.units || []).map(getUnitKey)));
-    }
-  };
-
   const handleSpeak = (text) => {
     soundEngine.speak(text, currentLanguage);
   };
 
+  // Flatten the course into one ordered list so we can find the next lesson.
+  const allLessons = langData.units.flatMap((unit, unitIdx) =>
+    unit.lessons.map((lesson, lessonIdx) => ({ lesson, unitIdx, lessonIdx }))
+  );
+  const totalLessons = allLessons.length;
+  const doneCount = allLessons.filter(({ lesson }) => completedLessons.includes(lesson.id)).length;
+  const nextUp = allLessons.find(({ lesson }) => !completedLessons.includes(lesson.id)) || null;
+  const coursePct = totalLessons ? Math.round((doneCount / totalLessons) * 100) : 0;
+
+  const isReviewLesson = (lesson) =>
+    lesson.isReview || lesson.id.includes('review') || lesson.title.toLowerCase().includes('review');
+
+  // A lesson is open once every lesson before it is done.
+  const isLessonUnlocked = (unitIdx, lessonIdx) => {
+    const flatIdx = allLessons.findIndex((l) => l.unitIdx === unitIdx && l.lessonIdx === lessonIdx);
+    if (flatIdx <= 0) return true;
+    if (completedLessons.includes(allLessons[flatIdx].lesson.id)) return true;
+    return completedLessons.includes(allLessons[flatIdx - 1].lesson.id);
+  };
+
   return (
     <div className="curriculum-container">
-      {/* Hero Language Banner */}
-      <section className="course-hero-banner">
-        <div className="hero-content">
-          <div className="hero-badge-container">
-            <img 
-              src={langData.badge} 
-              alt={`${langData.name} badge`} 
-              className="course-emblem-img"
-            />
-          </div>
-
-          <div className="hero-text-meta">
-            <div className="hero-badge-pill">
-              <span className="pill-flag">{langData.flag}</span>
-              <span>{langData.nativeName}</span>
-            </div>
-            <h1 className="hero-title">{langData.name} Learning Path</h1>
-            <p className="hero-motto">{langData.motto}</p>
-            
-            <div className="hero-audio-greeting" onClick={() => handleSpeak(langData.greeting)}>
-              <button className="speak-bubble-btn" aria-label="Listen to greeting">
-                <Volume2 size={18} />
-              </button>
-              <span className="greeting-label">Native greeting:</span>
-              <strong className="greeting-text">"{langData.greeting}"</strong>
-              <span className="listen-hint">(Click to hear)</span>
-            </div>
-          </div>
+      <section className="course-header">
+        <img src={langData.badge} alt="" className="course-header-badge" />
+        <div className="course-header-text">
+          <h1 className="course-header-title">{langData.name}</h1>
+          <p className="course-header-motto">{langData.motto}</p>
         </div>
-
-        {/* Quick Stats Banner */}
-        <div className="hero-summary-chips">
-          <div className="summary-chip">
-            <span className="chip-label">Units Available</span>
-            <span className="chip-val">{langData.units.length} Units</span>
-          </div>
-          <div className="summary-chip">
-            <span className="chip-label">Total Lessons</span>
-            <span className="chip-val">
-              {langData.units.reduce((acc, u) => acc + u.lessons.length, 0)} Lessons
-            </span>
-          </div>
-          <div className="summary-chip">
-            <span className="chip-label">Completed</span>
-            <span className="chip-val">
-              {completedLessons.filter(id => id.startsWith(langData.id.slice(0, 2) + '-') || id.startsWith(currentLanguage.slice(0, 2))).length} Completed
-            </span>
-          </div>
-        </div>
+        <button
+          type="button"
+          className="course-greeting-btn"
+          onClick={() => handleSpeak(langData.greeting)}
+          aria-label={`Listen: ${langData.greeting}`}
+        >
+          <Volume2 size={16} />
+          <span>{langData.greeting}</span>
+        </button>
       </section>
 
-      {/* Main Roadmap Area with Units */}
       <div className="curriculum-layout">
-        {/* Left / Center: Units and Lessons Path */}
         <div className="units-roadmap-flow">
-          {/* Quick Collapse / Expand All Control */}
-          <div className="roadmap-toolbar">
-            <button 
-              className="roadmap-toggle-all-btn"
-              onClick={toggleAllUnits}
-              aria-label={openUnitIds.size > 0 ? "Collapse all units" : "Expand all units"}
-            >
-              <ChevronDown size={14} className={`roadmap-toggle-icon ${openUnitIds.size === 0 ? 'is-collapsed' : ''}`} />
-              <span>{openUnitIds.size > 0 ? 'Collapse all units' : 'Expand all units'}</span>
-            </button>
-          </div>
-
-          {langData.units.map((unit, unitIdx) => {
-            const unitKey = getUnitKey(unit, unitIdx);
-            const UnitIcon = iconMap[unit.icon] || BookOpen;
-            const isOpen = openUnitIds.has(unitKey);
-            const completedInUnit = unit.lessons.filter(l => completedLessons.includes(l.id)).length;
-            const isUnitComplete = completedInUnit === unit.lessons.length && unit.lessons.length > 0;
-
-            return (
-              <div key={unitKey} className="unit-card-wrapper">
-                {/* Collapsible Unit Header */}
-                <div 
-                  className={`unit-header-box ${isOpen ? 'is-open' : 'is-collapsed'}`}
-                  role="button"
-                  tabIndex={0}
-                  aria-expanded={isOpen}
-                  onClick={() => toggleUnit(unitKey)}
-                  onKeyDown={(e) => {
-                    if (e.key === 'Enter' || e.key === ' ') {
-                      e.preventDefault();
-                      toggleUnit(unitKey);
-                    }
-                  }}
-                >
-                  <div className="unit-icon-badge">
-                    <UnitIcon size={22} color="#ffffff" />
-                  </div>
-                  <div className="unit-header-text">
-                    <span className="unit-eyebrow">UNIT {unitIdx + 1}</span>
-                    <h2 className="unit-heading">{unit.title}</h2>
-                    <p className="unit-desc">{unit.subtitle}</p>
-                  </div>
-
-                  <div className="unit-header-right">
-                    <span className={`unit-progress-pill ${isUnitComplete ? 'completed' : ''}`}>
-                      {isUnitComplete ? '✓ Completed' : `${completedInUnit}/${unit.lessons.length} Lessons`}
-                    </span>
-                    <div className={`unit-chevron-btn ${isOpen ? 'open' : ''}`} aria-hidden="true">
-                      <ChevronDown size={18} />
-                    </div>
-                  </div>
+          <section className="continue-card">
+            <div className="continue-card-text">
+              {nextUp ? (
+                <>
+                  <span className="continue-eyebrow">
+                    Up next · Unit {nextUp.unitIdx + 1}, {isReviewLesson(nextUp.lesson) ? 'Checkpoint' : `Lesson ${nextUp.lessonIdx + 1}`}
+                  </span>
+                  <h2 className="continue-title">{nextUp.lesson.title}</h2>
+                </>
+              ) : (
+                <>
+                  <span className="continue-eyebrow">Course complete</span>
+                  <h2 className="continue-title">You've finished every {langData.name} lesson</h2>
+                </>
+              )}
+              <div className="continue-progress">
+                <div className="continue-progress-track">
+                  <div className="continue-progress-fill" style={{ width: `${coursePct}%` }} />
                 </div>
-
-                {/* Lesson Nodes Tree (visible only when unit is dropped down) */}
-                {isOpen && (
-                  <div className="lesson-nodes-grid">
-                    {unit.lessons.map((lesson, lessonIdx) => {
-                      const isCompleted = completedLessons.includes(lesson.id);
-                      const isReview = lesson.isReview || lesson.id.includes('review') || lesson.title.toLowerCase().includes('review');
-                      // Determine if lesson is unlocked:
-                      // First lesson of Unit 1 is always unlocked.
-                      // Subsequent lessons unlocked if previous lesson is completed or if already completed.
-                      const isFirstEver = unitIdx === 0 && lessonIdx === 0;
-                      let isUnlocked = isFirstEver || isCompleted;
-
-                      if (!isUnlocked) {
-                        // Check previous lesson
-                        if (lessonIdx > 0) {
-                          const prevLesson = unit.lessons[lessonIdx - 1];
-                          isUnlocked = completedLessons.includes(prevLesson.id);
-                        } else if (unitIdx > 0) {
-                          const prevUnit = langData.units[unitIdx - 1];
-                          const lastOfPrev = prevUnit.lessons[prevUnit.lessons.length - 1];
-                          isUnlocked = completedLessons.includes(lastOfPrev.id);
-                        }
-                      }
-
-                      return (
-                        <div 
-                          key={lesson.id} 
-                          className={`lesson-node-card ${isCompleted ? 'completed' : ''} ${isUnlocked ? 'unlocked' : 'locked'} ${isReview ? 'review-checkpoint-card' : ''}`}
-                        >
-                          <div className="lesson-node-inner">
-                            <button
-                              className={`node-circle-btn ${isCompleted ? 'completed' : ''} ${isUnlocked ? 'active-pulse' : 'locked'} ${isReview ? 'review-circle-btn' : ''}`}
-                              onClick={() => isUnlocked && startLesson(lesson)}
-                              disabled={!isUnlocked}
-                              aria-label={`Start ${lesson.title}`}
-                              id={`lesson-node-${lesson.id}`}
-                            >
-                              {isCompleted ? (
-                                <Check size={26} strokeWidth={3} className="node-icon-check" />
-                              ) : isReview ? (
-                                <Award size={26} className="node-icon-award" />
-                              ) : isUnlocked ? (
-                                <Play size={24} fill="currentColor" className="node-icon-play" />
-                              ) : (
-                                <Lock size={20} className="node-icon-lock" />
-                              )}
-                            </button>
-
-                            <div className="lesson-node-meta">
-                              {isReview ? (
-                                <span className="lesson-step-tag review-checkpoint-tag">
-                                  <Award size={13} /> Unit {unitIdx + 1} Checkpoint Review
-                                </span>
-                              ) : (
-                                <span className="lesson-step-tag">Lesson {lessonIdx + 1}</span>
-                              )}
-                              <h3 className="lesson-node-title">{lesson.title}</h3>
-                              <p className="lesson-node-desc">{lesson.description}</p>
-                              
-                              <div className="lesson-action-row">
-                                <span className={`lesson-xp-tag ${isReview ? 'review-xp-tag' : ''}`}>
-                                  +{lesson.xp} XP
-                                </span>
-                                {isUnlocked && (
-                                  <button 
-                                    className={`node-start-label-btn ${isReview ? 'review-start-btn' : ''}`}
-                                    onClick={() => startLesson(lesson)}
-                                  >
-                                    {isCompleted ? 'Retake Review' : isReview ? 'Start Checkpoint' : 'Start'} <ChevronRight size={14} />
-                                  </button>
-                                )}
-                              </div>
-                            </div>
-                          </div>
-                        </div>
-                      );
-                    })}
-                  </div>
-                )}
+                <span className="continue-progress-label">{doneCount} of {totalLessons} lessons</span>
               </div>
-            );
-          })}
+            </div>
+            {nextUp && (
+              <button
+                type="button"
+                className="continue-btn"
+                onClick={() => startLesson(nextUp.lesson)}
+              >
+                {doneCount === 0 ? 'Start' : 'Continue'} <ChevronRight size={18} />
+              </button>
+            )}
+          </section>
+
+          <div className="unit-list">
+            {langData.units.map((unit, unitIdx) => {
+              const unitKey = getUnitKey(unit, unitIdx);
+              const isOpen = openUnitIds.has(unitKey);
+              const completedInUnit = unit.lessons.filter((l) => completedLessons.includes(l.id)).length;
+              const unitPct = unit.lessons.length ? Math.round((completedInUnit / unit.lessons.length) * 100) : 0;
+              const isUnitComplete = completedInUnit === unit.lessons.length && unit.lessons.length > 0;
+              const panelId = `unit-panel-${unitKey}`;
+
+              return (
+                <div key={unitKey} className={`unit-row ${isOpen ? 'is-open' : ''}`}>
+                  <button
+                    type="button"
+                    className="unit-row-header"
+                    aria-expanded={isOpen}
+                    aria-controls={panelId}
+                    onClick={() => toggleUnit(unitKey)}
+                  >
+                    <span className={`unit-number ${isUnitComplete ? 'is-complete' : ''}`}>
+                      {isUnitComplete ? <Check size={16} strokeWidth={3} /> : unitIdx + 1}
+                    </span>
+                    <span className="unit-row-text">
+                      <span className="unit-row-title">{unit.title}</span>
+                      <span className="unit-row-desc">{unit.subtitle}</span>
+                    </span>
+                    <span className="unit-row-progress" aria-label={`${completedInUnit} of ${unit.lessons.length} lessons done`}>
+                      <span className="unit-row-track">
+                        <span className="unit-row-fill" style={{ width: `${unitPct}%` }} />
+                      </span>
+                      <span className="unit-row-count">{completedInUnit}/{unit.lessons.length}</span>
+                    </span>
+                    <ChevronDown size={18} className="unit-row-chevron" aria-hidden="true" />
+                  </button>
+
+                  {isOpen && (
+                    <ol className="lesson-list" id={panelId}>
+                      {unit.lessons.map((lesson, lessonIdx) => {
+                        const isCompleted = completedLessons.includes(lesson.id);
+                        const isReview = isReviewLesson(lesson);
+                        const isUnlocked = isLessonUnlocked(unitIdx, lessonIdx);
+                        const isNext = nextUp && nextUp.lesson.id === lesson.id;
+                        const state = isCompleted ? 'is-done' : isUnlocked ? 'is-open' : 'is-locked';
+
+                        return (
+                          <li key={lesson.id} className={`lesson-row ${state} ${isNext ? 'is-next' : ''} ${isReview ? 'is-review' : ''}`}>
+                            <span className="lesson-status" aria-hidden="true">
+                              {isCompleted ? (
+                                <Check size={16} strokeWidth={3} />
+                              ) : isReview ? (
+                                <Award size={16} />
+                              ) : isUnlocked ? (
+                                <Play size={14} fill="currentColor" />
+                              ) : (
+                                <Lock size={14} />
+                              )}
+                            </span>
+                            <span className="lesson-row-text">
+                              <span className="lesson-row-eyebrow">
+                                {isReview ? 'Checkpoint' : `Lesson ${lessonIdx + 1}`} · +{lesson.xp} XP
+                              </span>
+                              <span className="lesson-row-title">{lesson.title}</span>
+                              <span className="lesson-row-desc">{lesson.description}</span>
+                            </span>
+                            {isUnlocked ? (
+                              <button
+                                type="button"
+                                id={`lesson-node-${lesson.id}`}
+                                className={`node-start-label-btn ${isNext ? 'is-primary' : ''}`}
+                                onClick={() => startLesson(lesson)}
+                              >
+                                {isCompleted ? 'Redo' : 'Start'}
+                              </button>
+                            ) : (
+                              <span className="lesson-locked-label">Locked</span>
+                            )}
+                          </li>
+                        );
+                      })}
+                    </ol>
+                  )}
+                </div>
+              );
+            })}
+          </div>
         </div>
 
-        {/* Right Sidebar: Mascot, Daily Goal & Culture Snack */}
         <aside className="curriculum-sidebar">
-          {/* Mascot Motivational Card */}
-          <div className="sidebar-widget mascot-widget">
-            <div className="mascot-img-wrap">
-              <img 
-                src="/images/mascot.jpg" 
-                alt="FliksLingo Sunbird Mascot" 
-                className="sidebar-mascot-img"
-              />
-            </div>
-            <div className="mascot-speech-bubble">
-              <span className="speech-quote">"</span>
-                {currentLanguage === 'spanish' && "¡Vamos! Every phrase you practice connects you with over 500 million speakers worldwide. ¡Tú puedes!"}
-                {currentLanguage === 'french' && "Bienvenue ! A little practice every day brings effortless Parisian elegance and fluency."}
-                {currentLanguage === 'german' && "Guten Tag! Step by step, daily deliberate practice builds true mastery. Viel Erfolg!"}
-                {currentLanguage === 'japanese' && "ようこそ (Yōkoso)! Embrace the journey of discovery, sentence by sentence. がんばって!"}
-                {currentLanguage === 'mandarin' && "加油 (Jiāyóu)! A journey of a thousand miles begins with a single character. Keep going!"}
-                {currentLanguage === 'portuguese' && "Vamos lá! Practice brings fluency and opens doors across Brazil, Portugal, and beyond!"}
-                {currentLanguage === 'swedish' && "Välkommen! Lagom och trevligt — steady daily practice makes Swedish second nature!"}
-                {currentLanguage === 'finnish' && "Tervetuloa! Harness your inner Sisu — persistence and curiosity conquer any language!"}
-                {currentLanguage === 'igbo' && "Ndewoo! Onye gbara mbọ ga-eri uru ya. Keep up the high energy and master Igbo!"}
-                {currentLanguage === 'hausa' && "Barka da zuwa! Sannu a hankali ake gina gida — step by step you achieve fluency!"}
-                {currentLanguage === 'pidgin' && "Bros, no slack today! One lesson a day keeps ignorance far away!"}
-                {currentLanguage === 'yoruba' && "Ẹ káàbọ̀! Consistency is the royal crown of language fluency. Keep shining!"}
-            </div>
-          </div>
-
           {/* Daily Quest Card */}
           <div className="sidebar-widget quest-widget">
             <div className="widget-header">

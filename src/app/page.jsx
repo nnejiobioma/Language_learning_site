@@ -125,11 +125,12 @@ export default function LandingPage() {
                   className="lp-lang-card"
                   id={`landing-lang-${lang.id}`}
                 >
-                  <img src={lang.badge} alt={`${lang.name} badge`} className="lp-lang-img" loading="lazy" />
+                  <img src={lang.badge} alt="" className="lp-lang-img" loading="lazy" />
                   <div className="lp-lang-meta">
-                    <span className="lp-lang-name">{lang.flag} {lang.name}</span>
+                    <span className="lp-lang-name">{lang.name}</span>
                     <span className="lp-lang-native">{lang.nativeName}</span>
                   </div>
+                  <span className="lp-lang-arrow" aria-hidden="true">→</span>
                 </Link>
               ))}
             </div>
@@ -213,7 +214,6 @@ export default function LandingPage() {
             <Link href="/contact" id="footer-contact-link">Contact Us</Link>
             <Link href="/terms" id="footer-terms-link">Terms of Use</Link>
             <Link href="/privacy" id="footer-privacy-link">Privacy Policy</Link>
-            <Link href="/admin" id="footer-cms-link">CMS Admin</Link>
             <Link href="/login">Log in</Link>
             <Link href="/signup">Sign up</Link>
           </div>
