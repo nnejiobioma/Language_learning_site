@@ -1,7 +1,7 @@
 # German course review
 
 Reviewed: 22 December 2026
-Status: report only. Two bugs that needed no judgement are already fixed (section 1); everything else waits for approval (section 5).
+Status: all five steps done (December 2026). Section 6 records the choices made along the way.
 Source reviewed: `src/data/cms/curricula/german.json`, the version the site serves.
 
 | | |
@@ -129,9 +129,46 @@ Good overall. A few examples are definitions rather than sentences (e.g. *um den
 | Step | What | Size | Effect |
 |---|---|---|---|
 | 1 | Fix the matching bug and the duplicate ID | Code + data | Done |
-| 2 | Fix the content errors in section 2 | German CMS file | About 15 edits |
-| 3 | English instructions and explanations for A1–A2 (Units 1–4, 128 questions) | Rewrite | Beginners can use the course |
-| 4 | Explanations for all 80 matching questions; replace joke options; fix the give-away matching sets | Rewrite | Better feedback, real testing |
-| 5 | Fill the A1–A2 gaps (separable verbs, time, family) and move adjective endings earlier | New content | Approve separately |
+| 2 | Fix the content errors in section 2 | German CMS file | Done |
+| 3 | English instructions and explanations for A1–A2 (Units 1–4, 128 questions) | Rewrite | Done |
+| 4 | Explanations for all 80 matching questions; replace joke options; fix the give-away matching sets | Rewrite | Done |
+| 5 | Fill the A1–A2 gaps (separable verbs, time, family) and move adjective endings earlier | New content | Done |
 
-Steps 2–4 change existing content without changing the course structure. Step 5 adds lessons, so it needs your approval.
+Steps 2–4 changed existing content without changing the course structure. Step 5 added three lessons.
+
+---
+
+## 6. What was done (steps 2–5)
+
+**Step 2: content errors.** Every item in section 2 is fixed:
+- The Basic Law quote is two sentences again.
+- The Minijob question no longer gives a fixed euro amount. It describes a limit linked to the minimum wage (603 € in 2026).
+- The party question now ends "Ist das in Ordnung?", so only *möchten* fits.
+- The Deutschlandticket now has its own item.
+- The stairwell rule no longer contradicts the caretaker.
+- The eight compound-noun fill-ins now blank the whole word.
+- Expressionism replaces Brecht in the epochs question.
+
+Three further errors found while rewriting:
+- The Steuer-ID is not issued by the Finanzamt. The pair is now *Steuererklärung = Finanzamt*, and the explanation names the Bundeszentralamt für Steuern.
+- Typo "Welcher Schutzkleidung" → "Welche Schutzkleidung".
+- u6-l2-q7 accepted *ist* as well as *wäre*. Its options now have only one correct answer.
+
+**Step 3: English for A1–A2 (Units 1–4, 128 questions).**
+- **In English:** instructions, explanations, lesson descriptions and unit subtitles, plus answers that describe something rather than practise German.
+- **Still German:** the sentences, word tiles, audio and German answers.
+- **Fill-ins:** they now show "Choose the word that completes the sentence." above the sentence.
+- **Give-away matching sets:** five were redesigned (accusative, dative, articles, participles, haben/sein). Matching now tests the grammar, not copying ("Hose = die Hose" became "Hose = die").
+
+**Step 4: Units 5–10 (B1–C2).**
+- **Explanations:** all 48 matching questions there now have one, in German to match the level. All 80 matching questions in the course now have an explanation.
+- **Wrong options:** I replaced the options in 98 questions here (and 37 in Units 1–4). They now have mistakes a learner could really make, such as the right tense with the wrong person, or a similar word from the same field.
+- **Audio questions:** their options now differ in one detail (a date, a number, a degree), so learners have to listen.
+- **Give-away sets:** the genitive, relative-pronoun and adjective-ending sets now ask for the missing form instead of repeating "-en" four times.
+
+**Step 5: new lessons (8 questions each, English instructions).**
+- **Lesson 1.5 Meine Familie:** family words and mein, dein, sein, ihr, Ihr.
+- **Lesson 2.5 Mein Tag:** telling the time (halb acht = 7:30) and separable verbs (aufstehen, anrufen, ankommen).
+- **Lesson 3.5 Adjektivendungen:** endings after ein, der/die/das, and in the accusative and dative. Learners now meet them at A2 instead of first at B2 (Unit 7).
+
+Each new lesson is the last one in its unit. Learners who have already finished a unit keep their progress, and the new lesson appears as available. The course now has 43 lessons and 344 questions.
