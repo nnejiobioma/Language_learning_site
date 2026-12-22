@@ -4,6 +4,10 @@ import React, { useState, useEffect, useMemo, useRef } from 'react';
 import { useGame } from '../context/GameContext';
 import { soundEngine } from '../lib/audio';
 import { LANGUAGES } from '../data/languages';
+
+// Chinese and Japanese are written without spaces between words.
+const CJK = /[\u3040-\u30ff\u3400-\u9fff]/;
+const joinTokens = (tokens = []) => tokens.join(tokens.some((t) => CJK.test(t)) ? '' : ' ');
 import { 
   X, 
   Heart, 
@@ -664,7 +668,7 @@ export default function QuizModal() {
                     )}
                     {feedbackStatus === 'wrong' && !currentQ.correctAnswer && currentQ.type === 'scramble' && (
                       <p className="correct-answer-text">
-                        Answer: <strong>{(currentQ.correctTokens || []).join(' ')}</strong>
+                        Answer: <strong>{joinTokens(currentQ.correctTokens)}</strong>
                       </p>
                     )}
                     {currentQ.explanation && (

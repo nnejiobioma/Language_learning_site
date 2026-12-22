@@ -1166,43 +1166,43 @@
     },
     {
       "id": "fi-fc-l4-14",
-      "front": "Punainen",
-      "phonetic": "POO-ny-nen",
-      "back": "Red",
+      "front": "Likainen",
+      "phonetic": "LI-kai-nen",
+      "back": "Dirty",
       "category": "Unit 1 (A1.1): Foundations & Daily Phrases",
-      "example": "Punainen omena maistuu hyvältä."
+      "example": "Auto on likainen."
     },
     {
       "id": "fi-fc-l4-15",
-      "front": "Sininen",
-      "phonetic": "SEE-nee-nen",
-      "back": "Blue",
+      "front": "Ruma",
+      "phonetic": "ROO-mah",
+      "back": "Ugly",
       "category": "Unit 1 (A1.1): Foundations & Daily Phrases",
-      "example": "Suomen lippu on sinivalkoinen."
+      "example": "Tämä takki on vähän ruma."
     },
     {
       "id": "fi-fc-l4-16",
-      "front": "Vihreä",
-      "phonetic": "VEEH-reh-ah",
-      "back": "Green",
+      "front": "Painava",
+      "phonetic": "PAI-nah-vah",
+      "back": "Heavy",
       "category": "Unit 1 (A1.1): Foundations & Daily Phrases",
-      "example": "Metsä on kesällä vehreä ja vihreä."
+      "example": "Laukku on painava."
     },
     {
       "id": "fi-fc-l4-17",
-      "front": "Valkoinen",
-      "phonetic": "VAHL-koy-nen",
-      "back": "White",
+      "front": "Pehmeä",
+      "phonetic": "PEH-meh-ah",
+      "back": "Soft",
       "category": "Unit 1 (A1.1): Foundations & Daily Phrases",
-      "example": "Valkoinen lumi peittää maan talvella."
+      "example": "Sänky on pehmeä."
     },
     {
       "id": "fi-fc-l4-18",
-      "front": "Musta",
-      "phonetic": "MOOS-tah",
-      "back": "Black",
+      "front": "Mielenkiintoinen",
+      "phonetic": "MYEH-len-kiin-toi-nen",
+      "back": "Interesting",
       "category": "Unit 1 (A1.1): Foundations & Daily Phrases",
-      "example": "Musta kissa kävelee kadun yli."
+      "example": "Kirja on mielenkiintoinen."
     },
     {
       "id": "fi-fc-l4-19",
@@ -2062,11 +2062,11 @@
     },
     {
       "id": "fi-fc-u2-06",
-      "front": "Kaupassa",
-      "phonetic": "KOWP-pahs-sah",
-      "back": "In the shop (-ssa Inessive)",
+      "front": "Koulusta",
+      "phonetic": "KOH-loos-tah",
+      "back": "From school (elative -sta)",
       "category": "Unit 2 (A1.2): Essential Everyday Life",
-      "example": "Olen nyt ruokakaupassa ostoksilla."
+      "example": "Lapset tulevat koulusta kolmelta."
     },
     {
       "id": "fi-fc-u2-07",
@@ -2086,11 +2086,11 @@
     },
     {
       "id": "fi-fc-u2-09",
-      "front": "Koulussa",
-      "phonetic": "KOH-oo-loos-sah",
-      "back": "At school (Inessive)",
+      "front": "Kouluun",
+      "phonetic": "KOH-loon",
+      "back": "Into / to school (illative)",
       "category": "Unit 2 (A1.2): Essential Everyday Life",
-      "example": "Lapset ovat tänään koulussa."
+      "example": "Lapset menevät kouluun kahdeksalta."
     },
     {
       "id": "fi-fc-u2-10",
@@ -2350,11 +2350,11 @@
     },
     {
       "id": "fi-fc-u4-02",
-      "front": "Emme menneet",
-      "phonetic": "EM-meh MEN-nayt",
-      "back": "We did not go (-neet Plural)",
+      "front": "Ette tienneet",
+      "phonetic": "ET-teh TYEN-neet",
+      "back": "You (plural) did not know",
       "category": "Unit 4 (A2.1): Practical Errands & Services",
-      "example": "Emme menneet ulos kovan pakkasen takia."
+      "example": "Ette tienneet, että juna oli myöhässä."
     },
     {
       "id": "fi-fc-u4-03",
@@ -3473,7 +3473,7 @@
       "lessons": [
         {
           "id": "fi-u1-l01-alphabet",
-          "title": "Lesson 1: Finnish Alphabet & Phonetics",
+          "title": "Lesson 1: The Finnish Alphabet & Sounds",
           "description": "Master Finnish letters, special vowels (Ä, Ö, Å, Y), letter sounds, and vowel & consonant lengths.",
           "xp": 20,
           "questions": [
@@ -3529,22 +3529,22 @@
               "pairs": [
                 {
                   "native": "Ä (ä)",
-                  "english": "Like 'a' in 'cat' or 'hat'"
+                  "english": "Like 'a' in 'cat'"
                 },
                 {
                   "native": "Ö (ö)",
-                  "english": "Like 'er' in 'bird' or French 'eu'"
+                  "english": "Like 'u' in British 'fur'"
                 },
                 {
                   "native": "Y (y)",
-                  "english": "Like German 'ü' (front rounded 'ee')"
+                  "english": "Like German 'ü' (say 'ee' with rounded lips)"
                 },
                 {
                   "native": "Å (å)",
-                  "english": "Swedish 'O' (ruotsalainen o)"
+                  "english": "Like Finnish 'o'; only in Swedish names"
                 }
               ],
-              "explanation": ""
+              "explanation": "Ä, Ö and Y are real Finnish vowels. Å is only used in Swedish names and sounds like o."
             },
             {
               "id": "fi-l01-q4",
@@ -3632,7 +3632,7 @@
                   "english": "Other / something else (long 'uu')"
                 }
               ],
-              "explanation": ""
+              "explanation": "A long vowel changes the word: tuli (fire) vs tuuli (wind), muta (mud) vs muuta (other)."
             },
             {
               "id": "fi-l01-q8",
@@ -3720,7 +3720,7 @@
                   "english": "Finland (starts with S)"
                 }
               ],
-              "explanation": ""
+              "explanation": "Each word starts with its letter: Juna (train), Kissa (cat), Pöllö (owl), Suomi (Finland). J sounds like English 'y'."
             },
             {
               "id": "fi-l01-q12",
@@ -3773,23 +3773,23 @@
               "correctTokens": [],
               "pairs": [
                 {
-                  "native": "Takavokaalit (A, O, U)",
+                  "native": "A, O, U",
                   "english": "Back vowels"
                 },
                 {
-                  "native": "Etuvokaalit (Ä, Ö, Y)",
+                  "native": "Ä, Ö, Y",
                   "english": "Front vowels"
                 },
                 {
-                  "native": "Neutraalit (E, I)",
+                  "native": "E, I",
                   "english": "Neutral vowels"
                 },
                 {
-                  "native": "Ruotsalainen Å",
-                  "english": "Swedish O"
+                  "native": "talo + -ssa/-ssä",
+                  "english": "talossa (back-vowel word takes -ssa)"
                 }
               ],
-              "explanation": ""
+              "explanation": "Vowel harmony: a word with back vowels takes back-vowel endings (talossa), one with front vowels takes front-vowel endings (kylässä). E and I go with either."
             },
             {
               "id": "fi-l01-q15",
@@ -3832,24 +3832,26 @@
             {
               "id": "fi-l01-q17",
               "type": "scramble",
-              "prompt": "Arrange the words to say: 'Finnish language alphabet'",
+              "prompt": "Put the words in order: 'This is the Finnish alphabet.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [],
               "correctAnswer": "",
               "tokens": [
-                "Suomen",
-                "kielen",
-                "aakkoset"
+                "Tämä",
+                "on",
+                "suomen",
+                "aakkosto."
               ],
               "correctTokens": [
-                "Suomen",
-                "kielen",
-                "aakkoset"
+                "Tämä",
+                "on",
+                "suomen",
+                "aakkosto."
               ],
               "pairs": [],
-              "explanation": "'Suomen kielen aakkoset' means 'The Finnish language alphabet'."
+              "explanation": "'Aakkosto' or 'aakkoset' = alphabet. Suomen = of Finnish (genitive)."
             },
             {
               "id": "fi-l01-q18",
@@ -3874,8 +3876,8 @@
         },
         {
           "id": "fi-u1-l02-numbers",
-          "title": "Lesson 2: Finnish Numbers 0–10 & Counting",
-          "description": "Learn to count from 0 to 10 in Finnish (nolla, yksi, kaksi, kolme...) and understand Finnish number logic.",
+          "title": "Lesson 2: Numbers & Counting",
+          "description": "Count from 0 to 14 and 100 in Finnish (nolla, yksi, kaksi, kolme…) and see how the teens are built.",
           "xp": 20,
           "questions": [
             {
@@ -3926,7 +3928,7 @@
                   "english": "3 (Three)"
                 }
               ],
-              "explanation": ""
+              "explanation": "nolla (0), yksi (1), kaksi (2), kolme (3)."
             },
             {
               "id": "fi-l02-q3",
@@ -3995,7 +3997,7 @@
                   "english": "7 (Seven)"
                 }
               ],
-              "explanation": ""
+              "explanation": "neljä (4), viisi (5), kuusi (6), seitsemän (7)."
             },
             {
               "id": "fi-l02-q6",
@@ -4083,26 +4085,26 @@
                   "english": "100 (One hundred)"
                 }
               ],
-              "explanation": ""
+              "explanation": "kahdeksan (8), yhdeksän (9), kymmenen (10), sata (100)."
             },
             {
               "id": "fi-l02-q10",
               "type": "multiple_choice",
-              "prompt": "What is the historical etymology of 'kahdeksan' (8) and 'yhdeksän' (9)?",
+              "prompt": "One theory about 'kahdeksan' (8) and 'yhdeksän' (9) is that they mean…",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "'Two left from ten' and 'one left from ten'",
-                "They are borrowed from Latin",
-                "They mean 'double four' and 'triple three'",
-                "They come from bird names"
+                "'two from ten' and 'one from ten'",
+                "'double four' and 'triple three'",
+                "'eight fingers' and 'nine fingers'",
+                "'many' and 'very many'"
               ],
-              "correctAnswer": "'Two left from ten' and 'one left from ten'",
+              "correctAnswer": "'two from ten' and 'one from ten'",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'Kaks-teksa' / 'kahdeksan' literally meant 'two before ten', and 'yhdeksän' meant 'one before ten'!"
+              "explanation": "Linguists think kah- (two) and yh- (one) are in the words, with an old word for ten: 'two from ten' and 'one from ten'. It is a theory, not certain."
             },
             {
               "id": "fi-l02-q11",
@@ -4126,24 +4128,26 @@
             {
               "id": "fi-l02-q12",
               "type": "scramble",
-              "prompt": "Put the numbers in order from 1 to 3:",
+              "prompt": "Put the numbers in order from 1 to 4:",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [],
               "correctAnswer": "",
               "tokens": [
-                "kolme",
                 "yksi",
-                "kaksi"
+                "kaksi",
+                "kolme",
+                "neljä"
               ],
               "correctTokens": [
                 "yksi",
                 "kaksi",
-                "kolme"
+                "kolme",
+                "neljä"
               ],
               "pairs": [],
-              "explanation": "1 (yksi), 2 (kaksi), 3 (kolme)."
+              "explanation": "yksi (1), kaksi (2), kolme (3), neljä (4)."
             },
             {
               "id": "fi-l02-q13",
@@ -4212,7 +4216,7 @@
                   "english": "14 (Fourteen)"
                 }
               ],
-              "explanation": ""
+              "explanation": "Teens add -toista ('of the second ten'): yksitoista (11), kaksitoista (12)…"
             },
             {
               "id": "fi-l02-q16",
@@ -4242,43 +4246,47 @@
               "missingWord": "viisi",
               "options": [
                 "viisi",
-                "nimetön",
-                "huomenta",
-                "anteeksi"
+                "viittä",
+                "viiden",
+                "viidessä"
               ],
               "correctAnswer": "viisi",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'Minulla on viisi euroa' means 'I have five euros'."
+              "explanation": "After 'on', a number stays in its basic form and the noun is partitive: viisi euroa (five euros)."
             },
             {
               "id": "fi-l02-q18",
               "type": "scramble",
-              "prompt": "Count backwards from 3 to 1 in Finnish:",
+              "prompt": "Count backwards from 5 to 1:",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [],
               "correctAnswer": "",
               "tokens": [
-                "yksi",
+                "viisi",
+                "neljä",
                 "kolme",
-                "kaksi"
+                "kaksi",
+                "yksi"
               ],
               "correctTokens": [
+                "viisi",
+                "neljä",
                 "kolme",
                 "kaksi",
                 "yksi"
               ],
               "pairs": [],
-              "explanation": "3, 2, 1 -> 'Kolme, kaksi, yksi'."
+              "explanation": "viisi (5), neljä (4), kolme (3), kaksi (2), yksi (1)."
             }
           ]
         },
         {
           "id": "fi-u1-l1",
-          "title": "Lesson 3. Vocabulary Building",
+          "title": "Lesson 3: Everyday Words",
           "description": "Learn essential Finnish foundation words: food, drinks, animals, nature, and everyday objects.",
           "xp": 20,
           "questions": [
@@ -4330,7 +4338,7 @@
                   "english": "Car"
                 }
               ],
-              "explanation": ""
+              "explanation": "leipä (bread), kirja (book), talo (house), auto (car)."
             },
             {
               "id": "fi-l1-q3",
@@ -4418,7 +4426,7 @@
                   "english": "Meat"
                 }
               ],
-              "explanation": ""
+              "explanation": "maito (milk), omena (apple), kala (fish), liha (meat)."
             },
             {
               "id": "fi-l1-q7",
@@ -4442,25 +4450,26 @@
             {
               "id": "fi-l1-q8",
               "type": "scramble",
-              "prompt": "Assemble: 'I drink cold water'",
+              "prompt": "Put the words in order: 'In the morning I drink cold water.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [],
               "correctAnswer": "",
               "tokens": [
-                "Juon",
+                "Aamulla",
+                "juon",
                 "kylmää",
-                "vettä",
-                "leipää"
+                "vettä."
               ],
               "correctTokens": [
-                "Juon",
+                "Aamulla",
+                "juon",
                 "kylmää",
-                "vettä"
+                "vettä."
               ],
               "pairs": [],
-              "explanation": "'Juon kylmää vettä' means 'I drink cold water'."
+              "explanation": "Vesi (water) is a substance, so it takes the partitive: vettä. Kylmä agrees with it: kylmää."
             },
             {
               "id": "fi-l1-q9",
@@ -4529,7 +4538,7 @@
                   "english": "Sun"
                 }
               ],
-              "explanation": ""
+              "explanation": "kukka (flower), puu (tree), joki (river), aurinko (sun)."
             },
             {
               "id": "fi-l1-q12",
@@ -4572,7 +4581,7 @@
             {
               "id": "fi-l1-q14",
               "type": "scramble",
-              "prompt": "Assemble: 'I eat fresh bread'",
+              "prompt": "Put the words in order: 'I eat fresh bread every day.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -4580,17 +4589,20 @@
               "correctAnswer": "",
               "tokens": [
                 "Syön",
+                "joka",
+                "päivä",
                 "tuoretta",
-                "leipää",
-                "juon"
+                "leipää."
               ],
               "correctTokens": [
                 "Syön",
+                "joka",
+                "päivä",
                 "tuoretta",
-                "leipää"
+                "leipää."
               ],
               "pairs": [],
-              "explanation": "'Syön tuoretta leipää' means 'I eat fresh bread'."
+              "explanation": "Leipä is a substance here, so it takes the partitive: leipää. Joka päivä = every day."
             },
             {
               "id": "fi-l1-q15",
@@ -4640,7 +4652,7 @@
                   "english": "Bag"
                 }
               ],
-              "explanation": ""
+              "explanation": "kenkä (shoe), takki (jacket), hattu (hat), laukku (bag)."
             },
             {
               "id": "fi-l1-q17",
@@ -4728,13 +4740,13 @@
                   "english": "Salt"
                 }
               ],
-              "explanation": ""
+              "explanation": "juusto (cheese), muna (egg), voi (butter), suola (salt)."
             }
           ]
         },
         {
           "id": "fi-u1-l2",
-          "title": "Lesson 4. Use Common Phrases",
+          "title": "Lesson 4: Common Phrases",
           "description": "Master polite greetings, courtesies, introductions, questions, and daily social phrases.",
           "xp": 25,
           "questions": [
@@ -4760,24 +4772,26 @@
             {
               "id": "fi-l2-q2",
               "type": "scramble",
-              "prompt": "Assemble: 'Do you speak English?'",
+              "prompt": "Put the words in order: 'Excuse me, do you speak English?'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [],
               "correctAnswer": "",
               "tokens": [
-                "Puhutko",
-                "englantia?",
-                "suomea",
-                "kiitos"
+                "Anteeksi,",
+                "puhutko",
+                "sinä",
+                "englantia?"
               ],
               "correctTokens": [
-                "Puhutko",
+                "Anteeksi,",
+                "puhutko",
+                "sinä",
                 "englantia?"
               ],
               "pairs": [],
-              "explanation": "'Puhutko englantia?' asks 'Do you speak English?'."
+              "explanation": "The question ending -ko/-kö goes on the verb: puhut → puhutko? Languages take the partitive: englantia."
             },
             {
               "id": "fi-l2-q3",
@@ -4827,7 +4841,7 @@
                   "english": "You're welcome"
                 }
               ],
-              "explanation": ""
+              "explanation": "Hyvää huomenta (good morning), hyvää yötä (good night), en ymmärrä (I don’t understand), ole hyvä (you’re welcome)."
             },
             {
               "id": "fi-l2-q5",
@@ -4915,7 +4929,7 @@
                   "english": "Of course / Absolutely"
                 }
               ],
-              "explanation": ""
+              "explanation": "Kiitos paljon (thanks a lot), ei se mitään (never mind), nähdään huomenna (see you tomorrow), totta kai (of course)."
             },
             {
               "id": "fi-l2-q9",
@@ -4939,25 +4953,26 @@
             {
               "id": "fi-l2-q10",
               "type": "scramble",
-              "prompt": "Assemble: 'How much does this cost?'",
+              "prompt": "Put the words in order: 'Excuse me, how much does this cost?'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [],
               "correctAnswer": "",
               "tokens": [
-                "Mitä",
+                "Anteeksi,",
+                "paljonko",
                 "tämä",
-                "maksaa?",
-                "kello"
+                "maksaa?"
               ],
               "correctTokens": [
-                "Mitä",
+                "Anteeksi,",
+                "paljonko",
                 "tämä",
                 "maksaa?"
               ],
               "pairs": [],
-              "explanation": "'Mitä tämä maksaa?' is the universal phrase for asking prices."
+              "explanation": "'Paljonko tämä maksaa?' = How much does this cost? (Not 'Mitä', which means 'what'.)"
             },
             {
               "id": "fi-l2-q11",
@@ -5019,7 +5034,7 @@
             {
               "id": "fi-l2-q14",
               "type": "scramble",
-              "prompt": "Assemble: 'Good day to everyone!'",
+              "prompt": "Put the words in order: 'Good day to everyone, welcome!'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -5028,16 +5043,17 @@
               "tokens": [
                 "Hyvää",
                 "päivää",
-                "kaikille!",
-                "yötä"
+                "kaikille,",
+                "tervetuloa!"
               ],
               "correctTokens": [
                 "Hyvää",
                 "päivää",
-                "kaikille!"
+                "kaikille,",
+                "tervetuloa!"
               ],
               "pairs": [],
-              "explanation": "'Hyvää päivää kaikille!' means 'Good day to everyone!'."
+              "explanation": "Kaikille = to everyone (allative -lle). Tervetuloa = welcome."
             },
             {
               "id": "fi-l2-q15",
@@ -5068,7 +5084,7 @@
                   "english": "Here you go (Polite/Plural)"
                 }
               ],
-              "explanation": ""
+              "explanation": "Moi moi (bye bye), tervetuloa (welcome), onnea (congratulations), olkaa hyvä (here you are, polite)."
             },
             {
               "id": "fi-l2-q16",
@@ -5181,13 +5197,13 @@
                   "english": "All the best"
                 }
               ],
-              "explanation": ""
+              "explanation": "Hyvää ruokahalua (enjoy your meal), kippis (cheers), hyvää matkaa (have a good trip), kaikkea hyvää (all the best)."
             }
           ]
         },
         {
           "id": "fi-u1-l04b-colors",
-          "title": "Lesson 5: Finnish Colors (Värit)",
+          "title": "Lesson 5: Colours (Värit)",
           "description": "Learn primary and secondary colors in Finnish (punainen, sininen, keltainen, vihreä, valkoinen, musta...) and how to describe objects by color.",
           "xp": 25,
           "questions": [
@@ -5239,7 +5255,7 @@
                   "english": "Green"
                 }
               ],
-              "explanation": ""
+              "explanation": "punainen (red), sininen (blue), keltainen (yellow), vihreä (green)."
             },
             {
               "id": "fi-colors-q3",
@@ -5308,7 +5324,7 @@
                   "english": "Brown"
                 }
               ],
-              "explanation": ""
+              "explanation": "valkoinen (white), musta (black), harmaa (grey), ruskea (brown)."
             },
             {
               "id": "fi-colors-q6",
@@ -5396,7 +5412,7 @@
                   "english": "Multicolored / Patterned"
                 }
               ],
-              "explanation": ""
+              "explanation": "oranssi (orange), violetti (purple), vaaleanpunainen (pink, literally light red), kirjava (multicoloured)."
             },
             {
               "id": "fi-colors-q10",
@@ -5508,7 +5524,7 @@
                   "english": "Golden and silver"
                 }
               ],
-              "explanation": ""
+              "explanation": "Vaalea- = light, tumma- = dark: vaaleansininen (light blue), tummansininen (dark blue)."
             },
             {
               "id": "fi-colors-q15",
@@ -5553,19 +5569,19 @@
               "type": "fill_blank",
               "prompt": "",
               "phrase": "",
-              "sentence": "Kissa on ___.",
-              "missingWord": "musta",
+              "sentence": "Lumi on ___.",
+              "missingWord": "valkoinen",
               "options": [
+                "valkoinen",
                 "musta",
-                "kirjava",
-                "oranssi",
-                "keltainen"
+                "punainen",
+                "vihreä"
               ],
-              "correctAnswer": "musta",
+              "correctAnswer": "valkoinen",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'Kissa on musta' means 'The cat is black'."
+              "explanation": "Lumi (snow) on valkoinen (white)."
             },
             {
               "id": "fi-colors-q18",
@@ -5597,7 +5613,7 @@
         },
         {
           "id": "fi-u1-l3",
-          "title": "Lesson 6. Talk about people",
+          "title": "Lesson 6: Talking About People",
           "description": "Describe family members, relationships, pronouns, and introduce friends and companions.",
           "xp": 25,
           "questions": [
@@ -5649,7 +5665,7 @@
                   "english": "Child"
                 }
               ],
-              "explanation": ""
+              "explanation": "veli (brother), sisko (sister), ystävä (friend), lapsi (child)."
             },
             {
               "id": "fi-l3-q3",
@@ -5743,7 +5759,7 @@
                   "english": "Girl / Daughter"
                 }
               ],
-              "explanation": ""
+              "explanation": "isoisä (grandfather), isoäiti (grandmother). Poika and tyttö mean both boy/son and girl/daughter."
             },
             {
               "id": "fi-l3-q7",
@@ -5856,7 +5872,7 @@
                   "english": "Family"
                 }
               ],
-              "explanation": ""
+              "explanation": "mies (man), nainen (woman), vauva (baby), perhe (family)."
             },
             {
               "id": "fi-l3-q12",
@@ -5969,7 +5985,7 @@
                   "english": "Neighbour"
                 }
               ],
-              "explanation": ""
+              "explanation": "serkku (cousin), täti (aunt), setä (uncle, father’s brother), naapuri (neighbour)."
             },
             {
               "id": "fi-l3-q17",
@@ -6031,7 +6047,7 @@
             {
               "id": "fi-l3-q20",
               "type": "scramble",
-              "prompt": "Assemble: 'My father is at work'",
+              "prompt": "Put the words in order: 'My father is at work today.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -6040,22 +6056,23 @@
               "tokens": [
                 "Isäni",
                 "on",
-                "töissä",
-                "kotona"
+                "tänään",
+                "töissä."
               ],
               "correctTokens": [
                 "Isäni",
                 "on",
-                "töissä"
+                "tänään",
+                "töissä."
               ],
               "pairs": [],
-              "explanation": "'Isäni on töissä' means 'My father is at work'."
+              "explanation": "Isäni = my father (-ni = my). Töissä = at work."
             }
           ]
         },
         {
           "id": "fi-u1-l4",
-          "title": "Lesson 7. Describe things",
+          "title": "Lesson 7: Describing Things",
           "description": "Use descriptive adjectives: size, age, aesthetics, temperature, colors, and quality.",
           "xp": 25,
           "questions": [
@@ -6107,7 +6124,7 @@
                   "english": "Old"
                 }
               ],
-              "explanation": ""
+              "explanation": "Two pairs of opposites: iso–pieni (big–small) and uusi–vanha (new–old)."
             },
             {
               "id": "fi-l4-q3",
@@ -6131,25 +6148,30 @@
             {
               "id": "fi-l4-q4",
               "type": "scramble",
-              "prompt": "Assemble: 'The car is new'",
+              "prompt": "Put the words in order: 'Our car is new and red.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [],
               "correctAnswer": "",
               "tokens": [
-                "Auto",
+                "Meidän",
+                "auto",
                 "on",
                 "uusi",
-                "vanha"
+                "ja",
+                "punainen."
               ],
               "correctTokens": [
-                "Auto",
+                "Meidän",
+                "auto",
                 "on",
-                "uusi"
+                "uusi",
+                "ja",
+                "punainen."
               ],
               "pairs": [],
-              "explanation": "'Auto on uusi' translates to 'The car is new'."
+              "explanation": "Adjectives after 'on' describe the subject: auto on uusi."
             },
             {
               "id": "fi-l4-q5",
@@ -6199,7 +6221,7 @@
                   "english": "Difficult"
                 }
               ],
-              "explanation": ""
+              "explanation": "Opposites: nopea–hidas (fast–slow), helppo–vaikea (easy–difficult)."
             },
             {
               "id": "fi-l4-q7",
@@ -6261,7 +6283,7 @@
             {
               "id": "fi-l4-q10",
               "type": "matching",
-              "prompt": "Match Finnish primary colors:",
+              "prompt": "Match the adjectives:",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -6271,23 +6293,23 @@
               "correctTokens": [],
               "pairs": [
                 {
-                  "native": "Punainen",
-                  "english": "Red"
+                  "native": "Kaunis",
+                  "english": "Beautiful"
                 },
                 {
-                  "native": "Sininen",
-                  "english": "Blue"
+                  "native": "Ruma",
+                  "english": "Ugly"
                 },
                 {
-                  "native": "Vihreä",
-                  "english": "Green"
+                  "native": "Kuuma",
+                  "english": "Hot"
                 },
                 {
-                  "native": "Keltainen",
-                  "english": "Yellow"
+                  "native": "Kylmä",
+                  "english": "Cold"
                 }
               ],
-              "explanation": ""
+              "explanation": "Two pairs of opposites: kaunis–ruma and kuuma–kylmä."
             },
             {
               "id": "fi-l4-q11",
@@ -6361,15 +6383,15 @@
               "missingWord": "kuumaa",
               "options": [
                 "kuumaa",
-                "kylmää",
-                "uusi",
-                "vanha"
+                "kuumassa",
+                "kuumalle",
+                "kuumasta"
               ],
               "correctAnswer": "kuumaa",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'Kahvi on liian kuumaa' means 'The coffee is too hot'."
+              "explanation": "Coffee is a substance, so the adjective takes the partitive: Kahvi on kuumaa."
             },
             {
               "id": "fi-l4-q15",
@@ -6400,7 +6422,7 @@
                   "english": "Light (weight)"
                 }
               ],
-              "explanation": ""
+              "explanation": "pitkä (long/tall), lyhyt (short), painava (heavy), kevyt (light)."
             },
             {
               "id": "fi-l4-q16",
@@ -6470,19 +6492,19 @@
               "type": "fill_blank",
               "prompt": "",
               "phrase": "",
-              "sentence": "Tämä tehtävä on ___.",
+              "sentence": "Tämä tehtävä on ___. Se ei ole vaikea.",
               "missingWord": "helppo",
               "options": [
                 "helppo",
-                "vaikea",
                 "kallis",
-                "musta"
+                "kylmä",
+                "pitkä"
               ],
               "correctAnswer": "helppo",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'Tämä tehtävä on helppo' means 'This task is easy'."
+              "explanation": "Helppo = easy, the opposite of vaikea (difficult)."
             },
             {
               "id": "fi-l4-q20",
@@ -6513,13 +6535,13 @@
                   "english": "Dark"
                 }
               ],
-              "explanation": ""
+              "explanation": "Opposites: puhdas–likainen (clean–dirty), valoisa–pimeä (bright–dark)."
             }
           ]
         },
         {
           "id": "fi-u1-l5",
-          "title": "Lesson 8. House hold",
+          "title": "Lesson 8: At Home",
           "description": "Explore rooms, furniture, home appliances, household objects, and the Finnish sauna.",
           "xp": 25,
           "questions": [
@@ -6571,7 +6593,7 @@
                   "english": "Bed"
                 }
               ],
-              "explanation": ""
+              "explanation": "ovi (door), ikkuna (window), pöytä (table), sänky (bed)."
             },
             {
               "id": "fi-l5-q3",
@@ -6595,25 +6617,26 @@
             {
               "id": "fi-l5-q4",
               "type": "scramble",
-              "prompt": "Assemble: 'Where is the kitchen?'",
+              "prompt": "Put the words in order: 'Excuse me, where is the kitchen?'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [],
               "correctAnswer": "",
               "tokens": [
-                "Missä",
+                "Anteeksi,",
+                "missä",
                 "keittiö",
-                "on?",
-                "ovi"
+                "on?"
               ],
               "correctTokens": [
-                "Missä",
+                "Anteeksi,",
+                "missä",
                 "keittiö",
                 "on?"
               ],
               "pairs": [],
-              "explanation": "'Missä keittiö on?' asks 'Where is the kitchen?'."
+              "explanation": "Missä = where (at). In questions the verb 'on' often comes last: Missä keittiö on?"
             },
             {
               "id": "fi-l5-q5",
@@ -6659,11 +6682,11 @@
                   "english": "Balcony"
                 },
                 {
-                  "native": "Sauna",
-                  "english": "Sauna"
+                  "native": "Eteinen",
+                  "english": "Hallway"
                 }
               ],
-              "explanation": ""
+              "explanation": "Huone = room: olohuone (living room), kylpyhuone (bathroom). Eteinen is the entrance hall."
             },
             {
               "id": "fi-l5-q7",
@@ -6693,15 +6716,15 @@
               "missingWord": "saunaan",
               "options": [
                 "saunaan",
-                "sänkyyn",
-                "ovelle",
-                "parvekkeelle"
+                "saunassa",
+                "saunasta",
+                "sauna"
               ],
               "correctAnswer": "saunaan",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'Menen lauantaina saunaan' means 'I go to the sauna on Saturday'."
+              "explanation": "Mennä (to go) needs the illative (into): sauna → saunaan."
             },
             {
               "id": "fi-l5-q9",
@@ -6725,7 +6748,7 @@
             {
               "id": "fi-l5-q10",
               "type": "scramble",
-              "prompt": "Assemble: 'Open the window, please'",
+              "prompt": "Put the words in order: 'Please open the window, it is hot.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -6734,16 +6757,19 @@
               "tokens": [
                 "Avaa",
                 "ikkuna,",
-                "kiitos",
-                "sulje"
+                "täällä",
+                "on",
+                "kuuma."
               ],
               "correctTokens": [
                 "Avaa",
                 "ikkuna,",
-                "kiitos"
+                "täällä",
+                "on",
+                "kuuma."
               ],
               "pairs": [],
-              "explanation": "'Avaa ikkuna, kiitos' means 'Open the window, please'."
+              "explanation": "Avaa = open! (command). Täällä on kuuma = it is hot here."
             },
             {
               "id": "fi-l5-q11",
@@ -6774,7 +6800,7 @@
                   "english": "Microwave"
                 }
               ],
-              "explanation": ""
+              "explanation": "jääkaappi (fridge, literally ice cupboard), uuni (oven), tiskikone (dishwasher), mikroaaltouuni or mikro (microwave)."
             },
             {
               "id": "fi-l5-q12",
@@ -6823,38 +6849,39 @@
               "missingWord": "tuolilla",
               "options": [
                 "tuolilla",
-                "pöydällä",
-                "ovella",
-                "ikkunalla"
+                "tuoli",
+                "tuolille",
+                "tuolista"
               ],
               "correctAnswer": "tuolilla",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'Istun mukavalla tuolilla' means 'I sit on a comfortable chair'."
+              "explanation": "Istun (I sit) + where = adessive (on): tuolilla. Mukavalla agrees with it."
             },
             {
               "id": "fi-l5-q15",
               "type": "scramble",
-              "prompt": "Assemble: 'Close the door when leaving'",
+              "prompt": "Put the words in order: 'Remember to close the door when you leave.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [],
               "correctAnswer": "",
               "tokens": [
-                "Sulje",
+                "Muista",
+                "sulkea",
                 "ovi",
-                "mennessäsi",
-                "avaa"
+                "lähtiessäsi."
               ],
               "correctTokens": [
-                "Sulje",
+                "Muista",
+                "sulkea",
                 "ovi",
-                "mennessäsi"
+                "lähtiessäsi."
               ],
               "pairs": [],
-              "explanation": "'Sulje ovi mennessäsi' means 'Close the door when leaving'."
+              "explanation": "Muista = remember! Sulkea ovi = to close the door. Lähtiessäsi = when you leave."
             },
             {
               "id": "fi-l5-q16",
@@ -6885,7 +6912,7 @@
                   "english": "Curtains"
                 }
               ],
-              "explanation": ""
+              "explanation": "lamppu (lamp), matto (rug), kello (clock), verhot (curtains)."
             },
             {
               "id": "fi-l5-q17",
@@ -6947,31 +6974,32 @@
             {
               "id": "fi-l5-q20",
               "type": "scramble",
-              "prompt": "Assemble: 'The dishwasher is in the kitchen'",
+              "prompt": "Put the words in order: 'The dishwasher is in the kitchen.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [],
               "correctAnswer": "",
               "tokens": [
-                "Tiskikone",
+                "Meidän",
+                "tiskikone",
                 "on",
-                "keittiössä",
-                "saunassa"
+                "keittiössä."
               ],
               "correctTokens": [
-                "Tiskikone",
+                "Meidän",
+                "tiskikone",
                 "on",
-                "keittiössä"
+                "keittiössä."
               ],
               "pairs": [],
-              "explanation": "'Tiskikone on keittiössä' means 'The dishwasher is in the kitchen'."
+              "explanation": "Keittiössä = in the kitchen (inessive -ssä, front vowels)."
             }
           ]
         },
         {
           "id": "fi-u1-l6",
-          "title": "Lesson 9. Using verbs",
+          "title": "Lesson 9: Everyday Verbs",
           "description": "Practice essential core action verbs: speaking, eating, drinking, moving, living, and desiring.",
           "xp": 30,
           "questions": [
@@ -7023,12 +7051,12 @@
                   "english": "To live / dwell"
                 }
               ],
-              "explanation": ""
+              "explanation": "mennä (to go), juoda (to drink), puhua (to speak), asua (to live)."
             },
             {
               "id": "fi-l6-q3",
               "type": "scramble",
-              "prompt": "Assemble: 'I speak Finnish'",
+              "prompt": "Put the words in order: 'I speak a little Finnish.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -7037,16 +7065,17 @@
               "tokens": [
                 "Minä",
                 "puhun",
-                "suomea",
-                "puhut"
+                "vähän",
+                "suomea."
               ],
               "correctTokens": [
                 "Minä",
                 "puhun",
-                "suomea"
+                "vähän",
+                "suomea."
               ],
               "pairs": [],
-              "explanation": "'Puhun' is 'I speak'. 'Suomea' is the partitive form of suomi."
+              "explanation": "Puhua → minä puhun. Languages take the partitive: suomea."
             },
             {
               "id": "fi-l6-q4",
@@ -7115,7 +7144,7 @@
                   "english": "To watch / look"
                 }
               ],
-              "explanation": ""
+              "explanation": "lukea (to read), kirjoittaa (to write), ostaa (to buy), katsoa (to watch)."
             },
             {
               "id": "fi-l6-q7",
@@ -7177,7 +7206,7 @@
             {
               "id": "fi-l6-q10",
               "type": "scramble",
-              "prompt": "Assemble: 'Do you want to eat an apple?'",
+              "prompt": "Put the words in order: 'Do you want to eat an apple now?'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -7185,17 +7214,20 @@
               "correctAnswer": "",
               "tokens": [
                 "Haluatko",
+                "sinä",
                 "syödä",
-                "omenan?",
-                "juoda"
+                "omenan",
+                "nyt?"
               ],
               "correctTokens": [
                 "Haluatko",
+                "sinä",
                 "syödä",
-                "omenan?"
+                "omenan",
+                "nyt?"
               ],
               "pairs": [],
-              "explanation": "'Haluatko syödä omenan?' means 'Do you want to eat an apple?'."
+              "explanation": "Haluta (to want) + infinitive: haluatko syödä. A whole apple takes the -n object: omenan."
             },
             {
               "id": "fi-l6-q11",
@@ -7226,7 +7258,7 @@
                   "english": "To help"
                 }
               ],
-              "explanation": ""
+              "explanation": "ymmärtää (to understand), tietää (to know), oppia (to learn), auttaa (to help)."
             },
             {
               "id": "fi-l6-q12",
@@ -7288,25 +7320,26 @@
             {
               "id": "fi-l6-q15",
               "type": "scramble",
-              "prompt": "Assemble: 'I go to work tomorrow'",
+              "prompt": "Put the words in order: 'Tomorrow I go to work by bus.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [],
               "correctAnswer": "",
               "tokens": [
-                "Menen",
-                "huomenna",
+                "Huomenna",
+                "menen",
                 "töihin",
-                "eilen"
+                "bussilla."
               ],
               "correctTokens": [
-                "Menen",
-                "huomenna",
-                "töihin"
+                "Huomenna",
+                "menen",
+                "töihin",
+                "bussilla."
               ],
               "pairs": [],
-              "explanation": "'Menen huomenna töihin' means 'I go to work tomorrow'."
+              "explanation": "Töihin = to work. Bussilla = by bus (adessive -lla for means of transport)."
             },
             {
               "id": "fi-l6-q16",
@@ -7337,7 +7370,7 @@
                   "english": "To call / play instrument"
                 }
               ],
-              "explanation": ""
+              "explanation": "avata (to open), sulkea (to close), tavata (to meet), soittaa (to call or play an instrument)."
             },
             {
               "id": "fi-l6-q17",
@@ -7399,7 +7432,7 @@
             {
               "id": "fi-l6-q20",
               "type": "scramble",
-              "prompt": "Assemble: 'I read a book in the evening'",
+              "prompt": "Put the words in order: 'I read a book every evening.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -7408,22 +7441,23 @@
               "tokens": [
                 "Luen",
                 "kirjaa",
-                "illalla",
-                "aamulla"
+                "joka",
+                "ilta."
               ],
               "correctTokens": [
                 "Luen",
                 "kirjaa",
-                "illalla"
+                "joka",
+                "ilta."
               ],
               "pairs": [],
-              "explanation": "'Luen kirjaa illalla' means 'I read a book in the evening'."
+              "explanation": "Reading an ongoing book takes the partitive: luen kirjaa."
             }
           ]
         },
         {
           "id": "fi-u1-l7",
-          "title": "Lesson 10: Discussion about past tense",
+          "title": "Lesson 10: The Past Tense",
           "description": "Narrate past events, yesterday's activities, and master the Finnish imperfect/past tense.",
           "xp": 30,
           "questions": [
@@ -7475,12 +7509,12 @@
                   "english": "I spoke"
                 }
               ],
-              "explanation": ""
+              "explanation": "Past tense adds -i: syön → söin, juon → join, menen → menin, puhun → puhuin."
             },
             {
               "id": "fi-l7-q3",
               "type": "scramble",
-              "prompt": "Assemble: 'Yesterday I went to the store'",
+              "prompt": "Put the words in order: 'Yesterday I went to the store by bike.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -7490,15 +7524,16 @@
                 "Eilen",
                 "menin",
                 "kauppaan",
-                "menen"
+                "pyörällä."
               ],
               "correctTokens": [
                 "Eilen",
                 "menin",
-                "kauppaan"
+                "kauppaan",
+                "pyörällä."
               ],
               "pairs": [],
-              "explanation": "'Eilen' means yesterday; 'kauppaan' is the illative form (into the store)."
+              "explanation": "Mennä → menin (I went). Kauppaan = into the store. Pyörällä = by bike."
             },
             {
               "id": "fi-l7-q4",
@@ -7567,7 +7602,7 @@
                   "english": "I watched"
                 }
               ],
-              "explanation": ""
+              "explanation": "luin (I read), ostin (I bought), nukuin (I slept), katsoin (I watched)."
             },
             {
               "id": "fi-l7-q7",
@@ -7680,7 +7715,7 @@
                   "english": "I listened"
                 }
               ],
-              "explanation": ""
+              "explanation": "kirjoitin (I wrote), tapasin (I met), kävelin (I walked), kuuntelin (I listened)."
             },
             {
               "id": "fi-l7-q12",
@@ -7725,7 +7760,7 @@
               "type": "fill_blank",
               "prompt": "",
               "phrase": "",
-              "sentence": "Mitä sinä ___ illalla?",
+              "sentence": "Mitä sinä ___ eilen illalla?",
               "missingWord": "teit",
               "options": [
                 "teit",
@@ -7737,12 +7772,12 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'Mitä sinä teit illalla?' means 'What did you do in the evening?'."
+              "explanation": "Eilen (yesterday) needs the past tense: tehdä → sinä teit."
             },
             {
               "id": "fi-l7-q15",
               "type": "scramble",
-              "prompt": "Assemble: 'We ate dinner together'",
+              "prompt": "Put the words in order: 'We ate dinner together at home.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -7752,15 +7787,16 @@
                 "Söimme",
                 "illallista",
                 "yhdessä",
-                "aamiaista"
+                "kotona."
               ],
               "correctTokens": [
                 "Söimme",
                 "illallista",
-                "yhdessä"
+                "yhdessä",
+                "kotona."
               ],
               "pairs": [],
-              "explanation": "'Söimme' is 'we ate' and 'yhdessä' means 'together'."
+              "explanation": "Syödä → söimme (we ate). Kotona = at home."
             },
             {
               "id": "fi-l7-q16",
@@ -7791,7 +7827,7 @@
                   "english": "I woke up"
                 }
               ],
-              "explanation": ""
+              "explanation": "asuin (I lived), opin (I learned), soitin (I called), heräsin (I woke up)."
             },
             {
               "id": "fi-l7-q17",
@@ -7879,7 +7915,7 @@
         },
         {
           "id": "fi-u1-l9",
-          "title": "Lesson 11: Present tense",
+          "title": "Lesson 11: The Present Tense",
           "description": "Master Finnish present tense verb endings across all pronouns, question forms, and negatives.",
           "xp": 30,
           "questions": [
@@ -7931,7 +7967,7 @@
                   "english": "They are"
                 }
               ],
-              "explanation": ""
+              "explanation": "olla: minä olen, sinä olet, hän on, he ovat."
             },
             {
               "id": "fi-l9-q3",
@@ -7955,7 +7991,7 @@
             {
               "id": "fi-l9-q4",
               "type": "scramble",
-              "prompt": "Assemble: 'We live in Finland'",
+              "prompt": "Put the words in order: 'We live in Finland now.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -7964,16 +8000,17 @@
               "tokens": [
                 "Me",
                 "asumme",
-                "Suomessa",
-                "asun"
+                "nyt",
+                "Suomessa."
               ],
               "correctTokens": [
                 "Me",
                 "asumme",
-                "Suomessa"
+                "nyt",
+                "Suomessa."
               ],
               "pairs": [],
-              "explanation": "'Me asumme Suomessa' means 'We live in Finland'."
+              "explanation": "Asua → me asumme. Suomessa = in Finland."
             },
             {
               "id": "fi-l9-q5",
@@ -8023,7 +8060,7 @@
                   "english": "We read"
                 }
               ],
-              "explanation": ""
+              "explanation": "lukea: luen, luet, lukee, luemme. The k disappears in the weak forms (luen) but stays in lukee."
             },
             {
               "id": "fi-l9-q7",
@@ -8085,7 +8122,7 @@
             {
               "id": "fi-l9-q10",
               "type": "scramble",
-              "prompt": "Assemble: 'Do you speak English?'",
+              "prompt": "Put the words in order: 'Do you speak English or Finnish?'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -8094,16 +8131,19 @@
               "tokens": [
                 "Puhutko",
                 "sinä",
-                "englantia?",
-                "suomea"
+                "englantia",
+                "vai",
+                "suomea?"
               ],
               "correctTokens": [
                 "Puhutko",
                 "sinä",
-                "englantia?"
+                "englantia",
+                "vai",
+                "suomea?"
               ],
               "pairs": [],
-              "explanation": "Attaching '-ko/-kö' forms a yes/no question: 'Puhutko sinä englantia?'."
+              "explanation": "Vai = or (in questions). Both languages take the partitive."
             },
             {
               "id": "fi-l9-q11",
@@ -8134,7 +8174,7 @@
                   "english": "We don't know"
                 }
               ],
-              "explanation": ""
+              "explanation": "Negative: en/et/ei/emme + the stem tiedä."
             },
             {
               "id": "fi-l9-q12",
@@ -8196,7 +8236,7 @@
             {
               "id": "fi-l9-q15",
               "type": "scramble",
-              "prompt": "Assemble: 'I am going home now'",
+              "prompt": "Put the words in order: 'I am going home now, bye!'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -8205,16 +8245,19 @@
               "tokens": [
                 "Menen",
                 "nyt",
-                "kotiin",
-                "huomenna"
+                "kotiin,",
+                "hei",
+                "hei!"
               ],
               "correctTokens": [
                 "Menen",
                 "nyt",
-                "kotiin"
+                "kotiin,",
+                "hei",
+                "hei!"
               ],
               "pairs": [],
-              "explanation": "'Menen nyt kotiin' means 'I am going home now'."
+              "explanation": "Kotiin = (to) home. Hei hei = bye bye."
             },
             {
               "id": "fi-l9-q16",
@@ -8245,7 +8288,7 @@
                   "english": "They come"
                 }
               ],
-              "explanation": ""
+              "explanation": "tulla: tulen, tulet, tulemme, tulevat."
             },
             {
               "id": "fi-l9-q17",
@@ -8333,7 +8376,7 @@
         },
         {
           "id": "fi-u1-l10",
-          "title": "Lesson 12: Talk about places",
+          "title": "Lesson 12: Places",
           "description": "Explore cities, schools, nature, transit, and master Finnish location cases (-ssa, -lla, -lle, -on).",
           "xp": 30,
           "questions": [
@@ -8385,30 +8428,31 @@
                   "english": "Forest"
                 }
               ],
-              "explanation": ""
+              "explanation": "kaupunki (city), koulu (school), järvi (lake), metsä (forest)."
             },
             {
               "id": "fi-l10-q3",
               "type": "scramble",
-              "prompt": "Assemble: 'Where is the library?'",
+              "prompt": "Put the words in order: 'Excuse me, where is the library?'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [],
               "correctAnswer": "",
               "tokens": [
-                "Missä",
+                "Anteeksi,",
+                "missä",
                 "on",
-                "kirjasto?",
-                "koulu"
+                "kirjasto?"
               ],
               "correctTokens": [
-                "Missä",
+                "Anteeksi,",
+                "missä",
                 "on",
                 "kirjasto?"
               ],
               "pairs": [],
-              "explanation": "'Missä on kirjasto?' translates to 'Where is the library?'."
+              "explanation": "Missä on …? = Where is …?"
             },
             {
               "id": "fi-l10-q4",
@@ -8477,7 +8521,7 @@
                   "english": "Sea"
                 }
               ],
-              "explanation": ""
+              "explanation": "ravintola (restaurant), kauppa (shop), puisto (park), meri (sea)."
             },
             {
               "id": "fi-l10-q7",
@@ -8590,7 +8634,7 @@
                   "english": "Church"
                 }
               ],
-              "explanation": ""
+              "explanation": "tori (market square), ranta (beach), museo (museum), kirkko (church)."
             },
             {
               "id": "fi-l10-q12",
@@ -8703,7 +8747,7 @@
                   "english": "Island"
                 }
               ],
-              "explanation": ""
+              "explanation": "katu (street), silta (bridge), vuori (mountain), saari (island)."
             },
             {
               "id": "fi-l10-q17",
@@ -8765,25 +8809,26 @@
             {
               "id": "fi-l10-q20",
               "type": "scramble",
-              "prompt": "Assemble: 'The train station is over there'",
+              "prompt": "Put the words in order: 'The train station is over there.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [],
               "correctAnswer": "",
               "tokens": [
-                "Juna-asema",
+                "Rautatieasema",
                 "on",
                 "tuolla",
-                "täällä"
+                "vasemmalla."
               ],
               "correctTokens": [
-                "Juna-asema",
+                "Rautatieasema",
                 "on",
-                "tuolla"
+                "tuolla",
+                "vasemmalla."
               ],
               "pairs": [],
-              "explanation": "'Tuolla' indicates over there: 'Juna-asema on tuolla'."
+              "explanation": "Tuolla = over there. Vasemmalla = on the left."
             }
           ]
         },
@@ -8841,7 +8886,7 @@
                   "english": "Goodbye"
                 }
               ],
-              "explanation": ""
+              "explanation": "Moi/hei (hi), kiitos paljon (thanks a lot), ole hyvä (you’re welcome), näkemiin (goodbye)."
             },
             {
               "id": "fi-u1-rev-q3",
@@ -8865,25 +8910,28 @@
             {
               "id": "fi-u1-rev-q4",
               "type": "scramble",
-              "prompt": "Assemble: 'How are you?'",
+              "prompt": "Put the words in order: 'Hi! How are you today?'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [],
               "correctAnswer": "",
               "tokens": [
+                "Hei!",
                 "Mitä",
                 "sinulle",
-                "kuuluu?",
-                "hyvää"
+                "kuuluu",
+                "tänään?"
               ],
               "correctTokens": [
+                "Hei!",
                 "Mitä",
                 "sinulle",
-                "kuuluu?"
+                "kuuluu",
+                "tänään?"
               ],
               "pairs": [],
-              "explanation": "'Mitä sinulle kuuluu?' (or simply 'Mitä kuuluu?') means 'How are you?'."
+              "explanation": "Mitä sinulle kuuluu? = How are you? (literally: what is heard to you?)"
             },
             {
               "id": "fi-u1-rev-q5",
@@ -8933,7 +8981,7 @@
                   "english": "We"
                 }
               ],
-              "explanation": ""
+              "explanation": "minä (I), sinä (you), hän (he or she), me (we)."
             },
             {
               "id": "fi-u1-rev-q7",
@@ -9002,12 +9050,12 @@
                   "english": "Kitchen"
                 }
               ],
-              "explanation": ""
+              "explanation": "pöytä (table), tuoli (chair), sänky (bed), keittiö (kitchen)."
             },
             {
               "id": "fi-u1-rev-q10",
               "type": "scramble",
-              "prompt": "Assemble: 'The book is on the table'",
+              "prompt": "Put the words in order: 'The book is on the kitchen table.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -9016,16 +9064,17 @@
               "tokens": [
                 "Kirja",
                 "on",
-                "pöydällä",
-                "tuolilla"
+                "keittiön",
+                "pöydällä."
               ],
               "correctTokens": [
                 "Kirja",
                 "on",
-                "pöydällä"
+                "keittiön",
+                "pöydällä."
               ],
               "pairs": [],
-              "explanation": "'Pöydällä' is the adessive case (-lla) meaning 'on the table'."
+              "explanation": "Pöydällä = on the table (adessive -llä). Keittiön = the kitchen's."
             },
             {
               "id": "fi-u1-rev-q11",
@@ -9094,7 +9143,7 @@
                   "english": "Sanoin (I said)"
                 }
               ],
-              "explanation": ""
+              "explanation": "Present → past: olen → olin, menen → menin, syön → söin, sanon → sanoin."
             },
             {
               "id": "fi-u1-rev-q14",
@@ -9137,25 +9186,26 @@
             {
               "id": "fi-u1-rev-q16",
               "type": "scramble",
-              "prompt": "Assemble: 'I do not speak Finnish'",
+              "prompt": "Put the words in order: 'Sorry, I do not speak Finnish.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [],
               "correctAnswer": "",
               "tokens": [
-                "En",
+                "Anteeksi,",
+                "en",
                 "puhu",
-                "suomea",
-                "puhun"
+                "suomea."
               ],
               "correctTokens": [
-                "En",
+                "Anteeksi,",
+                "en",
                 "puhu",
-                "suomea"
+                "suomea."
               ],
               "pairs": [],
-              "explanation": "Negation: 'En puhu suomea' (negative auxiliary 'en' + verb stem)."
+              "explanation": "Negative: en + verb stem: en puhu. Suomea stays partitive."
             },
             {
               "id": "fi-u1-rev-q17",
@@ -9186,7 +9236,7 @@
                   "english": "Restaurant"
                 }
               ],
-              "explanation": ""
+              "explanation": "kauppa (shop), apteekki (pharmacy), sairaala (hospital), ravintola (restaurant)."
             },
             {
               "id": "fi-u1-rev-q18",
@@ -9229,7 +9279,7 @@
             {
               "id": "fi-u1-rev-q20",
               "type": "scramble",
-              "prompt": "Assemble: 'Welcome to Finland!'",
+              "prompt": "Put the words in order: 'Welcome to Finland and Helsinki!'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -9237,16 +9287,18 @@
               "correctAnswer": "",
               "tokens": [
                 "Tervetuloa",
-                "Suomeen!",
-                "Suomessa",
-                "Hei"
+                "Suomeen",
+                "ja",
+                "Helsinkiin!"
               ],
               "correctTokens": [
                 "Tervetuloa",
-                "Suomeen!"
+                "Suomeen",
+                "ja",
+                "Helsinkiin!"
               ],
               "pairs": [],
-              "explanation": "'Tervetuloa Suomeen!' welcomes someone into Finland (illative case)."
+              "explanation": "Tervetuloa takes the illative (into): Suomeen, Helsinkiin."
             }
           ]
         }
@@ -9315,7 +9367,7 @@
                   "english": "Tea (partitive)"
                 }
               ],
-              "explanation": ""
+              "explanation": "Partitive: add -a/-ä (maitoa, leipää) or -ta/-tä after a long vowel (teetä). Vesi is irregular: vettä."
             },
             {
               "id": "fi-u2-l1-q3",
@@ -9436,7 +9488,7 @@
                   "english": "By what? (By bus)"
                 }
               ],
-              "explanation": ""
+              "explanation": "Missä? = where (in), mistä? = from where, mihin? = to where, millä? = by what (means)."
             },
             {
               "id": "fi-u2-l2-q3",
@@ -9460,7 +9512,7 @@
             {
               "id": "fi-u2-l2-q4",
               "type": "scramble",
-              "prompt": "Assemble: 'I am going into the library'",
+              "prompt": "Put the words in order: 'I am going to the library now to read.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -9470,15 +9522,16 @@
                 "Menen",
                 "nyt",
                 "kirjastoon",
-                "kirjastossa"
+                "lukemaan."
               ],
               "correctTokens": [
                 "Menen",
                 "nyt",
-                "kirjastoon"
+                "kirjastoon",
+                "lukemaan."
               ],
               "pairs": [],
-              "explanation": "Illative lengthens the vowel + n: 'kirjasto' -> 'kirjastoon'."
+              "explanation": "Illative = into: kirjasto → kirjastoon (lengthen the vowel + n)."
             },
             {
               "id": "fi-u2-l2-q5",
@@ -9555,30 +9608,31 @@
                   "english": "Cash register / Checkout"
                 }
               ],
-              "explanation": ""
+              "explanation": "ostoskori (basket), kuitti (receipt), alennus (discount), kassa (checkout)."
             },
             {
               "id": "fi-u2-l3-q3",
               "type": "scramble",
-              "prompt": "Assemble: 'I pay by card'",
+              "prompt": "Put the words in order: 'Can I pay by card, please?'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [],
               "correctAnswer": "",
               "tokens": [
-                "Maksan",
+                "Voinko",
+                "maksaa",
                 "kortilla,",
-                "kiitos",
-                "käteisellä"
+                "kiitos?"
               ],
               "correctTokens": [
-                "Maksan",
+                "Voinko",
+                "maksaa",
                 "kortilla,",
-                "kiitos"
+                "kiitos?"
               ],
               "pairs": [],
-              "explanation": "The adessive case '-lla' marks instrument: 'kortilla' (by card)."
+              "explanation": "Kortilla = by card (adessive -lla marks the means)."
             },
             {
               "id": "fi-u2-l3-q4",
@@ -9674,7 +9728,7 @@
                   "english": "The wind is blowing hard"
                 }
               ],
-              "explanation": ""
+              "explanation": "Aurinko paistaa (sun shines), sataa vettä (rain), sataa lunta (snow), tuulee (it’s windy)."
             },
             {
               "id": "fi-u2-l4-q3",
@@ -9814,7 +9868,7 @@
                   "english": "At the market square"
                 }
               ],
-              "explanation": ""
+              "explanation": "Inside: talossa (in), talosta (out of), taloon (into). On a surface or open place: torilla (at the market)."
             },
             {
               "id": "fi-u2-rev-q4",
@@ -9838,7 +9892,7 @@
             {
               "id": "fi-u2-rev-q5",
               "type": "scramble",
-              "prompt": "Assemble the café order: 'Saisinko yhden korvapuustin?'",
+              "prompt": "Put the words in order: 'Could I have one cinnamon bun, please?'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -9847,16 +9901,17 @@
               "tokens": [
                 "Saisinko",
                 "yhden",
-                "korvapuustin?",
-                "kiitos"
+                "korvapuustin,",
+                "kiitos?"
               ],
               "correctTokens": [
                 "Saisinko",
                 "yhden",
-                "korvapuustin?"
+                "korvapuustin,",
+                "kiitos?"
               ],
               "pairs": [],
-              "explanation": "'Saisinko yhden korvapuustin?' is the polite way to ask for a cinnamon bun."
+              "explanation": "Saisinko? = Could I have? (polite conditional). Korvapuusti is the Finnish cinnamon bun."
             },
             {
               "id": "fi-u2-rev-q6",
@@ -9925,7 +9980,7 @@
                   "english": "It is severely freezing"
                 }
               ],
-              "explanation": ""
+              "explanation": "Pakkanen = frost, below zero. Kova pakkanen = hard frost."
             },
             {
               "id": "fi-u2-rev-q9",
@@ -10038,7 +10093,7 @@
                   "english": "Ends in -ata / -ota / -uta"
                 }
               ],
-              "explanation": ""
+              "explanation": "The infinitive ending tells you the verb type: -Va (asua), -da (syödä), -la/-na/-ra/-sta (tulla), -ata/-ota/-uta (haluta)."
             },
             {
               "id": "fi-u3-l1-q3",
@@ -10159,7 +10214,7 @@
                   "english": "Partitive (uncountable matter)"
                 }
               ],
-              "explanation": ""
+              "explanation": "Partitive object: unfinished action, negative sentence or a substance. -n object: a finished, whole action."
             },
             {
               "id": "fi-u3-l2-q3",
@@ -10183,7 +10238,7 @@
             {
               "id": "fi-u3-l2-q4",
               "type": "scramble",
-              "prompt": "Assemble: 'She is writing an email'",
+              "prompt": "Put the words in order: 'She is writing an email to her boss.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -10193,15 +10248,16 @@
                 "Hän",
                 "kirjoittaa",
                 "sähköpostia",
-                "kirjeen"
+                "esihenkilölleen."
               ],
               "correctTokens": [
                 "Hän",
                 "kirjoittaa",
-                "sähköpostia"
+                "sähköpostia",
+                "esihenkilölleen."
               ],
               "pairs": [],
-              "explanation": "Ongoing unfinished action takes the partitive: 'sähköpostia'."
+              "explanation": "An unfinished action takes the partitive: kirjoittaa sähköpostia. Esihenkilölleen = to her boss."
             },
             {
               "id": "fi-u3-l2-q5",
@@ -10278,7 +10334,7 @@
                   "english": "Cycling / Biking"
                 }
               ],
-              "explanation": ""
+              "explanation": "hiihto (skiing), uinti (swimming), valokuvaus (photography), pyöräily (cycling)."
             },
             {
               "id": "fi-u3-l3-q3",
@@ -10399,7 +10455,7 @@
                   "english": "Behind"
                 }
               ],
-              "explanation": ""
+              "explanation": "These follow a genitive: pöydän päällä (on the table), talon vieressä (next to the house)."
             },
             {
               "id": "fi-u3-l4-q3",
@@ -10520,7 +10576,7 @@
                   "english": "Herään (I wake up)"
                 }
               ],
-              "explanation": ""
+              "explanation": "The minä form ends in -n: puhun, juon, tulen, herään."
             },
             {
               "id": "fi-u3-rev-q3",
@@ -10633,7 +10689,7 @@
                   "english": "I play the piano"
                 }
               ],
-              "explanation": ""
+              "explanation": "Pelata and soittaa take the partitive: pelaan jalkapalloa, soitan pianoa."
             },
             {
               "id": "fi-u3-rev-q8",
@@ -10676,7 +10732,7 @@
             {
               "id": "fi-u3-rev-q10",
               "type": "scramble",
-              "prompt": "Assemble: 'We eat dinner together'",
+              "prompt": "Put the words in order: 'We eat dinner together on Sundays.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -10686,15 +10742,16 @@
                 "Syömme",
                 "päivällistä",
                 "yhdessä",
-                "yksin"
+                "sunnuntaisin."
               ],
               "correctTokens": [
                 "Syömme",
                 "päivällistä",
-                "yhdessä"
+                "yhdessä",
+                "sunnuntaisin."
               ],
               "pairs": [],
-              "explanation": "'Syömme päivällistä yhdessä' translates to 'We eat dinner together'."
+              "explanation": "Sunnuntaisin = on Sundays (the -isin ending means 'every')."
             }
           ]
         }
@@ -10763,7 +10820,7 @@
                   "english": "I did not sleep (-nut)"
                 }
               ],
-              "explanation": ""
+              "explanation": "Negative past: en/et/ei + -nut (one person), emme/ette/eivät + -neet (several)."
             },
             {
               "id": "fi-u4-l1-q3",
@@ -10884,10 +10941,10 @@
                   "english": "No need to wake up"
                 }
               ],
-              "explanation": ""
+              "explanation": "Täytyy and pitää take a genitive subject (minun, sinun). Ei tarvitse = no need."
             },
             {
-              "id": "fi-u4-l3-q3",
+              "id": "fi-u4-l2-q3",
               "type": "fill_blank",
               "prompt": "",
               "phrase": "",
@@ -11006,7 +11063,7 @@
                   "english": "Runny nose / Cold"
                 }
               ],
-              "explanation": ""
+              "explanation": "kuume (fever), yskä (cough), kurkkukipu (sore throat), nuha (runny nose)."
             },
             {
               "id": "fi-u4-l3-q3",
@@ -11130,7 +11187,7 @@
                   "english": "Transfer / Change of train"
                 }
               ],
-              "explanation": ""
+              "explanation": "laituri (platform), myöhässä (late), aikataulu (timetable), vaihto (change of train)."
             },
             {
               "id": "fi-u4-l4-q3",
@@ -11270,7 +11327,7 @@
                   "english": "We must wait"
                 }
               ],
-              "explanation": ""
+              "explanation": "Genitive subject + täytyy/pitää + infinitive: minun täytyy lähteä."
             },
             {
               "id": "fi-u4-rev-q4",
@@ -11383,7 +11440,7 @@
                   "english": "Delayed / Late"
                 }
               ],
-              "explanation": ""
+              "explanation": "Laituri (platform), aikataulu (timetable), vaihtoyhteys (connection), myöhässä (delayed)."
             },
             {
               "id": "fi-u4-rev-q9",
@@ -11497,7 +11554,7 @@
                   "english": "Cities (partitive pl)"
                 }
               ],
-              "explanation": ""
+              "explanation": "Partitive plural adds -ja/-jä or -ita/-itä: taloja, omenoita, kukkia, kaupunkeja."
             },
             {
               "id": "fi-u5-l1-q3",
@@ -11521,7 +11578,7 @@
             {
               "id": "fi-u5-l1-q4",
               "type": "scramble",
-              "prompt": "Assemble: 'The children are playing outside'",
+              "prompt": "Put the words in order: 'The children are playing outside in the yard.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -11531,15 +11588,16 @@
                 "Lapset",
                 "leikkivät",
                 "ulkona",
-                "lapsia"
+                "pihalla."
               ],
               "correctTokens": [
                 "Lapset",
                 "leikkivät",
-                "ulkona"
+                "ulkona",
+                "pihalla."
               ],
               "pairs": [],
-              "explanation": "Subject plural takes -t: 'Lapsi' -> 'Lapset'."
+              "explanation": "Plural subject lapset → verb leikkivät. Pihalla = in the yard."
             },
             {
               "id": "fi-u5-l1-q5",
@@ -11616,7 +11674,7 @@
                   "english": "I would go if I could"
                 }
               ],
-              "explanation": ""
+              "explanation": "The conditional adds -isi-: haluaisin (I would like), olisin (I would be), voisitko (could you)."
             },
             {
               "id": "fi-u5-l2-q3",
@@ -11737,7 +11795,7 @@
                   "english": "Biggest / Largest"
                 }
               ],
-              "explanation": ""
+              "explanation": "Hyvä – parempi – paras is irregular. Most adjectives take -mpi and -in: suuri – suurempi – suurin."
             },
             {
               "id": "fi-u5-l3-q3",
@@ -11860,7 +11918,7 @@
                   "english": "Proactive / Self-starter"
                 }
               ],
-              "explanation": ""
+              "explanation": "Words for a CV: tunnollinen (conscientious), joustava (flexible), luotettava (reliable), oma-aloitteinen (proactive)."
             },
             {
               "id": "fi-u5-l4-q3",
@@ -11884,7 +11942,7 @@
             {
               "id": "fi-u5-l4-q4",
               "type": "scramble",
-              "prompt": "Assemble: 'I am used to team work'",
+              "prompt": "Put the words in order: 'I am used to working in a team.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -11893,16 +11951,17 @@
               "tokens": [
                 "Olen",
                 "tottunut",
-                "tiimityöhön",
-                "yksintyöhön"
+                "tekemään",
+                "tiimityötä."
               ],
               "correctTokens": [
                 "Olen",
                 "tottunut",
-                "tiimityöhön"
+                "tekemään",
+                "tiimityötä."
               ],
               "pairs": [],
-              "explanation": "'Tottunut' takes illative: 'tottunut tiimityöhön'."
+              "explanation": "Tottua + -maan infinitive: olen tottunut tekemään (I am used to doing)."
             },
             {
               "id": "fi-u5-l4-q5",
@@ -11998,7 +12057,7 @@
                   "english": "I would eat something delicious"
                 }
               ],
-              "explanation": ""
+              "explanation": "All use the conditional -isi-: ostaisin, matkustaisin, voisitko, söisin."
             },
             {
               "id": "fi-u5-rev-q4",
@@ -12093,7 +12152,7 @@
                   "english": "Paras (Best)"
                 }
               ],
-              "explanation": ""
+              "explanation": "Superlative -in: suurin, vanhin, kaunein. Hyvä is irregular: paras."
             },
             {
               "id": "fi-u5-rev-q8",
@@ -12214,23 +12273,23 @@
               "correctTokens": [],
               "pairs": [
                 {
-                  "native": "Puhua -> Puhutaan",
-                  "english": "To speak -> Is spoken"
+                  "native": "Puhua → puhutaan",
+                  "english": "People speak / is spoken"
                 },
                 {
-                  "native": "Tehdä -> Tehdään",
-                  "english": "To do -> Is done"
+                  "native": "Tehdä → tehdään",
+                  "english": "People do / is done"
                 },
                 {
-                  "native": "Syödä -> Syödään",
-                  "english": "To eat -> Is eaten"
+                  "native": "Syödä → syödään",
+                  "english": "People eat / let’s eat"
                 },
                 {
-                  "native": "Mennä -> Mennään",
-                  "english": "To go -> Let's go / Is gone"
+                  "native": "Mennä → mennään",
+                  "english": "People go / let’s go"
                 }
               ],
-              "explanation": ""
+              "explanation": "The passive has no named doer: 'täällä puhutaan suomea' = Finnish is spoken here. In speech it also means 'we' or 'let's': mennään!"
             },
             {
               "id": "fi-u6-l1-q3",
@@ -12254,7 +12313,7 @@
             {
               "id": "fi-u6-l1-q4",
               "type": "scramble",
-              "prompt": "Assemble: 'Shall we go to lunch together?' (Spoken passive 'we')",
+              "prompt": "Put the words in order: 'Shall we go to lunch together?' (spoken 'we' passive)",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -12263,16 +12322,17 @@
               "tokens": [
                 "Mennäänkö",
                 "yhdessä",
-                "lounaalle?",
-                "syödään"
+                "syömään",
+                "lounasta?"
               ],
               "correctTokens": [
                 "Mennäänkö",
                 "yhdessä",
-                "lounaalle?"
+                "syömään",
+                "lounasta?"
               ],
               "pairs": [],
-              "explanation": "In spoken Finnish, 'me mennään' / 'mennäänkö' replaces 'me menemme'."
+              "explanation": "In speech the passive means 'we' or 'let's': mennään. Mennäänkö? = shall we go?"
             },
             {
               "id": "fi-u6-l1-q5",
@@ -12349,7 +12409,7 @@
                   "english": "We had not seen (Neg. Pluskvamperfekti)"
                 }
               ],
-              "explanation": ""
+              "explanation": "Perfect = olla (present) + -nut/-neet; pluperfect = olla (past) + -nut/-neet."
             },
             {
               "id": "fi-u6-l2-q3",
@@ -12472,14 +12532,14 @@
                   "english": "What is your opinion?"
                 }
               ],
-              "explanation": ""
+              "explanation": "Olen samaa mieltä (I agree), olen eri mieltä (I disagree), haluaisin lisätä (I’d like to add), mitä mieltä olet? (what do you think?)."
             },
             {
               "id": "fi-u6-l3-q3",
               "type": "fill_blank",
               "prompt": "",
               "phrase": "",
-              "sentence": "Mielestäni tämä ehdotus on erittäin ___ (hyvä).",
+              "sentence": "Mielestäni tämä on erittäin ___ ehdotus.",
               "missingWord": "hyvä",
               "options": [
                 "hyvä",
@@ -12491,12 +12551,12 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "Predicative agreement: 'ehdotus on erittäin hyvä'."
+              "explanation": "Before a noun in the nominative (ehdotus), the adjective is also nominative: hyvä ehdotus."
             },
             {
               "id": "fi-u6-l3-q4",
               "type": "scramble",
-              "prompt": "Assemble: 'Can we agree on the deadline?'",
+              "prompt": "Put the words in order: 'Can we agree on the new schedule?'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -12505,16 +12565,17 @@
               "tokens": [
                 "Voimmeko",
                 "sopia",
-                "aikataulusta?",
-                "kokouksesta"
+                "uudesta",
+                "aikataulusta?"
               ],
               "correctTokens": [
                 "Voimmeko",
                 "sopia",
+                "uudesta",
                 "aikataulusta?"
               ],
               "pairs": [],
-              "explanation": "'Sopia' + elative (-sta): 'sopia aikataulusta'."
+              "explanation": "Sopia + elative (-sta): sopia aikataulusta = agree on the schedule."
             },
             {
               "id": "fi-u6-l3-q5",
@@ -12591,7 +12652,7 @@
                   "english": "Economic growth"
                 }
               ],
-              "explanation": ""
+              "explanation": "Common news words: pääministeri, työttömyys, ilmastonmuutos, talouden kasvu."
             },
             {
               "id": "fi-u6-l4-q3",
@@ -12731,7 +12792,7 @@
                   "english": "Olin asunut Suomessa"
                 }
               ],
-              "explanation": ""
+              "explanation": "asun (present), asuin (past), olen asunut (perfect), olin asunut (pluperfect)."
             },
             {
               "id": "fi-u6-rev-q4",
@@ -12809,23 +12870,23 @@
               "correctTokens": [],
               "pairs": [
                 {
-                  "native": "Määräaika (Deadline)",
-                  "english": "Due date for submission"
+                  "native": "Määräaika",
+                  "english": "Deadline"
                 },
                 {
-                  "native": "Esihenkilö (Supervisor)",
-                  "english": "Team lead / Manager"
+                  "native": "Esihenkilö",
+                  "english": "Supervisor / manager"
                 },
                 {
-                  "native": "Etätyö (Remote work)",
-                  "english": "Working from home"
+                  "native": "Etätyö",
+                  "english": "Remote work"
                 },
                 {
-                  "native": "Perehdytys (Onboarding)",
-                  "english": "Orientation for new hires"
+                  "native": "Perehdytys",
+                  "english": "Onboarding"
                 }
               ],
-              "explanation": ""
+              "explanation": "Common workplace words. Esihenkilö has replaced the older esimies (supervisor)."
             },
             {
               "id": "fi-u6-rev-q8",
@@ -12868,7 +12929,7 @@
             {
               "id": "fi-u6-rev-q10",
               "type": "scramble",
-              "prompt": "Assemble: 'The project was completed on schedule'",
+              "prompt": "Put the words in order: 'The project was completed on schedule and on budget.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -12878,15 +12939,18 @@
                 "Projekti",
                 "valmistui",
                 "aikataulussa",
-                "budjetissa"
+                "ja",
+                "budjetissa."
               ],
               "correctTokens": [
                 "Projekti",
                 "valmistui",
-                "aikataulussa"
+                "aikataulussa",
+                "ja",
+                "budjetissa."
               ],
               "pairs": [],
-              "explanation": "'Aikataulussa' in inessive means 'on schedule / on time'."
+              "explanation": "Valmistua = to be completed. Aikataulussa = on schedule."
             }
           ]
         }
@@ -12955,7 +13019,7 @@
                   "english": "That (conjunction)"
                 }
               ],
-              "explanation": ""
+              "explanation": "koska (because), vaikka (although), jotta (so that), että (that)."
             },
             {
               "id": "fi-u7-l1-q3",
@@ -13078,7 +13142,7 @@
                   "english": "Do not forget (Plural)"
                 }
               ],
-              "explanation": ""
+              "explanation": "Singular command = the stem (tule!). Plural or polite = -kaa/-kää (tulkaa!). Negative plural: älkää + -ko (älkää unohtako)."
             },
             {
               "id": "fi-u7-l2-q3",
@@ -13201,7 +13265,7 @@
                   "english": "Permanent address"
                 }
               ],
-              "explanation": ""
+              "explanation": "Kela handles benefits, henkilötunnus is your ID number, oleskelulupa is a residence permit."
             },
             {
               "id": "fi-u7-l3-q3",
@@ -13282,12 +13346,12 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "Hei / Hyvää päivää",
-                "Moi bro",
-                "Kultaseni",
-                "Morjens kaikille"
+                "Hyvää päivää / Arvoisa vastaanottaja",
+                "Moikka!",
+                "Terve vaan",
+                "Rakas ystävä"
               ],
-              "correctAnswer": "Hei / Hyvää päivää",
+              "correctAnswer": "Hyvää päivää / Arvoisa vastaanottaja",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
@@ -13322,7 +13386,7 @@
                   "english": "Thank you in advance for your assistance"
                 }
               ],
-              "explanation": ""
+              "explanation": "Standard phrases for formal emails: a sign-off, a reason for writing, an attachment and thanks in advance."
             },
             {
               "id": "fi-u7-l4-q3",
@@ -13462,7 +13526,7 @@
                   "english": "Read the instructions! (Plural)"
                 }
               ],
-              "explanation": ""
+              "explanation": "tule! (one person), istuutukaa! (polite/plural), älä unohda! (don’t, one person), lukekaa! (plural)."
             },
             {
               "id": "fi-u7-rev-q4",
@@ -13556,7 +13620,7 @@
                   "english": "Appeal period"
                 }
               ],
-              "explanation": ""
+              "explanation": "Arvoisa vastaanottaja opens, ystävällisin terveisin closes, liitteenä = attached, valitusaika = time allowed for an appeal."
             },
             {
               "id": "fi-u7-rev-q8",
@@ -13688,7 +13752,7 @@
                   "english": "To implement -> Implementation"
                 }
               ],
-              "explanation": ""
+              "explanation": "Formal style turns verbs into -minen nouns: kehittää → kehittäminen (developing)."
             },
             {
               "id": "fi-u8-l1-q3",
@@ -13809,7 +13873,7 @@
                   "english": "The book recommended by teacher (agent -mA)"
                 }
               ],
-              "explanation": ""
+              "explanation": "Participles: -vA (tuleva, coming), -nUt (päättynyt, ended), -tU (käsitelty, handled), agent -mA (opettajan suosittelema, recommended by the teacher)."
             },
             {
               "id": "fi-u8-l2-q3",
@@ -13933,7 +13997,7 @@
                   "english": "Sustainable development"
                 }
               ],
-              "explanation": ""
+              "explanation": "uusiutuva energia (renewable energy), tekoäly (AI), hiilijalanjälki (carbon footprint), kestävä kehitys (sustainable development)."
             },
             {
               "id": "fi-u8-l3-q3",
@@ -14055,26 +14119,26 @@
                   "english": "In conclusion / In summary"
                 }
               ],
-              "explanation": ""
+              "explanation": "sen sijaan (instead), siitä huolimatta (nevertheless), erityisesti (especially), yhteenvetona (in summary)."
             },
             {
               "id": "fi-u8-l4-q3",
               "type": "fill_blank",
               "prompt": "",
               "phrase": "",
-              "sentence": "Kustannukset kasvoivat, mutta ___ (siitä huolimatta) projekti valmistui ajallaan.",
+              "sentence": "Kustannukset kasvoivat, mutta ___ projekti valmistui ajallaan.",
               "missingWord": "siitä huolimatta",
               "options": [
                 "siitä huolimatta",
+                "sen vuoksi",
                 "koska",
-                "vaikka",
                 "jotta"
               ],
               "correctAnswer": "siitä huolimatta",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'Siitä huolimatta' = despite that / nevertheless."
+              "explanation": "Siitä huolimatta = nevertheless. 'Sen vuoksi' (because of that) would not fit with mutta."
             },
             {
               "id": "fi-u8-l4-q4",
@@ -14198,7 +14262,7 @@
                   "english": "Required qualification (participle of necessity)"
                 }
               ],
-              "explanation": ""
+              "explanation": "kasvava (growing, active), hyväksytty (approved, passive), tuleva (coming), vaadittava (that must be required)."
             },
             {
               "id": "fi-u8-rev-q4",
@@ -14292,7 +14356,7 @@
                   "english": "On the basis of the data..."
                 }
               ],
-              "explanation": ""
+              "explanation": "Formal debate phrases for conceding, contradicting, emphasising and citing evidence."
             },
             {
               "id": "fi-u8-rev-q8",
@@ -14396,7 +14460,7 @@
               "explanation": "Abessive means 'without': 'rahatta' = without money; 'syyttä' = without reason."
             },
             {
-              "id": "fi-u9-l2-q2",
+              "id": "fi-u9-l1-q2",
               "type": "matching",
               "prompt": "Match rare Finnish cases with examples:",
               "phrase": "",
@@ -14424,7 +14488,7 @@
                   "english": "With determined minds (-in)"
                 }
               ],
-              "explanation": ""
+              "explanation": "Abessive -tta = without (rahatta), comitative -ine = together with (lapsineen), instructive -in = by means of (omin silmin)."
             },
             {
               "id": "fi-u9-l1-q3",
@@ -14448,7 +14512,7 @@
             {
               "id": "fi-u9-l1-q4",
               "type": "scramble",
-              "prompt": "Assemble: 'President arrived with his spouse'",
+              "prompt": "Put the words in order: 'The president arrived with his spouse.' (comitative)",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -14457,16 +14521,17 @@
               "tokens": [
                 "Presidentti",
                 "saapui",
-                "puolisoineen",
-                "yksin"
+                "juhlaan",
+                "puolisoineen."
               ],
               "correctTokens": [
                 "Presidentti",
                 "saapui",
-                "puolisoineen"
+                "juhlaan",
+                "puolisoineen."
               ],
               "pairs": [],
-              "explanation": "Comitative case: 'puoliso-ine-en' = with his/her spouse."
+              "explanation": "Comitative -ine + possessive suffix: puolisoineen = with his/her spouse."
             },
             {
               "id": "fi-u9-l1-q5",
@@ -14543,7 +14608,7 @@
                   "english": "Ei tarvitse (no need)"
                 }
               ],
-              "explanation": ""
+              "explanation": "Spoken Finnish shortens words: mä oon = minä olen, me mennään = me menemme, toi = tuo, ei tartte = ei tarvitse."
             },
             {
               "id": "fi-u9-l2-q3",
@@ -14648,23 +14713,23 @@
               "correctTokens": [],
               "pairs": [
                 {
-                  "native": "Fiksu (Stadi slang)",
-                  "english": "Älykäs / Smart"
+                  "native": "Spora (Helsinki slang)",
+                  "english": "Raitiovaunu (tram)"
                 },
                 {
-                  "native": "Morjens (Tampere)",
-                  "english": "Hei / Hello"
+                  "native": "Moro (Tampere)",
+                  "english": "Hei (hello)"
                 },
                 {
-                  "native": "Katoppa (Pohjanmaa)",
-                  "english": "Katsohan / Look at that"
+                  "native": "Mie / sie (eastern dialects)",
+                  "english": "Minä / sinä"
                 },
                 {
-                  "native": "Kyllähän se (Savo)",
-                  "english": "Niinpä / Indeed"
+                  "native": "Skidi (Helsinki slang)",
+                  "english": "Lapsi (child)"
                 }
               ],
-              "explanation": ""
+              "explanation": "Helsinki slang has many Swedish loans (spora, skidi). 'Moro' is the Tampere greeting. The east says mie/sie for minä/sinä."
             },
             {
               "id": "fi-u9-l3-q3",
@@ -14714,7 +14779,7 @@
               "id": "fi-u9-l3-q5",
               "type": "audio_listen",
               "prompt": "Listen to the famous regional greeting and identify the city:",
-              "phrase": "Terveisiä Tampereelta nääs!",
+              "phrase": "Moro! Mitäs nääs kuuluu?",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -14727,7 +14792,7 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'Nääs' is the iconic particle of the Tampere dialect."
+              "explanation": "'Moro' and 'nääs' are famous markers of the Tampere area."
             }
           ]
         },
@@ -14774,37 +14839,37 @@
                 },
                 {
                   "native": "'Ihan kelpo suoritus'",
-                  "english": "Incredible, flawless job"
+                  "english": "An excellent job"
                 },
                 {
                   "native": "'Pikkusen viileä'",
-                  "english": "It is -25°C freezing cold"
+                  "english": "It is freezing cold"
                 },
                 {
                   "native": "'Onhan tässä nähty'",
-                  "english": "I am fed up with this"
+                  "english": "I've seen worse; nothing surprises me"
                 }
               ],
-              "explanation": ""
+              "explanation": "Finnish understatement says much less than it means: \"not quite smoothly\" can mean a disaster, \"quite decent\" can mean excellent."
             },
             {
               "id": "fi-u9-l4-q3",
               "type": "fill_blank",
               "prompt": "",
               "phrase": "",
-              "sentence": "Kun projekti epäonnistui täysin, hän sanoi: 'No, eipä mennyt kuin ___ (Strömsössä)'.",
+              "sentence": "Kun projekti epäonnistui, hän sanoi: 'No, eipä mennyt kuin ___.'",
               "missingWord": "Strömsössä",
               "options": [
                 "Strömsössä",
                 "Helsingissä",
                 "saunassa",
-                "metsässä"
+                "Lapissa"
               ],
               "correctAnswer": "Strömsössä",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'Ei mennyt niin kuin Strömsössä' is a legendary idiom meaning 'It didn't go smoothly like on the idyllic TV cooking show'."
+              "explanation": "'Ei mennyt kuin Strömsössä' = it didn't go like on Strömsö, a TV show where every DIY project works perfectly."
             },
             {
               "id": "fi-u9-l4-q4",
@@ -14928,7 +14993,7 @@
                   "english": "Telkkari"
                 }
               ],
-              "explanation": ""
+              "explanation": "minä olen → mä oon, me menemme → me mennään, yksitoista → ykstoist, televisio → telkkari."
             },
             {
               "id": "fi-u9-rev-q4",
@@ -14952,7 +15017,7 @@
             {
               "id": "fi-u9-rev-q5",
               "type": "scramble",
-              "prompt": "Assemble in colloquial spoken Finnish: 'Mä lähen nyt himaan'",
+              "prompt": "Put the words in order: 'I'm heading home now.' (spoken Finnish)",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -14972,7 +15037,7 @@
                 "himaan"
               ],
               "pairs": [],
-              "explanation": "'Mä lähen nyt himaan' = 'I'm leaving for home now' in casual puhekieli."
+              "explanation": "Spoken Finnish: mä = minä, lähen = lähden, himaan = kotiin (slang for 'home')."
             },
             {
               "id": "fi-u9-rev-q6",
@@ -15007,22 +15072,22 @@
               "pairs": [
                 {
                   "native": "Mie ja sie",
-                  "english": "Eastern / Karelian / Lapland dialects"
+                  "english": "Eastern dialects (Karelia, Savo)"
                 },
                 {
-                  "native": "Ketä siellä oli?",
-                  "english": "Southwestern (Turku) dialect"
+                  "native": "Mää ja sää",
+                  "english": "South-western dialect (Turku)"
                 },
                 {
                   "native": "Nääs ja moro",
-                  "english": "Tampere / Häme regional marker"
+                  "english": "Tampere area"
                 },
                 {
-                  "native": "Daa / stadi slang",
-                  "english": "Helsinki metropolitan urban dialect"
+                  "native": "Spora ja skidi",
+                  "english": "Helsinki slang"
                 }
               ],
-              "explanation": ""
+              "explanation": "Each region has typical words: mie/sie in the east, mää/sää in the south-west, nääs and moro in Tampere, Swedish-based slang in Helsinki."
             },
             {
               "id": "fi-u9-rev-q8",
@@ -15065,7 +15130,7 @@
             {
               "id": "fi-u9-rev-q10",
               "type": "scramble",
-              "prompt": "Assemble: 'Ootsä nähny mun puhelinta?'",
+              "prompt": "Put the words in order: 'Have you seen my phone?' (spoken Finnish)",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -15085,7 +15150,7 @@
                 "puhelinta?"
               ],
               "pairs": [],
-              "explanation": "Spoken contraction for 'Oletko sinä nähnyt minun puhelintani?'."
+              "explanation": "Ootsä = oletko sinä, nähny = nähnyt, mun = minun."
             }
           ]
         }
@@ -15147,14 +15212,14 @@
                 },
                 {
                   "native": "Juosten",
-                  "english": "By running (1st inf instructive -en)"
+                  "english": "By running (2nd infinitive instructive -en)"
                 },
                 {
                   "native": "Muistaakseni",
                   "english": "As far as I remember (-kseni)"
                 }
               ],
-              "explanation": ""
+              "explanation": "These forms shorten whole clauses: tullessaan = kun hän tuli, saavuttaakseen = jotta hän saavuttaisi."
             },
             {
               "id": "fi-u10-l1-q3",
@@ -15277,26 +15342,26 @@
                   "english": "Applicable law"
                 }
               ],
-              "explanation": ""
+              "explanation": "lainsäädäntö (legislation), valituskelpoinen (open to appeal), oikeusturva (legal protection), sovellettava laki (applicable law)."
             },
             {
               "id": "fi-u10-l2-q3",
               "type": "fill_blank",
               "prompt": "",
               "phrase": "",
-              "sentence": "Päätös tulee voimaan heti sen ___ (publish/promulgation) jälkeen.",
-              "missingWord": "julkistamisen",
+              "sentence": "Laki tulee voimaan heti sen ___ jälkeen.",
+              "missingWord": "julkaisemisen",
               "options": [
-                "julkistamisen",
-                "julkistaa",
+                "julkaisemisen",
+                "julkaista",
                 "julkaistu",
-                "julki"
+                "julkaisu"
               ],
-              "correctAnswer": "julkistamisen",
+              "correctAnswer": "julkaisemisen",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "Genitive action noun: 'julkistamisen jälkeen' (after promulgation)."
+              "explanation": "Jälkeen takes the genitive: julkaiseminen → julkaisemisen (after its publication)."
             },
             {
               "id": "fi-u10-l2-q4",
@@ -15362,9 +15427,9 @@
               "missingWord": "",
               "options": [
                 "Olemme saapuneet merkittävään käännekohtaan",
-                "Moi kaikki, mitä kuuluu?",
-                "En tiedä mitä sanoa",
-                "Lopetetaanpa tähän"
+                "Tässä vähän asiaa tästä aiheesta",
+                "No niin, aloitetaanpa",
+                "Kiitos, siinä kaikki"
               ],
               "correctAnswer": "Olemme saapuneet merkittävään käännekohtaan",
               "tokens": [],
@@ -15401,10 +15466,10 @@
                   "english": "All things considered"
                 }
               ],
-              "explanation": ""
+              "explanation": "arvoisa yleisö (esteemed audience), haluaisin tähdentää (I want to stress), kiistaton tosiasia (undeniable fact), kaiken kaikkiaan (all in all)."
             },
             {
-              "id": "fi-u3-l3-q3",
+              "id": "fi-u10-l3-q3",
               "type": "fill_blank",
               "prompt": "",
               "phrase": "",
@@ -15512,7 +15577,7 @@
               "pairs": [
                 {
                   "native": "Kalevala",
-                  "english": "Elias Lönnrot (National Epic)"
+                  "english": "Elias Lönnrot (national epic)"
                 },
                 {
                   "native": "Tuntematon sotilas",
@@ -15524,10 +15589,10 @@
                 },
                 {
                   "native": "Muumit",
-                  "english": "Tove Jansson"
+                  "english": "Tove Jansson (written in Swedish)"
                 }
               ],
-              "explanation": ""
+              "explanation": "Four classics. Tove Jansson was a Finn who wrote the Moomin books in Swedish."
             },
             {
               "id": "fi-u10-l4-q3",
@@ -15670,7 +15735,7 @@
                   "english": "Kuulin, että hän laulaa (Indirect discourse)"
                 }
               ],
-              "explanation": ""
+              "explanation": "Each short form replaces a full clause: tietämäni = jonka tiedän, tultuaan = kun hän oli tullut."
             },
             {
               "id": "fi-u10-rev-q4",
@@ -15694,7 +15759,7 @@
             {
               "id": "fi-u10-rev-q5",
               "type": "scramble",
-              "prompt": "Assemble formal ceremonial address: 'Arvoisa juhlaväki ja hyvät kuulijat'",
+              "prompt": "Put the words in order: 'Distinguished guests and dear listeners' (a formal opening)",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -15715,7 +15780,7 @@
                 "kuulijat"
               ],
               "pairs": [],
-              "explanation": "'Arvoisa juhlaväki ja hyvät kuulijat' is the classic dignified opening for a formal Finnish keynote address."
+              "explanation": "Arvoisa = esteemed, juhlaväki = guests at a celebration, hyvät kuulijat = dear listeners."
             },
             {
               "id": "fi-u10-rev-q6",
@@ -15765,7 +15830,7 @@
                   "english": "Author of Tuntematon sotilas & Täällä Pohjantähden alla"
                 }
               ],
-              "explanation": ""
+              "explanation": "Agricola (1543) started written Finnish, Lönnrot compiled Kalevala, Kivi wrote the first great Finnish novel, Linna wrote about war and the civil war."
             },
             {
               "id": "fi-u10-rev-q8",
@@ -15794,21 +15859,21 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "Quiet, unwavering grit and stoic courage against overwhelming odds",
-                "A traditional folk dance",
-                "A culinary pastry baked in winter",
-                "A greeting ritual"
+                "Quiet, stubborn determination in the face of hardship",
+                "The steam that rises from the sauna stones",
+                "Comfortable silence between friends",
+                "Everyone's right to roam in nature"
               ],
-              "correctAnswer": "Quiet, unwavering grit and stoic courage against overwhelming odds",
+              "correctAnswer": "Quiet, stubborn determination in the face of hardship",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'Sisu' is Finland's defining cultural soul: indomitable perseverance when all hope seems exhausted."
+              "explanation": "Sisu = grit. Löyly is sauna steam, and jokamiehenoikeus is the right to roam."
             },
             {
               "id": "fi-u10-rev-q10",
               "type": "scramble",
-              "prompt": "Assemble: 'Lopuksi haluan esittää sydämelliset kiitokseni'",
+              "prompt": "Put the words in order: 'Finally, I want to express my heartfelt thanks.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -15829,7 +15894,7 @@
                 "kiitokseni"
               ],
               "pairs": [],
-              "explanation": "'Lopuksi haluan esittää sydämelliset kiitokseni' = 'In closing, I wish to express my heartfelt gratitude'."
+              "explanation": "Lopuksi = finally. Esittää kiitokset = to express thanks (formal)."
             }
           ]
         }

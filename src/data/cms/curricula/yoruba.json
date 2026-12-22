@@ -91,6 +91,366 @@
       "back": "Goodbye / Until we meet again",
       "category": "Farewell",
       "example": "O dábọ̀, títí di ìgbà mìíràn."
+    },
+    {
+      "id": "y-fc-6",
+      "front": "Ẹ kú iṣẹ́",
+      "phonetic": "",
+      "back": "Well done (to someone working)",
+      "category": "Greetings",
+      "example": "Ẹ kú iṣẹ́ o, ẹ̀gbọ́n mi."
+    },
+    {
+      "id": "y-fc-7",
+      "front": "Ẹ kú àbọ̀",
+      "phonetic": "",
+      "back": "Welcome (back)",
+      "category": "Greetings",
+      "example": "Ẹ kú àbọ̀ sí ilé wa."
+    },
+    {
+      "id": "y-fc-8",
+      "front": "Ẹ kú ọ̀sán",
+      "phonetic": "",
+      "back": "Good afternoon (respectful)",
+      "category": "Greetings",
+      "example": "Ẹ kú ọ̀sán, ìyá."
+    },
+    {
+      "id": "y-fc-9",
+      "front": "Ẹ kú alẹ́",
+      "phonetic": "",
+      "back": "Good evening (respectful)",
+      "category": "Greetings",
+      "example": "Ẹ kú alẹ́, bàbá."
+    },
+    {
+      "id": "y-fc-10",
+      "front": "Ẹ dákun",
+      "phonetic": "",
+      "back": "Please (respectful)",
+      "category": "Courtesy",
+      "example": "Ẹ dákun, ẹ ràn mí lọ́wọ́."
+    },
+    {
+      "id": "y-fc-11",
+      "front": "Pẹ̀lẹ́ o",
+      "phonetic": "",
+      "back": "Sorry / take it easy (sympathy)",
+      "category": "Courtesy",
+      "example": "Pẹ̀lẹ́ o, ṣé o farapa?"
+    },
+    {
+      "id": "y-fc-12",
+      "front": "Ẹ má bínú",
+      "phonetic": "",
+      "back": "Please don’t be angry / I’m sorry",
+      "category": "Courtesy",
+      "example": "Ẹ má bínú sí mi."
+    },
+    {
+      "id": "y-fc-13",
+      "front": "Mo dúpẹ́",
+      "phonetic": "",
+      "back": "Thank you / I am grateful",
+      "category": "Courtesy",
+      "example": "Mo dúpẹ́ fún oúnjẹ náà."
+    },
+    {
+      "id": "y-fc-14",
+      "front": "Oókan",
+      "phonetic": "",
+      "back": "One (when counting)",
+      "category": "Numbers",
+      "example": "Oókan, èéjì, ẹ́ta…"
+    },
+    {
+      "id": "y-fc-15",
+      "front": "Èéjì",
+      "phonetic": "",
+      "back": "Two (when counting)",
+      "category": "Numbers",
+      "example": "Oókan, èéjì, ẹ́ta…"
+    },
+    {
+      "id": "y-fc-16",
+      "front": "Ẹ́ta",
+      "phonetic": "",
+      "back": "Three (when counting)",
+      "category": "Numbers",
+      "example": "Èéjì, ẹ́ta, ẹ́rin…"
+    },
+    {
+      "id": "y-fc-17",
+      "front": "Ẹ̀wá",
+      "phonetic": "",
+      "back": "Ten",
+      "category": "Numbers",
+      "example": "Ẹ̀sán, ẹ̀wá."
+    },
+    {
+      "id": "y-fc-18",
+      "front": "Ogún",
+      "phonetic": "",
+      "back": "Twenty",
+      "category": "Numbers",
+      "example": "Ìwé ogún wà níbí."
+    },
+    {
+      "id": "y-fc-19",
+      "front": "Ọgọ́rùn-ún",
+      "phonetic": "",
+      "back": "One hundred",
+      "category": "Numbers",
+      "example": "Ọgọ́rùn-ún Naira ni."
+    },
+    {
+      "id": "y-fc-20",
+      "front": "Bàbá",
+      "phonetic": "",
+      "back": "Father",
+      "category": "Family",
+      "example": "Bàbá mi ra tábìlì tuntun."
+    },
+    {
+      "id": "y-fc-21",
+      "front": "Ìyá",
+      "phonetic": "",
+      "back": "Mother",
+      "category": "Family",
+      "example": "Ìyá mi ń dáná oúnjẹ."
+    },
+    {
+      "id": "y-fc-22",
+      "front": "Ẹ̀gbọ́n",
+      "phonetic": "",
+      "back": "Older brother or sister",
+      "category": "Family",
+      "example": "Ẹ̀gbọ́n mi wà nílé."
+    },
+    {
+      "id": "y-fc-23",
+      "front": "Àbúrò",
+      "phonetic": "",
+      "back": "Younger brother or sister",
+      "category": "Family",
+      "example": "Àbúrò mi ń ka ìwé."
+    },
+    {
+      "id": "y-fc-24",
+      "front": "Ọkọ",
+      "phonetic": "",
+      "back": "Husband",
+      "category": "Family",
+      "example": "Ọkọ rẹ̀ ti dé."
+    },
+    {
+      "id": "y-fc-25",
+      "front": "Ìyàwó",
+      "phonetic": "",
+      "back": "Wife",
+      "category": "Family",
+      "example": "Ìyàwó rẹ̀ ni Adé."
+    },
+    {
+      "id": "y-fc-26",
+      "front": "Ọ̀rẹ́",
+      "phonetic": "",
+      "back": "Friend",
+      "category": "Family",
+      "example": "Òun ni ọ̀rẹ́ mi."
+    },
+    {
+      "id": "y-fc-27",
+      "front": "Ilé",
+      "phonetic": "",
+      "back": "House / home",
+      "category": "Home",
+      "example": "Ilé wa tóbi púpọ̀."
+    },
+    {
+      "id": "y-fc-28",
+      "front": "Ilẹ̀kùn",
+      "phonetic": "",
+      "back": "Door",
+      "category": "Home",
+      "example": "Jọ̀ọ́ ṣí ilẹ̀kùn yẹn."
+    },
+    {
+      "id": "y-fc-29",
+      "front": "Fèrèsé",
+      "phonetic": "",
+      "back": "Window",
+      "category": "Home",
+      "example": "Ṣí fèrèsé, ooru mú."
+    },
+    {
+      "id": "y-fc-30",
+      "front": "Àga",
+      "phonetic": "",
+      "back": "Chair",
+      "category": "Home",
+      "example": "Jókòó sórí àga."
+    },
+    {
+      "id": "y-fc-31",
+      "front": "Ìwé",
+      "phonetic": "",
+      "back": "Book",
+      "category": "Home",
+      "example": "Ìwé yìí jẹ́ tèmi."
+    },
+    {
+      "id": "y-fc-32",
+      "front": "Wá",
+      "phonetic": "",
+      "back": "Come",
+      "category": "Verbs",
+      "example": "Wá síbí!"
+    },
+    {
+      "id": "y-fc-33",
+      "front": "Lọ",
+      "phonetic": "",
+      "back": "Go",
+      "category": "Verbs",
+      "example": "Lọ sí ilé rẹ."
+    },
+    {
+      "id": "y-fc-34",
+      "front": "Jẹ",
+      "phonetic": "",
+      "back": "Eat",
+      "category": "Verbs",
+      "example": "Adé ń jẹ oúnjẹ."
+    },
+    {
+      "id": "y-fc-35",
+      "front": "Mu",
+      "phonetic": "",
+      "back": "Drink",
+      "category": "Verbs",
+      "example": "Mo ń mu omi."
+    },
+    {
+      "id": "y-fc-36",
+      "front": "Sùn",
+      "phonetic": "",
+      "back": "Sleep",
+      "category": "Verbs",
+      "example": "Àbúrò mi ń sùn."
+    },
+    {
+      "id": "y-fc-37",
+      "front": "Rà",
+      "phonetic": "",
+      "back": "Buy",
+      "category": "Verbs",
+      "example": "Mo fẹ́ ra iṣu mẹ́ta."
+    },
+    {
+      "id": "y-fc-38",
+      "front": "Tà",
+      "phonetic": "",
+      "back": "Sell",
+      "category": "Verbs",
+      "example": "Èló ni wàá tà á?"
+    },
+    {
+      "id": "y-fc-39",
+      "front": "Funfun",
+      "phonetic": "",
+      "back": "White",
+      "category": "Colours",
+      "example": "Aṣọ mi jẹ́ funfun."
+    },
+    {
+      "id": "y-fc-40",
+      "front": "Dúdú",
+      "phonetic": "",
+      "back": "Black",
+      "category": "Colours",
+      "example": "Ajá dúdú ni."
+    },
+    {
+      "id": "y-fc-41",
+      "front": "Pupa",
+      "phonetic": "",
+      "back": "Red",
+      "category": "Colours",
+      "example": "Epo pupa wà nínú ọbẹ̀."
+    },
+    {
+      "id": "y-fc-42",
+      "front": "Èló ni?",
+      "phonetic": "",
+      "back": "How much is it?",
+      "category": "Market",
+      "example": "Èló ni iṣu yìí?"
+    },
+    {
+      "id": "y-fc-43",
+      "front": "Owó",
+      "phonetic": "",
+      "back": "Money",
+      "category": "Market",
+      "example": "Owó yìí jẹ́ tiwọn."
+    },
+    {
+      "id": "y-fc-44",
+      "front": "Ọjà",
+      "phonetic": "",
+      "back": "Market",
+      "category": "Market",
+      "example": "Ọjà kún fún ènìyàn."
+    },
+    {
+      "id": "y-fc-45",
+      "front": "Ó wọ́n jù",
+      "phonetic": "",
+      "back": "It is too expensive",
+      "category": "Market",
+      "example": "Ẹ dákun, ó wọ́n jù."
+    },
+    {
+      "id": "y-fc-46",
+      "front": "Lónìí",
+      "phonetic": "",
+      "back": "Today",
+      "category": "Time",
+      "example": "Òjò ń rọ̀ lónìí."
+    },
+    {
+      "id": "y-fc-47",
+      "front": "Ọ̀la",
+      "phonetic": "",
+      "back": "Tomorrow",
+      "category": "Time",
+      "example": "Màá wá lọ́la."
+    },
+    {
+      "id": "y-fc-48",
+      "front": "Àná",
+      "phonetic": "",
+      "back": "Yesterday",
+      "category": "Time",
+      "example": "Mo rí i lánàá."
+    },
+    {
+      "id": "y-fc-49",
+      "front": "Omi",
+      "phonetic": "",
+      "back": "Water",
+      "category": "Food",
+      "example": "Mo ń mu omi."
+    },
+    {
+      "id": "y-fc-50",
+      "front": "Oúnjẹ",
+      "phonetic": "",
+      "back": "Food",
+      "category": "Food",
+      "example": "Oúnjẹ ti ṣe tán."
     }
   ],
   "customUnits": [
@@ -99,7 +459,7 @@
       "unitNumber": 1,
       "level": "Level 1: Beginner (Lower Basic / Primary 1–3)",
       "title": "Unit 1: The Yoruba Alphabet and Vowel System (Álífábẹ́ẹ̀tì àti Fáwẹ́lì)",
-      "subtitle": "The 25 letters of Álífábẹ́ẹ̀tì Yorùbá, oral vs. nasal vowels, sub-dots (ẹ, ọ, ṣ), and the three tones (Dó, Re, Mì).",
+      "subtitle": "The 25 letters of Álífábẹ́ẹ̀tì Yorùbá, oral and nasal vowels, sub-dots (ẹ, ọ, ṣ), and the three tones: dò (low), re (mid), mi (high).",
       "icon": "BookOpen",
       "color": "#3b82f6",
       "lessons": [
@@ -157,31 +517,31 @@
                   "english": "Voiced labial-velar stop consonant"
                 }
               ],
-              "explanation": ""
+              "explanation": "Ẹ sounds like the e in \"get\", Ọ like the o in \"saw\", Ṣ like \"sh\". Gb is one sound, made with the lips and the back of the mouth together."
             },
             {
               "id": "y-u1-l1-q3",
               "type": "fill_blank",
               "prompt": "",
               "phrase": "",
-              "sentence": "The three fundamental tones in Yoruba are High (Dó), Mid (Re), and Low (___).",
-              "missingWord": "Mì",
+              "sentence": "The three tones in Yoruba are low (dò), mid (re) and high (___).",
+              "missingWord": "mi",
               "options": [
-                "Mì",
-                "Fá",
-                "Sól",
-                "Lá"
+                "mi",
+                "fá",
+                "sọ́",
+                "là"
               ],
-              "correctAnswer": "Mì",
+              "correctAnswer": "mi",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "Yoruba has 3 musical register tones: Dó (High tone /), Re (Mid tone - unmarked), and Mì (Low tone \\)."
+              "explanation": "Like the sol-fa scale going up: dò = low (grave accent: à), re = mid (no mark: a), mi = high (acute accent: á)."
             },
             {
               "id": "y-u1-l1-q4",
               "type": "scramble",
-              "prompt": "Arrange the words to say: 'Èdè Yorùbá ní àmì ohùn mẹ́ta' (Yoruba language has three tones):",
+              "prompt": "Put the words in order: 'The Yoruba language has three tones.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -204,7 +564,7 @@
                 "mẹ́ta"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Èdè = language, ní = has, àmì ohùn = tone marks, mẹ́ta = three."
             },
             {
               "id": "y-u1-l1-q5",
@@ -223,7 +583,7 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "Tone changes meaning in Yoruba: 'ọwọ́' (High) = hand; 'owó' = money; 'ọ̀wọ̀' (Low-Low) = respect; 'ọ̀wọ́' = broom."
+              "explanation": "Ọwọ́ (hand) and owó (money) have the same tones but different vowels (ọ vs o). Ọ̀wọ̀ means respect; ọ̀wọ́ means a group or bunch."
             },
             {
               "id": "y-u1-l1-q6",
@@ -257,23 +617,23 @@
               "correctTokens": [],
               "pairs": [
                 {
-                  "native": "Dó",
-                  "english": "High tone (/) acute accent"
+                  "native": "Dò",
+                  "english": "Low tone (grave accent: à)"
                 },
                 {
                   "native": "Re",
-                  "english": "Mid tone (unmarked neutral pitch)"
+                  "english": "Mid tone (no mark: a)"
                 },
                 {
-                  "native": "Mì",
-                  "english": "Low tone (\\) grave accent"
+                  "native": "Mi",
+                  "english": "High tone (acute accent: á)"
                 },
                 {
                   "native": "Àmì ohùn",
-                  "english": "Tone mark / Pitch accent"
+                  "english": "Tone mark"
                 }
               ],
-              "explanation": ""
+              "explanation": "Sol-fa going up: dò (low), re (mid), mi (high). Low is written with a grave accent, high with an acute accent, and mid is usually unmarked."
             },
             {
               "id": "y-u1-l1-q8",
@@ -297,7 +657,7 @@
             {
               "id": "y-u1-l1-q9",
               "type": "scramble",
-              "prompt": "Arrange the words to say: 'Fáwẹ́lì orí ahọ́n jẹ́ méje' (Oral vowels are seven):",
+              "prompt": "Put the words in order: 'There are seven oral vowels.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -318,7 +678,7 @@
                 "méje"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Fáwẹ́lì = vowels, jẹ́ = are, méje = seven: a, e, ẹ, i, o, ọ, u."
             },
             {
               "id": "y-u1-l1-q10",
@@ -371,23 +731,23 @@
               "correctTokens": [],
               "pairs": [
                 {
-                  "native": "Ọwọ́ (Mid-High)",
+                  "native": "Ọwọ́",
                   "english": "Hand"
                 },
                 {
-                  "native": "Owó (Mid-High)",
+                  "native": "Owó",
                   "english": "Money"
                 },
                 {
-                  "native": "Ọ̀wọ̀ (Low-Low)",
-                  "english": "Respect / Honor"
+                  "native": "Ọ̀wọ̀",
+                  "english": "Respect / honour"
                 },
                 {
-                  "native": "Ọ̀wọ́ (Low-High)",
-                  "english": "Broom / Bunch / Cohort"
+                  "native": "Ọ̀wọ́",
+                  "english": "A group or bunch (e.g. ọ̀wọ́ ẹyẹ, a flock of birds)"
                 }
               ],
-              "explanation": ""
+              "explanation": "Small changes in vowels and tones change the word: ọwọ́, owó, ọ̀wọ̀, ọ̀wọ́."
             },
             {
               "id": "y-u1-l1-q13",
@@ -411,24 +771,32 @@
             {
               "id": "y-u1-l1-q14",
               "type": "scramble",
-              "prompt": "Arrange the letters of the sub-dotted set: 'ẹ, ọ, ṣ':",
+              "prompt": "Put the words in order: 'Ẹ, ọ and ṣ have a dot underneath.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [],
               "correctAnswer": "",
               "tokens": [
-                "ẹ,",
-                "ọ,",
-                "ṣ"
+                "Ẹ,",
+                "ọ",
+                "àti",
+                "ṣ",
+                "ní",
+                "àmì",
+                "nísàlẹ̀."
               ],
               "correctTokens": [
-                "ẹ,",
-                "ọ,",
-                "ṣ"
+                "Ẹ,",
+                "ọ",
+                "àti",
+                "ṣ",
+                "ní",
+                "àmì",
+                "nísàlẹ̀."
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Àti = and, ní = have, àmì = mark, nísàlẹ̀ = underneath."
             },
             {
               "id": "y-u1-l1-q15",
@@ -476,12 +844,12 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "Sílébù fáwẹ́lì nìkan (Vocalic syllable)",
-                "Mgbochiume",
-                "Kọnsónáǹtì",
-                "Àpólà"
+                "Sílébù fáwẹ́lì nìkan (vowel-only syllable)",
+                "Sílébù kọ́nsónáǹtì (consonant syllable)",
+                "Àmì ohùn (tone mark)",
+                "Àpólà (phrase)"
               ],
-              "correctAnswer": "Sílébù fáwẹ́lì nìkan (Vocalic syllable)",
+              "correctAnswer": "Sílébù fáwẹ́lì nìkan (vowel-only syllable)",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
@@ -554,7 +922,7 @@
                   "english": "Syllable"
                 }
               ],
-              "explanation": ""
+              "explanation": "fáwẹ́lì (vowel), kọ́nsónáǹtì (consonant), àmì ohùn (tone mark), sílébù (syllable): mostly borrowed from English."
             }
           ]
         }
@@ -576,7 +944,7 @@
           "xp": 20,
           "questions": [
             {
-              "id": "y-u1-l1-q1",
+              "id": "y-u2-l1-q1",
               "type": "multiple_choice",
               "prompt": "What is the respectful Yoruba greeting for 'Good morning' addressed to an elder?",
               "phrase": "",
@@ -595,7 +963,7 @@
               "explanation": "'Ẹ kú àárọ̀' (shortened as 'Ẹ kárọ̀') is the respectful morning greeting, with 'Ẹ' honoring the senior."
             },
             {
-              "id": "y-u1-l1-q2",
+              "id": "y-u2-l1-q2",
               "type": "matching",
               "prompt": "Match time-of-day Yoruba greetings with English periods:",
               "phrase": "",
@@ -623,10 +991,10 @@
                   "english": "Good night"
                 }
               ],
-              "explanation": ""
+              "explanation": "Ẹ kú + time of day: àárọ̀ (morning), ọ̀sán (afternoon), ìrọ̀lẹ́ (evening), alẹ́ (night). Ẹ is the respectful \"you\"."
             },
             {
-              "id": "y-u1-l1-q3",
+              "id": "y-u2-l1-q3",
               "type": "fill_blank",
               "prompt": "",
               "phrase": "",
@@ -645,9 +1013,9 @@
               "explanation": "'Ìdọ̀bálẹ̀' is the quintessential traditional Yoruba gesture of male prostration before elders."
             },
             {
-              "id": "y-u1-l1-q4",
+              "id": "y-u2-l1-q4",
               "type": "scramble",
-              "prompt": "Arrange the words to say: 'Ẹ kú iṣẹ́ o' (Well done with your work):",
+              "prompt": "Put the words in order: 'Well done with your work.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -666,10 +1034,10 @@
                 "o"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Ẹ kú iṣẹ́ o: greeting someone at work. O at the end adds warmth."
             },
             {
-              "id": "y-u1-l1-q5",
+              "id": "y-u2-l1-q5",
               "type": "audio_listen",
               "prompt": "Listen to the warm welcome. What does 'Ẹ kú àbọ̀ sí ilé wa' mean?",
               "phrase": "Ẹ kú àbọ̀ sí ilé wa",
@@ -688,7 +1056,7 @@
               "explanation": "'Ẹ kú àbọ̀' = Welcome; 'sí ilé wa' = to our home."
             },
             {
-              "id": "y-u1-l1-q6",
+              "id": "y-u2-l1-q6",
               "type": "multiple_choice",
               "prompt": "What physical posture of respect is traditionally performed by females when greeting elders in Yoruba culture?",
               "phrase": "",
@@ -707,7 +1075,7 @@
               "explanation": "'Ìkúnlẹ̀' is the respectful traditional posture of kneeling down performed by females."
             },
             {
-              "id": "y-u1-l1-q7",
+              "id": "y-u2-l1-q7",
               "type": "matching",
               "prompt": "Match situational greetings in Yoruba with occasions:",
               "phrase": "",
@@ -735,10 +1103,10 @@
                   "english": "Congratulations on a triumph or good fortune"
                 }
               ],
-              "explanation": ""
+              "explanation": "Yoruba has a greeting for almost every situation: work (iṣẹ́), return (àbọ̀), home (ilé), good fortune (oríire)."
             },
             {
-              "id": "y-u1-l1-q8",
+              "id": "y-u2-l1-q8",
               "type": "fill_blank",
               "prompt": "",
               "phrase": "",
@@ -757,9 +1125,9 @@
               "explanation": "'Ẹ' is the 2nd person plural pronoun used honorifically to address individual elders with supreme respect."
             },
             {
-              "id": "y-u1-l1-q9",
+              "id": "y-u2-l1-q9",
               "type": "scramble",
-              "prompt": "Arrange the words to say: 'Ẹ ṣeé púpọ̀ fún oúnjẹ' (Thank you very much for the food):",
+              "prompt": "Put the words in order: 'Thank you very much for the food.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -780,10 +1148,10 @@
                 "oúnjẹ"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Ẹ ṣé = thank you (respectful), púpọ̀ = very much, fún oúnjẹ = for the food."
             },
             {
-              "id": "y-u1-l1-q10",
+              "id": "y-u2-l1-q10",
               "type": "multiple_choice",
               "prompt": "What philosophical concept embodies the ideal Yoruba persona of integrity, honor, benevolence, and humility?",
               "phrase": "",
@@ -802,7 +1170,7 @@
               "explanation": "'Ọmọlúwàbí' (Ọmọ tí Olú-ìwà bí: child of character) is the philosophical epitome of moral rectitude."
             },
             {
-              "id": "y-u1-l1-q11",
+              "id": "y-u2-l1-q11",
               "type": "audio_listen",
               "prompt": "Listen to the parting phrase. What does 'O dábọ̀, títí di ọ̀la' mean?",
               "phrase": "O dábọ̀, títí di ọ̀la",
@@ -821,7 +1189,7 @@
               "explanation": "'O dábọ̀' = Goodbye; 'títí di ọ̀la' = until tomorrow."
             },
             {
-              "id": "y-u1-l1-q12",
+              "id": "y-u2-l1-q12",
               "type": "matching",
               "prompt": "Match responses to common Yoruba greetings:",
               "phrase": "",
@@ -849,10 +1217,10 @@
                   "english": "Ẹ kú ilé (Greeting you who are at home)"
                 }
               ],
-              "explanation": ""
+              "explanation": "Each greeting has a usual reply: morning → \"Did you wake well?\", well done → \"Thank you\", how are you → \"I am well\", welcome → greeting the person at home."
             },
             {
-              "id": "y-u1-l1-q13",
+              "id": "y-u2-l1-q13",
               "type": "fill_blank",
               "prompt": "",
               "phrase": "",
@@ -871,9 +1239,9 @@
               "explanation": "'Ẹ dákun' (or casually 'Dákun') means 'Please'."
             },
             {
-              "id": "y-u1-l1-q14",
+              "id": "y-u2-l1-q14",
               "type": "scramble",
-              "prompt": "Arrange the words to say: 'Ẹ má bínú sí mi' (Do not be angry with me / Pardon me):",
+              "prompt": "Put the words in order: 'Please don’t be angry with me.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -894,10 +1262,10 @@
                 "mi"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Ẹ má = please don’t (respectful), bínú = be angry, sí mi = with me."
             },
             {
-              "id": "y-u1-l1-q15",
+              "id": "y-u2-l1-q15",
               "type": "multiple_choice",
               "prompt": "What does 'Pẹ̀lẹ́ o' express when someone stumbles, feels unwell, or works hard?",
               "phrase": "",
@@ -916,7 +1284,7 @@
               "explanation": "'Pẹ̀lẹ́' expresses empathy, soothing sympathy, and gentle courtesy."
             },
             {
-              "id": "y-u1-l1-q16",
+              "id": "y-u2-l1-q16",
               "type": "audio_listen",
               "prompt": "Listen to the polite inquiry. What does 'Àlàáfíà kọ́ lẹ wà?' mean?",
               "phrase": "Àlàáfíà kọ́ lẹ wà?",
@@ -935,7 +1303,7 @@
               "explanation": "'Àlàáfíà' means peace/good health; 'Àlàáfíà kọ́ lẹ wà?' = Are you in good health?"
             },
             {
-              "id": "y-u1-l1-q17",
+              "id": "y-u2-l1-q17",
               "type": "multiple_choice",
               "prompt": "How does one say 'Thank you' in standard Yoruba?",
               "phrase": "",
@@ -954,7 +1322,7 @@
               "explanation": "'Ẹ ṣeé' (Thank you) or 'Mo dúpẹ́' (I give thanks) express gratitude."
             },
             {
-              "id": "y-u1-l1-q18",
+              "id": "y-u2-l1-q18",
               "type": "fill_blank",
               "prompt": "",
               "phrase": "",
@@ -973,7 +1341,7 @@
               "explanation": "'Ẹ kú ọ̀fọ̀' is the condolence greeting for bereavement/mourning."
             },
             {
-              "id": "y-u1-l1-q19",
+              "id": "y-u2-l1-q19",
               "type": "multiple_choice",
               "prompt": "Why is greeting so elaborate and omnipresent in Yoruba daily life?",
               "phrase": "",
@@ -992,7 +1360,7 @@
               "explanation": "In Yoruba culture, greeting is the foundational pillar of communal harmony and good breeding (Ẹ̀kọ́ ilé)."
             },
             {
-              "id": "y-u1-l1-q20",
+              "id": "y-u2-l1-q20",
               "type": "matching",
               "prompt": "Match core moral pillars of Ọmọlúwàbí character:",
               "phrase": "",
@@ -1020,7 +1388,7 @@
                   "english": "Kindness, generosity, and pure goodwill"
                 }
               ],
-              "explanation": ""
+              "explanation": "The Ọmọlúwàbí ideal rests on respect (ọ̀wọ̀), truthfulness (òtítọ́), humility (ìrẹ̀lẹ̀) and kindness (inú rere)."
             }
           ]
         }
@@ -1089,7 +1457,7 @@
                   "english": "4 (Four)"
                 }
               ],
-              "explanation": ""
+              "explanation": "Counting: oókan (1), èéjì (2), ẹ́ta (3), ẹ́rin (4). Before nouns the forms change: ọ̀kan, méjì, mẹ́ta, mẹ́rin."
             },
             {
               "id": "y-u3-l1-q3",
@@ -1097,23 +1465,23 @@
               "prompt": "",
               "phrase": "",
               "sentence": "The number ten in Yoruba is 'Ẹ̀wá'. Twenty (20) is '___'.",
-              "missingWord": "Ogun",
+              "missingWord": "Ogún",
               "options": [
-                "Ogun",
+                "Ogún",
                 "Ọgbọ̀n",
                 "Àádọ́ta",
                 "Ọgọ́rùn-ún"
               ],
-              "correctAnswer": "Ogun",
+              "correctAnswer": "Ogún",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'Ogun' is twenty (20) in Yoruba."
+              "explanation": "Ogún (high tone on gún) = 20. Without the tone, ogun means war."
             },
             {
               "id": "y-u3-l1-q4",
               "type": "scramble",
-              "prompt": "Arrange the numbers: 'Ẹ̀fà, èje, ẹ̀jọ, ẹ̀sán, ẹ̀wá' (6, 7, 8, 9, 10):",
+              "prompt": "Put the words in order: '6, 7, 8, 9, 10'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -1134,7 +1502,7 @@
                 "ẹ̀wá"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "ẹ̀fà (6), èje (7), ẹ̀jọ (8), ẹ̀sán (9), ẹ̀wá (10)."
             },
             {
               "id": "y-u3-l1-q5",
@@ -1203,7 +1571,7 @@
                   "english": "Green (leaf color)"
                 }
               ],
-              "explanation": ""
+              "explanation": "funfun (white), dúdú (black), pupa (red, also used for a light complexion), àwọ̀ ewé (green, \"leaf colour\")."
             },
             {
               "id": "y-u3-l1-q8",
@@ -1227,7 +1595,7 @@
             {
               "id": "y-u3-l1-q9",
               "type": "scramble",
-              "prompt": "Arrange the words to say: 'Aṣọ mi jẹ́ funfun' (My cloth/dress is white):",
+              "prompt": "Put the words in order: 'My dress is white.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -1246,7 +1614,7 @@
                 "funfun"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Aṣọ = cloth/dress, mi = my, jẹ́ = is, funfun = white."
             },
             {
               "id": "y-u3-l1-q10",
@@ -1315,7 +1683,7 @@
                   "english": "Thursday"
                 }
               ],
-              "explanation": ""
+              "explanation": "Ọjọ́ Ajé (Monday), Ọjọ́ Ìṣẹ́gun (Tuesday), Ọjọ́rú (Wednesday), Ọjọ́bọ̀ (Thursday)."
             },
             {
               "id": "y-u3-l1-q13",
@@ -1339,7 +1707,7 @@
             {
               "id": "y-u3-l1-q14",
               "type": "scramble",
-              "prompt": "Arrange the days: 'Ọjọ́ Ẹtì, Ọjọ́ Àbámẹ́ta, Ọjọ́ Àìkú' (Friday, Saturday, Sunday):",
+              "prompt": "Put the words in order: 'Friday, Saturday, Sunday'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -1362,7 +1730,7 @@
                 "Àìkú"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Ọjọ́ Ẹtì (Friday), Ọjọ́ Àbámẹ́ta (Saturday), Ọjọ́ Àìkú (Sunday)."
             },
             {
               "id": "y-u3-l1-q15",
@@ -1488,7 +1856,7 @@
                   "english": "100"
                 }
               ],
-              "explanation": ""
+              "explanation": "Yoruba counts in twenties: ogójì = 2 × 20, ọgọ́ta = 3 × 20. Àádọ́ta (50) = 60 minus 10."
             }
           ]
         }
@@ -1557,7 +1925,7 @@
                   "english": "Younger sibling"
                 }
               ],
-              "explanation": ""
+              "explanation": "Ẹ̀gbọ́n and àbúrò mean older and younger sibling, for brothers and sisters alike."
             },
             {
               "id": "y-u4-l1-q3",
@@ -1581,7 +1949,7 @@
             {
               "id": "y-u4-l1-q4",
               "type": "scramble",
-              "prompt": "Arrange the words to say: 'Ìyá mi ń dáná oúnjẹ' (My mother is cooking food):",
+              "prompt": "Put the words in order: 'My mother is cooking food.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -1602,7 +1970,7 @@
                 "oúnjẹ"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Ìyá mi = my mother, ń = is (doing), dáná oúnjẹ = cook food."
             },
             {
               "id": "y-u4-l1-q5",
@@ -1671,7 +2039,7 @@
                   "english": "Kitchen"
                 }
               ],
-              "explanation": ""
+              "explanation": "ilẹ̀kùn (door), fèrèsé (window), yàrá (room), ilé ìdáná (kitchen, literally \"house of cooking\")."
             },
             {
               "id": "y-u4-l1-q8",
@@ -1695,24 +2063,26 @@
             {
               "id": "y-u4-l1-q9",
               "type": "scramble",
-              "prompt": "Arrange the command: 'Ṣí ilẹ̀kùn yẹn' (Open that door):",
+              "prompt": "Put the words in order: 'Please open that door.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [],
               "correctAnswer": "",
               "tokens": [
-                "Ṣí",
+                "Jọ̀ọ́",
+                "ṣí",
                 "ilẹ̀kùn",
-                "yẹn"
+                "yẹn."
               ],
               "correctTokens": [
-                "Ṣí",
+                "Jọ̀ọ́",
+                "ṣí",
                 "ilẹ̀kùn",
-                "yẹn"
+                "yẹn."
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Jọ̀ọ́ = please, ṣí = open, ilẹ̀kùn = door, yẹn = that."
             },
             {
               "id": "y-u4-l1-q10",
@@ -1781,7 +2151,7 @@
                   "english": "Friend"
                 }
               ],
-              "explanation": ""
+              "explanation": "ọkọ (husband), aya/ìyàwó (wife), àna (in-law), ọ̀rẹ́ (friend)."
             },
             {
               "id": "y-u4-l1-q13",
@@ -1805,7 +2175,7 @@
             {
               "id": "y-u4-l1-q14",
               "type": "scramble",
-              "prompt": "Arrange the words to say: 'Àbúrò mi ń kàwé' (My younger sibling is reading a book):",
+              "prompt": "Put the words in order: 'My younger sibling is reading.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -1815,16 +2185,18 @@
                 "Àbúrò",
                 "mi",
                 "ń",
-                "kàwé"
+                "ka",
+                "ìwé."
               ],
               "correctTokens": [
                 "Àbúrò",
                 "mi",
                 "ń",
-                "kàwé"
+                "ka",
+                "ìwé."
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Ka ìwé = read (a book); in speech it often shortens to kàwé."
             },
             {
               "id": "y-u4-l1-q15",
@@ -1889,7 +2261,7 @@
               "prompt": "",
               "phrase": "",
               "sentence": "The bed on which one sleeps in the bedroom is called '___'.",
-              "missingWord": "Ibùsùn / Bẹ́ẹ̀dì",
+              "missingWord": "Ibùsùn",
               "options": [
                 "Ibùsùn",
                 "Àga",
@@ -1900,7 +2272,7 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'Ibùsùn' (from sùn = to sleep) is a bed."
+              "explanation": "Ibùsùn = a place to sleep (ibi + sùn). Bẹ́ẹ̀dì, from English, is also used."
             },
             {
               "id": "y-u4-l1-q19",
@@ -1950,7 +2322,7 @@
                   "english": "Teacher / Instructor"
                 }
               ],
-              "explanation": ""
+              "explanation": "ìwé (book), kálàmù (pen), pátákó (board), olùkọ́ (teacher)."
             }
           ]
         }
@@ -2019,7 +2391,7 @@
                   "english": "To drink"
                 }
               ],
-              "explanation": ""
+              "explanation": "wá (come), lọ (go), jẹ (eat), mu (drink)."
             },
             {
               "id": "y-u5-l1-q3",
@@ -2043,7 +2415,7 @@
             {
               "id": "y-u5-l1-q4",
               "type": "scramble",
-              "prompt": "Arrange the SVO sentence: 'Adé ń jẹ oúnjẹ' (Ade is eating food):",
+              "prompt": "Put the words in order: 'Ade is eating food.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -2062,7 +2434,7 @@
                 "oúnjẹ"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Subject (Adé) + ń (is doing) + verb (jẹ) + object (oúnjẹ)."
             },
             {
               "id": "y-u5-l1-q5",
@@ -2131,7 +2503,7 @@
                   "english": "To hear / understand"
                 }
               ],
-              "explanation": ""
+              "explanation": "Tones matter: kọ (write) and kọ́ (learn/teach) differ only in tone."
             },
             {
               "id": "y-u5-l1-q8",
@@ -2155,7 +2527,7 @@
             {
               "id": "y-u5-l1-q9",
               "type": "scramble",
-              "prompt": "Arrange the words to say: 'Bọ́lá ń kọ lẹ́tà' (Bola is writing a letter):",
+              "prompt": "Put the words in order: 'Bola is writing a letter.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -2174,7 +2546,7 @@
                 "lẹ́tà"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Bọ́lá + ń + kọ (write) + lẹ́tà (letter)."
             },
             {
               "id": "y-u5-l1-q10",
@@ -2243,7 +2615,7 @@
                   "english": "To walk"
                 }
               ],
-              "explanation": ""
+              "explanation": "dìde (stand up), jókòó (sit down), sáré (run), rìn (walk)."
             },
             {
               "id": "y-u5-l1-q13",
@@ -2267,7 +2639,7 @@
             {
               "id": "y-u5-l1-q14",
               "type": "scramble",
-              "prompt": "Arrange the command: 'Ti ilẹ̀kùn yẹn pa' (Shut that door close):",
+              "prompt": "Put the words in order: 'Close that door.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -2286,7 +2658,7 @@
                 "pa"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Ti … pa = shut: ti ilẹ̀kùn yẹn pa = close that door."
             },
             {
               "id": "y-u5-l1-q15",
@@ -2350,8 +2722,8 @@
               "type": "fill_blank",
               "prompt": "",
               "phrase": "",
-              "sentence": "When asking someone to listen attentively, you say: 'Ẹ gbọ́ ___!' (Hear with ear / Listen!).",
-              "missingWord": "ọ̀rọ̀ / etí",
+              "sentence": "To ask people to listen, you say: 'Ẹ fi ___ sílẹ̀!'",
+              "missingWord": "etí",
               "options": [
                 "etí",
                 "ojú",
@@ -2362,7 +2734,7 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'Tẹ́tí' or 'Gbọ́ etí' means listen with the ears."
+              "explanation": "Ẹ fetí sílẹ̀ (put your ear down) = listen carefully."
             },
             {
               "id": "y-u5-l1-q19",
@@ -2412,7 +2784,7 @@
                   "english": "To taste"
                 }
               ],
-              "explanation": ""
+              "explanation": "rí (see), gbọ́ (hear, also smell or understand), fọwọ́kàn (touch), tọ́wò (taste)."
             }
           ]
         }
@@ -2481,7 +2853,7 @@
                   "english": "Wọ́n (They)"
                 }
               ],
-              "explanation": ""
+              "explanation": "Long forms (èmi, ìwọ, òun, àwọn) are used for emphasis; short forms (mo, o, ó, wọ́n) are the usual subjects."
             },
             {
               "id": "y-u6-l1-q3",
@@ -2505,7 +2877,7 @@
             {
               "id": "y-u6-l1-q4",
               "type": "scramble",
-              "prompt": "Arrange the words to say: 'Àwa ni akẹ́kọ̀ọ́' (We are students):",
+              "prompt": "Put the words in order: 'We are new students.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -2514,15 +2886,17 @@
               "tokens": [
                 "Àwa",
                 "ni",
-                "akẹ́kọ̀ọ́"
+                "akẹ́kọ̀ọ́",
+                "tuntun."
               ],
               "correctTokens": [
                 "Àwa",
                 "ni",
-                "akẹ́kọ̀ọ́"
+                "akẹ́kọ̀ọ́",
+                "tuntun."
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Àwa ni = it is we who are; akẹ́kọ̀ọ́ = student; tuntun = new."
             },
             {
               "id": "y-u6-l1-q5",
@@ -2591,7 +2965,7 @@
                   "english": "Yours (plural / honorific)"
                 }
               ],
-              "explanation": ""
+              "explanation": "Possessives start with ti-: tèmi (mine), tìrẹ (yours), tirẹ̀ (his/hers), tiyín (yours, plural or respectful)."
             },
             {
               "id": "y-u6-l1-q8",
@@ -2615,7 +2989,7 @@
             {
               "id": "y-u6-l1-q9",
               "type": "scramble",
-              "prompt": "Arrange the words to say: 'Wọ́n ń lọ sí ọjà' (They / The elder is going to market):",
+              "prompt": "Put the words in order: 'They are going to the market.' (also used respectfully for one elder)",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -2636,7 +3010,7 @@
                 "ọjà"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Wọ́n = they, also used for one elder out of respect. Lọ sí ọjà = go to market."
             },
             {
               "id": "y-u6-l1-q10",
@@ -2705,7 +3079,7 @@
                   "english": "Those ones"
                 }
               ],
-              "explanation": ""
+              "explanation": "èyí (this), ìyẹn (that), àwọn wọ̀nyí (these), àwọn wọ̀nyẹn (those)."
             },
             {
               "id": "y-u6-l1-q13",
@@ -2729,7 +3103,7 @@
             {
               "id": "y-u6-l1-q14",
               "type": "scramble",
-              "prompt": "Arrange the words to say: 'Òun ni ọ̀rẹ́ mi' (He/She is my friend):",
+              "prompt": "Put the words in order: 'He/She is my friend.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -2748,7 +3122,7 @@
                 "mi"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Òun ni = it is he/she, ọ̀rẹ́ mi = my friend."
             },
             {
               "id": "y-u6-l1-q15",
@@ -2874,7 +3248,7 @@
                   "english": "How much?"
                 }
               ],
-              "explanation": ""
+              "explanation": "ta ni? (who), kí ni? (what), níbo ni? (where), èló ni? (how much)."
             }
           ]
         }
@@ -2943,7 +3317,7 @@
                   "english": "Harvest season"
                 }
               ],
-              "explanation": ""
+              "explanation": "Ẹ̀rùn (dry season), oyé (harmattan), òjò (rain/rainy season), àkókò ìkórè (harvest time)."
             },
             {
               "id": "y-u7-l1-q3",
@@ -2967,7 +3341,7 @@
             {
               "id": "y-u7-l1-q4",
               "type": "scramble",
-              "prompt": "Arrange the words to say: 'Òjò ń rọ̀ púpọ̀ lónìí' (It is raining heavily today):",
+              "prompt": "Put the words in order: 'It is raining heavily today.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -2988,7 +3362,7 @@
                 "lónìí"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Òjò ń rọ̀ = rain is falling, púpọ̀ = a lot, lónìí = today."
             },
             {
               "id": "y-u7-l1-q5",
@@ -3057,7 +3431,7 @@
                   "english": "Fog / Clouds / Mist"
                 }
               ],
-              "explanation": ""
+              "explanation": "ààrá (thunder), mọ̀nàmọ́ná (lightning), afẹ́fẹ́ (wind/breeze), ìkùukùu (clouds/mist)."
             },
             {
               "id": "y-u7-l1-q8",
@@ -3081,24 +3455,30 @@
             {
               "id": "y-u7-l1-q9",
               "type": "scramble",
-              "prompt": "Arrange the words to say: 'Agogo mẹ́fà ìdájí' (Six o'clock in the morning):",
+              "prompt": "Put the words in order: 'I woke up at six in the morning.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [],
               "correctAnswer": "",
               "tokens": [
-                "Agogo",
+                "Mo",
+                "jí",
+                "ní",
+                "agogo",
                 "mẹ́fà",
-                "ìdájí"
+                "ìdájí."
               ],
               "correctTokens": [
-                "Agogo",
+                "Mo",
+                "jí",
+                "ní",
+                "agogo",
                 "mẹ́fà",
-                "ìdájí"
+                "ìdájí."
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Mo jí = I woke, ní agogo mẹ́fà = at six o’clock, ìdájí = early morning."
             },
             {
               "id": "y-u7-l1-q10",
@@ -3167,7 +3547,7 @@
                   "english": "Night"
                 }
               ],
-              "explanation": ""
+              "explanation": "àárọ̀ (morning), ọ̀sán (afternoon), ìrọ̀lẹ́ (evening), alẹ́ (night)."
             },
             {
               "id": "y-u7-l1-q13",
@@ -3191,7 +3571,7 @@
             {
               "id": "y-u7-l1-q14",
               "type": "scramble",
-              "prompt": "Arrange the words to say: 'Ilẹ̀ ti mọ́' (Dawn has broken / Day has dawned):",
+              "prompt": "Put the words in order: 'Day has dawned in our village.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -3200,15 +3580,21 @@
               "tokens": [
                 "Ilẹ̀",
                 "ti",
-                "mọ́"
+                "mọ́",
+                "ní",
+                "abúlé",
+                "wa."
               ],
               "correctTokens": [
                 "Ilẹ̀",
                 "ti",
-                "mọ́"
+                "mọ́",
+                "ní",
+                "abúlé",
+                "wa."
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Ilẹ̀ ti mọ́ = day has dawned (literally the land has become clear). Abúlé = village."
             },
             {
               "id": "y-u7-l1-q15",
@@ -3237,12 +3623,12 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "A cold wind is blowing from above",
+                "A cold wind is blowing from the hills",
                 "A hot breeze is blowing",
-                "Dust is blinding the travelers",
+                "Dust is blinding the travellers",
                 "Heavy rain has stopped"
               ],
-              "correctAnswer": "A cold wind is blowing from above",
+              "correctAnswer": "A cold wind is blowing from the hills",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
@@ -3334,7 +3720,7 @@
                   "english": "Forever / Eternally"
                 }
               ],
-              "explanation": ""
+              "explanation": "nígbà gbogbo (always), nígbà mìíràn (sometimes), nísinsìnyí (now), títí láéláé (forever)."
             }
           ]
         }
@@ -3403,7 +3789,7 @@
                   "english": "Fish"
                 }
               ],
-              "explanation": ""
+              "explanation": "iṣu (yam), gàrí (cassava flakes), ẹran (meat), ẹja (fish)."
             },
             {
               "id": "y-u8-l1-q3",
@@ -3427,24 +3813,28 @@
             {
               "id": "y-u8-l1-q4",
               "type": "scramble",
-              "prompt": "Arrange the words to say: 'Ó wọ́n jù' (It is too expensive):",
+              "prompt": "Put the words in order: 'Please, it is too expensive.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [],
               "correctAnswer": "",
               "tokens": [
-                "Ó",
+                "Ẹ",
+                "dákun,",
+                "ó",
                 "wọ́n",
-                "jù"
+                "jù."
               ],
               "correctTokens": [
-                "Ó",
+                "Ẹ",
+                "dákun,",
+                "ó",
                 "wọ́n",
-                "jù"
+                "jù."
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Ẹ dákun = please, ó wọ́n = it is expensive, jù = too much."
             },
             {
               "id": "y-u8-l1-q5",
@@ -3513,7 +3903,7 @@
                   "english": "Salt"
                 }
               ],
-              "explanation": ""
+              "explanation": "epo pupa (palm oil), ata (pepper), àlùbọ́sà (onion), iyọ̀ (salt)."
             },
             {
               "id": "y-u8-l1-q8",
@@ -3537,7 +3927,7 @@
             {
               "id": "y-u8-l1-q9",
               "type": "scramble",
-              "prompt": "Arrange the words to say: 'Ọjà kún fún ènìyàn' (The market is full of people):",
+              "prompt": "Put the words in order: 'The market is full of people.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -3556,7 +3946,7 @@
                 "ènìyàn"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Ọjà = market, kún fún = is full of, ènìyàn = people."
             },
             {
               "id": "y-u8-l1-q10",
@@ -3581,7 +3971,7 @@
               "id": "y-u8-l1-q11",
               "type": "audio_listen",
               "prompt": "Listen to the customer. What are they demanding?",
-              "phrase": "Fún mi ní owó orí mi",
+              "phrase": "Ẹ fún mi ní ṣẹ́ǹjì mi",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -3594,7 +3984,7 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'Owó orí' (or owó èlédà / owó tó kù) refers to change or balance from a transaction."
+              "explanation": "Ṣẹ́ǹjì (from English \"change\") = the money given back after paying."
             },
             {
               "id": "y-u8-l1-q12",
@@ -3625,31 +4015,31 @@
                   "english": "Profit / Gain"
                 }
               ],
-              "explanation": ""
+              "explanation": "rà (buy), tà (sell), sanwó (pay), èrè (profit)."
             },
             {
               "id": "y-u8-l1-q13",
               "type": "fill_blank",
               "prompt": "",
               "phrase": "",
-              "sentence": "When an item is very cheap, you say: 'Ó rọrùn' or 'Ó ___ púpọ̀'.",
-              "missingWord": "pọ̀ / pọ́nkú",
+              "sentence": "When something costs too much, you say: 'Ó ___ jù.'",
+              "missingWord": "wọ́n",
               "options": [
-                "pọ̀",
                 "wọ́n",
+                "pọ̀",
                 "dúdú",
                 "tóbi"
               ],
-              "correctAnswer": "pọ̀",
+              "correctAnswer": "wọ́n",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'Owó rẹ̀ pọ̀' or 'kò wọ́n' means it is inexpensive."
+              "explanation": "Ó wọ́n jù = it is too expensive. A common opening line for bargaining."
             },
             {
               "id": "y-u8-l1-q14",
               "type": "scramble",
-              "prompt": "Arrange the words: 'Màá fún ọ ní ẹgbẹ̀rún kan Naira' (I will give you one thousand Naira):",
+              "prompt": "Put the words in order: 'I will give you one thousand naira.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -3674,7 +4064,7 @@
                 "Naira"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Màá = I will, fún ọ = give you, ẹgbẹ̀rún kan = one thousand."
             },
             {
               "id": "y-u8-l1-q15",
@@ -3738,19 +4128,19 @@
               "type": "fill_blank",
               "prompt": "",
               "phrase": "",
-              "sentence": "Five hundred Naira in Yoruba is 'Ọ̀ọ́dúnrún' or 'Ọgọ́rùn-ún ___ Naira'.",
-              "missingWord": "márùn-ún",
+              "sentence": "Three hundred naira is 'Ọ̀ọ́dúnrún' or 'Ọgọ́rùn-ún ___ Naira'.",
+              "missingWord": "mẹ́ta",
               "options": [
+                "mẹ́ta",
                 "márùn-ún",
                 "méjì",
-                "mẹ́rin",
-                "mẹ́ta"
+                "mẹ́rin"
               ],
-              "correctAnswer": "márùn-ún",
+              "correctAnswer": "mẹ́ta",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'Ọgọ́rùn-ún márùn-ún' = 100 × 5 = 500 Naira."
+              "explanation": "Ọ̀ọ́dúnrún = 300, or simply \"a hundred three times\" (ọgọ́rùn-ún mẹ́ta). Five hundred is ẹ̀ẹ́dẹ́gbẹ̀ta."
             },
             {
               "id": "y-u8-l1-q19",
@@ -3800,7 +4190,7 @@
                   "english": "Million"
                 }
               ],
-              "explanation": ""
+              "explanation": "ọgọ́rùn-ún (100), ẹgbẹ̀rún (1,000), àádọ́ta (50), mílíọ̀nù (million, from English)."
             }
           ]
         }
@@ -3869,7 +4259,7 @@
                   "english": "Negative: Did not go / Does not go"
                 }
               ],
-              "explanation": ""
+              "explanation": "ti = completed (has), ń = ongoing (is), yóò/á = future (will), kò = not."
             },
             {
               "id": "y-u9-l1-q3",
@@ -3893,7 +4283,7 @@
             {
               "id": "y-u9-l1-q4",
               "type": "scramble",
-              "prompt": "Arrange the words to say: 'Wọ́n ti dé sí ilé' (They have arrived home):",
+              "prompt": "Put the words in order: 'They have arrived home.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -3914,7 +4304,7 @@
                 "ilé"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Wọ́n = they, ti dé = have arrived, sí ilé = home."
             },
             {
               "id": "y-u9-l1-q5",
@@ -3983,7 +4373,7 @@
                   "english": "Before"
                 }
               ],
-              "explanation": ""
+              "explanation": "àti (and), ṣùgbọ́n (but), nítorí pé (because), kí … tó (before)."
             },
             {
               "id": "y-u9-l1-q8",
@@ -4007,7 +4397,7 @@
             {
               "id": "y-u9-l1-q9",
               "type": "scramble",
-              "prompt": "Arrange the words to say: 'Màá wá sí ilé rẹ lọ́la' (I will come to your house tomorrow):",
+              "prompt": "Put the words in order: 'I will come to your house tomorrow.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -4030,7 +4420,7 @@
                 "lọ́la"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Màá = I will, wá sí ilé rẹ = come to your house, lọ́la = tomorrow."
             },
             {
               "id": "y-u9-l1-q10",
@@ -4099,7 +4489,7 @@
                   "english": "Nominal negation (It is not / Not this)"
                 }
               ],
-              "explanation": ""
+              "explanation": "kò (not), kì í (not usually), má (don’t!), kọ́ (it is not)."
             },
             {
               "id": "y-u9-l1-q13",
@@ -4123,7 +4513,7 @@
             {
               "id": "y-u9-l1-q14",
               "type": "scramble",
-              "prompt": "Arrange the words to say: 'Ọ̀rọ̀ yìí kì í ṣe irọ́' (This matter is not a lie):",
+              "prompt": "Put the words in order: 'This matter is not a lie.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -4146,7 +4536,7 @@
                 "irọ́"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Kì í ṣe = is not; irọ́ = lie."
             },
             {
               "id": "y-u9-l1-q15",
@@ -4210,19 +4600,19 @@
               "type": "fill_blank",
               "prompt": "",
               "phrase": "",
-              "sentence": "When joining two clauses with 'and', Yoruba uses 'sì': 'Ó wá ___ ó jẹun' (He came AND he ate).",
-              "missingWord": "ó",
+              "sentence": "Ó wá, ó ___ jẹun.",
+              "missingWord": "sì",
               "options": [
-                "ó",
+                "sì",
                 "ti",
                 "kò",
                 "má"
               ],
-              "correctAnswer": "ó",
+              "correctAnswer": "sì",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'Ó sì...' connects two verbal clauses meaning 'and he/she...'."
+              "explanation": "Sì links a second action: ó wá, ó sì jẹun = he came and (then) ate."
             },
             {
               "id": "y-u9-l1-q19",
@@ -4272,7 +4662,7 @@
                   "english": "Eventually / In the long run"
                 }
               ],
-              "explanation": ""
+              "explanation": "lẹ́yìn náà (after that), nígbà tí (when), kí ó tó di pé (before), nígbẹ̀yìn-gbẹ́yín (eventually)."
             }
           ]
         }
@@ -4341,7 +4731,7 @@
                   "english": "Mighty elephant of immense strength"
                 }
               ],
-              "explanation": ""
+              "explanation": "Ìjàpá the tortoise is the trickster; Yánníbo is his wife; kìnìún is the lion and erin the elephant."
             },
             {
               "id": "y-u10-l1-q3",
@@ -4365,7 +4755,7 @@
             {
               "id": "y-u10-l1-q4",
               "type": "scramble",
-              "prompt": "Arrange the famous proverb: 'Òwe lẹṣin ọ̀rọ̀, bí ọ̀rọ̀ bá sọnù, òwe la fi ń wá a' (Proverbs are the horse of speech; when speech is lost, proverbs are used to find it):",
+              "prompt": "Put the words in order: 'Proverbs are the horse of speech; when speech is lost, proverbs are used to find it.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -4402,7 +4792,7 @@
                 "a"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "One of the best-known Yoruba sayings about proverbs."
             },
             {
               "id": "y-u10-l1-q5",
@@ -4471,7 +4861,7 @@
                   "english": "One does not go to sleep with fire burning on the roof (Urgent action needed)"
                 }
               ],
-              "explanation": ""
+              "explanation": "Each proverb carries a lesson: family matters when naming a child, and slowness to act lets wrong win."
             },
             {
               "id": "y-u10-l1-q8",
@@ -4495,7 +4885,7 @@
             {
               "id": "y-u10-l1-q9",
               "type": "scramble",
-              "prompt": "Arrange the riddle: 'Kí ni ń bẹ lẹ́gbẹ̀ẹ́ tẹ́ńpìlì tí a kò lè rí?' (What is beside the temple that we cannot see? — Ear/Etí):",
+              "prompt": "Put the words in order: 'What is beside the temple that we cannot see?' (a riddle)",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -4528,7 +4918,7 @@
                 "rí?"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "The answer is etí (ear): it sits beside the head (the \"temple\") but you cannot see your own."
             },
             {
               "id": "y-u10-l1-q10",
@@ -4597,7 +4987,7 @@
                   "english": "Proverb / Philosophical maxim"
                 }
               ],
-              "explanation": ""
+              "explanation": "Àlọ́ àpagbè is a story with songs, àlọ́ àpamọ̀ is a riddle, ìtàn àtẹnudẹ́nu is oral history and òwe is a proverb."
             },
             {
               "id": "y-u10-l1-q13",
@@ -4621,7 +5011,7 @@
             {
               "id": "y-u10-l1-q14",
               "type": "scramble",
-              "prompt": "Arrange the proverb: 'Ọmọ tí a kò kọ́, ni yóò gbé ilé tí a kọ́ tà' (The child who is not educated/disciplined will sell the house that was built):",
+              "prompt": "Put the words in order: 'The child who is not taught will sell the house that was built.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -4658,7 +5048,7 @@
                 "tà"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "A child who is not raised well will waste what the family built."
             },
             {
               "id": "y-u10-l1-q15",
@@ -4784,7 +5174,7 @@
                   "english": "Home training, good breeding, and family honor"
                 }
               ],
-              "explanation": ""
+              "explanation": "Folktales teach patience (sùúrù), cooperation (ìfọwọ́sowọ́pọ̀), contentment (ìtẹ́lọ́rùn) and home training (ẹ̀kọ́ ilé)."
             }
           ]
         }
@@ -4853,7 +5243,7 @@
                   "english": "Ìṣe (noun: deed / action / conduct)"
                 }
               ],
-              "explanation": ""
+              "explanation": "Nouns are formed from verbs with prefixes (ì-) or by repeating the first syllable (jẹ → jíjẹ)."
             },
             {
               "id": "y-u11-l1-q3",
@@ -4877,7 +5267,7 @@
             {
               "id": "y-u11-l1-q4",
               "type": "scramble",
-              "prompt": "Arrange the words to say: 'Ọkùnrin tí ó ra mọ́tò ti dé' (The man who bought a car has arrived):",
+              "prompt": "Put the words in order: 'The man who bought a car has arrived.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -4902,7 +5292,7 @@
                 "dé"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Tí = who/which: ọkùnrin tí ó ra mọ́tò = the man who bought a car."
             },
             {
               "id": "y-u11-l1-q5",
@@ -4971,7 +5361,7 @@
                   "english": "Gbéyàwó (To take a bride / Marry)"
                 }
               ],
-              "explanation": ""
+              "explanation": "When a verb meets a noun starting with a vowel, one vowel drops: kọ + ìwé → kọ̀wé."
             },
             {
               "id": "y-u11-l1-q8",
@@ -4995,7 +5385,7 @@
             {
               "id": "y-u11-l1-q9",
               "type": "scramble",
-              "prompt": "Arrange the words: 'A kọ́ ilé tuntun sí etí odò' (We built a new house beside the river):",
+              "prompt": "Put the words in order: 'We built a new house by the river.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -5020,26 +5410,26 @@
                 "odò"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "A kọ́ ilé = we built a house; sí etí odò = by the river (literally at the river’s ear)."
             },
             {
               "id": "y-u11-l1-q10",
               "type": "multiple_choice",
-              "prompt": "How is a noun derived from the verb 'ṣiṣẹ́' (to work) using the agentive prefix 'Olú-' or 'Oní-'?",
+              "prompt": "Which noun means 'worker', from 'ṣiṣẹ́' (to work)?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "Oníṣẹ́ (Worker / Messenger)",
-                "Ilọsíwájú",
+                "Òṣìṣẹ́",
+                "Iṣẹ́",
                 "Àìṣiṣẹ́",
                 "Ibiṣẹ́"
               ],
-              "correctAnswer": "Oníṣẹ́ (Worker / Messenger)",
+              "correctAnswer": "Òṣìṣẹ́",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'Oní-' attaches to nouns to signify the owner, bearer, or agent of an action: Oníṣẹ́ = worker/messenger."
+              "explanation": "Òṣìṣẹ́ = worker. Iṣẹ́ = work, àìṣiṣẹ́ = not working, ibiṣẹ́ = workplace."
             },
             {
               "id": "y-u11-l1-q11",
@@ -5089,7 +5479,7 @@
                   "english": "Verb phrase"
                 }
               ],
-              "explanation": ""
+              "explanation": "Terms for parts of a sentence: dependent clause, simple sentence, noun phrase, verb phrase."
             },
             {
               "id": "y-u11-l1-q13",
@@ -5113,7 +5503,7 @@
             {
               "id": "y-u11-l1-q14",
               "type": "scramble",
-              "prompt": "Arrange the words: 'Ilé tí a kọ́ ti bàjẹ́' (The house that was built has decayed):",
+              "prompt": "Put the words in order: 'The house we built has fallen apart.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -5136,26 +5526,26 @@
                 "bàjẹ́"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Ilé tí a kọ́ = the house that we built; ti bàjẹ́ = has spoiled."
             },
             {
               "id": "y-u11-l1-q15",
               "type": "multiple_choice",
-              "prompt": "What happens to tone during vowel contraction when a low tone verb meets a mid tone noun (e.g. 'fẹ́' [high] + 'iyàwó' [mid])?",
+              "prompt": "In vowel contraction (kọ + ìwé → kọ̀wé), what usually happens?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "The tone of the surviving vowel is preserved or takes a glide depending on syllable weight",
-                "All tones become low",
-                "All tones become high",
-                "Tones disappear completely"
+                "The noun’s first vowel drops, and its tone may stay on the verb",
+                "The verb’s vowel always drops",
+                "Both vowels are kept",
+                "A consonant is added between them"
               ],
-              "correctAnswer": "The tone of the surviving vowel is preserved or takes a glide depending on syllable weight",
+              "correctAnswer": "The noun’s first vowel drops, and its tone may stay on the verb",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "Yoruba tone preservation rules dictate whether tones assimilate or form gliding contours during contraction."
+              "explanation": "In kọ + ìwé, the ì disappears but its low tone moves onto kọ: kọ̀wé."
             },
             {
               "id": "y-u11-l1-q16",
@@ -5262,7 +5652,7 @@
                   "english": "Disobedience / Refusal to heed advice"
                 }
               ],
-              "explanation": ""
+              "explanation": "Àì- means \"not\": àìsùn (not sleeping), àìsòtítọ́ (dishonesty), àìríran (blindness), àìgbọ́ràn (disobedience)."
             }
           ]
         }
@@ -5331,7 +5721,7 @@
                   "english": "Descriptive essay (vivid sensory imagery of person/scene)"
                 }
               ],
-              "explanation": ""
+              "explanation": "Essay types: narrative (asọ̀tàn), expository (alálàyé), argumentative (ariyiyan), descriptive (aṣàpèjúwe)."
             },
             {
               "id": "y-u12-l1-q3",
@@ -5355,7 +5745,7 @@
             {
               "id": "y-u12-l1-q4",
               "type": "scramble",
-              "prompt": "Arrange the essay title: 'Àkọlé: Ànfààní tí Ọ̀gbìn Ń ṣe fún Orílẹ̀-èdè Wa' (The Benefits Agriculture Renders to Our Nation):",
+              "prompt": "Put the words in order: 'Title: The benefits of farming to our nation'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -5384,7 +5774,7 @@
                 "Wa"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Àkọlé = title; ànfààní = benefit; ọ̀gbìn = farming; orílẹ̀-èdè = nation."
             },
             {
               "id": "y-u12-l1-q5",
@@ -5453,31 +5843,31 @@
                   "english": "Formal valediction and signature"
                 }
               ],
-              "explanation": ""
+              "explanation": "A formal letter has the sender’s address, the date, the recipient’s address and a formal close with signature."
             },
             {
               "id": "y-u12-l1-q8",
               "type": "fill_blank",
               "prompt": "",
               "phrase": "",
-              "sentence": "The formal closing signoff of an official letter in Yoruba is: 'Èmi ni tiyín tòótọ́, ___' (Yours faithfully).",
-              "missingWord": "tiyín tòótọ́",
+              "sentence": "The formal close of an official letter ('Yours faithfully') is: 'Èmi ni ___ tòótọ́.'",
+              "missingWord": "tiyín",
               "options": [
-                "tiyín tòótọ́",
-                "ọ̀rẹ́ rẹ",
-                "bàbá rẹ",
-                "àbúrò"
+                "tiyín",
+                "tìrẹ",
+                "tèmi",
+                "tiwa"
               ],
-              "correctAnswer": "tiyín tòótọ́",
+              "correctAnswer": "tiyín",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'Èmi ni tiyín tòótọ́' is the standard formal closing equivalent to 'Yours faithfully'."
+              "explanation": "Èmi ni tiyín tòótọ́ = I am truly yours (respectful plural tiyín)."
             },
             {
               "id": "y-u12-l1-q9",
               "type": "scramble",
-              "prompt": "Arrange the sentence: 'Ẹ̀kọ́ ọmọbìnrin ṣe pàtàkì púpọ̀ sí àwùjọ' (Female education is extremely vital to society):",
+              "prompt": "Put the words in order: 'Girls’ education is very important to society.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -5502,7 +5892,7 @@
                 "àwùjọ"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Ẹ̀kọ́ = education; ọmọbìnrin = girl; ṣe pàtàkì = is important; àwùjọ = society."
             },
             {
               "id": "y-u12-l1-q10",
@@ -5571,7 +5961,7 @@
                   "english": "How to curb youth unemployment"
                 }
               ],
-              "explanation": ""
+              "explanation": "Common civic essay topics: national unity, the environment and the internet."
             },
             {
               "id": "y-u12-l1-q13",
@@ -5595,7 +5985,7 @@
             {
               "id": "y-u12-l1-q14",
               "type": "scramble",
-              "prompt": "Arrange the formal title: 'Lẹ́tà Sí Alákòóso Ilé-ìwé fún Ìgbàwọlé' (Letter to the School Principal for Admission):",
+              "prompt": "Put the words in order: 'Letter to the school principal about admission'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -5618,7 +6008,7 @@
                 "Ìgbàwọlé"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Lẹ́tà sí = letter to; alákòóso ilé-ìwé = principal; ìgbàwọlé = admission."
             },
             {
               "id": "y-u12-l1-q15",
@@ -5682,7 +6072,7 @@
               "type": "fill_blank",
               "prompt": "",
               "phrase": "",
-              "sentence": "When opening a speech at a formal gathering, one addresses the chairman: 'Àgùnbánirọ̀ Alága, àwọn ___ àti ọlọ́jọ́ ìbínú' (Mr. Chairman, esteemed judges and audience).",
+              "sentence": "Opening a debate speech: 'Alága, àwọn ___ àti gbogbo ẹ̀yin olùgbọ́.'",
               "missingWord": "adájọ́",
               "options": [
                 "adájọ́",
@@ -5694,7 +6084,7 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'Àwọn adájọ́' refers to the judges of the competition/debate."
+              "explanation": "Alága = chairman; adájọ́ = judges; olùgbọ́ = listeners."
             },
             {
               "id": "y-u12-l1-q19",
@@ -5744,7 +6134,7 @@
                   "english": "All of you esteemed and honored listeners"
                 }
               ],
-              "explanation": ""
+              "explanation": "Set phrases for a debate: supporting the motion, addressing the judges and the timekeeper."
             }
           ]
         }
@@ -5813,7 +6203,7 @@
                   "english": "Peace, purity, and freedom from enemies (nobody hates water)"
                 }
               ],
-              "explanation": ""
+              "explanation": "Each naming-ceremony item stands for a wish for the child: sweetness (honey), long life (bitter kola), many children (alligator pepper)."
             },
             {
               "id": "y-u13-l1-q3",
@@ -5837,7 +6227,7 @@
             {
               "id": "y-u13-l1-q4",
               "type": "scramble",
-              "prompt": "Arrange the royal greeting: 'Káábíyèsí, k’ádé pẹ́ lórí, kí bàtà pẹ́ lẹ́sẹ̀' (Your Royal Majesty, may the crown rest long on your head, and shoes on your feet):",
+              "prompt": "Put the words in order: 'Your Majesty, may the crown stay long on your head and the shoes on your feet.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -5864,7 +6254,7 @@
                 "lẹ́sẹ̀"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "A traditional greeting to an ọba: long reign and long life."
             },
             {
               "id": "y-u13-l1-q5",
@@ -5933,7 +6323,7 @@
                   "english": "Mother of the Market / Head of market women"
                 }
               ],
-              "explanation": ""
+              "explanation": "ọba (king), baálẹ̀ (village head), ìjòyè (chief), ìyálọ́jà (leader of the market women)."
             },
             {
               "id": "y-u13-l1-q8",
@@ -5957,7 +6347,7 @@
             {
               "id": "y-u13-l1-q9",
               "type": "scramble",
-              "prompt": "Arrange the words: 'Táíwò ni àkọ́kọ́ nínú àwọn ìbejì' (Taiwo is the first to arrive among twins):",
+              "prompt": "Put the words in order: 'Taiwo is the first-born of the twins.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -5980,7 +6370,7 @@
                 "ìbejì"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Táíwò = \"taste the world\" — the first twin to be born."
             },
             {
               "id": "y-u13-l1-q10",
@@ -6049,7 +6439,7 @@
                   "english": "Beaded royal slippers / footwear"
                 }
               ],
-              "explanation": ""
+              "explanation": "Royal items: the beaded crown, the horse-tail whisk, the staff of authority and beaded shoes."
             },
             {
               "id": "y-u13-l1-q13",
@@ -6073,7 +6463,7 @@
             {
               "id": "y-u13-l1-q14",
               "type": "scramble",
-              "prompt": "Arrange the words: 'Aṣọ òkè jẹ́ aṣọ ìbílẹ̀ Yorùbá' (Aso-Oke is the indigenous textile of the Yoruba):",
+              "prompt": "Put the words in order: 'Aṣọ-òkè is the traditional cloth of the Yoruba.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -6096,7 +6486,7 @@
                 "Yorùbá"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Aṣọ òkè = handwoven cloth; ìbílẹ̀ = native, traditional."
             },
             {
               "id": "y-u13-l1-q15",
@@ -6222,7 +6612,7 @@
                   "english": "Indigo-resist patterned dyed textile of Abeokuta"
                 }
               ],
-              "explanation": ""
+              "explanation": "Three prestige aṣọ-òkè types: sányán (beige silk), àlàárì (red), ẹtù (dark blue). Àdìrẹ is a dyed cloth, not woven."
             }
           ]
         }
@@ -6291,7 +6681,7 @@
                   "english": "D.O. Fagunwa's celebrated philosophical novel of human destiny"
                 }
               ],
-              "explanation": ""
+              "explanation": "Fagunwa wrote Ògbójú Ọdẹ, Faleti wrote Ọmọ Olókùn Ẹṣin, Akinwumi Isola wrote Ẹfúnṣetán Aníwúrà."
             },
             {
               "id": "y-u14-l1-q3",
@@ -6315,7 +6705,7 @@
             {
               "id": "y-u14-l1-q4",
               "type": "scramble",
-              "prompt": "Arrange the words: 'D.O. Fagunwa jẹ́ aṣáájú nínú ìwé àròsọ Yorùbá' (D.O. Fagunwa is a pioneer in Yoruba prose fiction):",
+              "prompt": "Put the words in order: 'D.O. Fagunwa is a pioneer of Yoruba fiction.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -6342,7 +6732,7 @@
                 "Yorùbá"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Aṣáájú = pioneer; ìwé àròsọ = novel/fiction."
             },
             {
               "id": "y-u14-l1-q5",
@@ -6411,7 +6801,7 @@
                   "english": "Beaded gourd rattle producing bright shaking percussive polyrhythms"
                 }
               ],
-              "explanation": ""
+              "explanation": "Dùndún (talking drum), bàtá (drums of Ṣàngó), gbẹ̀du (royal drum), and others used for specific occasions."
             },
             {
               "id": "y-u14-l1-q8",
@@ -6435,14 +6825,14 @@
             {
               "id": "y-u14-l1-q9",
               "type": "scramble",
-              "prompt": "Arrange the words: 'Akárínbàbá jẹ́ akọni nínú ìwé Fagunwa' (Akárínbàbá is a hero in Fagunwa's novel):",
+              "prompt": "Put the words in order: 'Àkàrà-ògùn is the hero of Fagunwa’s book.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [],
               "correctAnswer": "",
               "tokens": [
-                "Akárínbàbá",
+                "Àkàrà-ògùn",
                 "jẹ́",
                 "akọni",
                 "nínú",
@@ -6450,7 +6840,7 @@
                 "Fagunwa"
               ],
               "correctTokens": [
-                "Akárínbàbá",
+                "Àkàrà-ògùn",
                 "jẹ́",
                 "akọni",
                 "nínú",
@@ -6458,7 +6848,7 @@
                 "Fagunwa"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Àkàrà-ògùn is the hunter-hero of Fagunwa’s Ògbójú Ọdẹ nínú Igbó Irúnmọlẹ̀. Akọni = hero."
             },
             {
               "id": "y-u14-l1-q10",
@@ -6527,7 +6917,7 @@
                   "english": "Modern written and spoken word poetry"
                 }
               ],
-              "explanation": ""
+              "explanation": "oríkì (praise poetry), ìjálá (hunters’ chants), ẹsẹ Ifá (Ifá verses), ewì (poetry in general)."
             },
             {
               "id": "y-u14-l1-q13",
@@ -6551,7 +6941,7 @@
             {
               "id": "y-u14-l1-q14",
               "type": "scramble",
-              "prompt": "Arrange the words: 'Akinwumi Isọla kọ eré oníṣe tó gbajúmọ̀' (Akinwumi Isola wrote famous theatrical plays):",
+              "prompt": "Put the words in order: 'Akinwumi Isola wrote famous plays.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -6576,7 +6966,7 @@
                 "gbajúmọ̀"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Kọ = wrote; eré oníṣe = play; tó gbajúmọ̀ = that is famous."
             },
             {
               "id": "y-u14-l1-q15",
@@ -6657,7 +7047,7 @@
             {
               "id": "y-u14-l1-q19",
               "type": "multiple_choice",
-              "prompt": "What is Duro Ladipo's internationally acclaimed classical tragic drama that won the Berlin Commonwealth Arts Festival?",
+              "prompt": "Which Duro Ladipo play about Ṣàngó won international acclaim, including at the 1964 Berlin festival?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -6702,7 +7092,7 @@
                   "english": "Central theme / Moral motif"
                 }
               ],
-              "explanation": ""
+              "explanation": "Terms for discussing a story: main character, characters, setting and theme."
             }
           ]
         }
@@ -6771,7 +7161,7 @@
                   "english": "To be plunged into destitution / Deep grief"
                 }
               ],
-              "explanation": ""
+              "explanation": "Àkànlò èdè say things indirectly: \"lay the head on the mat\" (tẹrígàsàn) means to die."
             },
             {
               "id": "y-u15-l1-q3",
@@ -6795,7 +7185,7 @@
             {
               "id": "y-u15-l1-q4",
               "type": "scramble",
-              "prompt": "Arrange the idiom: 'Ó gbé owó lé orí' (He placed hands on his head in loud lamentation/grief):",
+              "prompt": "Put the words in order: 'He put his hands on his head (in grief).'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -6804,19 +7194,19 @@
               "tokens": [
                 "Ó",
                 "gbé",
-                "owó",
+                "ọwọ́",
                 "lé",
                 "orí"
               ],
               "correctTokens": [
                 "Ó",
                 "gbé",
-                "owó",
+                "ọwọ́",
                 "lé",
                 "orí"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Ọwọ́ = hand (not owó, money). Putting the hands on the head is a sign of grief."
             },
             {
               "id": "y-u15-l1-q5",
@@ -6885,7 +7275,7 @@
                   "english": "To smile deceitfully / Mocking grin"
                 }
               ],
-              "explanation": ""
+              "explanation": "More idioms about behaviour: misleading someone, warning someone, speaking with one voice."
             },
             {
               "id": "y-u15-l1-q8",
@@ -6909,7 +7299,7 @@
             {
               "id": "y-u15-l1-q9",
               "type": "scramble",
-              "prompt": "Arrange the words: 'Èdè Yorùbá kún fún ọ̀pọ̀lọpọ̀ ọgbọ́n' (The Yoruba language is replete with abundant wisdom):",
+              "prompt": "Put the words in order: 'The Yoruba language is full of wisdom.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -6932,7 +7322,7 @@
                 "ọgbọ́n"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Kún fún = full of; ọ̀pọ̀lọpọ̀ = a lot of; ọgbọ́n = wisdom."
             },
             {
               "id": "y-u15-l1-q10",
@@ -6942,16 +7332,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "Ọpọlọ Àtọwọ́dá Ẹ̀rọ / Ìmọ̀ Ẹ̀rọ Tó Lóye Nǹkan",
+                "Ọgbọ́n àtọwọ́dá",
                 "Iná mànàmáná",
-                "Àlọ́ kọ̀mpútà",
-                "Ẹ̀rọ ìbánisọ̀rọ̀"
+                "Ẹ̀rọ ìbánisọ̀rọ̀",
+                "Ẹ̀rọ ayárabíàṣá"
               ],
-              "correctAnswer": "Ọpọlọ Àtọwọ́dá Ẹ̀rọ / Ìmọ̀ Ẹ̀rọ Tó Lóye Nǹkan",
+              "correctAnswer": "Ọgbọ́n àtọwọ́dá",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'Ọpọlọ Àtọwọ́dá' (artificial brain / intelligence) is the standard modern technical term for AI."
+              "explanation": "Ọgbọ́n àtọwọ́dá = man-made intelligence. Iná mànàmáná is electricity, ẹ̀rọ ìbánisọ̀rọ̀ a telephone, ẹ̀rọ ayárabíàṣá a computer."
             },
             {
               "id": "y-u15-l1-q11",
@@ -7001,7 +7391,7 @@
                   "english": "Vote / Ballot / Democratic election"
                 }
               ],
-              "explanation": ""
+              "explanation": "Civic words: the constitution, the legislature, democracy (ìjọba tiwa-n-tiwa) and voting (ìbò)."
             },
             {
               "id": "y-u15-l1-q13",
@@ -7025,7 +7415,7 @@
             {
               "id": "y-u15-l1-q14",
               "type": "scramble",
-              "prompt": "Arrange the headline: 'Gómìnà kéde ètò tuntun fún ẹ̀kọ́ ọ̀fẹ́' (The governor announced a new free education programme):",
+              "prompt": "Put the words in order: 'The governor announced a new free-education plan.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -7050,7 +7440,7 @@
                 "ọ̀fẹ́"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Gómìnà = governor; kéde = announced; ẹ̀kọ́ ọ̀fẹ́ = free education."
             },
             {
               "id": "y-u15-l1-q15",
@@ -7160,23 +7550,23 @@
               "correctTokens": [],
               "pairs": [
                 {
-                  "native": "Gọ́bọ̀i ètò ọ̀rọ̀-ajé",
-                  "english": "Inflation (Skyrocketing cost of goods and services)"
+                  "native": "Ọ̀wọ́n gógó ọjà",
+                  "english": "Inflation (prices rising fast)"
                 },
                 {
                   "native": "Owó tí ń wọlé",
-                  "english": "Public revenue / Income earnings"
+                  "english": "Revenue / income"
                 },
                 {
                   "native": "Ọjà àkópọ̀ iṣòwò",
-                  "english": "Stock exchange / Capital market"
+                  "english": "Stock exchange"
                 },
                 {
                   "native": "Owó pàṣípààrọ̀",
-                  "english": "Foreign currency exchange rate"
+                  "english": "Foreign exchange rate"
                 }
               ],
-              "explanation": ""
+              "explanation": "Economic words used in Yoruba news, for prices, income and markets."
             }
           ]
         }

@@ -97,6 +97,366 @@
       "back": "See you later / Goodbye",
       "category": "Farewell",
       "example": "To, sai an jima!"
+    },
+    {
+      "id": "ha-fc-6",
+      "front": "Ina kwana?",
+      "phonetic": "",
+      "back": "Good morning (did you sleep well?)",
+      "category": "Greetings",
+      "example": "Ina kwana, Baba?"
+    },
+    {
+      "id": "ha-fc-7",
+      "front": "Barka da yamma",
+      "phonetic": "",
+      "back": "Good evening",
+      "category": "Greetings",
+      "example": "Barka da yamma, Malam."
+    },
+    {
+      "id": "ha-fc-8",
+      "front": "Maraba",
+      "phonetic": "",
+      "back": "Welcome",
+      "category": "Greetings",
+      "example": "Maraba da zuwa!"
+    },
+    {
+      "id": "ha-fc-9",
+      "front": "Don Allah",
+      "phonetic": "",
+      "back": "Please",
+      "category": "Courtesy",
+      "example": "Don Allah ka zo nan."
+    },
+    {
+      "id": "ha-fc-10",
+      "front": "Babu damuwa",
+      "phonetic": "",
+      "back": "No problem",
+      "category": "Courtesy",
+      "example": "Babu damuwa, abokina."
+    },
+    {
+      "id": "ha-fc-11",
+      "front": "Ee",
+      "phonetic": "",
+      "back": "Yes",
+      "category": "Basics",
+      "example": "Ee, na gane."
+    },
+    {
+      "id": "ha-fc-12",
+      "front": "A'a",
+      "phonetic": "",
+      "back": "No",
+      "category": "Basics",
+      "example": "A'a, ban sani ba."
+    },
+    {
+      "id": "ha-fc-13",
+      "front": "Ɗaya",
+      "phonetic": "",
+      "back": "One",
+      "category": "Numbers",
+      "example": "Ina da ɗan’uwa ɗaya."
+    },
+    {
+      "id": "ha-fc-14",
+      "front": "Biyu",
+      "phonetic": "",
+      "back": "Two",
+      "category": "Numbers",
+      "example": "Littattafai biyu."
+    },
+    {
+      "id": "ha-fc-15",
+      "front": "Uku",
+      "phonetic": "",
+      "back": "Three",
+      "category": "Numbers",
+      "example": "Kwana uku."
+    },
+    {
+      "id": "ha-fc-16",
+      "front": "Biyar",
+      "phonetic": "",
+      "back": "Five",
+      "category": "Numbers",
+      "example": "Naira ɗari biyar."
+    },
+    {
+      "id": "ha-fc-17",
+      "front": "Goma",
+      "phonetic": "",
+      "back": "Ten",
+      "category": "Numbers",
+      "example": "Mutane goma sun zo."
+    },
+    {
+      "id": "ha-fc-18",
+      "front": "Ɗari",
+      "phonetic": "",
+      "back": "Hundred",
+      "category": "Numbers",
+      "example": "Naira ɗari."
+    },
+    {
+      "id": "ha-fc-19",
+      "front": "Uba",
+      "phonetic": "",
+      "back": "Father",
+      "category": "Family",
+      "example": "Ubana yana gida."
+    },
+    {
+      "id": "ha-fc-20",
+      "front": "Uwa",
+      "phonetic": "",
+      "back": "Mother",
+      "category": "Family",
+      "example": "Uwata tana dafa abinci."
+    },
+    {
+      "id": "ha-fc-21",
+      "front": "Yaya",
+      "phonetic": "",
+      "back": "Elder brother / sister",
+      "category": "Family",
+      "example": "Yayana yana Kano."
+    },
+    {
+      "id": "ha-fc-22",
+      "front": "Ƙani",
+      "phonetic": "",
+      "back": "Younger brother",
+      "category": "Family",
+      "example": "Ƙanina yana makaranta."
+    },
+    {
+      "id": "ha-fc-23",
+      "front": "Gida",
+      "phonetic": "",
+      "back": "House / home",
+      "category": "Home",
+      "example": "Wannan shi ne gidana."
+    },
+    {
+      "id": "ha-fc-24",
+      "front": "Ƙofa",
+      "phonetic": "",
+      "back": "Door",
+      "category": "Home",
+      "example": "Don Allah buɗe ƙofa."
+    },
+    {
+      "id": "ha-fc-25",
+      "front": "Kujera",
+      "phonetic": "",
+      "back": "Chair",
+      "category": "Home",
+      "example": "Zauna a kan kujera."
+    },
+    {
+      "id": "ha-fc-26",
+      "front": "Zo",
+      "phonetic": "",
+      "back": "Come",
+      "category": "Verbs",
+      "example": "Zo nan!"
+    },
+    {
+      "id": "ha-fc-27",
+      "front": "Tafi",
+      "phonetic": "",
+      "back": "Go",
+      "category": "Verbs",
+      "example": "Za mu tafi kasuwa."
+    },
+    {
+      "id": "ha-fc-28",
+      "front": "Ci",
+      "phonetic": "",
+      "back": "Eat",
+      "category": "Verbs",
+      "example": "Ina cin abinci."
+    },
+    {
+      "id": "ha-fc-29",
+      "front": "Sha",
+      "phonetic": "",
+      "back": "Drink",
+      "category": "Verbs",
+      "example": "Ina shan ruwa."
+    },
+    {
+      "id": "ha-fc-30",
+      "front": "Saya",
+      "phonetic": "",
+      "back": "Buy",
+      "category": "Verbs",
+      "example": "Ina son in sayi nama."
+    },
+    {
+      "id": "ha-fc-31",
+      "front": "Karanta",
+      "phonetic": "",
+      "back": "Read",
+      "category": "Verbs",
+      "example": "Ali yana karanta littafi."
+    },
+    {
+      "id": "ha-fc-32",
+      "front": "Ja",
+      "phonetic": "",
+      "back": "Red",
+      "category": "Colours",
+      "example": "Hula ja."
+    },
+    {
+      "id": "ha-fc-33",
+      "front": "Fari",
+      "phonetic": "",
+      "back": "White",
+      "category": "Colours",
+      "example": "Riga fara."
+    },
+    {
+      "id": "ha-fc-34",
+      "front": "Baƙi",
+      "phonetic": "",
+      "back": "Black",
+      "category": "Colours",
+      "example": "Mota baƙa."
+    },
+    {
+      "id": "ha-fc-35",
+      "front": "Kore",
+      "phonetic": "",
+      "back": "Green",
+      "category": "Colours",
+      "example": "Ganye kore ne."
+    },
+    {
+      "id": "ha-fc-36",
+      "front": "Yau",
+      "phonetic": "",
+      "back": "Today",
+      "category": "Time",
+      "example": "Yau ranar Litinin ce."
+    },
+    {
+      "id": "ha-fc-37",
+      "front": "Gobe",
+      "phonetic": "",
+      "back": "Tomorrow",
+      "category": "Time",
+      "example": "Sai gobe!"
+    },
+    {
+      "id": "ha-fc-38",
+      "front": "Jiya",
+      "phonetic": "",
+      "back": "Yesterday",
+      "category": "Time",
+      "example": "Na zo jiya."
+    },
+    {
+      "id": "ha-fc-39",
+      "front": "Damina",
+      "phonetic": "",
+      "back": "Rainy season",
+      "category": "Time",
+      "example": "Ana noma lokacin damina."
+    },
+    {
+      "id": "ha-fc-40",
+      "front": "Kasuwa",
+      "phonetic": "",
+      "back": "Market",
+      "category": "Market",
+      "example": "Za mu je kasuwa."
+    },
+    {
+      "id": "ha-fc-41",
+      "front": "Kuɗi",
+      "phonetic": "",
+      "back": "Money",
+      "category": "Market",
+      "example": "Ina kuɗina?"
+    },
+    {
+      "id": "ha-fc-42",
+      "front": "Nawa ne?",
+      "phonetic": "",
+      "back": "How much is it?",
+      "category": "Market",
+      "example": "Nawa ne kuɗin wannan?"
+    },
+    {
+      "id": "ha-fc-43",
+      "front": "Tsada",
+      "phonetic": "",
+      "back": "Expensive",
+      "category": "Market",
+      "example": "Wannan ya yi tsada."
+    },
+    {
+      "id": "ha-fc-44",
+      "front": "Sauƙi",
+      "phonetic": "",
+      "back": "Cheap / easy",
+      "category": "Market",
+      "example": "Wannan yana da sauƙi."
+    },
+    {
+      "id": "ha-fc-45",
+      "front": "Ruwa",
+      "phonetic": "",
+      "back": "Water",
+      "category": "Food",
+      "example": "Ba ni ruwa, don Allah."
+    },
+    {
+      "id": "ha-fc-46",
+      "front": "Abinci",
+      "phonetic": "",
+      "back": "Food",
+      "category": "Food",
+      "example": "Abinci ya yi."
+    },
+    {
+      "id": "ha-fc-47",
+      "front": "Shinkafa",
+      "phonetic": "",
+      "back": "Rice",
+      "category": "Food",
+      "example": "Ina son shinkafa da wake."
+    },
+    {
+      "id": "ha-fc-48",
+      "front": "Haƙuri",
+      "phonetic": "",
+      "back": "Patience",
+      "category": "Proverbs",
+      "example": "Haƙuri maganin zaman duniya."
+    },
+    {
+      "id": "ha-fc-49",
+      "front": "Gaskiya",
+      "phonetic": "",
+      "back": "Truth",
+      "category": "Proverbs",
+      "example": "Gaskiya ta fi kwabo."
+    },
+    {
+      "id": "ha-fc-50",
+      "front": "Ilimi",
+      "phonetic": "",
+      "back": "Knowledge / education",
+      "category": "Proverbs",
+      "example": "Ilimi garkuwar ɗan Adam."
     }
   ],
   "customUnits": [
@@ -118,7 +478,7 @@
             {
               "id": "ha-u1-l1-q1",
               "type": "multiple_choice",
-              "prompt": "Which of the following is a special hooked consonant (bàƙin ƙirƙira) in the Hausa Boko alphabet?",
+              "prompt": "Which of these is one of the special hooked letters of the Hausa Boko alphabet?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -132,7 +492,7 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "Hausa features distinctive implosive and ejective consonants written with hooked letters: Ɓ/ɓ, Ɗ/ɗ, Ƙ/ƙ, and ʼY/ʼy."
+              "explanation": "Hausa adds hooked letters that Arabic and English lack: ɓ, ɗ, ƙ and ʼy. Z, M and T are ordinary letters."
             },
             {
               "id": "ha-u1-l1-q2",
@@ -163,52 +523,54 @@
                   "english": "Glottalized palatal approximant"
                 }
               ],
-              "explanation": ""
+              "explanation": "ɓ and ɗ are implosives (air drawn inward), ƙ is an ejective (a popped k), and ʼy is a glottalised y."
             },
             {
               "id": "ha-u1-l1-q3",
               "type": "fill_blank",
               "prompt": "",
               "phrase": "",
-              "sentence": "In Hausa, vowel length changes meaning: 'fari' means white, while 'faari' means ___.",
-              "missingWord": "drought",
+              "sentence": "Hausa uses tone to tell words apart: gàrī (low-high) means town, while gárī (high-high) means ___.",
+              "missingWord": "flour",
               "options": [
-                "drought",
+                "flour",
                 "rain",
                 "horse",
                 "market"
               ],
-              "correctAnswer": "drought",
+              "correctAnswer": "flour",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "Vowel length is phonemic in Hausa: short vowel 'fari' (white) contrasts with long vowel 'faari' (drought/famine)."
+              "explanation": "gàrī (town) and gárī (flour) are spelled the same in everyday writing; only the tones differ."
             },
             {
               "id": "ha-u1-l1-q4",
               "type": "scramble",
-              "prompt": "Arrange the words to say: 'Hausa alphabet has vowels' (Bakaken Hausa suna da wasula):",
+              "prompt": "Put the words in order: 'Hausa letters are easy to learn.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [],
               "correctAnswer": "",
               "tokens": [
-                "Bakaken",
+                "Haruffan",
                 "Hausa",
                 "suna",
                 "da",
-                "wasula"
+                "sauƙin",
+                "koyo"
               ],
               "correctTokens": [
-                "Bakaken",
+                "Haruffan",
                 "Hausa",
                 "suna",
                 "da",
-                "wasula"
+                "sauƙin",
+                "koyo"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Haruffan Hausa = Hausa letters, suna da = have, sauƙin koyo = ease of learning."
             },
             {
               "id": "ha-u1-l1-q5",
@@ -296,7 +658,7 @@
                   "english": "Speech / Utterance"
                 }
               ],
-              "explanation": ""
+              "explanation": "baƙaƙe (consonants), wasula (vowels), haruffa (letters), kalami (speech)."
             },
             {
               "id": "ha-u1-l1-q9",
@@ -339,7 +701,7 @@
             {
               "id": "ha-u1-l1-q11",
               "type": "multiple_choice",
-              "prompt": "What does the glottal consonant 'Ƙ' represent in a word like 'ƙofa'?",
+              "prompt": "The hooked letter 'ƙ' is an ejective k. What does 'ƙofa' mean?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -353,7 +715,7 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'Ƙofa' (door / entrance / gate) begins with the ejective velar consonant Ƙ."
+              "explanation": "Ƙofa = door. Window is taga, wall is bango, road is hanya."
             },
             {
               "id": "ha-u1-l1-q12",
@@ -384,14 +746,14 @@
                   "english": "Sister / Female relative"
                 }
               ],
-              "explanation": ""
+              "explanation": "Each word starts with a hooked letter: ɗaki (room), ƙasa (earth), ɓauna (buffalo), ʼyar uwa (sister)."
             },
             {
               "id": "ha-u1-l1-q13",
               "type": "fill_blank",
               "prompt": "",
               "phrase": "",
-              "sentence": "The letter 'ʼy' in 'ʼyaʼya' represents the sound for ___.",
+              "sentence": "The word 'ʼyaʼya', written with the hooked ʼy, means ___.",
               "missingWord": "children / fruits",
               "options": [
                 "children / fruits",
@@ -403,7 +765,7 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'ʼYaʼya' translates to children or fruits, featuring the glottalized 'ʼy' digraph."
+              "explanation": "'Yaʼya is the plural of ɗa (child) and is also used for fruits or offspring of a plant."
             },
             {
               "id": "ha-u1-l1-q14",
@@ -427,7 +789,7 @@
             {
               "id": "ha-u1-l1-q15",
               "type": "scramble",
-              "prompt": "Arrange the tokens to form: 'Kai ne abokina' (You are my friend):",
+              "prompt": "Put the words in order: 'You are my best friend.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -436,15 +798,17 @@
               "tokens": [
                 "Kai",
                 "ne",
+                "babban",
                 "abokina"
               ],
               "correctTokens": [
                 "Kai",
                 "ne",
+                "babban",
                 "abokina"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Kai = you (to a man), ne = is, babban = big/best, abokina = my friend."
             },
             {
               "id": "ha-u1-l1-q16",
@@ -473,16 +837,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "fàrī (high tone on ri = drought) vs fárì (low tone on ri = white)",
+                "fárī (white) vs fàrī (drought)",
                 "motà vs kekè",
-                "gida vs daki",
+                "gida vs ɗaki",
                 "boko vs ajami"
               ],
-              "correctAnswer": "fàrī (high tone on ri = drought) vs fárì (low tone on ri = white)",
+              "correctAnswer": "fárī (white) vs fàrī (drought)",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "Tone is lexical in Hausa: identical spelling can yield completely different words based on high and low pitches."
+              "explanation": "fárī (high-high) means white; fàrī (low-high) means drought. The letters are the same, only the tone changes."
             },
             {
               "id": "ha-u1-l1-q18",
@@ -525,7 +889,7 @@
             {
               "id": "ha-u1-l1-q20",
               "type": "matching",
-              "prompt": "Match the vowel types with their example words:",
+              "prompt": "Match each Hausa sound feature with an example word:",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -535,23 +899,23 @@
               "correctTokens": [],
               "pairs": [
                 {
-                  "native": "Short /a/",
-                  "english": "fari (white)"
+                  "native": "Hooked ɗ",
+                  "english": "ɗaki (room)"
                 },
                 {
-                  "native": "Long /aa/",
-                  "english": "faari (drought)"
+                  "native": "Diphthong ai",
+                  "english": "kai (head)"
                 },
                 {
-                  "native": "Diphthong /ai/",
-                  "english": "kai (head / you)"
+                  "native": "Diphthong au",
+                  "english": "sauri (speed)"
                 },
                 {
-                  "native": "Diphthong /au/",
-                  "english": "dare da rana (night and day)"
+                  "native": "Glottal stop ʼ",
+                  "english": "aʼa (no)"
                 }
               ],
-              "explanation": ""
+              "explanation": "ɗaki starts with hooked ɗ; kai has ai; sauri has au; the apostrophe in aʼa marks a glottal stop."
             }
           ]
         }
@@ -620,7 +984,7 @@
                   "english": "Good night / Sleep peacefully"
                 }
               ],
-              "explanation": ""
+              "explanation": "Barka da… = blessings of…: safiya (morning), rana (midday), yamma (evening). Mu kwana lafiya = let us sleep in peace."
             },
             {
               "id": "ha-u2-l1-q3",
@@ -644,24 +1008,26 @@
             {
               "id": "ha-u2-l1-q4",
               "type": "scramble",
-              "prompt": "Arrange the words to say: 'May your life be prolonged' (Royal/Formal title):",
+              "prompt": "Put the words in order: 'Long life to you, sir!' (a respectful greeting to a man)",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [],
               "correctAnswer": "",
               "tokens": [
-                "Ranki",
+                "Ranka",
                 "ya",
-                "daɗe"
+                "daɗe",
+                "Malam"
               ],
               "correctTokens": [
-                "Ranki",
+                "Ranka",
                 "ya",
-                "daɗe"
+                "daɗe",
+                "Malam"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Ranka ya daɗe = may your life be long (to a man; ranki to a woman). Malam = sir / teacher."
             },
             {
               "id": "ha-u2-l1-q5",
@@ -749,14 +1115,14 @@
                   "english": "How is the household/family?"
                 }
               ],
-              "explanation": ""
+              "explanation": "The ending shows who you ask: kake (a man), kike (a woman), kuke (several people). Yaya gida? asks about the family."
             },
             {
               "id": "ha-u2-l1-q9",
               "type": "fill_blank",
               "prompt": "",
               "phrase": "",
-              "sentence": "To express sincere gratitude in Hausa, one says '___' (Thank you very much).",
+              "sentence": "To say 'Thank you very much', one says '___'.",
               "missingWord": "Nagode sosai",
               "options": [
                 "Nagode sosai",
@@ -768,7 +1134,7 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'Nagode' means thank you; adding 'sosai' intensifies it to 'thank you very much'."
+              "explanation": "Na gode (often written nagode) = thank you; sosai = very much."
             },
             {
               "id": "ha-u2-l1-q10",
@@ -837,7 +1203,7 @@
                   "english": "Come on! / Naturally!"
                 }
               ],
-              "explanation": ""
+              "explanation": "Maraba da zuwa = welcome; babu damuwa = no problem; kada ka damu = don’t worry; haba mana = come on!"
             },
             {
               "id": "ha-u2-l1-q13",
@@ -861,24 +1227,26 @@
             {
               "id": "ha-u2-l1-q14",
               "type": "scramble",
-              "prompt": "Arrange the words to say: 'How is the tiredness?' (Ina gajiya?):",
+              "prompt": "Put the words in order: 'Hello, how was the journey?' (greeting a traveller)",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [],
               "correctAnswer": "",
               "tokens": [
-                "Ina",
-                "gajiya",
-                "?"
+                "Sannu",
+                "ina",
+                "gajiyar",
+                "hanya"
               ],
               "correctTokens": [
-                "Ina",
-                "gajiya",
-                "?"
+                "Sannu",
+                "ina",
+                "gajiyar",
+                "hanya"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Sannu = hello, ina gajiyar hanya = how is the tiredness of the road. The usual reply is “Babu gajiya.”"
             },
             {
               "id": "ha-u2-l1-q15",
@@ -1004,7 +1372,7 @@
                   "english": "Female friend (used by females)"
                 }
               ],
-              "explanation": ""
+              "explanation": "Sarki = emir/king, mai gida = head of the house, aboki = male friend, ƙawa = a woman’s female friend."
             }
           ]
         }
@@ -1014,7 +1382,7 @@
       "id": "ha-unit-3",
       "unitNumber": 3,
       "level": "Level 1: Beginner (Lower Basic / Primary 1–3)",
-      "title": "Unit 3: Numbers, Colors, and Days (Lambar Lamba da Launuka)",
+      "title": "Unit 3: Numbers, Colors, and Days (Lambobi, Launuka da Kwanaki)",
       "subtitle": "Counting 1 to 50, basic chromatic terms, and the seven days of the week.",
       "icon": "Hash",
       "color": "#059669",
@@ -1073,7 +1441,7 @@
                   "english": "4 (Four)"
                 }
               ],
-              "explanation": ""
+              "explanation": "ɗaya (1), biyu (2), uku (3), huɗu (4). Five is biyar."
             },
             {
               "id": "ha-u3-l1-q3",
@@ -1097,7 +1465,7 @@
             {
               "id": "ha-u3-l1-q4",
               "type": "scramble",
-              "prompt": "Arrange the numbers in order from 6 to 8 (Shida, Bakwai, Takwas):",
+              "prompt": "Put the words in order: the numbers 6 to 9",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -1106,15 +1474,17 @@
               "tokens": [
                 "Shida",
                 "Bakwai",
-                "Takwas"
+                "Takwas",
+                "Tara"
               ],
               "correctTokens": [
                 "Shida",
                 "Bakwai",
-                "Takwas"
+                "Takwas",
+                "Tara"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "shida (6), bakwai (7), takwas (8), tara (9). Ten is goma."
             },
             {
               "id": "ha-u3-l1-q5",
@@ -1202,7 +1572,7 @@
                   "english": "Green"
                 }
               ],
-              "explanation": ""
+              "explanation": "ja (red), fari (white), baƙi (black), kore (green)."
             },
             {
               "id": "ha-u3-l1-q9",
@@ -1290,7 +1660,7 @@
                   "english": "Thursday"
                 }
               ],
-              "explanation": ""
+              "explanation": "Litinin (Mon), Talata (Tue), Laraba (Wed), Alhamis (Thu), then Juma’a, Asabar, Lahadi."
             },
             {
               "id": "ha-u3-l1-q13",
@@ -1314,7 +1684,7 @@
             {
               "id": "ha-u3-l1-q14",
               "type": "scramble",
-              "prompt": "Arrange the weekend days: 'Saturday and Sunday' (Asabar da Lahadi):",
+              "prompt": "Put the words in order: 'Saturday and Sunday are rest days.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -1323,15 +1693,21 @@
               "tokens": [
                 "Asabar",
                 "da",
-                "Lahadi"
+                "Lahadi",
+                "ranakun",
+                "hutu",
+                "ne"
               ],
               "correctTokens": [
                 "Asabar",
                 "da",
-                "Lahadi"
+                "Lahadi",
+                "ranakun",
+                "hutu",
+                "ne"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Asabar = Saturday, Lahadi = Sunday, ranakun hutu = days of rest, ne = are."
             },
             {
               "id": "ha-u3-l1-q15",
@@ -1457,7 +1833,7 @@
                   "english": "32 (Thirty-two)"
                 }
               ],
-              "explanation": ""
+              "explanation": "Teens use “sha”: goma sha ɗaya (10 + 1). Tens use “da”: ashirin da tara (20 and 9), talatin da biyu (30 and 2)."
             }
           ]
         }
@@ -1526,7 +1902,7 @@
                   "english": "Daughter"
                 }
               ],
-              "explanation": ""
+              "explanation": "uba (father), uwa (mother), ɗa (son), ɗiya / ʼya (daughter)."
             },
             {
               "id": "ha-u4-l1-q3",
@@ -1550,7 +1926,7 @@
             {
               "id": "ha-u4-l1-q4",
               "type": "scramble",
-              "prompt": "Arrange the words to say: 'This is my home' (Wannan gida na ne):",
+              "prompt": "Put the words in order: 'This is my house.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -1558,18 +1934,18 @@
               "correctAnswer": "",
               "tokens": [
                 "Wannan",
-                "gida",
-                "na",
-                "ne"
+                "shi",
+                "ne",
+                "gidana"
               ],
               "correctTokens": [
                 "Wannan",
-                "gida",
-                "na",
-                "ne"
+                "shi",
+                "ne",
+                "gidana"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Wannan = this, shi ne = is, gidana = my house (gida + -na)."
             },
             {
               "id": "ha-u4-l1-q5",
@@ -1657,7 +2033,7 @@
                   "english": "Restroom / Latrine"
                 }
               ],
-              "explanation": ""
+              "explanation": "ɗakin kwana (bedroom), tsakar gida (inner courtyard), zaure (entrance hut where visitors wait), bayan gida (toilet)."
             },
             {
               "id": "ha-u4-l1-q9",
@@ -1745,7 +2121,7 @@
                   "english": "Woven mat"
                 }
               ],
-              "explanation": ""
+              "explanation": "tebur (table), kujera (chair), gado (bed), tabarma (woven mat)."
             },
             {
               "id": "ha-u4-l1-q13",
@@ -1769,7 +2145,7 @@
             {
               "id": "ha-u4-l1-q14",
               "type": "scramble",
-              "prompt": "Arrange the tokens to form: 'Mahaifina yana gida' (My father is at home):",
+              "prompt": "Put the words in order: 'My father is at home.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -1778,15 +2154,17 @@
               "tokens": [
                 "Mahaifina",
                 "yana",
+                "cikin",
                 "gida"
               ],
               "correctTokens": [
                 "Mahaifina",
                 "yana",
+                "cikin",
                 "gida"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Mahaifina = my father, yana = is, cikin gida = inside the house."
             },
             {
               "id": "ha-u4-l1-q15",
@@ -1829,7 +2207,7 @@
             {
               "id": "ha-u4-l1-q17",
               "type": "multiple_choice",
-              "prompt": "What is 'Tagari / Taga' in a room?",
+              "prompt": "What is a 'taga' in a room?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -1843,7 +2221,7 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'Taga' is the window."
+              "explanation": "Taga = window. Roof is rufin gida, floor is ƙasa, key is mabuɗi."
             },
             {
               "id": "ha-u4-l1-q18",
@@ -1912,7 +2290,7 @@
                   "english": "Paternal aunt"
                 }
               ],
-              "explanation": ""
+              "explanation": "miji (husband), mata (wife), baffa (father’s brother), gwaggo (father’s sister)."
             }
           ]
         }
@@ -1981,7 +2359,7 @@
                   "english": "Drink"
                 }
               ],
-              "explanation": ""
+              "explanation": "zo (come), tafi (go), ci (eat), sha (drink)."
             },
             {
               "id": "ha-u5-l1-q3",
@@ -2005,24 +2383,26 @@
             {
               "id": "ha-u5-l1-q4",
               "type": "scramble",
-              "prompt": "Arrange the words to command: 'Tafi gida yanzu' (Go home now):",
+              "prompt": "Put the words in order: 'Go home now.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [],
               "correctAnswer": "",
               "tokens": [
-                "Tafi",
+                "Ka",
+                "tafi",
                 "gida",
                 "yanzu"
               ],
               "correctTokens": [
-                "Tafi",
+                "Ka",
+                "tafi",
                 "gida",
                 "yanzu"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Ka = you (to a man), tafi = go, gida = home, yanzu = now."
             },
             {
               "id": "ha-u5-l1-q5",
@@ -2110,26 +2490,26 @@
                   "english": "To hear / feel"
                 }
               ],
-              "explanation": ""
+              "explanation": "rubuta (write), karanta (read), gani (see), ji (hear / feel)."
             },
             {
               "id": "ha-u5-l1-q9",
               "type": "fill_blank",
               "prompt": "",
               "phrase": "",
-              "sentence": "To command someone to 'Listen carefully', one says: '___ da kyau'.",
-              "missingWord": "Ji",
+              "sentence": "To tell someone 'Listen carefully', you say: '___ da kyau'.",
+              "missingWord": "Saurara",
               "options": [
-                "Ji",
+                "Saurara",
                 "Gani",
                 "Ci",
                 "Tafi"
               ],
-              "correctAnswer": "Ji",
+              "correctAnswer": "Saurara",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'Ji' means hear/listen; 'da kyau' = well/carefully."
+              "explanation": "Saurara = listen; da kyau = well. Ji means hear, but the command to listen closely is saurara."
             },
             {
               "id": "ha-u5-l1-q10",
@@ -2198,7 +2578,7 @@
                   "english": "Stand up"
                 }
               ],
-              "explanation": ""
+              "explanation": "buɗe (open) ↔ rufe (close); zauna (sit down) ↔ tashi (stand up)."
             },
             {
               "id": "ha-u5-l1-q13",
@@ -2222,24 +2602,26 @@
             {
               "id": "ha-u5-l1-q14",
               "type": "scramble",
-              "prompt": "Arrange the words to say: 'Ci abinci yanzu' (Eat food now):",
+              "prompt": "Put the words in order: 'Eat your food now.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [],
               "correctAnswer": "",
               "tokens": [
-                "Ci",
-                "abinci",
+                "Ka",
+                "ci",
+                "abincinka",
                 "yanzu"
               ],
               "correctTokens": [
-                "Ci",
-                "abinci",
+                "Ka",
+                "ci",
+                "abincinka",
                 "yanzu"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Ka ci = eat (to a man), abincinka = your food, yanzu = now."
             },
             {
               "id": "ha-u5-l1-q15",
@@ -2303,7 +2685,7 @@
               "type": "fill_blank",
               "prompt": "",
               "phrase": "",
-              "sentence": "When asking someone to give you something, you say: '___ mini' (Give me).",
+              "sentence": "When asking someone to give you something, you say: '___ ni' (Give me).",
               "missingWord": "Ba",
               "options": [
                 "Ba",
@@ -2315,7 +2697,7 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'Ba' is the verb 'give'; 'Ba ni' or 'Ba mini' = give me."
+              "explanation": "Ba ni = give me (often written bani)."
             },
             {
               "id": "ha-u5-l1-q19",
@@ -2365,7 +2747,7 @@
                   "english": "To ask a question"
                 }
               ],
-              "explanation": ""
+              "explanation": "saya (buy), sayar (sell), taimaka (help), tambaya (ask)."
             }
           ]
         }
@@ -2434,7 +2816,7 @@
                   "english": "She / her"
                 }
               ],
-              "explanation": ""
+              "explanation": "kai (you, man), ke (you, woman), shi (he), ita (she)."
             },
             {
               "id": "ha-u6-l1-q3",
@@ -2458,7 +2840,7 @@
             {
               "id": "ha-u6-l1-q4",
               "type": "scramble",
-              "prompt": "Arrange the words to say: 'Mu ne dalibai' (We are students):",
+              "prompt": "Put the words in order: 'We are all students.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -2466,16 +2848,18 @@
               "correctAnswer": "",
               "tokens": [
                 "Mu",
-                "ne",
-                "dalibai"
+                "duka",
+                "ɗalibai",
+                "ne"
               ],
               "correctTokens": [
                 "Mu",
-                "ne",
-                "dalibai"
+                "duka",
+                "ɗalibai",
+                "ne"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Mu = we, duka = all, ɗalibai = students, ne = are."
             },
             {
               "id": "ha-u6-l1-q5",
@@ -2544,7 +2928,7 @@
                   "english": "Our house"
                 }
               ],
-              "explanation": ""
+              "explanation": "gida + -nki (your, woman), -nsa (his), -nta (her), -nmu (our)."
             },
             {
               "id": "ha-u6-l1-q8",
@@ -2568,24 +2952,26 @@
             {
               "id": "ha-u6-l1-q9",
               "type": "scramble",
-              "prompt": "Arrange the words to say: 'Kudi naku ne' (The money is yours [plural]):",
+              "prompt": "Put the words in order: 'This money is yours (plural).'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [],
               "correctAnswer": "",
               "tokens": [
-                "Kudi",
+                "Wannan",
+                "kuɗin",
                 "naku",
                 "ne"
               ],
               "correctTokens": [
-                "Kudi",
+                "Wannan",
+                "kuɗin",
                 "naku",
                 "ne"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Wannan kuɗin = this money, naku = yours (plural), ne = is."
             },
             {
               "id": "ha-u6-l1-q10",
@@ -2654,7 +3040,7 @@
                   "english": "All of you"
                 }
               ],
-              "explanation": ""
+              "explanation": "mu (we), ku (you all), su (they); ku duka = all of you."
             },
             {
               "id": "ha-u6-l1-q13",
@@ -2678,7 +3064,7 @@
             {
               "id": "ha-u6-l1-q14",
               "type": "scramble",
-              "prompt": "Arrange the words to say: 'Ita ce kawata' (She is my friend [female]):",
+              "prompt": "Put the words in order: 'She is my best friend.' (said by a woman)",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -2687,15 +3073,17 @@
               "tokens": [
                 "Ita",
                 "ce",
-                "kawata"
+                "babbar",
+                "ƙawata"
               ],
               "correctTokens": [
                 "Ita",
                 "ce",
-                "kawata"
+                "babbar",
+                "ƙawata"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Ita ce = she is, babbar = big/best (feminine), ƙawata = my female friend."
             },
             {
               "id": "ha-u6-l1-q15",
@@ -2821,7 +3209,7 @@
                   "english": "These ones"
                 }
               ],
-              "explanation": ""
+              "explanation": "wannan (this), wancan (that, masculine), waccan (that, feminine), waɗannan (these)."
             }
           ]
         }
@@ -2832,7 +3220,7 @@
       "unitNumber": 7,
       "level": "Level 2: Intermediate (Middle & Upper Basic / Primary 4 – JSS 3)",
       "title": "Unit 7: Time, Seasons, and Weather (Lokaci da Yanayi)",
-      "subtitle": "Dry season (Rani), rainy season (Damina), harmattan (Kaka/Bazara), telling time, and daily routines.",
+      "subtitle": "The four seasons (damina, kaka, hunturu, rani), weather words, telling the time and daily routines.",
       "icon": "Sun",
       "color": "#0284c7",
       "lessons": [
@@ -2864,7 +3252,7 @@
             {
               "id": "ha-u7-l1-q2",
               "type": "matching",
-              "prompt": "Match the Northern Nigerian ecological seasons:",
+              "prompt": "Match the four main Hausa seasons:",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -2875,22 +3263,22 @@
               "pairs": [
                 {
                   "native": "Damina",
-                  "english": "Rainy season (planting & heavy rain)"
+                  "english": "Rainy season"
                 },
                 {
                   "native": "Kaka",
-                  "english": "Harvest season (autumn bounty)"
+                  "english": "Harvest season"
+                },
+                {
+                  "native": "Hunturu",
+                  "english": "Cold, dusty harmattan season"
                 },
                 {
                   "native": "Rani",
-                  "english": "Cool dry / harmattan season"
-                },
-                {
-                  "native": "Bazara",
-                  "english": "Hot transition season just before rain"
+                  "english": "Hot dry season"
                 }
               ],
-              "explanation": ""
+              "explanation": "The year runs damina (rains) → kaka (harvest) → hunturu (cold harmattan) → rani (hot dry season). Bazara is the hottest stretch just before the rains."
             },
             {
               "id": "ha-u7-l1-q3",
@@ -2914,7 +3302,7 @@
             {
               "id": "ha-u7-l1-q4",
               "type": "scramble",
-              "prompt": "Arrange the words to say: 'Ana ruwa sosai yau' (It is raining heavily today):",
+              "prompt": "Put the words in order: 'It is raining heavily today.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -2933,7 +3321,7 @@
                 "yau"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Ana ruwa = it is raining, sosai = a lot, yau = today."
             },
             {
               "id": "ha-u7-l1-q5",
@@ -3002,7 +3390,7 @@
                   "english": "Midday / Noon"
                 }
               ],
-              "explanation": ""
+              "explanation": "da rabi = and a half, saura kwata = a quarter left, da kwata = and a quarter; tsakar rana = midday."
             },
             {
               "id": "ha-u7-l1-q8",
@@ -3026,7 +3414,7 @@
             {
               "id": "ha-u7-l1-q9",
               "type": "scramble",
-              "prompt": "Arrange the words to say: 'Karfe shida na safe' (Six o'clock in the morning):",
+              "prompt": "Put the words in order: 'Six o'clock in the morning.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -3045,7 +3433,7 @@
                 "safe"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Ƙarfe shida = six o’clock, na safe = of the morning."
             },
             {
               "id": "ha-u7-l1-q10",
@@ -3114,7 +3502,7 @@
                   "english": "Night"
                 }
               ],
-              "explanation": ""
+              "explanation": "safe (morning), rana (daytime), yamma (late afternoon / evening), dare (night)."
             },
             {
               "id": "ha-u7-l1-q13",
@@ -3138,7 +3526,7 @@
             {
               "id": "ha-u7-l1-q14",
               "type": "scramble",
-              "prompt": "Arrange the words to say: 'Dare ya yi' (Night has fallen):",
+              "prompt": "Put the words in order: 'It is very late at night.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -3147,15 +3535,17 @@
               "tokens": [
                 "Dare",
                 "ya",
-                "yi"
+                "yi",
+                "sosai"
               ],
               "correctTokens": [
                 "Dare",
                 "ya",
-                "yi"
+                "yi",
+                "sosai"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Dare ya yi = night has come, sosai = very much."
             },
             {
               "id": "ha-u7-l1-q15",
@@ -3180,7 +3570,7 @@
               "id": "ha-u7-l1-q16",
               "type": "audio_listen",
               "prompt": "Listen to the phrase. What natural phenomenon does 'guguwa' describe?",
-              "phrase": "Iskanci da guguwa na kadawa",
+              "phrase": "Iska da guguwa suna kaɗawa",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -3193,7 +3583,7 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'Guguwa' means a whirlwind or dust storm in Hausa."
+              "explanation": "Guguwa = whirlwind / dust storm. Iska = wind, suna kaɗawa = are blowing."
             },
             {
               "id": "ha-u7-l1-q17",
@@ -3281,7 +3671,7 @@
                   "english": "Forever / Eternally"
                 }
               ],
-              "explanation": ""
+              "explanation": "kullum (always), wani lokaci (sometimes), nan da nan (immediately), har abada (forever)."
             }
           ]
         }
@@ -3350,7 +3740,7 @@
                   "english": "Tomatoes"
                 }
               ],
-              "explanation": ""
+              "explanation": "shinkafa (rice), doya (yam), wake (beans), tumatir (tomatoes)."
             },
             {
               "id": "ha-u8-l1-q3",
@@ -3374,7 +3764,7 @@
             {
               "id": "ha-u8-l1-q4",
               "type": "scramble",
-              "prompt": "Arrange the words to say: 'Wannan ya yi tsada sosai' (This is too expensive):",
+              "prompt": "Put the words in order: 'This is too expensive.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -3395,7 +3785,7 @@
                 "sosai"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Wannan = this, ya yi tsada = has become expensive, sosai = very."
             },
             {
               "id": "ha-u8-l1-q5",
@@ -3464,7 +3854,7 @@
                   "english": "Salt"
                 }
               ],
-              "explanation": ""
+              "explanation": "albasa (onion), barkono (pepper), man ja (palm oil), gishiri (salt)."
             },
             {
               "id": "ha-u8-l1-q8",
@@ -3488,7 +3878,7 @@
             {
               "id": "ha-u8-l1-q9",
               "type": "scramble",
-              "prompt": "Arrange the words to say: 'Ina son in sayi nama' (I want to buy meat):",
+              "prompt": "Put the words in order: 'I want to buy meat.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -3509,7 +3899,7 @@
                 "nama"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Ina son = I want, in sayi = that I buy, nama = meat."
             },
             {
               "id": "ha-u8-l1-q10",
@@ -3567,18 +3957,18 @@
                 },
                 {
                   "native": "Mai sayarwa",
-                  "english": "Seller / Vendor"
+                  "english": "Seller / vendor"
                 },
                 {
-                  "native": "Mai siye",
-                  "english": "Buyer / Customer"
+                  "native": "Mai saye",
+                  "english": "Buyer / customer"
                 },
                 {
                   "native": "Dillali",
-                  "english": "Broker / Middleman"
+                  "english": "Broker / middleman"
                 }
               ],
-              "explanation": ""
+              "explanation": "Mai = one who…: mai sayarwa (one who sells), mai saye (one who buys). Dillali = broker."
             },
             {
               "id": "ha-u8-l1-q13",
@@ -3602,7 +3992,7 @@
             {
               "id": "ha-u8-l1-q14",
               "type": "scramble",
-              "prompt": "Arrange the words to say: 'Kasuwa tana cike da mutane' (The market is full of people):",
+              "prompt": "Put the words in order: 'The market is full of people.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -3623,7 +4013,7 @@
                 "mutane"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Kasuwa = market, tana cike da = is full of, mutane = people."
             },
             {
               "id": "ha-u8-l1-q15",
@@ -3749,7 +4139,7 @@
                   "english": "To pay"
                 }
               ],
-              "explanation": ""
+              "explanation": "Naira dubu ɗaya (₦1,000), Naira ɗari biyar (₦500), bashi (credit/debt), biya (pay)."
             }
           ]
         }
@@ -3818,7 +4208,7 @@
                   "english": "He usually reads (Habitual)"
                 }
               ],
-              "explanation": ""
+              "explanation": "yana (is doing), ya (did), zai (will do), yakan (usually does): the marker before the verb shows the aspect."
             },
             {
               "id": "ha-u9-l1-q3",
@@ -3842,7 +4232,7 @@
             {
               "id": "ha-u9-l1-q4",
               "type": "scramble",
-              "prompt": "Arrange the words to say: 'Sun tafi makaranta da safe' (They went to school in the morning):",
+              "prompt": "Put the words in order: 'They went to school in the morning.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -3863,7 +4253,7 @@
                 "safe"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Sun = they (completed), tafi = went, makaranta = school, da safe = in the morning."
             },
             {
               "id": "ha-u9-l1-q5",
@@ -3932,7 +4322,7 @@
                   "english": "Before"
                 }
               ],
-              "explanation": ""
+              "explanation": "kuma (and), amma (but), domin / don (because, so that), kafin (before)."
             },
             {
               "id": "ha-u9-l1-q8",
@@ -3956,7 +4346,7 @@
             {
               "id": "ha-u9-l1-q9",
               "type": "scramble",
-              "prompt": "Arrange the words to say: 'Zan tafi gida saboda na gaji' (I will go home because I am tired):",
+              "prompt": "Put the words in order: 'I will go home because I am tired.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -3979,7 +4369,7 @@
                 "gaji"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Zan = I will, tafi gida = go home, saboda = because, na gaji = I am tired."
             },
             {
               "id": "ha-u9-l1-q10",
@@ -4048,31 +4438,31 @@
                   "english": "Do not do it! (Negative Imperative)"
                 }
               ],
-              "explanation": ""
+              "explanation": "ba na… (not doing), ban… ba (did not), ba zan… ba (will not), kada (don’t!)."
             },
             {
               "id": "ha-u9-l1-q13",
               "type": "fill_blank",
               "prompt": "",
               "phrase": "",
-              "sentence": "In relative narrative past (used in storytelling), 3rd person singular masculine 'ya' changes to '___'.",
-              "missingWord": "ya",
+              "sentence": "In storytelling, 'sun' (they did) changes form: 'Sai ___ tafi kasuwa' (then they went to market).",
+              "missingWord": "suka",
               "options": [
-                "ya",
-                "yana",
-                "zai",
-                "sun"
+                "suka",
+                "sun",
+                "suna",
+                "za su"
               ],
-              "correctAnswer": "ya",
+              "correctAnswer": "suka",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "In historical narration, relative past (preterite) forms carry specific tonal patterns."
+              "explanation": "In narrative and relative clauses mun, kun, sun become muka, kuka, suka. Singular forms (na, ka, ya, ta) stay the same."
             },
             {
               "id": "ha-u9-l1-q14",
               "type": "scramble",
-              "prompt": "Arrange the words to say: 'Ali yana rubuta wasika' (Ali is writing a letter):",
+              "prompt": "Put the words in order: 'Ali is writing a letter.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -4091,7 +4481,7 @@
                 "wasika"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Ali yana = Ali is, rubuta = writing, wasiƙa = letter."
             },
             {
               "id": "ha-u9-l1-q15",
@@ -4217,7 +4607,7 @@
                   "english": "Currently / At present"
                 }
               ],
-              "explanation": ""
+              "explanation": "tun da safe (since morning), daga baya (afterwards), a ƙarshe (finally), a halin yanzu (at present)."
             }
           ]
         }
@@ -4286,14 +4676,14 @@
                   "english": "Wily jackal / fox"
                 }
               ],
-              "explanation": ""
+              "explanation": "Gizo the spider is the trickster, Koki his wife; zaki (lion) and dila (jackal) are common animal characters."
             },
             {
               "id": "ha-u10-l1-q3",
               "type": "fill_blank",
               "prompt": "",
               "phrase": "",
-              "sentence": "The traditional opening call of a Hausa storyteller is 'Ga ta ga ta nan', to which the audience responds: 'Ta zo mu ___'.",
+              "sentence": "A Hausa storyteller opens with 'Ga ta nan, ga ta nanku!', and the audience replies: 'Ta zo mu ___!'",
               "missingWord": "ji ta",
               "options": [
                 "ji ta",
@@ -4305,50 +4695,50 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "The traditional call and response is: 'Ga ta ga ta nan' (Here it comes, here it is) -> 'Ta zo mu ji ta' (Let it come so we may hear it)."
+              "explanation": "'Ta zo mu ji ta' = let it come so we may hear it."
             },
             {
               "id": "ha-u10-l1-q4",
               "type": "scramble",
-              "prompt": "Arrange the words of the famous proverb: 'Hankuri maganin zaman duniya' (Patience is the remedy for living in this world):",
+              "prompt": "Put the words in order: 'Patience is the remedy for life in this world.' (proverb)",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [],
               "correctAnswer": "",
               "tokens": [
-                "Hankuri",
+                "Haƙuri",
                 "maganin",
                 "zaman",
                 "duniya"
               ],
               "correctTokens": [
-                "Hankuri",
+                "Haƙuri",
                 "maganin",
                 "zaman",
                 "duniya"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Haƙuri = patience, maganin = the cure of, zaman duniya = living in the world."
             },
             {
               "id": "ha-u10-l1-q5",
               "type": "audio_listen",
               "prompt": "Listen to the famous Hausa proverb. What does it teach about life?",
-              "phrase": "Kowa ya tuna bara, ya manta bana",
+              "phrase": "Kowa ya tuna bara, bai ji daɗin bana ba",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "Whoever reminisces excessively about last year forgets to live in this year",
+                "Whoever dwells on last year will not enjoy this year",
                 "Only farmers remember the dry season",
-                "Poverty comes from sleeping late",
-                "A fast runner always wins the race"
+                "Last year’s harvest is always better",
+                "Every year brings the same troubles"
               ],
-              "correctAnswer": "Whoever reminisces excessively about last year forgets to live in this year",
+              "correctAnswer": "Whoever dwells on last year will not enjoy this year",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'Kowa ya tuna bara, ya manta bana' warns against being trapped in the past at the expense of the present."
+              "explanation": "Bara = last year, bana = this year: living in the past spoils the present."
             },
             {
               "id": "ha-u10-l1-q6",
@@ -4398,31 +4788,31 @@
                   "english": "Action guided by knowledge"
                 }
               ],
-              "explanation": ""
+              "explanation": "Peace is worth more than royalty; knowledge protects people; never give up hope; the fourth line is a further well-known saying."
             },
             {
               "id": "ha-u10-l1-q8",
               "type": "fill_blank",
               "prompt": "",
               "phrase": "",
-              "sentence": "The traditional formula used to conclude a Hausa folktale is: 'Kunkurmin kunkus, kunkus ta ___'.",
-              "missingWord": "kare",
+              "sentence": "A Hausa folktale traditionally ends with the formula '___ kan kusu.'",
+              "missingWord": "Kurunkus",
               "options": [
-                "kare",
-                "fara",
-                "tafi",
-                "mutu"
+                "Kurunkus",
+                "Ga ta nan",
+                "Ta zo mu ji ta",
+                "Kacici-kacici"
               ],
-              "correctAnswer": "kare",
+              "correctAnswer": "Kurunkus",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'Kunkurmin kunkus, kunkus ta kare' is the ritual signoff meaning 'The story has ended, off it goes'."
+              "explanation": "'Kurunkus, kan kusu' closes a tatsuniya. 'Ga ta nan' opens one, and 'Kacici-kacici' introduces a riddle."
             },
             {
-              "id": "ha-u9-l1-q9",
+              "id": "ha-u10-l1-q9",
               "type": "scramble",
-              "prompt": "Arrange the words to say: 'Gizo ya yaudari zaki' (Gizo deceived the lion):",
+              "prompt": "Put the words in order: 'Gizo deceived the lion.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -4441,7 +4831,7 @@
                 "zaki"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Gizo = the spider, ya yaudari = deceived, zaki = the lion."
             },
             {
               "id": "ha-u10-l1-q10",
@@ -4465,21 +4855,21 @@
             {
               "id": "ha-u10-l1-q11",
               "type": "audio_listen",
-              "prompt": "Listen to the proverb. What is the implied consequence?",
-              "phrase": "Kowa ya debi da zafi, bakinsa",
+              "prompt": "Listen to the proverb. What does it teach?",
+              "phrase": "Komai nisan jifa, ƙasa zai faɗo",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "Whoever scoops boiling hot food burns their own mouth (Reaping consequences)",
-                "Hot food should be given to travelers",
-                "Never cook without enough firewood",
-                "A generous host cooks boiling meat"
+                "Everything eventually comes to an end",
+                "Throw stones only at the ground",
+                "Strong arms win every contest",
+                "Never travel far from home"
               ],
-              "correctAnswer": "Whoever scoops boiling hot food burns their own mouth (Reaping consequences)",
+              "correctAnswer": "Everything eventually comes to an end",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'Kowa ya debi da zafi, bakinsa' means whoever hastily takes boiling porridge will burn their own mouth—one bears the consequences of one's rash actions."
+              "explanation": "Komai nisan jifa, ƙasa zai faɗo = however far a stone is thrown, it falls back to earth."
             },
             {
               "id": "ha-u10-l1-q12",
@@ -4510,31 +4900,31 @@
                   "english": "Legend / Historical myth"
                 }
               ],
-              "explanation": ""
+              "explanation": "tatsuniya (folktale), karin magana (proverb), kacici-kacici (riddle), hikaya (story / legend)."
             },
             {
               "id": "ha-u10-l1-q13",
               "type": "fill_blank",
               "prompt": "",
               "phrase": "",
-              "sentence": "A Hausa riddle (kacici-kacici) usually begins with the phrase: 'Kacici-kacici, ka ___' (Guess what it is).",
-              "missingWord": "gano",
+              "sentence": "A riddle that asks listeners to guess the answer is called '___' in Hausa.",
+              "missingWord": "kacici-kacici",
               "options": [
-                "gano",
-                "ji",
-                "fada",
-                "rubuta"
+                "kacici-kacici",
+                "tatsuniya",
+                "karin magana",
+                "waƙa"
               ],
-              "correctAnswer": "gano",
+              "correctAnswer": "kacici-kacici",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'Ka gano' means 'figure it out / discover it / guess'."
+              "explanation": "Kacici-kacici = riddle; tatsuniya is a folktale, karin magana a proverb, waƙa a song or poem."
             },
             {
               "id": "ha-u10-l1-q14",
               "type": "scramble",
-              "prompt": "Arrange the proverb: 'Duk mai rai zai dandani mutuwa' (Every living soul shall taste death):",
+              "prompt": "Put the words in order: 'Every living soul will taste death.' (saying)",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -4557,7 +4947,7 @@
                 "mutuwa"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Duk mai rai = everyone with life, zai ɗanɗani = will taste, mutuwa = death."
             },
             {
               "id": "ha-u10-l1-q15",
@@ -4605,16 +4995,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "Gira / Gizagizai (Cloud)",
-                "Tsuntsu (Bird)",
-                "Jirgi (Airplane)",
-                "Rana (Sun)"
+                "Gajimare (cloud)",
+                "Tsuntsu (bird)",
+                "Jirgin sama (airplane)",
+                "Rana (sun)"
               ],
-              "correctAnswer": "Gira / Gizagizai (Cloud)",
+              "correctAnswer": "Gajimare (cloud)",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "Gizagizai (Clouds) move across the heavens without legs."
+              "explanation": "Gajimare = cloud: it moves across the sky with no legs. (Gira means eyebrow.)"
             },
             {
               "id": "ha-u10-l1-q18",
@@ -4683,7 +5073,7 @@
                   "english": "Trust and inviolable fidelity"
                 }
               ],
-              "explanation": ""
+              "explanation": "kunya (modesty), karamci (generosity), gaskiya (truthfulness), amana (trustworthiness)."
             }
           ]
         }
@@ -4752,14 +5142,14 @@
                   "english": "That which / What (Neuter / Thing)"
                 }
               ],
-              "explanation": ""
+              "explanation": "wanda (masculine), wadda (feminine), waɗanda (plural), abin da (the thing that / what)."
             },
             {
               "id": "ha-u11-l1-q3",
               "type": "fill_blank",
               "prompt": "",
               "phrase": "",
-              "sentence": "In conditional sentences ('If it rains, we will stay home'), Hausa pairs 'Idan' with '___': 'Idan ruwa ya yi, ___ za mu zauna a gida'.",
+              "sentence": "Idan ruwa ya yi, ___ za mu zauna a gida. (If it rains, then we will stay at home.)",
               "missingWord": "to",
               "options": [
                 "to",
@@ -4771,12 +5161,12 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'Idan ... to' or 'In ... to' is the standard correlative conditional construction ('If ... then')."
+              "explanation": "'Idan … to …' = 'If … then …'."
             },
             {
               "id": "ha-u11-l1-q4",
               "type": "scramble",
-              "prompt": "Arrange the words to say: 'Idan ka yi karatu sosai, to za ka ci jarrabawa' (If you study well, then you will pass the exam):",
+              "prompt": "Put the words in order: 'If you study hard, you will pass the exam.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -4807,26 +5197,26 @@
                 "jarrabawa"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Idan = if, ka yi karatu sosai = you study well, to = then, za ka ci jarrabawa = you will pass the exam."
             },
             {
               "id": "ha-u11-l1-q5",
               "type": "audio_listen",
               "prompt": "Listen to the passive construction. What does 'An gina...' express?",
-              "phrase": "An gina sabuwar asibiti a cikin garinmu",
+              "phrase": "An gina sabon asibiti a cikin garinmu",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "Passive voice: 'A new hospital was built in our town'",
-                "Future plan: 'We will build a new hospital'",
-                "Past habitual: 'They used to build hospitals'",
-                "Negative statement: 'No hospital was built'"
+                "Passive: 'A new hospital was built in our town'",
+                "Future: 'We will build a new hospital'",
+                "Habitual: 'They usually build hospitals'",
+                "Negative: 'No hospital was built'"
               ],
-              "correctAnswer": "Passive voice: 'A new hospital was built in our town'",
+              "correctAnswer": "Passive: 'A new hospital was built in our town'",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "The impersonal/passive subject marker 'An' (or 'Aka') marks the passive voice ('An gina' = was built)."
+              "explanation": "'An' + verb makes an impersonal passive: an gina = it was built (someone built it)."
             },
             {
               "id": "ha-u11-l1-q6",
@@ -4861,22 +5251,22 @@
               "pairs": [
                 {
                   "native": "Fita (go out)",
-                  "english": "Fitar da (bring out / expel / export)"
+                  "english": "Fitar da (bring out / export)"
                 },
                 {
                   "native": "Koma (return)",
-                  "english": "Mayar da (return something / restore)"
+                  "english": "Mayar da (give back)"
                 },
                 {
                   "native": "Tashi (rise)",
-                  "english": "Tashar da (awaken / cause to rise)"
+                  "english": "Tayar da (wake up / raise)"
                 },
                 {
                   "native": "Ci (eat)",
-                  "english": "Ciyar da (feed / provide sustenance)"
+                  "english": "Ciyar da (feed)"
                 }
               ],
-              "explanation": ""
+              "explanation": "Many causatives add -r da or change form: fita → fitar da, koma → mayar da, tashi → tayar da, ci → ciyar da."
             },
             {
               "id": "ha-u11-l1-q8",
@@ -4900,7 +5290,7 @@
             {
               "id": "ha-u11-l1-q9",
               "type": "scramble",
-              "prompt": "Arrange the words: 'Wannan ita ce matar da ta taimake mu' (This is the woman who helped us):",
+              "prompt": "Put the words in order: 'This is the woman who helped us.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -4927,7 +5317,7 @@
                 "mu"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Wannan ita ce = this is, matar da = the woman who, ta taimake mu = helped us."
             },
             {
               "id": "ha-u11-l1-q10",
@@ -4996,14 +5386,14 @@
                   "english": "It is forbidden / unlawful"
                 }
               ],
-              "explanation": ""
+              "explanation": "dole ne (must), ya kamata (ought to), za a iya (one can), bai halatta ba (not permitted)."
             },
             {
               "id": "ha-u11-l1-q13",
               "type": "fill_blank",
               "prompt": "",
               "phrase": "",
-              "sentence": "To say 'Although it was late, he came', Hausa uses 'Ko da yake': '___ dare ya yi, ya zo'.",
+              "sentence": "To say 'Although it was late, he came': '___ dare ya yi, ya zo'.",
               "missingWord": "Ko da yake",
               "options": [
                 "Ko da yake",
@@ -5015,31 +5405,31 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'Ko da yake' introduces a concession clause meaning 'Although / Even though'."
+              "explanation": "'Ko da yake' = although / even though."
             },
             {
               "id": "ha-u11-l1-q14",
               "type": "scramble",
-              "prompt": "Arrange the words: 'Aka zabi sabon shugaba' (A new leader was elected):",
+              "prompt": "Put the words in order: 'A new leader was elected.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [],
               "correctAnswer": "",
               "tokens": [
-                "Aka",
-                "zabi",
+                "An",
+                "zaɓi",
                 "sabon",
                 "shugaba"
               ],
               "correctTokens": [
-                "Aka",
-                "zabi",
+                "An",
+                "zaɓi",
                 "sabon",
                 "shugaba"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "An zaɓi = was elected (impersonal passive), sabon = new, shugaba = leader."
             },
             {
               "id": "ha-u11-l1-q15",
@@ -5165,7 +5555,7 @@
                   "english": "Furthermore / Moreover / In addition"
                 }
               ],
-              "explanation": ""
+              "explanation": "matuƙar (as long as), maimakon (instead of), tamkar (just like), har ila yau (moreover)."
             }
           ]
         }
@@ -5234,7 +5624,7 @@
                   "english": "Nigerian Naira notes featuring Ajami script for vernacular financial inclusion"
                 }
               ],
-              "explanation": ""
+              "explanation": "Ajami (Arabic-based) is the older script, used for religious and poetic writing; Boko (Latin-based) came with colonial schooling and is now the official spelling."
             },
             {
               "id": "ha-u12-l1-q3",
@@ -5258,7 +5648,7 @@
             {
               "id": "ha-u12-l1-q4",
               "type": "scramble",
-              "prompt": "Arrange the words: 'Ajami tsohon rubutu ne a kasar Hausa' (Ajami is an ancient script in Hausaland):",
+              "prompt": "Put the words in order: 'Ajami is an old script in Hausaland.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -5283,7 +5673,7 @@
                 "Hausa"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Ajami tsohon rubutu ne = Ajami is an old writing, a ƙasar Hausa = in Hausaland."
             },
             {
               "id": "ha-u12-l1-q5",
@@ -5352,7 +5742,7 @@
                   "english": "Vowel 'e' or 'o' (vowel tilting)"
                 }
               ],
-              "explanation": ""
+              "explanation": "Arabic vowel marks are reused: a stroke above for a, below for i, a curl above for u, and an extra mark for e and o, which Arabic lacks."
             },
             {
               "id": "ha-u12-l1-q8",
@@ -5376,7 +5766,7 @@
             {
               "id": "ha-u12-l1-q9",
               "type": "scramble",
-              "prompt": "Arrange the words: 'Malamai suna karanta rubutun Ajami' (Scholars read Ajami manuscripts):",
+              "prompt": "Put the words in order: 'Scholars read Ajami manuscripts.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -5397,7 +5787,7 @@
                 "Ajami"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Malamai = scholars, suna karanta = are reading, rubutun Ajami = Ajami writings."
             },
             {
               "id": "ha-u12-l1-q10",
@@ -5407,16 +5797,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "To allow millions of non-Western literate citizens to identify currency values",
-                "As a decorative watermark pattern",
-                "Because Latin script was banned",
-                "To satisfy international banks in Cairo"
+                "So that people who read Ajami but not Boko can read the value",
+                "Because Ajami is Nigeria’s only official script",
+                "Because the notes are printed abroad",
+                "Because Boko did not exist when the Naira began"
               ],
-              "correctAnswer": "To allow millions of non-Western literate citizens to identify currency values",
+              "correctAnswer": "So that people who read Ajami but not Boko can read the value",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "Ajami on Naira banknotes ensures financial inclusion for citizens literate in Ajami rather than Latin Boko script."
+              "explanation": "Naira notes show the value in Ajami so that people literate in Ajami, but not in the Latin script, can read them."
             },
             {
               "id": "ha-u12-l1-q11",
@@ -5426,16 +5816,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "Ajami script is a monumental heritage of traditional scholarship",
-                "Ajami is no longer used by anyone",
-                "Ajami was brought from South America",
-                "Ajami can only be read with special glasses"
+                "Ajami is a great heritage of traditional learning",
+                "Ajami was replaced by Boko in all writing",
+                "Ajami is used only for writing Arabic",
+                "Ajami is a recent invention"
               ],
-              "correctAnswer": "Ajami script is a monumental heritage of traditional scholarship",
+              "correctAnswer": "Ajami is a great heritage of traditional learning",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'Rubutun Ajami babban gado ne na ilimin gargajiya' = Ajami is a great heritage of indigenous education."
+              "explanation": "Babban gado = great heritage, ilimin gargajiya = traditional learning."
             },
             {
               "id": "ha-u12-l1-q12",
@@ -5466,7 +5856,7 @@
                   "english": "Represented using Jim (ج) or Shin (ش) modified"
                 }
               ],
-              "explanation": ""
+              "explanation": "Hausa sounds missing from Arabic are written with familiar letters plus extra dots: ƙ with qaf, ts with ṭa/ṣad, g with a dotted kaf."
             },
             {
               "id": "ha-u12-l1-q13",
@@ -5490,7 +5880,7 @@
             {
               "id": "ha-u12-l1-q14",
               "type": "scramble",
-              "prompt": "Arrange the words: 'Akwai rubuce-rubucen wakoki a Ajami' (There are written poems in Ajami):",
+              "prompt": "Put the words in order: 'There are written poems in Ajami.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -5511,7 +5901,7 @@
                 "Ajami"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Akwai = there are, rubuce-rubucen waƙoƙi = written poems, a Ajami = in Ajami."
             },
             {
               "id": "ha-u12-l1-q15",
@@ -5521,22 +5911,22 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "It makes centuries of historical, medical, and legal documents accessible to modern researchers worldwide",
-                "It permanently erases the original manuscripts",
-                "It proves that Hausa has no grammar",
-                "It replaces the need to teach language"
+                "It makes old texts readable to people who only read Boko",
+                "It removes the need to keep the manuscripts",
+                "It shows that Hausa grammar comes from Arabic",
+                "It updates the meaning of the old poems"
               ],
-              "correctAnswer": "It makes centuries of historical, medical, and legal documents accessible to modern researchers worldwide",
+              "correctAnswer": "It makes old texts readable to people who only read Boko",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "Transliteration preserves historical memory and unlocks pre-colonial African intellectual archives."
+              "explanation": "Transcribing into Boko opens centuries of Ajami writing to readers and researchers who only know the Latin script."
             },
             {
               "id": "ha-u12-l1-q16",
               "type": "audio_listen",
               "prompt": "Listen to the genre title. What kind of Ajami poem is this?",
-              "phrase": "Wakar Ya Yabon Ubangiji",
+              "phrase": "Waƙar Yabon Ubangiji",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -5549,7 +5939,7 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'Wakar yabon Ubangiji' is a hymn/poem of devotion and praise of God, commonly penned in Ajami."
+              "explanation": "Waƙa = poem/song, yabo = praise, Ubangiji = the Lord."
             },
             {
               "id": "ha-u12-l1-q17",
@@ -5600,13 +5990,13 @@
                 "Nana Asma'u",
                 "Queen Amina",
                 "Daurama",
-                "Gimbia"
+                "Bayajidda"
               ],
               "correctAnswer": "Nana Asma'u",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "Nana Asma'u (1793–1864) was a celebrated educator, poet, and scholar who composed vital educational literature in Ajami."
+              "explanation": "Nana Asma'u (1793–1864), daughter of Usman ɗan Fodio, wrote poetry in Fulfulde, Hausa and Arabic."
             },
             {
               "id": "ha-u12-l1-q20",
@@ -5637,7 +6027,7 @@
                   "english": "Translation / Exegesis"
                 }
               ],
-              "explanation": ""
+              "explanation": "allo (wooden slate), tawada (ink), alƙalami (reed pen), fassara (translation)."
             }
           ]
         }
@@ -5706,31 +6096,31 @@
                   "english": "Formal valediction and signature signoff"
                 }
               ],
-              "explanation": ""
+              "explanation": "adireshi (address), kwanan wata (date), taken wasiƙa (subject line), kammalawa (closing)."
             },
             {
               "id": "ha-u13-l1-q3",
               "type": "fill_blank",
               "prompt": "",
               "phrase": "",
-              "sentence": "A formal signoff formula for an official letter is: 'Ni ne naku mai biyayya, ___' (Yours faithfully / obediently).",
-              "missingWord": "mai biyayya",
+              "sentence": "A formal letter usually ends: 'Naku mai ___,' (Yours faithfully).",
+              "missingWord": "biyayya",
               "options": [
-                "mai biyayya",
+                "biyayya",
+                "ƙauna",
                 "aboki",
-                "baba",
-                "bako"
+                "gaisuwa"
               ],
-              "correctAnswer": "mai biyayya",
+              "correctAnswer": "biyayya",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'Ni ne naku mai biyayya' is the traditional formal closing equivalent to 'Yours obediently / faithfully'."
+              "explanation": "'Naku mai biyayya' = yours obediently/faithfully. 'Mai ƙauna' (lovingly) belongs in a personal letter."
             },
             {
               "id": "ha-u13-l1-q4",
               "type": "scramble",
-              "prompt": "Arrange the title: 'Neman Aikin Koyarwa a Makarantar Sakandare' (Application for a Teaching Position in Secondary School):",
+              "prompt": "Put the words in order: 'Application for a teaching job in a secondary school'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -5753,7 +6143,7 @@
                 "Sakandare"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Neman aiki = applying for work, koyarwa = teaching, makarantar sakandare = secondary school."
             },
             {
               "id": "ha-u13-l1-q5",
@@ -5822,7 +6212,7 @@
                   "english": "Argumentative / Persuasive / Debate essay"
                 }
               ],
-              "explanation": ""
+              "explanation": "Insha’i mai bayani (explains), mai siffantawa (describes), mai labari (tells a story), mai muhawara (argues)."
             },
             {
               "id": "ha-u13-l1-q8",
@@ -5846,7 +6236,7 @@
             {
               "id": "ha-u13-l1-q9",
               "type": "scramble",
-              "prompt": "Arrange the sentence: 'Ilimin 'ya'ya mata yana da muhimmanci sosai' (Female child education is extremely important):",
+              "prompt": "Put the words in order: 'Girls’ education is very important.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -5871,7 +6261,7 @@
                 "sosai"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Ilimin 'ya'ya mata = the education of girls, yana da muhimmanci = is important, sosai = very."
             },
             {
               "id": "ha-u13-l1-q10",
@@ -5940,7 +6330,7 @@
                   "english": "The impact of modern information technology"
                 }
               ],
-              "explanation": ""
+              "explanation": "Common essay themes: the environment and sanitation, economy and farming, youth unemployment, and similar civic topics."
             },
             {
               "id": "ha-u13-l1-q13",
@@ -5964,7 +6354,7 @@
             {
               "id": "ha-u13-l1-q14",
               "type": "scramble",
-              "prompt": "Arrange the words: 'Ina rubuta wannan wasika domin sanar da kai' (I am writing this letter to notify you):",
+              "prompt": "Put the words in order: 'I am writing this letter to let you know.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -5991,7 +6381,7 @@
                 "kai"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Ina rubuta = I am writing, wannan wasiƙa = this letter, domin sanar da kai = in order to inform you."
             },
             {
               "id": "ha-u13-l1-q15",
@@ -6117,7 +6507,7 @@
                   "english": "Academic credential / Certificate"
                 }
               ],
-              "explanation": ""
+              "explanation": "Ina miƙa godiyata = I offer my thanks; ina fatan… = I hope…; bisa umarnin = on the orders of."
             }
           ]
         }
@@ -6186,7 +6576,7 @@
                   "english": "Umaru Danjuma Katsina's celebrated social drama play"
                 }
               ],
-              "explanation": ""
+              "explanation": "Abubakar Imam wrote Magana Jari Ce and Ruwan Bagaja; Sa’adu Zungur wrote the political poem Arewa Jumhuriya ko Mulukiya."
             },
             {
               "id": "ha-u14-l1-q3",
@@ -6210,7 +6600,7 @@
             {
               "id": "ha-u14-l1-q4",
               "type": "scramble",
-              "prompt": "Arrange the words: 'Adabi madubin rayuwar al'umma ne' (Literature is the mirror of society's life):",
+              "prompt": "Put the words in order: 'Literature is the mirror of society’s life.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -6231,7 +6621,7 @@
                 "ne"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Adabi = literature, madubin = the mirror of, rayuwar al'umma = the life of society, ne = is."
             },
             {
               "id": "ha-u14-l1-q5",
@@ -6300,7 +6690,7 @@
                   "english": "Double-reed oboe-like wind instrument"
                 }
               ],
-              "explanation": ""
+              "explanation": "kalangu (talking drum), kakaki (royal trumpet), kuntigi (one-string lute), and a fourth traditional instrument."
             },
             {
               "id": "ha-u14-l1-q8",
@@ -6324,7 +6714,7 @@
             {
               "id": "ha-u14-l1-q9",
               "type": "scramble",
-              "prompt": "Arrange the words: 'Dan Maraya Jos ya shahara wajen kidan kuntigi' (Dan Maraya Jos was famous for playing the kuntigi lute):",
+              "prompt": "Put the words in order: 'Ɗan Maraya Jos became famous for playing the kuntigi.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -6351,12 +6741,12 @@
                 "kuntigi"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Ya shahara = became famous, wajen kiɗan kuntigi = for playing the kuntigi lute."
             },
             {
               "id": "ha-u14-l1-q10",
               "type": "multiple_choice",
-              "prompt": "In the famous book 'Ruwan Bagaja', what does the protagonist travel across continents to find?",
+              "prompt": "In Abubakar Imam's 'Ruwan Bagaja', what does the hero travel far and wide to find?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -6370,7 +6760,7 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "The novel revolves around the quest to fetch 'Ruwan Bagaja' (the healing waters) amidst thrilling adventures."
+              "explanation": "The hero, Alhaji Imam, sets out to find the healing water of Bagaja."
             },
             {
               "id": "ha-u14-l1-q11",
@@ -6420,7 +6810,7 @@
                   "english": "Poet / Singer / Bard"
                 }
               ],
-              "explanation": ""
+              "explanation": "baiti (verse), ƙafiya (rhyme), amshi (refrain), mawaƙi (poet / singer)."
             },
             {
               "id": "ha-u14-l1-q13",
@@ -6444,7 +6834,7 @@
             {
               "id": "ha-u14-l1-q14",
               "type": "scramble",
-              "prompt": "Arrange the words: 'Wasan kwaikwayo yana ilmantar da mutane' (Drama educates the populace):",
+              "prompt": "Put the words in order: 'Drama educates people.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -6467,7 +6857,7 @@
                 "mutane"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Wasan kwaikwayo = drama, yana ilmantar da = educates, mutane = people."
             },
             {
               "id": "ha-u14-l1-q15",
@@ -6510,40 +6900,40 @@
             {
               "id": "ha-u14-l1-q17",
               "type": "multiple_choice",
-              "prompt": "Which northern printing and publishing corporation founded in 1930 sparked the modern literary renaissance?",
+              "prompt": "Which Zaria institution, set up in 1930, published the first Hausa novels?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "Gaskiya Ta Fi Kwabo / NORLA (Northern Regional Literature Agency)",
+                "The Translation Bureau (later Gaskiya Corporation)",
                 "Lagos Weekly Record",
-                "Daily Times Publishing",
-                "Cairo University Press"
+                "Daily Times of Nigeria",
+                "Ibadan University Press"
               ],
-              "correctAnswer": "Gaskiya Ta Fi Kwabo / NORLA (Northern Regional Literature Agency)",
+              "correctAnswer": "The Translation Bureau (later Gaskiya Corporation)",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "Gaskiya Corporation and NORLA produced pioneering Hausa newspapers, novels, primers, and pamphlets."
+              "explanation": "The Translation Bureau in Zaria ran the 1933 writing competition that produced Ruwan Bagaja and other early novels; it later became the Gaskiya Corporation."
             },
             {
               "id": "ha-u14-l1-q18",
               "type": "fill_blank",
               "prompt": "",
               "phrase": "",
-              "sentence": "A dramatic character who plays the villain or antagonist in Hausa plays is described as: 'Mai ___ barna'.",
-              "missingWord": "kullawa",
+              "sentence": "The villain of a Hausa story or play is often simply called '___' (the wicked one).",
+              "missingWord": "mugu",
               "options": [
-                "kullawa",
-                "son",
-                "kare",
-                "gani"
+                "mugu",
+                "jarumi",
+                "mawaƙi",
+                "alƙali"
               ],
-              "correctAnswer": "kullawa",
+              "correctAnswer": "mugu",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'Mai kullawa / mai haddasa barna' is the antagonist who plots mischief."
+              "explanation": "Mugu = wicked person / villain. Jarumi is the hero, mawaƙi a singer, alƙali a judge."
             },
             {
               "id": "ha-u14-l1-q19",
@@ -6593,7 +6983,7 @@
                   "english": "Plot structure and narrative pacing"
                 }
               ],
-              "explanation": ""
+              "explanation": "Littattafan soyayya (Kano market romance novels), Kannywood (Kano film industry), wasan rediyo (radio drama)."
             }
           ]
         }
@@ -6603,7 +6993,7 @@
       "id": "ha-unit-15",
       "unitNumber": 15,
       "level": "Level 3: Advanced (Senior Secondary / SS 1–3)",
-      "title": "Unit 15: Specialized Vocabulary and Translation (Fassara da Fassara Na Fasaha)",
+      "title": "Unit 15: Specialized Vocabulary and Translation (Fassara da Kalmomin Musamman)",
       "subtitle": "Technical translation, media journalism registers (BBC/VOA/DW Hausa), deep idioms, and dialect nuances.",
       "icon": "Globe",
       "color": "#059669",
@@ -6636,7 +7026,7 @@
             {
               "id": "ha-u15-l1-q2",
               "type": "matching",
-              "prompt": "Match regional dialect words with their standard Kano Hausa equivalents:",
+              "prompt": "Match the Hausa dialect names with their home cities:",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -6646,23 +7036,23 @@
               "correctTokens": [],
               "pairs": [
                 {
-                  "native": "Sakkwatanci: 'Shina'",
-                  "english": "Standard Kananci: 'Yana' (He is / progressive)"
+                  "native": "Kananci",
+                  "english": "Kano"
                 },
                 {
-                  "native": "Sakkwatanci: 'Dumi'",
-                  "english": "Standard Kananci: 'Wani' (A certain / Someone)"
+                  "native": "Sakkwatanci",
+                  "english": "Sokoto"
                 },
                 {
-                  "native": "Katsinanci: 'Yaya'",
-                  "english": "Standard Kananci: 'Kamar yaya' (How / In what way)"
+                  "native": "Katsinanci",
+                  "english": "Katsina"
                 },
                 {
-                  "native": "Guddiranci: 'Wanga'",
-                  "english": "Standard Kananci: 'Wannan' (This one)"
+                  "native": "Zazzaganci",
+                  "english": "Zaria"
                 }
               ],
-              "explanation": ""
+              "explanation": "Dialect names add -nci to the city name. Kananci (Kano) is the basis of standard Hausa."
             },
             {
               "id": "ha-u15-l1-q3",
@@ -6686,7 +7076,7 @@
             {
               "id": "ha-u15-l1-q4",
               "type": "scramble",
-              "prompt": "Arrange the news headline: 'Gwamnati ta kaddamar da sabon shirin ilimi' (The government launched a new education programme):",
+              "prompt": "Put the words in order: 'The government launched a new education programme.' (headline)",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -6711,7 +7101,7 @@
                 "ilimi"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Gwamnati = government, ta ƙaddamar da = launched, sabon shirin ilimi = a new education programme."
             },
             {
               "id": "ha-u15-l1-q5",
@@ -6780,31 +7170,31 @@
                   "english": "Primary elections"
                 }
               ],
-              "explanation": ""
+              "explanation": "kundin tsarin mulki (constitution), kotun ƙoli (supreme court), majalisar dokoki (legislature), zaɓen fid da gwani (primary election)."
             },
             {
               "id": "ha-u15-l1-q8",
               "type": "fill_blank",
               "prompt": "",
               "phrase": "",
-              "sentence": "In medical and scientific translation, 'Infection' or 'Disease epidemic' is termed 'Cutar ___'.",
-              "missingWord": "bannadanci",
+              "sentence": "In health reporting, an epidemic or outbreak of disease is called '___'.",
+              "missingWord": "annoba",
               "options": [
                 "annoba",
                 "ciwon kai",
-                "zazzabi",
+                "zazzaɓi",
                 "sanyi"
               ],
               "correctAnswer": "annoba",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'Annoba' is epidemic / plague / pandemic outbreak."
+              "explanation": "Annoba = epidemic / plague. Ciwon kai is headache, zazzaɓi fever, sanyi cold."
             },
             {
               "id": "ha-u15-l1-q9",
               "type": "scramble",
-              "prompt": "Arrange the words: 'An rantsar da sabon shugaban kasa' (The new President of the nation was sworn in):",
+              "prompt": "Put the words in order: 'The new President was sworn in.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -6827,7 +7217,7 @@
                 "kasa"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "An rantsar da = was sworn in, sabon = new, shugaban ƙasa = president."
             },
             {
               "id": "ha-u15-l1-q10",
@@ -6896,7 +7286,7 @@
                   "english": "Foreign exchange rate"
                 }
               ],
-              "explanation": ""
+              "explanation": "hauhawar farashi (inflation), kuɗin shiga (revenue), kasuwar hannun jari (stock market), kuɗin musaya (foreign exchange)."
             },
             {
               "id": "ha-u15-l1-q13",
@@ -6920,7 +7310,7 @@
             {
               "id": "ha-u15-l1-q14",
               "type": "scramble",
-              "prompt": "Arrange the idiom: 'Kifi na ganin mai jawo raga' (The fish sees the one pulling the net):",
+              "prompt": "Put the words in order: 'The fish sees the one pulling the net.' (proverb)",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -6943,26 +7333,26 @@
                 "raga"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Kifi = fish, na ganin = sees, mai jawo raga = the one pulling the net: the weak often see more than the strong think."
             },
             {
               "id": "ha-u15-l1-q15",
               "type": "multiple_choice",
-              "prompt": "How does Sokoto dialect (Sakkwatanci) pronounce the word 'ruwa' (water) in classical vernacular speech?",
+              "prompt": "In Sokoto speech (Sakkwatanci), 'yana' (he is …ing) is often said as ___.",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "Ruwa (frequently with vowel elision 'ruwa')",
-                "Liyo",
-                "Kogi",
-                "Bulu"
+                "shina",
+                "zai",
+                "ya",
+                "yakan"
               ],
-              "correctAnswer": "Ruwa (frequently with vowel elision 'ruwa')",
+              "correctAnswer": "shina",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "Sakkwatanci preserves distinct archaisms like /hw/ for /f/ ('hwan' for 'fara') and distinct nominal suffixes."
+              "explanation": "Sakkwatanci uses 'shina' where standard Hausa says 'yana'."
             },
             {
               "id": "ha-u15-l1-q16",
@@ -6991,16 +7381,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "Basirar Na'ura Mai Kwakwalwa",
+                "Ƙirƙirarriyar Basira",
                 "Hasken Wuta",
                 "Wayar Salula",
                 "Saurin Karatu"
               ],
-              "correctAnswer": "Basirar Na'ura Mai Kwakwalwa",
+              "correctAnswer": "Ƙirƙirarriyar Basira",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'Basirar Na'ura' or 'Hankali na wucin gadi / Basirar kwamfuta' denotes Artificial Intelligence."
+              "explanation": "Hausa media use ƙirƙirarriyar basira (created intelligence) for AI. Wayar salula = mobile phone."
             },
             {
               "id": "ha-u15-l1-q18",
@@ -7069,7 +7459,7 @@
                   "english": "Discharging an onerous civic or parental duty"
                 }
               ],
-              "explanation": ""
+              "explanation": "ƙafa ta ɗauki ƙafa (run for one’s life), jan kunne (warning), zuba ido (watch and wait)."
             }
           ]
         }

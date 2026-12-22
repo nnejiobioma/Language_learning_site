@@ -2011,39 +2011,39 @@
       "unitNumber": 1,
       "level": "JF Standard A1 / JLPT N5",
       "title": "Unit 1: Foundational Literacy & Daily Routines (入門・生活の基本)",
-      "subtitle": "自己紹介、ひらがな・カタカナ、基本助詞（は・が・を・に・で）、時間、移動動詞、買い物と願望表現（〜たい）。",
+      "subtitle": "Introducing yourself, particles (は, を, に, で), telling the time, shopping and counters, and saying what you want.",
       "icon": "Sparkles",
       "color": "#ec4899",
       "lessons": [
         {
           "id": "ja-u1-l1",
           "title": "Lesson 1.1: 自己紹介と教室の日本語 (Self-Introductions & Basic Particles)",
-          "description": "丁寧体（です・ます）、主題の助詞「は」、対象の助詞「を」、挨拶（おはようございます・こんにちは）。",
+          "description": "Polite です/ます, the topic particle は, the object particle を and everyday greetings.",
           "xp": 25,
           "questions": [
             {
               "id": "ja-u1-l1-q1",
               "type": "multiple_choice",
-              "prompt": "日本語の自己紹介で「私は田中です」という文の助詞「は」の正しい発音と文法的役割は何ですか？",
+              "prompt": "In 私は田中です (I am Tanaka), how is the particle は pronounced, and what does it do?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "発音は「わ」で、文の主題（トピック）を示す",
-                "発音は「は」で、直接目的語を示す",
-                "発音は「ふぁ」で、主語の所有を示す",
-                "発音は「お」で、過去形を示す"
+                "It's said 'wa' and marks the topic",
+                "It's said 'ha' and marks the object",
+                "It's said 'wa' and marks the object",
+                "It's said 'ha' and marks the topic"
               ],
-              "correctAnswer": "発音は「わ」で、文の主題（トピック）を示す",
+              "correctAnswer": "It's said 'wa' and marks the topic",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "助詞「は」は文字としては「ha」と書きますが、助詞として機能するときは発音「wa」となります。文の主題（〜について言えば）を取り立てます。"
+              "explanation": "The character は is normally 'ha', but as a particle it is pronounced 'wa'. It marks the topic: 'As for me, (I) am Tanaka'."
             },
             {
               "id": "ja-u1-l1-q2",
               "type": "fill_blank",
-              "prompt": "",
+              "prompt": "Choose the verb: 'I'm Smith. I came from America.'",
               "phrase": "",
               "sentence": "初めまして、スミスです。アメリカから ___。よろしくお願いします。",
               "missingWord": "来ました",
@@ -2051,40 +2051,44 @@
                 "来ました",
                 "行きます",
                 "帰ります",
-                "食べます"
+                "います"
               ],
               "correctAnswer": "来ました",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "出身国を述べるときは動詞「来る」の過去形「来ました (kimashita)」を用います。「〜から来ました」で「〜の出身です」を表します。"
+              "explanation": "〜から来ました (kimashita) = I came from… It is the usual way to say where you are from."
             },
             {
               "id": "ja-u1-l1-q3",
               "type": "scramble",
-              "prompt": "単語を並べ替えて「毎朝、日本語を勉強します」という自然な日本語の文を作ってください：",
+              "prompt": "Put the words in order: 'I study Japanese at the library every morning.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [],
               "correctAnswer": "",
               "tokens": [
+                "私は",
                 "毎朝",
+                "図書館で",
                 "日本語を",
                 "勉強します。"
               ],
               "correctTokens": [
+                "私は",
                 "毎朝",
+                "図書館で",
                 "日本語を",
                 "勉強します。"
               ],
               "pairs": [],
-              "explanation": "日本語の標準語順は【時間】＋【目的語（名詞＋を）】＋【動詞】です：毎朝 (maiasa) 日本語を (nihongo o) 勉強します (benkyō shimasu)。"
+              "explanation": "Japanese order: topic (私は) + time (毎朝) + place (図書館で) + object (日本語を) + verb (勉強します). The verb always comes last."
             },
             {
               "id": "ja-u1-l1-q4",
               "type": "matching",
-              "prompt": "基本的な挨拶と意味を正しく結びつけてください：",
+              "prompt": "Match each greeting with its meaning:",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -2110,52 +2114,52 @@
                   "english": "Excuse me / Goodbye (Formal)"
                 }
               ],
-              "explanation": ""
+              "explanation": "おはようございます (morning), こんにちは (daytime), こんばんは (evening). 失礼します is said when entering or leaving a room politely."
             },
             {
               "id": "ja-u1-l1-q5",
               "type": "audio_listen",
-              "prompt": "音声を聞いて、発話者が行っているコミュニケーションの場面として最も適切なものを選んでください：",
+              "prompt": "Listen. When would you say this?",
               "phrase": "はじめまして、どうぞよろしくおねがいします。",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "初対面の相手への自己紹介と今後の良好な関係を願う挨拶",
-                "レストランで店員を呼ぶときの挨拶",
-                "夜寝る前に家族に交わす挨拶",
-                "電車を降りるときの挨拶"
+                "When meeting someone for the first time",
+                "When calling a waiter",
+                "When going to bed",
+                "When getting off a train"
               ],
-              "correctAnswer": "初対面の相手への自己紹介と今後の良好な関係を願う挨拶",
+              "correctAnswer": "When meeting someone for the first time",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "「はじめまして、どうぞよろしくお願いします」は初対面（自己紹介）における最も基本的で丁寧な定型表現です。"
+              "explanation": "はじめまして = nice to meet you (first meeting). どうぞよろしくお願いします = I look forward to getting to know you."
             },
             {
               "id": "ja-u1-l1-q6",
               "type": "multiple_choice",
-              "prompt": "「水を飲みます」の助詞「を」の役割として正しいものはどれですか？",
+              "prompt": "What does を do in 水を飲みます (I drink water)?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "他動詞の直接目的語（動作が及ぶ対象）を示す",
-                "動作が行われる場所を示す",
-                "動作が行われる時間を示す",
-                "比較の基準を示す"
+                "It marks the object of the verb (what is drunk)",
+                "It marks the place of the action",
+                "It marks the time of the action",
+                "It marks the topic"
               ],
-              "correctAnswer": "他動詞の直接目的語（動作が及ぶ対象）を示す",
+              "correctAnswer": "It marks the object of the verb (what is drunk)",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "助詞「を」は他動詞が及ぶ直接の対象（飲む、食べる、読む等の対象）を表します。"
+              "explanation": "を (pronounced o) marks the direct object: パンを食べます (eat bread), 本を読みます (read a book)."
             },
             {
               "id": "ja-u1-l1-q7",
               "type": "fill_blank",
-              "prompt": "",
+              "prompt": "Choose 'whose': 'Whose dictionary is that?'",
               "phrase": "",
-              "sentence": "これは私のノートです。それは ___ の辞書ですか？",
+              "sentence": "それは ___ の辞書ですか？",
               "missingWord": "だれ",
               "options": [
                 "だれ",
@@ -2167,12 +2171,12 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "人物の所有を尋ねる疑問詞は「だれ (who)」です。「だれの辞書 (whose dictionary)」となります。"
+              "explanation": "だれ = who; だれの = whose. どこ = where, いつ = when, なん = what."
             },
             {
               "id": "ja-u1-l1-q8",
               "type": "audio_listen",
-              "prompt": "音声を聞いて、この質問に対する適切な答えを選んでください：",
+              "prompt": "Listen to the question. Choose the best answer.",
               "phrase": "すみません、おなまえは？",
               "sentence": "",
               "missingWord": "",
@@ -2180,26 +2184,26 @@
                 "ケンジです。どうぞよろしく。",
                 "午後三時です。",
                 "東京に行きます。",
-                "パンを食べました。"
+                "アメリカから来ました。"
               ],
               "correctAnswer": "ケンジです。どうぞよろしく。",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "「お名前は？」は相手の名前を丁寧に尋ねる表現なので、自身の名前を名乗る「ケンジです」が適切です。"
+              "explanation": "お名前は？ = And your name? The answer gives a name: ケンジです (I am Kenji)."
             }
           ]
         },
         {
           "id": "ja-u1-l2",
           "title": "Lesson 1.2: 時間・日常スケジュールと移動 (Time, Routine & Motion Verbs)",
-          "description": "時刻（時・分）、曜日、助詞「に・で・へ」、移動動詞（行く・来る・帰る）の文型。",
+          "description": "Times and days, the particles に, で and へ, and the motion verbs 行く, 来る, 帰る.",
           "xp": 25,
           "questions": [
             {
               "id": "ja-u1-l2-q1",
               "type": "multiple_choice",
-              "prompt": "「毎朝七時【 に 】起きます」のように、特定の時刻を表す名詞につく正しい助詞はどれですか？",
+              "prompt": "Which particle goes after an exact time? '毎朝7時___起きます' (I get up at 7 every morning)",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -2213,12 +2217,12 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "具体的な数字を含む特定の時刻や曜日には助詞「に」を用います（例：7時に、月曜日に）。毎朝や今日などの相対的名詞には「に」はつきません。"
+              "explanation": "Use に after clock times and days: 7時に, 月曜日に. Words like 毎朝 (every morning) and 今日 (today) take no particle."
             },
             {
               "id": "ja-u1-l2-q2",
               "type": "fill_blank",
-              "prompt": "",
+              "prompt": "Choose the particle for 'by (shinkansen)'.",
               "phrase": "",
               "sentence": "私は明日、新幹線 ___ 京都へ行きます。",
               "missingWord": "で",
@@ -2226,18 +2230,18 @@
                 "で",
                 "に",
                 "を",
-                "へ"
+                "が"
               ],
               "correctAnswer": "で",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "交通手段や道具・手段を表す助詞は「で」です（例：電車で、車で、箸で）。"
+              "explanation": "で marks how you do something: 電車で (by train), 車で (by car), 箸で (with chopsticks)."
             },
             {
               "id": "ja-u1-l2-q3",
               "type": "scramble",
-              "prompt": "単語を並べ替えて「日曜日に図書館で本を読みます」という文を作ってください：",
+              "prompt": "Put the words in order: 'I read books at the library on Sundays.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -2256,12 +2260,12 @@
                 "読みます。"
               ],
               "pairs": [],
-              "explanation": "場所で動作が行われる場合は【場所＋で】を用います：日曜日に (time) 図書館で (location of action) 本を (object) 読みます (verb)。"
+              "explanation": "Time (日曜日に) + place of action (図書館で) + object (本を) + verb (読みます)."
             },
             {
               "id": "ja-u1-l2-q4",
               "type": "matching",
-              "prompt": "助詞とその典型的な文法的機能を正しく結びつけてください：",
+              "prompt": "Match each particle with what it marks:",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -2287,56 +2291,56 @@
                   "english": "Starting point in time or place"
                 }
               ],
-              "explanation": ""
+              "explanation": "へ = direction, で = means or place of action, に = exact time or destination, から = starting point (from)."
             },
             {
               "id": "ja-u1-l2-q5",
               "type": "audio_listen",
-              "prompt": "音声の質問に対する自然な返答を選んでください：",
+              "prompt": "Listen to the question. Choose the best answer.",
               "phrase": "まいにち、なんじにおきますか。",
               "sentence": "",
               "missingWord": "",
               "options": [
                 "午前六時半に起きます。",
                 "地下鉄で行きます。",
-                "本を読みます。",
-                "学校が好きです。"
+                "毎日起きます。",
+                "七時間寝ます。"
               ],
               "correctAnswer": "午前六時半に起きます。",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "「何時に起きますか (What time do you wake up?)」と時間を尋ねているため、時刻を答えている「午前六時半に起きます」が正解です。"
+              "explanation": "何時に起きますか？ = What time do you get up? The answer gives a time: 6:30 am."
             },
             {
               "id": "ja-u1-l2-q6",
               "type": "multiple_choice",
-              "prompt": "移動動詞「行く」「来る」「帰る」の目的地を表す助詞として正しい組み合わせはどれですか？",
+              "prompt": "Which particles mark the destination with 行く, 来る and 帰る?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "「へ」または「に」",
-                "「で」または「を」",
-                "「より」または「まで」",
-                "「から」のみ"
+                "へ or に",
+                "で or を",
+                "が or は",
+                "から only"
               ],
-              "correctAnswer": "「へ」または「に」",
+              "correctAnswer": "へ or に",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "目的地・到達点を表す助詞には「へ (he, pronounced e)」または「に (ni)」が用いられます（例：東京へ行く／東京に行く）。"
+              "explanation": "東京へ行きます or 東京に行きます = I go to Tokyo. へ (pronounced e) stresses direction; に stresses arrival."
             },
             {
               "id": "ja-u1-l2-q7",
               "type": "fill_blank",
-              "prompt": "",
+              "prompt": "Choose 'and': 'The bank is closed on Saturday and Sunday.'",
               "phrase": "",
               "sentence": "銀行の休みは土曜日 ___ 日曜日です。",
               "missingWord": "と",
               "options": [
                 "と",
-                "や",
+                "を",
                 "も",
                 "で"
               ],
@@ -2344,60 +2348,60 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "名詞と名詞を並列（〜と〜）で完全に列挙する場合、助詞「と」を用います。"
+              "explanation": "と joins nouns in a complete list: 土曜日と日曜日 = Saturday and Sunday."
             },
             {
               "id": "ja-u1-l2-q8",
               "type": "audio_listen",
-              "prompt": "音声の表現が意図しているコミュニケーション機能は何ですか：",
+              "prompt": "Listen. What is the speaker doing?",
               "phrase": "いっしょにきょうとへいきませんか。",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "相手を旅行や同行に誘う勧誘表現（〜ませんか）",
-                "過去の旅行の経験を自慢する表現",
-                "相手の出身地を尋ねる質問",
-                "電車の時刻表を確認する依頼"
+                "Inviting you to go to Kyoto together",
+                "Telling you about a past trip to Kyoto",
+                "Asking where you are from",
+                "Asking about train times"
               ],
-              "correctAnswer": "相手を旅行や同行に誘う勧誘表現（〜ませんか）",
+              "correctAnswer": "Inviting you to go to Kyoto together",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "動詞の否定疑問形「〜ませんか (-masen ka)」は、相手を食事や外出などに誘う最も標準的な勧誘表現です。"
+              "explanation": "〜ませんか (won’t you…?) is the usual polite invitation: いっしょに京都へ行きませんか = Shall we go to Kyoto together?"
             }
           ]
         },
         {
           "id": "ja-u1-l3",
           "title": "Lesson 1.3: 買い物・値段と願望表現 (Shopping, Counters & Desires)",
-          "description": "助数詞（つ・個・本・枚）、値段の尋ね方（いくら）、願望表現（〜が欲しい／〜たい）。",
+          "description": "Counters (つ, 枚, 本, 冊), asking the price with いくら, and wanting with 欲しい and 〜たい.",
           "xp": 25,
           "questions": [
             {
               "id": "ja-u1-l3-q1",
               "type": "multiple_choice",
-              "prompt": "紙やシャツ、チケットなど「薄くて平たいもの」を数える助数詞はどれですか？",
+              "prompt": "Which counter is used for thin, flat things like paper, shirts and tickets?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "枚（まい）",
-                "本（ほん）",
-                "冊（さつ）",
-                "台（だい）"
+                "枚 (mai)",
+                "本 (hon)",
+                "冊 (satsu)",
+                "台 (dai)"
               ],
-              "correctAnswer": "枚（まい）",
+              "correctAnswer": "枚 (mai)",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "「枚 (mai)」は切手、シャツ、紙、皿など薄く平たい物を数える助数詞です。細長い物は「本」、本やノートは「冊」、機械や車は「台」です。"
+              "explanation": "枚 = flat things. 本 = long thin things (pens, bottles), 冊 = books, 台 = machines and cars."
             },
             {
               "id": "ja-u1-l3-q2",
               "type": "fill_blank",
-              "prompt": "",
+              "prompt": "Choose 'want to drink': 'I'm thirsty. I want to drink cold tea.'",
               "phrase": "",
-              "sentence": "喉が渇きました。冷たいお茶が ___ です。",
+              "sentence": "冷たいお茶が ___ です。",
               "missingWord": "飲みたい",
               "options": [
                 "飲みたい",
@@ -2409,34 +2413,36 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "動詞ます形の語幹＋「たい」で話者の動作願望（〜したい）を表します。「飲みます」→「飲みたい」。"
+              "explanation": "Verb stem + たい = want to: 飲みます → 飲みたい (want to drink)."
             },
             {
               "id": "ja-u1-l3-q3",
               "type": "scramble",
-              "prompt": "単語を並べ替えて「りんごを三つください」という注文の文を作ってください：",
+              "prompt": "Put the words in order: 'Three red apples, please.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [],
               "correctAnswer": "",
               "tokens": [
+                "赤い",
                 "りんごを",
                 "三つ",
                 "ください。"
               ],
               "correctTokens": [
+                "赤い",
                 "りんごを",
                 "三つ",
                 "ください。"
               ],
               "pairs": [],
-              "explanation": "日本語では数詞（個数）は通常、助詞の直後・動詞の直前に置かれます：りんごを (apples) 三つ (three items) ください (please give me)。"
+              "explanation": "In Japanese the number usually goes after the noun and its particle: りんごを三つ (three apples)."
             },
             {
               "id": "ja-u1-l3-q4",
               "type": "matching",
-              "prompt": "数える対象と正しい助数詞を結びつけてください：",
+              "prompt": "Match each group of things with its counter:",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -2462,50 +2468,50 @@
                   "english": "匹（ひき・びき・ぴき）"
                 }
               ],
-              "explanation": ""
+              "explanation": "本 (long things, also films), 台 (machines, vehicles), 冊 (books, magazines), 匹 (small animals)."
             },
             {
               "id": "ja-u1-l3-q5",
               "type": "audio_listen",
-              "prompt": "音声の質問に対する自然な店員の返答を選んでください：",
+              "prompt": "Listen to the customer. What does the shop assistant say?",
               "phrase": "すみません、このくつはいくらですか。",
               "sentence": "",
               "missingWord": "",
               "options": [
                 "八千五百円でございます。",
-                "明日行きます。",
-                "二足あります。",
-                "赤が好きです。"
+                "二足ございます。",
+                "黒と白がございます。",
+                "明日届きます。"
               ],
               "correctAnswer": "八千五百円でございます。",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "「いくらですか (How much is it?)」と値段を尋ねられているため、金額を答える「八千五百円でございます」が正解です。"
+              "explanation": "このくつはいくらですか？ = How much are these shoes? The answer is a price: ¥8,500."
             },
             {
               "id": "ja-u1-l3-q6",
               "type": "multiple_choice",
-              "prompt": "「新しいパソコンが欲しいです」という文における「欲しい」の文法的な性質として正しいものはどれですか？",
+              "prompt": "In 新しいパソコンが欲しいです (I want a new computer), what kind of word is 欲しい?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "欲しい対象を助詞「が」でとるイ形容詞である",
-                "目的語に「を」をとる動詞である",
-                "名詞を修飾できないナ形容詞である",
-                "過去形が存在しない不変化詞である"
+                "An i-adjective that takes が",
+                "A verb that takes を",
+                "A na-adjective",
+                "A noun"
               ],
-              "correctAnswer": "欲しい対象を助詞「が」でとるイ形容詞である",
+              "correctAnswer": "An i-adjective that takes が",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "「欲しい」はイ形容詞であり、対象を助詞「が」で示します（例：車が欲しい）。否定形は「欲しくない」、過去形は「欲しかった」となります。"
+              "explanation": "欲しい (want) is an i-adjective, so the thing you want takes が: 車が欲しい. Past: 欲しかった; negative: 欲しくない."
             },
             {
               "id": "ja-u1-l3-q7",
               "type": "fill_blank",
-              "prompt": "",
+              "prompt": "'I go to the cinema to see a film.' Choose the right form.",
               "phrase": "",
               "sentence": "映画館へ映画を ___ に行きます。",
               "missingWord": "見",
@@ -2519,39 +2525,39 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "移動の目的を表す文型「動詞ます形語幹＋に行きます」：見ます →「見に行きます (go to watch)」。"
+              "explanation": "Verb stem + に行きます = go to do something: 見ます → 見に行きます (go to see)."
             },
             {
               "id": "ja-u1-l3-q8",
               "type": "audio_listen",
-              "prompt": "音声の意味として正しいものを選んでください：",
+              "prompt": "Listen. What does the cashier say?",
               "phrase": "ぜんぶでさんぜんえんになります。",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "合計で三千円になります。",
-                "三時にお越しください。",
-                "三階へどうぞ。",
-                "三名様でよろしいですか。"
+                "That will be ¥3,000 in total.",
+                "Please come at three o’clock.",
+                "Please go to the third floor.",
+                "A table for three?"
               ],
-              "correctAnswer": "合計で三千円になります。",
+              "correctAnswer": "That will be ¥3,000 in total.",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "「全部で三千円になります (That will be 3,000 yen in total)」はレジ会計時の標準的な店員の表現です。"
+              "explanation": "全部で三千円になります = that comes to ¥3,000 altogether."
             }
           ]
         },
         {
           "id": "ja-u1-l4",
           "title": "Lesson 1.4: JLPT N5 文字・語彙・文法 総合試験対策 (JLPT N5 Comprehensive Review)",
-          "description": "基本漢字100字の音訓読み、助詞の総合ドロップ問題、文の骨格と日常会話の定着演習。",
+          "description": "Review at JLPT N5 level: basic kanji readings, particles and short conversations.",
           "xp": 30,
           "questions": [
             {
               "id": "ja-u1-l4-q1",
               "type": "multiple_choice",
-              "prompt": "下線部の言葉の漢字の正しい読み方を選んでください：『きのうの【友だち】と会いました』",
+              "prompt": "How do you read 友だち (friend)?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -2565,31 +2571,31 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "「友だち」の漢字「友」の訓読みは「とも (tomo)」です。「友達」と書いて「ともだち」と読みます。"
+              "explanation": "友 is read とも here: 友だち / 友達 = ともだち."
             },
             {
               "id": "ja-u1-l4-q2",
               "type": "fill_blank",
-              "prompt": "",
+              "prompt": "'On Sunday I didn't go anywhere.' Choose the particle.",
               "phrase": "",
-              "sentence": "日曜日はどこ ___ 行きませんでした。家で休みました。",
-              "missingWord": "へも",
+              "sentence": "日曜日はどこ ___ 行きませんでした。",
+              "missingWord": "にも",
               "options": [
-                "へも",
                 "にも",
                 "でも",
-                "をも"
+                "をも",
+                "には"
               ],
-              "correctAnswer": "へも",
+              "correctAnswer": "にも",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "疑問詞＋助詞＋も＋否定（どこへも行きませんでした）で「どこにも行かなかった（全面否定）」を表します。"
+              "explanation": "Question word + に/へ + も + negative = not anywhere: どこにも行きませんでした. (どこへも is also correct.)"
             },
             {
               "id": "ja-u1-l4-q3",
               "type": "scramble",
-              "prompt": "単語を並べ替えて「田中さんは英語を上手に話すことができます」という文を作ってください：",
+              "prompt": "Put the words in order: 'Mr Tanaka can speak English well.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -2597,23 +2603,25 @@
               "correctAnswer": "",
               "tokens": [
                 "田中さんは",
-                "英語を上手に",
+                "英語を",
+                "上手に",
                 "話すことが",
                 "できます。"
               ],
               "correctTokens": [
                 "田中さんは",
-                "英語を上手に",
+                "英語を",
+                "上手に",
                 "話すことが",
                 "できます。"
               ],
               "pairs": [],
-              "explanation": "能力を表す文型【動詞辞書形＋ことができる】：話す (辞書形) ＋ ことができる。"
+              "explanation": "Dictionary form + ことができます = can do: 話すことができます (can speak)."
             },
             {
               "id": "ja-u1-l4-q4",
               "type": "matching",
-              "prompt": "N5最重要漢字の訓読みと意味を結びつけてください：",
+              "prompt": "Match each kanji with its meaning:",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -2639,50 +2647,50 @@
                   "english": "Fire"
                 }
               ],
-              "explanation": ""
+              "explanation": "Four of the first kanji you learn: 日 (sun, day), 月 (moon, month), 水 (water), 火 (fire)."
             },
             {
               "id": "ja-u1-l4-q5",
               "type": "audio_listen",
-              "prompt": "音声が述べている内容として正しいものを選んでください：",
+              "prompt": "Listen. What is the speaker doing?",
               "phrase": "きょうのてんきはとてもいいですね。",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "今日の天気がとても良いことへの共感・同意の求め",
-                "明日は雨が降るという天気予報の報告",
-                "昨日寒かったことへの不満",
-                "傘を忘れたことへの謝罪"
+                "Saying the weather is lovely today and inviting you to agree",
+                "Giving tomorrow’s weather forecast",
+                "Complaining it was cold yesterday",
+                "Apologising for forgetting an umbrella"
               ],
-              "correctAnswer": "今日の天気がとても良いことへの共感・同意の求め",
+              "correctAnswer": "Saying the weather is lovely today and inviting you to agree",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "「今日の天気はとてもいいですね」の終助詞「ね」は、相手への同意や共感を求める働きをします。"
+              "explanation": "ね at the end asks the listener to agree: いい天気ですね = Nice weather, isn’t it?"
             },
             {
               "id": "ja-u1-l4-q6",
               "type": "multiple_choice",
-              "prompt": "次の文の（ ★ ）に入る最も適切な言葉はどれですか：『机の（　）（ ★ ）（　）（　）あります。』 [1:の上 2:猫 3:に 4:が]",
+              "prompt": "Word-order puzzle. Put 上, に, 本, が in the gaps. Which word goes in the ★ gap? 机の（　）（★）（　）（　）あります。",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [
                 "に",
-                "の上",
-                "猫",
+                "上",
+                "本",
                 "が"
               ],
               "correctAnswer": "に",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "文の語順は「机の【1:上】【3:に】★【2:猫】【4:が】あります」となります。したがって星印の位置に入る語は「に」です。"
+              "explanation": "机の上に本があります = there is a book on the desk. The order is 上・に・本・が, so ★ = に. (For people and animals, use います instead of あります.)"
             },
             {
               "id": "ja-u1-l4-q7",
               "type": "fill_blank",
-              "prompt": "",
+              "prompt": "'Mr Yamada reads the paper, then goes to work.' Choose the form before から.",
               "phrase": "",
               "sentence": "山田さんは毎朝、新聞を ___ から、会社へ行きます。",
               "missingWord": "読んで",
@@ -2696,12 +2704,12 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "ある動作を行った後に別の動作をすることを示す文型は「動詞て形＋から (after doing ~)」です。「読む」のて形は「読んで」。"
+              "explanation": "Te-form + から = after doing: 読んでから = after reading."
             },
             {
               "id": "ja-u1-l4-q8",
               "type": "audio_listen",
-              "prompt": "音声の質問に対する文法的に最も自然な返答を選んでください：",
+              "prompt": "Listen to the question. Choose the best answer.",
               "phrase": "きのう、どこでばんごはんをたべましたか。",
               "sentence": "",
               "missingWord": "",
@@ -2709,13 +2717,13 @@
                 "駅前のレストランで食べました。",
                 "魚を食べました。",
                 "七時半に食べました。",
-                "一人で食べたいです。"
+                "友達と食べました。"
               ],
               "correctAnswer": "駅前のレストランで食べました。",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "「どこで (where)」と場所を尋ねられているため、場所を示す「駅前のレストランで食べました」が正しい返答です。"
+              "explanation": "どこで (where) asks for a place, so the answer is 駅前のレストランで (at the restaurant by the station)."
             }
           ]
         }
@@ -2726,41 +2734,41 @@
       "unitNumber": 2,
       "level": "JF Standard A2 / JLPT N4",
       "title": "Unit 2: Social Interactions & Verb Conjugation Paths (初級・動詞活用と社会生活)",
-      "subtitle": "て形（接続・依頼）、ない形（否定・義務・禁止）、可能形、た形（経験・〜ことがある）、道案内と病院の表現。",
+      "subtitle": "The te-form, nai-form, ta-form and potential form, giving directions, going to the doctor and reading public signs.",
       "icon": "Compass",
       "color": "#3b82f6",
       "lessons": [
         {
           "id": "ja-u2-l1",
           "title": "Lesson 2.1: て形（接続・依頼）と道案内 (Te-Form & Giving Directions)",
-          "description": "第1類・第2類・第3類動詞のて形活用規則、〜てください、道案内（右へ曲がる・橋を渡る）。",
+          "description": "Making the te-form, asking with 〜てください, asking permission and giving directions.",
           "xp": 25,
           "questions": [
             {
               "id": "ja-u2-l1-q1",
               "type": "multiple_choice",
-              "prompt": "第1グループ（五段動詞）「書く (kaku)」の正しい「て形」はどれですか？",
+              "prompt": "What is the te-form of 書く (to write)?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "書いて (kaite)",
-                "書きて (kakite)",
-                "書って (katte)",
-                "書いで (kaide)"
+                "書いて",
+                "書きて",
+                "書って",
+                "書いで"
               ],
-              "correctAnswer": "書いて (kaite)",
+              "correctAnswer": "書いて",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "語幹が「く」で終わる動詞のて形はイ音便となり「〜いて」に変化します（書く → 書いて）。※例外：「行く」は「行って」。"
+              "explanation": "Verbs ending in く change to 〜いて: 書く → 書いて. The one exception is 行く → 行って."
             },
             {
               "id": "ja-u2-l1-q2",
               "type": "fill_blank",
-              "prompt": "",
+              "prompt": "'Turn right at the next crossing, then go straight on.' Choose the form.",
               "phrase": "",
-              "sentence": "次の交差点を右へ ___ 、まっすぐ行ってください。",
+              "sentence": "次の交差点を右へ ___、まっすぐ行ってください。",
               "missingWord": "曲がって",
               "options": [
                 "曲がって",
@@ -2772,34 +2780,36 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "複数の動作を連続して述べる、または案内を接続するときは動詞の「て形」を用います（曲がって、まっすぐ行ってください）。"
+              "explanation": "The te-form links actions in order: 曲がって、まっすぐ行ってください = turn, and then go straight."
             },
             {
               "id": "ja-u2-l1-q3",
               "type": "scramble",
-              "prompt": "単語を並べ替えて「窓を開けてもいいですか」という許可を求める文を作ってください：",
+              "prompt": "Put the words in order: 'Excuse me, may I open the window?'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [],
               "correctAnswer": "",
               "tokens": [
+                "すみません、",
                 "窓を",
                 "開けても",
                 "いいですか。"
               ],
               "correctTokens": [
+                "すみません、",
                 "窓を",
                 "開けても",
                 "いいですか。"
               ],
               "pairs": [],
-              "explanation": "許可を求める文型は【動詞て形＋もいいですか】：開けて (te-form) ＋ もいいですか (may I)。"
+              "explanation": "Te-form + もいいですか = may I…? 開けてもいいですか = may I open (it)?"
             },
             {
               "id": "ja-u2-l1-q4",
               "type": "matching",
-              "prompt": "動詞の辞書形と対応する「て形」を正しく結びつけてください：",
+              "prompt": "Match each verb with its te-form:",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -2825,50 +2835,50 @@
                   "english": "食べて（一段動詞）"
                 }
               ],
-              "explanation": ""
+              "explanation": "つ → って (待って), む → んで (飲んで), す → して (話して), and る-verbs just drop る: 食べて."
             },
             {
               "id": "ja-u2-l1-q5",
               "type": "audio_listen",
-              "prompt": "音声の依頼表現に対する適切な対応を選んでください：",
+              "prompt": "Listen. What is the speaker asking for?",
               "phrase": "すみませんが、もういちどゆっくりいってください。",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "もう一度、よりゆっくりと話す",
-                "部屋を出ていく",
-                "お金を支払う",
-                "名前を紙に書く"
+                "To say it again, more slowly",
+                "To leave the room",
+                "To write their name down",
+                "To speak more loudly"
               ],
-              "correctAnswer": "もう一度、よりゆっくりと話す",
+              "correctAnswer": "To say it again, more slowly",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "「もう一度ゆっくり言ってください (Please say it once again slowly)」は理解できなかった際の重要な聞き返し表現です。"
+              "explanation": "もう一度ゆっくり言ってください = please say it once more, slowly. A very useful phrase!"
             },
             {
               "id": "ja-u2-l1-q6",
               "type": "multiple_choice",
-              "prompt": "「〜てはいけません」という文型の表す意味として正しいものはどれですか？",
+              "prompt": "What does 〜てはいけません mean?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "規則や法律による禁止（〜してはだめだ）",
-                "相手への優しい提案や誘い",
-                "過去に完了した動作",
-                "能力やスキルの欠如"
+                "Must not (it is forbidden)",
+                "Please do (a polite request)",
+                "Have already done",
+                "Cannot (not able to)"
               ],
-              "correctAnswer": "規則や法律による禁止（〜してはだめだ）",
+              "correctAnswer": "Must not (it is forbidden)",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "「動詞て形＋はいけません」は強い禁止（〜してはならない）を表します（例：ここでタバコを吸ってはいけません）。"
+              "explanation": "Te-form + はいけません = must not: ここでタバコを吸ってはいけません = you must not smoke here."
             },
             {
               "id": "ja-u2-l1-q7",
               "type": "fill_blank",
-              "prompt": "",
+              "prompt": "'Ms Tanaka is reading documents in the meeting room now.' Choose the form.",
               "phrase": "",
               "sentence": "今、田中さんは会議室で資料を ___ います。",
               "missingWord": "読んで",
@@ -2882,58 +2892,58 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "動作が現在進行中であることを表す文型は「動詞て形＋いる／います」です（資料を読んでいます）。"
+              "explanation": "Te-form + います = is doing (right now): 読んでいます = is reading."
             },
             {
               "id": "ja-u2-l1-q8",
               "type": "audio_listen",
-              "prompt": "音声の質問の意図として最も適切なものを選んでください：",
+              "prompt": "Listen. What does the passenger want to know?",
               "phrase": "このバスはびょういんのまえをとおりますか。",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "バスが病院の前を経由するかどうかの確認",
-                "病院の診察時間を尋ねる質問",
-                "バスの料金の割引について尋ねる質問",
-                "運転手の名前を尋ねる質問"
+                "If the bus goes past the hospital",
+                "When the hospital opens",
+                "How much the fare is",
+                "When the next bus comes"
               ],
-              "correctAnswer": "バスが病院の前を経由するかどうかの確認",
+              "correctAnswer": "If the bus goes past the hospital",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "「このバスは病院の前を通りますか (Does this bus pass in front of the hospital?)」は経路確認の表現です。"
+              "explanation": "このバスは病院の前を通りますか？ = Does this bus go past the hospital?"
             }
           ]
         },
         {
           "id": "ja-u2-l2",
           "title": "Lesson 2.2: ない形（否定・義務・禁止）と健康・病院 (Nai-Form & Health Care)",
-          "description": "ない形の活用規則、〜なければなりません（義務）、〜ないでください、病気の症状（頭痛・熱）。",
+          "description": "The nai-form: must (〜なければなりません), please don’t (〜ないでください), and symptoms at the doctor’s.",
           "xp": 25,
           "questions": [
             {
               "id": "ja-u2-l2-q1",
               "type": "multiple_choice",
-              "prompt": "五段動詞「行く」と「話す」の正しい「ない形」の組み合わせはどれですか？",
+              "prompt": "What are the nai-forms (negatives) of 行く and 話す?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "行かない (ikanai) / 話さない (hanasanai)",
-                "行かない (ikanai) / 話しない (hanashinai)",
-                "行けない (ikenai) / 話せない (hanasenai)",
-                "行かぬ (ikanu) / 話しぬ (hanashinu)"
+                "行かない / 話さない",
+                "行かない / 話しない",
+                "行けない / 話せない",
+                "行きない / 話しない"
               ],
-              "correctAnswer": "行かない (ikanai) / 話さない (hanasanai)",
+              "correctAnswer": "行かない / 話さない",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "五段動詞のない形は語尾の「う段」の音を「あ段」に変えて「ない」を接続します（行く → 行かない、話す → 話さない）。"
+              "explanation": "For u-verbs, change the last sound to the あ-row and add ない: 行く → 行かない, 話す → 話さない."
             },
             {
               "id": "ja-u2-l2-q2",
               "type": "fill_blank",
-              "prompt": "",
+              "prompt": "'You have a fever, so please don't take a bath today.' Choose the form.",
               "phrase": "",
               "sentence": "熱がありますから、今日はお風呂に ___ ください。",
               "missingWord": "入らないで",
@@ -2947,12 +2957,12 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "「動詞ない形＋でください」で相手に「〜しないでください (Please do not ~)」という指示・忠告を表します。"
+              "explanation": "Nai-form + でください = please don’t: 入らないでください = please don’t get in."
             },
             {
               "id": "ja-u2-l2-q3",
               "type": "scramble",
-              "prompt": "単語を並べ替えて「明日までに薬を飲まなければなりません」という義務の文を作ってください：",
+              "prompt": "Put the words in order: 'I must take the medicine by tomorrow.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -2971,12 +2981,12 @@
                 "なりません。"
               ],
               "pairs": [],
-              "explanation": "義務や必然性を表す文型は【動詞ない形（ない→なければ）＋ならない／なりません】です。"
+              "explanation": "〜なければなりません = must: 飲まなければなりません = (I) must take (it). Medicine is \"drunk\" (飲む) in Japanese."
             },
             {
               "id": "ja-u2-l2-q4",
               "type": "matching",
-              "prompt": "病院や体調不良で用いられる症状表現と日本語を結びつけてください：",
+              "prompt": "Match each symptom with its meaning:",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -3002,50 +3012,50 @@
                   "english": "I caught a cold"
                 }
               ],
-              "explanation": ""
+              "explanation": "At the doctor: 頭が痛い (headache), 熱がある (fever), お腹が痛い (stomach ache), 風邪を引いた (caught a cold)."
             },
             {
               "id": "ja-u2-l2-q5",
               "type": "audio_listen",
-              "prompt": "医師または薬剤師の指示として正しいものを選んでください：",
+              "prompt": "Listen to the pharmacist. How should you take the medicine?",
               "phrase": "いちにちさんかい、しょくごにこのくすりをのんでください。",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "1日3回、食後にこの薬を服用すること",
-                "1日1回、就寝前に薬を服用すること",
-                "薬を飲まずに安静にすること",
-                "食前に運動を行うこと"
+                "Three times a day, after meals",
+                "Once a day, before bed",
+                "Three times a day, before meals",
+                "Twice a day, after meals"
               ],
-              "correctAnswer": "1日3回、食後にこの薬を服用すること",
+              "correctAnswer": "Three times a day, after meals",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "「1日3回 (three times a day)、食後に (after meals) この薬を飲んでください」という標準的な服薬指導です。"
+              "explanation": "一日三回 (three times a day), 食後に (after meals)."
             },
             {
               "id": "ja-u2-l2-q6",
               "type": "multiple_choice",
-              "prompt": "「パスポートを見せなくてもいいです」の「〜なくてもいい」が表す意味は何ですか？",
+              "prompt": "What does パスポートを見せなくてもいいです mean?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "不要・免除（〜する必要がない）",
-                "強い禁止（〜してはならない）",
-                "過去の習慣",
-                "未来の予測"
+                "You don't need to show your passport",
+                "You must not show your passport",
+                "You must show your passport",
+                "You can’t show your passport"
               ],
-              "correctAnswer": "不要・免除（〜する必要がない）",
+              "correctAnswer": "You don't need to show your passport",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "「動詞ない形（ない→なくても）＋いい」は、義務の免除（〜しなくても構わない、しなくてよい）を表します。"
+              "explanation": "Nai-form → なくてもいい = don’t have to: 見せなくてもいいです = you don’t need to show it."
             },
             {
               "id": "ja-u2-l2-q7",
               "type": "fill_blank",
-              "prompt": "",
+              "prompt": "'You must not take photos inside the museum.' Choose the form.",
               "phrase": "",
               "sentence": "美術館の中では、写真を ___ はいけません。",
               "missingWord": "撮って",
@@ -3059,60 +3069,60 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "禁止表現「〜てはいけません」には動詞の「て形」を接続します（写真を撮ってはいけません）。"
+              "explanation": "Te-form + はいけません = must not: 撮ってはいけません = no photos."
             },
             {
               "id": "ja-u2-l2-q8",
               "type": "audio_listen",
-              "prompt": "音声を聞いて、提出を求められている書類として正しいものを選んでください：",
+              "prompt": "Listen to the receptionist. What do they want to see?",
               "phrase": "ほけんしょうをみせてください。",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "健康保険証 (Health Insurance Card)",
-                "運転免許証 (Driver's License)",
-                "クレジットカード (Credit Card)",
-                "パスポート (Passport)"
+                "Your health insurance card",
+                "Your driving licence",
+                "Your residence card",
+                "Your passport"
               ],
-              "correctAnswer": "健康保険証 (Health Insurance Card)",
+              "correctAnswer": "Your health insurance card",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "「保険証 (hokenshō)」は日本の医療機関の受付で必ず提示が求められる国民健康保険証のことです。"
+              "explanation": "保険証 (hokenshō) = health insurance card. Clinics in Japan ask for it at the front desk."
             }
           ]
         },
         {
           "id": "ja-u2-l3",
           "title": "Lesson 2.3: た形（経験）と可能形（能力） (Ta-Form & Potential Form)",
-          "description": "た形（〜たことがある）、可能動詞の形成規則（〜える／〜られる）、助詞「が」の変化。",
+          "description": "Experiences with 〜たことがある, the potential form (can do), and listing actions with 〜たり〜たり.",
           "xp": 25,
           "questions": [
             {
               "id": "ja-u2-l3-q1",
               "type": "multiple_choice",
-              "prompt": "動詞「食べる (taberu)」と「行く (iku)」の可能形（〜できる）として正しい組み合わせはどれですか？",
+              "prompt": "What are the 'can do' (potential) forms of 食べる and 行く?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "食べられる (taberareru) / 行ける (ikeru)",
-                "食べれる (tabereru) / 行かられる (ikarareru)",
-                "食べられる (taberareru) / 行きできる (ikidekiru)",
-                "食べたできる (tabetadekiru) / 行ける (ikeru)"
+                "食べられる / 行ける",
+                "食べれる / 行かれる",
+                "食べられる / 行きできる",
+                "食べできる / 行ける"
               ],
-              "correctAnswer": "食べられる (taberareru) / 行ける (ikeru)",
+              "correctAnswer": "食べられる / 行ける",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "一段動詞（グループ2）は「る」を「られる」に変え（食べられる）、五段動詞（グループ1）は語尾の「う段」を「え段」に変えて「る」をつけます（行く → 行ける）。"
+              "explanation": "る-verbs: る → られる (食べられる). う-verbs: change to the え-row + る (行く → 行ける)."
             },
             {
               "id": "ja-u2-l3-q2",
               "type": "fill_blank",
-              "prompt": "",
+              "prompt": "'Have you ever climbed Mount Fuji?' Choose the form.",
               "phrase": "",
-              "sentence": "日本で富士山に ___ ことがありますか？",
+              "sentence": "富士山に ___ ことがありますか？",
               "missingWord": "登った",
               "options": [
                 "登った",
@@ -3124,12 +3134,12 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "過去の経験（〜したことがある）を表す文型は【動詞た形＋ことがある】です。「登る」のた形は促音便で「登った」。"
+              "explanation": "Ta-form + ことがある = have done (at some time): 登ったことがありますか？"
             },
             {
               "id": "ja-u2-l3-q3",
               "type": "scramble",
-              "prompt": "単語を並べ替えて「私は漢字を少し読むことができます」という文を作ってください：",
+              "prompt": "Put the words in order: 'I can read a little kanji.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -3137,23 +3147,23 @@
               "correctAnswer": "",
               "tokens": [
                 "私は",
-                "漢字を少し",
-                "読むことが",
-                "できます。"
+                "漢字が",
+                "少し",
+                "読めます。"
               ],
               "correctTokens": [
                 "私は",
-                "漢字を少し",
-                "読むことが",
-                "できます。"
+                "漢字が",
+                "少し",
+                "読めます。"
               ],
               "pairs": [],
-              "explanation": "能力表現「動詞辞書形＋ことができる」：読むことができる (can read)。"
+              "explanation": "With the potential form (読める = can read), the object usually takes が: 漢字が読めます."
             },
             {
               "id": "ja-u2-l3-q4",
               "type": "matching",
-              "prompt": "動詞の可能形と原形のペアを正しく結びつけてください：",
+              "prompt": "Match each 'can do' form with its dictionary form:",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -3179,12 +3189,12 @@
                   "english": "する（Can do）"
                 }
               ],
-              "explanation": ""
+              "explanation": "話す → 話せる, 泳ぐ → 泳げる. Irregular: 来る → 来られる, する → できる."
             },
             {
               "id": "ja-u2-l3-q5",
               "type": "audio_listen",
-              "prompt": "音声の質問に対する自然な返答を選んでください：",
+              "prompt": "Listen to the question. Choose a natural answer.",
               "phrase": "なっとうをたべたことがありますか。",
               "sentence": "",
               "missingWord": "",
@@ -3192,18 +3202,18 @@
                 "いいえ、一度もありません。",
                 "はい、明日食べます。",
                 "いいえ、食べたいです。",
-                "納豆は安いです。"
+                "はい、食べています。"
               ],
               "correctAnswer": "いいえ、一度もありません。",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "「〜たことがありますか」という経験の有無を問う質問に対し、一度もない場合は「いいえ、一度もありません (No, not even once)」と答えます。"
+              "explanation": "納豆を食べたことがありますか？ = Have you ever eaten natto? 一度もありません = never."
             },
             {
               "id": "ja-u2-l3-q6",
               "type": "multiple_choice",
-              "prompt": "可能動詞（例：日本語が話せる）を用いる際、目的語の助詞「を」は通常どの助詞に変化しますか？",
+              "prompt": "With a potential verb (日本語が話せる), what particle usually replaces を?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -3217,12 +3227,12 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "可能動詞文では、通常他動詞の直接目的語をとる助詞「を」が、能力の対象を表す助詞「が」に替わるのが標準的です（例：日本語を話す → 日本語が話せる）。"
+              "explanation": "日本語を話す (speak Japanese) → 日本語が話せる (can speak Japanese)."
             },
             {
               "id": "ja-u2-l3-q7",
               "type": "fill_blank",
-              "prompt": "",
+              "prompt": "'At weekends I do things like clean my room and do the laundry.' Choose the form.",
               "phrase": "",
               "sentence": "週末は部屋を掃除したり、洗濯を ___ します。",
               "missingWord": "したり",
@@ -3236,60 +3246,60 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "複数の動作を例示して列挙する文型は【動詞た形＋り、動詞た形＋りする】です（掃除したり、洗濯をしたりします）。"
+              "explanation": "〜たり〜たりする lists examples of things you do: 掃除したり洗濯をしたりします."
             },
             {
               "id": "ja-u2-l3-q8",
               "type": "audio_listen",
-              "prompt": "音声で使われている動詞の活用形として正しいものを選んでください：",
+              "prompt": "Listen. What form of the verb do you hear?",
               "phrase": "あしたのパーティーにこられますか。",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "「来る」の可能形（来られる）",
-                "「来る」の受身形（来られる）",
-                "「帰る」の命令形",
-                "「行く」の過去形"
+                "The potential (can) form of 来る",
+                "The causative (make someone) form of 来る",
+                "The command form of 帰る",
+                "The past form of 行く"
               ],
-              "correctAnswer": "「来る」の可能形（来られる）",
+              "correctAnswer": "The potential (can) form of 来る",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "「来る (kuru)」の可能形は「来られる (korareru)」です。「明日のパーティーに来られますか (Can you come to tomorrow's party?)」。"
+              "explanation": "こられますか = can you come? 来る → 来られる (can come)."
             }
           ]
         },
         {
           "id": "ja-u2-l4",
           "title": "Lesson 2.4: JLPT N4 文の組み立てと読解演習 (N4 Text Scramble & Reading)",
-          "description": "星印（★）文の組み立て攻略、街の掲示板・回覧板の読み解き、300字漢字の定着。",
+          "description": "Review at JLPT N4 level: word-order puzzles, notices and public signs.",
           "xp": 30,
           "questions": [
             {
               "id": "ja-u2-l4-q1",
               "type": "multiple_choice",
-              "prompt": "次の文の（ ★ ）に入る最も適切な言葉はどれですか：『図書館で（　）（ ★ ）（　）（　）いけません。』 [1:大きな 2:声を 3:出しては 4:話して]",
+              "prompt": "Word-order puzzle. Put 大きな, 声で, 話しては, いけません in the gaps. Which goes in the ★ gap? 図書館で（　）（　）（★）（　）。",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "声を",
+                "話しては",
                 "大きな",
-                "出しては",
-                "話して"
+                "声で",
+                "いけません"
               ],
-              "correctAnswer": "声を",
+              "correctAnswer": "話しては",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "語順は「図書館で【1:大きな】【2:声を】★【3:出しては】【4:話して】（※または声を出して話しては）いけません」となります。★は「声を」です。"
+              "explanation": "図書館で大きな声で話してはいけません = you must not talk loudly in the library. The third gap (★) is 話しては."
             },
             {
               "id": "ja-u2-l4-q2",
               "type": "fill_blank",
-              "prompt": "",
+              "prompt": "Notice board: 'Put rubbish out by 8 am on the right day, without fail.' Choose the adverb.",
               "phrase": "",
-              "sentence": "【マンションの掲示板】ゴミは決められた日の朝八時までに ___ 出してください。",
+              "sentence": "ゴミは決められた日の朝八時までに ___ 出してください。",
               "missingWord": "必ず",
               "options": [
                 "必ず",
@@ -3301,36 +3311,38 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "「必ず (kanarazu - without fail / definitely)」は規則や指示を厳格に伝える公共の掲示板で頻出する副詞です。"
+              "explanation": "必ず = without fail. It is common on notices and rules."
             },
             {
               "id": "ja-u2-l4-q3",
               "type": "scramble",
-              "prompt": "単語を並べ替えて「雨が降ったので、試合は中止になりました」という文を作ってください：",
+              "prompt": "Put the words in order: 'Because it rained, the match was cancelled.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [],
               "correctAnswer": "",
               "tokens": [
-                "雨が降ったので、",
+                "雨が",
+                "降ったので、",
                 "試合は",
                 "中止に",
                 "なりました。"
               ],
               "correctTokens": [
-                "雨が降ったので、",
+                "雨が",
+                "降ったので、",
                 "試合は",
                 "中止に",
                 "なりました。"
               ],
               "pairs": [],
-              "explanation": "客観的な理由を表す接続助詞「〜ので」：雨が降ったので (because it rained)、中止になりました (was cancelled)。"
+              "explanation": "〜ので = because (a reason). 中止になりました = was cancelled."
             },
             {
               "id": "ja-u2-l4-q4",
               "type": "matching",
-              "prompt": "N4レベルの公共標識・掲示と意味を結びつけてください：",
+              "prompt": "Match each sign with its meaning:",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -3356,50 +3368,50 @@
                   "english": "Open 365 Days / No Holidays"
                 }
               ],
-              "explanation": ""
+              "explanation": "Signs you’ll see everywhere: 使用禁止 (do not use), 非常口 (emergency exit), 立入禁止 (keep out), 年中無休 (open every day)."
             },
             {
               "id": "ja-u2-l4-q5",
               "type": "audio_listen",
-              "prompt": "アナウンスを聞いて、決定された事項として正しいものを選んでください：",
+              "prompt": "Listen to the announcement. What has changed?",
               "phrase": "でんしゃのおくれにより、かいぎのじかんをさんじゅうぷんくりさげます。",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "電車の遅延のため、会議の開始時間を30分遅らせる",
-                "会議を完全に中止する",
-                "会議の場所を駅前に変更する",
-                "会議時間を30分短縮する"
+                "The meeting starts 30 minutes later because of a train delay",
+                "The meeting has been cancelled",
+                "The meeting starts 30 minutes earlier",
+                "The meeting has moved to the station"
               ],
-              "correctAnswer": "電車の遅延のため、会議の開始時間を30分遅らせる",
+              "correctAnswer": "The meeting starts 30 minutes later because of a train delay",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "「繰り下げる (kurisageru)」は時間を後へ遅らせることを意味します。電車の遅れにより開始時間が30分遅くなります。"
+              "explanation": "繰り下げます = move back (later). 電車の遅れにより = because the trains are delayed."
             },
             {
               "id": "ja-u2-l4-q6",
               "type": "multiple_choice",
-              "prompt": "「〜つもりです」という文型の文法的な役割として正しいものはどれですか？",
+              "prompt": "What does 〜つもりです express?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "話者の意志や計画（〜する予定・心づもりだ）を表す",
-                "他人の行動に対する義務を命令する",
-                "過去に後悔した事柄を振り返る",
-                "天候などの自然現象を客観的に報告する"
+                "Your plan or intention",
+                "An order to someone else",
+                "Something you regret",
+                "A weather report"
               ],
-              "correctAnswer": "話者の意志や計画（〜する予定・心づもりだ）を表す",
+              "correctAnswer": "Your plan or intention",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "「動詞辞書形／ない形＋つもりです」は、話者が前もって決めている意志や計画を表します（例：来年日本へ行くつもりです）。"
+              "explanation": "Dictionary form + つもりです = I plan to: 来年日本へ行くつもりです = I’m planning to go to Japan next year."
             },
             {
               "id": "ja-u2-l4-q7",
               "type": "fill_blank",
-              "prompt": "",
+              "prompt": "'Mr Yamada can speak not only English but also Chinese.' Choose the particle.",
               "phrase": "",
               "sentence": "山田さんは英語だけでなく、中国語 ___ 話せます。",
               "missingWord": "も",
@@ -3413,26 +3425,26 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "「〜だけでなく〜も」で「〜のみならず〜もまた (not only A but also B)」という累加を表します。"
+              "explanation": "〜だけでなく〜も = not only… but also…"
             },
             {
               "id": "ja-u2-l4-q8",
               "type": "audio_listen",
-              "prompt": "駅のホームのアナウンスを聞いて、乗客が取るべき行動として正しいものを選んでください：",
-              "phrase": "きけんがおよぶおそれがありますので、きいろいせんのうらがわまでおさがりください。",
+              "prompt": "Listen to the platform announcement. What should passengers do?",
+              "phrase": "きけんですから、きいろいせんのうちがわまでおさがりください。",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "黄色い点字ブロックの内側まで下がる",
-                "すぐに電車に飛び乗る",
-                "線路に降りて確認する",
-                "車掌に切符を渡す"
+                "Step back behind the yellow line",
+                "Board the train quickly",
+                "Move to the front of the platform",
+                "Show their tickets to the guard"
               ],
-              "correctAnswer": "黄色い点字ブロックの内側まで下がる",
+              "correctAnswer": "Step back behind the yellow line",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "「危険が及ぶ恐れがありますので、黄色い線の内側（裏側）までお下がりください」は列車接近時の標準的安全放送です。"
+              "explanation": "黄色い線の内側までお下がりください = please stand back behind the yellow line. You will hear it on every platform in Japan."
             }
           ]
         }
@@ -3501,17 +3513,19 @@
               "options": [],
               "correctAnswer": "",
               "tokens": [
-                "電気が消えていますから、",
+                "電気が",
+                "消えていますから、",
                 "留守の",
                 "ようです。"
               ],
               "correctTokens": [
-                "電気が消えていますから、",
+                "電気が",
+                "消えていますから、",
                 "留守の",
                 "ようです。"
               ],
               "pairs": [],
-              "explanation": "自動詞のて形＋いる（消えている）は現在の結果・状態を表します：電気が消えていますから、留守のようです。"
+              "explanation": "自動詞のて形＋いる（消えている）は今の状態を表します。〜ようです＝〜らしい（推量）。"
             },
             {
               "id": "ja-u3-l1-q4",
@@ -3542,7 +3556,7 @@
                   "english": "止める（とめる）[他動詞]"
                 }
               ],
-              "explanation": ""
+              "explanation": "自動詞は「が」（ドアが開く）、他動詞は「を」（ドアを開ける）をとります。ペアで覚えましょう：壊れる／壊す、落ちる／落とす、消える／消す、止まる／止める。"
             },
             {
               "id": "ja-u3-l1-q5",
@@ -3552,16 +3566,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "エアコンが稼働状態にあるため、部屋が涼しく快適である",
-                "エアコンが故障して部屋が猛暑である",
-                "エアコンを今から買いに行く予定である",
-                "部屋の窓が開いているので寒い"
+                "エアコンがついているので、部屋が涼しい",
+                "エアコンが壊れていて、部屋が暑い",
+                "エアコンを消したので、部屋が暑い",
+                "窓が開いているので、部屋が寒い"
               ],
-              "correctAnswer": "エアコンが稼働状態にあるため、部屋が涼しく快適である",
+              "correctAnswer": "エアコンがついているので、部屋が涼しい",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "自動詞「つく」のて形＋いる（ついています）はスイッチが入った状態が継続していることを表します。"
+              "explanation": "「ついています」＝スイッチが入った状態が続いている。だから部屋が涼しい。"
             },
             {
               "id": "ja-u3-l1-q6",
@@ -3571,16 +3585,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "動作の完全な完了（すっかり〜した）と、意図しない失敗・後悔",
-                "相手への丁寧な依頼と、未来の仮定",
-                "受身の被害と、敬語の尊敬",
-                "能力の可能と、命令の義務"
+                "完了（すっかり〜した）と、残念な気持ち・後悔",
+                "丁寧な依頼と、未来の仮定",
+                "受身と、尊敬",
+                "可能と、義務"
               ],
-              "correctAnswer": "動作の完全な完了（すっかり〜した）と、意図しない失敗・後悔",
+              "correctAnswer": "完了（すっかり〜した）と、残念な気持ち・後悔",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "「動詞て形＋しまう」は【完了】（宿題をやってしまった）と【後悔・遺憾】（財布を落としてしまった）を表します。"
+              "explanation": "宿題をやってしまった（完了）／財布を落としてしまった（後悔）。"
             },
             {
               "id": "ja-u3-l1-q7",
@@ -3609,16 +3623,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "重要書類なので、紛失しないよう事前に引き出しに保管した",
-                "書類をゴミ箱に捨ててしまった",
-                "書類が見つからずに探している",
-                "書類を他人に手渡した"
+                "大切な書類なので、あらかじめ引き出しに入れておいた",
+                "書類を捨ててしまった",
+                "書類が見つからない",
+                "書類を同僚に渡した"
               ],
-              "correctAnswer": "重要書類なので、紛失しないよう事前に引き出しに保管した",
+              "correctAnswer": "大切な書類なので、あらかじめ引き出しに入れておいた",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "他動詞「入れる」＋て形＋おく（入れておきました）は、事前の対策・保管措置を表します。"
+              "explanation": "〜ておく＝前もって準備する：引き出しに入れておきました。"
             }
           ]
         },
@@ -3631,7 +3645,7 @@
             {
               "id": "ja-u3-l2-q1",
               "type": "multiple_choice",
-              "prompt": "「春になる【 と 】、桜が咲きます」のように、自然現象や機械の操作など『必然的・恒常的な結果』を導く条件表現はどれですか？",
+              "prompt": "「春になる___、桜が咲きます」のように、自然現象や機械の操作など、必ず起こる結果を表す条件表現はどれですか？",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -3645,7 +3659,7 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "条件表現「〜と」は、前件が起こると100%必然的に後件が起こる自然法則、恒常的現象、機械操作（ボタンを押すと水が出る）に最も適しています。"
+              "explanation": "「〜と」は、前のことが起きれば必ず後のことが起きる場合に使います：ボタンを押すと水が出る。"
             },
             {
               "id": "ja-u3-l2-q2",
@@ -3656,15 +3670,15 @@
               "missingWord": "すれば",
               "options": [
                 "すれば",
-                "すると",
-                "したなら",
-                "して"
+                "しても",
+                "するのに",
+                "したのに"
               ],
               "correctAnswer": "すれば",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "好ましい結果を生むための必要条件や論理的仮定を提示する際、仮定形「〜ば (sureba)」が最も自然です。"
+              "explanation": "「〜ば」は、よい結果のための条件を表します：分別すれば、環境を守ることができます。"
             },
             {
               "id": "ja-u3-l2-q3",
@@ -3679,16 +3693,18 @@
                 "授業が",
                 "終わったら、",
                 "図書館で",
-                "作文を書きます。"
+                "作文を",
+                "書きます。"
               ],
               "correctTokens": [
                 "授業が",
                 "終わったら、",
                 "図書館で",
-                "作文を書きます。"
+                "作文を",
+                "書きます。"
               ],
               "pairs": [],
-              "explanation": "前件の完了後に後件を行う時間的順序（〜した後に）を表す条件は「〜たら」が適しています。"
+              "explanation": "「〜たら」は「〜した後で」という時間の順序を表します。"
             },
             {
               "id": "ja-u3-l2-q4",
@@ -3719,7 +3735,7 @@
                   "english": "Contextual topic assumption & advice/recommendations"
                 }
               ],
-              "explanation": ""
+              "explanation": "と＝必ず起こる結果、ば＝必要な条件、たら＝時間の順序・一般的な仮定、なら＝相手の話を受けた助言。"
             },
             {
               "id": "ja-u3-l2-q5",
@@ -3729,16 +3745,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "相手の意図（日本に行くこと）を前提とした助言や提案",
-                "過去の確定した事実の報告",
-                "自然現象による不可避な気候変動の警告",
-                "相手に対する強い命令と禁止"
+                "相手が日本へ行くことを前提にしたアドバイス",
+                "過去の旅行の報告",
+                "天気の警告",
+                "強い命令"
               ],
-              "correctAnswer": "相手の意図（日本に行くこと）を前提とした助言や提案",
+              "correctAnswer": "相手が日本へ行くことを前提にしたアドバイス",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "「〜なら (nara)」は相手が出した話題や前提を受け止め、「それなら〜がおすすめだ」と助言・アドバイスを与える際に最適です。"
+              "explanation": "「〜なら」は相手の話題を受けて助言するときに使います：日本へ行くなら、秋がおすすめです。"
             },
             {
               "id": "ja-u3-l2-q6",
@@ -3768,15 +3784,15 @@
               "missingWord": "悪ければ",
               "options": [
                 "悪ければ",
-                "悪いと",
-                "悪かったら",
-                "悪いのなら"
+                "悪くて",
+                "悪いのに",
+                "悪くても"
               ],
               "correctAnswer": "悪ければ",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "形容詞の仮定形：悪い →「悪ければ (if it is bad)」。イ形容詞の語尾「い」を「ければ」に変えます。"
+              "explanation": "イ形容詞の仮定形：悪い → 悪ければ（もし悪いなら）。"
             },
             {
               "id": "ja-u3-l2-q8",
@@ -3786,16 +3802,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "明日雨天だった場合の対応方針（中止）の提案",
-                "雨が降ることを願う発言",
-                "雨の中でも決行するという決意",
-                "過去の天候不良への不満"
+                "明日雨が降った場合はバーベキューを中止しようという提案",
+                "雨が降ってほしいという希望",
+                "雨でもバーベキューをするという決意",
+                "昨日の雨への不満"
               ],
-              "correctAnswer": "明日雨天だった場合の対応方針（中止）の提案",
+              "correctAnswer": "明日雨が降った場合はバーベキューを中止しようという提案",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "「降ったら〜中止にしましょう」は仮定の条件に基づく提案（〜たら＋勧誘）です。"
+              "explanation": "「降ったら〜中止にしましょう」：条件（〜たら）＋提案（〜ましょう）。"
             }
           ]
         },
@@ -3841,7 +3857,7 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "目上の人から行為（恩恵）を受ける場合、「もらう」の謙譲表現である「いただく／いただきました」を用います。"
+              "explanation": "目上の人に何かをしてもらったときは「〜ていただく」：先生に推薦状を書いていただきました。"
             },
             {
               "id": "ja-u3-l3-q3",
@@ -3853,19 +3869,21 @@
               "options": [],
               "correctAnswer": "",
               "tokens": [
-                "同僚が親切に",
-                "駅まで車で",
+                "同僚が",
+                "駅まで",
+                "車で",
                 "送って",
                 "くれました。"
               ],
               "correctTokens": [
-                "同僚が親切に",
-                "駅まで車で",
+                "同僚が",
+                "駅まで",
+                "車で",
                 "送って",
                 "くれました。"
               ],
               "pairs": [],
-              "explanation": "他者が私に好意で何かをしてくれた時は【動詞て形＋くれる】：送ってくれました。"
+              "explanation": "他の人が私のために何かをしたとき：〜てくれる。送ってくれました。"
             },
             {
               "id": "ja-u3-l3-q4",
@@ -3893,10 +3911,10 @@
                 },
                 {
                   "native": "やる",
-                  "english": "あげる（動物や植物への水やり）"
+                  "english": "動植物に与える（花に水をやる）"
                 }
               ],
-              "explanation": ""
+              "explanation": "目上の人には敬語の形を使います。「やる」は動物や植物に与えるとき、または親しい目下に使います。"
             },
             {
               "id": "ja-u3-l3-q5",
@@ -3906,16 +3924,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "先生が（私・私たちに）分かりやすく文法を説明してくださった",
-                "自分が先生に文法の説明をしてあげた",
-                "先生に文法を説明するよう厳しく命じた",
-                "先生が誰にも文法を教えてくれなかった"
+                "先生が（私に）文法をわかりやすく説明してくださった",
+                "私が先生に文法を説明した",
+                "先生に説明するように頼んだ",
+                "先生は説明してくれなかった"
               ],
-              "correctAnswer": "先生が（私・私たちに）分かりやすく文法を説明してくださった",
+              "correctAnswer": "先生が（私に）文法をわかりやすく説明してくださった",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "「〜てくださる」は目上の人が自分に恩恵を授ける敬語表現（〜てくれるの尊敬語）です。"
+              "explanation": "「〜てくださる」は「〜てくれる」の尊敬語です。"
             },
             {
               "id": "ja-u3-l3-q6",
@@ -3963,16 +3981,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "同僚や親しい人に親切に教えを乞う丁寧な依頼（〜てもらえませんか）",
-                "上司に対する絶対的な命令",
-                "店員を怒鳴りつける粗暴な物言い",
-                "独り言の疑問"
+                "同僚などに丁寧に頼む（〜てもらえませんか）",
+                "上司への命令",
+                "友達へのくだけた頼み（〜て）",
+                "独り言"
               ],
-              "correctAnswer": "同僚や親しい人に親切に教えを乞う丁寧な依頼（〜てもらえませんか）",
+              "correctAnswer": "同僚などに丁寧に頼む（〜てもらえませんか）",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "「〜てもらえませんか (Could you please ~ for me?)」は、相手に負担をかけすぎず丁寧に行為を依頼する日常・職場の必須表現です。"
+              "explanation": "「〜てもらえませんか」＝Could you please…? 職場でよく使う丁寧な依頼です。"
             }
           ]
         },
@@ -3990,16 +4008,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "月曜日の午前中に水が出なくなるため、事前に飲み水を備えること",
-                "月曜日に水道料金の集金が行われること",
-                "水道工事のため月曜日は外出が禁止されること",
-                "月曜日はゴミの回収時間が早まること"
+                "月曜日の午前中は水が出ないので、飲み水を用意しておくこと",
+                "月曜日に水道料金を払うこと",
+                "月曜日は外出できないこと",
+                "月曜日はゴミの日が変わること"
               ],
-              "correctAnswer": "月曜日の午前中に水が出なくなるため、事前に飲み水を備えること",
+              "correctAnswer": "月曜日の午前中は水が出ないので、飲み水を用意しておくこと",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "「断水 (dansui)」は水道の供給が一時的に停止することです。飲料水の事前確保が指示されています。"
+              "explanation": "「断水」＝水道が止まること。だから事前に飲み水を準備します。"
             },
             {
               "id": "ja-u3-l4-q2",
@@ -4031,18 +4049,20 @@
               "correctAnswer": "",
               "tokens": [
                 "健康のために、",
-                "毎日野菜を",
+                "毎日",
+                "野菜を",
                 "食べるように",
                 "しています。"
               ],
               "correctTokens": [
                 "健康のために、",
-                "毎日野菜を",
+                "毎日",
+                "野菜を",
                 "食べるように",
                 "しています。"
               ],
               "pairs": [],
-              "explanation": "習慣的な努力や心がけを表す文型は【動詞辞書形／ない形＋ようにしている】です。"
+              "explanation": "〜ようにしている＝習慣として心がけている。"
             },
             {
               "id": "ja-u3-l4-q4",
@@ -4073,26 +4093,26 @@
                   "english": "要約・換言 (In short / In other words)"
                 }
               ],
-              "explanation": ""
+              "explanation": "読解ではまず接続詞を見ましょう：しかし（逆接）、したがって（結果）、例えば（例）、つまり（言い換え）。"
             },
             {
               "id": "ja-u3-l4-q5",
               "type": "audio_listen",
               "prompt": "申請書の提出期限について正しく述べているものを選んでください：",
-              "phrase": "らいしゅうのしんせいしょのていしゅつきげんは、きんようびのじゅうななじひっち着となっております。",
+              "phrase": "らいしゅうのしんせいしょのていしゅつきげんは、きんようびのじゅうななじひっちゃくとなっております。",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "来週金曜日の午後5時までに必ず届いていなければならない",
-                "来週金曜日の消印であれば何時に出してもよい",
-                "来週の金曜日から受付が始まる",
-                "来週月曜日の午前中に手渡しする"
+                "来週金曜日の午後5時までに届いていなければならない",
+                "来週金曜日の消印があればよい",
+                "来週金曜日から受付が始まる",
+                "来週金曜日の午前中に持って行く"
               ],
-              "correctAnswer": "来週金曜日の午後5時までに必ず届いていなければならない",
+              "correctAnswer": "来週金曜日の午後5時までに届いていなければならない",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "「必着 (hitchaku)」は締切日時までに指定の場所に書類が『必ず到着していなければならない』ことを意味します。17時は午後5時です。"
+              "explanation": "「必着」＝その時間までに必ず届くこと。17時＝午後5時。"
             },
             {
               "id": "ja-u3-l4-q6",
@@ -4102,16 +4122,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "確たる根拠や論理に基づく強い確信や推測（〜であるはずだ）",
-                "単なる当て推量や夢",
-                "他者への命令や指示",
-                "過去の習慣的な行動"
+                "根拠のある強い推測（きっと〜だろう）",
+                "根拠のない想像",
+                "他の人への命令",
+                "過去の習慣"
               ],
-              "correctAnswer": "確たる根拠や論理に基づく強い確信や推測（〜であるはずだ）",
+              "correctAnswer": "根拠のある強い推測（きっと〜だろう）",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "「動詞普通形＋はずです」は、理由や根拠から客観的に考えて当然そうなるはずだという論理的確信を表します。"
+              "explanation": "「〜はずです」：理由から考えて当然そうなる、という確信です。"
             },
             {
               "id": "ja-u3-l4-q7",
@@ -4140,16 +4160,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "希望された商品は現在、一時的に売り切れて在庫がない",
-                "商品は大量に入荷したばかりである",
-                "商品は半額セール中である",
-                "商品はすでに製造中止となった"
+                "ご希望の商品は、今は在庫がない",
+                "商品が大量に入荷した",
+                "商品が半額になっている",
+                "商品の製造が終わった"
               ],
-              "correctAnswer": "希望された商品は現在、一時的に売り切れて在庫がない",
+              "correctAnswer": "ご希望の商品は、今は在庫がない",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "「あいにく（残念ながら）」＋「在庫切れ（品切れ）」は、顧客の要望に添えず在庫がないことを丁寧に詫びる商用慣用表現です。"
+              "explanation": "「あいにく」＋「在庫切れ」＝残念ながら今は品物がない。"
             }
           ]
         }
@@ -4178,16 +4198,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "自動詞「降る」を受身形にして、主語が不快や被害・迷惑を被ったことを表現する",
-                "雨を強制的に降らせる使役である",
-                "天候を敬う尊敬表現である",
-                "雨が降る可能性を否定する表現である"
+                "自動詞「降る」を受身にして、被害や迷惑を受けたことを表す",
+                "雨を降らせる使役",
+                "天気への尊敬語",
+                "雨が降る可能性の否定"
               ],
-              "correctAnswer": "自動詞「降る」を受身形にして、主語が不快や被害・迷惑を被ったことを表現する",
+              "correctAnswer": "自動詞「降る」を受身にして、被害や迷惑を受けたことを表す",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "日本語特有の「迷惑受身」は、自動詞に受身助動詞（れる／られる）を接続させ、その事態によって話者が迷惑や不利益を受けたことを表します。"
+              "explanation": "迷惑受身：雨に降られた、子どもに泣かれた。話し手が困ったことを表します。"
             },
             {
               "id": "ja-u4-l1-q2",
@@ -4218,19 +4238,21 @@
               "options": [],
               "correctAnswer": "",
               "tokens": [
-                "先生に作文を",
+                "先生に",
+                "作文を",
                 "褒められて、",
                 "とても",
                 "嬉しかったです。"
               ],
               "correctTokens": [
-                "先生に作文を",
+                "先生に",
+                "作文を",
                 "褒められて、",
                 "とても",
                 "嬉しかったです。"
               ],
               "pairs": [],
-              "explanation": "他者からの有益な評価や動作を受ける持ち主の受身：先生に (agent) 作文を (object) 褒められて (praised)。"
+              "explanation": "受身：先生に（する人）作文を褒められた（された）。"
             },
             {
               "id": "ja-u4-l1-q4",
@@ -4261,7 +4283,7 @@
                   "english": "可能 (Can write)"
                 }
               ],
-              "explanation": ""
+              "explanation": "書かせる（使役）、書かれる（受身）、書かせられる／書かされる（使役受身）、書ける（可能）。"
             },
             {
               "id": "ja-u4-l1-q5",
@@ -4271,16 +4293,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "部長から明日の会議のプレゼンテーション担当に指名・任命された",
-                "自分が部長にプレゼンを指示した",
+                "部長から明日の会議のプレゼンを任された",
+                "自分が部長にプレゼンを頼んだ",
                 "プレゼンが延期になった",
                 "プレゼンを断った"
               ],
-              "correctAnswer": "部長から明日の会議のプレゼンテーション担当に指名・任命された",
+              "correctAnswer": "部長から明日の会議のプレゼンを任された",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "「任せる (entrust)」の受身形「任される (be entrusted with)」：部長から明日のプレゼン担当を任せられたことを述べています。"
+              "explanation": "「任される」＝任せるの受身：部長に任されました。"
             },
             {
               "id": "ja-u4-l1-q6",
@@ -4328,16 +4350,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "妻から強く促されて、本人の意志とは必ずしも一致しない形でタバコをやめさせられた",
+                "妻に言われて、（あまり望まずに）タバコをやめた",
                 "妻がタバコをやめた",
-                "自発的に健康のために禁煙した",
-                "妻にタバコを吸うよう勧めた"
+                "自分から進んでタバコをやめた",
+                "妻にタバコを勧めた"
               ],
-              "correctAnswer": "妻から強く促されて、本人の意志とは必ずしも一致しない形でタバコをやめさせられた",
+              "correctAnswer": "妻に言われて、（あまり望まずに）タバコをやめた",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "「やめさせられる (causative-passive)」は、妻からの強制・要請によって禁煙させられた状況を表します。"
+              "explanation": "使役受身「やめさせられる」：自分の意志ではなく、やめるようにさせられた。"
             }
           ]
         },
@@ -4395,17 +4417,21 @@
               "options": [],
               "correctAnswer": "",
               "tokens": [
-                "先生は明日、",
-                "何時に大学へ",
+                "先生は",
+                "明日、",
+                "何時に",
+                "大学へ",
                 "いらっしゃいますか。"
               ],
               "correctTokens": [
-                "先生は明日、",
-                "何時に大学へ",
+                "先生は",
+                "明日、",
+                "何時に",
+                "大学へ",
                 "いらっしゃいますか。"
               ],
               "pairs": [],
-              "explanation": "「行く・来る・居る」の尊敬語は「いらっしゃる」です：先生は明日、何時に大学へいらっしゃいますか。"
+              "explanation": "「行く・来る・いる」の尊敬語は「いらっしゃる」。"
             },
             {
               "id": "ja-u4-l2-q4",
@@ -4436,7 +4462,7 @@
                   "english": "ご存じだ（尊敬） / 存じている・存じ上げる（謙譲）"
                 }
               ],
-              "explanation": ""
+              "explanation": "特別な形を持つ動詞：言う（おっしゃる／申す）、行く・来る（いらっしゃる／参る）、食べる（召し上がる／いただく）、知る（ご存じだ／存じる）。"
             },
             {
               "id": "ja-u4-l2-q5",
@@ -4446,16 +4472,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "少しの間、待っていただくこと（極めて丁寧な依頼）",
-                "代金を支払うこと",
-                "すぐに電話を切ること",
-                "部屋を退出すること"
+                "少し待ってほしい（とても丁寧な依頼）",
+                "お金を払ってほしい",
+                "電話を切ってほしい",
+                "部屋を出てほしい"
               ],
-              "correctAnswer": "少しの間、待っていただくこと（極めて丁寧な依頼）",
+              "correctAnswer": "少し待ってほしい（とても丁寧な依頼）",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "「少々お待ちいただけますでしょうか」は、ビジネスや接客における最高峰の丁寧な待機依頼表現です。"
+              "explanation": "「少々お待ちいただけますでしょうか」は接客や電話でよく使う丁寧な依頼です。"
             },
             {
               "id": "ja-u4-l2-q6",
@@ -4503,16 +4529,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "取引先とのメール、電話の冒頭、または訪問時の最初の挨拶",
-                "謝罪会見の締めくくりの言葉",
-                "友達同士のカジュアルな別れ際の挨拶",
-                "レストランで注文を終えたときの挨拶"
+                "取引先へのメールや電話の最初の挨拶",
+                "謝罪の最後の言葉",
+                "友達との別れの挨拶",
+                "注文の後の挨拶"
               ],
-              "correctAnswer": "取引先とのメール、電話の冒頭、または訪問時の最初の挨拶",
+              "correctAnswer": "取引先へのメールや電話の最初の挨拶",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "「いつも大変お世話になっております」は日本のビジネスコミュニケーションにおける最も普遍的な冒頭挨拶です。"
+              "explanation": "「いつも大変お世話になっております」はビジネスで最もよく使う最初の挨拶です。"
             }
           ]
         },
@@ -4570,19 +4596,23 @@
               "options": [],
               "correctAnswer": "",
               "tokens": [
-                "新政策の是非を",
-                "巡って、議会で",
+                "新政策の",
+                "是非を",
+                "巡って、",
+                "議会で",
                 "激しい議論が",
                 "行われた。"
               ],
               "correctTokens": [
-                "新政策の是非を",
-                "巡って、議会で",
+                "新政策の",
+                "是非を",
+                "巡って、",
+                "議会で",
                 "激しい議論が",
                 "行われた。"
               ],
               "pairs": [],
-              "explanation": "争点や対立の対象を表す文型【名詞＋を巡って (over / concerning)】：新政策の是非を巡って。"
+              "explanation": "〜を巡って＝〜について（争いや議論の中心）。"
             },
             {
               "id": "ja-u4-l3-q4",
@@ -4613,7 +4643,7 @@
                   "english": "〜をきっかけとして大きな転換が起きる"
                 }
               ],
-              "explanation": ""
+              "explanation": "N2 の硬い表現：において（で）、に関して（について）、に基づいて（を根拠に）、を契機に（をきっかけに）。"
             },
             {
               "id": "ja-u4-l3-q5",
@@ -4623,16 +4653,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "台風が接近することに連動して、今夜から明朝にかけて暴風雨が警戒される",
-                "台風はすでに温帯低気圧に変わり消滅した",
-                "今夜は快晴になり風も収まる見込みである",
-                "台風のため明日の朝は交通機関が平常運行する"
+                "台風が近づいているので、今夜から明日の朝にかけて暴風雨になりそうだ",
+                "台風はもう消えた",
+                "今夜は晴れる",
+                "明日の朝は電車が普通に動く"
               ],
-              "correctAnswer": "台風が接近することに連動して、今夜から明朝にかけて暴風雨が警戒される",
+              "correctAnswer": "台風が近づいているので、今夜から明日の朝にかけて暴風雨になりそうだ",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "「台風の接近に伴い（〜に伴って = as a consequence / accompanying）」＋「暴風雨が予想されます」という典型的な気象警報です。"
+              "explanation": "「台風の接近に伴い」＝台風が近づくのにつれて。"
             },
             {
               "id": "ja-u4-l3-q6",
@@ -4680,16 +4710,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "経済は回復傾向にあるが、その一方で雇用の不安はまだ解消されていない",
-                "経済も雇用も完全に絶望的である",
-                "雇用が回復したため経済も良くなった",
-                "経済回復と雇用問題は一切無関係である"
+                "経済は回復しているが、雇用の不安はまだ消えていない",
+                "経済も雇用も悪い",
+                "雇用が回復したので経済もよくなった",
+                "経済と雇用は関係ない"
               ],
-              "correctAnswer": "経済は回復傾向にあるが、その一方で雇用の不安はまだ解消されていない",
+              "correctAnswer": "経済は回復しているが、雇用の不安はまだ消えていない",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "「〜つつある（進行中）」＋「ものの（〜であるけれども [逆接]）」という高難度論理展開です。"
+              "explanation": "〜つつある（変化の途中）＋ものの（けれども）。"
             }
           ]
         },
@@ -4747,19 +4777,19 @@
               "options": [],
               "correctAnswer": "",
               "tokens": [
-                "どんなに困難で",
-                "あっても、",
+                "どんなに",
+                "困難であっても、",
                 "最後まで",
                 "やり遂げるべきだ。"
               ],
               "correctTokens": [
-                "どんなに困難で",
-                "あっても、",
+                "どんなに",
+                "困難であっても、",
                 "最後まで",
                 "やり遂げるべきだ。"
               ],
               "pairs": [],
-              "explanation": "強い義務・当然の行動を表す文型【動詞辞書形＋べきだ】：やり遂げるべきだ (should accomplish to the end)。"
+              "explanation": "〜べきだ＝そうするのが当然だ。どんなに〜ても＝no matter how…"
             },
             {
               "id": "ja-u4-l4-q4",
@@ -4790,7 +4820,7 @@
                   "english": "Objectivity grounded in empirical facts"
                 }
               ],
-              "explanation": ""
+              "explanation": "論説文によく出る抽象語：画一的、多角化、潜在的、客観性。"
             },
             {
               "id": "ja-u4-l4-q5",
@@ -4800,16 +4830,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "自社製品の継続的な利用（ご愛顧）に対する心からの感謝とお礼",
-                "製品のリコール（自主回収）の告知",
-                "新製品の値上げの通告",
-                "営業時間の短縮についての案内"
+                "商品を使い続けてくれていることへの感謝",
+                "商品のリコールの知らせ",
+                "値上げの知らせ",
+                "営業時間の変更の案内"
               ],
-              "correctAnswer": "自社製品の継続的な利用（ご愛顧）に対する心からの感謝とお礼",
+              "correctAnswer": "商品を使い続けてくれていることへの感謝",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "「ご愛顧いただき（ご愛用いただき）」＋「心より御礼申し上げます」は顧客への公式な謝辞の最高敬語表現です。"
+              "explanation": "「ご愛顧いただき、心より御礼申し上げます」＝いつも利用してくれてありがとう。"
             },
             {
               "id": "ja-u4-l4-q6",
@@ -4857,16 +4887,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "詳しい内容・データは添付されたファイルを参照すること",
-                "添付ファイルを削除すること",
-                "電話で口頭確認すること",
-                "ファックスで書類を返送すること"
+                "詳しいことは添付ファイルを見てほしい",
+                "添付ファイルを削除してほしい",
+                "電話で確認してほしい",
+                "書類をファックスしてほしい"
               ],
-              "correctAnswer": "詳しい内容・データは添付されたファイルを参照すること",
+              "correctAnswer": "詳しいことは添付ファイルを見てほしい",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "「詳細は添付ファイルをご覧ください (For details, please refer to the attached file)」は日常業務で最頻出の案内フレーズです。"
+              "explanation": "「詳細は添付ファイルをご覧ください」。"
             }
           ]
         }
@@ -4895,16 +4925,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "文章全体の冒頭で問題提起され、最終段落で結論として再提示される「双括型」または末尾の「尾括型」",
-                "文章の真ん中にある具体例のエピソードの中だけ",
-                "図表のキャプションの中だけ",
-                "タイトルの中にしか存在しない"
+                "最後の段落（尾括型）、または最初と最後の両方（双括型）",
+                "具体例の中だけ",
+                "図表の説明の中だけ",
+                "タイトルの中だけ"
               ],
-              "correctAnswer": "文章全体の冒頭で問題提起され、最終段落で結論として再提示される「双括型」または末尾の「尾括型」",
+              "correctAnswer": "最後の段落（尾括型）、または最初と最後の両方（双括型）",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "日本語の評論文では、末尾に結論を置く「尾括型」や、冒頭と末尾の双方で主張を挟む「双括型」が最も論理的で一般的な構成です。"
+              "explanation": "評論文の主張は多くの場合、最後に、または最初と最後に書かれます。"
             },
             {
               "id": "ja-u5-l1-q2",
@@ -4978,7 +5008,7 @@
                   "english": "Final synthesis and assertive thesis statement"
                 }
               ],
-              "explanation": ""
+              "explanation": "論理的な文章の部品：問題提起、論拠、反論への配慮（譲歩）、結語。"
             },
             {
               "id": "ja-u5-l1-q5",
@@ -4988,16 +5018,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "地域コミュニティの再生に向けた具体的な解決策・方策を提案すること",
-                "地域コミュニティを解散すること",
-                "他国の過去の失敗を批判することだけ",
-                "アンケート調査を中止すること"
+                "地域コミュニティを再生するための具体的な方法を提案すること",
+                "地域コミュニティの歴史を説明すること",
+                "他国の失敗を批判すること",
+                "アンケートの結果だけを報告すること"
               ],
-              "correctAnswer": "地域コミュニティの再生に向けた具体的な解決策・方策を提案すること",
+              "correctAnswer": "地域コミュニティを再生するための具体的な方法を提案すること",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "「本論文では〜具体的な方策を提案する」という学術論文の序論における明確な目的提示です。"
+              "explanation": "「本論文では〜方策を提案する」＝この論文の目的。"
             },
             {
               "id": "ja-u5-l1-q6",
@@ -5007,16 +5037,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "抽象的で理解しにくい筆者の主張を、読者に分かりやすく納得させるための補助輪である",
-                "具体例そのものが筆者の最大の最終主張である",
-                "文字数を増やすための無関係な余談である",
-                "読者を混乱させるための罠である"
+                "抽象的な主張をわかりやすくするための補助",
+                "筆者の最も大切な主張そのもの",
+                "話題を変えるための余談",
+                "反対意見の紹介"
               ],
-              "correctAnswer": "抽象的で理解しにくい筆者の主張を、読者に分かりやすく納得させるための補助輪である",
+              "correctAnswer": "抽象的な主張をわかりやすくするための補助",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "具体例は常に「抽象的な主張を支える論拠・例示」にすぎません。問題作成者は具体例ではなく抽象的主張を正答に据えます。"
+              "explanation": "具体例は主張を支えるもの。問題の正解は、具体例ではなく抽象的な主張にあることが多いです。"
             },
             {
               "id": "ja-u5-l1-q7",
@@ -5045,16 +5075,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "これまでに述べた論点を踏まえ、今後の研究課題について検討したいという結び",
-                "講義の最初からやり直すこと",
-                "これまでの研究をすべて無効とすること",
-                "質問を受け付けないこと"
+                "これまでの点を踏まえて、今後の研究課題を考えたい",
+                "最初からやり直したい",
+                "研究をすべて取り消したい",
+                "質問は受け付けない"
               ],
-              "correctAnswer": "これまでに述べた論点を踏まえ、今後の研究課題について検討したいという結び",
+              "correctAnswer": "これまでの点を踏まえて、今後の研究課題を考えたい",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "「以上の点を踏まえ（Based on the points above）、今後の研究課題について検討したい」という標準的結論移行表現です。"
+              "explanation": "「以上の点を踏まえ」＝これまで述べたことを基にして。"
             }
           ]
         },
@@ -5112,19 +5142,21 @@
               "options": [],
               "correctAnswer": "",
               "tokens": [
-                "A社は前年同期比で",
+                "A社は",
+                "前年同期比で",
                 "20パーセントの",
                 "増益を",
                 "達成した。"
               ],
               "correctTokens": [
-                "A社は前年同期比で",
+                "A社は",
+                "前年同期比で",
                 "20パーセントの",
                 "増益を",
                 "達成した。"
               ],
               "pairs": [],
-              "explanation": "経済指標の標準的報告文：前年同期比で (compared to the same period last year) 増益を達成した (achieved profit growth)。"
+              "explanation": "前年同期比＝去年の同じ時期と比べて。増益＝利益が増えること。"
             },
             {
               "id": "ja-u5-l2-q4",
@@ -5155,7 +5187,7 @@
                   "english": "Surging / jumping up two-fold"
                 }
               ],
-              "explanation": ""
+              "explanation": "グラフの説明でよく使う表現：過半数を占める、ピークに達する、減少傾向にある、二倍に跳ね上がる。"
             },
             {
               "id": "ja-u5-l2-q5",
@@ -5165,16 +5197,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "賛成派の割合が全体の60%を超えている（多数派）",
-                "反対派が90%に達した",
-                "賛成派は全体の10%未満である",
-                "賛成と反対が全く同数である"
+                "賛成の割合が60%を超えている",
+                "賛成の割合が16%を超えている",
+                "反対の割合が60%を超えている",
+                "賛成と反対が同じ割合だ"
               ],
-              "correctAnswer": "賛成派の割合が全体の60%を超えている（多数派）",
+              "correctAnswer": "賛成の割合が60%を超えている",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "「賛成の割合は全体の6割（＝60%）を超えている」と伝えています。"
+              "explanation": "「六割」＝60%。"
             },
             {
               "id": "ja-u5-l2-q6",
@@ -5184,16 +5216,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "最も割合の大きい第1位の項目から順に述べ、最後に『その他』を添える",
-                "割合の最も小さい項目から述べる",
-                "五十音順に並べる",
-                "ランダムに印象に残った順で述べる"
+                "割合の大きい順に述べ、最後に「その他」",
+                "割合の小さい順に述べる",
+                "五十音順に述べる",
+                "色の順に述べる"
               ],
-              "correctAnswer": "最も割合の大きい第1位の項目から順に述べ、最後に『その他』を添える",
+              "correctAnswer": "割合の大きい順に述べ、最後に「その他」",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "内訳・構成比を説明する際は、最大シェア（過半数や第1位）から降順に説明し、最後に細目をまとめた「その他」で締めるのが学術・報道のルールです。"
+              "explanation": "円グラフは大きい項目から順に説明し、最後に「その他」をまとめます。"
             },
             {
               "id": "ja-u5-l2-q7",
@@ -5222,16 +5254,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "若者のテレビ離れが顕著（明白）に進行していること",
-                "若者がテレビを長時間見ていること",
-                "テレビの価格が急上昇していること",
-                "テレビ番組の数が増加していること"
+                "若者のテレビ離れがはっきり進んでいる",
+                "若者がテレビをよく見ている",
+                "テレビの値段が上がっている",
+                "テレビ番組が増えている"
               ],
-              "correctAnswer": "若者のテレビ離れが顕著（明白）に進行していること",
+              "correctAnswer": "若者のテレビ離れがはっきり進んでいる",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "「若者のテレビ離れが顕著（はっきり現れている）であることが読み取れる」というデータ解釈です。"
+              "explanation": "「テレビ離れ」＝テレビを見なくなること。「顕著」＝はっきりしている。"
             }
           ]
         },
@@ -5289,19 +5321,23 @@
               "options": [],
               "correctAnswer": "",
               "tokens": [
-                "以上の理由から、",
-                "私は現行の制度改革に",
-                "強く賛成の意を",
-                "表明する。"
+                "以上の",
+                "理由から、",
+                "私は",
+                "制度改革に",
+                "強く",
+                "賛成する。"
               ],
               "correctTokens": [
-                "以上の理由から、",
-                "私は現行の制度改革に",
-                "強く賛成の意を",
-                "表明する。"
+                "以上の",
+                "理由から、",
+                "私は",
+                "制度改革に",
+                "強く",
+                "賛成する。"
               ],
               "pairs": [],
-              "explanation": "小論文の結びの決意表明：以上の理由から (For the reasons above)、賛成の意を表明する (I express my agreement)。"
+              "explanation": "小論文の結論：以上の理由から＝for the reasons above。"
             },
             {
               "id": "ja-u5-l3-q4",
@@ -5332,7 +5368,7 @@
                   "english": "〜と考えられる / 〜と推察される（学術）"
                 }
               ],
-              "explanation": ""
+              "explanation": "小論文では話し言葉を書き言葉に変えます：とても → 極めて、だから → したがって、いろんな → 様々な、〜と思う → 〜と考えられる。"
             },
             {
               "id": "ja-u5-l5-q5",
@@ -5342,16 +5378,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "環境問題は一国の努力だけでは解決できない（国際協調が必要だ）",
-                "環境問題はすでに完全に解決した",
-                "一国だけで簡単に解決できる問題である",
-                "環境対策は何もしなくてよい"
+                "環境問題は一つの国の努力だけでは解決できない",
+                "環境問題はもう解決した",
+                "一つの国で簡単に解決できる",
+                "環境対策は必要ない"
               ],
-              "correctAnswer": "環境問題は一国の努力だけでは解決できない（国際協調が必要だ）",
+              "correctAnswer": "環境問題は一つの国の努力だけでは解決できない",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "「〜しえない (cannot possibly ~)」は能力・可能性の不可能を表す硬い文語表現です。一国のみでの解決を否定しています。"
+              "explanation": "「〜しえない」＝〜することができない（硬い言い方）。"
             },
             {
               "id": "ja-u5-l3-q6",
@@ -5361,16 +5397,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "「〜だと思います」「〜かもしれません」（主観的で曖昧な推測）",
-                "「〜と考えられる」「〜と主張する」（客観的明示）",
-                "「したがって」「その根拠として」（明確な接続詞）",
-                "「具体的には〜が挙げられる」（証拠の提示）"
+                "「〜だと思います」「〜かもしれません」",
+                "「〜と考えられる」",
+                "「したがって」",
+                "「具体的には〜が挙げられる」"
               ],
-              "correctAnswer": "「〜だと思います」「〜かもしれません」（主観的で曖昧な推測）",
+              "correctAnswer": "「〜だと思います」「〜かもしれません」",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "小論文では「〜と思います」「〜かもしれない」といった自信のない私的感想表現は減点対象となります。根拠とともに断定または「〜と考えられる」と客観化します。"
+              "explanation": "小論文では「思います」「かもしれません」のような曖昧な表現は避けます。"
             },
             {
               "id": "ja-u5-l3-q7",
@@ -5399,16 +5435,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "この議論は今後の政策決定において極めて重要な示唆（ヒント・指針）を含んでいる",
-                "この議論は全く無価値である",
-                "政策決定をすべて延期すべきである",
-                "過去の議論をすべて白紙に戻す"
+                "この議論は今後の政策決定に重要なヒントを与える",
+                "この議論には価値がない",
+                "政策決定を延期すべきだ",
+                "これまでの議論は無効だ"
               ],
-              "correctAnswer": "この議論は今後の政策決定において極めて重要な示唆（ヒント・指針）を含んでいる",
+              "correctAnswer": "この議論は今後の政策決定に重要なヒントを与える",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "「示唆（しさ - implication / suggestion）」は学術研究の成果が実践的な方針に寄与することを評価する重要用語です。"
+              "explanation": "「示唆」＝ヒント、指針。"
             }
           ]
         },
@@ -5467,18 +5503,20 @@
               "correctAnswer": "",
               "tokens": [
                 "自己の存在は、",
-                "他者との対話を通じて",
-                "初めて確固たるものとして",
+                "他者との",
+                "対話を通じて",
+                "初めて",
                 "自覚される。"
               ],
               "correctTokens": [
                 "自己の存在は、",
-                "他者との対話を通じて",
-                "初めて確固たるものとして",
+                "他者との",
+                "対話を通じて",
+                "初めて",
                 "自覚される。"
               ],
               "pairs": [],
-              "explanation": "近代哲学・自我論の王道命題：自己の存在は、他者との対話を通じて初めて確固たるものとして自覚される。"
+              "explanation": "〜を通じて初めて＝〜によってやっと。"
             },
             {
               "id": "ja-u5-l4-q4",
@@ -5509,7 +5547,7 @@
                   "english": "作為 / 人為（じんい）"
                 }
               ],
-              "explanation": ""
+              "explanation": "入試現代文の重要な対義語：普遍⇔特殊、主観⇔客観、具体⇔抽象、自然⇔人為。"
             },
             {
               "id": "ja-u5-l4-q5",
@@ -5519,21 +5557,21 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "異文化との接触によって、当たり前と思っていた自文化の特徴が鮮明に自覚されるようになる",
-                "異文化と出会うと自文化を完全に捨て去ってしまう",
-                "すべての文化は完全に同じである",
-                "自文化以外の文化は学ぶ価値がない"
+                "異文化と接することで、自分の文化の特徴が改めてはっきり見える",
+                "異文化に出会うと自文化を捨ててしまう",
+                "すべての文化は同じだ",
+                "異文化を学ぶ価値はない"
               ],
-              "correctAnswer": "異文化との接触によって、当たり前と思っていた自文化の特徴が鮮明に自覚されるようになる",
+              "correctAnswer": "異文化と接することで、自分の文化の特徴が改めてはっきり見える",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "「浮き彫りになる（鮮明に際立つ）」：他者・異文化を知ることで、鏡のように自らの文化の本質が自覚されるという入試頻出の比較文化論です。"
+              "explanation": "「浮き彫りになる」＝はっきり見えるようになる。"
             },
             {
               "id": "ja-u5-l4-q6",
               "type": "multiple_choice",
-              "prompt": "傍線部『言葉が記号である』とは、現代文の文脈において何を意味しますか？",
+              "prompt": "「言葉は記号である」とは、現代文の文脈で何を意味しますか？",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -5547,7 +5585,7 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "記号論における「言語の恣意性（arbitrariness）」を説明したものです。なぜ「犬」を「いぬ」と呼ぶのかに自然の必然性はなく、共同体のルールに基づきます。"
+              "explanation": "言葉の音と意味の結びつきは自然に決まったものではなく、社会の約束事です（言語の恣意性）。"
             },
             {
               "id": "ja-u5-l4-q7",
@@ -5576,16 +5614,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "本質を見失わず、多角的な視野を持って物事の真相を見極める姿勢",
-                "一つの偏った視点だけに固執すること",
-                "考えることを放棄して流行に流されること",
-                "即座に感情的に結論を下すこと"
+                "本質を見失わず、多くの視点から物事を見極める姿勢",
+                "一つの視点にこだわる姿勢",
+                "流行に合わせる姿勢",
+                "すぐに結論を出す姿勢"
               ],
-              "correctAnswer": "本質を見失わず、多角的な視野を持って物事の真相を見極める姿勢",
+              "correctAnswer": "本質を見失わず、多くの視点から物事を見極める姿勢",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "「本質を見失うことなく、多角的な視野を持って物事を見極める」という、入試問題の結語として最も模範的な教養姿勢です。"
+              "explanation": "「多角的な視野」＝いろいろな角度から見ること。"
             }
           ]
         }
@@ -5647,26 +5685,26 @@
             {
               "id": "ja-u6-l1-q3",
               "type": "scramble",
-              "prompt": "四字熟語を並べて「人それぞれ好みや考え方が異なること」を表現してください：",
+              "prompt": "並べ替えて「人によって好みや考え方は違う」という意味の文を作ってください：",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [],
               "correctAnswer": "",
               "tokens": [
-                "十人",
-                "十色",
-                "（じゅうにん",
-                "といろ）"
+                "人の",
+                "好みは",
+                "十人十色",
+                "だ。"
               ],
               "correctTokens": [
-                "十人",
-                "十色",
-                "（じゅうにん",
-                "といろ）"
+                "人の",
+                "好みは",
+                "十人十色",
+                "だ。"
               ],
               "pairs": [],
-              "explanation": "「十人十色 (Jūnin toiro - ten people, ten colors)」は、人の個性や価値観がそれぞれ多様であることを肯定する言葉です。"
+              "explanation": "「十人十色」＝十人いれば十の色がある。人それぞれ違うこと。"
             },
             {
               "id": "ja-u6-l1-q4",
@@ -5697,7 +5735,7 @@
                   "english": "Killing two birds with one stone (dual benefit)"
                 }
               ],
-              "explanation": ""
+              "explanation": "仕事でよく使う四字熟語：臨機応変、日進月歩、試行錯誤、一石二鳥。"
             },
             {
               "id": "ja-u6-l1-q5",
@@ -5707,16 +5745,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "状況の変化に応じて柔軟かつ適切に対処する能力（臨機応変）",
-                "マニュアルを頑固に守り通すこと",
-                "作業を他人にすべて押し付けること",
-                "計画を一切立てずに放置すること"
+                "状況に合わせて柔軟に対応する力",
+                "マニュアルを守る力",
+                "計画を細かく立てる力",
+                "一人で全部やる力"
               ],
-              "correctAnswer": "状況の変化に応じて柔軟かつ適切に対処する能力（臨機応変）",
+              "correctAnswer": "状況に合わせて柔軟に対応する力",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "「臨機応変 (Rinki ōhen)」はその場の変化に臨んで適切な措置を講じる柔軟性を意味します。"
+              "explanation": "「臨機応変」＝その場の変化に合わせて適切に対応すること。"
             },
             {
               "id": "ja-u6-l1-q6",
@@ -5726,16 +5764,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "気を緩めて注意を怠ると、思わぬ大失敗や災難を招くということ",
-                "油料理の食べ過ぎは健康に悪いということ",
-                "常に強い敵と戦わなければならないということ",
-                "時間を浪費してはならないということ"
+                "気を緩めると大きな失敗につながる",
+                "油ものは体に悪い",
+                "強い敵とは戦うべきではない",
+                "時間を無駄にしてはいけない"
               ],
-              "correctAnswer": "気を緩めて注意を怠ると、思わぬ大失敗や災難を招くということ",
+              "correctAnswer": "気を緩めると大きな失敗につながる",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "「油断大敵」は油断（気の緩み、注意不足）こそが最大の敵であるという教訓です。"
+              "explanation": "「油断大敵」＝油断（注意を怠ること）が一番の敵。"
             },
             {
               "id": "ja-u6-l1-q7",
@@ -5764,16 +5802,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "今日出会えたこのご縁を、一生に一度のかけがえのないものとして大切にしたい",
-                "もう二度と会いたくないという拒絶",
-                "来週またすぐに会えるという軽い約束",
-                "イチゴのデザートが食べたいという願望"
+                "今日の出会いを一生に一度のものとして大切にしたい",
+                "もう二度と会いたくない",
+                "来週また会える",
+                "出会いは偶然にすぎない"
               ],
-              "correctAnswer": "今日出会えたこのご縁を、一生に一度のかけがえのないものとして大切にしたい",
+              "correctAnswer": "今日の出会いを一生に一度のものとして大切にしたい",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "「一期一会の出会い」は人との巡り合わせに対する最大級の敬意と感謝を示す表現です。"
+              "explanation": "「一期一会」＝一生に一度の出会い。"
             }
           ]
         },
@@ -5874,7 +5912,7 @@
                   "english": "When in Rome, do as the Romans do"
                 }
               ],
-              "explanation": ""
+              "explanation": "石の上にも三年（忍耐）、七転び八起き（何度でも立ち上がる）、急がば回れ（確実な道を）、郷に入っては郷に従え（その土地のやり方に従う）。"
             },
             {
               "id": "ja-u6-l2-q5",
@@ -5884,16 +5922,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "何度失敗してもくじけずに立ち上がって挑戦を続けようという不屈の励まし",
-                "もう諦めて家に帰ろうという慰め",
-                "七回転ぶとお金がもらえるという冗談",
-                "運動をして体力をつけようという指導"
+                "何度失敗してもあきらめずに挑戦しよう",
+                "もうあきらめよう",
+                "失敗は七回までなら大丈夫だ",
+                "少し休んだほうがいい"
               ],
-              "correctAnswer": "何度失敗してもくじけずに立ち上がって挑戦を続けようという不屈の励まし",
+              "correctAnswer": "何度失敗してもあきらめずに挑戦しよう",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "「七転び八起き (Nana korobi ya oki)」は日本の不撓不屈・再挑戦の精神を象徴する激励の言葉です。"
+              "explanation": "「七転び八起き」＝何度転んでも起き上がる。"
             },
             {
               "id": "ja-u6-l2-q6",
@@ -5903,16 +5941,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "自分の狭い世界や知識だけに囚われ、世間の広さや高みを知らずに威張っていること",
-                "水泳の練習を怠ること",
-                "海に旅行に行かないこと",
-                "カエルをペットとして飼うこと"
+                "狭い世界しか知らずに、自分が一番だと思っていること",
+                "泳ぎの練習をしないこと",
+                "海外旅行をしないこと",
+                "一人でいるのが好きなこと"
               ],
-              "correctAnswer": "自分の狭い世界や知識だけに囚われ、世間の広さや高みを知らずに威張っていること",
+              "correctAnswer": "狭い世界しか知らずに、自分が一番だと思っていること",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "狭い井戸の中しか知らない蛙のように、見識が狭いにもかかわらず自惚れている視野の狭さを戒める言葉です。"
+              "explanation": "井戸の中の蛙は広い海を知らない＝視野が狭いこと。"
             },
             {
               "id": "ja-u6-l2-q7",
@@ -5941,16 +5979,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "「石の上にも三年」の通り、忍耐強く地道に継続してみること",
-                "冷たい石の上に座り続ける修行をすること",
-                "三日で仕事を辞めること",
-                "すぐに結果が出ないものは捨てること"
+                "「石の上にも三年」と考えて、毎日こつこつ続ける",
+                "三年間休む",
+                "すぐに結果が出なければやめる",
+                "三日で終わらせる"
               ],
-              "correctAnswer": "「石の上にも三年」の通り、忍耐強く地道に継続してみること",
+              "correctAnswer": "「石の上にも三年」と考えて、毎日こつこつ続ける",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "「石の上にも三年」は、どんなに辛くても辛抱強く耐えて努力を続ければ必ず道が開けるという教えです。"
+              "explanation": "「石の上にも三年」＝辛くても続ければ報われる。"
             }
           ]
         },
@@ -6008,17 +6046,19 @@
               "options": [],
               "correctAnswer": "",
               "tokens": [
-                "電車の発車時刻に",
+                "電車の",
+                "発車時刻に",
                 "ギリギリ",
                 "間に合いました。"
               ],
               "correctTokens": [
-                "電車の発車時刻に",
+                "電車の",
+                "発車時刻に",
                 "ギリギリ",
                 "間に合いました。"
               ],
               "pairs": [],
-              "explanation": "「ギリギリ (giri-giri)」は時間や限界の極限で、辛うじて間に合う様子を表します。"
+              "explanation": "「ギリギリ」＝やっと、限界のところで。"
             },
             {
               "id": "ja-u6-l3-q4",
@@ -6049,7 +6089,7 @@
                   "english": "Polished sparkling clean"
                 }
               ],
-              "explanation": ""
+              "explanation": "体や天気を表すオノマトペ：ペコペコ（空腹）、ズキズキ（痛み）、ザーザー（大雨）、ピカピカ（光る・きれい）。"
             },
             {
               "id": "ja-u6-l3-q5",
@@ -6059,16 +6099,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "明日の旅行への期待と楽しみで興奮して眠れない（ワクワク）",
-                "旅行が怖くて震えている",
-                "旅行をキャンセルしたいと思っている",
+                "明日の旅行が楽しみで眠れない",
+                "旅行が心配で眠れない",
+                "旅行に行きたくない",
                 "お腹が空いて眠れない"
               ],
-              "correctAnswer": "明日の旅行への期待と楽しみで興奮して眠れない（ワクワク）",
+              "correctAnswer": "明日の旅行が楽しみで眠れない",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "「ワクワク (waku-waku)」は楽しいイベントを前にして期待で胸が躍るポジティブな高揚感を表します。"
+              "explanation": "「ワクワク」＝楽しみで心がはずむ。心配なときは「ドキドキ」や「ハラハラ」。"
             },
             {
               "id": "ja-u6-l3-q6",
@@ -6078,16 +6118,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "思い通りにいかず、焦りや苛立ちを感じて不快な状態",
+                "思い通りにならず、いらだっている状態",
                 "眠くてうとうとしている状態",
-                "美味しいものを食べて満足している状態",
-                "寒くて体が震えている状態"
+                "満足している状態",
+                "寒くて震えている状態"
               ],
-              "correctAnswer": "思い通りにいかず、焦りや苛立ちを感じて不快な状態",
+              "correctAnswer": "思い通りにならず、いらだっている状態",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "「イライラ (ira-ira)」は苛立ちやストレス、焦燥感で心が落ち着かない感情を表します。"
+              "explanation": "「イライラ」＝いらだち、ストレス。"
             },
             {
               "id": "ja-u6-l3-q7",
@@ -6116,16 +6156,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "汗で服が肌に張り付いて粘り気がある不快な状態",
-                "サラサラと乾いて爽快な状態",
-                "服が破れてボロボロな状態",
-                "服が凍りついている状態"
+                "汗でシャツが肌にくっついて気持ち悪い",
+                "シャツがさらさらで気持ちいい",
+                "シャツが破れている",
+                "シャツがしわくちゃだ"
               ],
-              "correctAnswer": "汗で服が肌に張り付いて粘り気がある不快な状態",
+              "correctAnswer": "汗でシャツが肌にくっついて気持ち悪い",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "「べたべた (beta-beta)」は汗や油などで粘り気があり、肌や物にまとわりつく不快な感触を表します。"
+              "explanation": "「べたべた」＝ねばねばしてくっつく感じ。反対は「さらさら」。"
             }
           ]
         },
@@ -6143,16 +6183,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "他者との対立や摩擦を避け、集団の調和と平和的関係（和）を維持するための洗練された社会的知恵",
-                "単なる嘘や悪意ある欺瞞",
-                "法律で義務付けられた裁判用語",
-                "家族間だけで使われる秘密の合言葉"
+                "対立を避けて、集団の調和を保つための社会的な知恵",
+                "単なる嘘",
+                "法律の用語",
+                "家族だけの秘密の言葉"
               ],
-              "correctAnswer": "他者との対立や摩擦を避け、集団の調和と平和的関係（和）を維持するための洗練された社会的知恵",
+              "correctAnswer": "対立を避けて、集団の調和を保つための社会的な知恵",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "「本音（個人の本心）」と「建前（公の場での配慮ある合意・規範）」の使い分けは、角を立てず円滑に人間関係を保つための日本文化の根幹的知恵です。"
+              "explanation": "本音（本当の気持ち）と建前（公の場での態度）を使い分けて、人間関係を円滑にします。"
             },
             {
               "id": "ja-u6-l4-q2",
@@ -6183,17 +6223,21 @@
               "options": [],
               "correctAnswer": "",
               "tokens": [
-                "名刺は両手で持ち、",
-                "相手の目を見て",
-                "丁寧に受け取る。"
+                "名刺は",
+                "両手で",
+                "受け取り、",
+                "丁寧に",
+                "扱う。"
               ],
               "correctTokens": [
-                "名刺は両手で持ち、",
-                "相手の目を見て",
-                "丁寧に受け取る。"
+                "名刺は",
+                "両手で",
+                "受け取り、",
+                "丁寧に",
+                "扱う。"
               ],
               "pairs": [],
-              "explanation": "日本の名刺（めいし）は相手の分身とみなされるため、必ず両手で扱い、受け取った後はテーブルの上に丁寧に並べます。"
+              "explanation": "名刺はその人の「顔」と考えられているので、両手で受け取り、丁寧に扱います。"
             },
             {
               "id": "ja-u6-l4-q4",
@@ -6224,7 +6268,7 @@
                   "english": "Regret over wastefulness; deep reverence for resources"
                 }
               ],
-              "explanation": ""
+              "explanation": "日本の職場の大切な考え方：おもてなし、報連相、上座と下座、もったいない。"
             },
             {
               "id": "ja-u6-l4-q5",
@@ -6234,16 +6278,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "前向きに検討する姿勢を見せつつも、実際には引き受けるのが極めて困難であるという遠回しな断り",
-                "100%確実に即座に契約を締結するという合意",
-                "今すぐ代金を全額振り込んでほしいという要求",
-                "担当者を交代させるという通告"
+                "前向きな姿勢を見せながら、実際には難しいという遠回しな断り",
+                "必ず引き受けるという約束",
+                "すぐに支払ってほしいという要求",
+                "担当者を変えるという知らせ"
               ],
-              "correctAnswer": "前向きに検討する姿勢を見せつつも、実際には引き受けるのが極めて困難であるという遠回しな断り",
+              "correctAnswer": "前向きな姿勢を見せながら、実際には難しいという遠回しな断り",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "「善処する（前向きに対処する）」と言いながら「難しい場合もございます」と添えるのは、相手の面子を潰さずに断る典型的な日本のビジネス話法です。"
+              "explanation": "「善処します」に「難しい場合も」が続くと、多くの場合やんわりとした断りです。"
             },
             {
               "id": "ja-u6-l4-q6",
@@ -6291,16 +6335,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "食事をご馳走になったことに対する深く丁寧な感謝の御礼",
-                "料理の味に対する不満の表明",
-                "店員にチップを渡す催促",
-                "次回の割り勘の提案"
+                "ご馳走になったことへのお礼",
+                "料理への不満",
+                "割り勘の提案",
+                "次の約束"
               ],
-              "correctAnswer": "食事をご馳走になったことに対する深く丁寧な感謝の御礼",
+              "correctAnswer": "ご馳走になったことへのお礼",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "「ご馳走になり、誠にありがとうございました」は、接待やもてなしを受けた後の必須の感謝挨拶です。"
+              "explanation": "「ご馳走になり、ありがとうございました」＝食事をおごってもらったお礼。"
             }
           ]
         }

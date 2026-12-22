@@ -2011,39 +2011,39 @@
       "unitNumber": 1,
       "level": "GF 0025-2021 初等一级 / HSK 1",
       "title": "Unit 1: Pinyin Foundations, Greetings & Personal Profile (拼音入门、问候与个人信息)",
-      "subtitle": "汉语拼音声母韵母与四声声调、三声变调规则、基础问候（你好/您好）、数字时间与基础主谓宾句型。",
+      "subtitle": "Pinyin and the four tones, greetings, numbers and time, introducing yourself and asking questions.",
       "icon": "Sparkles",
       "color": "#dc2626",
       "lessons": [
         {
           "id": "zh-u1-l1",
           "title": "Lesson 1.1: 汉语拼音声调与礼貌问候 (Pinyin Tones & Polite Greetings)",
-          "description": "掌握汉语四个基本声调、轻声、三声变调规律以及'你好'、'您好'、'谢谢'等日常交际用语。",
+          "description": "The four tones, tone changes (nǐ hǎo → ní hǎo, bù → bú) and everyday greetings: 你好, 您好, 谢谢.",
           "xp": 25,
           "questions": [
             {
               "id": "zh-u1-l1-q1",
               "type": "multiple_choice",
-              "prompt": "在普通话语音规则中，两个第三声音节相连时（如'你好 nǐ hǎo'），第一个第三声应该如何变调？",
+              "prompt": "Two third tones in a row (like 你好 nǐ hǎo): how is the first one pronounced?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "变为第二声（阳平，升调），读作 'ní hǎo'",
-                "变为第一声（阴平，高平调），读作 'nī hǎo'",
-                "变为第四声（去声，降调），读作 'nì hǎo'",
-                "保持不变，依然读完整的第三声"
+                "As a rising second tone: 'ní hǎo'",
+                "As a high flat first tone: 'nī hǎo'",
+                "As a falling fourth tone: 'nì hǎo'",
+                "It stays a full third tone"
               ],
-              "correctAnswer": "变为第二声（阳平，升调），读作 'ní hǎo'",
+              "correctAnswer": "As a rising second tone: 'ní hǎo'",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "根据普通话三声变调规律（3-3变调）：两个第三声音节连续出现时，前一个音节变为第二声（升调），但拼写通常保持原调标。因此'你好'实际读作 'ní hǎo'。"
+              "explanation": "When two third tones meet, the first becomes a rising second tone. 你好 is written nǐ hǎo but said ní hǎo."
             },
             {
               "id": "zh-u1-l1-q2",
               "type": "fill_blank",
-              "prompt": "",
+              "prompt": "You greet your teacher. Choose the polite word for 'you'.",
               "phrase": "",
               "sentence": "老师，早上好！___ 辛苦了！",
               "missingWord": "您",
@@ -2051,36 +2051,42 @@
                 "您",
                 "你",
                 "他",
-                "谁"
+                "我"
               ],
               "correctAnswer": "您",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "称呼长辈、老师或上级时，应使用尊称代词'您'（nín），以表达崇敬与客气礼貌。"
+              "explanation": "您 (nín) is the polite 'you' for teachers, elders and customers. 你 (nǐ) is for friends and people your age."
             },
             {
               "id": "zh-u1-l1-q3",
               "type": "scramble",
-              "prompt": "连词成句：将词语排列成'很高兴认识你'的标准句子：",
+              "prompt": "Put the words in order: 'Nice to meet you.' (Hěn gāoxìng rènshi nǐ)",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [],
-              "correctAnswer": "很高兴 认识 你。",
+              "correctAnswer": "很高兴认识你。",
               "tokens": [
-                "很高兴",
+                "很",
+                "高兴",
                 "认识",
                 "你。"
               ],
-              "correctTokens": [],
+              "correctTokens": [
+                "很",
+                "高兴",
+                "认识",
+                "你。"
+              ],
               "pairs": [],
-              "explanation": "'很高兴认识你' (Hěn gāoxìng rènshi nǐ) 是初次结识朋友时最标准的礼貌表达。"
+              "explanation": "很高兴认识你 = very + happy + to meet + you. Say it when you meet someone for the first time."
             },
             {
               "id": "zh-u1-l1-q4",
               "type": "matching",
-              "prompt": "将日常礼貌用语与对应的汉语拼音和释义进行匹配：",
+              "prompt": "Match each polite phrase with its meaning:",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -2106,121 +2112,121 @@
                   "english": "It doesn't matter / That's okay"
                 }
               ],
-              "explanation": ""
+              "explanation": "谢谢 (thank you) is answered with 不客气 (you’re welcome). 对不起 (sorry) is answered with 没关系 (that’s OK)."
             },
             {
               "id": "zh-u1-l1-q5",
               "type": "multiple_choice",
-              "prompt": "下列关于汉语拼音四声声调特征的描述，哪一项是完全正确的？",
+              "prompt": "Which description of the four tones is right?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "第一声为高平调(55)，第二声为高升调(35)，第三声为降升调(214)，第四声为全降调(51)",
-                "第一声为全降调(51)，第四声为高平调(55)",
-                "普通话所有音节都必须标注声调，不存在轻声音节",
-                "声调只影响语调，不影响汉字词语的实际意义"
+                "1st high and flat, 2nd rising, 3rd dipping then rising, 4th falling",
+                "1st falling, 2nd rising, 3rd high and flat, 4th dipping",
+                "1st rising, 2nd falling, 3rd flat, 4th dipping",
+                "All four tones are flat; only the vowel changes"
               ],
-              "correctAnswer": "第一声为高平调(55)，第二声为高升调(35)，第三声为降升调(214)，第四声为全降调(51)",
+              "correctAnswer": "1st high and flat, 2nd rising, 3rd dipping then rising, 4th falling",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "普通话的四声对应五度标记法：第一声(55)、第二声(35)、第三声(214)、第四声(51)。汉语是声调语言，声调具有直接区别词义的决定性作用（如 mā 妈 vs mǎ 马）。"
+              "explanation": "Tones change meaning: mā 妈 (mother), má 麻 (hemp), mǎ 马 (horse), mà 骂 (to scold)."
             },
             {
               "id": "zh-u1-l1-q6",
               "type": "fill_blank",
-              "prompt": "",
+              "prompt": "Someone says 对不起 (sorry) to you. What do you answer?",
               "phrase": "",
-              "sentence": "当别人向你说'对不起'时，最得体自然的回应是：'___。'",
+              "sentence": "— 对不起！ — ___。",
               "missingWord": "没关系",
               "options": [
                 "没关系",
                 "不客气",
-                "很好",
+                "谢谢",
                 "再见"
               ],
               "correctAnswer": "没关系",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'对不起'（抱歉）的标准应答是'没关系'（Méi guānxi）；而'谢谢'（致谢）的标准应答是'不客气'（Bú kèqi）。两者语用情境不可混淆。"
+              "explanation": "没关系 (méi guānxi) = that's OK. Don't mix it up with 不客气 (you're welcome), the answer to 谢谢."
             },
             {
               "id": "zh-u1-l1-q7",
               "type": "audio_listen",
-              "prompt": "听语音：说话人在道别时表达的具体时间约定是什么？",
+              "prompt": "Listen. When will they meet again?",
               "phrase": "再见，明天见！",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "明天再相见 (See you tomorrow)",
-                "下周再相见 (See you next week)",
-                "今晚再相见 (See you tonight)",
-                "一会儿再相见 (See you in a bit)"
+                "Tomorrow",
+                "Next week",
+                "Tonight",
+                "In a little while"
               ],
-              "correctAnswer": "明天再相见 (See you tomorrow)",
+              "correctAnswer": "Tomorrow",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "语音中的'明天见'（Míngtiān jiàn）明确约定了次日相见。"
+              "explanation": "明天见 (míngtiān jiàn) = see you tomorrow. Also: 一会儿见 (see you soon), 下周见 (see you next week)."
             },
             {
               "id": "zh-u1-l1-q8",
               "type": "multiple_choice",
-              "prompt": "当'不 (bù)'后面紧跟第四声（去声）字时，如'不客气'或'不是'，'不'字的读音会发生什么变调？",
+              "prompt": "How is 不 (bù) pronounced before a fourth-tone word, as in 不客气 or 不是?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "变为第二声（升调），读作 'bú'",
-                "变为第一声（平调），读作 'bū'",
-                "变为第三声，读作 'bǔ'",
-                "保持第四声原调不变"
+                "It becomes rising: 'bú'",
+                "It becomes flat: 'bū'",
+                "It becomes dipping: 'bǔ'",
+                "It stays falling: 'bù'"
               ],
-              "correctAnswer": "变为第二声（升调），读作 'bú'",
+              "correctAnswer": "It becomes rising: 'bú'",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "根据'不'字变调规则：'不'单字读第四声(bù)，在第一、二、三声字前仍读第四声，但在第四声字前必须变为第二声(bú)，例如'bú shì'（不是）、'bú kèqi'（不客气）。"
+              "explanation": "不 is normally bù, but before another fourth tone it changes to bú: bú shì (不是), bú kèqi (不客气)."
             }
           ]
         },
         {
           "id": "zh-u1-l2",
           "title": "Lesson 1.2: 数字、日期与时间表达 (Numbers, Dates & Time Expressions)",
-          "description": "掌握汉字基数词1–100、大写数字认识、年月日、星期表达以及钟点几点几分的表达规则。",
+          "description": "Numbers 1–100, dates (year → month → day), days of the week and telling the time.",
           "xp": 25,
           "questions": [
             {
               "id": "zh-u1-l2-q1",
               "type": "multiple_choice",
-              "prompt": "在中文中，表达日期时间的顺序原则与西方语言有何核心不同？",
+              "prompt": "In what order do you say a date and time in Chinese?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "中文遵循'从大到小'的层级结构：年 → 月 → 日/号 → 星期 → 上午/下午 → 点 → 分",
-                "中文遵循'从小到大'的层级结构：分 → 点 → 日 → 月 → 年",
-                "中文必须将星期放在年份之前",
-                "中文没有固定的时间词排列顺序"
+                "From biggest to smallest: year → month → day → time",
+                "From smallest to biggest: minute → hour → day → month → year",
+                "Day → month → year → time, as in British English",
+                "There is no fixed order"
               ],
-              "correctAnswer": "中文遵循'从大到小'的层级结构：年 → 月 → 日/号 → 星期 → 上午/下午 → 点 → 分",
+              "correctAnswer": "From biggest to smallest: year → month → day → time",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "汉语的时空认知思维遵循'整体到局部、从大到小'的层级原则：例如'2026年10月19日星期一上午九点三十分'。"
+              "explanation": "2026年10月19日上午九点 = 19 October 2026, 9 am. Chinese always goes from the largest unit to the smallest."
             },
             {
               "id": "zh-u1-l2-q2",
               "type": "fill_blank",
-              "prompt": "",
+              "prompt": "一刻 is a quarter of an hour. Which hour makes 8:45?",
               "phrase": "",
-              "sentence": "请问现在是 ___ 点三刻？也就是八点四十五分。",
+              "sentence": "现在是 ___ 点三刻。",
               "missingWord": "八",
               "options": [
                 "八",
-                "十",
+                "九",
                 "七",
                 "六"
               ],
@@ -2228,30 +2234,40 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "中文中'一刻'代表15分钟，'三刻'代表45分钟。'八点三刻'即8:45。"
+              "explanation": "三刻 = three quarters = 45 minutes, so 八点三刻 = 8:45."
             },
             {
               "id": "zh-u1-l2-q3",
               "type": "scramble",
-              "prompt": "连词成句：将词块组合为'今天星期三，明天是我的生日'：",
+              "prompt": "Put the words in order: 'Today is Wednesday; tomorrow is my birthday.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [],
-              "correctAnswer": "今天星期三， 明天是 我的生日。",
+              "correctAnswer": "今天星期三，明天是我的生日。",
               "tokens": [
-                "今天星期三，",
-                "明天是",
-                "我的生日。"
+                "今天",
+                "星期三，",
+                "明天",
+                "是",
+                "我的",
+                "生日。"
               ],
-              "correctTokens": [],
+              "correctTokens": [
+                "今天",
+                "星期三，",
+                "明天",
+                "是",
+                "我的",
+                "生日。"
+              ],
               "pairs": [],
-              "explanation": "中文表述中'今天星期...'属于名词谓语句，语序自然流畅。"
+              "explanation": "Dates and days often need no verb: 今天星期三 = today (is) Wednesday. 我的生日 = my birthday."
             },
             {
               "id": "zh-u1-l2-q4",
               "type": "matching",
-              "prompt": "将下列中文时间表达与对应的英文钟点进行匹配：",
+              "prompt": "Match each time with its meaning:",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -2277,152 +2293,160 @@
                   "english": "12:15 (Quarter past twelve)"
                 }
               ],
-              "explanation": ""
+              "explanation": "整 = exactly, 半 = half past, 一刻 = quarter past, 差五分七点 = five (minutes) short of seven, so 6:55."
             },
             {
               "id": "zh-u1-l2-q5",
               "type": "multiple_choice",
-              "prompt": "在表示时间量或钟点时，数字'2'在'___点'前应当使用哪一个字？",
+              "prompt": "Which word for 'two' do you use in '2 o'clock'?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "使用'两' (Liǎng)，说'两点'",
-                "使用'二' (Èr)，说'二点'",
-                "使用'俩' (Liǎ)，说'俩点'",
-                "两者完全随意互换"
+                "两 (liǎng): 两点",
+                "二 (èr): 二点",
+                "俩 (liǎ): 俩点",
+                "Either word, they’re the same"
               ],
-              "correctAnswer": "使用'两' (Liǎng)，说'两点'",
+              "correctAnswer": "两 (liǎng): 两点",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "在量词或计量单位（如'点'、'个'、'块'）前表示基数'二'时，通常规范使用'两'（Liǎng diǎn，两点；liǎng gè，两个）。只有在序数（第二）、号码或算术中才使用'二'。"
+              "explanation": "两 is used before measure words and 点: 两点, 两个人. 二 is used in counting, phone numbers and ordinals (第二)."
             },
             {
               "id": "zh-u1-l2-q6",
               "type": "fill_blank",
-              "prompt": "",
+              "prompt": "Today is 19 October. What was yesterday?",
               "phrase": "",
-              "sentence": "今天是十月十九号，那么昨天是十月 ___ 号。",
+              "sentence": "今天是十月十九号，昨天是十月 ___ 号。",
               "missingWord": "十八",
               "options": [
                 "十八",
                 "二十",
                 "十九",
-                "十七"
+                "九"
               ],
               "correctAnswer": "十八",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "今天(19号)的前一天为昨天(18号)。中文口语中常用'号'表示日期，书面语常用'日'。"
+              "explanation": "昨天 = yesterday, 今天 = today, 明天 = tomorrow. 号 is the spoken word for the date; 日 is used in writing."
             },
             {
               "id": "zh-u1-l2-q7",
               "type": "audio_listen",
-              "prompt": "听语音：双方约定的见面具体时间是什么？",
+              "prompt": "Listen. When are they meeting?",
               "phrase": "我们下午两点半在图书馆见面。",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "下午2:30 (2:30 PM)",
-                "上午2:30 (2:30 AM)",
-                "下午3:30 (3:30 PM)",
-                "中午12:00 (12:00 PM)"
+                "2:30 pm",
+                "2:30 am",
+                "3:30 pm",
+                "12:30 pm"
               ],
-              "correctAnswer": "下午2:30 (2:30 PM)",
+              "correctAnswer": "2:30 pm",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "语音中的'下午两点半'即 2:30 PM。"
+              "explanation": "下午两点半 = 2:30 pm. 上午 = morning, 中午 = noon, 下午 = afternoon."
             },
             {
               "id": "zh-u1-l2-q8",
               "type": "multiple_choice",
-              "prompt": "在中文星期体系中，从'星期一'到'星期六'都以数字命名，那么'Sunday'在汉语中最规范的对应词是什么？",
+              "prompt": "Monday to Saturday are 星期一 to 星期六. What is Sunday?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "星期天 或 星期日 (不使用'星期七')",
-                "星期七 (按数字顺序类推)",
-                "礼拜七",
-                "周七"
+                "星期天 or 星期日",
+                "星期七",
+                "星期零",
+                "周末"
               ],
-              "correctAnswer": "星期天 或 星期日 (不使用'星期七')",
+              "correctAnswer": "星期天 or 星期日",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "现代汉语星期表达不使用'星期七'，而统一使用'星期天'（口语常用）或'星期日'（正式书面语）。同理，'周日'、'礼拜天'亦然。"
+              "explanation": "Sunday is 星期天 (spoken) or 星期日 (written). There is no 星期七. 周末 means the weekend."
             }
           ]
         },
         {
           "id": "zh-u1-l3",
           "title": "Lesson 1.3: 自我介绍、国籍与家庭 (Self-Introduction, Nationality & Family)",
-          "description": "掌握判断动词'是'、国籍表达（国家+人）、家庭成员称谓及量词'口'和'个'的正确用法。",
+          "description": "Saying who you are with 是, nationality (country + 人), family members and the measure word 口.",
           "xp": 25,
           "questions": [
             {
               "id": "zh-u1-l3-q1",
               "type": "multiple_choice",
-              "prompt": "表达'我是中国人 / 我是美国人'时，动词'是'构成的句型在汉语语法中称为什么？",
+              "prompt": "Which sentence uses 是 to say what someone is?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "判断句（主语 + 是 + 宾语）",
-                "存现句",
-                "连动句",
-                "兼语句"
+                "我是美国人。",
+                "我在美国。",
+                "我有美国朋友。",
+                "我去美国。"
               ],
-              "correctAnswer": "判断句（主语 + 是 + 宾语）",
+              "correctAnswer": "我是美国人。",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "动词'是'连接主语和名词性成分，表明主语的身份、属性或类别，构成典型的汉语判断句。"
+              "explanation": "是 (shì) links two nouns: 我是美国人 = I am American. 在 = to be at a place; 有 = to have; 去 = to go."
             },
             {
               "id": "zh-u1-l3-q2",
               "type": "fill_blank",
-              "prompt": "",
+              "prompt": "Which measure word counts the people in a family?",
               "phrase": "",
-              "sentence": "我家有五 ___ 人：爸爸、妈妈、哥哥、姐姐和我。",
+              "sentence": "我家有五 ___ 人。",
               "missingWord": "口",
               "options": [
                 "口",
-                "个",
                 "只",
-                "位"
+                "张",
+                "本"
               ],
               "correctAnswer": "口",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "在计算家庭全体人口总数时，传统规范专属量词为'口'（如'我家有五口人'）。"
+              "explanation": "我家有五口人 = there are five people in my family. 口 (mouth) is used only for counting family members; 个 is the general measure word."
             },
             {
               "id": "zh-u1-l3-q3",
               "type": "scramble",
-              "prompt": "连词成句：将词语排列成'她是我们的中文老师'：",
+              "prompt": "Put the words in order: 'She is our Chinese teacher.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [],
-              "correctAnswer": "她是 我们的 中文老师。",
+              "correctAnswer": "她是我们的中文老师。",
               "tokens": [
-                "她是",
+                "她",
+                "是",
                 "我们的",
-                "中文老师。"
+                "中文",
+                "老师。"
               ],
-              "correctTokens": [],
+              "correctTokens": [
+                "她",
+                "是",
+                "我们的",
+                "中文",
+                "老师。"
+              ],
               "pairs": [],
-              "explanation": "标准判断句结构：主语 (她) + 是 + 定语 (我们的) + 宾语中心语 (中文老师)。"
+              "explanation": "Subject + 是 + description: 她是我们的中文老师."
             },
             {
               "id": "zh-u1-l3-q4",
               "type": "matching",
-              "prompt": "将家庭成员亲属称谓与对应的拼音和身份进行匹配：",
+              "prompt": "Match each pair of family words with its meaning:",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -2448,33 +2472,33 @@
                   "english": "Paternal Grandfather / Grandmother"
                 }
               ],
-              "explanation": ""
+              "explanation": "Chinese has separate words for older and younger siblings: 哥哥 (older brother), 弟弟 (younger brother), 姐姐 (older sister), 妹妹 (younger sister)."
             },
             {
               "id": "zh-u1-l3-q5",
               "type": "multiple_choice",
-              "prompt": "在询问对方国籍时，最规范自然的提问方式是哪一句？",
+              "prompt": "How do you ask 'What nationality are you?'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "你是哪国人？ (Nǐ shì nǎ guó rén?)",
-                "你是谁的人？ (Nǐ shì shéi de rén?)",
-                "你的国家怎么走？ (Nǐ de guójiā zěnme zǒu?)",
-                "你在哪国工作吗？ (Nǐ zài nǎ guó gōngzuò ma?)"
+                "你是哪国人？",
+                "你是谁？",
+                "你住在哪儿？",
+                "你会说中文吗？"
               ],
-              "correctAnswer": "你是哪国人？ (Nǐ shì nǎ guó rén?)",
+              "correctAnswer": "你是哪国人？",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'你是哪国人？' 是询问他人国籍或国籍归属的经典标准疑问句。"
+              "explanation": "哪国人 = which-country person. Answer with country + 人: 我是英国人 (I am British)."
             },
             {
               "id": "zh-u1-l3-q6",
               "type": "fill_blank",
-              "prompt": "",
+              "prompt": "Choose the word that completes the sentence.",
               "phrase": "",
-              "sentence": "我不是学生，我 ___ 一名医生。",
+              "sentence": "我不是学生，我 ___ 医生。",
               "missingWord": "是",
               "options": [
                 "是",
@@ -2486,114 +2510,120 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "否定用'不是'，肯定承接用'是'表示职业身份归属。"
+              "explanation": "我不是学生，我是医生 = I am not a student, I am a doctor. The negative of 是 is 不是."
             },
             {
               "id": "zh-u1-l3-q7",
               "type": "audio_listen",
-              "prompt": "听语音：说话人所介绍的家庭成员是什么职业？",
+              "prompt": "Listen. What is the speaker's brother's job?",
               "phrase": "这是我哥哥，他是一名大学教授。",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "大学教授 (University Professor)",
-                "中学生 (High School Student)",
-                "医院医生 (Hospital Doctor)",
-                "公司经理 (Company Manager)"
+                "University professor",
+                "Secondary-school teacher",
+                "Hospital doctor",
+                "University student"
               ],
-              "correctAnswer": "大学教授 (University Professor)",
+              "correctAnswer": "University professor",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "语音中的关键词为'大学教授' (Dàxué jiàoshòu)。"
+              "explanation": "大学教授 (dàxué jiàoshòu) = university professor. 大学生 would be a university student."
             },
             {
               "id": "zh-u1-l3-q8",
               "type": "multiple_choice",
-              "prompt": "汉语中表达所属关系的结构助词'的'（如'我的书'、'学校的图书馆'）在何种情况下可以习惯性省略？",
+              "prompt": "When can you leave out 的 ('s / of)?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "当修饰关系极亲密的家庭成员或固定所属单位时（如'我妈妈'、'我学校'）",
-                "在任何情况下都必须严格写出，绝对不可省略",
-                "只有在主语是复数时才可以省略",
-                "只有在形容词修饰名词时才可以省略"
+                "Before close family and your own group: 我妈妈, 我们学校",
+                "Never: 的 is always required",
+                "Only with plural subjects",
+                "Only after adjectives"
               ],
-              "correctAnswer": "当修饰关系极亲密的家庭成员或固定所属单位时（如'我妈妈'、'我学校'）",
+              "correctAnswer": "Before close family and your own group: 我妈妈, 我们学校",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "在人称代词后接紧密亲属称谓（我爸爸、我弟弟）或关系密切的所属单位（我班、我校）时，'的'常可省略，语言显得更加紧凑亲昵。"
+              "explanation": "的 shows possession (我的书 = my book), but with family members and close groups it is usually dropped: 我妈妈 (my mum)."
             }
           ]
         },
         {
           "id": "zh-u1-l4",
           "title": "Lesson 1.4: 疑问句型系统与基础语序 (Question Particle Systems & SVO)",
-          "description": "掌握汉语是非问句（吗）、省略回问句（呢）、特指疑问词（什么、谁、哪儿、怎么）及基本语序规律。",
+          "description": "Questions with 吗 and 呢, question words (什么, 谁, 哪儿, 怎么) and the A-not-A question.",
           "xp": 25,
           "questions": [
             {
               "id": "zh-u1-l4-q1",
               "type": "multiple_choice",
-              "prompt": "在将肯定陈述句转换为是非疑问句时，最常用的语法手段是什么？",
+              "prompt": "How do you turn a statement into a yes/no question?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "在陈述句句末直接加上疑问语气助词'吗'，语序完全保持不变",
-                "将动词和主语的位置进行倒装颠倒",
-                "必须在句首加上助动词'Do'或'Does'",
-                "将句子最后一个音节变为升调即可，不能加任何字"
+                "Add 吗 at the end; keep the word order",
+                "Swap the subject and the verb",
+                "Put 什么 at the start",
+                "Add 呢 at the end"
               ],
-              "correctAnswer": "在陈述句句末直接加上疑问语气助词'吗'，语序完全保持不变",
+              "correctAnswer": "Add 吗 at the end; keep the word order",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "汉语是非疑问句最大的特点是语序不颠倒：在陈述句（'你是老师'）末尾直接附加上助词'吗'（'你是老师吗？'）即可。"
+              "explanation": "你是老师 (you are a teacher) → 你是老师吗？ (are you a teacher?). The word order never changes."
             },
             {
               "id": "zh-u1-l4-q2",
               "type": "fill_blank",
-              "prompt": "",
+              "prompt": "Choose the word for 'And you?'",
               "phrase": "",
-              "sentence": "我喝茶，你 ___？我也喝茶。",
+              "sentence": "我喝茶，你 ___？",
               "missingWord": "呢",
               "options": [
                 "呢",
                 "吗",
                 "吧",
-                "啊"
+                "的"
               ],
               "correctAnswer": "呢",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "语气助词'呢'用于承接上文的省略问句（相当于'And you? / What about you?'）。"
+              "explanation": "呢 asks 'and you?' about the same topic: 我喝茶，你呢？ = I'm having tea, and you?"
             },
             {
               "id": "zh-u1-l4-q3",
               "type": "scramble",
-              "prompt": "连词成句：将词语排列成'请问洗手间在哪儿？'的标准问路句：",
+              "prompt": "Put the words in order: 'Excuse me, where is the toilet?'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [],
-              "correctAnswer": "请问 洗手间 在哪儿？",
+              "correctAnswer": "请问，洗手间在哪儿？",
               "tokens": [
-                "请问",
+                "请问，",
                 "洗手间",
-                "在哪儿？"
+                "在",
+                "哪儿？"
               ],
-              "correctTokens": [],
+              "correctTokens": [
+                "请问，",
+                "洗手间",
+                "在",
+                "哪儿？"
+              ],
               "pairs": [],
-              "explanation": "'请问'（Excuse me）常置于句首，后跟主语（洗手间）和疑问处所谓语（在哪儿）。"
+              "explanation": "请问 (excuse me) + place + 在哪儿 (is where). Question words stay where the answer would go."
             },
             {
               "id": "zh-u1-l4-q4",
               "type": "matching",
-              "prompt": "将下列疑问代词与对应的疑问范畴进行匹配：",
+              "prompt": "Match each question word with its meaning:",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -2619,33 +2649,33 @@
                   "english": "How / In what way (Manner)"
                 }
               ],
-              "explanation": ""
+              "explanation": "Learn these four first: 什么 (what), 谁 (who), 哪儿 (where), 怎么 (how)."
             },
             {
               "id": "zh-u1-l4-q5",
               "type": "multiple_choice",
-              "prompt": "下列哪一个句子是正确的正反疑问句（A-not-A）结构？",
+              "prompt": "Which is a correct A-not-A question?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [
                 "你今天去不去图书馆？",
                 "你今天去图书馆吗去？",
-                "你去不去吗图书馆？",
-                "你是不是去图书馆吗？"
+                "你去不去图书馆吗？",
+                "你今天去图书馆不？吗"
               ],
               "correctAnswer": "你今天去不去图书馆？",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "正反疑问句将动词/形容词的肯定形式与否定形式并列（'去不去'、'好不好'）。注意：正反疑问句句尾绝对不能再加'吗'！"
+              "explanation": "Put the verb, then 不, then the verb again: 去不去 (go or not go). Don't add 吗; the question is already there."
             },
             {
               "id": "zh-u1-l4-q6",
               "type": "fill_blank",
-              "prompt": "",
+              "prompt": "Choose the word that completes the sentence.",
               "phrase": "",
-              "sentence": "请问这本书 ___ 谁的书？是王老师的。",
+              "sentence": "这本书 ___ 谁的？",
               "missingWord": "是",
               "options": [
                 "是",
@@ -2657,45 +2687,45 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'是谁的书'构成判断疑问句，询问所属关系。"
+              "explanation": "这本书是谁的？ = Whose book is this? Answer: 是王老师的 (it’s Teacher Wang’s)."
             },
             {
               "id": "zh-u1-l4-q7",
               "type": "audio_listen",
-              "prompt": "听语音：说话人在询问什么爱好倾向？",
+              "prompt": "Listen. What is the question?",
               "phrase": "你喜欢吃中国菜吗？",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "是否喜欢吃中国菜 (Whether you like Chinese food)",
-                "是否会做中国菜 (Whether you know how to cook Chinese food)",
-                "什么时候吃中国菜 (When to eat Chinese food)",
-                "今天想去哪里吃晚饭 (Where to eat dinner today)"
+                "Do you like Chinese food?",
+                "Can you cook Chinese food?",
+                "When shall we eat Chinese food?",
+                "Where shall we have dinner?"
               ],
-              "correctAnswer": "是否喜欢吃中国菜 (Whether you like Chinese food)",
+              "correctAnswer": "Do you like Chinese food?",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "语音核心为'喜欢吃中国菜吗' (Xǐhuan chī Zhōngguó cài ma)。"
+              "explanation": "你喜欢吃中国菜吗？ = Do you like (eating) Chinese food? 喜欢 = to like."
             },
             {
               "id": "zh-u1-l4-q8",
               "type": "multiple_choice",
-              "prompt": "在汉语特指疑问句中，疑问词（如'什么'、'谁'、'哪儿'）在句中的位置遵循什么法则？",
+              "prompt": "Where does a question word go in a Chinese question?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "'疑问词位置保留'原则：疑问词直接放在所询问成分在陈述句中的对应位置，不提前倒装",
-                "疑问词必须一律提前移动到整个句子的最前面",
-                "疑问词必须置于主语之后、动词之前",
-                "疑问词必须置于句末"
+                "In the same place as the answer would be",
+                "Always at the start of the sentence",
+                "Always at the end of the sentence",
+                "Always straight after the subject"
               ],
-              "correctAnswer": "'疑问词位置保留'原则：疑问词直接放在所询问成分在陈述句中的对应位置，不提前倒装",
+              "correctAnswer": "In the same place as the answer would be",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "与印欧语不同，汉语是'疑问词原位语言'（wh-in-situ）：问什么就替换什么位置。例如：'你买苹果' → '你买什么？'（宾语位置原封不动）。"
+              "explanation": "你买苹果 (you buy apples) → 你买什么？ (you buy what?). Unlike English, the question word does not move to the front."
             }
           ]
         }
@@ -2706,41 +2736,41 @@
       "unitNumber": 2,
       "level": "GF 0025-2021 初等二级 / HSK 2",
       "title": "Unit 2: Socializing, Public Logistics & Daily Life (社交生活、公共出行与消费)",
-      "subtitle": "问路与交通方式、购物量词与议价、餐厅点餐与饮食文化、能愿动词（想/会/能）与状语语序（主语+时间+地点+动词）。",
+      "subtitle": "Directions and transport, shopping and measure words, ordering food, and the basic word order of a Chinese sentence.",
       "icon": "Compass",
       "color": "#f97316",
       "lessons": [
         {
           "id": "zh-u2-l1",
           "title": "Lesson 2.1: 问路与城市交通出行 (Asking Directions & Urban Transit)",
-          "description": "掌握方位词（前/后/左/右/旁/对过）、'离...远/近'句型、'往...拐'与乘坐地铁公共汽车表达法。",
+          "description": "Directions (left, right, opposite), 离 for distance, 往…拐 for turns, and taking the metro or bus.",
           "xp": 25,
           "questions": [
             {
               "id": "zh-u2-l1-q1",
               "type": "multiple_choice",
-              "prompt": "在中文中，表示空间距离的距离句型'A 离 B 很远/很近'中，介词'离'的核心作用是什么？",
+              "prompt": "What does 离 do in 我家离公司很近 (My home is close to the office)?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "引出衡量空间或时间距离的参照点基准 (Distance benchmark)",
-                "表示离开或者出发的动作",
-                "表示朝向某个方向前进",
-                "表示终点目的地"
+                "It marks the place you measure the distance from",
+                "It means 'to leave'",
+                "It means 'towards'",
+                "It marks the destination"
               ],
-              "correctAnswer": "引出衡量空间或时间距离的参照点基准 (Distance benchmark)",
+              "correctAnswer": "It marks the place you measure the distance from",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "介词'离'用于引出距离衡量的基准点，公式：A + 离 + B + (很)远/近。例如：'我家离公司很近'。"
+              "explanation": "A 离 B 很远/很近 = A is far from / close to B. 学校离这儿不远 = the school isn’t far from here."
             },
             {
               "id": "zh-u2-l1-q2",
               "type": "fill_blank",
-              "prompt": "",
+              "prompt": "Choose the verb for 'turn'.",
               "phrase": "",
-              "sentence": "从这里一直往前走，到了红绿灯往右 ___ 就到了。",
+              "sentence": "一直往前走，到了红绿灯往右 ___。",
               "missingWord": "拐",
               "options": [
                 "拐",
@@ -2752,30 +2782,40 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "表示转弯时，北方口语及标准语常用'拐'（guǎi，如往左拐、往右拐），南方常用'转'（zhuǎn）。"
+              "explanation": "往右拐 = turn right, 往左拐 = turn left. In the south of China people also say 转 (zhuǎn)."
             },
             {
               "id": "zh-u2-l1-q3",
               "type": "scramble",
-              "prompt": "连词成句：将词语排列成'我每天坐地铁去上班'：",
+              "prompt": "Put the words in order: 'I take the metro to work every day.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [],
-              "correctAnswer": "我每天 坐地铁 去上班。",
+              "correctAnswer": "我每天坐地铁去上班。",
               "tokens": [
-                "我每天",
-                "坐地铁",
-                "去上班。"
+                "我",
+                "每天",
+                "坐",
+                "地铁",
+                "去",
+                "上班。"
               ],
-              "correctTokens": [],
+              "correctTokens": [
+                "我",
+                "每天",
+                "坐",
+                "地铁",
+                "去",
+                "上班。"
+              ],
               "pairs": [],
-              "explanation": "典型的连动句结构：主语 + 时间状语 + 动作一(交通方式:坐地铁) + 动作二(目的:去上班)。"
+              "explanation": "Subject + time + how (坐地铁) + where to (去上班). The time word comes before the verbs."
             },
             {
               "id": "zh-u2-l1-q4",
               "type": "matching",
-              "prompt": "将城市交通方式与对应的中文表达进行匹配：",
+              "prompt": "Match each way of travelling with its meaning:",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -2801,33 +2841,33 @@
                   "english": "Ride a bicycle"
                 }
               ],
-              "explanation": ""
+              "explanation": "坐 (sit) is used for metro, bus, train and plane. 骑 (ride astride) is for bikes. 打车 = to take a taxi."
             },
             {
               "id": "zh-u2-l1-q5",
               "type": "multiple_choice",
-              "prompt": "在指路表达中，'向/往'引导方向状语，下列哪一个搭配完全符合规范？",
+              "prompt": "Which is the correct way to say 'Go straight, then turn left'?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "向前走，往左拐 (Walk forward, turn left)",
-                "走前向，拐往左",
-                "往前向走，向拐左",
-                "在前走，在左拐"
+                "往前走，往左拐。",
+                "走前往，拐左往。",
+                "前走往，左拐往。",
+                "在前走，在左拐。"
               ],
-              "correctAnswer": "向前走，往左拐 (Walk forward, turn left)",
+              "correctAnswer": "往前走，往左拐。",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'往/向 + 方向方位词 + 动词'是固定成套的方向动向结构（如'往前走'、'往东开'、'向左拐'）。"
+              "explanation": "往 + direction + verb: 往前走 (walk forward), 往左拐 (turn left)."
             },
             {
               "id": "zh-u2-l1-q6",
               "type": "fill_blank",
-              "prompt": "",
+              "prompt": "Choose 'opposite (across the road)'.",
               "phrase": "",
-              "sentence": "地铁站就在中国银行的 ___，中间隔着一条马路。",
+              "sentence": "地铁站在中国银行的 ___。",
               "missingWord": "对面",
               "options": [
                 "对面",
@@ -2839,79 +2879,79 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "中间隔着马路、正对相望的方位词是'对面' (Duìmiàn)。"
+              "explanation": "对面 = opposite. 上面 = on top, 里面 = inside, 下面 = below."
             },
             {
               "id": "zh-u2-l1-q7",
               "type": "audio_listen",
-              "prompt": "听语音：提问者正在向路人咨询什么信息？",
+              "prompt": "Listen. What does the person want to know?",
               "phrase": "请问，去高铁站坐几号线地铁？",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "去高铁站的地铁线路号 (Subway line number to High-Speed Rail Station)",
-                "高铁票的价格 (High-speed train ticket price)",
-                "高铁还有几分钟开车 (Departure time of train)",
-                "高铁站的行李寄存处 (Luggage storage at the station)"
+                "Which metro line goes to the high-speed rail station",
+                "How much a train ticket costs",
+                "When the next train leaves",
+                "Where to leave luggage at the station"
               ],
-              "correctAnswer": "去高铁站的地铁线路号 (Subway line number to High-Speed Rail Station)",
+              "correctAnswer": "Which metro line goes to the high-speed rail station",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "提问核心为'坐几号线地铁'（Which subway line to take）。"
+              "explanation": "去高铁站坐几号线？ = Which (number) line do I take to the high-speed rail station?"
             },
             {
               "id": "zh-u2-l1-q8",
               "type": "multiple_choice",
-              "prompt": "关于介词'从'与'到'构成的起点终点结构'从 A 到 B'，下列描述哪一项是正确的？",
+              "prompt": "What can 从…到… (from… to…) describe?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "既可以表示空间起止点，也可以表示时间起止点",
-                "只能用于表示空间距离，不能用于时间",
-                "只能用于表示时间段，不能用于地理空间",
-                "'从'必须放在动词后面"
+                "Both places and times: 从北京到上海, 从八点到十二点",
+                "Only places",
+                "Only times",
+                "Only prices"
               ],
-              "correctAnswer": "既可以表示空间起止点，也可以表示时间起止点",
+              "correctAnswer": "Both places and times: 从北京到上海, 从八点到十二点",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'从...到...'是极具通适性的起止框架：既可表空间（'从北京到上海'），也可表时间（'从八点到十二点'）。"
+              "explanation": "从 = from, 到 = to. It works for distance and for time."
             }
           ]
         },
         {
           "id": "zh-u2-l2",
           "title": "Lesson 2.2: 购物消费与量词搭配体系 (Shopping, Currency & Measure Words)",
-          "description": "掌握人民币货币单位（元/块、角/毛、分）、常用量词系统（个、件、条、本、张、杯、瓶）与询价还价技巧。",
+          "description": "Money (块 and 毛), common measure words (个, 件, 条, 本, 张, 瓶) and asking the price.",
           "xp": 25,
           "questions": [
             {
               "id": "zh-u2-l2-q1",
               "type": "multiple_choice",
-              "prompt": "在中国日常口语消费中，人民币的基本货币单位'元'和'角'最通俗普遍的口语称呼是什么？",
+              "prompt": "In everyday speech, what are 元 and 角 called?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "元称作'块' (Kuài)，角称作'毛' (Máo)",
-                "元称作'文'，角称作'分'",
-                "元称作'斤'，角称作'两'",
-                "直接称作'金'和'银'"
+                "元 is 块 (kuài) and 角 is 毛 (máo)",
+                "元 is 毛 and 角 is 块",
+                "元 is 分 and 角 is 毛",
+                "They have no other names"
               ],
-              "correctAnswer": "元称作'块' (Kuài)，角称作'毛' (Máo)",
+              "correctAnswer": "元 is 块 (kuài) and 角 is 毛 (máo)",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "人民币书面语为'元、角、分'，但在民间日常口语交易中普遍使用'块、毛、分'（如'五块五毛'即5.50元）。"
+              "explanation": "Prices are written 元/角/分 but said 块/毛: 五块五 = ¥5.50."
             },
             {
               "id": "zh-u2-l2-q2",
               "type": "fill_blank",
-              "prompt": "",
+              "prompt": "Choose the measure word for a bottle of green tea.",
               "phrase": "",
-              "sentence": "服务员，请给我拿一 ___ 绿茶，谢谢。",
+              "sentence": "请给我一 ___ 绿茶。",
               "missingWord": "瓶",
               "options": [
                 "瓶",
@@ -2923,30 +2963,44 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "瓶装液体饮料应选用容器量词'瓶'（Píng，如一瓶水、一瓶绿茶）或'杯'（Bēi，一杯茶）。"
+              "explanation": "瓶 = bottle: 一瓶水. Also 杯 = cup/glass: 一杯茶."
             },
             {
               "id": "zh-u2-l2-q3",
               "type": "scramble",
-              "prompt": "连词成句：将词语排列成'这件衣服有点儿贵，能便宜一点儿吗？'：",
+              "prompt": "Put the words in order: 'These clothes are a bit expensive; can you make it cheaper?'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [],
-              "correctAnswer": "这件衣服有点儿贵， 能便宜 一点儿吗？",
+              "correctAnswer": "这件衣服有点儿贵，能便宜一点儿吗？",
               "tokens": [
-                "这件衣服有点儿贵，",
-                "能便宜",
-                "一点儿吗？"
+                "这件",
+                "衣服",
+                "有点儿",
+                "贵，",
+                "能",
+                "便宜",
+                "一点儿",
+                "吗？"
               ],
-              "correctTokens": [],
+              "correctTokens": [
+                "这件",
+                "衣服",
+                "有点儿",
+                "贵，",
+                "能",
+                "便宜",
+                "一点儿",
+                "吗？"
+              ],
               "pairs": [],
-              "explanation": "口语还价经典句型：'有点儿 + 形容词'表示不顺心或略微过分；'形容词 + 一点儿'表示期望的改变幅度。"
+              "explanation": "有点儿 + adjective = a bit too… (a complaint). Adjective + 一点儿 = a bit more… (what you want)."
             },
             {
               "id": "zh-u2-l2-q4",
               "type": "matching",
-              "prompt": "将下列汉语量词与对应的名词搭配进行匹配：",
+              "prompt": "Match each measure word with what it counts:",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -2972,33 +3026,33 @@
                   "english": "Flat surface items (paper, tickets, tables)"
                 }
               ],
-              "explanation": ""
+              "explanation": "Measure words group things by shape: 件 (tops, coats), 条 (long thin things), 本 (books), 张 (flat things)."
             },
             {
               "id": "zh-u2-l2-q5",
               "type": "multiple_choice",
-              "prompt": "关于'有点儿'与'一点儿'的语法分布位置与情感色彩，下列哪项分析是绝对精准的？",
+              "prompt": "Which sentence uses 有点儿 and 一点儿 correctly?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "'有点儿'放在形容词前，通常带有不合意或负面语气（有点儿冷）；'一点儿'放在形容词后或名词前，表示少量（便宜一点儿 / 喝一点儿水）",
-                "'有点儿'放在形容词后，'一点儿'放在形容词前",
-                "两者语法位置完全相同，可以任意互换",
-                "'有点儿'只能修饰褒义形容词，'一点儿'只能修饰贬义形容词"
+                "这个有点儿贵，便宜一点儿吧。",
+                "这个贵有点儿，一点儿便宜吧。",
+                "这个一点儿贵，有点儿便宜吧。",
+                "这个有点儿贵，一点儿便宜吧。"
               ],
-              "correctAnswer": "'有点儿'放在形容词前，通常带有不合意或负面语气（有点儿冷）；'一点儿'放在形容词后或名词前，表示少量（便宜一点儿 / 喝一点儿水）",
+              "correctAnswer": "这个有点儿贵，便宜一点儿吧。",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "这是CLEC与HSK考试高频必考点：'有点儿 + Adj'（常表不如意，如'有点儿累'、'有点儿贵'）；'Adj + 一点儿'（表比较幅度，如'快一点儿'、'大一点儿'）。"
+              "explanation": "有点儿 goes before the adjective and sounds negative (有点儿贵 = a bit pricey). 一点儿 goes after it (便宜一点儿 = a bit cheaper)."
             },
             {
               "id": "zh-u2-l2-q6",
               "type": "fill_blank",
-              "prompt": "",
+              "prompt": "Choose 'how much'.",
               "phrase": "",
-              "sentence": "这本书一共 ___ 钱？五十八块钱。",
+              "sentence": "这本书一共 ___ 钱？",
               "missingWord": "多少",
               "options": [
                 "多少",
@@ -3010,114 +3064,126 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "询问价格固定句型：'一共多少钱？'或'这个怎么卖？'。"
+              "explanation": "多少钱？ = How much is it? 几 is for small numbers you expect to be under 10."
             },
             {
               "id": "zh-u2-l2-q7",
               "type": "audio_listen",
-              "prompt": "听语音：顾客在结账时询问什么现代支付方式？",
+              "prompt": "Listen. What does the customer ask?",
               "phrase": "老板，请问可以用微信或者支付宝付款吗？",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "移动支付方式（微信支付或支付宝）",
-                "只使用现金钞票付款",
-                "刷国际信用卡",
-                "是否可以下个月再付款"
+                "If they can pay with WeChat Pay or Alipay",
+                "If they can pay in cash",
+                "If they can pay by credit card",
+                "If they can pay next month"
               ],
-              "correctAnswer": "移动支付方式（微信支付或支付宝）",
+              "correctAnswer": "If they can pay with WeChat Pay or Alipay",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "语音中的'微信' (WeChat Pay) 与'支付宝' (Alipay) 是当代中国最核心的移动数字支付方式。"
+              "explanation": "微信 (WeChat) and 支付宝 (Alipay) are the most common ways to pay in China."
             },
             {
               "id": "zh-u2-l2-q8",
               "type": "multiple_choice",
-              "prompt": "在汉语数词与名词之间，量词（Measure Word / Classifier）的出现规律是什么？",
+              "prompt": "When do you need a measure word?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "数词或指示代词修饰名词时，中间通常必须使用相应的量词（如'一个人'、'这本书'）",
-                "量词是可有可无的修饰成分，日常说话通常省略",
-                "只有表示大数量时才用量词，数字1到10不用量词",
-                "名词自身可以充当量词，所以不需要额外的字"
+                "Between a number (or 这/那) and a noun: 一个人, 这本书",
+                "Only for large numbers",
+                "Only in written Chinese",
+                "Never: it is optional"
               ],
-              "correctAnswer": "数词或指示代词修饰名词时，中间通常必须使用相应的量词（如'一个人'、'这本书'）",
+              "correctAnswer": "Between a number (or 这/那) and a noun: 一个人, 这本书",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "汉语属于量词丰富型语言。'数词/指示代词 + 量词 + 名词'是现代汉语强制性的语法形态特征（如'三只猫'、'那张票'）。"
+              "explanation": "Number/this/that + measure word + noun: 三只猫 (three cats), 那张票 (that ticket). If unsure, 个 is the general one."
             }
           ]
         },
         {
           "id": "zh-u2-l3",
           "title": "Lesson 2.3: 餐厅点餐与饮食文化 (Dining Out, Menu Ordering & Culture)",
-          "description": "掌握餐厅点菜词汇、口味倾向（酸甜苦辣咸）、饮食禁忌表达与结账买单的文化礼仪。",
+          "description": "Ordering with 来, the five flavours, saying what you can’t eat, and paying the bill.",
           "xp": 25,
           "questions": [
             {
               "id": "zh-u2-l3-q1",
               "type": "multiple_choice",
-              "prompt": "在餐厅点菜时，向服务员表达'我们需要一份宫保鸡丁和一碗米饭'，最地道得体的动词通常使用哪一个？",
+              "prompt": "Which verb do people use to order dishes, as in '___ 一份宫保鸡丁'?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "使用动词'来' (Lái)，说：'来一份宫保鸡丁，来一碗米饭'",
-                "使用动词'做' (Zuò)，说：'做一份宫保鸡丁'",
-                "使用动词'去' (Qù)，说：'去一份宫保鸡丁'",
-                "使用动词'吃' (Chī)，说：'吃一份宫保鸡丁'"
+                "来 (lái)",
+                "做 (zuò)",
+                "去 (qù)",
+                "有 (yǒu)"
               ],
-              "correctAnswer": "使用动词'来' (Lái)，说：'来一份宫保鸡丁，来一碗米饭'",
+              "correctAnswer": "来 (lái)",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "在点餐场景中，动词'来'（Lái）具有广泛的语用替代功能，用于请求服务员呈上菜品，非常地道自然（如'来一壶茶'、'再来两碗饭'）。"
+              "explanation": "来一份… (bring one portion of…) is the natural way to order: 再来两碗米饭 = two more bowls of rice."
             },
             {
               "id": "zh-u2-l3-q2",
               "type": "fill_blank",
-              "prompt": "",
+              "prompt": "Choose 'don't' for a request.",
               "phrase": "",
-              "sentence": "我不习惯吃辣，请师傅做菜时千万 ___ 放辣椒。",
+              "sentence": "我不吃辣，请 ___ 放辣椒。",
               "missingWord": "别",
               "options": [
                 "别",
                 "没",
-                "不",
-                "好"
+                "有",
+                "也"
               ],
               "correctAnswer": "别",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'别'（Bié）表示禁止或祈使性劝阻，'千万别...'是固定高频祈使结构。"
+              "explanation": "别 = don’t (a request or order): 别放辣椒 = don’t add chilli. 没 negates the past."
             },
             {
               "id": "zh-u2-l3-q3",
               "type": "scramble",
-              "prompt": "连词成句：将词语排列成'服务员，请给我们拿一下菜单'：",
+              "prompt": "Put the words in order: 'Waiter, please bring us the menu.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [],
-              "correctAnswer": "服务员， 请给我们 拿一下菜单。",
+              "correctAnswer": "服务员，请给我们拿一下菜单。",
               "tokens": [
                 "服务员，",
-                "请给我们",
-                "拿一下菜单。"
+                "请",
+                "给",
+                "我们",
+                "拿",
+                "一下",
+                "菜单。"
               ],
-              "correctTokens": [],
+              "correctTokens": [
+                "服务员，",
+                "请",
+                "给",
+                "我们",
+                "拿",
+                "一下",
+                "菜单。"
+              ],
               "pairs": [],
-              "explanation": "礼貌求助句式：呼语 + 请 + 给 + 间接宾语 + 动词 + 数量补语 + 直接宾语。"
+              "explanation": "请给我们… = please give us… 一下 softens the request."
             },
             {
               "id": "zh-u2-l3-q4",
               "type": "matching",
-              "prompt": "将中国饮食中的'五味'与对应的味觉感知进行匹配：",
+              "prompt": "Match each flavour with its meaning:",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -3143,33 +3209,33 @@
                   "english": "Spicy / Salty"
                 }
               ],
-              "explanation": ""
+              "explanation": "The five flavours of Chinese cooking: 酸 sour, 甜 sweet, 苦 bitter, 辣 spicy, 咸 salty."
             },
             {
               "id": "zh-u2-l3-q5",
               "type": "multiple_choice",
-              "prompt": "在中国餐桌文化中，用餐完毕要结账时，通常如何招呼服务员？",
+              "prompt": "How do you ask for the bill in a restaurant?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "说：'服务员，买单！' 或 '结账！'",
-                "大声敲击碗筷引起注意",
-                "说：'收税！'",
-                "直接离席等待餐厅寄账单"
+                "服务员，买单！",
+                "服务员，点菜！",
+                "服务员，打包！",
+                "服务员，加菜！"
               ],
-              "correctAnswer": "说：'服务员，买单！' 或 '结账！'",
+              "correctAnswer": "服务员，买单！",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'买单'（源自粤语，现已通行全国）或'结账'（Jiézhàng）是现代中国社会最规范的结账称呼。在中国文化中敲击碗筷被视为极不礼貌（乞丐习俗禁忌）。"
+              "explanation": "买单 or 结账 = the bill, please. 点菜 = to order, 打包 = to take leftovers away, 加菜 = to add a dish."
             },
             {
               "id": "zh-u2-l3-q6",
               "type": "fill_blank",
-              "prompt": "",
+              "prompt": "Choose the word for 'full (after eating)'.",
               "phrase": "",
-              "sentence": "服务员，今天的菜很好吃，我们都吃 ___ 了！",
+              "sentence": "菜很好吃，我们都吃 ___ 了！",
               "missingWord": "饱",
               "options": [
                 "饱",
@@ -3181,114 +3247,122 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'吃饱'（Chī bǎo）为结果补语结构，表示进食达到充分饱足状态。"
+              "explanation": "吃饱了 = I’m full. 饿 = hungry."
             },
             {
               "id": "zh-u2-l3-q7",
               "type": "audio_listen",
-              "prompt": "听语音：说话人在表达中国餐桌上的哪一种典型文化现象？",
+              "prompt": "Listen. What is the speaker doing?",
               "phrase": "服务员，这桌菜我来买单，千万别跟我抢！",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "热情抢着替大家结账买单 (Enthusiastically insisting on paying the bill for everyone)",
-                "投诉菜品质量不符合要求",
-                "要求把剩下的饭菜打包带走",
-                "要求餐厅给予打折优惠"
+                "Insisting on paying for everyone",
+                "Asking to split the bill",
+                "Asking for the leftovers to take away",
+                "Complaining about a dish"
               ],
-              "correctAnswer": "热情抢着替大家结账买单 (Enthusiastically insisting on paying the bill for everyone)",
+              "correctAnswer": "Insisting on paying for everyone",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'抢着买单'（抢单）是中国亲朋好友宴饮聚餐时体现热情好客、重视人情与面子的经典社交文化。"
+              "explanation": "我来买单，别跟我抢 = I’ll pay, don’t fight me for it. Competing to pay is a common show of friendship in China."
             },
             {
               "id": "zh-u2-l3-q8",
               "type": "multiple_choice",
-              "prompt": "在就餐时如果因饮食习惯或信仰不能吃某种食材，正确的中文表达是哪一种？",
+              "prompt": "How do you say what you can’t eat?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "我吃素 / 我对海鲜过敏 / 我不吃牛肉 (Clear specific dietary constraints)",
+                "我吃素 / 我对海鲜过敏 / 我不吃牛肉",
                 "我不喜欢你做的饭",
                 "我是没有肉的人",
-                "我反对吃蔬菜"
+                "我吃不了饭"
               ],
-              "correctAnswer": "我吃素 / 我对海鲜过敏 / 我不吃牛肉 (Clear specific dietary constraints)",
+              "correctAnswer": "我吃素 / 我对海鲜过敏 / 我不吃牛肉",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'吃素'（vegetarian）、'对...过敏'（allergic to...）、'不吃...'是表达饮食偏好与禁忌的最严谨规范句式。"
+              "explanation": "我吃素 = I’m vegetarian. 我对…过敏 = I’m allergic to… 我不吃… = I don’t eat…"
             }
           ]
         },
         {
           "id": "zh-u2-l4",
           "title": "Lesson 2.4: 能愿动词与核心状语语序 (Modal Verbs & S+T+P+V Syntax)",
-          "description": "系统掌握能愿动词（想/要、会、能、可以）的语用区别，以及汉语最重要的核心语序规则：主语 + 时间状语 + 地点状语 + 方式 + 谓语动词 + 宾语。",
+          "description": "Can, want, may: 会, 能, 可以, 想. And the key word order: subject + time + place + verb + object.",
           "xp": 25,
           "questions": [
             {
               "id": "zh-u2-l4-q1",
               "type": "multiple_choice",
-              "prompt": "汉语中最核心的句子骨架语序规则是以下哪一个黄金公式？",
+              "prompt": "What is the basic word order of a Chinese sentence?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "主语 + [时间状语] + [地点状语] + 谓语动词 + 宾语 (Subject + Time + Place + Verb + Object)",
-                "主语 + 谓语动词 + 宾语 + [地点状语] + [时间状语]",
-                "[时间状语] + 谓语动词 + 主语 + 宾语 + [地点状语]",
-                "谓语动词 + 主语 + [地点状语] + 宾语"
+                "Subject + time + place + verb + object",
+                "Subject + verb + object + place + time",
+                "Time + verb + subject + object + place",
+                "Verb + subject + place + object"
               ],
-              "correctAnswer": "主语 + [时间状语] + [地点状语] + 谓语动词 + 宾语 (Subject + Time + Place + Verb + Object)",
+              "correctAnswer": "Subject + time + place + verb + object",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "这是对外汉语教学最根本的语序法则（S+T+P+V）：时间状语和地点状语必须放在主要动作动词的前面修饰动作。如：'我[明天][在学校]看书'（不能说'我看书在学校明天'）。"
+              "explanation": "我明天在学校看书 = I (tomorrow) (at school) read books. Time and place come before the verb, not at the end as in English."
             },
             {
               "id": "zh-u2-l4-q2",
               "type": "fill_blank",
-              "prompt": "",
+              "prompt": "Choose 'can (know how to)'.",
               "phrase": "",
-              "sentence": "小时候我学过游泳，所以我 ___ 游泳。",
+              "sentence": "我学过游泳，所以我 ___ 游泳。",
               "missingWord": "会",
               "options": [
                 "会",
                 "想",
-                "敢",
-                "要"
+                "要",
+                "得"
               ],
               "correctAnswer": "会",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "能愿动词'会'（Huì）在此表示'通过后天学习掌握某种技能'（如会游泳、会开车、会说汉语）。"
+              "explanation": "会 = can, for skills you have learned: 会游泳 (can swim), 会说中文 (can speak Chinese)."
             },
             {
               "id": "zh-u2-l4-q3",
               "type": "scramble",
-              "prompt": "连词成句：将词块排列成严格符合标准中文语序的句子：",
+              "prompt": "Put the words in order: 'We have a meeting in the meeting room tomorrow morning.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [],
-              "correctAnswer": "我们明天上午 在会议室 开会。",
+              "correctAnswer": "我们明天上午在会议室开会。",
               "tokens": [
-                "我们明天上午",
-                "在会议室",
+                "我们",
+                "明天上午",
+                "在",
+                "会议室",
                 "开会。"
               ],
-              "correctTokens": [],
+              "correctTokens": [
+                "我们",
+                "明天上午",
+                "在",
+                "会议室",
+                "开会。"
+              ],
               "pairs": [],
-              "explanation": "严格遵循：主语(我们) + 时间(明天上午) + 地点(在会议室) + 动词(开会)。"
+              "explanation": "Subject (我们) + time (明天上午) + place (在会议室) + verb (开会)."
             },
             {
               "id": "zh-u2-l4-q4",
               "type": "matching",
-              "prompt": "将下列能愿动词的核心语意与例句进行匹配：",
+              "prompt": "Match each word with its meaning:",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -3314,83 +3388,83 @@
                   "english": "Subjective desire or wish (我想去中国留学)"
                 }
               ],
-              "explanation": ""
+              "explanation": "会 = learned skill, 能 = able to (physically or because circumstances allow), 可以 = allowed to, 想 = would like to."
             },
             {
               "id": "zh-u2-l4-q5",
               "type": "multiple_choice",
-              "prompt": "下列哪一个句子的语序是完全错误的（受英语语序负迁移影响）？",
+              "prompt": "Which sentence has the wrong word order?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "我学习汉语在大学。(错误：将地点状语置于动词后)",
-                "我今天在大学学习汉语。(正确)",
-                "今天我在大学学习汉语。(正确)",
-                "我们在图书馆看书。(正确)"
+                "我学习汉语在大学。",
+                "我在大学学习汉语。",
+                "我今天在大学学习汉语。",
+                "今天我在大学学习汉语。"
               ],
-              "correctAnswer": "我学习汉语在大学。(错误：将地点状语置于动词后)",
+              "correctAnswer": "我学习汉语在大学。",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "英语中习惯将地点状语置于句末（I study Chinese at university），但在普通话中介词短语'在大学'必须置于谓语'学习'之前。"
+              "explanation": "In Chinese the place (在大学) must come before the verb. 我学习汉语在大学 copies English word order and is wrong."
             },
             {
               "id": "zh-u2-l4-q6",
               "type": "fill_blank",
-              "prompt": "",
+              "prompt": "Choose 'can' for 'not able to (today)'.",
               "phrase": "",
-              "sentence": "我生病发烧了，今天不 ___ 去上课了。",
+              "sentence": "我发烧了，今天不 ___ 去上课。",
               "missingWord": "能",
               "options": [
                 "能",
                 "会",
-                "要",
+                "是",
                 "爱"
               ],
               "correctAnswer": "能",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "因身体状况或客观条件限制导致无法进行动作，否定通常用'不能'（Bù néng）。"
+              "explanation": "不能 = can’t (because of circumstances, like being ill). 不会 = don’t know how to."
             },
             {
               "id": "zh-u2-l4-q7",
               "type": "audio_listen",
-              "prompt": "听语音：说话人发出的社交邀请是什么？",
+              "prompt": "Listen. What is the invitation?",
               "phrase": "你明天晚上想不想和我一起去看电影？",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "明天晚上一起看电影 (Watch a movie together tomorrow night)",
-                "明天上午一起去图书馆 (Go to library tomorrow morning)",
-                "下周末一起去郊游 (Go hiking next weekend)",
-                "今晚一起在宿舍做饭 (Cook dinner in the dorm tonight)"
+                "To see a film tomorrow evening",
+                "To go to the library tomorrow morning",
+                "To go hiking next weekend",
+                "To cook dinner together tonight"
               ],
-              "correctAnswer": "明天晚上一起看电影 (Watch a movie together tomorrow night)",
+              "correctAnswer": "To see a film tomorrow evening",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "语音中的核心信息是'明天晚上'与'看电影'。"
+              "explanation": "明天晚上 = tomorrow evening, 看电影 = to watch a film. 想不想…？ = would you like to…?"
             },
             {
               "id": "zh-u2-l4-q8",
               "type": "multiple_choice",
-              "prompt": "在时间状语的位置安排上，时间词除了放在主语之后（如'我明天去'），还可以放在什么位置？",
+              "prompt": "Besides after the subject, where else can a time word go?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "直接放在整个句子的最前面（如'明天我去'），起到设定全局时间背景的作用",
-                "只能放在动词和宾语之间",
-                "必须放在句末",
-                "必须紧跟在宾语之后"
+                "At the very start: 明天我去",
+                "At the very end: 我去明天",
+                "Between verb and object: 我去明天北京",
+                "After the object: 我去北京明天"
               ],
-              "correctAnswer": "直接放在整个句子的最前面（如'明天我去'），起到设定全局时间背景的作用",
+              "correctAnswer": "At the very start: 明天我去",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "时间状语具有灵活性：既可置于主语后（'我明天...'），也可置于句首（'明天我...'）作为话语主题框架。但绝不能像英语一样习惯性丢到句尾。"
+              "explanation": "Time words go before the verb: either 我明天去 or 明天我去. Never at the end, as in English."
             }
           ]
         }
@@ -3419,16 +3493,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "表示该动作在过去曾经发生过，强调某种人生阅历或经验 (Experiential aspect)",
-                "表示动作正在持续进行中",
+                "表示过去曾经有过这种经历（经验）",
+                "表示动作正在进行",
                 "表示动作即将发生",
-                "表示动作遇到了挫折"
+                "表示状态一直持续"
               ],
-              "correctAnswer": "表示该动作在过去曾经发生过，强调某种人生阅历或经验 (Experiential aspect)",
+              "correctAnswer": "表示过去曾经有过这种经历（经验）",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "助词'过'（Guo）表示经验体：强调过去的某种经历，该动作在当前已经结束，并且留下了经验体验。"
+              "explanation": "'过'表示经历：我去过中国 = I have been to China (at some point)."
             },
             {
               "id": "zh-u3-l1-q2",
@@ -3457,15 +3531,27 @@
               "sentence": "",
               "missingWord": "",
               "options": [],
-              "correctAnswer": "吃了晚饭以后， 我们去公园 散步了。",
+              "correctAnswer": "吃了晚饭以后，我们去公园散步了。",
               "tokens": [
-                "吃了晚饭以后，",
-                "我们去公园",
+                "吃了",
+                "晚饭",
+                "以后，",
+                "我们",
+                "去",
+                "公园",
                 "散步了。"
               ],
-              "correctTokens": [],
+              "correctTokens": [
+                "吃了",
+                "晚饭",
+                "以后，",
+                "我们",
+                "去",
+                "公园",
+                "散步了。"
+              ],
               "pairs": [],
-              "explanation": "句中第一个'了'表示完成伴随（吃了晚饭），句末的'了'表示事态发生并进入新状态。"
+              "explanation": "第一个'了'表示'吃晚饭'已完成；句末'了'表示事情已经发生。"
             },
             {
               "id": "zh-u3-l1-q4",
@@ -3496,7 +3582,7 @@
                   "english": "Change of state (事态变化体)"
                 }
               ],
-              "explanation": ""
+              "explanation": "了 = 完成（喝了）或变化（暖和了）；着 = 状态持续（戴着）；过 = 经历（去过）。"
             },
             {
               "id": "zh-u3-l1-q5",
@@ -3506,16 +3592,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "句末'了'表示新情况的出现或事态转变（Change of state）；动词后'了'表示动作行为的实现或完成（Completion）",
-                "两者完全相同，没有任何区别",
-                "句末'了'表示过去，动词后'了'表示将来",
-                "句末'了'只能用于疑问句"
+                "句末'了'表示新情况或变化；动词后'了'表示动作完成",
+                "句末'了'表示完成；动词后'了'表示变化",
+                "两者完全相同",
+                "句末'了'表示将来"
               ],
-              "correctAnswer": "句末'了'表示新情况的出现或事态转变（Change of state）；动词后'了'表示动作行为的实现或完成（Completion）",
+              "correctAnswer": "句末'了'表示新情况或变化；动词后'了'表示动作完成",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "句末'了'（语气助词）功能在于指明新信息产生、局面更新（如'降温了'原来不冷现在冷）；动词后'了'（动态助词）紧跟动词指明该行为动作已达成。"
+              "explanation": "下雨了 = it has started raining（变化）；我买了一本书 = I bought a book（完成）。"
             },
             {
               "id": "zh-u3-l1-q6",
@@ -3544,16 +3630,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "专家们正坐在会议室里（存在状态的持续）",
-                "专家们刚刚全部离开了会议室",
-                "专家们正在从外面走进来",
-                "会议室内空无一人"
+                "会议室里坐着很多专家",
+                "专家们刚刚离开了会议室",
+                "专家们正在走进会议室",
+                "会议室里没有人"
               ],
-              "correctAnswer": "专家们正坐在会议室里（存在状态的持续）",
+              "correctAnswer": "会议室里坐着很多专家",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'处所词 + 动词 + 着 + 名词'是现代汉语典型的存现句（存在态）。"
+              "explanation": "'处所 + 动词 + 着 + 人/物'描写存在的状态：会议室里坐着很多专家。"
             },
             {
               "id": "zh-u3-l1-q8",
@@ -3590,16 +3676,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "动作朝向说话人所在位置移动用'来'；动作背离说话人所在位置移动用'去'",
-                "动作朝向过去用'去'；朝向未来用'来'",
-                "主语是男性用'去'；主语是女性用'来'",
-                "两者无规律，可随意替换"
+                "朝说话人的方向用'来'，离开说话人的方向用'去'",
+                "过去用'去'，将来用'来'",
+                "上面用'来'，下面用'去'",
+                "两个可以随便换"
               ],
-              "correctAnswer": "动作朝向说话人所在位置移动用'来'；动作背离说话人所在位置移动用'去'",
+              "correctAnswer": "朝说话人的方向用'来'，离开说话人的方向用'去'",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'来/去'体现了强烈的视点（Point of View）：朝向说话人视点移动为'来'（如你在屋里对外面人说'快进来'）；背离说话人视点移动为'去'（你在屋里指外面说'你出去'）。"
+              "explanation": "你在屋里对外面的人说'进来'；对屋里的人说'出去'。"
             },
             {
               "id": "zh-u3-l2-q2",
@@ -3628,15 +3714,25 @@
               "sentence": "",
               "missingWord": "",
               "options": [],
-              "correctAnswer": "请大家 把书包 拿出来。",
+              "correctAnswer": "请大家把书包拿出来。",
               "tokens": [
-                "请大家",
-                "把书包",
-                "拿出来。"
+                "请",
+                "大家",
+                "把",
+                "书包",
+                "拿",
+                "出来。"
               ],
-              "correctTokens": [],
+              "correctTokens": [
+                "请",
+                "大家",
+                "把",
+                "书包",
+                "拿",
+                "出来。"
+              ],
               "pairs": [],
-              "explanation": "'拿出来'为复合趋向补语：动作(拿) + 方向(出) + 视点朝向说话人(来)。"
+              "explanation": "'拿出来'：动作（拿）+ 方向（出）+ 朝向说话人（来）。"
             },
             {
               "id": "zh-u3-l2-q4",
@@ -3667,7 +3763,7 @@
                   "english": "Directional: moving away across space (走过去)"
                 }
               ],
-              "explanation": ""
+              "explanation": "结果补语说明动作的结果（做好、找到）；趋向补语说明动作的方向（站起来、走过去）。"
             },
             {
               "id": "zh-u3-l2-q5",
@@ -3677,16 +3773,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "必须置于'来/去'的前面（如：'回 家 去'，不能说'回去家'）",
-                "必须置于整个句子的最前面",
-                "必须置于'来/去'的后面",
-                "可以随意放置"
+                "放在'来/去'前面：回家去、进教室来",
+                "放在'来/去'后面：回去家",
+                "放在句子最前面",
+                "可以放在任何位置"
               ],
-              "correctAnswer": "必须置于'来/去'的前面（如：'回 家 去'，不能说'回去家'）",
+              "correctAnswer": "放在'来/去'前面：回家去、进教室来",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "汉语铁律规则：表示处所的名词作宾语时，必须插在趋向词内部，即'动词 + 上/下/进/出/回/过 + 处所名词 + 来/去'（如'进教室来'、'回家去'），绝对不能说'进来到教室'或'回去家'。"
+              "explanation": "处所宾语要放在'来/去'前面：回家去（不说'回去家'）。"
             },
             {
               "id": "zh-u3-l2-q6",
@@ -3715,16 +3811,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "翻开课本并开始跟着老师朗读 (Open textbooks and start reading along)",
-                "合上课本准备独立闭卷考试",
-                "站起来朗诵黑板上的古诗",
-                "离开教室去操场做早操"
+                "翻开课本，跟老师一起读",
+                "合上课本准备考试",
+                "站起来回答问题",
+                "去操场上体育课"
               ],
-              "correctAnswer": "翻开课本并开始跟着老师朗读 (Open textbooks and start reading along)",
+              "correctAnswer": "翻开课本，跟老师一起读",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "语音中的'翻开课本'与引申趋向补语'读起来'（表示动作开始并延续）。"
+              "explanation": "'翻开课本，跟我读起来'：打开书，开始跟着读。"
             },
             {
               "id": "zh-u3-l2-q8",
@@ -3734,16 +3830,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "表示动作或状态的开始并继续（如'笑了起来'、'天气暖和起来了'）",
-                "表示动作彻底失败",
-                "表示动作在很远的地方发生",
-                "表示回忆过去的事情"
+                "表示动作或状态开始并继续：笑起来、暖和起来",
+                "表示动作结束",
+                "表示动作在远处发生",
+                "表示回忆过去"
               ],
-              "correctAnswer": "表示动作或状态的开始并继续（如'笑了起来'、'天气暖和起来了'）",
+              "correctAnswer": "表示动作或状态开始并继续：笑起来、暖和起来",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'V/Adj + 起来'常用作引申补语，表达动作的开启或新状态的展开发展（如'唱起来'、'热闹起来'）。"
+              "explanation": "'起来'常表示开始：她笑了起来 = she started laughing。"
             }
           ]
         },
@@ -3761,16 +3857,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "必须放在形容词后面（如：A 比 B 高得多 / 高很多）",
-                "放在形容词前面（如：A 比 B 很高级）",
-                "必须紧跟在主语后面",
-                "放在句末加疑问助词"
+                "放在形容词后面：A 比 B 高得多",
+                "放在形容词前面：A 比 B 很高",
+                "放在'比'前面：A 很比 B 高",
+                "放在句末：A 比 B 高很"
               ],
-              "correctAnswer": "必须放在形容词后面（如：A 比 B 高得多 / 高很多）",
+              "correctAnswer": "放在形容词后面：A 比 B 高得多",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "比字句铁律：比字句中的谓语形容词前面绝对不能使用程度副词'很'、'非常'、'太'；表示差距很大必须将'得多'、'很多'放在形容词之后作补语（如'大得多'）。"
+              "explanation": "比字句里形容词前不能用'很、非常'；差别大要说'高得多'或'高很多'。"
             },
             {
               "id": "zh-u3-l3-q2",
@@ -3799,15 +3895,27 @@
               "sentence": "",
               "missingWord": "",
               "options": [],
-              "correctAnswer": "上海的冬天 下雪比北京 少一点儿。",
+              "correctAnswer": "上海的冬天下雪比北京少一点儿。",
               "tokens": [
-                "上海的冬天",
-                "下雪比北京",
-                "少一点儿。"
+                "上海的",
+                "冬天",
+                "下雪",
+                "比",
+                "北京",
+                "少",
+                "一点儿。"
               ],
-              "correctTokens": [],
+              "correctTokens": [
+                "上海的",
+                "冬天",
+                "下雪",
+                "比",
+                "北京",
+                "少",
+                "一点儿。"
+              ],
               "pairs": [],
-              "explanation": "比字句比较幅度表达：A + 比 + B + 谓语形容词 + 数量补语(一点儿)。"
+              "explanation": "A + 比 + B + 形容词 + 一点儿：差别不大。"
             },
             {
               "id": "zh-u3-l3-q4",
@@ -3838,7 +3946,7 @@
                   "english": "Take medication on schedule (一日三次，饭后服用)"
                 }
               ],
-              "explanation": ""
+              "explanation": "看病时常用：感冒发烧、胃疼、头晕头痛，医生常说：多喝水、多休息、按时吃药。"
             },
             {
               "id": "zh-u3-l3-q5",
@@ -3848,16 +3956,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "'A 没有 B...'表示A不如B（A < B）；'A 不比 B...'常用于反驳或持平辩解（A ≥ B 或差距不大）",
-                "两者完全相同，没有任何语义区别",
-                "'A 没有 B'只能用于金钱数量，不能用于人的特质",
-                "'A 不比 B'是病句，普通话没有这种说法"
+                "'A 没有 B 高'表示 A 不如 B；'A 不比 B 高'常用来反驳，意思是差不多",
+                "两者完全一样",
+                "'A 没有 B'只用于钱",
+                "'A 不比 B'是错的"
               ],
-              "correctAnswer": "'A 没有 B...'表示A不如B（A < B）；'A 不比 B...'常用于反驳或持平辩解（A ≥ B 或差距不大）",
+              "correctAnswer": "'A 没有 B 高'表示 A 不如 B；'A 不比 B 高'常用来反驳，意思是差不多",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "这是HSK 3–4级高级辨析点：'我没有他高'明确表示我比他矮（A < B）；而'我不比他差'意在反驳，表示我不比他逊色，甚至比他更强。"
+              "explanation": "我没有他高 = I'm shorter than him. 我不比他差 = I'm not worse than him (I'm at least as good)."
             },
             {
               "id": "zh-u3-l3-q6",
@@ -3886,16 +3994,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "普通流感，需按时服药休息即可痊愈 (Ordinary flu, rest and take medicine to recover)",
-                "严重骨折，需要立即办理住院手术",
-                "食物中毒，必须马上进行胃镜检查",
-                "没有生病，完全不需要任何调养"
+                "普通流感，按时吃药、多休息就好",
+                "严重感冒，需要住院",
+                "食物中毒，需要马上检查",
+                "没有生病，不用吃药"
               ],
-              "correctAnswer": "普通流感，需按时服药休息即可痊愈 (Ordinary flu, rest and take medicine to recover)",
+              "correctAnswer": "普通流感，按时吃药、多休息就好",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "语音核心诊断为'普通流感'（Ordinary flu），建议为'按时吃药多休息'。"
+              "explanation": "'只是普通流感，按时吃药多休息，过两天就会好起来'。"
             },
             {
               "id": "zh-u3-l3-q8",
@@ -3905,16 +4013,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "置于谓语动词或形容词的前面充当状语（如：A 和 B 一样 + 动词/形容词）",
-                "必须放在句末",
-                "必须放在主语前面",
-                "只能用于两个名词并列，不能接动词"
+                "放在动词或形容词前面：A 和 B 一样喜欢音乐",
+                "放在句末",
+                "放在主语前面",
+                "只能跟名词，不能跟动词"
               ],
-              "correctAnswer": "置于谓语动词或形容词的前面充当状语（如：A 和 B 一样 + 动词/形容词）",
+              "correctAnswer": "放在动词或形容词前面：A 和 B 一样喜欢音乐",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "公式：A + 和/跟 + B + 一样 (+ Adj/Verb)。例如：'小张和我一样高'、'弟弟跟我一样喜欢打篮球'。"
+              "explanation": "A + 和/跟 + B + 一样 + 形容词/动词：弟弟跟我一样喜欢打篮球。"
             }
           ]
         },
@@ -3932,16 +4040,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "虽然……但是/可是…… (Suīrán... dànshì... Although... yet...)",
-                "因为……所以…… (Yīnwèi... suǒyǐ...)",
-                "如果……就…… (Rúguǒ... jiù...)",
-                "只有……才…… (Zhǐyǒu... cái...)"
+                "虽然……但是……",
+                "因为……所以……",
+                "如果……就……",
+                "不但……而且……"
               ],
-              "correctAnswer": "虽然……但是/可是…… (Suīrán... dànshì... Although... yet...)",
+              "correctAnswer": "虽然……但是……",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'虽然……但是……'是现代汉语转折关系最规范的核心标志，前句让步，后句转折强调真实意图。"
+              "explanation": "'虽然……但是……'表示转折：虽然很累，但是很开心。"
             },
             {
               "id": "zh-u3-l4-q2",
@@ -3970,15 +4078,25 @@
               "sentence": "",
               "missingWord": "",
               "options": [],
-              "correctAnswer": "因为今天下大雨， 所以运动会 推迟了。",
+              "correctAnswer": "因为今天下大雨，所以运动会推迟了。",
               "tokens": [
-                "因为今天下大雨，",
-                "所以运动会",
+                "因为",
+                "今天",
+                "下大雨，",
+                "所以",
+                "运动会",
                 "推迟了。"
               ],
-              "correctTokens": [],
+              "correctTokens": [
+                "因为",
+                "今天",
+                "下大雨，",
+                "所以",
+                "运动会",
+                "推迟了。"
+              ],
               "pairs": [],
-              "explanation": "'因为……所以……'是严格的因果逻辑框架（前因后果）。"
+              "explanation": "因为……所以……：前面是原因，后面是结果。"
             },
             {
               "id": "zh-u3-l4-q4",
@@ -4009,7 +4127,7 @@
                   "english": "Progressive relationship (Step further / not only... but also)"
                 }
               ],
-              "explanation": ""
+              "explanation": "因为……所以……（因果）、虽然……但是……（转折）、如果……就……（假设）、不但……而且……（递进）。"
             },
             {
               "id": "zh-u3-l4-q5",
@@ -4019,16 +4137,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "先……然后……最后…… (First... then... finally...)",
-                "如果……因为……虽然……",
-                "不但……但是……而且……",
-                "一边……一边……一律……"
+                "先……然后……最后……",
+                "一边……一边……",
+                "虽然……但是……",
+                "只要……就……"
               ],
-              "correctAnswer": "先……然后……最后…… (First... then... finally...)",
+              "correctAnswer": "先……然后……最后……",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'先……然后……最后……'是口语叙事与写作中理清先后动作承接链条最核心的标准句式。"
+              "explanation": "'先……然后……最后……'说明事情的先后顺序。'一边……一边……'表示同时做两件事。"
             },
             {
               "id": "zh-u3-l4-q6",
@@ -4057,16 +4175,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "虽然声调难，但只要坚持练习就一定能学好流利 (Tones are tricky, but persistence brings fluency)",
-                "汉语太难了，应该尽早放弃",
-                "声调完全不重要，不需要练习",
-                "只有中国人才能掌握汉语声调"
+                "声调虽然难，但是每天坚持练习就能说得很流利",
+                "声调太难，应该放弃",
+                "声调不重要，不用练习",
+                "只要看书就能学好声调"
               ],
-              "correctAnswer": "虽然声调难，但只要坚持练习就一定能学好流利 (Tones are tricky, but persistence brings fluency)",
+              "correctAnswer": "声调虽然难，但是每天坚持练习就能说得很流利",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "说话人运用'虽然……但是……只要……就……'表达了辩证乐观的励志观点。"
+              "explanation": "'虽然……但是只要……就……'：虽然难，但坚持就能成功。"
             },
             {
               "id": "zh-u3-l4-q8",
@@ -4076,16 +4194,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "主语既可以放在关联词前面，也可以放在关联词后面（如'他虽然忙……'或'虽然他忙……'）",
-                "关联词必须一律放在句末",
-                "主语必须一律被强制省略",
-                "关联词只能出现在偶数句中"
+                "主语可以在关联词前面，也可以在后面：他虽然忙…… / 虽然他忙……",
+                "主语只能在关联词前面",
+                "主语只能在关联词后面",
+                "主语一定要省略"
               ],
-              "correctAnswer": "主语既可以放在关联词前面，也可以放在关联词后面（如'他虽然忙……'或'虽然他忙……'）",
+              "correctAnswer": "主语可以在关联词前面，也可以在后面：他虽然忙…… / 虽然他忙……",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "前后主语相同时，主语位置相对自由：'虽然他……他还是……'与'他虽然……还是……'均属规范用法。"
+              "explanation": "两种都对：'他虽然很忙，但是……'和'虽然他很忙，但是……'。"
             }
           ]
         }
@@ -4114,16 +4232,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "强调施事者对受事客体施加了某种动作影响，使受事者发生位置移动、状态改变或产生某种处置结果",
-                "仅仅为了将宾语提前，没有任何语法意义改变",
-                "表示动作发生的被动受害色彩",
-                "只用于否定句和疑问句中"
+                "强调主语对宾语做了什么、宾语有了什么结果或变化",
+                "只是把宾语提前，意思不变",
+                "表示主语受到了损害",
+                "只用于问句"
               ],
-              "correctAnswer": "强调施事者对受事客体施加了某种动作影响，使受事者发生位置移动、状态改变或产生某种处置结果",
+              "correctAnswer": "强调主语对宾语做了什么、宾语有了什么结果或变化",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'把'字句又称处置式（Disposal Construction）：主语对宾语加以积极处置，使客体产生实质性的处置结果（如：'我把作业写完了'、'他把咖啡喝了'）。"
+              "explanation": "把字句强调处置和结果：我把作业写完了（作业完成了）。"
             },
             {
               "id": "zh-u4-l1-q2",
@@ -4135,32 +4253,42 @@
               "options": [
                 "好",
                 "在",
-                "着",
+                "过",
                 "把"
               ],
               "correctAnswer": "好",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "把字句的谓语动词后面必须有'其他成分'（Other Element），不能是一个光秃秃的单个动词。'关好'中的'好'充当结果补语，满足完整处置要求。"
+              "explanation": "把字句的动词后面要有其他成分：把门窗关好。只说'把门窗关'不完整。"
             },
             {
               "id": "zh-u4-l1-q3",
               "type": "scramble",
-              "prompt": "连词成句：将词块排列成严格符合把字句否定规则的句子：",
+              "prompt": "连词成句：'我还没把报告写完。'（否定词放在'把'前面）",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [],
-              "correctAnswer": "你千万不要 把这件事 告诉别人。",
+              "correctAnswer": "我还没把报告写完。",
               "tokens": [
-                "你千万不要",
-                "把这件事",
-                "告诉别人。"
+                "我",
+                "还",
+                "没",
+                "把",
+                "报告",
+                "写完。"
               ],
-              "correctTokens": [],
+              "correctTokens": [
+                "我",
+                "还",
+                "没",
+                "把",
+                "报告",
+                "写完。"
+              ],
               "pairs": [],
-              "explanation": "把字句铁律：否定词（不、没、别、不要）以及能愿动词（想、应该、能）必须严格放在'把'字的前面！"
+              "explanation": "否定词（没、不、别）和能愿动词（能、想）放在'把'前面：我还没把报告写完。"
             },
             {
               "id": "zh-u4-l1-q4",
@@ -4191,26 +4319,26 @@
                   "english": "Degree assessment (动词+得+程度补语)"
                 }
               ],
-              "explanation": ""
+              "explanation": "把字句的动词后面可以是：位置（放进包里）、结果（解决了）、对象（发给…）或程度（擦得干干净净）。"
             },
             {
               "id": "zh-u4-l1-q5",
               "type": "multiple_choice",
-              "prompt": "根据国家语委与CLEC考纲，下列哪类动词通常绝对不能用于'把'字句中？",
+              "prompt": "下列哪类动词一般不能用在'把'字句中？",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "无处置性、感知心理或判断动词（如：是、有、在、喜欢、知道、看见）",
-                "动作行为动词（如：搬、洗、打、卖、吃）",
-                "位移动词（如：拿、寄、放）",
-                "改变状态动词（如：弄坏、修好）"
+                "是、有、喜欢、知道这类不表示处置的动词",
+                "搬、洗、卖这类动作动词",
+                "拿、寄、放这类位置变化动词",
+                "弄坏、修好这类结果动词"
               ],
-              "correctAnswer": "无处置性、感知心理或判断动词（如：是、有、在、喜欢、知道、看见）",
+              "correctAnswer": "是、有、喜欢、知道这类不表示处置的动词",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "把字句要求动词具备处置能力。不能产生处置结果的动词（'有'、'是'、'认识'、'同意'、'觉得'）绝对不能构成把字句（如不能说'我把我妈妈喜欢'）。"
+              "explanation": "把字句要求动词能'处置'宾语。'是、有、喜欢、知道'不能，所以不能说'我把妈妈喜欢'。"
             },
             {
               "id": "zh-u4-l1-q6",
@@ -4239,16 +4367,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "将统计好的数据报表发送至总监邮箱 (Email the finalized data reports to director's inbox)",
-                "打印所有报表送至前台档案室",
-                "删除今天所有统计的未定稿数据",
-                "明天上午召开全体报表复核会"
+                "下班前把今天的数据报表发到总监邮箱",
+                "把报表打印出来送到前台",
+                "把今天的数据全部删除",
+                "明天上午开会检查报表"
               ],
-              "correctAnswer": "将统计好的数据报表发送至总监邮箱 (Email the finalized data reports to director's inbox)",
+              "correctAnswer": "下班前把今天的数据报表发到总监邮箱",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "语音中的把字结构为：'把今天统计好的数据报表' + '发到总监的邮箱里'。"
+              "explanation": "把 + 今天统计好的数据报表 + 发到总监的邮箱里。"
             },
             {
               "id": "zh-u4-l1-q8",
@@ -4258,16 +4386,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "必须是说话人和听话人双方已知、确指的具体事物 (Definite / Specific reference)",
-                "必须是泛指的、不确定的任意未知事物 (Indefinite reference)",
-                "必须是抽象名词，不能是具体物品",
-                "必须是人，不能是事物"
+                "双方都知道的、确定的事物",
+                "不确定的任何事物",
+                "只能是抽象的东西",
+                "只能是人"
               ],
-              "correctAnswer": "必须是说话人和听话人双方已知、确指的具体事物 (Definite / Specific reference)",
+              "correctAnswer": "双方都知道的、确定的事物",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "把字句的受事宾语具有定指性（Definiteness）：必须是上下文已知的特定事物。可以说'把我买的书看了'，但不能说'我把一本书看了'。"
+              "explanation": "把的宾语要确定：可以说'把那本书看完了'，一般不说'把一本书看完了'。"
             }
           ]
         },
@@ -4285,16 +4413,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "多用于表达不愉快、遭受损失、不如意或受损害的消极事件 (Adversative / Malefactive passive)",
-                "只用于表达极其高兴的喜庆吉利事件",
-                "完全中立，没有任何情感偏向",
-                "只能用于古汉语书面语，口语绝对不使用"
+                "多用于不如意或受损害的事情",
+                "多用于高兴的事情",
+                "没有任何感情色彩",
+                "只用于古代汉语"
               ],
-              "correctAnswer": "多用于表达不愉快、遭受损失、不如意或受损害的消极事件 (Adversative / Malefactive passive)",
+              "correctAnswer": "多用于不如意或受损害的事情",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "传统汉语'被'字句带有强烈的'受损/不如意'（Adversative）色彩（如'自行车被偷了'、'茶杯被打碎了'）。虽受翻译影响现代中文有中性被动句，但消极色彩依然高频。"
+              "explanation": "传统的被字句多表示不好的事：自行车被偷了、杯子被打碎了。现代汉语里也有中性用法。"
             },
             {
               "id": "zh-u4-l2-q2",
@@ -4323,15 +4451,27 @@
               "sentence": "",
               "missingWord": "",
               "options": [],
-              "correctAnswer": "他的手机在地铁里 被小偷 偷走了。",
+              "correctAnswer": "他的手机在地铁里被小偷偷走了。",
               "tokens": [
-                "他的手机在地铁里",
-                "被小偷",
+                "他的",
+                "手机",
+                "在",
+                "地铁里",
+                "被",
+                "小偷",
                 "偷走了。"
               ],
-              "correctTokens": [],
+              "correctTokens": [
+                "他的",
+                "手机",
+                "在",
+                "地铁里",
+                "被",
+                "小偷",
+                "偷走了。"
+              ],
               "pairs": [],
-              "explanation": "典型被字句：主语(他的手机) + 地点(在地铁里) + 被 + 施事者(小偷) + 动词及补语(偷走了)。"
+              "explanation": "主语（他的手机）+ 地点 + 被 + 施事（小偷）+ 动词 + 补语（偷走了）。"
             },
             {
               "id": "zh-u4-l2-q4",
@@ -4362,7 +4502,7 @@
                   "english": "Classical / High written register (为大家所熟知)"
                 }
               ],
-              "explanation": ""
+              "explanation": "被（最通用）、叫/让（口语，后面一定要有施事）、由（说明负责的人）、为……所……（书面语）。"
             },
             {
               "id": "zh-u4-l2-q5",
@@ -4372,16 +4512,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "'让'或'叫'的后面必须显式出现具体施事者，绝不能省略施事者（不能说'衣服叫淋湿了'，必须说'叫雨淋湿了'）",
-                "'让'和'叫'后面绝对不能跟施事者",
-                "'让'和'叫'不能带任何动词",
-                "'让'和'叫'只能用于反问句"
+                "'叫/让'后面一定要说出施事者：叫雨淋湿了",
+                "'叫/让'后面不能有施事者",
+                "'叫/让'不能跟动词",
+                "'叫/让'只能用在问句里"
               ],
-              "correctAnswer": "'让'或'叫'的后面必须显式出现具体施事者，绝不能省略施事者（不能说'衣服叫淋湿了'，必须说'叫雨淋湿了'）",
+              "correctAnswer": "'叫/让'后面一定要说出施事者：叫雨淋湿了",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'被'字句的施事者可以省略（如'手机被偷了'）；但口语中的'让'和'叫'后面必须带出发出动作的人或物，若不知是谁也要加上'人'（如'叫人给拿走了'）。"
+              "explanation": "'被'后面可以不说施事（手机被偷了）；'叫/让'后面必须有：叫人偷了。"
             },
             {
               "id": "zh-u4-l2-q6",
@@ -4410,16 +4550,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "被一致投票通过实施 (Unanimously approved by municipal planning committee)",
-                "被彻底否决并取消立项",
-                "需要延期到下半年重新论证",
-                "委员会对其存在严重分歧"
+                "被市政规划委员会一致通过",
+                "被委员会否决",
+                "需要下半年再讨论",
+                "委员会意见不一致"
               ],
-              "correctAnswer": "被一致投票通过实施 (Unanimously approved by municipal planning committee)",
+              "correctAnswer": "被市政规划委员会一致通过",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "语音中的中性褒义被动句：'最终被……一致通过了'。"
+              "explanation": "'最终被市政规划委员会一致通过了'。"
             },
             {
               "id": "zh-u4-l2-q8",
@@ -4429,16 +4569,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "无标志意义被动句（受事主语句，如'信寄了'、'衣服洗干净了'）",
+                "意义被动句（不用'被'）：信寄了、衣服洗干净了",
                 "倒装疑问句",
-                "强制使用'把'字句",
-                "在句首加助词'着'"
+                "一定要用'把'字句",
+                "在句首加'着'"
               ],
-              "correctAnswer": "无标志意义被动句（受事主语句，如'信寄了'、'衣服洗干净了'）",
+              "correctAnswer": "意义被动句（不用'被'）：信寄了、衣服洗干净了",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "汉语是意合语言。自然事理中物体不可能自己执行动作时，直接将受事作为主语（'作业写好了'、'饭做完了'），无需画蛇添足强行使用'被'字。"
+              "explanation": "东西自己不会做动作时，直接把它当主语就行：作业写好了、饭做完了。"
             }
           ]
         },
@@ -4456,16 +4596,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "'的'修饰名词（定语标志）；'地'修饰动词/形容词（状语标志）；'得'引出动词/形容词后的评价补语（补语标志）",
-                "'的'修饰动词，'地'修饰名词，'得'修饰介词",
-                "三者只在古文中区分，现代普通话可以完全随机通用",
-                "'得'放在句子开头，'的'放在句中，'地'放在句末"
+                "'的'在名词前，'地'在动词前，'得'在动词或形容词后",
+                "'的'在动词前，'地'在名词前，'得'在句首",
+                "三个可以随便用",
+                "'得'只用在句末"
               ],
-              "correctAnswer": "'的'修饰名词（定语标志）；'地'修饰动词/形容词（状语标志）；'得'引出动词/形容词后的评价补语（补语标志）",
+              "correctAnswer": "'的'在名词前，'地'在动词前，'得'在动词或形容词后",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "记忆口诀：名词前面白勺'的'（漂亮的衣服）；动词前面土也'地'（飞快地跑）；动词形容词后面双人'得'（跑得飞快、累得很）。"
+              "explanation": "漂亮的衣服（的 + 名词）；飞快地跑（地 + 动词）；跑得飞快（动词 + 得）。"
             },
             {
               "id": "zh-u4-l3-q2",
@@ -4489,20 +4629,34 @@
             {
               "id": "zh-u4-l3-q3",
               "type": "scramble",
-              "prompt": "连词成句：将词块组合为正确运用'地'和'得'的句子：",
+              "prompt": "连词成句：'他认真地分析了数据，报告写得非常专业。'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [],
-              "correctAnswer": "他认真地分析了数据， 报告写得 非常专业。",
+              "correctAnswer": "他认真地分析了数据，报告写得非常专业。",
               "tokens": [
-                "他认真地分析了数据，",
-                "报告写得",
-                "非常专业。"
+                "他",
+                "认真地",
+                "分析了",
+                "数据，",
+                "报告",
+                "写得",
+                "非常",
+                "专业。"
               ],
-              "correctTokens": [],
+              "correctTokens": [
+                "他",
+                "认真地",
+                "分析了",
+                "数据，",
+                "报告",
+                "写得",
+                "非常",
+                "专业。"
+              ],
               "pairs": [],
-              "explanation": "'认真地'（状语修饰分析），'写得非常专业'（得引出程度补语）。"
+              "explanation": "'认真地'修饰动词'分析'；'写得非常专业'用'得'引出补语。"
             },
             {
               "id": "zh-u4-l3-q4",
@@ -4533,7 +4687,7 @@
                   "english": "Adjective + Complement (得)"
                 }
               ],
-              "explanation": ""
+              "explanation": "的：定语 + 名词；地：状语 + 动词；得：动词/形容词 + 补语。"
             },
             {
               "id": "zh-u4-l3-q5",
@@ -4581,16 +4735,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "沉着冷静地排查检修 (Calmly and composedly troubleshooting the issue)",
-                "慌张失措地向外界求援",
-                "草率地直接重启所有服务器",
-                "推卸责任给其他同事"
+                "沉着冷静地排查问题",
+                "慌慌张张地找人帮忙",
+                "马上重启所有服务器",
+                "把问题推给同事"
               ],
-              "correctAnswer": "沉着冷静地排查检修 (Calmly and composedly troubleshooting the issue)",
+              "correctAnswer": "沉着冷静地排查问题",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "语音中的状语结构为'沉着冷静地排查'。"
+              "explanation": "'沉着冷静地排查'：'地'连接状语和动词。"
             },
             {
               "id": "zh-u4-l3-q8",
@@ -4600,16 +4754,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "作为可能补语的肯定标志（如'看得懂'表示具备看懂的客观条件或能力）",
-                "表示动作已经完全结束",
-                "表示动作的被动受损",
-                "充当句子的主语"
+                "表示能够做到：看得懂 = 能看懂",
+                "表示动作已经完成",
+                "表示被动",
+                "表示动作正在进行"
               ],
-              "correctAnswer": "作为可能补语的肯定标志（如'看得懂'表示具备看懂的客观条件或能力）",
+              "correctAnswer": "表示能够做到：看得懂 = 能看懂",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'V + 得 + C'是可能补语肯定式（如'做得了'、'听得清'），否定式则是将'得'替换为'不'（'做不了'、'听不清'）。"
+              "explanation": "可能补语：看得懂（能看懂）/ 看不懂（不能看懂）。"
             }
           ]
         },
@@ -4627,16 +4781,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "来得及 (Lái de jí)",
-                "来不及 (Lái bu jí)",
-                "回得去 (Huí de qù)",
-                "买得到 (Mǎi de dào)"
+                "来得及",
+                "来不及",
+                "回得去",
+                "买得到"
               ],
-              "correctAnswer": "来得及 (Lái de jí)",
+              "correctAnswer": "来得及",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'来得及'（There is still time / will make it）与'来不及'（Too late / won't make it）是衡量时间宽裕度的固定可能补语形态。"
+              "explanation": "来得及 = there's still time；来不及 = too late。"
             },
             {
               "id": "zh-u4-l4-q2",
@@ -4665,15 +4819,27 @@
               "sentence": "",
               "missingWord": "",
               "options": [],
-              "correctAnswer": "只要大家同心协力， 困难就一定 解决得了。",
+              "correctAnswer": "只要大家同心协力，困难就一定解决得了。",
               "tokens": [
-                "只要大家同心协力，",
-                "困难就一定",
+                "只要",
+                "大家",
+                "同心协力，",
+                "困难",
+                "就",
+                "一定",
                 "解决得了。"
               ],
-              "correctTokens": [],
+              "correctTokens": [
+                "只要",
+                "大家",
+                "同心协力，",
+                "困难",
+                "就",
+                "一定",
+                "解决得了。"
+              ],
               "pairs": [],
-              "explanation": "'解决得了'（Jiějué de liǎo）表示客观上具备克服困难的切实可行性。"
+              "explanation": "'解决得了' = 能解决。只要……就……表示条件。"
             },
             {
               "id": "zh-u4-l4-q4",
@@ -4704,7 +4870,7 @@
                   "english": "Able to attend to / take care of (太忙了顾不上)"
                 }
               ],
-              "explanation": ""
+              "explanation": "这些可能补语已经成了固定说法：吃得消（受得了）、合得来（相处得好）、靠得住（可靠）、顾得上（有时间照顾）。"
             },
             {
               "id": "zh-u4-l4-q5",
@@ -4714,16 +4880,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "把字句中通常绝对不能使用可能补语（不能说'我把书看得完'，必须说'我能把书看完'）",
-                "把字句必须强制搭配可能补语",
-                "两者可以自由拼贴组合",
-                "只有否定时才可以结合"
+                "把字句里一般不用可能补语：要说'我能把书看完'",
+                "把字句一定要用可能补语",
+                "两个可以随便组合",
+                "只有否定时才能一起用"
               ],
-              "correctAnswer": "把字句中通常绝对不能使用可能补语（不能说'我把书看得完'，必须说'我能把书看完'）",
+              "correctAnswer": "把字句里一般不用可能补语：要说'我能把书看完'",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "高级语法铁律：把字句表示既定处置，而可能补语表示未发生的可能性，两者语义存在冲突。如需表达可能性，应将能愿动词'能/可以'移到'把'字前（'我能把作业写完'）。"
+              "explanation": "不说'我把书看得完'，要说'我能把书看完'。"
             },
             {
               "id": "zh-u4-l4-q6",
@@ -4752,16 +4918,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "只要今天敲定图纸，下周二完全有把握按时赶出方案 (Will definitely deliver on time if designs approved today)",
-                "即使图纸敲定也绝对来不及交付",
-                "要求将交付延后到下个月末",
-                "设计图纸存在重大缺陷无法继续"
+                "如果今天定下图纸，下周二一定能交方案",
+                "即使定下图纸也来不及",
+                "要求推迟到下个月",
+                "设计图纸有大问题"
               ],
-              "correctAnswer": "只要今天敲定图纸，下周二完全有把握按时赶出方案 (Will definitely deliver on time if designs approved today)",
+              "correctAnswer": "如果今天定下图纸，下周二一定能交方案",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "语音核心可能补语为'绝对赶得出来'（Able to rush out and deliver on time）。"
+              "explanation": "'如果今天能敲定设计图纸，我们组绝对赶得出来'。"
             },
             {
               "id": "zh-u4-l4-q8",
@@ -4771,16 +4937,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "表示对某人的人格、能力重视尊重或傲慢轻视 (To think highly of / To look down upon)",
-                "视力很好能看清远方",
-                "门票价格太贵买不起",
-                "看书看到早晨起床"
+                "尊重某人 / 轻视某人",
+                "视力好 / 视力不好",
+                "买得起票 / 买不起票",
+                "看得完书 / 看不完书"
               ],
-              "correctAnswer": "表示对某人的人格、能力重视尊重或傲慢轻视 (To think highly of / To look down upon)",
+              "correctAnswer": "尊重某人 / 轻视某人",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'看得起'（敬重、器重）与'看不起'（藐视、轻视）是汉语中高度特化的心理评价类动补熟语。"
+              "explanation": "看得起 = to respect；看不起 = to look down on。"
             }
           ]
         }
@@ -4809,16 +4975,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "通过大数据、云计算与人工智能推动传统制造业、零售业的数字化智能化升级",
-                "彻底取缔所有实体工厂，全盘转为虚拟元宇宙",
-                "要求所有消费者只能在实体店用现金交易",
-                "仅指开发更多的手机娱乐游戏应用"
+                "用大数据、人工智能等技术让传统行业升级",
+                "关闭所有实体工厂",
+                "只用现金在实体店交易",
+                "只开发更多手机游戏"
               ],
-              "correctAnswer": "通过大数据、云计算与人工智能推动传统制造业、零售业的数字化智能化升级",
+              "correctAnswer": "用大数据、人工智能等技术让传统行业升级",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'数实融合'（数智化赋能实体经济）是国家中长期经济规划中促进高质量发展与产业转型升级的核心政策用语。"
+              "explanation": "'数实融合'指数字技术和实体经济结合，推动传统行业升级。"
             },
             {
               "id": "zh-u5-l1-q2",
@@ -4831,13 +4997,13 @@
                 "强",
                 "高",
                 "立",
-                "主"
+                "信"
               ],
               "correctAnswer": "强",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'科技自立自强'（Self-reliance and strength in science and technology）是高级新闻政治文献高频固定成语化政经短语。"
+              "explanation": "'自立自强'（self-reliance）是新闻报道里的常用说法。"
             },
             {
               "id": "zh-u5-l1-q3",
@@ -4847,15 +5013,25 @@
               "sentence": "",
               "missingWord": "",
               "options": [],
-              "correctAnswer": "移动支付的普及， 极大降低了 社会交易成本。",
+              "correctAnswer": "移动支付的普及极大降低了社会交易成本。",
               "tokens": [
-                "移动支付的普及，",
-                "极大降低了",
-                "社会交易成本。"
+                "移动支付的",
+                "普及",
+                "极大",
+                "降低了",
+                "社会",
+                "交易成本。"
               ],
-              "correctTokens": [],
+              "correctTokens": [
+                "移动支付的",
+                "普及",
+                "极大",
+                "降低了",
+                "社会",
+                "交易成本。"
+              ],
               "pairs": [],
-              "explanation": "标准的宏观经济社论语篇架构：主语(现象名词短语) + 状语 + 谓语(动宾结构)。"
+              "explanation": "主语（移动支付的普及）+ 状语（极大）+ 谓语（降低了）+ 宾语（社会交易成本）。"
             },
             {
               "id": "zh-u5-l1-q4",
@@ -4886,7 +5062,7 @@
                   "english": "Inclusive finance for small businesses"
                 }
               ],
-              "explanation": ""
+              "explanation": "这些是经济新闻中的高频词：算力（computing power）、新质生产力、供应链韧性（resilience）、普惠金融（inclusive finance）。"
             },
             {
               "id": "zh-u5-l1-q5",
@@ -4896,16 +5072,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "'同比'指与上一年同期相比；'环比'指与相邻的上一个统计周期（如上一月/上一季）相比",
-                "'同比'指比同行业；'环比'指比全球平均",
-                "两者完全相同，只是不同学派的翻译",
-                "'同比'只看数量，'环比'只看金额"
+                "'同比'和去年同期比；'环比'和上一个周期（上个月、上个季度）比",
+                "'同比'和同行业比；'环比'和全球比",
+                "两者意思一样",
+                "'同比'看数量；'环比'看金额"
               ],
-              "correctAnswer": "'同比'指与上一年同期相比；'环比'指与相邻的上一个统计周期（如上一月/上一季）相比",
+              "correctAnswer": "'同比'和去年同期比；'环比'和上一个周期（上个月、上个季度）比",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "HSK 5/6级图表阅读必考：'同比增长15%'（Year-on-Year vs same period last year）；'环比增长2%'（Month-on-Month vs previous contiguous cycle）。"
+              "explanation": "同比增长 15% = year-on-year；环比增长 2% = month-on-month (or quarter-on-quarter)."
             },
             {
               "id": "zh-u5-l1-q6",
@@ -4934,16 +5110,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "技术自主创新与健全完善的产业链体系 (Technological innovation & complete industrial chains)",
-                "主要依赖从国外大规模进口核心电池部件",
-                "国内市场饱和已无法进行海外出口",
-                "车辆生产成本居高不下"
+                "技术创新和完善的产业链",
+                "从国外进口电池",
+                "国内市场太小",
+                "生产成本低"
               ],
-              "correctAnswer": "技术自主创新与健全完善的产业链体系 (Technological innovation & complete industrial chains)",
+              "correctAnswer": "技术创新和完善的产业链",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "语音中的核心结论为：'技术创新与完善的产业链成为出海的核心驱动力'。"
+              "explanation": "'技术创新与完善的产业链成为出海的核心驱动力'。"
             },
             {
               "id": "zh-u5-l1-q8",
@@ -4953,16 +5129,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "赋予能力/技术支撑以推动其产出更大价值 (Empower / Enable)",
-                "强制收取能源费用",
-                "停止供应电力资源",
-                "没收全部数字资产"
+                "给予能力和技术支持（empower）",
+                "收取能源费用",
+                "停止供电",
+                "没收资产"
               ],
-              "correctAnswer": "赋予能力/技术支撑以推动其产出更大价值 (Empower / Enable)",
+              "correctAnswer": "给予能力和技术支持（empower）",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'数字技术为传统行业赋能'（Digital technologies empower traditional industries）是当下最典型的跨领域隐喻新词。"
+              "explanation": "'赋能'= to empower：数字技术为传统行业赋能。"
             }
           ]
         },
@@ -4980,16 +5156,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "力争2030年前实现碳达峰，2060年前实现碳中和 (Carbon Peak before 2030, Carbon Neutrality before 2060)",
-                "2025年碳达峰，2035年碳中和",
-                "2050年碳达峰，2100年碳中和",
-                "立即全面停止一切碳排放工业"
+                "2030 年前碳达峰，2060 年前碳中和",
+                "2025 年碳达峰，2035 年碳中和",
+                "2030 年前碳中和，2060 年前碳达峰",
+                "2050 年碳达峰，2100 年碳中和"
               ],
-              "correctAnswer": "力争2030年前实现碳达峰，2060年前实现碳中和 (Carbon Peak before 2030, Carbon Neutrality before 2060)",
+              "correctAnswer": "2030 年前碳达峰，2060 年前碳中和",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "根据国家重大绿色战略部署：中国力争在2030年前二氧化碳排放达到峰值（碳达峰），努力争取在2060年前实现二氧化碳净零排放（碳中和）。"
+              "explanation": "中国的'双碳'目标：力争 2030 年前碳排放达到峰值，2060 年前实现碳中和。"
             },
             {
               "id": "zh-u5-l2-q2",
@@ -5018,15 +5194,23 @@
               "sentence": "",
               "missingWord": "",
               "options": [],
-              "correctAnswer": "保护生态环境， 就是 保护生产力。",
+              "correctAnswer": "保护生态环境就是保护生产力。",
               "tokens": [
-                "保护生态环境，",
+                "保护",
+                "生态环境",
                 "就是",
-                "保护生产力。"
+                "保护",
+                "生产力。"
               ],
-              "correctTokens": [],
+              "correctTokens": [
+                "保护",
+                "生态环境",
+                "就是",
+                "保护",
+                "生产力。"
+              ],
               "pairs": [],
-              "explanation": "名言哲理型议论句：动宾短语充当主题主语，'就是'连接本质判断。"
+              "explanation": "动宾短语作主语，'就是'表示判断。"
             },
             {
               "id": "zh-u5-l2-q4",
@@ -5057,7 +5241,7 @@
                   "english": "Circular economy model (reuse/recycle)"
                 }
               ],
-              "explanation": ""
+              "explanation": "环保话题的常用术语：碳排放交易、生物多样性、可再生能源、循环经济。"
             },
             {
               "id": "zh-u5-l2-q5",
@@ -5067,16 +5251,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "立破并举：通过绿色低碳新兴产业创造高附加值就业的客观数据，论证生态与经济的协同增效",
-                "承认环境与经济绝对不相容，全盘放弃工业",
-                "声称全球变暖纯属自然现象，与人类生产无关",
-                "仅仅列举古代神话故事进行直觉辩护"
+                "用绿色产业创造就业等数据，说明环保和经济可以互相促进",
+                "承认环保一定会损害经济",
+                "说气候变化和人类无关",
+                "只讲古代故事"
               ],
-              "correctAnswer": "立破并举：通过绿色低碳新兴产业创造高附加值就业的客观数据，论证生态与经济的协同增效",
+              "correctAnswer": "用绿色产业创造就业等数据，说明环保和经济可以互相促进",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "中高级中文议论文（Dokkai / 议论文阅读）的核心思维特征是辩证统一：发展与保护不是零和博弈（Zero-sum game），而是绿色转型催生新增长动能。"
+              "explanation": "议论文驳论时常用事实和数据：例如绿色产业创造了新的就业机会。"
             },
             {
               "id": "zh-u5-l2-q6",
@@ -5105,16 +5289,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "生态改善（气候）与民生增收（光伏及种植）的双重红利",
-                "仅改善了旅游景观，造成当地农牧民收入大幅减少",
-                "导致沙漠化进一步加剧恶化",
-                "由于成本过高被迫停工"
+                "改善了气候，也增加了农牧民的收入",
+                "只改善了风景，收入减少了",
+                "沙漠化更严重了",
+                "因为成本太高停工了"
               ],
-              "correctAnswer": "生态改善（气候）与民生增收（光伏及种植）的双重红利",
+              "correctAnswer": "改善了气候，也增加了农牧民的收入",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "语音强调了治理的复合效益：'不仅改善了……更为……开辟了增收新渠道'。"
+              "explanation": "'不仅改善了当地小气候，更为周边农牧民开辟了增收新渠道'。"
             },
             {
               "id": "zh-u5-l2-q8",
@@ -5124,16 +5308,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "为了眼前片面微小利益而彻底透支摧毁赖以生存的长远自然资本",
-                "在湖泊里捕捞大量肥鱼并进行分销",
-                "修筑水坝水库阻断河流自然流淌",
-                "科学家在深海进行鱼类基因测序"
+                "为了眼前利益破坏长远的资源",
+                "在湖里大量捕鱼",
+                "修建水坝",
+                "研究鱼类基因"
               ],
-              "correctAnswer": "为了眼前片面微小利益而彻底透支摧毁赖以生存的长远自然资本",
+              "correctAnswer": "为了眼前利益破坏长远的资源",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'竭泽而渔'（Draining the pond to catch all the fish）是中文论述可持续发展时最经典的典故成语，斥责短视剥削自然的行为。"
+              "explanation": "'竭泽而渔'：把湖水弄干来捉鱼，比喻只顾眼前、不顾将来。"
             }
           ]
         },
@@ -5151,16 +5335,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "从已知的一件事情中能够类推推知其他同类事物的规律，具有极强的触类旁通能力",
-                "一个人做一道数学题需要反复演算三遍",
-                "三个人共同合力完成一个工程项目",
-                "只要反对别人的三次意见就可以通过方案"
+                "从一件事类推出其他同类的事",
+                "一道题做三遍",
+                "三个人合作完成一件事",
+                "反对三次以后就同意"
               ],
-              "correctAnswer": "从已知的一件事情中能够类推推知其他同类事物的规律，具有极强的触类旁通能力",
+              "correctAnswer": "从一件事类推出其他同类的事",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'举一反三'（Draw inferences about other cases from one instance）是中文描述学习领悟力强、能触类旁通的最常用褒义成语。"
+              "explanation": "'举一反三'出自《论语》，形容善于类推、学习能力强。"
             },
             {
               "id": "zh-u5-l3-q2",
@@ -5184,20 +5368,30 @@
             {
               "id": "zh-u5-l3-q3",
               "type": "scramble",
-              "prompt": "连词成句：将成语与词语组合为'学习任何外语都必须循序渐进'：",
+              "prompt": "连词成句：'学习任何外语都必须循序渐进。'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [],
-              "correctAnswer": "学习任何外语， 都必须 循序渐进。",
+              "correctAnswer": "学习任何外语都必须循序渐进。",
               "tokens": [
-                "学习任何外语，",
-                "都必须",
+                "学习",
+                "任何",
+                "外语",
+                "都",
+                "必须",
                 "循序渐进。"
               ],
-              "correctTokens": [],
+              "correctTokens": [
+                "学习",
+                "任何",
+                "外语",
+                "都",
+                "必须",
+                "循序渐进。"
+              ],
               "pairs": [],
-              "explanation": "'循序渐进'（Xún xù jiàn jìn）指按照科学合理的次序步骤逐渐深入推进。"
+              "explanation": "'循序渐进'：按照顺序一步一步前进。"
             },
             {
               "id": "zh-u5-l3-q4",
@@ -5228,7 +5422,7 @@
                   "english": "Derogatory (贬义): Ruining the effect by adding redundant extras"
                 }
               ],
-              "explanation": ""
+              "explanation": "成语有褒贬：饮水思源（褒）、掩耳盗铃（贬）、防患未然（褒/中性）、画蛇添足（贬）。"
             },
             {
               "id": "zh-u5-l3-q5",
@@ -5238,16 +5432,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "违反客观发展规律急于求成，反而会造成毁灭性的坏结果",
-                "农民应该每天多给庄稼浇水施肥",
-                "只要勤奋刻苦，禾苗就一定能提前长高",
-                "要善于使用高科技手段改良农业品种"
+                "违反规律、急于求成，反而坏事",
+                "农民要多浇水",
+                "只要努力，禾苗就能长得更快",
+                "要用科技改良农业"
               ],
-              "correctAnswer": "违反客观发展规律急于求成，反而会造成毁灭性的坏结果",
+              "correctAnswer": "违反规律、急于求成，反而坏事",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'拔苗助长'（Spoil things by excessive eagerness / pull up seedlings to help them grow）用来警示违背自然成长客观规律的急躁妄动。"
+              "explanation": "'拔苗助长'：把禾苗往上拔想让它长快，结果禾苗死了。"
             },
             {
               "id": "zh-u5-l3-q6",
@@ -5276,16 +5470,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "在困难发生之前提前做好充分的防范准备 (Prepare contingencies well in advance)",
-                "下大雨之前必须要买一把结实的雨伞",
-                "只要天气晴朗就可以高枕无忧",
-                "企业应该立即放弃当前的所有业务"
+                "事先做好准备",
+                "下雨前买伞",
+                "天气好就不用担心",
+                "放弃所有业务"
               ],
-              "correctAnswer": "在困难发生之前提前做好充分的防范准备 (Prepare contingencies well in advance)",
+              "correctAnswer": "事先做好准备",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'未雨绸缪'（Wèi yǔ chóumóu）本义是趁天没下雨先修缮房屋门窗，比喻事先做好充分防范准备。"
+              "explanation": "'未雨绸缪'：趁没下雨先修好门窗，比喻事先做好准备。"
             },
             {
               "id": "zh-u5-l3-q8",
@@ -5295,16 +5489,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "成语大多数为四字格，结构紧密定型，在句中可充当主语、谓语、定语、状语或补语",
-                "成语只能作句子的主语，不能作谓语",
-                "成语只能在诗歌中出现，现代报刊禁止使用成语",
-                "成语字序可以根据押韵需要任意颠倒调换"
+                "成语多是四字格，结构固定，在句中可以作主语、谓语、定语、状语等",
+                "成语只能作主语",
+                "成语只出现在诗歌里",
+                "成语的字序可以随意调换"
               ],
-              "correctAnswer": "成语大多数为四字格，结构紧密定型，在句中可充当主语、谓语、定语、状语或补语",
+              "correctAnswer": "成语多是四字格，结构固定，在句中可以作主语、谓语、定语、状语等",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "汉语成语凝练典雅，结构高度定型化（四字居多），语法功能齐备（如'他精益求精[谓语]'、'胸有成竹地走上台[状语]'）。"
+              "explanation": "成语结构固定，不能改字序；用法灵活：'他精益求精'（谓语）、'胸有成竹地走上台'（状语）。"
             }
           ]
         },
@@ -5322,16 +5516,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "由单音节口语动词转向双音节典雅书面语词（如：买 → 采购；看 → 审阅；给 → 赋予/提供；帮 → 协助）",
-                "书面语一律只能使用单音节古汉语词",
-                "书面语与口语词汇完全一模一样，没有任何文体区别",
-                "书面语一律使用外来音译词"
+                "口语单音节词变成书面双音节词：买 → 采购，看 → 审阅",
+                "书面语只用单音节古语词",
+                "书面语和口语用词一样",
+                "书面语多用外来词"
               ],
-              "correctAnswer": "由单音节口语动词转向双音节典雅书面语词（如：买 → 采购；看 → 审阅；给 → 赋予/提供；帮 → 协助）",
+              "correctAnswer": "口语单音节词变成书面双音节词：买 → 采购，看 → 审阅",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "普通话文体等级（Register）的阶梯标志之一就是由单音节白话词向双音节书面规范词汇的系统升级。"
+              "explanation": "正式文体里常把单音节口语词换成双音节书面词：帮 → 协助，给 → 提供。"
             },
             {
               "id": "zh-u5-l4-q2",
@@ -5350,25 +5544,35 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'鉴于'（Jiànyú，In view of / Seeing that）是正式公文、法令与学术分析中引出原因前置背景的高级书面介词。"
+              "explanation": "'鉴于'（in view of）引出原因，多用于正式文件：鉴于原材料涨价，……"
             },
             {
               "id": "zh-u5-l4-q3",
               "type": "scramble",
-              "prompt": "连词成句：将书面语词汇排列成具有严谨逻辑论证风格的句子：",
+              "prompt": "连词成句：'毋庸置疑，创新乃是发展的第一动力。'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [],
-              "correctAnswer": "毋庸置疑， 科技创新乃是推动历史进步的 核心驱动力。",
+              "correctAnswer": "毋庸置疑，创新乃是发展的第一动力。",
               "tokens": [
                 "毋庸置疑，",
-                "科技创新乃是推动历史进步的",
-                "核心驱动力。"
+                "创新",
+                "乃是",
+                "发展的",
+                "第一",
+                "动力。"
               ],
-              "correctTokens": [],
+              "correctTokens": [
+                "毋庸置疑，",
+                "创新",
+                "乃是",
+                "发展的",
+                "第一",
+                "动力。"
+              ],
               "pairs": [],
-              "explanation": "'毋庸置疑'（Beyond all doubt / Needless to say）是议论文断定客观规律的权威书面语套语；'乃是'为书面系词。"
+              "explanation": "'毋庸置疑'= beyond doubt；'乃是'是书面语的'是'。"
             },
             {
               "id": "zh-u5-l4-q4",
@@ -5399,7 +5603,7 @@
                   "english": "Formal: 听取民意诉求 (Tīngqǔ mínyì)"
                 }
               ],
-              "explanation": ""
+              "explanation": "口语和书面语的对应：去北京开会 → 赴京参会；回信 → 函复；弄出来 → 拟定；问问 → 听取。"
             },
             {
               "id": "zh-u5-l4-q5",
@@ -5409,16 +5613,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "'从而'表示上文导致了自然发生的结果或目的（Result/Consequence）；'进而'表示在已有基础上有更进一步的行动深化（Progressive step forward）",
-                "'从而'表原因，'进而'表转折",
-                "两者完全同义，没有任何语法差异",
-                "'从而'只能用于否定，'进而'只能用于疑问"
+                "'从而'引出结果；'进而'表示在此基础上更进一步",
+                "'从而'表示原因；'进而'表示转折",
+                "两者意思一样",
+                "'从而'只用于否定句"
               ],
-              "correctAnswer": "'从而'表示上文导致了自然发生的结果或目的（Result/Consequence）；'进而'表示在已有基础上有更进一步的行动深化（Progressive step forward）",
+              "correctAnswer": "'从而'引出结果；'进而'表示在此基础上更进一步",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "高阶考点辨析：'优化营商环境，[从而]吸引大量外资（结果）'；'企业先站稳国内市场，[进而]拓展海外业务（递进步伐）'。"
+              "explanation": "优化环境，从而吸引外资（结果）；先站稳国内市场，进而拓展海外（更进一步）。"
             },
             {
               "id": "zh-u5-l4-q6",
@@ -5429,15 +5633,15 @@
               "missingWord": "且",
               "options": [
                 "且",
-                "并",
-                "但",
-                "而"
+                "或",
+                "若",
+                "乃"
               ],
               "correctAnswer": "且",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "单音节连词'且'（Qiě）在书面语中常连接并列或递进分句（相当于'而且'），语言极为凝练。"
+              "explanation": "'且'= 而且，书面语中连接递进的内容：疗效显著，且无明显副作用。"
             },
             {
               "id": "zh-u5-l4-q7",
@@ -5447,16 +5651,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "基于跨学科视角系统探究人工智能对知识生产机制的影响 (Explore AI impact on knowledge production)",
-                "呼吁停止一切与计算机相关的学术科研活动",
-                "证明传统手工印刷术具有不可超越的优越性",
-                "批判所有跨学科研究方法缺乏严谨性"
+                "从跨学科角度研究人工智能对知识生产的影响",
+                "呼吁停止计算机研究",
+                "证明手工印刷更好",
+                "批评跨学科研究"
               ],
-              "correctAnswer": "基于跨学科视角系统探究人工智能对知识生产机制的影响 (Explore AI impact on knowledge production)",
+              "correctAnswer": "从跨学科角度研究人工智能对知识生产的影响",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "语音展现了极为典雅的学术汉语结构：'基于……视角，旨在探究……影响机制'。"
+              "explanation": "'基于跨学科视角，旨在系统探究人工智能对当代知识生产范式的影响机制'。"
             },
             {
               "id": "zh-u5-l4-q8",
@@ -5466,16 +5670,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "提出明确中心论点 (Thesis) → 列举多维度客观论据与实证数据 (Evidence) → 得出深化总结结论 (Conclusion)",
-                "先罗列无关故事，最后一句点题",
-                "只提出反对意见，不提供任何论据",
-                "全篇只使用感叹句发泄情绪"
+                "论点 → 论据 → 结论",
+                "先讲故事，最后一句点题",
+                "只提反对意见，没有论据",
+                "全篇用感叹句"
               ],
-              "correctAnswer": "提出明确中心论点 (Thesis) → 列举多维度客观论据与实证数据 (Evidence) → 得出深化总结结论 (Conclusion)",
+              "correctAnswer": "论点 → 论据 → 结论",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "学术与考试议论文写作标准的'总—分—总'结构：论点明确、论据充分、论证严密、结论有力。"
+              "explanation": "议论文常用'总—分—总'结构：提出论点、用论据证明、得出结论。"
             }
           ]
         }
@@ -5504,19 +5708,19 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "充当结构助词相当于'的'（发展之路），或充当第三人称代词相当于'它/他'（取之不尽）",
-                "只能表示疑问语气，相当于'吗'",
-                "表示命令祈使，相当于'快一点'",
-                "只充当数词'十'的意思"
+                "相当于'的'（发展之路），或作代词指人或事（取之不尽）",
+                "相当于'吗'",
+                "相当于'快一点'",
+                "相当于数字'十'"
               ],
-              "correctAnswer": "充当结构助词相当于'的'（发展之路），或充当第三人称代词相当于'它/他'（取之不尽）",
+              "correctAnswer": "相当于'的'（发展之路），或作代词指人或事（取之不尽）",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'之'是现代中文保留最广泛的文言虚词：作定语标记（相当于'的'，如'无价之宝'）；作动词宾语代词（代人或事物，如'求之不得'、'避之不及'）。"
+              "explanation": "'之'最常见的两个用法：结构助词（无价之宝 = 无价的宝）和代词（求之不得 = 求它不得）。"
             },
             {
-              "id": "zh-u6-l2-q2",
+              "id": "zh-u6-l1-q2",
               "type": "fill_blank",
               "prompt": "",
               "phrase": "",
@@ -5532,25 +5736,39 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'立竿见影之效'（Immediate visible effect）为典型文言四字短语，'之'在此充当结构助词'的'。"
+              "explanation": "'立竿见影之效' = 立竿见影的效果。'之'相当于'的'。"
             },
             {
               "id": "zh-u6-l1-q3",
               "type": "scramble",
-              "prompt": "连词成句：将文言虚词'以'排列成表达'以人为本，以德治国'的典雅政论名句：",
+              "prompt": "连词成句：'以人为本，以德治国。'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [],
-              "correctAnswer": "坚持以人为本， 推进 依法治国。",
+              "correctAnswer": "以人为本，以德治国。",
               "tokens": [
-                "坚持以人为本，",
-                "推进",
-                "依法治国。"
+                "以",
+                "人",
+                "为",
+                "本，",
+                "以",
+                "德",
+                "治",
+                "国。"
               ],
-              "correctTokens": [],
+              "correctTokens": [
+                "以",
+                "人",
+                "为",
+                "本，",
+                "以",
+                "德",
+                "治",
+                "国。"
+              ],
               "pairs": [],
-              "explanation": "虚词'以'（Yǐ）在现代政论文中常充当介词（'拿/用/依凭'），引出治理的根本基准与出发点。"
+              "explanation": "'以……为……'= 把……当作……。以人为本：把人当作根本。"
             },
             {
               "id": "zh-u6-l1-q4",
@@ -5581,7 +5799,7 @@
                   "english": "Preposition / Conjunction: in order to (以此证明 / 严以律己)"
                 }
               ],
-              "explanation": ""
+              "explanation": "现代书面语里常见的文言虚词：其（他的/它的）、所（所 + 动词 = 名词性短语）、于（在/从/比）、以（用/来）。"
             },
             {
               "id": "zh-u6-l1-q5",
@@ -5591,16 +5809,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "名词性短语（表示动作涉及的对象或内容，'所看到的、所能做到的'）",
-                "形容词性短语，只能作状语",
-                "副词性短语，表示速度极快",
-                "拟声词短语"
+                "名词性短语，指'……的东西'（所见 = 看见的东西）",
+                "形容词短语，只能作状语",
+                "副词短语",
+                "拟声词"
               ],
-              "correctAnswer": "名词性短语（表示动作涉及的对象或内容，'所看到的、所能做到的'）",
+              "correctAnswer": "名词性短语，指'……的东西'（所见 = 看见的东西）",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "古汉语'所字结构'（所+动词）直接名物化：'所见'即'看见的事物'；'所想'即'心里思考的事情'。"
+              "explanation": "'所 + 动词'变成名词：所见所闻 = 看见的和听见的。"
             },
             {
               "id": "zh-u6-l1-q6",
@@ -5629,16 +5847,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "如大海般包容博大的宽阔胸襟与无私刚正的品格 (Broad-minded tolerance and upright integrity)",
-                "呼吁多到海边修建堤坝防洪",
-                "主张每个人都要满足于物质欲望",
-                "认为只有高山才能称得上伟大"
+                "胸怀宽广、包容一切，没有私欲就能正直坚强",
+                "要在海边修堤坝",
+                "人应该满足物质欲望",
+                "只有高山才伟大"
               ],
-              "correctAnswer": "如大海般包容博大的宽阔胸襟与无私刚正的品格 (Broad-minded tolerance and upright integrity)",
+              "correctAnswer": "胸怀宽广、包容一切，没有私欲就能正直坚强",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "语音为中华传统人格修养千古对联：'有容乃大'（Tolerance brings greatness）与'无欲则刚'（Selflessness brings integrity）。"
+              "explanation": "'海纳百川，有容乃大；壁立千仞，无欲则刚'：宽容才能伟大，无私才能刚正。"
             },
             {
               "id": "zh-u6-l1-q8",
@@ -5648,16 +5866,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "相当于比较介词'比' (Than)",
-                "相当于方位介词'在' (In/At)",
-                "相当于动词'给' (Give)",
-                "相当于副词'很' (Very)"
+                "相当于'比'",
+                "相当于'在'",
+                "相当于'给'",
+                "相当于'很'"
               ],
-              "correctAnswer": "相当于比较介词'比' (Than)",
+              "correctAnswer": "相当于'比'",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "古汉语中'形容词 + 于 + 比较对象'表示比较（A比B更...），如'重于泰山'（比泰山还重）、'深于大海'（比大海还深）。"
+              "explanation": "'重于泰山'= 比泰山还重。'形容词 + 于 + 比较对象'表示比较。"
             }
           ]
         },
@@ -5675,16 +5893,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "说：'哪里哪里，您过奖了，我还要多向您学习。' (Humble deflection of praise)",
-                "说：'是的，我确实比周围所有人都优秀。'",
-                "默不作声立刻转身离开",
-                "反问对方：'你为什么现在才发现？'"
+                "'哪里哪里，您过奖了。'",
+                "'是的，我确实很优秀。'",
+                "'谢谢，我也这么觉得。'",
+                "'你说得对，大家都这么说。'"
               ],
-              "correctAnswer": "说：'哪里哪里，您过奖了，我还要多向您学习。' (Humble deflection of praise)",
+              "correctAnswer": "'哪里哪里，您过奖了。'",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "中华文化讲究'满招损，谦受益'。面对赞誉时，以'哪里哪里'（Where where）或'您过奖了/愧不敢当'作为客气谦辞，是成熟优雅的情商体现。"
+              "explanation": "听到夸奖，传统上要谦虚：'哪里哪里'、'您过奖了'。"
             },
             {
               "id": "zh-u6-l2-q2",
@@ -5708,20 +5926,36 @@
             {
               "id": "zh-u6-l2-q3",
               "type": "scramble",
-              "prompt": "连词成句：将委婉推脱的社交客套用语组合成句：",
+              "prompt": "连词成句：'这个想法原则上我们赞成，但还要再研究研究。'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [],
-              "correctAnswer": "这件事我原则上支持， 但具体落实 还要进一步研究研究。",
+              "correctAnswer": "这个想法原则上我们赞成，但还要再研究研究。",
               "tokens": [
-                "这件事我原则上支持，",
-                "但具体落实",
-                "还要进一步研究研究。"
+                "这个",
+                "想法",
+                "原则上",
+                "我们",
+                "赞成，",
+                "但",
+                "还要",
+                "再",
+                "研究研究。"
               ],
-              "correctTokens": [],
+              "correctTokens": [
+                "这个",
+                "想法",
+                "原则上",
+                "我们",
+                "赞成，",
+                "但",
+                "还要",
+                "再",
+                "研究研究。"
+              ],
               "pairs": [],
-              "explanation": "典型的体制与公文软拒绝辞令：'原则上赞成，但还要研究研究'往往意味着现实中有较大阻力或暂不予批准。"
+              "explanation": "'原则上赞成，但还要研究研究'常是委婉的拒绝或推迟。"
             },
             {
               "id": "zh-u6-l2-q4",
@@ -5752,7 +5986,7 @@
                   "english": "Stubbornly clinging to superficial vanity at great personal suffering"
                 }
               ],
-              "explanation": ""
+              "explanation": "和'面子'有关的说法：给面子（尊重对方）、丢面子（丢脸）、看在……的面子上（为了第三方）、死要面子活受罪（为了面子吃苦）。"
             },
             {
               "id": "zh-u6-l2-q5",
@@ -5762,16 +5996,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "继续真诚坚持相赠，解释这只是微薄心意，经过两三次客气推让后双方圆满达成礼尚往来",
-                "立刻把礼物装回包里不再赠送，并责怪对方说话不算数",
-                "大发雷霆斥责对方不给面子",
-                "立即要求对方折合成现金转账"
+                "真诚地继续送，说只是一点心意，推让两三次后对方收下",
+                "马上把礼物收回来",
+                "生气地责怪对方",
+                "要求对方付钱"
               ],
-              "correctAnswer": "继续真诚坚持相赠，解释这只是微薄心意，经过两三次客气推让后双方圆满达成礼尚往来",
+              "correctAnswer": "真诚地继续送，说只是一点心意，推让两三次后对方收下",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "礼仪学中的'三辞三让'：受赠方的初次推辞通常是出于客套与修养，并非真正绝情拒斥，需要赠送方真诚坚持表态方显尊重。"
+              "explanation": "第一次推辞通常是客气，送礼的人应该再坚持一下。"
             },
             {
               "id": "zh-u6-l2-q6",
@@ -5800,16 +6034,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "一种亲切热情的社交客套寒暄（具体聚会时间并未敲定） (A polite social pleasantry, date not yet fixed)",
-                "已经预订好了今晚七点的豪华宴会包间",
-                "严厉要求对方下周一必须到自己家做客",
-                "向对方索要老家土特产的快递费"
+                "一句客气话，具体时间还没定",
+                "今晚已经订好了饭店",
+                "要求对方下周一一定来",
+                "要对方付快递费"
               ],
-              "correctAnswer": "一种亲切热情的社交客套寒暄（具体聚会时间并未敲定） (A polite social pleasantry, date not yet fixed)",
+              "correctAnswer": "一句客气话，具体时间还没定",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'改天'（Another day）、'有空'（When free）是著名的弹性社交润滑剂，表达情谊与友好姿态，具体行程需日后专门正式确认。"
+              "explanation": "'改天有空我做东'表示友好，但时间要以后再约。"
             },
             {
               "id": "zh-u6-l2-q8",
@@ -5819,16 +6053,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "尊称对方父亲为'令尊'，谦称自己父亲为'家父'",
-                "尊称对方父亲为'家父'，称自己父亲为'令尊'",
-                "双方均称'舍父'",
-                "双方均称'小父'"
+                "称对方父亲'令尊'，称自己父亲'家父'",
+                "称对方父亲'家父'，称自己父亲'令尊'",
+                "都称'舍父'",
+                "都称'令尊'"
               ],
-              "correctAnswer": "尊称对方父亲为'令尊'，谦称自己父亲为'家父'",
+              "correctAnswer": "称对方父亲'令尊'，称自己父亲'家父'",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "古代谦敬对偶铁律：'家大舍小令他人'。对人称自己的长辈用'家'（家父、家母）；称对方的尊亲用'令'（令尊、令堂、令郎、令爱）。"
+              "explanation": "'家'用于自己的长辈（家父、家母）；'令'用于对方的家人（令尊、令堂）。"
             }
           ]
         },
@@ -5846,16 +6080,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "对家族血脉亲情的崇高凝聚、对劳作成果的感恩及祈求新年'岁岁平安、五谷丰登'的圆满期许",
-                "纯粹为了测试厨师的烹饪技术水平",
-                "为了响应地方商业街区的消费促销指标",
-                "没有任何特定文化内涵，仅是一顿普通的晚饭"
+                "家人团聚、感恩过去、祝愿新年平安",
+                "测试厨师的手艺",
+                "为了商场促销",
+                "只是一顿普通的晚饭"
               ],
-              "correctAnswer": "对家族血脉亲情的崇高凝聚、对劳作成果的感恩及祈求新年'岁岁平安、五谷丰登'的圆满期许",
+              "correctAnswer": "家人团聚、感恩过去、祝愿新年平安",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "除夕团圆饭（年夜饭）承载着数千年中华民族安土重迁、尊祖敬宗与家庭亲情团圆的至高文化心理诉求。"
+              "explanation": "年夜饭象征全家团圆和对新年的美好祝愿。"
             },
             {
               "id": "zh-u6-l3-q2",
@@ -5879,20 +6113,26 @@
             {
               "id": "zh-u6-l3-q3",
               "type": "scramble",
-              "prompt": "连词成句：将《论语》中关于人际与天下秩序的最高哲学命题组合成句：",
+              "prompt": "连词成句：《论语》'君子和而不同，小人同而不和。'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [],
-              "correctAnswer": "君子和而不同， 小人 同而不和。",
+              "correctAnswer": "君子和而不同，小人同而不和。",
               "tokens": [
-                "君子和而不同，",
+                "君子",
+                "和而不同，",
                 "小人",
                 "同而不和。"
               ],
-              "correctTokens": [],
+              "correctTokens": [
+                "君子",
+                "和而不同，",
+                "小人",
+                "同而不和。"
+              ],
               "pairs": [],
-              "explanation": "孔子著名论断：'和而不同'（Harmonious yet distinct / diversity in harmony）是中华文化处理文明多样性与人际差异的最高哲学智慧。"
+              "explanation": "'和而不同'：和谐相处，但保留各自不同的看法。"
             },
             {
               "id": "zh-u6-l3-q4",
@@ -5923,7 +6163,7 @@
                   "english": "赏明月、吃月饼、祈求合家团聚 (Moon appreciation)"
                 }
               ],
-              "explanation": ""
+              "explanation": "春节（春联、饺子、红包）、清明（扫墓）、端午（龙舟、粽子）、中秋（赏月、月饼）。"
             },
             {
               "id": "zh-u6-l3-q5",
@@ -5933,16 +6173,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "顺应万事万物的内在客观规律，不妄加盲目的人为干预与主观强求，从而达成最自然的良性治理",
-                "什么工作都不做，彻底躺平放弃思考",
-                "所有大自然发生的事情都不需要关注",
-                "鼓励人们破坏一切社会规则"
+                "顺应事物的自然规律，不强行干预",
+                "什么都不做",
+                "不关心自然",
+                "破坏社会规则"
               ],
-              "correctAnswer": "顺应万事万物的内在客观规律，不妄加盲目的人为干预与主观强求，从而达成最自然的良性治理",
+              "correctAnswer": "顺应事物的自然规律，不强行干预",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'无为'并非消极不作为，而是'不妄为'（Do not act against nature's laws）——遵循事物固有的内在法则行事。"
+              "explanation": "'无为'不是不做事，而是不违背规律去做事。"
             },
             {
               "id": "zh-u6-l3-q6",
@@ -5955,13 +6195,13 @@
                 "天下",
                 "世界",
                 "万物",
-                "苍生"
+                "国家"
               ],
               "correctAnswer": "天下",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "出自《礼记·大学》：修身、齐家、治国、平天下，是儒家传统士大夫经世致用的终极政治伦理纲领。"
+              "explanation": "《礼记·大学》：修身、齐家、治国、平天下。"
             },
             {
               "id": "zh-u6-l3-q7",
@@ -5971,16 +6211,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "即使自己离职凋零，也要化作养料继续培育滋养下一代新人 (Selfless dedication to nurturing the next generation)",
-                "抱怨春天的鲜花太容易凋谢",
-                "提醒园丁要定期清理花园里的泥土",
-                "认为大自然中的花草毫无利用价值"
+                "即使自己凋落，也要滋养下一代",
+                "抱怨花开得太短",
+                "提醒园丁清理泥土",
+                "认为落花没有用"
               ],
-              "correctAnswer": "即使自己离职凋零，也要化作养料继续培育滋养下一代新人 (Selfless dedication to nurturing the next generation)",
+              "correctAnswer": "即使自己凋落，也要滋养下一代",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "语音为中华民族传唱不息的奉献精神名句：'化作春泥更护花'。"
+              "explanation": "'落红不是无情物，化作春泥更护花'：落花变成泥土，继续保护新花。"
             },
             {
               "id": "zh-u6-l3-q8",
@@ -5990,16 +6230,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "阴阳五行平衡学说与'药食同源'天人合一理念",
-                "机械唯物还原论",
-                "纯粹的卡路里热量计算法",
-                "西方解剖病理学"
+                "阴阳五行的平衡和'药食同源'",
+                "机械唯物论",
+                "只计算卡路里",
+                "西方解剖学"
               ],
-              "correctAnswer": "阴阳五行平衡学说与'药食同源'天人合一理念",
+              "correctAnswer": "阴阳五行的平衡和'药食同源'",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "中国饮食与医道同源（'药食同源'），注重四气五味（寒热温凉）、阴阳调和与天人应和，体现了深厚的系统论整体观。"
+              "explanation": "中医和中国饮食都讲阴阳平衡、'药食同源'。"
             }
           ]
         },
@@ -6017,16 +6257,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "采用'核心语义功能意译 + 展开具体限定阐释'，避免孤立字面硬译导致外国受众产生认知困惑",
-                "把每个汉字拼音首字母简单拼凑在一起即可",
-                "直接删除不译，当作这些概念不存在",
-                "把每个汉字按字面逐字查字典死板直译"
+                "意译核心意思，并补充解释",
+                "只用拼音首字母",
+                "直接删掉不译",
+                "逐字直译"
               ],
-              "correctAnswer": "采用'核心语义功能意译 + 展开具体限定阐释'，避免孤立字面硬译导致外国受众产生认知困惑",
+              "correctAnswer": "意译核心意思，并补充解释",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "对外翻译的核心原则是准确传达政经实质内涵（Functional Equivalence）。如'放管服'改革译为'streamline administration, delegate power, strengthen regulation, and improve government services'。"
+              "explanation": "例如'放管服'译为'streamline administration, delegate power, strengthen regulation and improve services'。"
             },
             {
               "id": "zh-u6-l4-q2",
@@ -6050,20 +6290,32 @@
             {
               "id": "zh-u6-l4-q3",
               "type": "scramble",
-              "prompt": "连词成句：将经典对外外交政策宣言组合成句：",
+              "prompt": "连词成句：'中国始终坚持走和平发展道路。'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [],
-              "correctAnswer": "中国始终坚持独立自主的 和平外交政策， 维护世界和平。",
+              "correctAnswer": "中国始终坚持走和平发展道路。",
               "tokens": [
-                "中国始终坚持独立自主的",
-                "和平外交政策，",
-                "维护世界和平。"
+                "中国",
+                "始终",
+                "坚持",
+                "走",
+                "和平",
+                "发展",
+                "道路。"
               ],
-              "correctTokens": [],
+              "correctTokens": [
+                "中国",
+                "始终",
+                "坚持",
+                "走",
+                "和平",
+                "发展",
+                "道路。"
+              ],
               "pairs": [],
-              "explanation": "中国对外和平外交核心表述：主谓宾层次分明，逻辑连贯紧凑。"
+              "explanation": "主语 + 状语（始终）+ 谓语（坚持走）+ 宾语（和平发展道路）。"
             },
             {
               "id": "zh-u6-l4-q4",
@@ -6094,7 +6346,7 @@
                   "english": "High-standard opening up to the outside world"
                 }
               ],
-              "explanation": ""
+              "explanation": "这些是官方固定译法：Belt and Road Initiative、community with a shared future for mankind、targeted poverty alleviation、high-standard opening up。"
             },
             {
               "id": "zh-u6-l4-q5",
@@ -6104,16 +6356,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "拆译化整为零：将英语包含多个定语从句、状语从句的长难复合句，按照汉语时间与逻辑先后顺序拆分为若干紧凑简明的流水短句",
-                "原样保留英语所有which、that从句结构，全部翻译成极长的'……的……的……的主语'",
-                "随意删掉一半从句内容不翻译",
-                "将整篇英文全部翻译为古文七言绝句"
+                "把英语长句拆成几个汉语短句，按时间和逻辑顺序排列",
+                "保留所有从句，译成很长的'……的……的'",
+                "删掉一半从句",
+                "译成古诗"
               ],
-              "correctAnswer": "拆译化整为零：将英语包含多个定语从句、状语从句的长难复合句，按照汉语时间与逻辑先后顺序拆分为若干紧凑简明的流水短句",
+              "correctAnswer": "把英语长句拆成几个汉语短句，按时间和逻辑顺序排列",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "英汉对比语言学精髓：英语句式如枝叶繁茂的大树（Hypotactic tree）；汉语句式如竹竿串连的竹节（Paratactic bamboo）。翻译时必须化繁为简、顺水推舟。"
+              "explanation": "英语多长句、从句；汉语多短句。英译汉时常常把长句拆开。"
             },
             {
               "id": "zh-u6-l4-q6",
@@ -6142,16 +6394,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "多样性触发交流，交流促进相互借鉴，相互借鉴推动人类整体繁荣发展 (Diversity -> Exchange -> Mutual learning -> Development)",
-                "不同文明之间存在不可调和的冲突必然走向冷战",
-                "所有弱小文明都会被强势文明同化合并",
-                "人类不需要进行跨文化交流与翻译"
+                "多样带来交流，交流带来互鉴，互鉴带来发展",
+                "不同文明一定会冲突",
+                "弱小文明会被同化",
+                "不需要跨文化交流"
               ],
-              "correctAnswer": "多样性触发交流，交流促进相互借鉴，相互借鉴推动人类整体繁荣发展 (Diversity -> Exchange -> Mutual learning -> Development)",
+              "correctAnswer": "多样带来交流，交流带来互鉴，互鉴带来发展",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "语音展示了汉语排比递进顶针修辞构型：'因……而……，因……而……'。"
+              "explanation": "'文明因多样而交流，因交流而互鉴，因互鉴而发展'：顶针修辞，一步一步递进。"
             },
             {
               "id": "zh-u6-l4-q8",
@@ -6161,16 +6413,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "合并同类项释义法：提炼其深层共同核心意涵（如 unite as one to tackle hardships），进行凝练有力的归纳传达",
-                "逐字停顿查字典把十二个字逐一翻译",
-                "直接静音放弃翻译",
-                "随意翻译成完全不相干的天气话题"
+                "概括几个成语的共同意思，简洁地译出",
+                "逐字翻译每个字",
+                "不翻译",
+                "换一个话题"
               ],
-              "correctAnswer": "合并同类项释义法：提炼其深层共同核心意涵（如 unite as one to tackle hardships），进行凝练有力的归纳传达",
+              "correctAnswer": "概括几个成语的共同意思，简洁地译出",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "高级会议口译实践准则：汉语四字格连用重在气势韵律，语义常有重叠。口译员应迅速合并同类项，抓主干信息传达，避免冗余累赘拖慢节奏。"
+              "explanation": "几个意思相近的四字格连用时，口译员通常合并译出共同意思，如'unite to overcome difficulties'。"
             }
           ]
         }

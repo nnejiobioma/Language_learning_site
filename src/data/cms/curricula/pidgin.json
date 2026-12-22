@@ -89,7 +89,7 @@
       "front": "Ting",
       "phonetic": "TING",
       "back": "Thing (Voiceless dental fricative /θ/ replaced with alveolar plosive /t/)",
-      "category": "Unit 1: Phonology & Sound Substitutions",
+      "category": "Unit 1: Sounds, Spelling & Pronouns",
       "example": "That ting wey you talk make sense well well."
     },
     {
@@ -97,7 +97,7 @@
       "front": "Dem",
       "phonetic": "DEM",
       "back": "They / Them / Noun plural marker (Voiced dental fricative /ð/ becomes /d/)",
-      "category": "Unit 1: Phonology & Sound Substitutions",
+      "category": "Unit 1: Sounds, Spelling & Pronouns",
       "example": "Dem don reach house; the student dem dey read."
     },
     {
@@ -105,7 +105,7 @@
       "front": "Tree",
       "phonetic": "TREE",
       "back": "Three (Standard phonetic replacement of /θ/ with /t/)",
-      "category": "Unit 1: Phonology & Sound Substitutions",
+      "category": "Unit 1: Sounds, Spelling & Pronouns",
       "example": "I buy tree loaf of bread for market."
     },
     {
@@ -113,7 +113,7 @@
       "front": "Tank",
       "phonetic": "TANK",
       "back": "Thank (Voiceless dental fricative /θ/ becomes /t/)",
-      "category": "Unit 1: Phonology & Sound Substitutions",
+      "category": "Unit 1: Sounds, Spelling & Pronouns",
       "example": "I tank God for life and good health today."
     },
     {
@@ -121,7 +121,7 @@
       "front": "Tink",
       "phonetic": "TINK",
       "back": "Think (Phonetic shift /θ/ -> /t/)",
-      "category": "Unit 1: Phonology & Sound Substitutions",
+      "category": "Unit 1: Sounds, Spelling & Pronouns",
       "example": "Wetin you tink about the new project?"
     },
     {
@@ -129,7 +129,7 @@
       "front": "Dat",
       "phonetic": "DAT",
       "back": "That (Voiced dental fricative /ð/ becomes /d/)",
-      "category": "Unit 1: Phonology & Sound Substitutions",
+      "category": "Unit 1: Sounds, Spelling & Pronouns",
       "example": "Dat book sweet to read well well."
     },
     {
@@ -137,7 +137,7 @@
       "front": "Dis",
       "phonetic": "DIS",
       "back": "This (Voiced dental fricative /ð/ becomes /d/)",
-      "category": "Unit 1: Phonology & Sound Substitutions",
+      "category": "Unit 1: Sounds, Spelling & Pronouns",
       "example": "Dis motor fine pass the other one."
     },
     {
@@ -145,7 +145,7 @@
       "front": "Dere",
       "phonetic": "DEHR",
       "back": "There (Voiced dental fricative /ð/ becomes /d/)",
-      "category": "Unit 1: Phonology & Sound Substitutions",
+      "category": "Unit 1: Sounds, Spelling & Pronouns",
       "example": "Put the bag dere for corner."
     },
     {
@@ -153,7 +153,7 @@
       "front": "Den",
       "phonetic": "DEN",
       "back": "Then / At that time (/ð/ -> /d/)",
-      "category": "Unit 1: Phonology & Sound Substitutions",
+      "category": "Unit 1: Sounds, Spelling & Pronouns",
       "example": "Den we come go school together."
     },
     {
@@ -161,7 +161,7 @@
       "front": "Dose",
       "phonetic": "DOHZ",
       "back": "Those (Distal plural demonstrative /ð/ -> /d/)",
-      "category": "Unit 1: Phonology & Sound Substitutions",
+      "category": "Unit 1: Sounds, Spelling & Pronouns",
       "example": "Dose people sabi work well."
     },
     {
@@ -169,7 +169,7 @@
       "front": "Ouse",
       "phonetic": "OWSS",
       "back": "House (Initial voiceless glottal fricative /h/ dropping)",
-      "category": "Unit 1: Phonology & Sound Substitutions",
+      "category": "Unit 1: Sounds, Spelling & Pronouns",
       "example": "Make we enter inside ouse go rest."
     },
     {
@@ -177,7 +177,7 @@
       "front": "Olar",
       "phonetic": "OH-lahr",
       "back": "Holler / Shout loudly (Initial /h/ dropping)",
-      "category": "Unit 1: Phonology & Sound Substitutions",
+      "category": "Unit 1: Sounds, Spelling & Pronouns",
       "example": "No olar for my ear, talk softly."
     },
     {
@@ -185,7 +185,7 @@
       "front": "Old",
       "phonetic": "OHLD",
       "back": "Hold / Grasp firmly (Initial /h/ dropping)",
-      "category": "Unit 1: Phonology & Sound Substitutions",
+      "category": "Unit 1: Sounds, Spelling & Pronouns",
       "example": "Old that rope tight make e no fall."
     },
     {
@@ -193,7 +193,7 @@
       "front": "Ang",
       "phonetic": "ANG",
       "back": "Hang / Suspend from above (Initial /h/ dropping)",
-      "category": "Unit 1: Phonology & Sound Substitutions",
+      "category": "Unit 1: Sounds, Spelling & Pronouns",
       "example": "Ang your coat for the nail."
     },
     {
@@ -201,23 +201,23 @@
       "front": "Ead",
       "phonetic": "EHD",
       "back": "Head (Initial /h/ dropping characteristic of NPE)",
-      "category": "Unit 1: Phonology & Sound Substitutions",
+      "category": "Unit 1: Sounds, Spelling & Pronouns",
       "example": "My ead dey pain me small because of sun."
     },
     {
       "id": "p-u1-fc-16",
-      "front": "And",
-      "phonetic": "AND",
-      "back": "Hand (Initial /h/ dropping in everyday speech)",
-      "category": "Unit 1: Phonology & Sound Substitutions",
-      "example": "Wash your and before you chop food."
+      "front": "Hand",
+      "phonetic": "hand",
+      "back": "Hand (some speakers drop the h: 'and')",
+      "category": "Unit 1: Sounds, Spelling & Pronouns",
+      "example": "Wash your hand before you chop."
     },
     {
       "id": "p-u1-fc-17",
       "front": "Art",
       "phonetic": "AHRT",
       "back": "Heart / Core emotion (Initial /h/ dropping)",
-      "category": "Unit 1: Phonology & Sound Substitutions",
+      "category": "Unit 1: Sounds, Spelling & Pronouns",
       "example": "Im art pure, e no dey keep malice."
     },
     {
@@ -225,7 +225,7 @@
       "front": "Ot",
       "phonetic": "OT",
       "back": "Hot / High temperature (Initial /h/ dropping)",
-      "category": "Unit 1: Phonology & Sound Substitutions",
+      "category": "Unit 1: Sounds, Spelling & Pronouns",
       "example": "The afternoon sun ot well well today."
     },
     {
@@ -233,7 +233,7 @@
       "front": "Ungry",
       "phonetic": "OON-gree",
       "back": "Hungry (Initial /h/ dropping)",
-      "category": "Unit 1: Phonology & Sound Substitutions",
+      "category": "Unit 1: Sounds, Spelling & Pronouns",
       "example": "Ungry dey catch me, make I find food chop."
     },
     {
@@ -241,7 +241,7 @@
       "front": "Urry",
       "phonetic": "UH-ree",
       "back": "Hurry / Hasten (Initial /h/ dropping)",
-      "category": "Unit 1: Phonology & Sound Substitutions",
+      "category": "Unit 1: Sounds, Spelling & Pronouns",
       "example": "Make una urry, bus wan commot now."
     },
     {
@@ -249,7 +249,7 @@
       "front": "Mi / Me",
       "phonetic": "MEE",
       "back": "I / Me (1st person singular pronoun subject/object)",
-      "category": "Unit 1: Phonology & Sound Substitutions",
+      "category": "Unit 1: Sounds, Spelling & Pronouns",
       "example": "Mi and my brother go travel tomorrow."
     },
     {
@@ -257,7 +257,7 @@
       "front": "You",
       "phonetic": "YOO",
       "back": "You (2nd person singular pronoun)",
-      "category": "Unit 1: Phonology & Sound Substitutions",
+      "category": "Unit 1: Sounds, Spelling & Pronouns",
       "example": "You sabi the road wey lead to market?"
     },
     {
@@ -265,7 +265,7 @@
       "front": "Im / E",
       "phonetic": "EEM / EH",
       "back": "He / She / It (3rd person singular subject pronoun)",
-      "category": "Unit 1: Phonology & Sound Substitutions",
+      "category": "Unit 1: Sounds, Spelling & Pronouns",
       "example": "Im write letter; e talk say e dey come."
     },
     {
@@ -273,7 +273,7 @@
       "front": "We",
       "phonetic": "WEE",
       "back": "We / Us (1st person plural subject/object pronoun)",
-      "category": "Unit 1: Phonology & Sound Substitutions",
+      "category": "Unit 1: Sounds, Spelling & Pronouns",
       "example": "We don finish the assignment."
     },
     {
@@ -281,7 +281,7 @@
       "front": "Una",
       "phonetic": "OO-nah",
       "back": "You all / You people (2nd person plural pronoun from Igbo 'únù')",
-      "category": "Unit 1: Phonology & Sound Substitutions",
+      "category": "Unit 1: Sounds, Spelling & Pronouns",
       "example": "Una welcome to our house today."
     },
     {
@@ -289,7 +289,7 @@
       "front": "-am",
       "phonetic": "AHM",
       "back": "Him / Her / It (3rd person singular post-verbal enclitic object)",
-      "category": "Unit 1: Phonology & Sound Substitutions",
+      "category": "Unit 1: Sounds, Spelling & Pronouns",
       "example": "I see-am yesterday for junction."
     },
     {
@@ -297,7 +297,7 @@
       "front": "Sabi",
       "phonetic": "SAH-bee",
       "back": "To know / possess skill (from Portuguese 'saber')",
-      "category": "Unit 1: Phonology & Sound Substitutions",
+      "category": "Unit 1: Sounds, Spelling & Pronouns",
       "example": "The teacher sabi grammar well well."
     },
     {
@@ -305,7 +305,7 @@
       "front": "Wetin",
       "phonetic": "WEH-teen",
       "back": "What (Interrogative pronoun from 'what is in / what thing')",
-      "category": "Unit 1: Phonology & Sound Substitutions",
+      "category": "Unit 1: Sounds, Spelling & Pronouns",
       "example": "Wetin dey happen for this area?"
     },
     {
@@ -313,7 +313,7 @@
       "front": "Shebi",
       "phonetic": "SHEH-bee",
       "back": "Isn't it? / Right? (Tag question marker from Yoruba 'ṣebí')",
-      "category": "Unit 1: Phonology & Sound Substitutions",
+      "category": "Unit 1: Sounds, Spelling & Pronouns",
       "example": "Shebi you talk say you go come?"
     },
     {
@@ -321,7 +321,7 @@
       "front": "Abi",
       "phonetic": "AH-bee",
       "back": "Or / Isn't that so? (Disjunctive question tag from Yoruba 'àbí')",
-      "category": "Unit 1: Phonology & Sound Substitutions",
+      "category": "Unit 1: Sounds, Spelling & Pronouns",
       "example": "You go chop rice, abi you prefer yam?"
     },
     {
@@ -329,7 +329,7 @@
       "front": "Pikin",
       "phonetic": "PEE-keen",
       "back": "Child / Offspring (from Portuguese 'pequenino')",
-      "category": "Unit 1: Phonology & Sound Substitutions",
+      "category": "Unit 1: Sounds, Spelling & Pronouns",
       "example": "The pikin dey sleep inside room."
     },
     {
@@ -337,7 +337,7 @@
       "front": "Wata",
       "phonetic": "WAH-tah",
       "back": "Water (Open central vowel ending)",
-      "category": "Unit 1: Phonology & Sound Substitutions",
+      "category": "Unit 1: Sounds, Spelling & Pronouns",
       "example": "Give me cup of cold wata make I drink."
     },
     {
@@ -345,7 +345,7 @@
       "front": "Favour",
       "phonetic": "FEH-voh",
       "back": "Grace / Divine or unmerited favor",
-      "category": "Unit 1: Phonology & Sound Substitutions",
+      "category": "Unit 1: Sounds, Spelling & Pronouns",
       "example": "God show am big favour for workplace."
     },
     {
@@ -353,7 +353,7 @@
       "front": "Tru-tru",
       "phonetic": "TROO-TROO",
       "back": "Truly / Genuine / Authentic (Reduplicated emphasis)",
-      "category": "Unit 1: Phonology & Sound Substitutions",
+      "category": "Unit 1: Sounds, Spelling & Pronouns",
       "example": "Na tru-tru story wey happen last year."
     },
     {
@@ -361,7 +361,7 @@
       "front": "Tif",
       "phonetic": "TEEF",
       "back": "Thief / To steal (/θ/ -> /t/)",
-      "category": "Unit 1: Phonology & Sound Substitutions",
+      "category": "Unit 1: Sounds, Spelling & Pronouns",
       "example": "The boy no tif anything from shop."
     },
     {
@@ -369,7 +369,7 @@
       "front": "Tunder",
       "phonetic": "TOON-dahr",
       "back": "Thunder (Dental fricative substitution /θ/ -> /t/)",
-      "category": "Unit 1: Phonology & Sound Substitutions",
+      "category": "Unit 1: Sounds, Spelling & Pronouns",
       "example": "Tunder strike during the heavy rain."
     },
     {
@@ -377,7 +377,7 @@
       "front": "Tred",
       "phonetic": "TREHD",
       "back": "Thread (Consonant shift /θ/ -> /t/)",
-      "category": "Unit 1: Phonology & Sound Substitutions",
+      "category": "Unit 1: Sounds, Spelling & Pronouns",
       "example": "Tailor use black tred sew the trousers."
     },
     {
@@ -385,7 +385,7 @@
       "front": "Trote",
       "phonetic": "TROHT",
       "back": "Throat (Phonetic substitution /θ/ -> /t/)",
-      "category": "Unit 1: Phonology & Sound Substitutions",
+      "category": "Unit 1: Sounds, Spelling & Pronouns",
       "example": "Water sweet for trote when person thirsty."
     },
     {
@@ -393,7 +393,7 @@
       "front": "Torus",
       "phonetic": "TOH-roos",
       "back": "Thorns (Botanical shift /θ/ -> /t/)",
-      "category": "Unit 1: Phonology & Sound Substitutions",
+      "category": "Unit 1: Sounds, Spelling & Pronouns",
       "example": "Mind your leg make torus no pierce am."
     },
     {
@@ -401,7 +401,7 @@
       "front": "Deir",
       "phonetic": "DEHR",
       "back": "Their (3rd person plural possessive /ð/ -> /d/)",
-      "category": "Unit 1: Phonology & Sound Substitutions",
+      "category": "Unit 1: Sounds, Spelling & Pronouns",
       "example": "Deir house big pass all the building for street."
     },
     {
@@ -806,19 +806,19 @@
     },
     {
       "id": "p-u3-fc-11",
-      "front": "Dis",
-      "phonetic": "DIS",
-      "back": "This (Singular proximal demonstrative determiner)",
+      "front": "Dis one",
+      "phonetic": "dis wan",
+      "back": "This one",
       "category": "Unit 3: Nouns, Pluralization & Ownership",
-      "example": "Dis chair strong well well."
+      "example": "I want dis one, no be dat one."
     },
     {
       "id": "p-u3-fc-12",
-      "front": "Dat",
-      "phonetic": "DAT",
-      "back": "That (Singular distal demonstrative determiner)",
+      "front": "Dat one",
+      "phonetic": "dat wan",
+      "back": "That one",
       "category": "Unit 3: Nouns, Pluralization & Ownership",
-      "example": "Dat shop dey sell fresh fruit."
+      "example": "Give me dat one wey dey for table."
     },
     {
       "id": "p-u3-fc-13",
@@ -902,19 +902,19 @@
     },
     {
       "id": "p-u3-fc-23",
-      "front": "Una",
-      "phonetic": "OO-nah",
-      "back": "Your [plural] (2nd person plural possessive determiner)",
+      "front": "Small-small",
+      "phonetic": "smol-smol",
+      "back": "Little by little / a few each",
       "category": "Unit 3: Nouns, Pluralization & Ownership",
-      "example": "Una effort bring good fruit."
+      "example": "Share the food small-small for everybody."
     },
     {
       "id": "p-u3-fc-24",
-      "front": "Dem",
-      "phonetic": "DEM",
-      "back": "Their (3rd person plural possessive determiner)",
+      "front": "Everybody",
+      "phonetic": "EV-ri-bodi",
+      "back": "Everyone",
       "category": "Unit 3: Nouns, Pluralization & Ownership",
-      "example": "Dem father buy new tractor."
+      "example": "Everybody get im own phone."
     },
     {
       "id": "p-u3-fc-25",
@@ -2334,11 +2334,11 @@
     },
     {
       "id": "p-u8-fc-02",
-      "front": "Carry go",
-      "phonetic": "KAH-ree GOH",
-      "back": "Proceed boldly with full communal blessing (Empowerment idiom)",
+      "front": "Oya",
+      "phonetic": "OH-yah",
+      "back": "Come on! / Let's go!",
       "category": "Unit 8: Phrasal Idioms & Proverbs (Aproko Studies)",
-      "example": "Your plan solid well well, my brother carry go!"
+      "example": "Oya, make we dey go."
     },
     {
       "id": "p-u8-fc-03",
@@ -3290,15 +3290,15 @@
       "id": "p-unit-1",
       "unitNumber": 1,
       "level": "Level 1: Beginner (Foundational Pikin)",
-      "title": "Unit 1: Phonology & Sound Substitutions",
-      "subtitle": "Foundational phonetic shifts: dental fricative substitution (/θ/ and /ð/ to /t/ and /d/), initial /h/ dropping, and pronoun grid.",
+      "title": "Unit 1: Sounds, Spelling & Pronouns",
+      "subtitle": "How English 'th' becomes t and d (thing → ting, them → dem), core everyday words, and the pronoun system.",
       "icon": "Sun",
       "color": "#10b981",
       "lessons": [
         {
           "id": "p-u1-l1",
-          "title": "Lesson 1: Dental Fricative Shift & Initial H Dropping",
-          "description": "Master standard consonant sound substitutions (thing -> ting, them -> dem) and the dropping of initial 'h' (house -> ouse).",
+          "title": "Lesson 1: Sounds: 'th' Becomes t and d",
+          "description": "Learn how 'th' changes in Pidgin (thing → ting, that → dat) and how some speakers drop the 'h' in words like house.",
           "xp": 20,
           "questions": [
             {
@@ -3342,40 +3342,40 @@
             {
               "id": "p-u1-l1-q3",
               "type": "multiple_choice",
-              "prompt": "What happens to the initial 'h' sound in words like 'house' or 'hospital' in everyday Pidgin speech?",
+              "prompt": "Some Nigerian speakers drop the 'h' at the start of words like 'house'. How is 'house' usually written in Pidgin?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "The initial /h/ is dropped ('ouse', 'ospital')",
-                "The /h/ is intensified into a harsh guttural sound",
-                "An extra 'k' is added before the /h/",
-                "It is always pronounced with British RP precision"
+                "'House' — the dropped 'h' is an accent, not the spelling",
+                "'Ouse' — the 'h' is never written",
+                "'Kouse' — a k is added",
+                "'Hause' — the vowel always changes"
               ],
-              "correctAnswer": "The initial /h/ is dropped ('ouse', 'ospital')",
+              "correctAnswer": "'House' — the dropped 'h' is an accent, not the spelling",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "NPE phonotactics frequently drops initial voiceless glottal fricatives /h/, yielding 'ouse' for house, 'ospital' for hospital, and 'ungry' for hungry."
+              "explanation": "In some accents, especially in the south-west, 'house' can sound like 'ouse'. Written Pidgin (for example BBC News Pidgin) keeps the h: house, hungry, heart."
             },
             {
               "id": "p-u1-l1-q4",
               "type": "fill_blank",
-              "prompt": "Fill in the blank: 'I want go back to my _____ (house).'",
+              "prompt": "Fill in the blank: 'I want go back to my ___.' (house)",
               "phrase": "",
-              "sentence": "I want go back to my ___ (house).",
-              "missingWord": "ouse",
+              "sentence": "I want go back to my ___.",
+              "missingWord": "house",
               "options": [
+                "house",
                 "ouse",
                 "houze",
-                "haus",
-                "h-house"
+                "hous"
               ],
-              "correctAnswer": "ouse",
+              "correctAnswer": "house",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "With the initial /h/ dropped, 'house' is rendered as 'ouse'."
+              "explanation": "Written Pidgin keeps the h: 'I want go back to my house.' Some speakers may say 'ouse'."
             },
             {
               "id": "p-u1-l1-q5",
@@ -3494,40 +3494,40 @@
             {
               "id": "p-u1-l1-q11",
               "type": "multiple_choice",
-              "prompt": "Which of the following demonstrates initial /h/ dropping in the word 'heart'?",
+              "prompt": "How do you write 'My heart is beating fast' in Pidgin?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "'My art dey beat fast'",
-                "'My hart is beating'",
-                "'My kart dey go'",
-                "'My spart dey run'"
+                "My heart dey beat fast",
+                "My heart is beat fast",
+                "My heart don beating fast",
+                "Fast my heart dey beat"
               ],
-              "correctAnswer": "'My art dey beat fast'",
+              "correctAnswer": "My heart dey beat fast",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "Initial /h/ dropping renders 'heart' as 'art'."
+              "explanation": "'Dey' marks an action that is happening now: my heart dey beat fast."
             },
             {
               "id": "p-u1-l1-q12",
               "type": "fill_blank",
-              "prompt": "Fill in the blank: 'I dey feel heavy _____ (hunger) for belly.'",
+              "prompt": "Fill in the blank: 'I dey feel ___ for belly.' (hunger)",
               "phrase": "",
-              "sentence": "I dey feel heavy ___ (hunger) for belly.",
-              "missingWord": "ungry",
+              "sentence": "I dey feel ___ for belly.",
+              "missingWord": "hunger",
               "options": [
+                "hunger",
                 "ungry",
                 "hungar",
-                "hangry",
-                "onger"
+                "hongry"
               ],
-              "correctAnswer": "ungry",
+              "correctAnswer": "hunger",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'Hunger/hungry' drops initial /h/, frequently expressed as 'ungry dey catch me'."
+              "explanation": "'I dey feel hunger' or 'hunger dey catch me' = I'm hungry. Written with the h."
             },
             {
               "id": "p-u1-l1-q13",
@@ -3577,25 +3577,27 @@
               "options": [],
               "correctAnswer": "",
               "tokens": [
-                "the",
-                "dat",
-                "dem",
-                "for",
                 "Give",
+                "dem",
+                "dat",
                 "ting",
-                "ouse"
+                "wey",
+                "dey",
+                "for",
+                "house"
               ],
               "correctTokens": [
                 "Give",
                 "dem",
                 "dat",
                 "ting",
+                "wey",
+                "dey",
                 "for",
-                "the",
-                "ouse"
+                "house"
               ],
               "pairs": [],
-              "explanation": "Standard word order with consonant shifts: 'Give dem dat ting for the ouse'."
+              "explanation": "Th → t/d: dem (them), dat (that), ting (thing). Wey dey for house = that is in the house."
             },
             {
               "id": "p-u1-l1-q16",
@@ -3642,8 +3644,8 @@
                   "english": "Thing"
                 },
                 {
-                  "native": "Ouse",
-                  "english": "House"
+                  "native": "Tink",
+                  "english": "Think"
                 },
                 {
                   "native": "Dem",
@@ -3654,7 +3656,7 @@
                   "english": "Three"
                 }
               ],
-              "explanation": "Phonological substitutions: /θ/ -> /t/, /ð/ -> /d/, and /h/-dropping."
+              "explanation": "The 'th' in thing, think and three becomes t; the 'th' in them becomes d."
             },
             {
               "id": "p-u1-l1-q18",
@@ -3673,38 +3675,38 @@
                   "english": "Thank you"
                 },
                 {
-                  "native": "Dat ouse",
+                  "native": "Dat house",
                   "english": "That house"
                 },
                 {
                   "native": "Catch tief",
-                  "english": "Catch thief"
+                  "english": "Catch the thief"
                 },
                 {
-                  "native": "Ungry dey catch me",
+                  "native": "Hunger dey catch me",
                   "english": "I am hungry"
                 }
               ],
-              "explanation": "Common everyday collocations exhibiting phonological shifts."
+              "explanation": "Everyday phrases with the t/d sound change."
             },
             {
               "id": "p-u1-l1-q19",
               "type": "audio_listen",
-              "prompt": "Listen to the audio text: 'Dat boy don run enter ouse.' What did the boy do?",
-              "phrase": "Dat boy don run enter ouse.",
+              "prompt": "Listen: 'Dat boy don run enter house.' What did the boy do?",
+              "phrase": "Dat boy don run enter house.",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "The boy ran into the house",
-                "The boy built a new horse",
-                "The boy climbed a tall tree",
-                "The boy bought groceries"
+                "He ran into the house",
+                "He ran out of the house",
+                "He is running to the house",
+                "He ran past the house"
               ],
-              "correctAnswer": "The boy ran into the house",
+              "correctAnswer": "He ran into the house",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'Dat' = That, 'don run enter' = has run into, 'ouse' = house."
+              "explanation": "Don = has (completed). Run enter = run into."
             },
             {
               "id": "p-u1-l1-q20",
@@ -3729,8 +3731,8 @@
         },
         {
           "id": "p-u1-l2",
-          "title": "Lesson 2: Vowel Systems & Orthographic Precision",
-          "description": "Understand the 7-vowel system of Nigerian Pidgin, vowel harmony, and standard written spellings (chop, wetin, commot, sabi).",
+          "title": "Lesson 2: Core Words & Spelling",
+          "description": "The vowel sounds of Nigerian Pidgin and everyday words with their common spellings: chop, wetin, commot, sabi, wahala.",
           "xp": 20,
           "questions": [
             {
@@ -4137,28 +4139,28 @@
             {
               "id": "p-u1-l2-q20",
               "type": "audio_listen",
-              "prompt": "Listen to the audio text: 'No wahala, we go chop when we reach ouse.' When will they eat?",
-              "phrase": "No wahala, we go chop when we reach ouse.",
+              "prompt": "Listen: 'No wahala, we go chop when we reach house.' When will they eat?",
+              "phrase": "No wahala, we go chop when we reach house.",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "When they arrive at the house",
-                "Immediately right now in the street",
-                "Tomorrow morning at work",
-                "They will not eat at all"
+                "When they get home",
+                "Right now, on the way",
+                "Before they leave home",
+                "They have already eaten"
               ],
-              "correctAnswer": "When they arrive at the house",
+              "correctAnswer": "When they get home",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'We go chop when we reach ouse' = We will eat when we arrive home."
+              "explanation": "We go chop = we will eat. When we reach house = when we get home."
             }
           ]
         },
         {
           "id": "p-u1-l3",
-          "title": "Lesson 3: The Pronoun Grid (Pronominal Roots)",
-          "description": "Master the complete NPE pronoun system: Subject pronouns (I, You, Im/E, We, Una, Dem) and the objective enclitic suffix '-am'.",
+          "title": "Lesson 3: Pronouns",
+          "description": "Subject pronouns (I, you, im/e, we, una, dem) and the object ending -am.",
           "xp": 20,
           "questions": [
             {
@@ -4850,40 +4852,40 @@
             {
               "id": "p-u2-l1-q14",
               "type": "fill_blank",
-              "prompt": "Fill in the blank: 'We _____ (are happy) say we be Christian.'",
+              "prompt": "Fill in the blank: 'We ___ happy say una come.' (are)",
               "phrase": "",
-              "sentence": "We ___ (are happy) say we be Christian.",
-              "missingWord": "de happy",
+              "sentence": "We ___ happy say una come.",
+              "missingWord": "dey",
               "options": [
-                "de happy",
-                "don happy",
-                "for happy",
-                "happy-am"
+                "dey",
+                "don",
+                "for",
+                "go"
               ],
-              "correctAnswer": "de happy",
+              "correctAnswer": "dey",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "Standard literary text: 'we de happy say we be Christian'."
+              "explanation": "'Dey' + adjective describes a present state: we dey happy = we are happy. Say = that."
             },
             {
               "id": "p-u2-l1-q15",
               "type": "scramble",
-              "prompt": "Arrange the words to say: 'One man is inside the bus reading Bible.'",
+              "prompt": "Put the words in order: 'One man is inside the bus reading a newspaper.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [],
               "correctAnswer": "",
               "tokens": [
-                "bus",
                 "One",
                 "man",
-                "Bible",
+                "dey",
+                "inside",
+                "bus",
                 "dey",
                 "read",
-                "inside",
-                "de"
+                "newspaper"
               ],
               "correctTokens": [
                 "One",
@@ -4891,42 +4893,42 @@
                 "dey",
                 "inside",
                 "bus",
-                "de",
+                "dey",
                 "read",
-                "Bible"
+                "newspaper"
               ],
               "pairs": [],
-              "explanation": "Media photo caption: 'One man dey inside bus de read Bible.'"
+              "explanation": "First dey = location (inside bus), second dey = action in progress (dey read)."
             },
             {
               "id": "p-u2-l1-q16",
               "type": "scramble",
-              "prompt": "Arrange the words to say: 'We are learning good things every day.'",
+              "prompt": "Put the words in order: 'We are learning good things every day.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [],
               "correctAnswer": "",
               "tokens": [
-                "tings",
-                "de",
-                "every",
                 "We",
-                "good",
+                "dey",
                 "learn",
+                "better",
+                "tings",
+                "every",
                 "day"
               ],
               "correctTokens": [
                 "We",
-                "de",
+                "dey",
                 "learn",
-                "good",
+                "better",
                 "tings",
                 "every",
                 "day"
               ],
               "pairs": [],
-              "explanation": "'We de learn good tings every day' exemplifies habitual/progressive aspect."
+              "explanation": "Dey + verb = an ongoing or habitual action: we dey learn."
             },
             {
               "id": "p-u2-l1-q17",
@@ -4993,27 +4995,27 @@
             {
               "id": "p-u2-l1-q19",
               "type": "audio_listen",
-              "prompt": "Listen to the audio text: 'Religion wey de make people fight no fit bring peace.' What problem is described?",
-              "phrase": "Religion wey de make people fight no fit bring peace.",
+              "prompt": "Listen: 'Quarrel wey dey make people fight no fit bring peace.' What does the speaker mean?",
+              "phrase": "Quarrel wey dey make people fight no fit bring peace.",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "Religion that makes people fight cannot bring peace",
-                "All religions bring peace to the whole world",
-                "People should stop going to market on Sunday",
-                "Religion is a sport where people wrestle"
+                "Arguments that make people fight cannot bring peace",
+                "Fighting is the only way to get peace",
+                "People should argue more to find peace",
+                "Peace always comes after a quarrel"
               ],
-              "correctAnswer": "Religion that makes people fight cannot bring peace",
+              "correctAnswer": "Arguments that make people fight cannot bring peace",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "Standard literary text: 'Religion wey de make people fight... no fit make peace dey this world.'"
+              "explanation": "Wey = that/which, no fit = cannot."
             },
             {
               "id": "p-u2-l1-q20",
               "type": "audio_listen",
-              "prompt": "Listen to the audio text: 'Two teachers de speak to one man wey de farm.' What is taking place?",
-              "phrase": "Two teachers de speak to one man wey de farm.",
+              "prompt": "Listen: 'Two teachers dey talk to one man wey dey farm.' What is happening?",
+              "phrase": "Two teachers dey talk to one man wey dey farm.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -5026,7 +5028,7 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "Standard progressive aspect: 'Two teachers de speak to one man wey de farm'."
+              "explanation": "Dey talk = are talking. Man wey dey farm = a man who farms (a farmer)."
             }
           ]
         },
@@ -5425,21 +5427,21 @@
             {
               "id": "p-u2-l2-q19",
               "type": "audio_listen",
-              "prompt": "Listen to the audio text: 'Check the new things wey we don add for the website.' What is the user asked to do?",
-              "phrase": "Check the new things wey we don add for the website.",
+              "prompt": "Listen: 'Check the new tins wey we don add for the shop.' What is the listener asked to do?",
+              "phrase": "Check the new tins wey we don add for the shop.",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "Look at the new items that have been added to the website",
-                "Delete old items from the website",
-                "Build a completely new website from scratch",
-                "Turn off the computer screen"
+                "Look at the new things that have been added to the shop",
+                "Remove old things from the shop",
+                "Count the money in the shop",
+                "Close the shop for the day"
               ],
-              "correctAnswer": "Look at the new items that have been added to the website",
+              "correctAnswer": "Look at the new things that have been added to the shop",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "Broadcast media announcement: 'Check videos, music, things wey we don write, and news wey we don add.'"
+              "explanation": "Don add = have added (completed). Tins (things) is a common Pidgin spelling."
             },
             {
               "id": "p-u2-l2-q20",
@@ -5755,18 +5757,18 @@
               "options": [],
               "correctAnswer": "",
               "tokens": [
+                "We",
+                "dey",
+                "talk",
                 "different-different",
                 "language",
                 "as",
                 "one",
-                "people",
-                "talk",
-                "We",
-                "de"
+                "people"
               ],
               "correctTokens": [
                 "We",
-                "de",
+                "dey",
                 "talk",
                 "different-different",
                 "language",
@@ -5775,7 +5777,7 @@
                 "people"
               ],
               "pairs": [],
-              "explanation": "Standard literary statement: 'We de talk different-different language, even so, we de do all our thing as one people.'"
+              "explanation": "Reduplication (different-different) shows variety: many different languages."
             },
             {
               "id": "p-u3-l1-q16",
@@ -6149,23 +6151,23 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "'Their ouse big' or 'Dem ouse big'",
-                "'Ouse of them big'",
-                "'Them is ouse big'",
-                "'Big ouse them'"
+                "Dem house big",
+                "House of dem big",
+                "Dem is house big",
+                "Big house dem"
               ],
-              "correctAnswer": "'Their ouse big' or 'Dem ouse big'",
+              "correctAnswer": "Dem house big",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'Dem ouse' or 'Their ouse' expresses third person plural possession."
+              "explanation": "Dem before a noun = their: dem house (their house). Adjectives work like verbs, so no 'is' is needed: dem house big."
             },
             {
               "id": "p-u3-l2-q14",
               "type": "fill_blank",
-              "prompt": "Fill in the blank: 'Check the different parts wey the Bible _____ (has).'",
+              "prompt": "Fill in the blank: 'Check the different parts wey this phone ___.' (has)",
               "phrase": "",
-              "sentence": "Check the different parts wey the Bible ___ (has).",
+              "sentence": "Check the different parts wey this phone ___.",
               "missingWord": "get",
               "options": [
                 "get",
@@ -6177,7 +6179,7 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "Standard literary Pidgin: 'Check the different parts wey the translation get'."
+              "explanation": "'Get' = to have: wey this phone get = that this phone has."
             },
             {
               "id": "p-u3-l2-q15",
@@ -6304,21 +6306,21 @@
             {
               "id": "p-u3-l2-q19",
               "type": "audio_listen",
-              "prompt": "Listen to the audio text: 'For this website, we get Bible and we still get different books.' What does the website possess?",
-              "phrase": "For this website, we get Bible and we still get different books.",
+              "prompt": "Listen: 'For this market, we get rice and we still get beans.' What does the market have?",
+              "phrase": "For this market, we get rice and we still get beans.",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "The Bible and different books",
-                "Only commercial advertisements",
-                "Movie tickets and sport shoes",
-                "Nothing at all"
+                "Rice and beans",
+                "Only rice",
+                "Rice, but no more beans",
+                "Beans, but no rice"
               ],
-              "correctAnswer": "The Bible and different books",
+              "correctAnswer": "Rice and beans",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "Standard media statement: 'we de get Bible, we still get different-different book'."
+              "explanation": "Still = also: we still get beans = we also have beans."
             },
             {
               "id": "p-u3-l2-q20",
@@ -6979,21 +6981,21 @@
             {
               "id": "p-u4-l2-q11",
               "type": "fill_blank",
-              "prompt": "Fill in the blank: 'Na God _____ (gave) us life and health.'",
+              "prompt": "Fill in the blank: 'Na my mama ___ me this bag.' (gave)",
               "phrase": "",
-              "sentence": "Na God ___ (gave) us life and health.",
+              "sentence": "Na my mama ___ me this bag.",
               "missingWord": "give",
               "options": [
                 "give",
                 "dash-am",
                 "handed",
-                "blessed-with"
+                "gived"
               ],
               "correctAnswer": "give",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'Na God give us...' is the standard attribution of life."
+              "explanation": "Pidgin verbs don't change for the past: give = give or gave. Na my mama = it was my mother (focus)."
             },
             {
               "id": "p-u4-l2-q12",
@@ -7192,8 +7194,8 @@
             {
               "id": "p-u4-l2-q20",
               "type": "audio_listen",
-              "prompt": "Listen to the audio text: 'The sweet story make all of us de smile.' What was the effect of the story?",
-              "phrase": "The sweet story make all of us de smile.",
+              "prompt": "Listen: 'The sweet story make all of us dey smile.' What was the effect of the story?",
+              "phrase": "The sweet story make all of us dey smile.",
               "sentence": "",
               "missingWord": "",
               "options": [
@@ -7420,9 +7422,9 @@
             {
               "id": "p-u5-l1-q11",
               "type": "fill_blank",
-              "prompt": "Fill in the blank: 'God _____ (will) bless the work of your hands.'",
+              "prompt": "Fill in the blank: 'Tomorrow, we ___ start the work early.' (will)",
               "phrase": "",
-              "sentence": "God ___ (will) bless the work of your hands.",
+              "sentence": "Tomorrow, we ___ start the work early.",
               "missingWord": "go",
               "options": [
                 "go",
@@ -7434,7 +7436,7 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'God go bless...' expresses future benediction."
+              "explanation": "'Go' marks the future: we go start = we will start."
             },
             {
               "id": "p-u5-l1-q12",
@@ -8128,21 +8130,21 @@
             {
               "id": "p-u6-l1-q2",
               "type": "multiple_choice",
-              "prompt": "In standard literary Pidgin, how is 'The thing we cherish the most is honoring God' translated using superlative 'pass'?",
+              "prompt": "How do you say 'The thing we like most is helping people'?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "'The thing wey we like pass na to honor God'",
-                "'We like to honor God most'",
-                "'Honoring God passes all things'",
-                "'God honor is the most pass'"
+                "The thing wey we like pass na to help people",
+                "We like help people most pass all",
+                "Helping people pass all things",
+                "The thing we like the most pass is help"
               ],
-              "correctAnswer": "'The thing wey we like pass na to honor God'",
+              "correctAnswer": "The thing wey we like pass na to help people",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "Standard Nigerian Pidgin uses serial verb superlative 'like pass' ('The thing wey we like pass na to honor God')."
+              "explanation": "Verb + pass = more than anything: wey we like pass = that we like most."
             },
             {
               "id": "p-u6-l1-q3",
@@ -8307,7 +8309,7 @@
                 "pass",
                 "reach",
                 "over",
-                "above"
+                "more"
               ],
               "correctAnswer": "pass",
               "tokens": [],
@@ -8495,21 +8497,21 @@
             {
               "id": "p-u6-l1-q19",
               "type": "audio_listen",
-              "prompt": "Listen to the audio text: 'The thing wey we like pass na to de help people learn Bible.' What is prioritized above all?",
-              "phrase": "The thing wey we like pass na to de help people learn Bible.",
+              "prompt": "Listen: 'The thing wey we like pass na to help people learn.' What do they like most?",
+              "phrase": "The thing wey we like pass na to help people learn.",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "Helping people learn the Bible",
-                "Making financial profit in business",
-                "Traveling on vacation abroad",
-                "Watching television dramas"
+                "Helping people learn",
+                "Making money",
+                "Travelling abroad",
+                "Learning on their own"
               ],
-              "correctAnswer": "Helping people learn the Bible",
+              "correctAnswer": "Helping people learn",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "Literary text: 'The thing wey we like pass na to de help people learn wetin dey for Bible'."
+              "explanation": "Like pass = like most. Na to help people learn = it is helping people learn."
             },
             {
               "id": "p-u6-l1-q20",
@@ -8674,9 +8676,9 @@
             {
               "id": "p-u6-l2-q8",
               "type": "fill_blank",
-              "prompt": "Fill in the blank: 'Nobody _____ (can) deceive God.'",
+              "prompt": "Fill in the blank: 'Nobody ___ deceive me again.' (can)",
               "phrase": "",
-              "sentence": "Nobody ___ (can) deceive God.",
+              "sentence": "Nobody ___ deceive me again.",
               "missingWord": "fit",
               "options": [
                 "fit",
@@ -8688,7 +8690,7 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'Nobody fit deceive God' = No one can deceive God."
+              "explanation": "'Fit' = can: nobody fit deceive me = nobody can deceive me."
             },
             {
               "id": "p-u6-l2-q9",
@@ -8923,21 +8925,21 @@
             {
               "id": "p-u6-l2-q19",
               "type": "audio_listen",
-              "prompt": "Listen to the audio text: 'You fit still learn about wetin we believe for our website.' What invitation is made?",
-              "phrase": "You fit still learn about wetin we believe for our website.",
+              "prompt": "Listen: 'You fit still learn more about our work for our page.' What invitation is made?",
+              "phrase": "You fit still learn more about our work for our page.",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "You can learn about what we believe on our website",
-                "You must pay money to visit our website",
-                "You should shut down the website",
-                "Nobody is allowed to learn our beliefs"
+                "You can also learn more about their work on their page",
+                "You must pay to see their page",
+                "You should close the page",
+                "You cannot learn about their work"
               ],
-              "correctAnswer": "You can learn about what we believe on our website",
+              "correctAnswer": "You can also learn more about their work on their page",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "Media text: 'You fit still learn about wetin we believe and about the organization'."
+              "explanation": "Fit = can, still = also."
             },
             {
               "id": "p-u6-l2-q20",
@@ -8985,12 +8987,12 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "'Wey' (e.g. 'The man wey come', 'Bible wey dey correct')",
+                "'Wey' (e.g. 'The man wey come', 'The food wey I cook')",
                 "'Who' only",
                 "'Which' only",
                 "'That' only"
               ],
-              "correctAnswer": "'Wey' (e.g. 'The man wey come', 'Bible wey dey correct')",
+              "correctAnswer": "'Wey' (e.g. 'The man wey come', 'The food wey I cook')",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
@@ -8999,21 +9001,21 @@
             {
               "id": "p-u7-l1-q2",
               "type": "multiple_choice",
-              "prompt": "In literary translation descriptions, how is 'A Bible that is accurate and easy to read' translated?",
+              "prompt": "How do you say 'A phone that is cheap and easy to use'?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "'Bible wey dey correct and easy to read'",
-                "'Bible that is corrected easily'",
-                "'Bible which reads good'",
-                "'The correctest Bible'"
+                "Phone wey cheap and easy to use",
+                "Phone that is cheaply easy",
+                "Phone which use easy",
+                "The cheapest phone"
               ],
-              "correctAnswer": "'Bible wey dey correct and easy to read'",
+              "correctAnswer": "Phone wey cheap and easy to use",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "Standard literary Pidgin: 'Check the different parts wey the translation get, Bible wey dey correct and easy to read'."
+              "explanation": "Wey introduces the description. Adjectives act like verbs, so no 'is' is needed: phone wey cheap."
             },
             {
               "id": "p-u7-l1-q3",
@@ -9075,21 +9077,21 @@
             {
               "id": "p-u7-l1-q6",
               "type": "multiple_choice",
-              "prompt": "In broadcast audio media Pidgin, what does 'Bible wey them read like drama' refer to?",
+              "prompt": "What does 'Film wey dem shoot for Lagos' mean?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "Dramatic audio Bible recordings",
-                "A fictional theatrical play",
-                "A movie theater ticket",
-                "A debate between actors"
+                "A film that was shot in Lagos",
+                "A film about shooting in Lagos",
+                "People who watch films in Lagos",
+                "A Lagos cinema"
               ],
-              "correctAnswer": "Dramatic audio Bible recordings",
+              "correctAnswer": "A film that was shot in Lagos",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "Audio media section: 'Bible Wey Them Read Like Drama' = Audio drama Bible productions."
+              "explanation": "Wey dem shoot = that they shot. Dem + verb is often used where English uses the passive."
             },
             {
               "id": "p-u7-l1-q7",
@@ -9151,21 +9153,21 @@
             {
               "id": "p-u7-l1-q10",
               "type": "multiple_choice",
-              "prompt": "In 'Na God make everything and na e give us Bible', what is the purpose of the two 'Na' markers?",
+              "prompt": "In 'Na Tunde cook the rice and na im wash the plates', what do the two 'na' do?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "Double focus cleft attributing all creation and scripture definitively to God",
-                "Accidental repetition of words",
-                "A question particle",
-                "Past tense inflections"
+                "They put the focus on Tunde as the person who did both jobs",
+                "They make the sentence a question",
+                "They mark the past tense",
+                "They are just repeated by mistake"
               ],
-              "correctAnswer": "Double focus cleft attributing all creation and scripture definitively to God",
+              "correctAnswer": "They put the focus on Tunde as the person who did both jobs",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "Standard literary text: '...because na e make everything and na e give us Bible' ('na' focuses divine attribution)."
+              "explanation": "Na + noun at the start puts that person in focus: it was Tunde who cooked, and it was him who washed."
             },
             {
               "id": "p-u7-l1-q11",
@@ -9246,64 +9248,64 @@
             {
               "id": "p-u7-l1-q15",
               "type": "scramble",
-              "prompt": "Arrange the words to say: 'The Bible that is correct and easy to read.'",
+              "prompt": "Put the words in order: 'The phone that is cheap and easy to use.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [],
               "correctAnswer": "",
               "tokens": [
-                "read",
+                "The",
+                "phone",
                 "wey",
+                "cheap",
+                "and",
                 "easy",
                 "to",
-                "Bible",
-                "dey",
-                "and",
-                "correct"
+                "use"
               ],
               "correctTokens": [
-                "Bible",
+                "The",
+                "phone",
                 "wey",
-                "dey",
-                "correct",
+                "cheap",
                 "and",
                 "easy",
                 "to",
-                "read"
+                "use"
               ],
               "pairs": [],
-              "explanation": "Standard literary description: 'Bible wey dey correct and easy to read'."
+              "explanation": "Wey links the noun to its description."
             },
             {
               "id": "p-u7-l1-q16",
               "type": "scramble",
-              "prompt": "Arrange the words to say: 'It was God that created everything in the world.'",
+              "prompt": "Put the words in order: 'It was my sister who cooked all the food.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [],
               "correctAnswer": "",
               "tokens": [
-                "world",
-                "God",
-                "everything",
                 "Na",
+                "my",
+                "sister",
+                "cook",
+                "all",
                 "the",
-                "make",
-                "for"
+                "food"
               ],
               "correctTokens": [
                 "Na",
-                "God",
-                "make",
-                "everything",
-                "for",
+                "my",
+                "sister",
+                "cook",
+                "all",
                 "the",
-                "world"
+                "food"
               ],
               "pairs": [],
-              "explanation": "'Na God make everything for the world' showcases focus clefting with 'Na'."
+              "explanation": "Na + noun at the start = focus: it was my sister (not someone else)."
             },
             {
               "id": "p-u7-l1-q17",
@@ -9835,21 +9837,21 @@
             {
               "id": "p-u7-l2-q20",
               "type": "audio_listen",
-              "prompt": "Listen to the audio text: 'If you want make your life better, study the good news wey dey inside Bible.' What path is advised?",
-              "phrase": "If you want make your life better, study the good news wey dey inside Bible.",
+              "prompt": "Listen: 'If you want make your life better, learn one handwork.' What is the advice?",
+              "phrase": "If you want make your life better, learn one handwork.",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "Studying the good news in the Bible to improve one's life",
-                "Ignoring religious guidance and traveling abroad",
-                "Selling all personal property at the marketplace",
-                "Stopping all study and work"
+                "Learn a trade or skill to improve your life",
+                "Stop working to improve your life",
+                "Move abroad to improve your life",
+                "Borrow money to improve your life"
               ],
-              "correctAnswer": "Studying the good news in the Bible to improve one's life",
+              "correctAnswer": "Learn a trade or skill to improve your life",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "Literary guidance: 'If you want make your life better, study the good news wey dey inside Bible.'"
+              "explanation": "Handwork = a trade or practical skill. If you want make… = if you want to…"
             }
           ]
         }
@@ -11136,17 +11138,17 @@
             {
               "id": "p-u9-l1-q19",
               "type": "audio_listen",
-              "prompt": "Listen to the audio text: 'BBC News Pidgin de use standard Pidgin wey everybody across West Africa fit understand.' What is highlighted about standard Pidgin?",
-              "phrase": "BBC News Pidgin de use standard Pidgin wey everybody across West Africa fit understand.",
+              "prompt": "Listen: 'BBC News Pidgin dey use Pidgin wey people for many West African countries fit understand.' What is said about this Pidgin?",
+              "phrase": "BBC News Pidgin dey use Pidgin wey people for many West African countries fit understand.",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "It is accessible and comprehensible across all of West Africa",
-                "It is only understood by people living in one village",
-                "It is too complicated for regular citizens to read",
-                "It was invented yesterday"
+                "People in many West African countries can understand it",
+                "Only people in one village understand it",
+                "It is too hard for most people",
+                "It is only used in Lagos"
               ],
-              "correctAnswer": "It is accessible and comprehensible across all of West Africa",
+              "correctAnswer": "People in many West African countries can understand it",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
@@ -12175,21 +12177,21 @@
             {
               "id": "p-u10-l2-q7",
               "type": "multiple_choice",
-              "prompt": "What does 'Things Wey Don Happen' mean as a media website category?",
+              "prompt": "On a Pidgin news site, what does the section 'Tins wey don happen' mean?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "News, current events, and historic milestones",
-                "Future predictions",
-                "Fairy tales and legends",
-                "Personal diary entries"
+                "Things that have happened (news and events)",
+                "Things that will happen (forecasts)",
+                "Stories and legends",
+                "Personal diaries"
               ],
-              "correctAnswer": "News, current events, and historic milestones",
+              "correctAnswer": "Things that have happened (news and events)",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "Standard broadcast news section header for current events and reporting."
+              "explanation": "Don happen = have happened."
             },
             {
               "id": "p-u10-l2-q8",
@@ -12449,21 +12451,21 @@
             {
               "id": "p-u10-l2-q19",
               "type": "audio_listen",
-              "prompt": "Listen to the audio text: 'For this website, we get research materials and you fit use-am for study.' What resources are available on the website?",
-              "phrase": "For this website, we get research materials and you fit use-am for study.",
+              "prompt": "Listen: 'For this library, we get research materials and you fit use-am for study.' What is available?",
+              "phrase": "For this library, we get research materials and you fit use-am for study.",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "Research materials and study tools that you can use for personal learning",
-                "Only audio music tracks for download",
-                "A commercial store selling paper books",
-                "No study tools are provided"
+                "Research materials you can use for study",
+                "Only music to download",
+                "Books for sale",
+                "Nothing for study"
               ],
-              "correctAnswer": "Research materials and study tools that you can use for personal learning",
+              "correctAnswer": "Research materials you can use for study",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "Educational website description: 'For this website, we get research materials and you fit use-am for study'."
+              "explanation": "Use-am = use it (the -am ending is the object 'it')."
             },
             {
               "id": "p-u10-l2-q20",

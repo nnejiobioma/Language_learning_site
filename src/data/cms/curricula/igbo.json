@@ -97,6 +97,390 @@
       "back": "Goodbye / Until later",
       "category": "Farewell",
       "example": "Ka ọ dị, ka chi foo."
+    },
+    {
+      "id": "ig-fc-6",
+      "front": "Ụtụtụ ọma",
+      "phonetic": "",
+      "back": "Good morning",
+      "category": "Greetings",
+      "example": "Ụtụtụ ọma, nne m."
+    },
+    {
+      "id": "ig-fc-7",
+      "front": "Ehihie ọma",
+      "phonetic": "",
+      "back": "Good afternoon",
+      "category": "Greetings",
+      "example": "Ehihie ọma, nna anyị."
+    },
+    {
+      "id": "ig-fc-8",
+      "front": "Mgbede ọma",
+      "phonetic": "",
+      "back": "Good evening",
+      "category": "Greetings",
+      "example": "Mgbede ọma, enyi m."
+    },
+    {
+      "id": "ig-fc-9",
+      "front": "Ka chi foo",
+      "phonetic": "",
+      "back": "Good night",
+      "category": "Greetings",
+      "example": "Ka chi foo, ka ọ dị echi."
+    },
+    {
+      "id": "ig-fc-10",
+      "front": "Nnọọ",
+      "phonetic": "",
+      "back": "Welcome",
+      "category": "Greetings",
+      "example": "Nnọọ n'ụlọ anyị."
+    },
+    {
+      "id": "ig-fc-11",
+      "front": "Biko",
+      "phonetic": "",
+      "back": "Please",
+      "category": "Courtesy",
+      "example": "Biko nyere m aka."
+    },
+    {
+      "id": "ig-fc-12",
+      "front": "Ndo",
+      "phonetic": "",
+      "back": "Sorry (sympathy)",
+      "category": "Courtesy",
+      "example": "Ndo, ọ dị gị mma?"
+    },
+    {
+      "id": "ig-fc-13",
+      "front": "Imeela",
+      "phonetic": "",
+      "back": "Thank you / well done",
+      "category": "Courtesy",
+      "example": "Imeela maka nri a."
+    },
+    {
+      "id": "ig-fc-14",
+      "front": "Ka ọ dị echi",
+      "phonetic": "",
+      "back": "See you tomorrow",
+      "category": "Farewell",
+      "example": "Ka ọ dị echi, enyi m."
+    },
+    {
+      "id": "ig-fc-15",
+      "front": "Otu",
+      "phonetic": "",
+      "back": "One",
+      "category": "Numbers",
+      "example": "Enwere m otu nwanne."
+    },
+    {
+      "id": "ig-fc-16",
+      "front": "Abụọ",
+      "phonetic": "",
+      "back": "Two",
+      "category": "Numbers",
+      "example": "Ụmụaka abụọ na-egwu egwu."
+    },
+    {
+      "id": "ig-fc-17",
+      "front": "Atọ",
+      "phonetic": "",
+      "back": "Three",
+      "category": "Numbers",
+      "example": "Achọrọ m ịzụta ji atọ."
+    },
+    {
+      "id": "ig-fc-18",
+      "front": "Anọ",
+      "phonetic": "",
+      "back": "Four",
+      "category": "Numbers",
+      "example": "Enwere m akwụkwọ anọ."
+    },
+    {
+      "id": "ig-fc-19",
+      "front": "Ise",
+      "phonetic": "",
+      "back": "Five",
+      "category": "Numbers",
+      "example": "Naira narị ise."
+    },
+    {
+      "id": "ig-fc-20",
+      "front": "Iri",
+      "phonetic": "",
+      "back": "Ten",
+      "category": "Numbers",
+      "example": "Ụmụaka iri nọ n’ụlọ."
+    },
+    {
+      "id": "ig-fc-21",
+      "front": "Narị",
+      "phonetic": "",
+      "back": "Hundred",
+      "category": "Numbers",
+      "example": "Naira narị abụọ."
+    },
+    {
+      "id": "ig-fc-22",
+      "front": "Nna",
+      "phonetic": "",
+      "back": "Father",
+      "category": "Family",
+      "example": "Nna m zụrụ m oche ọhụrụ."
+    },
+    {
+      "id": "ig-fc-23",
+      "front": "Nne",
+      "phonetic": "",
+      "back": "Mother",
+      "category": "Family",
+      "example": "Nne m na-esi nri."
+    },
+    {
+      "id": "ig-fc-24",
+      "front": "Nwanne",
+      "phonetic": "",
+      "back": "Brother or sister",
+      "category": "Family",
+      "example": "Nwanne m nwanyị na-amụ akwụkwọ."
+    },
+    {
+      "id": "ig-fc-25",
+      "front": "Nwa",
+      "phonetic": "",
+      "back": "Child",
+      "category": "Family",
+      "example": "Nnọọ, nwa m."
+    },
+    {
+      "id": "ig-fc-26",
+      "front": "Di",
+      "phonetic": "",
+      "back": "Husband",
+      "category": "Family",
+      "example": "Di ya bịara nnyaahụ."
+    },
+    {
+      "id": "ig-fc-27",
+      "front": "Nwunye",
+      "phonetic": "",
+      "back": "Wife",
+      "category": "Family",
+      "example": "Di na nwunye na-aga ahịa."
+    },
+    {
+      "id": "ig-fc-28",
+      "front": "Enyi",
+      "phonetic": "",
+      "back": "Friend",
+      "category": "Family",
+      "example": "Ọ bụ enyi m."
+    },
+    {
+      "id": "ig-fc-29",
+      "front": "Ezinụlọ",
+      "phonetic": "",
+      "back": "Family / household",
+      "category": "Family",
+      "example": "Ezinụlọ anyị buru ibu."
+    },
+    {
+      "id": "ig-fc-30",
+      "front": "Ụlọ",
+      "phonetic": "",
+      "back": "House",
+      "category": "Home",
+      "example": "Ụlọ a bụ nke anyị."
+    },
+    {
+      "id": "ig-fc-31",
+      "front": "Ọnụ ụzọ",
+      "phonetic": "",
+      "back": "Door",
+      "category": "Home",
+      "example": "Biko mepee ọnụ ụzọ."
+    },
+    {
+      "id": "ig-fc-32",
+      "front": "Oche",
+      "phonetic": "",
+      "back": "Chair",
+      "category": "Home",
+      "example": "Nọdụ ala n’oche."
+    },
+    {
+      "id": "ig-fc-33",
+      "front": "Akwụkwọ",
+      "phonetic": "",
+      "back": "Book / paper",
+      "category": "Home",
+      "example": "Akwụkwọ a bụ nkem."
+    },
+    {
+      "id": "ig-fc-34",
+      "front": "Bịa",
+      "phonetic": "",
+      "back": "Come",
+      "category": "Verbs",
+      "example": "Bịa ebe a!"
+    },
+    {
+      "id": "ig-fc-35",
+      "front": "Gaa",
+      "phonetic": "",
+      "back": "Go",
+      "category": "Verbs",
+      "example": "Gaa n'ụlọ gị."
+    },
+    {
+      "id": "ig-fc-36",
+      "front": "Rie",
+      "phonetic": "",
+      "back": "Eat",
+      "category": "Verbs",
+      "example": "Ada na-eri nri."
+    },
+    {
+      "id": "ig-fc-37",
+      "front": "Ṅụọ",
+      "phonetic": "",
+      "back": "Drink",
+      "category": "Verbs",
+      "example": "M na-aṅụ mmiri."
+    },
+    {
+      "id": "ig-fc-38",
+      "front": "Hụ",
+      "phonetic": "",
+      "back": "See",
+      "category": "Verbs",
+      "example": "Ọ hụghị m."
+    },
+    {
+      "id": "ig-fc-39",
+      "front": "Zụta",
+      "phonetic": "",
+      "back": "Buy",
+      "category": "Verbs",
+      "example": "Achọrọ m ịzụta ji."
+    },
+    {
+      "id": "ig-fc-40",
+      "front": "Mụọ",
+      "phonetic": "",
+      "back": "Learn",
+      "category": "Verbs",
+      "example": "Anyị na-amụ asụsụ Igbo."
+    },
+    {
+      "id": "ig-fc-41",
+      "front": "Ọcha",
+      "phonetic": "",
+      "back": "White",
+      "category": "Colours",
+      "example": "Uwe m dị ọcha."
+    },
+    {
+      "id": "ig-fc-42",
+      "front": "Oji",
+      "phonetic": "",
+      "back": "Black",
+      "category": "Colours",
+      "example": "Ewu ahụ dị oji."
+    },
+    {
+      "id": "ig-fc-43",
+      "front": "Uhie",
+      "phonetic": "",
+      "back": "Red",
+      "category": "Colours",
+      "example": "Okpu uhie."
+    },
+    {
+      "id": "ig-fc-44",
+      "front": "Ego ole?",
+      "phonetic": "",
+      "back": "How much?",
+      "category": "Market",
+      "example": "Ego ole ka ọ bụ?"
+    },
+    {
+      "id": "ig-fc-45",
+      "front": "Ego",
+      "phonetic": "",
+      "back": "Money",
+      "category": "Market",
+      "example": "Ego a bụ nke ha."
+    },
+    {
+      "id": "ig-fc-46",
+      "front": "Ahịa",
+      "phonetic": "",
+      "back": "Market",
+      "category": "Market",
+      "example": "Ha na-aga ahịa."
+    },
+    {
+      "id": "ig-fc-47",
+      "front": "Mmiri",
+      "phonetic": "",
+      "back": "Water",
+      "category": "Food",
+      "example": "M na-aṅụ mmiri."
+    },
+    {
+      "id": "ig-fc-48",
+      "front": "Nri",
+      "phonetic": "",
+      "back": "Food",
+      "category": "Food",
+      "example": "Nne m na-esi nri."
+    },
+    {
+      "id": "ig-fc-49",
+      "front": "Taa",
+      "phonetic": "",
+      "back": "Today",
+      "category": "Time",
+      "example": "Anwụ na-amụ taa."
+    },
+    {
+      "id": "ig-fc-50",
+      "front": "Echi",
+      "phonetic": "",
+      "back": "Tomorrow",
+      "category": "Time",
+      "example": "Anyị ga-amụ akwụkwọ echi."
+    },
+    {
+      "id": "ig-fc-51",
+      "front": "Nnyaahụ",
+      "phonetic": "",
+      "back": "Yesterday",
+      "category": "Time",
+      "example": "M gara Enugu nnyaahụ."
+    },
+    {
+      "id": "ig-fc-52",
+      "front": "Eke",
+      "phonetic": "",
+      "back": "First day of the Igbo market week",
+      "category": "Time",
+      "example": "Anyị ga-aga ahịa Eke."
+    },
+    {
+      "id": "ig-fc-53",
+      "front": "Nkwọ",
+      "phonetic": "",
+      "back": "Fourth day of the Igbo market week",
+      "category": "Time",
+      "example": "Anyị ga-aga ahịa n'ụbọchị Nkwọ."
     }
   ],
   "customUnits": [
@@ -105,7 +489,7 @@
       "unitNumber": 1,
       "level": "Level 1: Beginner (Lower Basic / Primary 1–3)",
       "title": "Unit 1: The Igbo Alphabet and Vowels (Mkpụrụedemede na Ụdaume)",
-      "subtitle": "The 36 letters of Ọnwụ orthography, digraphs, light vs. heavy vowels, vowel harmony, and tone marks.",
+      "subtitle": "The 36 letters of the Ọnwụ alphabet, double letters (gb, kp, nw…), the two vowel-harmony groups and tone marks.",
       "icon": "BookOpen",
       "color": "#16a34a",
       "lessons": [
@@ -163,31 +547,31 @@
                   "english": "Nwa (child)"
                 }
               ],
-              "explanation": ""
+              "explanation": "Igbo has double-letter consonants that count as one letter: gb, gh, kp, nw (also ch, gw, kw, ny, sh)."
             },
             {
               "id": "ig-u1-l1-q3",
               "type": "fill_blank",
               "prompt": "",
               "phrase": "",
-              "sentence": "In Igbo phonology, vowels are divided into light (mfe: a, e, i, o) and heavy (arọ: ___).",
-              "missingWord": "ị, ọ, ụ, u",
+              "sentence": "Igbo vowels form two harmony groups: a, ị, ọ, ụ and ___.",
+              "missingWord": "e, i, o, u",
               "options": [
-                "ị, ọ, ụ, u",
+                "e, i, o, u",
                 "b, d, g, k",
                 "ch, gb, kp, nw",
                 "m, n, ny, sh"
               ],
-              "correctAnswer": "ị, ọ, ụ, u",
+              "correctAnswer": "e, i, o, u",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "The heavy/dotted group (ụdaume arọ) consists of dotted vowels ị, ọ, ụ plus u."
+              "explanation": "Vowel harmony: the vowels in a word usually come from one group — a, ị, ọ, ụ (often called \"heavy\") or e, i, o, u (\"light\")."
             },
             {
               "id": "ig-u1-l1-q4",
               "type": "scramble",
-              "prompt": "Arrange the words to say: 'Ụdaume Igbo dị asatọ' (Igbo vowels are eight):",
+              "prompt": "Put the words in order: 'Igbo has eight vowels.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -206,7 +590,7 @@
                 "asatọ"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Ụdaume = vowel, dị = are/number, asatọ = eight: a, e, i, ị, o, ọ, u, ụ."
             },
             {
               "id": "ig-u1-l1-q5",
@@ -275,7 +659,7 @@
                   "english": "Tone mark / Diacritic"
                 }
               ],
-              "explanation": ""
+              "explanation": "Ụdaelu (high, ´), ụdaala (low, `), nsụda (downstep, ¯). Akara ụda = tone mark."
             },
             {
               "id": "ig-u1-l1-q8",
@@ -294,12 +678,12 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "Igbo vowel harmony dictates that light (mfe) vowels combine with other light vowels, and heavy (arọ) vowels combine with heavy vowels."
+              "explanation": "Vowels in a word normally stay in one group: e, i, o, u go together, and a, ị, ọ, ụ go together."
             },
             {
               "id": "ig-u1-l1-q9",
               "type": "scramble",
-              "prompt": "Arrange the words to say: 'Asụsụ Igbo mara mma' (Igbo language is beautiful):",
+              "prompt": "Put the words in order: 'The Igbo language is beautiful.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -318,7 +702,7 @@
                 "mma"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Asụsụ = language, mara mma = is beautiful."
             },
             {
               "id": "ig-u1-l1-q10",
@@ -387,7 +771,7 @@
                   "english": "Crying / Tears"
                 }
               ],
-              "explanation": ""
+              "explanation": "Same letters, different tones, different words: àkwà (bed), àkwá (egg), ákwà (cloth), ákwá (crying)."
             },
             {
               "id": "ig-u1-l1-q13",
@@ -411,24 +795,26 @@
             {
               "id": "ig-u1-l1-q14",
               "type": "scramble",
-              "prompt": "Arrange the words to say: 'Mkpurụedemede na-akụzi ọgụgụ' (Letters teach reading):",
+              "prompt": "Put the words in order: 'We are learning the Igbo letters.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [],
               "correctAnswer": "",
               "tokens": [
-                "Mkpurụedemede",
-                "na-akụzi",
-                "ọgụgụ"
+                "Anyị",
+                "na-amụ",
+                "mkpụrụedemede",
+                "Igbo"
               ],
               "correctTokens": [
-                "Mkpurụedemede",
-                "na-akụzi",
-                "ọgụgụ"
+                "Anyị",
+                "na-amụ",
+                "mkpụrụedemede",
+                "Igbo"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Anyị = we, na-amụ = are learning, mkpụrụedemede = letters."
             },
             {
               "id": "ig-u1-l1-q15",
@@ -471,21 +857,21 @@
             {
               "id": "ig-u1-l1-q17",
               "type": "multiple_choice",
-              "prompt": "Which pair of vowels both belong to the Light (ụdaume mfe) group?",
+              "prompt": "Which pair of vowels belongs to the same harmony group?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [
+                "E and I",
                 "A and E",
-                "Ị and Ọ",
-                "Ụ and U",
-                "Ọ and E"
+                "Ị and I",
+                "Ọ and O"
               ],
-              "correctAnswer": "A and E",
+              "correctAnswer": "E and I",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "The 4 light vowels are a, e, i, and o. Thus 'A and E' are both light vowels."
+              "explanation": "E and i are both in the e, i, o, u group. A, ị, ọ, ụ form the other group."
             },
             {
               "id": "ig-u1-l1-q18",
@@ -554,7 +940,7 @@
                   "english": "Pronunciation / Articulation"
                 }
               ],
-              "explanation": ""
+              "explanation": "mgbochiume (consonant), ụdaume (vowel), myiriụdaume (syllabic nasal m, n), mkpọpụta (pronunciation)."
             }
           ]
         }
@@ -623,7 +1009,7 @@
                   "english": "Good night / May dawn break favorably"
                 }
               ],
-              "explanation": ""
+              "explanation": "Ọma = good: ụtụtụ ọma (morning), ehihie ọma (afternoon), mgbede ọma (evening). Ka chi foo = good night (may dawn come)."
             },
             {
               "id": "ig-u2-l1-q3",
@@ -647,7 +1033,7 @@
             {
               "id": "ig-u2-l1-q4",
               "type": "scramble",
-              "prompt": "Arrange the words to respond: 'A dị m mma' (I am fine / well):",
+              "prompt": "Put the words in order: 'I am fine.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -666,7 +1052,7 @@
                 "mma"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "A dị m mma = I am well (often written Adị m mma)."
             },
             {
               "id": "ig-u2-l1-q5",
@@ -735,7 +1121,7 @@
                   "english": "Traditional King / Monarch"
                 }
               ],
-              "explanation": ""
+              "explanation": "Respectful titles: Nnà anyị (our father), Nnē anyị (our mother), Dada (elder sister), Igwe/Eze (king)."
             },
             {
               "id": "ig-u2-l1-q8",
@@ -759,7 +1145,7 @@
             {
               "id": "ig-u2-l1-q9",
               "type": "scramble",
-              "prompt": "Arrange the words to say: 'Nnọọ n\\'ụlọ anyị' (Welcome to our house):",
+              "prompt": "Put the words in order: 'Welcome to our house, my sibling.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -768,15 +1154,19 @@
               "tokens": [
                 "Nnọọ",
                 "n'ụlọ",
-                "anyị"
+                "anyị,",
+                "nwanne",
+                "m"
               ],
               "correctTokens": [
                 "Nnọọ",
                 "n'ụlọ",
-                "anyị"
+                "anyị,",
+                "nwanne",
+                "m"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Nnọọ = welcome, n'ụlọ anyị = to our house, nwanne m = my brother/sister."
             },
             {
               "id": "ig-u2-l1-q10",
@@ -845,7 +1235,7 @@
                   "english": "Have joy / Have a pleasant day"
                 }
               ],
-              "explanation": ""
+              "explanation": "Ka ọ dị (goodbye), ije ọma (safe journey), ka mesịa (see you later), nwezie anwụrị (enjoy yourself)."
             },
             {
               "id": "ig-u2-l1-q13",
@@ -869,7 +1259,7 @@
             {
               "id": "ig-u2-l1-q14",
               "type": "scramble",
-              "prompt": "Arrange the words to say: 'Kedụ ka ị mere?' (How are you doing?):",
+              "prompt": "Put the words in order: 'How are you doing?'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -888,7 +1278,7 @@
                 "mere?"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Kedụ ka ị mere? = How have you been?"
             },
             {
               "id": "ig-u2-l1-q15",
@@ -1014,7 +1404,7 @@
                   "english": "No"
                 }
               ],
-              "explanation": ""
+              "explanation": "ọ dị mma (it’s fine), eziokwu (truly), ee (yes), mba (no)."
             }
           ]
         }
@@ -1083,7 +1473,7 @@
                   "english": "4 (Four)"
                 }
               ],
-              "explanation": ""
+              "explanation": "otu (1), abụọ (2), atọ (3), anọ (4)."
             },
             {
               "id": "ig-u3-l1-q3",
@@ -1107,7 +1497,7 @@
             {
               "id": "ig-u3-l1-q4",
               "type": "scramble",
-              "prompt": "Arrange the numbers: 'Isii, asaa, asatọ, itoolu, iri' (6, 7, 8, 9, 10):",
+              "prompt": "Put the words in order: '6, 7, 8, 9, 10'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -1128,7 +1518,7 @@
                 "iri"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "isii (6), asaa (7), asatọ (8), itoolu (9), iri (10)."
             },
             {
               "id": "ig-u3-l1-q5",
@@ -1197,7 +1587,7 @@
                   "english": "Green (leaf of life)"
                 }
               ],
-              "explanation": ""
+              "explanation": "ọcha (white), oji (black), uhie (red), akwụkwọ ndụ (green, \"living leaf\")."
             },
             {
               "id": "ig-u3-l1-q8",
@@ -1221,7 +1611,7 @@
             {
               "id": "ig-u3-l1-q9",
               "type": "scramble",
-              "prompt": "Arrange the words to say: 'Uwe m dị ọcha' (My shirt/dress is white):",
+              "prompt": "Put the words in order: 'My shirt is white.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -1240,7 +1630,7 @@
                 "ọcha"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Uwe m = my shirt/clothes, dị ọcha = is white."
             },
             {
               "id": "ig-u3-l1-q10",
@@ -1309,7 +1699,7 @@
                   "english": "40"
                 }
               ],
-              "explanation": ""
+              "explanation": "Tens are \"ten times\": iri abụọ (20), iri atọ (30), iri anọ (40)."
             },
             {
               "id": "ig-u3-l1-q13",
@@ -1333,7 +1723,7 @@
             {
               "id": "ig-u3-l1-q14",
               "type": "scramble",
-              "prompt": "Arrange the words: 'Enwere m akwụkwọ anọ' (I have four books):",
+              "prompt": "Put the words in order: 'I have four books.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -1352,7 +1742,7 @@
                 "anọ"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Enwere m = I have, akwụkwọ anọ = four books (the number follows the noun)."
             },
             {
               "id": "ig-u3-l1-q15",
@@ -1478,7 +1868,7 @@
                   "english": "Year"
                 }
               ],
-              "explanation": ""
+              "explanation": "ụbọchị (day), izu (week), ọnwa (month, also moon), afọ (year)."
             }
           ]
         }
@@ -1547,7 +1937,7 @@
                   "english": "Sibling (brother or sister)"
                 }
               ],
-              "explanation": ""
+              "explanation": "nna (father), nne (mother), nwa (child), nwanne (sibling, literally \"child of mother\")."
             },
             {
               "id": "ig-u4-l1-q3",
@@ -1571,7 +1961,7 @@
             {
               "id": "ig-u4-l1-q4",
               "type": "scramble",
-              "prompt": "Arrange the words to say: 'Nne m na-esi nri' (My mother is cooking food):",
+              "prompt": "Put the words in order: 'My mother is cooking food.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -1590,7 +1980,7 @@
                 "nri"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Nne m = my mother, na-esi = is cooking, nri = food."
             },
             {
               "id": "ig-u4-l1-q5",
@@ -1659,7 +2049,7 @@
                   "english": "Blackboard / Chalkboard"
                 }
               ],
-              "explanation": ""
+              "explanation": "akwụkwọ (book), oche (chair), mkpịsịodee (pen), mbadamba ojii (blackboard)."
             },
             {
               "id": "ig-u4-l1-q8",
@@ -1683,24 +2073,26 @@
             {
               "id": "ig-u4-l1-q9",
               "type": "scramble",
-              "prompt": "Arrange the words to say: 'Mepee ọnụ ụzọ' (Open the door):",
+              "prompt": "Put the words in order: 'Please open the door.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [],
               "correctAnswer": "",
               "tokens": [
-                "Mepee",
+                "Biko",
+                "mepee",
                 "ọnụ",
                 "ụzọ"
               ],
               "correctTokens": [
-                "Mepee",
+                "Biko",
+                "mepee",
                 "ọnụ",
                 "ụzọ"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Biko = please, mepee = open, ọnụ ụzọ = door (mouth of the way)."
             },
             {
               "id": "ig-u4-l1-q10",
@@ -1769,7 +2161,7 @@
                   "english": "Bedroom / Interior room"
                 }
               ],
-              "explanation": ""
+              "explanation": "ilo (compound square), ọba ji (yam barn), ụlọ nri (kitchen), ime ụlọ (inner room)."
             },
             {
               "id": "ig-u4-l1-q13",
@@ -1793,7 +2185,7 @@
             {
               "id": "ig-u4-l1-q14",
               "type": "scramble",
-              "prompt": "Arrange the words to say: 'Nwanne m nwanyị na-amụ akwụkwọ' (My sister is studying):",
+              "prompt": "Put the words in order: 'My sister is studying.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -1814,7 +2206,7 @@
                 "akwụkwọ"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Nwanne m nwanyị = my sister (female sibling), na-amụ akwụkwọ = is studying."
             },
             {
               "id": "ig-u4-l1-q15",
@@ -1940,7 +2332,7 @@
                   "english": "First-born daughter"
                 }
               ],
-              "explanation": ""
+              "explanation": "ọgọ (in-law), nwadiana (child of a daughter of the family), ada (first daughter)."
             }
           ]
         }
@@ -2009,7 +2401,7 @@
                   "english": "To drink"
                 }
               ],
-              "explanation": ""
+              "explanation": "bịa (come), gaa (go), rie (eat), ṅụọ (drink)."
             },
             {
               "id": "ig-u5-l1-q3",
@@ -2033,7 +2425,7 @@
             {
               "id": "ig-u5-l1-q4",
               "type": "scramble",
-              "prompt": "Arrange the SVO sentence: 'Ada na-eri nri' (Ada is eating food):",
+              "prompt": "Put the words in order: 'Ada is eating food now.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -2042,15 +2434,19 @@
               "tokens": [
                 "Ada",
                 "na-eri",
-                "nri"
+                "nri",
+                "ugbu",
+                "a"
               ],
               "correctTokens": [
                 "Ada",
                 "na-eri",
-                "nri"
+                "nri",
+                "ugbu",
+                "a"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Na- + verb = is doing; ugbu a = now."
             },
             {
               "id": "ig-u5-l1-q5",
@@ -2119,7 +2515,7 @@
                   "english": "To write"
                 }
               ],
-              "explanation": ""
+              "explanation": "mụọ (learn), kụzie (teach), gụọ (read), dee (write)."
             },
             {
               "id": "ig-u5-l1-q8",
@@ -2143,7 +2539,7 @@
             {
               "id": "ig-u5-l1-q9",
               "type": "scramble",
-              "prompt": "Arrange the words to say: 'Chidi na-agụ akwụkwọ' (Chidi is reading a book):",
+              "prompt": "Put the words in order: 'Chidi is reading a new book.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -2152,15 +2548,17 @@
               "tokens": [
                 "Chidi",
                 "na-agụ",
-                "akwụkwọ"
+                "akwụkwọ",
+                "ọhụrụ"
               ],
               "correctTokens": [
                 "Chidi",
                 "na-agụ",
-                "akwụkwọ"
+                "akwụkwọ",
+                "ọhụrụ"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Na-agụ = is reading; ọhụrụ = new."
             },
             {
               "id": "ig-u5-l1-q10",
@@ -2229,15 +2627,15 @@
                   "english": "To stop / halt"
                 }
               ],
-              "explanation": ""
+              "explanation": "gbaa ọsọ (run), guzo ọtọ (stand up), nọdụ ala (sit down), kwụsị (stop)."
             },
             {
               "id": "ig-u5-l1-q13",
               "type": "fill_blank",
               "prompt": "",
               "phrase": "",
-              "sentence": "To form a negative command ('Do not go!'), Igbo uses the negative particle: '___ agala!'.",
-              "missingWord": "Ejula / Adịla / Agala",
+              "sentence": "To say 'Do not go!', you say: '___!'",
+              "missingWord": "Agala",
               "options": [
                 "Agala",
                 "Gaa",
@@ -2248,29 +2646,31 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "The suffix '-la' attached to the harmonized verb stem forms the negative imperative: 'Agala!' (Do not go!)."
+              "explanation": "A- … -la makes a negative command: gaa (go) → agala (don’t go)."
             },
             {
               "id": "ig-u5-l1-q14",
               "type": "scramble",
-              "prompt": "Arrange the command: 'Mechie akwụkwọ gị' (Close your book):",
+              "prompt": "Put the words in order: 'Please close your book.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [],
               "correctAnswer": "",
               "tokens": [
-                "Mechie",
+                "Biko",
+                "mechie",
                 "akwụkwọ",
                 "gị"
               ],
               "correctTokens": [
-                "Mechie",
+                "Biko",
+                "mechie",
                 "akwụkwọ",
                 "gị"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Mechie = close; akwụkwọ gị = your book."
             },
             {
               "id": "ig-u5-l1-q15",
@@ -2396,7 +2796,7 @@
                   "english": "To taste (touch tongue)"
                 }
               ],
-              "explanation": ""
+              "explanation": "hụ (see), nụ (hear), metụ (touch), detụ ire (taste — touch with the tongue)."
             }
           ]
         }
@@ -2465,7 +2865,7 @@
                   "english": "They / them"
                 }
               ],
-              "explanation": ""
+              "explanation": "m (I/me), gị (you), ya (he/she/him/her), ha (they/them)."
             },
             {
               "id": "ig-u6-l1-q3",
@@ -2489,7 +2889,7 @@
             {
               "id": "ig-u6-l1-q4",
               "type": "scramble",
-              "prompt": "Arrange the words to say: 'Unu bụ ụmụakwụkwọ' (You all are students):",
+              "prompt": "Put the words in order: 'All of you are students.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -2497,16 +2897,18 @@
               "correctAnswer": "",
               "tokens": [
                 "Unu",
+                "niile",
                 "bụ",
                 "ụmụakwụkwọ"
               ],
               "correctTokens": [
                 "Unu",
+                "niile",
                 "bụ",
                 "ụmụakwụkwọ"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Unu = you (plural), niile = all, bụ = are, ụmụakwụkwọ = students."
             },
             {
               "id": "ig-u6-l1-q5",
@@ -2575,7 +2977,7 @@
                   "english": "Theirs"
                 }
               ],
-              "explanation": ""
+              "explanation": "Nke + pronoun = possession: nke gị (yours), nke ya (his/hers), nke unu (yours, plural), nke ha (theirs)."
             },
             {
               "id": "ig-u6-l1-q8",
@@ -2599,7 +3001,7 @@
             {
               "id": "ig-u6-l1-q9",
               "type": "scramble",
-              "prompt": "Arrange the words to say: 'Ha na-aga ahịa' (They are going to market):",
+              "prompt": "Put the words in order: 'They are going to the market today.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -2608,15 +3010,17 @@
               "tokens": [
                 "Ha",
                 "na-aga",
-                "ahịa"
+                "ahịa",
+                "taa"
               ],
               "correctTokens": [
                 "Ha",
                 "na-aga",
-                "ahịa"
+                "ahịa",
+                "taa"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Ha = they, na-aga = are going, ahịa = market, taa = today."
             },
             {
               "id": "ig-u6-l1-q10",
@@ -2626,16 +3030,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "Ọ and Ọ (ọ na-aga / o na-eje)",
+                "Ọ and O (ọ na-aga / o na-eje)",
                 "M and Anyị",
                 "Gị and Unu",
                 "Ha and Mu"
               ],
-              "correctAnswer": "Ọ and Ọ (ọ na-aga / o na-eje)",
+              "correctAnswer": "Ọ and O (ọ na-aga / o na-eje)",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "In standard Igbo, 'o' is used before light verb roots (o dere) and 'ọ' before heavy verb roots (ọ gara)."
+              "explanation": "The he/she pronoun follows vowel harmony: ọ before a, ị, ọ, ụ verbs (ọ na-aga) and o before e, i, o, u verbs (o na-eje)."
             },
             {
               "id": "ig-u6-l1-q11",
@@ -2685,7 +3089,7 @@
                   "english": "Those ones"
                 }
               ],
-              "explanation": ""
+              "explanation": "nke a (this one), nke ahụ (that one), ndị a (these), ndị ahụ (those)."
             },
             {
               "id": "ig-u6-l1-q13",
@@ -2709,7 +3113,7 @@
             {
               "id": "ig-u6-l1-q14",
               "type": "scramble",
-              "prompt": "Arrange the words to say: 'Ọ bụ enyi m' (He/She is my friend):",
+              "prompt": "Put the words in order: 'He/She is my friend.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -2728,7 +3132,7 @@
                 "m"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Ọ bụ = he/she is, enyi m = my friend."
             },
             {
               "id": "ig-u6-l1-q15",
@@ -2854,7 +3258,7 @@
                   "english": "Which / How many?"
                 }
               ],
-              "explanation": ""
+              "explanation": "onye? (who), gịnị? (what), ebee? (where), olee? (which)."
             }
           ]
         }
@@ -2923,7 +3327,7 @@
                   "english": "4th market day (closing the 4-day cycle)"
                 }
               ],
-              "explanation": ""
+              "explanation": "The four-day week runs Eke, Orie, Afọ, Nkwọ, then starts again."
             },
             {
               "id": "ig-u7-l1-q3",
@@ -2947,7 +3351,7 @@
             {
               "id": "ig-u7-l1-q4",
               "type": "scramble",
-              "prompt": "Arrange the four market days in cycle: 'Eke, Orie, Afọ, Nkwọ':",
+              "prompt": "Put the four market days in order, starting with Eke:",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -2966,7 +3370,7 @@
                 "Nkwọ"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Eke, Orie, Afọ, Nkwọ: the traditional four-day market week (izu)."
             },
             {
               "id": "ig-u7-l1-q5",
@@ -3035,7 +3439,7 @@
                   "english": "Lightning"
                 }
               ],
-              "explanation": ""
+              "explanation": "ọkọchị (dry season), udu mmiri (rainy season), ụgụrụ (harmattan), àmùmà (lightning)."
             },
             {
               "id": "ig-u7-l1-q8",
@@ -3059,7 +3463,7 @@
             {
               "id": "ig-u7-l1-q9",
               "type": "scramble",
-              "prompt": "Arrange the words to ask: 'Elekere ole ka ọ kụrụ?' (What time is it?):",
+              "prompt": "Put the words in order: 'What time is it?'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -3080,7 +3484,7 @@
                 "kụrụ?"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Elekere ole = what hour, ka ọ kụrụ = has it struck."
             },
             {
               "id": "ig-u7-l1-q10",
@@ -3149,7 +3553,7 @@
                   "english": "Female born on Nkwọ day"
                 }
               ],
-              "explanation": ""
+              "explanation": "Girls born on a market day may be named after it: Mgbeke (Eke), Mgborie (Orie), Mgbafọ (Afọ), Mgbankwọ (Nkwọ)."
             },
             {
               "id": "ig-u7-l1-q13",
@@ -3173,7 +3577,7 @@
             {
               "id": "ig-u7-l1-q14",
               "type": "scramble",
-              "prompt": "Arrange the words to say: 'Chi ejiela' (Night has fallen):",
+              "prompt": "Put the words in order: 'Night has fallen in our town.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -3181,14 +3585,18 @@
               "correctAnswer": "",
               "tokens": [
                 "Chi",
-                "ejiela"
+                "ejiela",
+                "n'obodo",
+                "anyị"
               ],
               "correctTokens": [
                 "Chi",
-                "ejiela"
+                "ejiela",
+                "n'obodo",
+                "anyị"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Chi ejiela = night has fallen (the sky has darkened); n'obodo anyị = in our town."
             },
             {
               "id": "ig-u7-l1-q15",
@@ -3314,7 +3722,7 @@
                   "english": "Now / Right at this moment"
                 }
               ],
-              "explanation": ""
+              "explanation": "taa (today), nnyaahụ (yesterday), echi (tomorrow), ugbu a (now)."
             }
           ]
         }
@@ -3383,7 +3791,7 @@
                   "english": "Fish"
                 }
               ],
-              "explanation": ""
+              "explanation": "ji (yam), garri/akpụ (cassava foods), anụ (meat), azụ (fish)."
             },
             {
               "id": "ig-u8-l1-q3",
@@ -3407,7 +3815,7 @@
             {
               "id": "ig-u8-l1-q4",
               "type": "scramble",
-              "prompt": "Arrange the words to say: 'Ọ dị oke ọnụ' (It is too expensive):",
+              "prompt": "Put the words in order: 'It is too expensive.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -3426,7 +3834,7 @@
                 "ọnụ"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Ọ dị oke ọnụ = it is very expensive (literally: it has a big mouth/price)."
             },
             {
               "id": "ig-u8-l1-q5",
@@ -3495,7 +3903,7 @@
                   "english": "Salt"
                 }
               ],
-              "explanation": ""
+              "explanation": "mmanụ nri (cooking oil), ose (pepper), yabasị (onion), nnu (salt)."
             },
             {
               "id": "ig-u8-l1-q8",
@@ -3519,7 +3927,7 @@
             {
               "id": "ig-u8-l1-q9",
               "type": "scramble",
-              "prompt": "Arrange the words to say: 'Ahịa a buru ibu' (This market is very big):",
+              "prompt": "Put the words in order: 'This market is very big.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -3538,7 +3946,7 @@
                 "ibu"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Ahịa a = this market, buru ibu = is big."
             },
             {
               "id": "ig-u8-l1-q10",
@@ -3548,16 +3956,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "Trader / Merchant / Market customer",
+                "Trader (or customer) at the market",
                 "School pupil",
                 "Doctor",
                 "Driver"
               ],
-              "correctAnswer": "Onye ahịa / Trader / Merchant / Market customer",
+              "correctAnswer": "Trader (or customer) at the market",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'Onye ahịa' refers to a market person, trader, or buyer."
+              "explanation": "Onye ahịa = a person of the market: a trader, or sometimes a customer."
             },
             {
               "id": "ig-u8-l1-q11",
@@ -3607,7 +4015,7 @@
                   "english": "Profit / Gain"
                 }
               ],
-              "explanation": ""
+              "explanation": "ịzụ (buy), ire (sell), ịkwụ ụgwọ (pay), uru (profit)."
             },
             {
               "id": "ig-u8-l1-q13",
@@ -3631,7 +4039,7 @@
             {
               "id": "ig-u8-l1-q14",
               "type": "scramble",
-              "prompt": "Arrange the words: 'M ga-akwụ gị puku Naira abụọ' (I will pay you two thousand Naira):",
+              "prompt": "Put the words in order: 'I will pay you two thousand naira.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -3654,7 +4062,7 @@
                 "abụọ"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "M ga-akwụ gị = I will pay you; puku abụọ = two thousand."
             },
             {
               "id": "ig-u8-l1-q15",
@@ -3718,19 +4126,19 @@
               "type": "fill_blank",
               "prompt": "",
               "phrase": "",
-              "sentence": "One thousand in standard Igbo counting is 'Puku ___'.",
-              "missingWord": "otu",
+              "sentence": "One thousand in Igbo is '___ puku'.",
+              "missingWord": "Otu",
               "options": [
-                "otu",
-                "abụọ",
-                "iri",
-                "narị"
+                "Otu",
+                "Abụọ",
+                "Iri",
+                "Narị"
               ],
-              "correctAnswer": "otu",
+              "correctAnswer": "Otu",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'Puku otu' means one thousand."
+              "explanation": "Otu puku = one thousand. Narị = hundred, nde = million."
             },
             {
               "id": "ig-u8-l1-q19",
@@ -3780,7 +4188,7 @@
                   "english": "Billion"
                 }
               ],
-              "explanation": ""
+              "explanation": "narị (100), puku (1,000), nde (1,000,000), ijeri (1,000,000,000)."
             }
           ]
         }
@@ -3849,7 +4257,7 @@
                   "english": "Hụrụ (saw)"
                 }
               ],
-              "explanation": ""
+              "explanation": "The past adds -rV, copying the root vowel: gaa → gara, rie → riri, dee → dere, hụ → hụrụ."
             },
             {
               "id": "ig-u9-l1-q3",
@@ -3873,7 +4281,7 @@
             {
               "id": "ig-u9-l1-q4",
               "type": "scramble",
-              "prompt": "Arrange the words to say: 'Anyị ga-amụ akwụkwọ echi' (We will study tomorrow):",
+              "prompt": "Put the words in order: 'We will study tomorrow.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -3892,7 +4300,7 @@
                 "echi"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Ga- = will: anyị ga-amụ akwụkwọ echi."
             },
             {
               "id": "ig-u9-l1-q5",
@@ -3961,7 +4369,7 @@
                   "english": "Diminutive / Experiential: taste a bit / try"
                 }
               ],
-              "explanation": ""
+              "explanation": "Suffixes add meaning: -cha (finish), -kwa (also), -wa (begin), -tụ (a little)."
             },
             {
               "id": "ig-u9-l1-q8",
@@ -3985,7 +4393,7 @@
             {
               "id": "ig-u9-l1-q9",
               "type": "scramble",
-              "prompt": "Arrange the words to say: 'Ọ hụghị m' (He/She did not see me):",
+              "prompt": "Put the words in order: 'He/She did not see me yesterday.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -3994,15 +4402,17 @@
               "tokens": [
                 "Ọ",
                 "hụghị",
-                "m"
+                "m",
+                "nnyaahụ"
               ],
               "correctTokens": [
                 "Ọ",
                 "hụghị",
-                "m"
+                "m",
+                "nnyaahụ"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "-ghị makes the verb negative: hụ → hụghị (did not see)."
             },
             {
               "id": "ig-u9-l1-q10",
@@ -4071,7 +4481,7 @@
                   "english": "When / While"
                 }
               ],
-              "explanation": ""
+              "explanation": "ma (and/but), n’ihi na (because), tupu (before), mgbe (when)."
             },
             {
               "id": "ig-u9-l1-q13",
@@ -4095,7 +4505,7 @@
             {
               "id": "ig-u9-l1-q14",
               "type": "scramble",
-              "prompt": "Arrange the words: 'Chidi rụrụ ọrụ nke ọma' (Chidi worked very well):",
+              "prompt": "Put the words in order: 'Chidi worked very well.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -4116,7 +4526,7 @@
                 "ọma"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Rụrụ ọrụ = did work (past), nke ọma = well."
             },
             {
               "id": "ig-u9-l1-q15",
@@ -4242,7 +4652,7 @@
                   "english": "He has written (Perfective)"
                 }
               ],
-              "explanation": ""
+              "explanation": "o dere (wrote), ọ na-ede (is writing), ọ ga-ede (will write), o deela (has written)."
             }
           ]
         }
@@ -4311,7 +4721,7 @@
                   "english": "Mighty elephant"
                 }
               ],
-              "explanation": ""
+              "explanation": "Mbe the tortoise is the trickster; Anịkọ is his wife; agu is the leopard, enyi the elephant."
             },
             {
               "id": "ig-u10-l1-q3",
@@ -4335,7 +4745,7 @@
             {
               "id": "ig-u10-l1-q4",
               "type": "scramble",
-              "prompt": "Arrange the famous Chinua Achebe quote on proverbs: 'Ilu bụ mmanụ e ji eri okwu' (Proverbs are the palm oil with which words are eaten):",
+              "prompt": "Put the words in order: 'Proverbs are the palm oil with which words are eaten.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -4360,7 +4770,7 @@
                 "okwu"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "An Igbo saying made famous by Chinua Achebe in Things Fall Apart."
             },
             {
               "id": "ig-u10-l1-q5",
@@ -4429,7 +4839,7 @@
                   "english": "One does not use two hands to lick boiling water (Caution in danger)"
                 }
               ],
-              "explanation": ""
+              "explanation": "Each proverb carries a lesson: unity is a leader’s strength, and God looks after the helpless."
             },
             {
               "id": "ig-u10-l1-q8",
@@ -4453,40 +4863,34 @@
             {
               "id": "ig-u10-l1-q9",
               "type": "scramble",
-              "prompt": "Arrange the proverb: 'A gbaa aka na-azo ala, onye ji ji a gbaa aka' (If land disputes are contested empty-handed, only the yam owner prevails):",
+              "prompt": "Put the words in order: 'If a child washes his hands, he eats with the elders.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [],
               "correctAnswer": "",
               "tokens": [
-                "A",
-                "gbaa",
-                "aka",
-                "na-azo",
-                "ala,",
-                "onye",
-                "ji",
-                "ji",
-                "a",
-                "gbaa",
-                "aka"
+                "Nwata",
+                "kwọọ",
+                "aka,",
+                "ọ",
+                "soro",
+                "okenye",
+                "rie",
+                "nri"
               ],
               "correctTokens": [
-                "A",
-                "gbaa",
-                "aka",
-                "na-azo",
-                "ala,",
-                "onye",
-                "ji",
-                "ji",
-                "a",
-                "gbaa",
-                "aka"
+                "Nwata",
+                "kwọọ",
+                "aka,",
+                "ọ",
+                "soro",
+                "okenye",
+                "rie",
+                "nri"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "A proverb about earning respect: behave well and you will be welcomed among elders."
             },
             {
               "id": "ig-u10-l1-q10",
@@ -4555,7 +4959,7 @@
                   "english": "Moonlight play / Song-dance games"
                 }
               ],
-              "explanation": ""
+              "explanation": "akụkọ ifo (folk tale), ilu (proverb), gwam gwam gwam (riddle), egwu ọnwa (moonlight play)."
             },
             {
               "id": "ig-u10-l1-q13",
@@ -4579,7 +4983,7 @@
             {
               "id": "ig-u10-l1-q14",
               "type": "scramble",
-              "prompt": "Arrange the riddle: 'Gwam: Nna m nwere obere mkpụrụ osisi nke juru ụlọ' (Riddle: My father has a small seed that fills the entire house — Lamp/Light):",
+              "prompt": "Put the words in order: 'My father has a small seed that fills the whole house.' (a riddle)",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -4608,7 +5012,7 @@
                 "ụlọ"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "The answer is a lamp: a small flame whose light fills the house."
             },
             {
               "id": "ig-u10-l1-q15",
@@ -4734,7 +5138,7 @@
                   "english": "Deference and honor to parents and elders"
                 }
               ],
-              "explanation": ""
+              "explanation": "Values taught by stories: truthfulness, unity, hard work and respect."
             }
           ]
         }
@@ -4803,14 +5207,14 @@
                   "english": "Simple sentence"
                 }
               ],
-              "explanation": ""
+              "explanation": "Clause and sentence types: main clause, subordinate clause, complex sentence, simple sentence."
             },
             {
               "id": "ig-u11-l1-q3",
               "type": "fill_blank",
               "prompt": "",
               "phrase": "",
-              "sentence": "In conditional sentences ('If you study, you will pass'), the conjunction '___' is used: '___ ị mụọ akwụkwọ, ị ga-agafe'.",
+              "sentence": "'___ ị mụọ akwụkwọ, ị ga-agafe.' (If you study, you will pass.)",
               "missingWord": "Ọ bụrụ na",
               "options": [
                 "Ọ bụrụ na",
@@ -4822,12 +5226,12 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'Ọ bụrụ na' introduces a conditional clause ('If / Provided that')."
+              "explanation": "Ọ bụrụ na = if."
             },
             {
               "id": "ig-u11-l1-q4",
               "type": "scramble",
-              "prompt": "Arrange the words to say: 'Ọ bịaghị n'ihi na mmiri zoro' (He did not come because it rained):",
+              "prompt": "Put the words in order: 'He did not come because it rained.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -4850,7 +5254,7 @@
                 "zoro"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Ọ bịaghị = he didn't come; n'ihi na = because; mmiri zoro = it rained."
             },
             {
               "id": "ig-u11-l1-q5",
@@ -4919,7 +5323,7 @@
                   "english": "In order that / So that"
                 }
               ],
-              "explanation": ""
+              "explanation": "n’ihi na (because), kama (instead of), n’agbanyeghị na (although), ka o wee (so that)."
             },
             {
               "id": "ig-u11-l1-q8",
@@ -4943,7 +5347,7 @@
             {
               "id": "ig-u11-l1-q9",
               "type": "scramble",
-              "prompt": "Arrange the words: 'Kama ị ga-anọ nkịtị, gaa rụọ ọrụ' (Instead of sitting idle, go and work):",
+              "prompt": "Put the words in order: 'Instead of sitting idle, go and work.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -4968,7 +5372,7 @@
                 "ọrụ"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Kama = instead of; nọ nkịtị = sit idle; gaa rụọ ọrụ = go and work."
             },
             {
               "id": "ig-u11-l1-q10",
@@ -5037,31 +5441,31 @@
                   "english": "Seeing that / Inasmuch as"
                 }
               ],
-              "explanation": ""
+              "explanation": "nke na (such that), dị ka (just as), tupu (before), ebe ọ bụ na (since)."
             },
             {
               "id": "ig-u11-l1-q13",
               "type": "fill_blank",
               "prompt": "",
               "phrase": "",
-              "sentence": "Relative clauses in Igbo are typically introduced by the relative particle '___' ('The man WHO came' = 'Nwoke ___ bịara').",
-              "missingWord": "nke / ahụ / onye",
+              "sentence": "'The man who came' in Igbo is 'Nwoke ahụ ___'.",
+              "missingWord": "bịara",
               "options": [
-                "onye",
-                "ebe",
-                "gịnị",
-                "olee"
+                "bịara",
+                "bịa",
+                "na-abịa",
+                "ga-abịa"
               ],
-              "correctAnswer": "onye",
+              "correctAnswer": "bịara",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'Nwoke ahụ bịara' or 'Nwoke onye bịara' functions as a relative clause."
+              "explanation": "Igbo relative clauses often need no word for \"who\": nwoke ahụ bịara = the man who came."
             },
             {
               "id": "ig-u11-l1-q14",
               "type": "scramble",
-              "prompt": "Arrange the words: 'A zụrụ azụ ahụ n'ahịa Eke' (That fish was bought at Eke market):",
+              "prompt": "Put the words in order: 'That fish was bought at Eke market.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -5084,7 +5488,7 @@
                 "Eke"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "A zụrụ = it was bought (impersonal a-), n'ahịa Eke = at Eke market."
             },
             {
               "id": "ig-u11-l1-q15",
@@ -5210,7 +5614,7 @@
                   "english": "Ultimately / In conclusion"
                 }
               ],
-              "explanation": ""
+              "explanation": "Linking phrases for essays: despite that, similarly, on the other hand, finally."
             }
           ]
         }
@@ -5279,7 +5683,7 @@
                   "english": "Descriptive essay (vivid imagery of person/place)"
                 }
               ],
-              "explanation": ""
+              "explanation": "Edemede (essay) types: akụkọ (narrative), nkọwa (expository), arụmụka (argumentative)."
             },
             {
               "id": "ig-u12-l1-q3",
@@ -5303,7 +5707,7 @@
             {
               "id": "ig-u12-l1-q4",
               "type": "scramble",
-              "prompt": "Arrange the essay title: 'Uru Ọrụ Ugbo Bara n\\'Obodo Anyị' (The Benefits of Agriculture in Our Community):",
+              "prompt": "Put the words in order: 'The benefits of farming to our community'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -5326,7 +5730,7 @@
                 "Anyị"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Uru = benefit; ọrụ ugbo = farming; obodo anyị = our community."
             },
             {
               "id": "ig-u12-l1-q5",
@@ -5395,7 +5799,7 @@
                   "english": "Valediction closing and signature"
                 }
               ],
-              "explanation": ""
+              "explanation": "A formal letter has the sender’s address, the date, a subject line, and a close with signature."
             },
             {
               "id": "ig-u12-l1-q8",
@@ -5419,7 +5823,7 @@
             {
               "id": "ig-u12-l1-q9",
               "type": "scramble",
-              "prompt": "Arrange the sentence: 'Mmụta akwụkwọ ụmụ nwaanyị dị oke mkpa' (Female education is of paramount importance):",
+              "prompt": "Put the words in order: 'Girls’ education is very important.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -5444,7 +5848,7 @@
                 "mkpa"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Mmụta akwụkwọ = education; ụmụ nwaanyị = girls/women; dị oke mkpa = is very important."
             },
             {
               "id": "ig-u12-l1-q10",
@@ -5513,7 +5917,7 @@
                   "english": "Unity and peacebuilding in our homeland"
                 }
               ],
-              "explanation": ""
+              "explanation": "Common essay topics: the environment, youth unemployment and technology."
             },
             {
               "id": "ig-u12-l1-q13",
@@ -5537,7 +5941,7 @@
             {
               "id": "ig-u12-l1-q14",
               "type": "scramble",
-              "prompt": "Arrange the formal letter title: 'Akwụkwọ Ozi Maka Ntinye Akwụkwọ Ọrụ' (Application Letter for Employment):",
+              "prompt": "Put the words in order: 'Letter of application for a job'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -5560,7 +5964,7 @@
                 "Ọrụ"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Akwụkwọ ozi = letter; ntinye akwụkwọ = application; ọrụ = work."
             },
             {
               "id": "ig-u12-l1-q15",
@@ -5686,7 +6090,7 @@
                   "english": "The entire distinguished audience gathered here"
                 }
               ],
-              "explanation": ""
+              "explanation": "Set phrases for a debate: supporting the motion, addressing the judges and the timekeeper."
             }
           ]
         }
@@ -5755,7 +6159,7 @@
                   "english": "Communal eating and sharing of kola with alligator pepper"
                 }
               ],
-              "explanation": ""
+              "explanation": "The kola ritual has stages: presenting, blessing, breaking and sharing."
             },
             {
               "id": "ig-u13-l1-q3",
@@ -5779,7 +6183,7 @@
             {
               "id": "ig-u13-l1-q4",
               "type": "scramble",
-              "prompt": "Arrange the words of the blessing: 'Egbe bere ugo bere, nke si ibe ya ebela, nku kwaa ya' (Let the kite perch, let the eagle perch; whichever denies the other, let its wing break):",
+              "prompt": "Put the words in order: 'Let the kite perch and let the eagle perch; whichever stops the other, may its wing break.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -5814,7 +6218,7 @@
                 "ya"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "A famous blessing about live and let live."
             },
             {
               "id": "ig-u13-l1-q5",
@@ -5883,7 +6287,7 @@
                   "english": "Age grade society responsible for civic projects"
                 }
               ],
-              "explanation": ""
+              "explanation": "Ụmụnna (kinsmen), ụmụada (daughters of the lineage), Nze na Ọzọ (titled elders)."
             },
             {
               "id": "ig-u13-l1-q8",
@@ -5907,7 +6311,7 @@
             {
               "id": "ig-u13-l1-q9",
               "type": "scramble",
-              "prompt": "Arrange the words: 'Ji bụ eze ihe ubi' (Yam is the king of farm crops):",
+              "prompt": "Put the words in order: 'Yam is the king of crops.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -5928,7 +6332,7 @@
                 "ubi"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Ji = yam; eze = king; ihe ubi = farm crops."
             },
             {
               "id": "ig-u13-l1-q10",
@@ -5997,7 +6401,7 @@
                   "english": "Sacred staff of authority, truth, and cosmic justice"
                 }
               ],
-              "explanation": ""
+              "explanation": "Symbols of status: the ivory horn, the red cap, white chalk (nzu) and others."
             },
             {
               "id": "ig-u13-l1-q13",
@@ -6021,7 +6425,7 @@
             {
               "id": "ig-u13-l1-q14",
               "type": "scramble",
-              "prompt": "Arrange the words: 'Agbamakwụkwọ na-eweta ịdị n\\'otu n\\'etiti ezinụlọ abụọ' (Marriage brings unity between two families):",
+              "prompt": "Put the words in order: 'Marriage brings unity between two families.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -6046,7 +6450,7 @@
                 "abụọ"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Na-eweta = brings; ịdị n'otu = unity; n'etiti = between."
             },
             {
               "id": "ig-u13-l1-q15",
@@ -6172,7 +6576,7 @@
                   "english": "The Supreme Creator God Almighty"
                 }
               ],
-              "explanation": ""
+              "explanation": "Chi (personal spirit), Ala (earth deity of morality), Ikenga (symbol of personal achievement)."
             }
           ]
         }
@@ -6241,7 +6645,7 @@
                   "english": "Tony Ubesie's celebrated social novel"
                 }
               ],
-              "explanation": ""
+              "explanation": "Early Igbo literature: Omenuko by Pita Nwana, Ala Bingo by D.N. Achara, and the drama Ọjaadịlị."
             },
             {
               "id": "ig-u14-l1-q3",
@@ -6265,7 +6669,7 @@
             {
               "id": "ig-u14-l1-q4",
               "type": "scramble",
-              "prompt": "Arrange the words: 'Tony Ubesie bụ nnukwu odee akwụkwọ Igbo' (Tony Ubesie was a great Igbo literary writer):",
+              "prompt": "Put the words in order: 'Tony Ubesie was a great Igbo writer.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -6290,7 +6694,7 @@
                 "Igbo"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Odee akwụkwọ = writer; nnukwu = great."
             },
             {
               "id": "ig-u14-l1-q5",
@@ -6319,16 +6723,16 @@
               "sentence": "",
               "missingWord": "",
               "options": [
-                "Ejije / Wasan kwaikwayo",
+                "Ejije",
                 "Uri",
                 "Ilu",
                 "Akụkọ ifo"
               ],
-              "correctAnswer": "Ejije / Wasan kwaikwayo",
+              "correctAnswer": "Ejije",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'Ejije' is the standard Igbo term for drama or a theatrical play."
+              "explanation": "Ejije = drama/play. (Wasan kwaikwayo is the Hausa word.)"
             },
             {
               "id": "ig-u14-l1-q7",
@@ -6359,7 +6763,7 @@
                   "english": "Thumb piano / Lamellophone for lyrical storytelling"
                 }
               ],
-              "explanation": ""
+              "explanation": "ogene (iron gong), ọja (flute), ekwe (slit drum), ụbọ (thumb piano)."
             },
             {
               "id": "ig-u14-l1-q8",
@@ -6383,7 +6787,7 @@
             {
               "id": "ig-u14-l1-q9",
               "type": "scramble",
-              "prompt": "Arrange the words: 'Onye odee na-akụzi ezi omume' (A writer teaches righteous conduct):",
+              "prompt": "Put the words in order: 'A writer teaches good conduct.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -6404,7 +6808,7 @@
                 "omume"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Onye odee = writer; na-akụzi = teaches; ezi omume = good behaviour."
             },
             {
               "id": "ig-u14-l1-q10",
@@ -6473,7 +6877,7 @@
                   "english": "War song and valor chant"
                 }
               ],
-              "explanation": ""
+              "explanation": "Abụ (poem/song) types: praise, dirge, lullaby, war song."
             },
             {
               "id": "ig-u14-l1-q13",
@@ -6497,7 +6901,7 @@
             {
               "id": "ig-u14-l1-q14",
               "type": "scramble",
-              "prompt": "Arrange the words: 'Agụmagụ na-egosipụta omenala ndị Igbo' (Literature reflects the culture of the Igbo people):",
+              "prompt": "Put the words in order: 'Literature shows the culture of the Igbo people.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -6518,7 +6922,7 @@
                 "Igbo"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Agụmagụ = literature; na-egosipụta = shows; omenala = culture."
             },
             {
               "id": "ig-u14-l1-q15",
@@ -6599,7 +7003,7 @@
             {
               "id": "ig-u14-l1-q19",
               "type": "multiple_choice",
-              "prompt": "Who is the legendary protagonist of Tony Ubesie's celebrated novel 'Isi Akwụ Dara n'Ala'?",
+              "prompt": "What is Tony Ubesie's novel 'Isi Akwụ Dara n'Ala' about?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -6644,7 +7048,7 @@
                   "english": "Reading comprehension and critical analysis"
                 }
               ],
-              "explanation": ""
+              "explanation": "Terms for discussing literature: hero, figures of speech, summary and comprehension."
             }
           ]
         }
@@ -6687,7 +7091,7 @@
             {
               "id": "ig-u15-l1-q2",
               "type": "matching",
-              "prompt": "Match regional dialect words with their Standard Igbo (Igbo Izugbe) equivalents:",
+              "prompt": "Match the words about Igbo dialects:",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -6697,23 +7101,23 @@
               "correctTokens": [],
               "pairs": [
                 {
-                  "native": "Onitsha: 'Ife'",
-                  "english": "Standard: 'Ihe' (Thing)"
+                  "native": "Onitsha 'ife'",
+                  "english": "Standard 'ihe' (thing)"
                 },
                 {
-                  "native": "Onitsha: 'Maka'",
-                  "english": "Standard: 'Gịnị' (What / Why)"
+                  "native": "Owerri 'ehu'",
+                  "english": "Standard 'ewu' (goat)"
                 },
                 {
-                  "native": "Owerri: 'Ehu'",
-                  "english": "Standard: 'Ewu' (Goat)"
+                  "native": "Igbo Izugbe",
+                  "english": "Standard written Igbo"
                 },
                 {
-                  "native": "Nsukka: 'Iva'",
-                  "english": "Standard: 'Ihe' (Thing / Substance)"
+                  "native": "Olu mba",
+                  "english": "A regional dialect"
                 }
               ],
-              "explanation": ""
+              "explanation": "Igbo has many dialects; Igbo Izugbe is the shared standard used in writing, school and media."
             },
             {
               "id": "ig-u15-l1-q3",
@@ -6737,7 +7141,7 @@
             {
               "id": "ig-u15-l1-q4",
               "type": "scramble",
-              "prompt": "Arrange the idiom: 'Ọ gbara aka pụọ' (He left empty-handed / without anything):",
+              "prompt": "Put the words in order: 'He left empty-handed.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -6756,7 +7160,7 @@
                 "pụọ"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Ọ gbara aka pụọ = he went out with empty hands."
             },
             {
               "id": "ig-u15-l1-q5",
@@ -6825,7 +7229,7 @@
                   "english": "To be destitute / Empty-handed"
                 }
               ],
-              "explanation": ""
+              "explanation": "Akpaalaokwu say things indirectly: \"eat money\" (iri ego) means to take a bribe."
             },
             {
               "id": "ig-u15-l1-q8",
@@ -6849,7 +7253,7 @@
             {
               "id": "ig-u15-l1-q9",
               "type": "scramble",
-              "prompt": "Arrange the words: 'Asụsụ Igbo nwere ọtụtụ olu mba' (The Igbo language has many regional dialects):",
+              "prompt": "Put the words in order: 'The Igbo language has many dialects.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -6872,7 +7276,7 @@
                 "mba"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Nwere = has; ọtụtụ = many; olu mba = dialects."
             },
             {
               "id": "ig-u15-l1-q10",
@@ -6941,7 +7345,7 @@
                   "english": "Broadcasting / Mass media communication"
                 }
               ],
-              "explanation": ""
+              "explanation": "Civic words: constitution, legislature, democracy and broadcasting."
             },
             {
               "id": "ig-u15-l1-q13",
@@ -6965,7 +7369,7 @@
             {
               "id": "ig-u15-l1-q14",
               "type": "scramble",
-              "prompt": "Arrange the headline: 'Gọvanọ steeti ahụ kwere nkwa iwuli akụ na ụba' (The state governor pledged to boost the economy):",
+              "prompt": "Put the words in order: 'The state governor promised to grow the economy.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -6994,7 +7398,7 @@
                 "ụba"
               ],
               "pairs": [],
-              "explanation": ""
+              "explanation": "Kwere nkwa = promised; akụ na ụba = economy (wealth and plenty)."
             },
             {
               "id": "ig-u15-l1-q15",
@@ -7120,7 +7524,7 @@
                   "english": "News anchor / Broadcaster"
                 }
               ],
-              "explanation": ""
+              "explanation": "Media words: broadcasting house, world news, news summary, newsreader."
             }
           ]
         }
