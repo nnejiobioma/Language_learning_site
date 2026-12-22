@@ -13,14 +13,18 @@ import {
   Heart,
   Layers,
   Lock,
+  Pencil,
   Play,
+  Plus,
   Sparkles,
   Star,
   Volume2,
 } from 'lucide-react';
 import { useGame } from '../context/GameContext';
 import { useAuth } from '../context/AuthContext';
-import { LANGUAGES } from '../data/languages';
+import { LANGUAGES, LESSON_SOURCES } from '../data/languages';
+import { applySavedLessons, useCanEditLessons, useSavedLessonOverrides } from '../lib/lessonEditing';
+import LessonEditor from './LessonEditor';
 import { soundEngine } from '../lib/audio';
 import { learnPath } from '../lib/learnTabs';
 import { splitCourseTitle, groupUnitsByLevel, levelCode } from '../lib/courseText';
@@ -60,11 +64,48 @@ function ProgressRing({ percent }) {
 }
 
 export default function LessonPath() {
-  const { currentLanguage, startLesson, completedLessons, xp, streak, hearts } = useGame();
+  const { currentLanguage, startLesson, completedLessons, xp, streak, hearts, activeLesson } = useGame();
   const { user, profile } = useAuth();
 
+  // Editors (the site's admin accounts) get Edit / Add lesson buttons.
+  const canEdit = useCanEditLessons();
+  const savedEdits = useSavedLessonOverrides(canEdit);
+  const [editorTarget, setEditorTarget] = useState(null);
+  const [editorToast, setEditorToast] = useState('');
+
   const langData = LANGUAGES[currentLanguage] || LANGUAGES.pidgin;
-  const units = langData.units || [];
+  const units = useMemo(
+    () => (canEdit ? applySavedLessons(langData.units || [], currentLanguage, savedEdits, LESSON_SOURCES) : langData.units || []),
+    [canEdit, langData, currentLanguage, savedEdits]
+  );
+
+  // Where a lesson is stored: from the build, or for a lesson saved since, from the saved copy.
+  const lessonPathOf = (lessonId) =>
+    LESSON_SOURCES[lessonId]?.path ||
+    Object.entries(savedEdits).find(([, o]) => o.file && o.file.id === lessonId)?.[0];
+
+  const openEditor = (unit, lesson, lessonIdx) => {
+    const unitIndex = units.indexOf(unit);
+    const orders = unit.lessons.map((l, i) => Number(LESSON_SOURCES[l.id]?.order) || i + 1);
+    setEditorTarget({
+      mode: lesson ? 'edit' : 'new',
+      language: currentLanguage,
+      languageName: langData.name,
+      units: units.map((u) => ({ id: u.id, title: splitCourseTitle(u.title).title })),
+      unitId: unit.id,
+      unitIndex,
+      lesson,
+      path: lesson ? lessonPathOf(lesson.id) : null,
+      order: lesson ? Number(LESSON_SOURCES[lesson.id]?.order) || lessonIdx + 1 : undefined,
+      nextOrder: (orders.length ? Math.max(...orders) : 0) + 1,
+    });
+  };
+
+  useEffect(() => {
+    if (!editorToast) return undefined;
+    const t = setTimeout(() => setEditorToast(''), 9000);
+    return () => clearTimeout(t);
+  }, [editorToast]);
 
   // Flatten the course into one ordered list so we can find the next lesson.
   const allLessons = useMemo(
@@ -354,6 +395,7 @@ export default function LessonPath() {
                                         <span className="lesson-item-eyebrow">
                                           {isReview ? 'Checkpoint' : `Lesson ${lessonIdx + 1}`} · +{lesson.xp || 20} XP
                                           {isCompleted && <span className="done-pill">Done</span>}
+                                          {lesson._justSaved && <span className="lesson-saved-pill">Just saved</span>}
                                         </span>
                                         <span className="lesson-item-title">{lt.title}</span>
                                         {lt.gloss && <span className="lesson-item-gloss">{lt.gloss}</span>}
@@ -361,6 +403,16 @@ export default function LessonPath() {
                                           <span className="lesson-item-desc">{lesson.description}</span>
                                         )}
                                       </span>
+                                      {canEdit && (
+                                        <button
+                                          type="button"
+                                          className="lesson-edit-btn"
+                                          onClick={() => openEditor(unit, lesson, lessonIdx)}
+                                          aria-label={`Edit ${lt.title}`}
+                                        >
+                                          <Pencil size={13} /> Edit
+                                        </button>
+                                      )}
                                       {isUnlocked ? (
                                         <button
                                           type="button"
@@ -378,6 +430,11 @@ export default function LessonPath() {
                                   );
                                 })}
                               </ol>
+                              {canEdit && (
+                                <button type="button" className="unit-add-lesson" onClick={() => openEditor(unit, null)}>
+                                  <Plus size={14} /> Add lesson to this unit
+                                </button>
+                              )}
                             </div>
                           )}
                         </div>
@@ -432,6 +489,24 @@ export default function LessonPath() {
           <TutoringCard />
         </aside>
       </div>
+      {editorTarget && (
+        <LessonEditor
+          target={editorTarget}
+          hidden={Boolean(activeLesson?._preview)}
+          onClose={() => setEditorTarget(null)}
+          onTry={(lesson) => startLesson(lesson)}
+          onSaved={(message) => {
+            setEditorTarget(null);
+            setEditorToast(`${message} Everyone else sees it in about 2–3 minutes, once the site has rebuilt.`);
+          }}
+        />
+      )}
+      {editorToast && (
+        <div className="editor-toast" role="status">
+          <span>{editorToast}</span>
+          <button type="button" onClick={() => setEditorToast('')} aria-label="Dismiss">✕</button>
+        </div>
+      )}
     </div>
   );
 }

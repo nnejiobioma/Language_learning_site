@@ -47,8 +47,18 @@ import hausaCms from './cms/curricula/hausa.json';
 import { attachLessons } from './courseLessons';
 
 // One file per lesson (see courseLessons.js), read at build time.
-const LESSON_FILES = Object.values(
-  import.meta.glob('./cms/lessons/*.json', { eager: true, import: 'default' })
+const LESSON_MODULES = import.meta.glob('./cms/lessons/*.json', { eager: true, import: 'default' });
+const LESSON_FILES = Object.values(LESSON_MODULES);
+
+// Where each lesson is stored, for the in-app lesson editor:
+// lesson id -> { path, language, unit, order }
+export const LESSON_SOURCES = Object.fromEntries(
+  Object.entries(LESSON_MODULES)
+    .filter(([, l]) => l && l.id)
+    .map(([key, l]) => [
+      l.id,
+      { path: `src/data/cms/lessons/${key.split('/').pop()}`, language: l.language, unit: l.unit, order: l.order }
+    ])
 );
 
 export const CMS_CURRICULA = Object.fromEntries(

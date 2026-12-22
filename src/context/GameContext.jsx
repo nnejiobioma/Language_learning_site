@@ -80,8 +80,10 @@ export function GameProvider({ children }) {
     saveProfileData({ currentLanguage: langId });
   };
 
+  // A lesson with _preview set (the in-app editor's "Try it") plays normally
+  // but gives no XP, uses no hearts and isn't recorded as done.
   const startLesson = (lesson) => {
-    if (hearts <= 0) {
+    if (hearts <= 0 && !lesson?._preview) {
       setShowHeartModal(true);
       return;
     }
@@ -105,13 +107,14 @@ export function GameProvider({ children }) {
     }
 
     const totalGain = xpBonus + (newCombo > 2 ? 5 : 0);
-    saveProgress(totalGain);
+    if (!activeLesson?._preview) saveProgress(totalGain);
     return totalGain;
   };
 
   const onAnswerWrong = () => {
     setCombo(0);
     soundEngine.playError();
+    if (activeLesson?._preview) return hearts;
     const nextHearts = Math.max(0, hearts - 1);
     saveProfileData({ hearts: nextHearts });
     if (nextHearts === 0) {
@@ -123,6 +126,7 @@ export function GameProvider({ children }) {
   const completeLesson = (lessonId, earnedXp = 20) => {
     // The celebration (fanfare and confetti) is played by the lesson window itself.
     soundEngine.playFanfare();
+    if (activeLesson?._preview) return;
 
     const nextCompleted = completedLessons.includes(lessonId)
       ? completedLessons
