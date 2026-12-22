@@ -7,12 +7,27 @@ import { LANGUAGES, LEADERBOARD_DATA } from '../data/languages';
 import { isFirebaseConfigured } from '../lib/firebase';
 import { fetchWeeklyLeaderboard, daysUntilReset } from '../lib/progress';
 import { getAvatar } from './Avatar';
-import { Crown, Flame, Medal, CalendarClock, Info } from 'lucide-react';
+import { Crown, Flame, CalendarClock, Info, Trophy, TrendingUp } from 'lucide-react';
 import './leaderboard.css';
 
-const languageName = (id) => LANGUAGES[id]?.name || id || '';
+// Entries store a language id ('igbo'); sample entries store a name ('Spanish').
+const languageInfo = (x) => {
+  const lang = LANGUAGES[x] || Object.values(LANGUAGES).find((l) => l.name === x || l.nativeName === x);
+  return { name: lang?.name || x || '', badge: lang?.badge || null };
+};
 // Real entries store an avatar id ('fox'); sample entries store an emoji.
-const avatarEmoji = (a) => (a && /^[a-z]+$/.test(a) ? getAvatar(a).emoji : a || getAvatar().emoji);
+const avatarFor = (a) => (a && /^[a-z]+$/.test(a)
+  ? getAvatar(a)
+  : { emoji: a || getAvatar().emoji, bg: 'linear-gradient(135deg, var(--surface-2), var(--border))' });
+
+// size: 'xl' (podium winner), 'lg' (podium, banner) or 'md' (table rows)
+function AvatarBubble({ avatar, size = 'md' }) {
+  const av = avatarFor(avatar);
+  return <span className={`lb-avatar size-${size}`} style={{ background: av.bg }}>{av.emoji}</span>;
+}
+
+const MEDALS = ['🥇', '🥈', '🥉'];
+const PLACES = ['gold', 'silver', 'bronze'];
 
 export default function LeaderboardView() {
   const { weeklyXp, streak, currentLanguage } = useGame();
@@ -60,18 +75,41 @@ export default function LeaderboardView() {
   const top3 = ranked.slice(0, 3);
   const loading = live && entries === null;
   const days = daysUntilReset();
+  const leaderXp = ranked[0]?.weeklyXp || 1;
+  const mine = ranked.find((e) => e.isCurrentUser);
+  const ahead = mine && mine.rank > 1 ? ranked[mine.rank - 2] : null;
 
   return (
     <div className="leaderboard-container">
-      <div className="leaderboard-header">
-        <h2 className="leaderboard-title">Weekly Champions Leaderboard</h2>
-        <p className="leaderboard-subtitle">
-          Earn XP in lessons this week to climb the league. Everyone starts again from zero each Monday.
-        </p>
-        <span className="leaderboard-reset">
-          <CalendarClock size={15} /> Resets in {days} day{days === 1 ? '' : 's'}
-        </span>
-      </div>
+      {/* Banner: title, reset countdown and your own standing */}
+      <section className="lb-hero">
+        <div className="lb-hero-text">
+          <span className="lb-hero-kicker"><Trophy size={15} /> This week&apos;s league</span>
+          <h2 className="leaderboard-title">Weekly Champions</h2>
+          <p className="leaderboard-subtitle">
+            Earn XP in lessons to climb the league. Everyone starts again from zero each Monday.
+          </p>
+          <span className="leaderboard-reset">
+            <CalendarClock size={15} /> Resets in {days} day{days === 1 ? '' : 's'}
+          </span>
+        </div>
+        <div className="lb-standing">
+          <AvatarBubble avatar={me.avatar} size="lg" />
+          <div className="lb-standing-text">
+            <span className="lb-standing-label">Your place</span>
+            <span className="lb-standing-rank">{mine ? `#${mine.rank}` : '—'}</span>
+            <span className="lb-standing-xp">{me.weeklyXp} XP this week</span>
+          </div>
+          <p className="lb-standing-tip">
+            <TrendingUp size={14} />
+            {!mine
+              ? 'Finish a lesson to join the league'
+              : ahead
+                ? `${ahead.weeklyXp - mine.weeklyXp + 1} XP to pass ${ahead.name.split(' ')[0]}`
+                : 'You’re in first place!'}
+          </p>
+        </div>
+      </section>
 
       {!live && (
         <p className="leaderboard-note">
@@ -91,17 +129,16 @@ export default function LeaderboardView() {
           {top3.length > 0 && (
             <div className="podium-row">
               {[1, 0, 2].map((i) => top3[i] && (
-                <div key={top3[i].uid} className={`podium-card rank-${i + 1}`}>
-                  <div className={`podium-crown ${['gold', 'silver', 'bronze'][i]}`}>
-                    {i === 0 ? <Crown size={32} /> : <Medal size={24} />}
+                <div key={top3[i].uid} className={`podium-card rank-${i + 1}${top3[i].isCurrentUser ? ' is-you' : ''}`}>
+                  {i === 0 && <Crown size={34} className="podium-crown" />}
+                  <div className={`podium-ring ${PLACES[i]}`}>
+                    <AvatarBubble avatar={top3[i].avatar} size={i === 0 ? 'xl' : 'lg'} />
+                    <span className="podium-medal">{MEDALS[i]}</span>
                   </div>
-                  <div className={`podium-avatar${i === 0 ? ' large' : ''}`}>{avatarEmoji(top3[i].avatar)}</div>
-                  <span className={`podium-name${i === 0 ? ' highlight' : ''}`}>
-                    {top3[i].name}{top3[i].isCurrentUser ? ' (you)' : ''}
-                  </span>
-                  <span className={`podium-xp${i === 0 ? ' gold-xp' : ''}`}>{top3[i].weeklyXp} XP</span>
+                  <span className="podium-name">{top3[i].name}{top3[i].isCurrentUser ? ' (you)' : ''}</span>
+                  <span className="podium-xp">{top3[i].weeklyXp} XP</span>
                   <div className={`podium-stand stand-${i + 1}`}>
-                    <span className="podium-rank-num">#{i + 1}</span>
+                    <span className="podium-rank-num">{i + 1}</span>
                   </div>
                 </div>
               ))}
@@ -112,7 +149,6 @@ export default function LeaderboardView() {
             <div className="table-header-row">
               <span className="th-cell rank-col">Rank</span>
               <span className="th-cell learner-col">Learner</span>
-              <span className="th-cell lang-col">Language</span>
               <span className="th-cell streak-col">Streak</span>
               <span className="th-cell xp-col">XP this week</span>
             </div>
@@ -121,43 +157,54 @@ export default function LeaderboardView() {
               {ranked.length === 0 && (
                 <div className="leaderboard-empty">No one has earned XP yet this week. Finish a lesson to take first place!</div>
               )}
-              {ranked.map((entry) => (
-                <div key={entry.uid} className={`table-row ${entry.isCurrentUser ? 'current-user-row' : ''}`}>
-                  <div className="td-cell rank-col">
-                    <span className={`rank-number-badge rank-${entry.rank}`}>
-                      {entry.rank <= 3 ? ['🥇', '🥈', '🥉'][entry.rank - 1] : `#${entry.rank}`}
-                    </span>
-                  </div>
-                  <div className="td-cell learner-col">
-                    <span className="table-avatar">{avatarEmoji(entry.avatar)}</span>
-                    <div className="learner-names">
-                      <span className="learner-title">{entry.name}</span>
-                      {entry.isCurrentUser && <span className="you-pill">You</span>}
+              {ranked.map((entry, idx) => {
+                const lang = languageInfo(entry.language);
+                return (
+                  <div
+                    key={entry.uid}
+                    className={`table-row${entry.isCurrentUser ? ' current-user-row' : ''}${entry.rank <= 3 ? ` top-${entry.rank}` : ''}`}
+                    style={{ '--row': idx }}
+                  >
+                    <div className="td-cell rank-col">
+                      <span className={`rank-chip${entry.rank <= 3 ? ` ${PLACES[entry.rank - 1]}` : ''}`}>
+                        {entry.rank <= 3 ? MEDALS[entry.rank - 1] : entry.rank}
+                      </span>
+                    </div>
+                    <div className="td-cell learner-col">
+                      <AvatarBubble avatar={entry.avatar} />
+                      <div className="learner-names">
+                        <span className="learner-title">
+                          <span className="learner-name">{entry.name}</span>
+                          {entry.isCurrentUser && <span className="you-pill">You</span>}
+                        </span>
+                        <span className="lang-tag-pill">
+                          {lang.badge && <img src={lang.badge} alt="" className="lang-tag-badge" loading="lazy" />}
+                          {lang.name}
+                        </span>
+                      </div>
+                    </div>
+                    <div className="td-cell streak-col">
+                      <span className={`table-streak-wrap${entry.streak >= 7 ? ' is-hot' : ''}`}>
+                        <Flame size={15} /> {entry.streak} day{entry.streak === 1 ? '' : 's'}
+                      </span>
+                    </div>
+                    <div className="td-cell xp-col">
+                      <span className="table-xp-val">{entry.weeklyXp} XP</span>
+                      <span className="xp-bar" aria-hidden="true">
+                        <span style={{ width: `${Math.max(4, Math.round((entry.weeklyXp / leaderXp) * 100))}%` }} />
+                      </span>
                     </div>
                   </div>
-                  <div className="td-cell lang-col">
-                    <span className="lang-tag-pill">{languageName(entry.language)}</span>
-                  </div>
-                  <div className="td-cell streak-col">
-                    <div className="table-streak-wrap">
-                      <Flame size={16} className="flame-orange" />
-                      <span>{entry.streak} day{entry.streak === 1 ? '' : 's'}</span>
-                    </div>
-                  </div>
-                  <div className="td-cell xp-col">
-                    <span className="table-xp-val">{entry.weeklyXp} XP</span>
-                  </div>
-                </div>
-              ))}
+                );
+              })}
 
               {me.weeklyXp === 0 && (
                 <div className="table-row current-user-row is-unranked">
-                  <div className="td-cell rank-col"><span className="rank-number-badge">–</span></div>
+                  <div className="td-cell rank-col"><span className="rank-chip">–</span></div>
                   <div className="td-cell learner-col">
-                    <span className="table-avatar">{avatarEmoji(me.avatar)}</span>
+                    <AvatarBubble avatar={me.avatar} />
                     <div className="learner-names">
-                      <span className="learner-title">{me.name}</span>
-                      <span className="you-pill">You</span>
+                      <span className="learner-title"><span className="learner-name">{me.name}</span><span className="you-pill">You</span></span>
                     </div>
                   </div>
                   <div className="td-cell unranked-hint">Earn XP in a lesson to join this week&apos;s league</div>
