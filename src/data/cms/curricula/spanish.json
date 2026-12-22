@@ -6504,7 +6504,7 @@
             {
               "id": "es-u1-l1-q1",
               "type": "multiple_choice",
-              "prompt": "¿Cuál es la forma correcta del verbo 'ser' para 'Yo'?",
+              "prompt": "Which form of 'ser' (to be) goes with 'yo' (I)?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -6518,12 +6518,12 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'Yo soy' es la primera persona del singular del verbo irregular 'ser'."
+              "explanation": "'Yo soy' = I am. 'Ser' is irregular, so its forms have to be learned: soy, eres, es, somos."
             },
             {
               "id": "es-u1-l1-q2",
               "type": "matching",
-              "prompt": "Empareja los pronombres personales con la forma correcta de 'ser':",
+              "prompt": "Match each subject pronoun with its form of 'ser' (to be):",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -6549,12 +6549,12 @@
                   "english": "somos"
                 }
               ],
-              "explanation": ""
+              "explanation": "Present tense of 'ser': yo soy (I am), tú eres (you are), él/ella/usted es (he/she is, you are – formal), nosotros somos (we are)."
             },
             {
               "id": "es-u1-l1-q3",
               "type": "fill_blank",
-              "prompt": "",
+              "prompt": "Choose the word that completes the sentence.",
               "phrase": "",
               "sentence": "Hola, me ___ Mateo y soy de España.",
               "missingWord": "llamo",
@@ -6568,12 +6568,12 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "Para decir el nombre usamos 'me llamo' (del verbo reflexivo llamarse)."
+              "explanation": "To give your name, say 'me llamo…' (literally 'I call myself…'), from the reflexive verb 'llamarse'. With 'yo' the ending is -o: llamo."
             },
             {
               "id": "es-u1-l1-q4",
               "type": "scramble",
-              "prompt": "Ordena las palabras para formar una presentación básica:",
+              "prompt": "Put the words in order to introduce yourself:",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -6596,31 +6596,31 @@
                 "español."
               ],
               "pairs": [],
-              "explanation": "Estructura canónica: Saludo + sujeto + verbo ser + atributo + complemento."
+              "explanation": "'Hola, yo soy estudiante de español.' = Hi, I'm a student of Spanish. Order: greeting + subject + verb + rest. Note: no 'un' before a job or role after 'ser'."
             },
             {
               "id": "es-u1-l1-q5",
               "type": "multiple_choice",
-              "prompt": "¿Cuál es la diferencia principal entre 'ser' y 'estar' en nivel inicial?",
+              "prompt": "What is the main difference between 'ser' and 'estar' (both mean 'to be')?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "'Ser' describe identidad, origen y profesión; 'Estar' expresa ubicación y estados temporales",
-                "'Estar' solo se usa para el clima",
-                "'Ser' es un verbo regular en presente",
-                "Significan exactamente lo mismo sin distinción"
+                "'Ser' is for identity, origin and job; 'estar' is for location and temporary states",
+                "'Estar' is only used for the weather",
+                "'Ser' is a regular verb in the present tense",
+                "They mean exactly the same thing"
               ],
-              "correctAnswer": "'Ser' describe identidad, origen y profesión; 'Estar' expresa ubicación y estados temporales",
+              "correctAnswer": "'Ser' is for identity, origin and job; 'estar' is for location and temporary states",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'Ser' define características intrínsecas (origen, ocupación, identidad), mientras que 'estar' sitúa en el espacio o indica estados anímicos o físicos transitorios."
+              "explanation": "'Soy Ana, soy de Lima, soy profesora' (who/what you are) uses 'ser'. 'Estoy en casa, estoy cansada' (where you are, how you feel right now) uses 'estar'."
             },
             {
               "id": "es-u1-l1-q6",
               "type": "fill_blank",
-              "prompt": "",
+              "prompt": "Choose the word that completes the sentence.",
               "phrase": "",
               "sentence": "¿Cómo ___ tú hoy? —Muy bien, gracias.",
               "missingWord": "estás",
@@ -6634,31 +6634,31 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "Para preguntar por el estado de salud o ánimo se usa el verbo estar: '¿Cómo estás?'."
+              "explanation": "To ask how someone is feeling, use 'estar': '¿Cómo estás?' = How are you? 'Eres' (ser) would ask what someone is like."
             },
             {
               "id": "es-u1-l1-q7",
               "type": "audio_listen",
-              "prompt": "Escucha el saludo y elige el momento adecuado del día para usarlo:",
+              "prompt": "Listen to the greeting. When would you use it?",
               "phrase": "¡Buenos días! ¿Cómo amaneció hoy?",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "Por la mañana",
-                "Por la noche antes de dormir",
-                "A medianoche",
-                "Durante la cena"
+                "In the morning",
+                "In the evening",
+                "In the afternoon",
+                "When saying goodbye"
               ],
-              "correctAnswer": "Por la mañana",
+              "correctAnswer": "In the morning",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'¡Buenos días!' se emplea tradicionalmente desde el amanecer hasta el mediodía."
+              "explanation": "'¡Buenos días!' = Good morning, used until about midday. Then 'buenas tardes' (afternoon) and 'buenas noches' (evening/night)."
             },
             {
               "id": "es-u1-l1-q8",
               "type": "matching",
-              "prompt": "Empareja los saludos con su respuesta protocolaria habitual:",
+              "prompt": "Match each greeting with a typical reply:",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -6684,12 +6684,12 @@
                   "english": "Nos vemos pronto"
                 }
               ],
-              "explanation": ""
+              "explanation": "Mucho gusto (Nice to meet you) → Encantado / Igualmente (Likewise). ¿Qué tal? (How's it going?) → Bien, ¿y tú? Buenas noches (Good night) → Que descanses (Sleep well). Hasta luego (See you later) → Nos vemos pronto (See you soon)."
             },
             {
               "id": "es-u1-l1-q9",
               "type": "multiple_choice",
-              "prompt": "¿Cuál es la terminación regular de primera persona singular (yo) para el presente de indicativo en las tres conjugaciones (-ar, -er, -ir)?",
+              "prompt": "Regular verbs ending in -ar, -er and -ir all share the same present-tense ending for 'yo'. Which is it?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -6703,12 +6703,12 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "Prácticamente todos los verbos regulares en presente terminan en '-o' para 'yo': hablo, como, vivo."
+              "explanation": "With 'yo', regular present-tense verbs end in -o: hablo (I speak), como (I eat), vivo (I live)."
             },
             {
               "id": "es-u1-l1-q10",
               "type": "fill_blank",
-              "prompt": "",
+              "prompt": "Choose the word that completes the sentence.",
               "phrase": "",
               "sentence": "Nosotros ___ en una empresa internacional.",
               "missingWord": "trabajamos",
@@ -6722,7 +6722,7 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "Para 'nosotros' en los verbos terminados en -ar la terminación es '-amos': trabajamos."
+              "explanation": "'Nosotros' (we) + an -ar verb takes the ending -amos: trabajar → trabajamos (we work)."
             }
           ]
         },
@@ -6735,7 +6735,7 @@
             {
               "id": "es-u1-l2-q1",
               "type": "scramble",
-              "prompt": "Ordena las palabras para indicar país de origen:",
+              "prompt": "Put the words in order to say where someone is from:",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -6756,12 +6756,12 @@
                 "Colombia."
               ],
               "pairs": [],
-              "explanation": "Para expresar procedencia se usa 'ser + de + país': Mi profesor es de Colombia."
+              "explanation": "'Mi profesor es de Colombia.' = My teacher is from Colombia. Origin uses 'ser + de + place'."
             },
             {
               "id": "es-u1-l2-q2",
               "type": "matching",
-              "prompt": "Empareja cada país con la nacionalidad correspondiente (masculino):",
+              "prompt": "Match each country with its nationality (masculine form):",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -6787,12 +6787,12 @@
                   "english": "japonés"
                 }
               ],
-              "explanation": ""
+              "explanation": "España → español, Alemania (Germany) → alemán, Francia → francés, Japón → japonés. Nationalities are not capitalised in Spanish."
             },
             {
               "id": "es-u1-l2-q3",
               "type": "multiple_choice",
-              "prompt": "Si María nació en México, ¿cuál es su nacionalidad en femenino?",
+              "prompt": "María was born in Mexico. What is her nationality?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -6806,12 +6806,12 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "Las nacionalidades concuerdan en género con el sujeto: María es mexicana."
+              "explanation": "Nationalities agree with the person: a woman is 'mexicana', a man 'mexicano'. 'México' is the country."
             },
             {
               "id": "es-u1-l2-q4",
               "type": "fill_blank",
-              "prompt": "",
+              "prompt": "Choose the word that completes the sentence.",
               "phrase": "",
               "sentence": "Tengo ___ años y mi hermano tiene quince.",
               "missingWord": "veinte",
@@ -6825,12 +6825,12 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "El número cardinal para 20 es 'veinte'. La edad en español se expresa con el verbo 'tener'."
+              "explanation": "'Veinte' = 20. Spanish uses 'tener' (to have) for age: 'Tengo veinte años' = I am twenty (literally 'I have twenty years')."
             },
             {
               "id": "es-u1-l2-q5",
               "type": "scramble",
-              "prompt": "Ordena los números de menor a mayor:",
+              "prompt": "Put the numbers in order from smallest to largest:",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -6849,12 +6849,12 @@
                 "cuarenta."
               ],
               "pairs": [],
-              "explanation": "Serie de decenas: 10, 20, 30, 40."
+              "explanation": "diez (10), veinte (20), treinta (30), cuarenta (40)."
             },
             {
               "id": "es-u1-l2-q6",
               "type": "multiple_choice",
-              "prompt": "¿Cuál es la letra característica del alfabeto español que no existe en el alfabeto inglés básico?",
+              "prompt": "Which letter is in the Spanish alphabet but not the English one?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -6868,12 +6868,12 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "La 'eñe' (Ñ, ñ) con virgulilla es la letra distintiva del alfabeto español y representa el fonema nasal palatal /ɲ/."
+              "explanation": "'Ñ' (eñe) sounds like the 'ny' in 'canyon': España, mañana, niño."
             },
             {
               "id": "es-u1-l2-q7",
               "type": "fill_blank",
-              "prompt": "",
+              "prompt": "Choose the word that completes the sentence.",
               "phrase": "",
               "sentence": "Disculpe, ¿cómo se ___ su apellido? —G-A-R-C-Í-A.",
               "missingWord": "deletrea",
@@ -6887,12 +6887,12 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'Deletrear' significa decir una a una las letras de una palabra."
+              "explanation": "'Deletrear' = to spell out letter by letter. '¿Cómo se deletrea su apellido?' = How do you spell your surname?"
             },
             {
               "id": "es-u1-l2-q8",
               "type": "matching",
-              "prompt": "Empareja los números escritos con sus cifras:",
+              "prompt": "Match the numbers written as words with their digits:",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -6918,31 +6918,31 @@
                   "english": "100"
                 }
               ],
-              "explanation": ""
+              "explanation": "doce = 12, quince = 15, cincuenta = 50, cien = 100."
             },
             {
               "id": "es-u1-l2-q9",
               "type": "audio_listen",
-              "prompt": "Escucha el diálogo y selecciona la profesión correcta:",
+              "prompt": "Listen. What is Laura’s job?",
               "phrase": "Soy Laura, soy médica y trabajo en el hospital central de Madrid.",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "Médica en un hospital",
-                "Profesora en una escuela",
-                "Abogada en un bufete",
-                "Ingeniera de sistemas"
+                "A doctor at a hospital",
+                "A teacher at a school",
+                "A lawyer at a law firm",
+                "A software engineer"
               ],
-              "correctAnswer": "Médica en un hospital",
+              "correctAnswer": "A doctor at a hospital",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "Laura indica con claridad su profesión: 'soy médica y trabajo en el hospital central'."
+              "explanation": "Laura says 'soy médica y trabajo en el hospital central' = I'm a doctor and I work at the central hospital."
             },
             {
               "id": "es-u1-l2-q10",
               "type": "multiple_choice",
-              "prompt": "¿Cuál es la forma correcta de preguntar la procedencia de alguien de manera formal (usted)?",
+              "prompt": "How do you ask someone where they are from, politely (using 'usted')?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -6956,7 +6956,7 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "Para dirigirse a alguien con respeto formal se utiliza 'usted' con el verbo en tercera persona: '¿De dónde es usted?'."
+              "explanation": "'Usted' (formal 'you') takes the same verb form as 'él/ella': '¿De dónde es usted?' With a friend you'd say '¿De dónde eres?'."
             }
           ]
         }
@@ -6980,7 +6980,7 @@
             {
               "id": "es-u2-l1-q1",
               "type": "multiple_choice",
-              "prompt": "¿Cuáles son los pronombres reflexivos correspondientes a 'yo', 'tú', 'él/ella' y 'nosotros'?",
+              "prompt": "Which reflexive pronouns go with 'yo', 'tú', 'él/ella' and 'nosotros'?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -6994,12 +6994,12 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "Los pronombres reflexivos para las personas gramaticales son: me, te, se, nos, os, se."
+              "explanation": "Reflexive pronouns: me, te, se, nos (and os, se). 'Me levanto' = I get up, literally 'I raise myself'."
             },
             {
               "id": "es-u2-l1-q2",
               "type": "fill_blank",
-              "prompt": "",
+              "prompt": "Choose the word that completes the sentence.",
               "phrase": "",
               "sentence": "Todas las mañanas yo ___ levanto a las siete.",
               "missingWord": "me",
@@ -7013,12 +7013,12 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "Con el pronombre sujeto 'yo' el pronombre reflexivo obligatorio es 'me': 'yo me levanto'."
+              "explanation": "With 'yo' the reflexive pronoun is 'me': 'yo me levanto' = I get up."
             },
             {
               "id": "es-u2-l1-q3",
               "type": "matching",
-              "prompt": "Empareja la rutina diaria con el verbo reflexivo:",
+              "prompt": "Match each daily-routine verb with its meaning:",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -7029,27 +7029,27 @@
               "pairs": [
                 {
                   "native": "Ducharse",
-                  "english": "Lavar el cuerpo con agua"
+                  "english": "To take a shower"
                 },
                 {
                   "native": "Peinarse",
-                  "english": "Arreglar el cabello"
+                  "english": "To comb your hair"
                 },
                 {
-                  "native": "Cepillarse",
-                  "english": "Limpiar los dientes con cepillo"
+                  "native": "Cepillarse los dientes",
+                  "english": "To brush your teeth"
                 },
                 {
                   "native": "Acostarse",
-                  "english": "Ir a la cama a dormir"
+                  "english": "To go to bed"
                 }
               ],
-              "explanation": ""
+              "explanation": "All four are reflexive: the action is done to yourself. 'Me ducho, me peino, me cepillo los dientes, me acuesto.'"
             },
             {
               "id": "es-u2-l1-q4",
               "type": "scramble",
-              "prompt": "Ordena las palabras para decir la hora en español:",
+              "prompt": "Put the words in order to tell the time:",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -7076,12 +7076,12 @@
                 "mañana."
               ],
               "pairs": [],
-              "explanation": "Fórmula de la hora: Son las + hora + y + minutos + momento del día (de la mañana)."
+              "explanation": "'Son las ocho y media de la mañana.' = It's half past eight in the morning. Pattern: son las + hour + y + minutes."
             },
             {
               "id": "es-u2-l1-q5",
               "type": "multiple_choice",
-              "prompt": "¿Cómo se dice la 1:00 en punto?",
+              "prompt": "How do you say 'It's one o'clock'?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -7095,12 +7095,12 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "Para la 1:00 se usa singular: 'Es la una'. Para las demás horas se usa plural: 'Son las dos, son las tres...'."
+              "explanation": "One o'clock is singular: 'Es la una'. Every other hour is plural: 'Son las dos, son las tres…'."
             },
             {
               "id": "es-u2-l1-q6",
               "type": "fill_blank",
-              "prompt": "",
+              "prompt": "Choose the word that completes the sentence.",
               "phrase": "",
               "sentence": "¿A qué hora ___ acuestas habitualmente?",
               "missingWord": "te",
@@ -7114,12 +7114,12 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "La segunda persona informal ('tú') usa el pronombre reflexivo 'te': '¿A qué hora te acuestas?'."
+              "explanation": "With 'tú' the reflexive pronoun is 'te': '¿A qué hora te acuestas?' = What time do you go to bed?"
             },
             {
               "id": "es-u2-l1-q7",
               "type": "matching",
-              "prompt": "Empareja los días de la semana con su orden cronológico:",
+              "prompt": "Match each day of the week with its English name:",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -7130,27 +7130,27 @@
               "pairs": [
                 {
                   "native": "Lunes",
-                  "english": "Primer día laboral"
+                  "english": "Monday"
                 },
                 {
                   "native": "Miércoles",
-                  "english": "Mitad de semana"
+                  "english": "Wednesday"
                 },
                 {
                   "native": "Viernes",
-                  "english": "Último día laboral"
+                  "english": "Friday"
                 },
                 {
                   "native": "Domingo",
-                  "english": "Día de descanso"
+                  "english": "Sunday"
                 }
               ],
-              "explanation": ""
+              "explanation": "The week starts on Monday in Spanish-speaking countries: lunes, martes, miércoles, jueves, viernes, sábado, domingo. Days are not capitalised."
             },
             {
               "id": "es-u2-l1-q8",
               "type": "scramble",
-              "prompt": "Ordena los elementos para estructurar una rutina matutina:",
+              "prompt": "Put the words in order to describe a morning routine:",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -7173,45 +7173,45 @@
                 "desayuno."
               ],
               "pairs": [],
-              "explanation": "Conectores de secuencia temporal: Primero... luego..."
+              "explanation": "'Primero me ducho y luego desayuno.' = First I shower and then I have breakfast. 'Primero… luego…' = first… then…"
             },
             {
               "id": "es-u2-l1-q9",
               "type": "multiple_choice",
-              "prompt": "¿Cuál es el artículo correcto antes de los días de la semana en español?",
+              "prompt": "How do you say 'On Monday I have a meeting'?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "El / Los (El lunes tengo reunión)",
-                "En (En lunes tengo reunión)",
-                "A (A lunes tengo reunión)",
-                "De (De lunes tengo reunión)"
+                "El lunes tengo reunión",
+                "En lunes tengo reunión",
+                "A lunes tengo reunión",
+                "De lunes tengo reunión"
               ],
-              "correctAnswer": "El / Los (El lunes tengo reunión)",
+              "correctAnswer": "El lunes tengo reunión",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "En español se usa el artículo determinado masculino 'el' para un día específico y 'los' para hábitos: 'El lunes voy al médico; los sábados descanso'."
+              "explanation": "Spanish uses 'el' instead of 'on' with days: 'el lunes' = on Monday. For a habit, use 'los': 'los sábados descanso' = on Saturdays I rest."
             },
             {
               "id": "es-u2-l1-q10",
               "type": "audio_listen",
-              "prompt": "Escucha la hora mencionada en el anuncio y elígela:",
+              "prompt": "Listen to the announcement. What time does the train leave?",
               "phrase": "El tren de cercanías con destino a Toledo saldrá a las cuatro menos cuarto.",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "3:45 (cuatro menos cuarto)",
-                "4:15 (cuatro y cuarto)",
-                "4:00 en punto",
-                "3:30 (tres y media)"
+                "3:45",
+                "4:15",
+                "4:00",
+                "3:30"
               ],
-              "correctAnswer": "3:45 (cuatro menos cuarto)",
+              "correctAnswer": "3:45",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'Las cuatro menos cuarto' equivale a las 3:45 (faltan quince minutos para las cuatro)."
+              "explanation": "'Las cuatro menos cuarto' = a quarter to four (3:45). 'Y cuarto' would be a quarter past."
             }
           ]
         },
@@ -7224,7 +7224,7 @@
             {
               "id": "es-u2-l2-q1",
               "type": "multiple_choice",
-              "prompt": "En el verbo con cambio de raíz 'empezar' (e ➔ ie), ¿cuál es la conjugación de 'Él'?",
+              "prompt": "'Empezar' (to begin) changes e → ie. What is its form for 'él' (he)?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -7238,12 +7238,12 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "El verbo empezar diptonga en presente en todas las personas excepto nosotros y vosotros: él empieza."
+              "explanation": "'Él empieza' = he begins. The stem vowel e becomes ie in every form except nosotros and vosotros."
             },
             {
               "id": "es-u2-l2-q2",
               "type": "fill_blank",
-              "prompt": "",
+              "prompt": "Choose the word that completes the sentence.",
               "phrase": "",
               "sentence": "La clase de español ___ a las nueve en punto.",
               "missingWord": "empieza",
@@ -7257,12 +7257,12 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "Tercera persona singular con cambio vocálico e ➔ ie: 'empieza'."
+              "explanation": "'La clase empieza a las nueve' = the class begins at nine. 'La clase' is singular, so use the él/ella form, with the e → ie change."
             },
             {
               "id": "es-u2-l2-q3",
               "type": "matching",
-              "prompt": "Empareja los verbos diptongados con su cambio de raíz característico:",
+              "prompt": "Match each verb with the vowel change in its stem:",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -7288,31 +7288,31 @@
                   "english": "e ➔ i"
                 }
               ],
-              "explanation": ""
+              "explanation": "querer → quiero (e → ie), dormir → duermo (o → ue), poder → puedo (o → ue), pedir → pido (e → i)."
             },
             {
               "id": "es-u2-l2-q4",
               "type": "multiple_choice",
-              "prompt": "¿Qué personas gramaticales NUNCA cambian la raíz en los verbos con diptongación en presente de indicativo?",
+              "prompt": "In stem-changing verbs, which two forms keep the original vowel?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "Nosotros y vosotros",
-                "Yo y tú",
-                "Él y ellos",
-                "Solo ellos"
+                "Nosotros and vosotros",
+                "Yo and tú",
+                "Él and ellos",
+                "Only ellos"
               ],
-              "correctAnswer": "Nosotros y vosotros",
+              "correctAnswer": "Nosotros and vosotros",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "En 'nosotros' y 'vosotros' el acento prosódico recae sobre la desinencia, por lo que se mantiene la raíz regular (ej. queremos, queréis; dormimos, dormís)."
+              "explanation": "In nosotros and vosotros the stress falls on the ending, so the stem does not change: queremos, queréis; dormimos, dormís."
             },
             {
               "id": "es-u2-l2-q5",
               "type": "fill_blank",
-              "prompt": "",
+              "prompt": "Choose the word that completes the sentence.",
               "phrase": "",
               "sentence": "Nosotros ___ ocho horas cada noche.",
               "missingWord": "dormimos",
@@ -7326,12 +7326,12 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'Nosotros' mantiene la vocal original sin diptongar: 'dormimos'."
+              "explanation": "'Nosotros dormimos' = we sleep. 'Nosotros' keeps the original o (no 'ue')."
             },
             {
               "id": "es-u2-l2-q6",
               "type": "scramble",
-              "prompt": "Ordena las palabras para expresar frecuencia de una actividad:",
+              "prompt": "Put the words in order to say how often you do something:",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -7352,12 +7352,12 @@
                 "tostadas."
               ],
               "pairs": [],
-              "explanation": "El adverbio de frecuencia 'siempre' suele situarse al inicio o tras el verbo."
+              "explanation": "'Siempre desayuno café con tostadas.' = I always have coffee and toast for breakfast. 'Siempre' = always."
             },
             {
               "id": "es-u2-l2-q7",
               "type": "matching",
-              "prompt": "Empareja los marcadores de frecuencia de mayor a menor intensidad:",
+              "prompt": "Match each frequency word with its English meaning:",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -7368,27 +7368,27 @@
               "pairs": [
                 {
                   "native": "Siempre",
-                  "english": "Todos los días sin excepción"
+                  "english": "Always"
                 },
                 {
                   "native": "A menudo",
-                  "english": "Con bastante regularidad"
+                  "english": "Often"
                 },
                 {
                   "native": "A veces",
-                  "english": "En algunas ocasiones"
+                  "english": "Sometimes"
                 },
                 {
                   "native": "Nunca",
-                  "english": "En ninguna ocasión"
+                  "english": "Never"
                 }
               ],
-              "explanation": ""
+              "explanation": "From most to least often: siempre, a menudo, a veces, nunca."
             },
             {
               "id": "es-u2-l2-q8",
               "type": "fill_blank",
-              "prompt": "",
+              "prompt": "Choose the word that completes the sentence.",
               "phrase": "",
               "sentence": "¿A qué hora ___ tú del trabajo a casa?",
               "missingWord": "vuelves",
@@ -7402,12 +7402,12 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "El verbo 'volver' cambia o ➔ ue en segunda persona singular: 'tú vuelves'."
+              "explanation": "'Volver' (to come back) changes o → ue: 'tú vuelves' = you come back."
             },
             {
               "id": "es-u2-l2-q9",
               "type": "multiple_choice",
-              "prompt": "¿Cuál es la forma correcta para decir: 'I cannot go tonight'?",
+              "prompt": "How do you say 'I can't go tonight'?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -7421,12 +7421,12 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "Poder es irregular (o ➔ ue) en primera persona: 'yo puedo'."
+              "explanation": "'Poder' (can) changes o → ue: 'yo puedo'. Put 'no' before the verb: 'No puedo ir esta noche.'"
             },
             {
               "id": "es-u2-l2-q10",
               "type": "scramble",
-              "prompt": "Ordena las palabras para describir un hábito vespertino:",
+              "prompt": "Put the words in order to describe an evening habit:",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -7453,7 +7453,7 @@
                 "parque."
               ],
               "pairs": [],
-              "explanation": "Expresión temporal habitual: 'Por las tardes + verbo conjugado + complemento'."
+              "explanation": "'Por las tardes hago deporte en el parque.' = In the afternoons/evenings I do sport in the park."
             }
           ]
         }
@@ -7477,7 +7477,7 @@
             {
               "id": "es-u3-l1-q1",
               "type": "multiple_choice",
-              "prompt": "¿Qué preposición compuesta significa 'on top of'?",
+              "prompt": "Which phrase means 'on top of'?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -7491,12 +7491,12 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'Encima de' indica contacto o posición superior sobre una superficie."
+              "explanation": "'Encima de' = on top of. 'Debajo de' = under, 'al lado de' = next to, 'detrás de' = behind."
             },
             {
               "id": "es-u3-l1-q2",
               "type": "fill_blank",
-              "prompt": "",
+              "prompt": "Choose the word that completes the sentence.",
               "phrase": "",
               "sentence": "Las llaves están ___ de la mesa del comedor.",
               "missingWord": "encima",
@@ -7510,12 +7510,12 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "La locución correcta es 'encima de'."
+              "explanation": "'Las llaves están encima de la mesa' = the keys are on the table. The phrase is always 'encima de'."
             },
             {
               "id": "es-u3-l1-q3",
               "type": "matching",
-              "prompt": "Empareja los opuestos espaciales:",
+              "prompt": "Match each place word with its opposite:",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -7541,12 +7541,12 @@
                   "english": "Fuera de"
                 }
               ],
-              "explanation": ""
+              "explanation": "encima de (on top of) ↔ debajo de (under); delante de (in front of) ↔ detrás de (behind); cerca de (near) ↔ lejos de (far from); dentro de (inside) ↔ fuera de (outside)."
             },
             {
               "id": "es-u3-l1-q4",
               "type": "scramble",
-              "prompt": "Ordena las palabras para ubicar un objeto en la habitación:",
+              "prompt": "Put the words in order to say where something is:",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -7573,12 +7573,12 @@
                 "ventana."
               ],
               "pairs": [],
-              "explanation": "Estructura de ubicación espacial: Sujeto + está + locución preposicional (al lado de) + referencia."
+              "explanation": "'La cama está al lado de la ventana.' = The bed is next to the window. Use 'estar' for location."
             },
             {
               "id": "es-u3-l1-q5",
               "type": "multiple_choice",
-              "prompt": "¿Cuáles son las formas del artículo indeterminado (indefinido) en español?",
+              "prompt": "Which words are the Spanish for 'a/an' and 'some'?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -7592,12 +7592,12 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "Los artículos indeterminados son: un (masc. sing.), una (fem. sing.), unos (masc. pl.), unas (fem. pl.)."
+              "explanation": "un (masculine), una (feminine), unos, unas (plural, = some). El, la, los, las mean \"the\"."
             },
             {
               "id": "es-u3-l1-q6",
               "type": "fill_blank",
-              "prompt": "",
+              "prompt": "Choose the word that completes the sentence.",
               "phrase": "",
               "sentence": "Mi piso tiene ___ salón muy luminoso y tres dormitorios.",
               "missingWord": "un",
@@ -7611,12 +7611,12 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'Salón' es un sustantivo masculino singular, por lo que requiere el artículo indeterminado 'un'."
+              "explanation": "'Salón' (living room) is masculine, so 'a' is 'un': 'un salón muy luminoso' = a very bright living room."
             },
             {
               "id": "es-u3-l1-q7",
               "type": "matching",
-              "prompt": "Empareja las habitaciones de la casa con su función habitual:",
+              "prompt": "Match each room with its English name:",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -7627,46 +7627,46 @@
               "pairs": [
                 {
                   "native": "La cocina",
-                  "english": "Preparar alimentos y cocinar"
+                  "english": "The kitchen"
                 },
                 {
                   "native": "El dormitorio",
-                  "english": "Dormir y descansar"
+                  "english": "The bedroom"
                 },
                 {
                   "native": "El cuarto de baño",
-                  "english": "Aseo personal e higiene"
+                  "english": "The bathroom"
                 },
                 {
                   "native": "El salón",
-                  "english": "Reunirse y ver televisión"
+                  "english": "The living room"
                 }
               ],
-              "explanation": ""
+              "explanation": "Rooms of the house: la cocina, el dormitorio, el cuarto de baño (or 'el baño'), el salón."
             },
             {
               "id": "es-u3-l1-q8",
               "type": "multiple_choice",
-              "prompt": "¿Cuándo se usa 'Hay' frente a 'Está / Están'?",
+              "prompt": "When do you use 'hay' and when 'está / están'?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "'Hay' expresa existencia de elementos indeterminados o cantidades; 'Está/Están' localiza elementos específicos conocidos",
-                "'Hay' solo se usa para personas",
-                "'Está' solo se usa para el pasado",
-                "Son completamente intercambiables"
+                "'Hay' says something exists (there is/are); 'está/están' says where a specific thing is",
+                "'Hay' is only used for people",
+                "'Está' is only used for the past",
+                "They are completely interchangeable"
               ],
-              "correctAnswer": "'Hay' expresa existencia de elementos indeterminados o cantidades; 'Está/Están' localiza elementos específicos conocidos",
+              "correctAnswer": "'Hay' says something exists (there is/are); 'está/están' says where a specific thing is",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "Regla fundamental: 'Hay un hospital cerca' (existencia de elemento no concreto) vs. 'El hospital está en la calle Mayor' (ubicación de elemento concreto)."
+              "explanation": "'Hay un hospital cerca' = there is a hospital nearby. 'El hospital está en la calle Mayor' = the hospital is on Main Street."
             },
             {
               "id": "es-u3-l1-q9",
               "type": "scramble",
-              "prompt": "Ordena los elementos para describir un piso céntrico:",
+              "prompt": "Put the words in order to describe your neighbourhood:",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -7691,26 +7691,26 @@
                 "antiguas."
               ],
               "pairs": [],
-              "explanation": "Uso de 'hay' para existencia indeterminada con cuantificador ('muchas tiendas')."
+              "explanation": "'En mi barrio hay muchas tiendas antiguas.' = In my neighbourhood there are lots of old shops. 'Hay' = there is / there are."
             },
             {
               "id": "es-u3-l1-q10",
               "type": "audio_listen",
-              "prompt": "Escucha la descripción del piso y selecciona el número de habitaciones:",
+              "prompt": "Listen to the description. How many bedrooms does the flat have?",
               "phrase": "Es un apartamento moderno en la tercera planta con dos dormitorios y un balcón soleado.",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "Dos dormitorios",
-                "Cuatro dormitorios",
-                "Un solo dormitorio",
-                "Cinco dormitorios"
+                "Two",
+                "Four",
+                "One",
+                "Three"
               ],
-              "correctAnswer": "Dos dormitorios",
+              "correctAnswer": "Two",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "El audio menciona con nitidez: 'dos dormitorios y un balcón soleado'."
+              "explanation": "The speaker says 'dos dormitorios y un balcón soleado' = two bedrooms and a sunny balcony. 'Tercera planta' (third floor) is not the number of rooms."
             }
           ]
         },
@@ -7723,7 +7723,7 @@
             {
               "id": "es-u3-l2-q1",
               "type": "multiple_choice",
-              "prompt": "¿Dónde compras pan fresco cada mañana en el barrio?",
+              "prompt": "Where do you buy fresh bread every morning?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -7737,12 +7737,12 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "El sufijo '-ería' en español indica frecuentemente el establecimiento de venta: panadería, carnicería, pescadería, frutería."
+              "explanation": "'La panadería' = the bakery. The ending -ería often means a shop: carnicería (butcher's), frutería (greengrocer's), zapatería (shoe shop)."
             },
             {
               "id": "es-u3-l2-q2",
               "type": "fill_blank",
-              "prompt": "",
+              "prompt": "Choose the word that completes the sentence.",
               "phrase": "",
               "sentence": "¿Cuánto ___ este kilo de manzanas? —Cuesta dos euros.",
               "missingWord": "cuesta",
@@ -7756,12 +7756,12 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'Este kilo de manzanas' es singular, por tanto el verbo concuerda en singular: 'cuesta'."
+              "explanation": "'Este kilo' is singular, so the verb is singular: '¿Cuánto cuesta?' = How much does it cost? For plural things: '¿Cuánto cuestan?'"
             },
             {
               "id": "es-u3-l2-q3",
               "type": "matching",
-              "prompt": "Empareja las tiendas con los productos que venden:",
+              "prompt": "Match each shop with what it sells:",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -7771,28 +7771,28 @@
               "correctTokens": [],
               "pairs": [
                 {
-                  "native": "Carnicería",
-                  "english": "Filetes de ternera y pollo"
+                  "native": "La carnicería",
+                  "english": "Meat"
                 },
                 {
-                  "native": "Pescadería",
-                  "english": "Merluza, salmón y marisco"
+                  "native": "La pescadería",
+                  "english": "Fish and seafood"
                 },
                 {
-                  "native": "Frutería",
-                  "english": "Naranjas, plátanos y lechugas"
+                  "native": "La frutería",
+                  "english": "Fruit and vegetables"
                 },
                 {
-                  "native": "Farmacia",
-                  "english": "Medicamentos y tiritas"
+                  "native": "La farmacia",
+                  "english": "Medicine"
                 }
               ],
-              "explanation": ""
+              "explanation": "Shop names often end in -ería: carne (meat) → carnicería, pescado (fish) → pescadería, fruta → frutería."
             },
             {
               "id": "es-u3-l2-q4",
               "type": "scramble",
-              "prompt": "Ordena las palabras para pedir un alimento con cortesía:",
+              "prompt": "Put the words in order to ask for something politely in a shop:",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -7817,12 +7817,12 @@
                 "favor."
               ],
               "pairs": [],
-              "explanation": "La fórmula 'quisiera + sustantivo' es la forma habitual y educada de pedir algo en comercios."
+              "explanation": "'Quisiera un kilo de tomates, por favor.' = I'd like a kilo of tomatoes, please. 'Quisiera' = I would like."
             },
             {
               "id": "es-u3-l2-q5",
               "type": "fill_blank",
-              "prompt": "",
+              "prompt": "Choose the word that completes the sentence.",
               "phrase": "",
               "sentence": "Disculpe, ¿para ir a la estación de tren se sigue todo ___?",
               "missingWord": "recto",
@@ -7836,12 +7836,12 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "Para indicar que no se doble ni se gire, se dice 'todo recto' (o 'todo derecho' en Hispanoamérica)."
+              "explanation": "'Todo recto' = straight ahead. In Latin America you'll also hear 'todo derecho'."
             },
             {
               "id": "es-u3-l2-q6",
               "type": "matching",
-              "prompt": "Empareja las instrucciones de orientación en la calle:",
+              "prompt": "Match each direction with its English meaning:",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -7852,27 +7852,27 @@
               "pairs": [
                 {
                   "native": "A la derecha",
-                  "english": "Girar hacia la mano derecha"
+                  "english": "To the right"
                 },
                 {
                   "native": "A la izquierda",
-                  "english": "Girar hacia la mano izquierda"
+                  "english": "To the left"
                 },
                 {
                   "native": "Todo recto",
-                  "english": "Continuar hacia adelante sin desviarse"
+                  "english": "Straight ahead"
                 },
                 {
-                  "native": "Cruzar",
-                  "english": "Pasar de una acera a otra"
+                  "native": "Cruzar la calle",
+                  "english": "To cross the street"
                 }
               ],
-              "explanation": ""
+              "explanation": "Useful directions: 'Gire a la derecha' = turn right, 'siga todo recto' = keep going straight ahead."
             },
             {
               "id": "es-u3-l2-q7",
               "type": "scramble",
-              "prompt": "Ordena las palabras para pedir una dirección a un transeúnte:",
+              "prompt": "Put the words in order to ask a passer-by for directions:",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -7899,12 +7899,12 @@
                 "cercana?"
               ],
               "pairs": [],
-              "explanation": "Estructura interrogativa de localización: ¿Dónde está + el lugar?"
+              "explanation": "'¿Dónde está la boca de metro más cercana?' = Where is the nearest metro entrance? '¿Dónde está…?' = Where is…?"
             },
             {
               "id": "es-u3-l2-q8",
               "type": "multiple_choice",
-              "prompt": "En la contracción gramatical obligatoria en español: 'a + el' y 'de + el', ¿cuáles son los resultados?",
+              "prompt": "Spanish always shortens 'a + el' and 'de + el'. What do they become?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -7918,12 +7918,12 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "En español es preceptivo contraer la preposición y el artículo masculino: a + el = al; de + el = del ('Voy al supermercado')."
+              "explanation": "a + el = al, de + el = del: 'Voy al supermercado' (I'm going to the supermarket), 'Vengo del trabajo' (I'm coming from work)."
             },
             {
               "id": "es-u3-l2-q9",
               "type": "fill_blank",
-              "prompt": "",
+              "prompt": "Choose the word that completes the sentence.",
               "phrase": "",
               "sentence": "Por las mañanas voy ___ mercado a comprar pescado fresco.",
               "missingWord": "al",
@@ -7937,26 +7937,26 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "Contracción de 'a' + 'el' = 'al mercado'."
+              "explanation": "'Ir a' + 'el mercado' becomes 'voy al mercado' = I go to the market. 'A el' is never written."
             },
             {
               "id": "es-u3-l2-q10",
               "type": "multiple_choice",
-              "prompt": "¿Cuál es la respuesta idónea cuando el dependiente pregunta: '¿Desea alguna cosa más?'?",
+              "prompt": "The shop assistant asks '¿Desea alguna cosa más?' (Anything else?). What's the best answer?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "Nada más, gracias; ¿cuánto es?",
-                "Buenos días, soy María",
-                "Tengo dos hermanos",
-                "Vivo en el segundo piso"
+                "Nada más, gracias. ¿Cuánto es?",
+                "Sí, gracias. ¿Cuánto es?",
+                "No, de nada.",
+                "Un kilo, por favor."
               ],
-              "correctAnswer": "Nada más, gracias; ¿cuánto es?",
+              "correctAnswer": "Nada más, gracias. ¿Cuánto es?",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "Fórmula habitual para cerrar la compra y solicitar el importe total."
+              "explanation": "'Nada más, gracias. ¿Cuánto es?' = Nothing else, thanks. How much is it? 'De nada' means 'you're welcome', not 'no thanks'."
             }
           ]
         }
@@ -7980,26 +7980,26 @@
             {
               "id": "es-u4-l1-q1",
               "type": "multiple_choice",
-              "prompt": "¿Por qué se dice 'Me gustan los deportes' y no 'Me gusta los deportes'?",
+              "prompt": "Why do we say 'Me gustan los deportes' and not 'Me gusta los deportes'?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "Porque el verbo concuerda con el sujeto pospuesto ('los deportes' es plural)",
-                "Porque 'me' es plural",
-                "Porque es una excepción sin regla",
-                "Porque es una orden"
+                "Because the verb agrees with the thing you like, and 'los deportes' is plural",
+                "Because 'me' is plural",
+                "Because it's an exception with no rule",
+                "Because it's an order"
               ],
-              "correctAnswer": "Porque el verbo concuerda con el sujeto pospuesto ('los deportes' es plural)",
+              "correctAnswer": "Because the verb agrees with the thing you like, and 'los deportes' is plural",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "En la construcción con el verbo gustar, lo que agrada es el sujeto gramatical. Al ser plural ('los deportes'), el verbo adopta forma plural: 'gustan'."
+              "explanation": "'Gustar' works like 'to please': 'los deportes me gustan' = sports please me. Plural things take 'gustan', singular things 'gusta'."
             },
             {
               "id": "es-u4-l1-q2",
               "type": "fill_blank",
-              "prompt": "",
+              "prompt": "Choose the word that completes the sentence.",
               "phrase": "",
               "sentence": "A mí me ___ mucho leer novelas históricas.",
               "missingWord": "gusta",
@@ -8013,12 +8013,12 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "Cuando lo que gusta es una acción en infinitivo ('leer novelas'), el verbo gustar siempre permanece en singular: 'gusta'."
+              "explanation": "When what you like is an action (an infinitive like 'leer'), always use singular 'gusta': 'Me gusta mucho leer' = I really like reading."
             },
             {
               "id": "es-u4-l1-q3",
               "type": "matching",
-              "prompt": "Empareja los pronombres de objeto indirecto con las personas a las que corresponden:",
+              "prompt": "Match each 'a + person' phrase with the pronoun used with 'gustar':",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -8044,12 +8044,12 @@
                   "english": "nos"
                 }
               ],
-              "explanation": ""
+              "explanation": "a mí → me gusta, a ti → te gusta, a él/ella → le gusta, a nosotros → nos gusta. The 'a…' part adds emphasis and is optional."
             },
             {
               "id": "es-u4-l1-q4",
               "type": "scramble",
-              "prompt": "Ordena las palabras para expresar un gran entusiasmo por el arte:",
+              "prompt": "Put the words in order to say someone loves classical music:",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -8076,12 +8076,12 @@
                 "clásica."
               ],
               "pairs": [],
-              "explanation": "Estructura completa de énfasis: A + persona ('A mi hermana') + pronombre ('le') + verbo ('encanta') + sujeto ('la música clásica')."
+              "explanation": "'A mi hermana le encanta la música clásica.' = My sister loves classical music. 'Encantar' (to love) works like 'gustar'."
             },
             {
               "id": "es-u4-l1-q5",
               "type": "multiple_choice",
-              "prompt": "¿Qué verbo funciona exactamente con la misma estructura que 'gustar'?",
+              "prompt": "Which verbs work in exactly the same way as 'gustar'?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -8095,12 +8095,12 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "Verbos afectivos y de interés como encantar, interesar, fascinar o molestar se construyen idénticamente a gustar."
+              "explanation": "'Encantar' (to love) and 'interesar' (to interest) follow the 'gustar' pattern: 'Me encanta el cine', 'Nos interesa la historia'."
             },
             {
               "id": "es-u4-l1-q6",
               "type": "fill_blank",
-              "prompt": "",
+              "prompt": "Choose the word that completes the sentence.",
               "phrase": "",
               "sentence": "A mis amigos no les ___ los videojuegos de acción.",
               "missingWord": "interesan",
@@ -8114,12 +8114,12 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'Los videojuegos' es sujeto plural, por lo que exige 'interesan'."
+              "explanation": "'Los videojuegos' is plural, so use 'interesan': 'No les interesan los videojuegos' = they aren't interested in video games."
             },
             {
               "id": "es-u4-l1-q7",
               "type": "matching",
-              "prompt": "Empareja los deportes con el verbo adecuado ('jugar a' vs. 'hacer'):",
+              "prompt": "Match each activity with the verb Spanish uses for it:",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -8129,47 +8129,47 @@
               "correctTokens": [],
               "pairs": [
                 {
-                  "native": "Deportes de pelota / equipo",
-                  "english": "Jugar al (fútbol, tenis...)"
+                  "native": "Fútbol, tenis (ball games)",
+                  "english": "Jugar al…"
                 },
                 {
-                  "native": "Actividades físicas individuales",
-                  "english": "Hacer (natación, yoga...)"
+                  "native": "Yoga, natación",
+                  "english": "Hacer…"
                 },
                 {
-                  "native": "Ciclismo",
-                  "english": "Montar en bici"
+                  "native": "Una bicicleta",
+                  "english": "Montar en…"
                 },
                 {
-                  "native": "Instrumentos musicales",
-                  "english": "Tocar (el piano, la guitarra...)"
+                  "native": "La guitarra, el piano",
+                  "english": "Tocar…"
                 }
               ],
-              "explanation": ""
+              "explanation": "Play a sport = 'jugar al fútbol'; do an activity = 'hacer yoga'; ride a bike = 'montar en bici'; play an instrument = 'tocar el piano'."
             },
             {
               "id": "es-u4-l1-q8",
               "type": "multiple_choice",
-              "prompt": "En español, para los instrumentos musicales, ¿qué verbo se utiliza?",
+              "prompt": "How do you say 'I play the guitar'?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "Tocar (Toco la guitarra)",
-                "Jugar (Juego la guitarra)",
-                "Hacer (Hago la guitarra)",
-                "Dar (Doy la guitarra)"
+                "Toco la guitarra",
+                "Juego la guitarra",
+                "Hago la guitarra",
+                "Doy la guitarra"
               ],
-              "correctAnswer": "Tocar (Toco la guitarra)",
+              "correctAnswer": "Toco la guitarra",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "En español nunca se dice 'jugar' para instrumentos musicales; se usa el verbo 'tocar'."
+              "explanation": "For instruments Spanish uses 'tocar', never 'jugar': 'Toco la guitarra' = I play the guitar."
             },
             {
               "id": "es-u4-l1-q9",
               "type": "fill_blank",
-              "prompt": "",
+              "prompt": "Choose the word that completes the sentence.",
               "phrase": "",
               "sentence": "¿A ti te gusta ___ al tenis los fines de semana?",
               "missingWord": "jugar",
@@ -8183,26 +8183,26 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "Con deportes de pelota como el tenis se usa 'jugar al tenis'."
+              "explanation": "Sports and games use 'jugar a': '¿Te gusta jugar al tenis?' = Do you like playing tennis?"
             },
             {
               "id": "es-u4-l1-q10",
               "type": "audio_listen",
-              "prompt": "Escucha el pasatiempo favorito de Javier y selecciónalo:",
+              "prompt": "Listen. What is Javier’s favourite free-time activity?",
               "phrase": "En mi tiempo libre me encanta salir a la montaña y hacer senderismo con mis amigos.",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "Hacer senderismo en la montaña",
-                "Jugar a videojuegos en el salón",
-                "Ver partidos de fútbol en televisión",
-                "Ir de compras al centro comercial"
+                "Hiking in the mountains",
+                "Playing video games",
+                "Watching football on TV",
+                "Going shopping"
               ],
-              "correctAnswer": "Hacer senderismo en la montaña",
+              "correctAnswer": "Hiking in the mountains",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "Javier declara: 'me encanta salir a la montaña y hacer senderismo'."
+              "explanation": "Javier says 'me encanta salir a la montaña y hacer senderismo' = I love going to the mountains and hiking."
             }
           ]
         },
@@ -8215,7 +8215,7 @@
             {
               "id": "es-u4-l2-q1",
               "type": "scramble",
-              "prompt": "Ordena las palabras para proponer un plan de cine a un amigo:",
+              "prompt": "Put the words in order to invite a friend to the cinema:",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -8238,12 +8238,12 @@
                 "viernes?"
               ],
               "pairs": [],
-              "explanation": "Fórmula de invitación: '¿Quieres + infinitivo + momento?'."
+              "explanation": "'¿Quieres venir al cine este viernes?' = Do you want to come to the cinema this Friday? '¿Quieres + infinitive?' is a friendly invitation."
             },
             {
               "id": "es-u4-l2-q2",
               "type": "fill_blank",
-              "prompt": "",
+              "prompt": "Choose the word that completes the sentence.",
               "phrase": "",
               "sentence": "¿Qué te ___ si quedamos mañana a las cinco?",
               "missingWord": "parece",
@@ -8257,12 +8257,12 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'¿Qué te parece si...?' es la fórmula conversacional por excelencia para sugerir un plan."
+              "explanation": "'¿Qué te parece si…?' = How about…? / What do you think if…? It's the most common way to suggest a plan."
             },
             {
               "id": "es-u4-l2-q3",
               "type": "matching",
-              "prompt": "Empareja las propuestas de planes con su respuesta de aceptación:",
+              "prompt": "Match each invitation with a natural reply:",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -8288,12 +8288,12 @@
                   "english": "Lo siento, tengo que trabajar."
                 }
               ],
-              "explanation": ""
+              "explanation": "¿Vamos a tomar algo? (Shall we get a drink?) → ¡Vale! (OK!). ¿Te apetece una peli? (Fancy a film?) → ¡Me encantaría! (I'd love to!). ¿A las ocho? → Perfecto. ¿Vienes al concierto? → Lo siento, tengo que trabajar (Sorry, I have to work)."
             },
             {
               "id": "es-u4-l2-q4",
               "type": "multiple_choice",
-              "prompt": "Si alguien dice 'Me encanta el cine español' y tú compartes el mismo gusto afirmativo, ¿qué respondes?",
+              "prompt": "Someone says 'Me encanta el cine español' and you love it too. What do you say?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -8307,12 +8307,12 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "Para coincidir con una afirmación sobre gustos se dice 'A mí también'."
+              "explanation": "'A mí también' = Me too. Use it to agree with a positive statement."
             },
             {
               "id": "es-u4-l2-q5",
               "type": "multiple_choice",
-              "prompt": "Si alguien dice 'No me gusta nada el frío' y tú estás de acuerdo con esa frase negativa, ¿qué respondes?",
+              "prompt": "Someone says 'No me gusta nada el frío' and you don't like the cold either. What do you say?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -8326,12 +8326,12 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "Para coincidir con una negación sobre gustos se dice 'A mí tampoco'."
+              "explanation": "'A mí tampoco' = Me neither. Use it to agree with a negative statement."
             },
             {
               "id": "es-u4-l2-q6",
               "type": "fill_blank",
-              "prompt": "",
+              "prompt": "Choose the word that completes the sentence.",
               "phrase": "",
               "sentence": "A mí no me gusta el té. —A mí ___, prefiero el café.",
               "missingWord": "tampoco",
@@ -8345,12 +8345,12 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "Coincidencia negativa: 'A mí tampoco'."
+              "explanation": "The first speaker doesn't like tea and neither do you, so you agree with a negative: 'A mí tampoco' = Me neither."
             },
             {
               "id": "es-u4-l2-q7",
               "type": "scramble",
-              "prompt": "Ordena las palabras para expresar un gran interés por aprender lenguas:",
+              "prompt": "Put the words in order to say you are very interested in learning languages:",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -8373,12 +8373,12 @@
                 "lenguas."
               ],
               "pairs": [],
-              "explanation": "Sujeto de infinitivo ('aprender nuevas lenguas') concuerda en singular con 'interesa'."
+              "explanation": "'Nos interesa mucho aprender nuevas lenguas.' = We're very interested in learning new languages. An infinitive takes singular 'interesa'."
             },
             {
               "id": "es-u4-l2-q8",
               "type": "multiple_choice",
-              "prompt": "Si alguien dice 'No me gusta nada madrugar', ¿cuál es la respuesta que indica desacuerdo (a ti sí te gusta)?",
+              "prompt": "Someone says 'No me gusta nada madrugar' (I hate getting up early), but you like it. What do you say?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -8392,12 +8392,12 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "Para mostrar discrepancia con una frase negativa se utiliza 'A mí sí'."
+              "explanation": "'A mí sí' = I do. Use it to disagree with a negative statement."
             },
             {
               "id": "es-u4-l2-q9",
               "type": "matching",
-              "prompt": "Empareja las matrices de acuerdo y desacuerdo en gustos:",
+              "prompt": "Match each situation with the right reply:",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -8407,28 +8407,28 @@
               "correctTokens": [],
               "pairs": [
                 {
-                  "native": "Afirmativo + Afirmativo",
+                  "native": "They like it, you like it too",
                   "english": "A mí también"
                 },
                 {
-                  "native": "Afirmativo + Negativo",
+                  "native": "They like it, you don't",
                   "english": "A mí no"
                 },
                 {
-                  "native": "Negativo + Negativo",
+                  "native": "They don't like it, you don't either",
                   "english": "A mí tampoco"
                 },
                 {
-                  "native": "Negativo + Afirmativo",
+                  "native": "They don't like it, but you do",
                   "english": "A mí sí"
                 }
               ],
-              "explanation": ""
+              "explanation": "Agreeing: también (positive) / tampoco (negative). Disagreeing: no (after a positive) / sí (after a negative)."
             },
             {
               "id": "es-u4-l2-q10",
               "type": "fill_blank",
-              "prompt": "",
+              "prompt": "Choose the word that completes the sentence.",
               "phrase": "",
               "sentence": "¿A vosotros ___ gusta viajar al extranjero durante las vacaciones?",
               "missingWord": "os",
@@ -8442,7 +8442,7 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "El pronombre correspondiente a 'vosotros' es 'os': '¿A vosotros os gusta...?'."
+              "explanation": "'Vosotros' (you, plural, used in Spain) takes the pronoun 'os': '¿A vosotros os gusta viajar?' = Do you (all) like travelling?"
             }
           ]
         }
@@ -8466,7 +8466,7 @@
             {
               "id": "es-u5-l1-q1",
               "type": "multiple_choice",
-              "prompt": "¿Cuál es la forma del pretérito indefinido de 'hablar' para 'Yo'?",
+              "prompt": "What is the preterite (simple past) of 'hablar' for 'yo'?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -8480,31 +8480,31 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "El pretérito indefinido regular de la 1ª persona singular para verbos en -ar termina en -é: 'yo hablé'."
+              "explanation": "'Yo hablé' = I spoke. Regular -ar verbs end in -é for 'yo' in the preterite. 'Hablaba' is the imperfect (I used to speak)."
             },
             {
               "id": "es-u5-l1-q2",
               "type": "multiple_choice",
-              "prompt": "¿Qué tiempo verbal describe acciones habituales o repetitivas en el pasado ('Cuando era niño, siempre...')?",
+              "prompt": "Which past tense describes habits, things you used to do ('Cuando era niño, siempre…')?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "Pretérito Imperfecto",
-                "Pretérito Indefinido",
-                "Presente de Subjuntivo",
-                "Futuro Simple"
+                "The imperfect (hablaba)",
+                "The preterite (hablé)",
+                "The present subjunctive (hable)",
+                "The simple future (hablaré)"
               ],
-              "correctAnswer": "Pretérito Imperfecto",
+              "correctAnswer": "The imperfect (hablaba)",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "El pretérito imperfecto expresa acciones habituales, descripciones de personas, lugares o estados continuos en el pasado."
+              "explanation": "The imperfect is for habits, descriptions and ongoing states in the past: 'Cuando era niño, siempre jugaba en la calle' = When I was a child, I always played in the street."
             },
             {
               "id": "es-u5-l1-q3",
               "type": "fill_blank",
-              "prompt": "",
+              "prompt": "Choose the word that completes the sentence.",
               "phrase": "",
               "sentence": "Ayer a las siete de la tarde ___ una fuerte tormenta.",
               "missingWord": "empezó",
@@ -8518,12 +8518,12 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "Acción puntual completada en un momento determinado del pasado ('ayer a las siete') requiere indefinido."
+              "explanation": "'Ayer a las siete' is a finished event at a specific moment, so use the preterite: 'empezó una tormenta' = a storm started."
             },
             {
               "id": "es-u5-l1-q4",
               "type": "matching",
-              "prompt": "Empareja los marcadores temporales con el tiempo verbal correspondiente:",
+              "prompt": "Match each time expression with the past tense it usually goes with:",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -8534,27 +8534,27 @@
               "pairs": [
                 {
                   "native": "Ayer / El año pasado",
-                  "english": "Pretérito Indefinido"
+                  "english": "Preterite (hablé)"
                 },
                 {
                   "native": "Siempre / De niño",
-                  "english": "Pretérito Imperfecto"
+                  "english": "Imperfect (hablaba)"
                 },
                 {
                   "native": "De repente",
-                  "english": "Pretérito Indefinido"
+                  "english": "Preterite (hablé)"
                 },
                 {
                   "native": "Mientras",
-                  "english": "Pretérito Imperfecto"
+                  "english": "Imperfect (hablaba)"
                 }
               ],
-              "explanation": ""
+              "explanation": "Single, finished events (ayer = yesterday, de repente = suddenly) take the preterite. Habits and background (de niño = as a child, mientras = while) take the imperfect."
             },
             {
               "id": "es-u5-l1-q5",
               "type": "multiple_choice",
-              "prompt": "¿Cuáles son los únicos tres verbos irregulares en el pretérito imperfecto?",
+              "prompt": "Only three verbs are irregular in the imperfect. Which ones?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -8568,12 +8568,12 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "En imperfecto solo son irregulares 'ser' (era), 'ir' (iba) y 'ver' (veía)."
+              "explanation": "ser → era, ir → iba, ver → veía. Every other verb is regular in the imperfect."
             },
             {
               "id": "es-u5-l1-q6",
               "type": "scramble",
-              "prompt": "Ordena las palabras para formar una frase que combina acción e interrupción en el pasado:",
+              "prompt": "Put the words in order: one action was interrupted by another.",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -8596,12 +8596,12 @@
                 "teléfono."
               ],
               "pairs": [],
-              "explanation": "La acción en desarrollo va en imperfecto ('dormía') y la acción repentina que interrumpe en indefinido ('sonó')."
+              "explanation": "'Yo dormía cuando sonó el teléfono.' = I was sleeping when the phone rang. The ongoing action is imperfect, the interruption is preterite."
             },
             {
               "id": "es-u5-l1-q7",
               "type": "fill_blank",
-              "prompt": "",
+              "prompt": "Choose the word that completes the sentence.",
               "phrase": "",
               "sentence": "Cuando nosotros éramos jóvenes, ___ mucho en bicicleta.",
               "missingWord": "montábamos",
@@ -8615,12 +8615,12 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "Hábito reiterado en el pasado en una etapa vital ('cuando éramos jóvenes') pide imperfecto."
+              "explanation": "'Cuando éramos jóvenes' describes a period of habits, so use the imperfect: 'montábamos en bicicleta' = we used to ride bikes."
             },
             {
               "id": "es-u5-l1-q8",
               "type": "multiple_choice",
-              "prompt": "¿Cuál es el pretérito indefinido irregular de 'hacer' para 'Él / Ella / Usted'?",
+              "prompt": "What is the preterite of 'hacer' (to do/make) for 'él/ella'?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -8634,12 +8634,12 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "El verbo 'hacer' en 3ª persona del singular cambia 'c' por 'z' para mantener el sonido /θ/ o /s/: 'él hizo'."
+              "explanation": "'Él hizo' = he did. The c changes to z to keep the same sound, and there is no accent."
             },
             {
               "id": "es-u5-l1-q9",
               "type": "matching",
-              "prompt": "Empareja los verbos irregulares en indefinido con su raíz:",
+              "prompt": "Match each irregular verb with its preterite stem:",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -8665,26 +8665,26 @@
                   "english": "sup-"
                 }
               ],
-              "explanation": ""
+              "explanation": "tener → tuve, estar → estuve, poner → puse, saber → supe. These stems take the endings -e, -iste, -o, -imos…"
             },
             {
               "id": "es-u5-l1-q10",
               "type": "multiple_choice",
-              "prompt": "En la frase: 'La casa era blanca y tenía dos pisos', ¿por qué se utiliza el imperfecto?",
+              "prompt": "In 'La casa era blanca y tenía dos pisos', why is the imperfect used?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "Porque es una descripción estática del pasado",
-                "Porque es una acción que comenzó ayer",
-                "Porque es una orden cortés",
-                "Porque es una duda hipotética"
+                "Because it describes how something was in the past",
+                "Because the action started yesterday",
+                "Because it's a polite request",
+                "Because it's a hypothetical doubt"
               ],
-              "correctAnswer": "Porque es una descripción estática del pasado",
+              "correctAnswer": "Because it describes how something was in the past",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "Las descripciones físicas, psicológicas y del entorno en el pasado siempre van en pretérito imperfecto."
+              "explanation": "Descriptions of people, places and things in the past use the imperfect: 'The house was white and had two floors.'"
             }
           ]
         },
@@ -8697,7 +8697,7 @@
             {
               "id": "es-u5-l2-q1",
               "type": "fill_blank",
-              "prompt": "",
+              "prompt": "Choose the word that completes the sentence.",
               "phrase": "",
               "sentence": "En 1492, Cristóbal Colón ___ a América.",
               "missingWord": "llegó",
@@ -8711,12 +8711,12 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "Hecho histórico fijado en un año exacto concluido: pretérito indefinido ('llegó')."
+              "explanation": "'En 1492' is a specific, finished moment in history, so use the preterite: 'Colón llegó a América' = Columbus arrived in America."
             },
             {
               "id": "es-u5-l2-q2",
               "type": "scramble",
-              "prompt": "Ordena las palabras para formar una oración biográfica:",
+              "prompt": "Put the words in order to make a sentence from a biography:",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -8741,12 +8741,12 @@
                 "1907."
               ],
               "pairs": [],
-              "explanation": "Estructura canónica de fechas biográficas con pretérito indefinido."
+              "explanation": "'Frida Kahlo nació en México en 1907.' = Frida Kahlo was born in Mexico in 1907. Life events use the preterite."
             },
             {
               "id": "es-u5-l2-q3",
               "type": "multiple_choice",
-              "prompt": "¿Cuál es la forma del pretérito imperfecto de 'ir' para 'Nosotros'?",
+              "prompt": "What is the imperfect of 'ir' (to go) for 'nosotros'?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -8760,12 +8760,12 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'Íbamos' lleva tilde en la 'í' por ser palabra esdrújula."
+              "explanation": "'Íbamos' = we used to go / we were going. Note the accent on the í. 'Fuimos' is the preterite (we went)."
             },
             {
               "id": "es-u5-l2-q4",
               "type": "audio_listen",
-              "prompt": "Escucha la frase y selecciona el verbo correcto:",
+              "prompt": "Listen to the sentence and choose the verb you hear:",
               "phrase": "El año pasado viajé por primera vez a los Andes peruanos.",
               "sentence": "",
               "missingWord": "",
@@ -8779,12 +8779,12 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'El año pasado viajé' señala un evento completado de viaje."
+              "explanation": "'El año pasado viajé…' = Last year I travelled… 'El año pasado' marks a finished event, so the preterite is used."
             },
             {
               "id": "es-u5-l2-q5",
               "type": "multiple_choice",
-              "prompt": "Completa el contraste: 'Mientras mi madre ___ la cena, mi padre ___ del trabajo.'",
+              "prompt": "Complete the sentence: 'Mientras mi madre ___ la cena, mi padre ___ del trabajo.'",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -8798,12 +8798,12 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "La acción continua de fondo se expresa en imperfecto ('cocinaba') y el suceso puntual en indefinido ('llegó')."
+              "explanation": "'While my mother was cooking dinner, my father got home from work.' Background action → imperfect (cocinaba); the event → preterite (llegó)."
             },
             {
               "id": "es-u5-l2-q6",
               "type": "fill_blank",
-              "prompt": "",
+              "prompt": "Choose the word that completes the sentence.",
               "phrase": "",
               "sentence": "El sábado pasado mis amigos y yo ___ al cine.",
               "missingWord": "fuimos",
@@ -8817,12 +8817,12 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'Mis amigos y yo' (nosotros) en pretérito indefinido del verbo ir es 'fuimos'."
+              "explanation": "'Mis amigos y yo' = nosotros. The preterite of 'ir' for nosotros is 'fuimos': 'fuimos al cine' = we went to the cinema."
             },
             {
               "id": "es-u5-l2-q7",
               "type": "matching",
-              "prompt": "Empareja las formas del verbo 'ser' en pretérito imperfecto:",
+              "prompt": "Match each subject with its imperfect form of 'ser' (to be):",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -8848,12 +8848,12 @@
                   "english": "eran"
                 }
               ],
-              "explanation": ""
+              "explanation": "yo era (I was), tú eras (you were), nosotros éramos (we were), ellos eran (they were)."
             },
             {
               "id": "es-u5-l2-q8",
               "type": "multiple_choice",
-              "prompt": "¿Cuál es la forma del pretérito indefinido de 'decir' para 'Ellos'?",
+              "prompt": "What is the preterite of 'decir' (to say) for 'ellos'?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -8867,12 +8867,12 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "En los verbos con raíz en -j (como decir -> dij-), la terminación de 3ª persona plural es -eron (no -ieron): 'dijeron'."
+              "explanation": "'Ellos dijeron' = they said. After a 'j' stem the ending is -eron, not -ieron."
             },
             {
               "id": "es-u5-l2-q9",
               "type": "scramble",
-              "prompt": "Ordena los elementos para describir el clima de ayer:",
+              "prompt": "Put the words in order to describe yesterday's weather:",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -8897,26 +8897,26 @@
                 "mañana."
               ],
               "pairs": [],
-              "explanation": "El estado atmosférico continuo o descriptivo en el pasado se formula con imperfecto ('hacía frío')."
+              "explanation": "'Ayer hacía mucho frío por la mañana.' = Yesterday it was very cold in the morning. Weather as background uses the imperfect."
             },
             {
               "id": "es-u5-l2-q10",
               "type": "multiple_choice",
-              "prompt": "¿Qué significa 'conocí a Pedro en Madrid en 2020'?",
+              "prompt": "What does 'Conocí a Pedro en Madrid en 2020' mean?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "Me presentaron o me encontré por primera vez con Pedro en 2020",
-                "Ya era muy amigo de Pedro desde hace años",
-                "Solía visitar a Pedro a menudo",
-                "No sabía quién era Pedro"
+                "I met Pedro for the first time in Madrid in 2020",
+                "I had been friends with Pedro for years",
+                "I used to visit Pedro often",
+                "I didn't know who Pedro was"
               ],
-              "correctAnswer": "Me presentaron o me encontré por primera vez con Pedro en 2020",
+              "correctAnswer": "I met Pedro for the first time in Madrid in 2020",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "En pretérito indefinido, 'conocer' adquiere el valor puntual de 'encontrarse con alguien por primera vez'."
+              "explanation": "In the preterite, 'conocer' means 'to meet for the first time'. In the imperfect ('conocía') it means 'to know'."
             }
           ]
         }
@@ -8940,26 +8940,26 @@
             {
               "id": "es-u6-l1-q1",
               "type": "multiple_choice",
-              "prompt": "¿Cuál es la estructura gramatical de la perífrasis de futuro inmediato?",
+              "prompt": "How do you form the near future ('going to…')?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "Ir (en presente) + a + infinitivo",
-                "Ir + gerundio",
-                "Tener + que + infinitivo",
-                "Estar + participio"
+                "'Ir' in the present + a + infinitive",
+                "'Ir' + gerund (-ando)",
+                "'Tener que' + infinitive",
+                "'Estar' + past participle"
               ],
-              "correctAnswer": "Ir (en presente) + a + infinitivo",
+              "correctAnswer": "'Ir' in the present + a + infinitive",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "El futuro perifrástico o inmediato se forma con el presente del verbo ir + preposición 'a' + infinitivo."
+              "explanation": "'Voy a estudiar' = I'm going to study. Conjugate 'ir' (voy, vas, va, vamos, vais, van), add 'a', then the infinitive."
             },
             {
               "id": "es-u6-l1-q2",
               "type": "fill_blank",
-              "prompt": "",
+              "prompt": "Choose the word that completes the sentence.",
               "phrase": "",
               "sentence": "Este fin de semana nosotros ___ a descansar en el campo.",
               "missingWord": "vamos",
@@ -8973,12 +8973,12 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "Con el sujeto 'nosotros' se conjuga: 'vamos a descansar'."
+              "explanation": "'Nosotros vamos a descansar' = we're going to rest. 'Vamos' is the nosotros form of 'ir'."
             },
             {
               "id": "es-u6-l1-q3",
               "type": "scramble",
-              "prompt": "Ordena las palabras para formular una intención de estudio:",
+              "prompt": "Put the words in order to say what you are going to do:",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -9003,12 +9003,12 @@
                 "examen."
               ],
               "pairs": [],
-              "explanation": "Estructura correcta: Temporal + verbo auxiliar (voy) + a + verbo principal en infinitivo (estudiar) + complemento."
+              "explanation": "'Mañana voy a estudiar para el examen.' = Tomorrow I'm going to study for the exam."
             },
             {
               "id": "es-u6-l1-q4",
               "type": "matching",
-              "prompt": "Empareja los marcadores temporales de futuro con su traducción:",
+              "prompt": "Match each future time expression with its English meaning:",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -9034,12 +9034,12 @@
                   "english": "Soon"
                 }
               ],
-              "explanation": ""
+              "explanation": "pasado mañana = the day after tomorrow, el mes que viene = next month, dentro de dos semanas = in two weeks, pronto = soon."
             },
             {
               "id": "es-u6-l1-q5",
               "type": "multiple_choice",
-              "prompt": "¿Qué opción expresa un plan seguro o intención programada?",
+              "prompt": "Which sentence talks about a definite plan for the future?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -9053,12 +9053,12 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'El próximo viernes voy a viajar...' expresa un plan futuro ya organizado o decidido."
+              "explanation": "'El próximo viernes voy a viajar a Sevilla.' = Next Friday I'm going to travel to Seville. The others are past ('viajé', 'viajaba') or a wish ('Ojalá…')."
             },
             {
               "id": "es-u6-l1-q6",
               "type": "fill_blank",
-              "prompt": "",
+              "prompt": "Choose the word that completes the sentence.",
               "phrase": "",
               "sentence": "¿Qué vas a ___ después de clase?",
               "missingWord": "hacer",
@@ -9072,31 +9072,31 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "Tras la preposición 'a' en la perífrasis obligatoriamente se utiliza infinitivo ('hacer')."
+              "explanation": "After 'ir a' you always use the infinitive: '¿Qué vas a hacer?' = What are you going to do?"
             },
             {
               "id": "es-u6-l1-q7",
               "type": "multiple_choice",
-              "prompt": "¿Cuál de estos verbos expresa la intención de comenzar un hábito futuro?",
+              "prompt": "How do you say 'I'm going to start (doing something)'?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "Voy a empezar a",
-                "Dejé de",
-                "Suelo",
-                "Acabo de"
+                "Voy a empezar a…",
+                "Dejé de…",
+                "Suelo…",
+                "Acabo de…"
               ],
-              "correctAnswer": "Voy a empezar a",
+              "correctAnswer": "Voy a empezar a…",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'Empezar a + infinitivo' es la perífrasis incoativa para iniciar una acción."
+              "explanation": "'Voy a empezar a correr' = I'm going to start running. 'Dejé de' = I stopped, 'suelo' = I usually, 'acabo de' = I have just."
             },
             {
               "id": "es-u6-l1-q8",
               "type": "fill_blank",
-              "prompt": "",
+              "prompt": "Choose the word that completes the sentence.",
               "phrase": "",
               "sentence": "El año que viene mi hermana va a ___ en la universidad.",
               "missingWord": "ingresar",
@@ -9110,12 +9110,12 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "Infinitivo tras perífrasis de futuro."
+              "explanation": "After 'va a' use the infinitive: 'va a ingresar en la universidad' = she's going to start university."
             },
             {
               "id": "es-u6-l1-q9",
               "type": "scramble",
-              "prompt": "Ordena los elementos para expresar un plan en negativo:",
+              "prompt": "Put the words in order to say what you are NOT going to do:",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -9140,26 +9140,26 @@
                 "domingo."
               ],
               "pairs": [],
-              "explanation": "La partícula negativa 'no' precede al verbo auxiliar conjugado ('no vamos a trabajar')."
+              "explanation": "'Nosotros no vamos a trabajar el domingo.' = We aren't going to work on Sunday. 'No' goes before 'vamos'."
             },
             {
               "id": "es-u6-l1-q10",
               "type": "multiple_choice",
-              "prompt": "¿Qué significa 'dentro de poco'?",
+              "prompt": "What does 'dentro de poco' mean?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "En un breve espacio de tiempo futuro",
-                "Hace mucho tiempo",
-                "Nunca",
-                "En este preciso segundo"
+                "Soon",
+                "A long time ago",
+                "Never",
+                "Right this second"
               ],
-              "correctAnswer": "En un breve espacio de tiempo futuro",
+              "correctAnswer": "Soon",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'Dentro de poco' es sinónimo de 'pronto' o 'en breve'."
+              "explanation": "'Dentro de poco' = soon, shortly. It means the same as 'pronto'."
             }
           ]
         },
@@ -9172,26 +9172,26 @@
             {
               "id": "es-u6-l2-q1",
               "type": "multiple_choice",
-              "prompt": "Si vas a viajar en tren, ¿dónde compras el billete si no lo haces por internet?",
+              "prompt": "You're travelling by train. Where do you buy your ticket if not online?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "En la taquilla o ventanilla de la estación",
-                "En la farmacia",
-                "En la biblioteca",
-                "En la panadería"
+                "At the station ticket office",
+                "At the pharmacy",
+                "At the library",
+                "At the bakery"
               ],
-              "correctAnswer": "En la taquilla o ventanilla de la estación",
+              "correctAnswer": "At the station ticket office",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "Los billetes físicos se compran en la taquilla (o ventanilla) de la estación de tren o autobús."
+              "explanation": "In Spanish the ticket office is 'la taquilla' or 'la ventanilla': 'Compro el billete en la taquilla de la estación.'"
             },
             {
               "id": "es-u6-l2-q2",
               "type": "matching",
-              "prompt": "Empareja el vocabulario de viajes con su definición:",
+              "prompt": "Match the travel words with their English meaning:",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -9217,12 +9217,12 @@
                   "english": "To transfer / switch"
                 }
               ],
-              "explanation": ""
+              "explanation": "el andén = platform, ida y vuelta = return (round trip), equipaje de mano = hand luggage, hacer transbordo = to change trains / transfer."
             },
             {
               "id": "es-u6-l2-q3",
               "type": "scramble",
-              "prompt": "Ordena las palabras para preguntar por un horario de salida:",
+              "prompt": "Put the words in order to ask when a train leaves:",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -9247,12 +9247,12 @@
                 "tren?"
               ],
               "pairs": [],
-              "explanation": "Fórmula interrogativa: ¿A qué hora sale + sujeto?"
+              "explanation": "'¿A qué hora sale el primer tren?' = What time does the first train leave? '¿A qué hora…?' = At what time…?"
             },
             {
               "id": "es-u6-l2-q4",
               "type": "fill_blank",
-              "prompt": "",
+              "prompt": "Choose the word that completes the sentence.",
               "phrase": "",
               "sentence": "Ellos van a ___ un hotel cerca de la playa.",
               "missingWord": "reservar",
@@ -9266,31 +9266,31 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "Forma infinitiva tras 'van a'."
+              "explanation": "After 'van a' use the infinitive: 'Van a reservar un hotel' = they're going to book a hotel."
             },
             {
               "id": "es-u6-l2-q5",
               "type": "multiple_choice",
-              "prompt": "¿Cuál es la respuesta adecuada para confirmar una cita profesional: '¿Nos vemos el martes a las 10:00?'?",
+              "prompt": "A colleague asks '¿Nos vemos el martes a las 10:00?' (See you Tuesday at 10?). How do you confirm?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [
                 "Perfecto, nos vemos el martes a esa hora.",
-                "Ayer estuve allí.",
-                "No me gusta el martes pasado.",
-                "Yo soy médico."
+                "Perfecto, nos vimos el martes a esa hora.",
+                "Sí, el martes pasado a las diez.",
+                "Sí, son las diez."
               ],
               "correctAnswer": "Perfecto, nos vemos el martes a esa hora.",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "Fórmula estándar de confirmación de acuerdos de calendario."
+              "explanation": "'Perfecto, nos vemos el martes a esa hora' = Great, see you on Tuesday at that time. 'Nos vimos' is past tense, and 'el martes pasado' means last Tuesday."
             },
             {
               "id": "es-u6-l2-q6",
               "type": "audio_listen",
-              "prompt": "Escucha el anuncio de viaje y elige el destino mencionado:",
+              "prompt": "Listen to the announcement. Where is the flight going?",
               "phrase": "Atención señores pasajeros: el vuelo con destino a Valencia va a despegar por la puerta cuatro.",
               "sentence": "",
               "missingWord": "",
@@ -9304,12 +9304,12 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "El anuncio especifica claramente 'destino a Valencia'."
+              "explanation": "The announcement says 'el vuelo con destino a Valencia' = the flight to Valencia."
             },
             {
               "id": "es-u6-l2-q7",
               "type": "matching",
-              "prompt": "Empareja las preguntas con sus respuestas lógicas de agenda:",
+              "prompt": "Match each question with a logical answer:",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -9335,12 +9335,12 @@
                   "english": "Unos diez días."
                 }
               ],
-              "explanation": ""
+              "explanation": "¿Qué planes tienes? (What are your plans?) → Voy a viajar a México. ¿Cuándo nos vemos? (When shall we meet?) → El jueves. ¿En qué vas? (How are you getting there?) → Voy a tomar el metro. ¿Cuánto dura el viaje? (How long is the trip?) → Unos diez días."
             },
             {
               "id": "es-u6-l2-q8",
               "type": "fill_blank",
-              "prompt": "",
+              "prompt": "Choose the word that completes the sentence.",
               "phrase": "",
               "sentence": "¿Tú ___ a venir a la fiesta de graduación?",
               "missingWord": "vas",
@@ -9354,31 +9354,31 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "Conjugación de 2ª persona singular 'tú vas'."
+              "explanation": "'Tú vas a venir' = you're going to come. 'Vas' is the tú form of 'ir'."
             },
             {
               "id": "es-u6-l2-q9",
               "type": "multiple_choice",
-              "prompt": "Al hablar de horarios públicos (trenes, aviones, comercios), ¿qué tiempo del presente se usa a menudo con valor de futuro?",
+              "prompt": "For timetables (trains, flights, shop hours), which tense often talks about the future?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "Presente de indicativo ('El tren sale a las diez')",
-                "Pretérito perfecto compuesto",
-                "Pretérito pluscuamperfecto",
-                "Condicional compuesto"
+                "The present ('El tren sale a las diez')",
+                "The present perfect",
+                "The pluperfect",
+                "The conditional perfect"
               ],
-              "correctAnswer": "Presente de indicativo ('El tren sale a las diez')",
+              "correctAnswer": "The present ('El tren sale a las diez')",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "El presente de indicativo con marcador temporal se usa habitualmente para horarios fijados o eventos programados."
+              "explanation": "Like English, Spanish uses the present for scheduled events: 'El tren sale a las diez' = The train leaves at ten."
             },
             {
               "id": "es-u6-l2-q10",
               "type": "matching",
-              "prompt": "Empareja los documentos necesarios para viajar con su uso:",
+              "prompt": "Match each travel document with its English name:",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -9389,22 +9389,22 @@
               "pairs": [
                 {
                   "native": "El pasaporte",
-                  "english": "Identificación internacional"
+                  "english": "Passport"
                 },
                 {
-                  "native": "Tarjeta de embarque",
-                  "english": "Acceso al avión"
+                  "native": "La tarjeta de embarque",
+                  "english": "Boarding pass"
                 },
                 {
-                  "native": "Póliza médica",
-                  "english": "Cobertura sanitaria"
+                  "native": "El seguro médico",
+                  "english": "Health insurance"
                 },
                 {
                   "native": "El visado",
-                  "english": "Permiso de entrada al país"
+                  "english": "Visa"
                 }
               ],
-              "explanation": ""
+              "explanation": "In Latin America a visa is usually 'la visa' rather than 'el visado'."
             }
           ]
         }
@@ -9428,7 +9428,7 @@
             {
               "id": "es-u7-l1-q1",
               "type": "fill_blank",
-              "prompt": "",
+              "prompt": "Choose the word that completes the sentence.",
               "phrase": "",
               "sentence": "Me ___ mucho la cabeza hoy.",
               "missingWord": "duele",
@@ -9442,12 +9442,12 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'La cabeza' es singular, por tanto el verbo doler concuerda en 3ª persona del singular: 'me duele'."
+              "explanation": "'Doler' (to hurt) works like 'gustar'. 'La cabeza' is singular, so: 'Me duele la cabeza' = my head hurts / I have a headache."
             },
             {
               "id": "es-u7-l1-q2",
               "type": "fill_blank",
-              "prompt": "",
+              "prompt": "Choose the word that completes the sentence.",
               "phrase": "",
               "sentence": "Después de correr me ___ las piernas.",
               "missingWord": "duelen",
@@ -9461,12 +9461,12 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'Las piernas' es un sujeto plural, requiriendo 'me duelen'."
+              "explanation": "'Las piernas' is plural, so: 'me duelen las piernas' = my legs hurt."
             },
             {
               "id": "es-u7-l1-q3",
               "type": "matching",
-              "prompt": "Empareja las partes del cuerpo con su traducción:",
+              "prompt": "Match the body parts with their English names:",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -9492,31 +9492,31 @@
                   "english": "Ankle"
                 }
               ],
-              "explanation": ""
+              "explanation": "la garganta = throat, la espalda = back, el estómago = stomach, el tobillo = ankle."
             },
             {
               "id": "es-u7-l1-q4",
               "type": "multiple_choice",
-              "prompt": "¿Qué síntoma describe 'tengo tos y fiebre alta de 39 grados'?",
+              "prompt": "Someone says 'Tengo tos y fiebre alta de 39 grados'. What do they probably have?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "Gripe o infección respiratoria",
-                "Una quemadura de sol",
-                "Una fractura en el pie",
-                "Hambre"
+                "The flu",
+                "Sunburn",
+                "A broken foot",
+                "Toothache"
               ],
-              "correctAnswer": "Gripe o infección respiratoria",
+              "correctAnswer": "The flu",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "La combinación de fiebre elevada y tos es el cuadro típico de un estado gripal."
+              "explanation": "'Tengo tos y fiebre' = I have a cough and a fever, classic flu symptoms ('la gripe')."
             },
             {
               "id": "es-u7-l1-q5",
               "type": "scramble",
-              "prompt": "Ordena las palabras para expresar un malestar físico:",
+              "prompt": "Put the words in order to say you feel unwell:",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -9539,12 +9539,12 @@
                 "náuseas."
               ],
               "pairs": [],
-              "explanation": "Construcción habitual: sentirse + adjetivo + y + tener + síntoma."
+              "explanation": "'Me siento mareado y tengo náuseas.' = I feel dizzy and I feel sick. 'Sentirse' (to feel) + adjective; 'tener' + symptom."
             },
             {
               "id": "es-u7-l1-q6",
               "type": "matching",
-              "prompt": "Empareja los remedios con las dolencias correspondientes:",
+              "prompt": "Match each problem with a remedy:",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -9554,28 +9554,28 @@
               "correctTokens": [],
               "pairs": [
                 {
-                  "native": "Cefalea / Jaqueca",
+                  "native": "Me duele la cabeza",
                   "english": "Tomar un analgésico"
                 },
                 {
-                  "native": "Herida leve",
+                  "native": "Tengo un corte pequeño",
                   "english": "Poner una tirita"
                 },
                 {
-                  "native": "Piel enrojecida",
-                  "english": "Aplicar crema hidratante"
+                  "native": "Tengo la piel seca",
+                  "english": "Aplicar crema"
                 },
                 {
-                  "native": "Hinchazón articular",
-                  "english": "Poner hielo y vendar"
+                  "native": "Tengo el tobillo hinchado",
+                  "english": "Poner hielo"
                 }
               ],
-              "explanation": ""
+              "explanation": "Headache → take a painkiller. Small cut → put on a plaster (una tirita). Dry skin → apply cream. Swollen ankle → put ice on it."
             },
             {
               "id": "es-u7-l1-q7",
               "type": "scramble",
-              "prompt": "Ordena las palabras para pedir cita médica en recepción:",
+              "prompt": "Put the words in order to make a doctor’s appointment:",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -9602,12 +9602,12 @@
                 "cabecera."
               ],
               "pairs": [],
-              "explanation": "Fórmula de cortesía educada con 'quisiera'."
+              "explanation": "'Quisiera pedir cita con el médico de cabecera.' = I'd like to make an appointment with my GP. 'Pedir cita' = to make an appointment."
             },
             {
               "id": "es-u7-l1-q8",
               "type": "fill_blank",
-              "prompt": "",
+              "prompt": "Choose the word that completes the sentence.",
               "phrase": "",
               "sentence": "Por favor, doctor, ¿me puede dar una ___ para la farmacia?",
               "missingWord": "receta",
@@ -9621,45 +9621,45 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "El documento médico que prescribe fármacos es la 'receta médica'."
+              "explanation": "'Una receta' = a prescription (it also means a recipe). 'Una factura' is an invoice, 'una cuenta' a bill."
             },
             {
               "id": "es-u7-l1-q9",
               "type": "multiple_choice",
-              "prompt": "¿Qué estructura se usa para dar recomendaciones generales impersonales sobre hábitos saludables?",
+              "prompt": "Which phrase gives general advice that applies to everyone?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "Hay que + infinitivo ('Hay que dormir 8 horas')",
-                "Yo tuve que + infinitivo",
+                "Hay que + infinitive ('Hay que dormir 8 horas')",
+                "Yo tuve que + infinitive",
                 "Nosotros quisimos",
                 "Había una vez"
               ],
-              "correctAnswer": "Hay que + infinitivo ('Hay que dormir 8 horas')",
+              "correctAnswer": "Hay que + infinitive ('Hay que dormir 8 horas')",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'Hay que + infinitivo' es la perífrasis impersonal por excelencia para pautas y consejos generales."
+              "explanation": "'Hay que dormir ocho horas' = You have to / one should sleep eight hours. 'Hay que' doesn't refer to any particular person."
             },
             {
               "id": "es-u7-l1-q10",
               "type": "audio_listen",
-              "prompt": "Escucha la recomendación del doctor y elige la acción indicada:",
+              "prompt": "Listen to the doctor's advice. What should the patient do?",
               "phrase": "Guarda reposo en cama durante tres días y bebe mucha agua.",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "Guardar reposo y beber agua",
-                "Ir al gimnasio inmediatamente",
-                "Comer comida chatarra",
-                "Caminar 20 kilómetros"
+                "Rest in bed and drink water",
+                "Go back to work tomorrow",
+                "Take a hot bath and rest",
+                "Drink coffee to stay awake"
               ],
-              "correctAnswer": "Guardar reposo y beber agua",
+              "correctAnswer": "Rest in bed and drink water",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "La recomendación prescribe expresamente reposo y abundante hidratación."
+              "explanation": "The doctor says 'Guarda reposo en cama durante tres días y bebe mucha agua' = Stay in bed for three days and drink lots of water."
             }
           ]
         },
@@ -9672,7 +9672,7 @@
             {
               "id": "es-u7-l2-q1",
               "type": "multiple_choice",
-              "prompt": "¿Cuál es la forma del imperativo afirmativo del verbo 'beber' para 'tú'?",
+              "prompt": "What is the 'tú' command form of 'beber' (to drink)?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -9686,31 +9686,31 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "El imperativo afirmativo regular de 'tú' coincide con la 3ª persona del singular del presente de indicativo: 'tú bebe'."
+              "explanation": "'¡Bebe!' = Drink! The regular tú command looks like the él/ella present form: bebe, habla, escribe."
             },
             {
               "id": "es-u7-l2-q2",
               "type": "multiple_choice",
-              "prompt": "¿Cómo se forma el imperativo afirmativo regular para 'vosotros'?",
+              "prompt": "How do you make a regular command for 'vosotros'?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "Cambiando la -r final del infinitivo por una -d (hablar -> hablad)",
-                "Añadiendo -en al infinitivo",
-                "Igual que el presente de subjuntivo",
-                "Quitando la primera vocal"
+                "Change the final -r of the infinitive to -d (hablar → hablad)",
+                "Add -en to the infinitive",
+                "Use the present subjunctive",
+                "Drop the first vowel"
               ],
-              "correctAnswer": "Cambiando la -r final del infinitivo por una -d (hablar -> hablad)",
+              "correctAnswer": "Change the final -r of the infinitive to -d (hablar → hablad)",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "La regla de oro del imperativo de 'vosotros' es sustituir la -r del infinitivo por -d: comer -> comed; vivir -> vivid."
+              "explanation": "For vosotros (you all, in Spain) swap -r for -d: comer → comed, vivir → vivid."
             },
             {
               "id": "es-u7-l2-q3",
               "type": "scramble",
-              "prompt": "Ordena las palabras para dar un consejo médico con imperativo:",
+              "prompt": "Put the words in order to give medical advice:",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -9733,12 +9733,12 @@
                 "horas."
               ],
               "pairs": [],
-              "explanation": "Imperativo 'Toma' + objeto directo + pauta temporal."
+              "explanation": "'Toma este medicamento cada ocho horas.' = Take this medicine every eight hours. 'Toma' is the tú command of 'tomar'."
             },
             {
               "id": "es-u7-l2-q4",
               "type": "multiple_choice",
-              "prompt": "¿Cuál es el imperativo afirmativo irregular de 'hacer' para 'tú'?",
+              "prompt": "What is the irregular 'tú' command of 'hacer' (to do/make)?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -9752,12 +9752,12 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "El imperativo de 'tú' para el verbo hacer es irregular monosílabo: 'haz'."
+              "explanation": "'¡Haz!' = Do! / Make! 'Haz los deberes' = Do your homework."
             },
             {
               "id": "es-u7-l2-q5",
               "type": "matching",
-              "prompt": "Empareja los imperativos irregulares para 'tú':",
+              "prompt": "Match each verb with its irregular 'tú' command:",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -9783,12 +9783,12 @@
                   "english": "Ven"
                 }
               ],
-              "explanation": ""
+              "explanation": "poner → pon (put), salir → sal (go out), tener → ten (have), venir → ven (come)."
             },
             {
               "id": "es-u7-l2-q6",
               "type": "fill_blank",
-              "prompt": "",
+              "prompt": "Choose the word that completes the sentence.",
               "phrase": "",
               "sentence": "Para estar en forma, ___ deporte regularmente.",
               "missingWord": "haz",
@@ -9802,31 +9802,31 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "Imperativo afirmativo informal 'haz'."
+              "explanation": "'Para estar en forma, haz deporte' = To stay fit, do sport. 'Haz' is the irregular tú command of 'hacer'."
             },
             {
               "id": "es-u7-l2-q7",
               "type": "multiple_choice",
-              "prompt": "En el imperativo con pronombres reflexivos o de objeto, ¿dónde se colocan los pronombres?",
+              "prompt": "In a positive command, where do pronouns like 'te' or 'lo' go?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "Unidos al final del verbo en una sola palabra (enclíticos: 'lávate')",
-                "Antes del verbo siempre ('te lava')",
-                "En medio del verbo",
-                "No se pueden usar pronombres con imperativo"
+                "Joined to the end of the verb ('lávate')",
+                "Always before the verb ('te lava')",
+                "In the middle of the verb",
+                "You can't use pronouns with commands"
               ],
-              "correctAnswer": "Unidos al final del verbo en una sola palabra (enclíticos: 'lávate')",
+              "correctAnswer": "Joined to the end of the verb ('lávate')",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "En imperativo afirmativo los pronombres se posponen obligatoriamente unidos al verbo: lávate, cómetelo, escúchame."
+              "explanation": "In positive commands the pronoun is attached: lávate (wash yourself), cómelo (eat it), escúchame (listen to me). An accent is often added to keep the stress."
             },
             {
               "id": "es-u7-l2-q8",
               "type": "fill_blank",
-              "prompt": "",
+              "prompt": "Choose the word that completes the sentence.",
               "phrase": "",
               "sentence": "Hijos, ___ las manos antes de comer.",
               "missingWord": "lavaos",
@@ -9840,12 +9840,12 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "Al añadir 'os' a la forma 'lavad' de vosotros, se elide la 'd': lavad + os = 'lavaos'. (En Hispanoamérica, con 'ustedes', se diría 'lávense'.)"
+              "explanation": "'Lavad' + 'os' drops the d: 'lavaos las manos' = wash your hands (vosotros). In Latin America, with 'ustedes', you'd say 'lávense las manos'."
             },
             {
               "id": "es-u7-l2-q9",
               "type": "multiple_choice",
-              "prompt": "¿Cuál es el imperativo de 'ir' para 'tú'?",
+              "prompt": "What is the 'tú' command of 'ir' (to go)?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -9859,12 +9859,12 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "El imperativo afirmativo simple del verbo 'ir' para tú es 've' (o 'vete' en su forma reflexiva irse)."
+              "explanation": "'¡Ve!' = Go! You'll also hear '¡Vete!' (go away), from 'irse'."
             },
             {
               "id": "es-u7-l2-q10",
               "type": "multiple_choice",
-              "prompt": "¿Cuál es el imperativo de 'decir' para 'tú'?",
+              "prompt": "What is the 'tú' command of 'decir' (to say/tell)?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -9878,7 +9878,7 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "El imperativo irregular de 'decir' para 'tú' es 'di' ('Dime la verdad')."
+              "explanation": "'¡Di!' = Say! / Tell! 'Dime la verdad' = Tell me the truth."
             }
           ]
         }
@@ -9902,7 +9902,7 @@
             {
               "id": "es-u8-l1-q1",
               "type": "multiple_choice",
-              "prompt": "¿Cuáles son los pronombres de Objeto Directo (OD) de tercera persona?",
+              "prompt": "Which pronouns mean 'it' or 'them' when they are the direct object?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -9916,12 +9916,12 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "Los pronombres de complemento directo en 3ª persona concuerdan en género y número: lo (masc. sing.), la (fem. sing.), los (masc. pl.), las (fem. pl.)."
+              "explanation": "lo (masculine), la (feminine), los, las (plural): '¿El libro? Lo leo.' = The book? I'm reading it."
             },
             {
               "id": "es-u8-l1-q2",
               "type": "fill_blank",
-              "prompt": "",
+              "prompt": "Choose the word that completes the sentence.",
               "phrase": "",
               "sentence": "¿Has comprado la camisa nueva? Sí, ya ___ he comprado.",
               "missingWord": "la",
@@ -9935,12 +9935,12 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'La camisa' es femenino singular, sustituido por el pronombre 'la'."
+              "explanation": "'La camisa' is feminine singular, so 'it' is 'la': 'Sí, ya la he comprado' = Yes, I've already bought it."
             },
             {
               "id": "es-u8-l1-q3",
               "type": "multiple_choice",
-              "prompt": "¿Cuáles son los pronombres de Objeto Indirecto (OI) de tercera persona?",
+              "prompt": "Which pronouns mean 'to him/her/them' (indirect object)?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -9954,12 +9954,12 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "El objeto indirecto de tercera persona es 'le' (singular) y 'les' (plural), invariables en cuanto al género."
+              "explanation": "'Le' (to him/her/you) and 'les' (to them). They are the same for masculine and feminine: 'Le doy el libro' = I give him/her the book."
             },
             {
               "id": "es-u8-l1-q4",
               "type": "fill_blank",
-              "prompt": "",
+              "prompt": "Choose the word that completes the sentence.",
               "phrase": "",
               "sentence": "¿Escribiste a tus abuelos? Sí, ___ escribí una carta ayer.",
               "missingWord": "les",
@@ -9973,12 +9973,12 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'A tus abuelos' es destinatario (objeto indirecto plural) -> 'les'."
+              "explanation": "'A tus abuelos' (to your grandparents) is plural, so 'to them' = 'les': 'les escribí una carta' = I wrote them a letter."
             },
             {
               "id": "es-u8-l1-q5",
               "type": "matching",
-              "prompt": "Empareja la frase con su equivalente con pronombre de OD:",
+              "prompt": "Match each sentence with its pronoun version:",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -10004,12 +10004,12 @@
                   "english": "La bebo"
                 }
               ],
-              "explanation": ""
+              "explanation": "Compro el pan → Lo compro (I buy it). Veo las películas → Las veo (I watch them). Leo el libro → Lo leo. Bebo la limonada → La bebo."
             },
             {
               "id": "es-u8-l1-q6",
               "type": "multiple_choice",
-              "prompt": "Cuando coinciden dos pronombres de 3ª persona (le/les + lo/la/los/las), ¿en qué se transforma 'le/les'?",
+              "prompt": "When 'le/les' comes before 'lo/la/los/las', what does 'le/les' become?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -10023,12 +10023,12 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "Por eufonía, 'le lo' o 'les la' se transforman en 'se lo' o 'se la' ('Se lo dije')."
+              "explanation": "'Le lo' is never used; it becomes 'se lo': 'Se lo dije' = I told him/her."
             },
             {
               "id": "es-u8-l1-q7",
               "type": "scramble",
-              "prompt": "Ordena los pronombres y el verbo para decir 'I give it to him':",
+              "prompt": "Put the words in order to say 'I'll give it to him right now':",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -10051,31 +10051,31 @@
                 "mismo."
               ],
               "pairs": [],
-              "explanation": "Orden de pronombres: OI transformado ('se') + OD ('lo') + verbo ('doy')."
+              "explanation": "'Yo se lo doy ahora mismo.' Order: se (to him) + lo (it) + verb."
             },
             {
               "id": "es-u8-l1-q8",
               "type": "multiple_choice",
-              "prompt": "Con verbos conjugados que llevan un infinitivo (perífrasis como 'querer comprar'), ¿dónde se pueden colocar los pronombres?",
+              "prompt": "With a verb plus an infinitive (like 'quiero comprar'), where can the pronoun go?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "Antes del verbo conjugado O unidos al final del infinitivo",
-                "Únicamente antes del verbo conjugado",
-                "Únicamente después del infinitivo",
-                "Entre el verbo y el infinitivo"
+                "Before the first verb OR attached to the infinitive",
+                "Only before the first verb",
+                "Only after the infinitive",
+                "Between the two verbs"
               ],
-              "correctAnswer": "Antes del verbo conjugado O unidos al final del infinitivo",
+              "correctAnswer": "Before the first verb OR attached to the infinitive",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "Hay doble posibilidad: 'Lo quiero comprar' o 'Quiero comprarlo'. Ambas son 100% correctas."
+              "explanation": "Both are correct: 'Lo quiero comprar' and 'Quiero comprarlo' = I want to buy it."
             },
             {
               "id": "es-u8-l1-q9",
               "type": "fill_blank",
-              "prompt": "",
+              "prompt": "Choose the word that completes the sentence.",
               "phrase": "",
               "sentence": "¿Le diste el regalo a María? Sí, ___ lo di esta mañana.",
               "missingWord": "se",
@@ -10089,12 +10089,12 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "Al confluir con 'lo', el pronombre de indirecto 'le' se convierte en 'se'."
+              "explanation": "'Le' + 'lo' becomes 'se lo': 'Sí, se lo di esta mañana' = Yes, I gave it to her this morning."
             },
             {
               "id": "es-u8-l1-q10",
               "type": "multiple_choice",
-              "prompt": "Identifica la frase gramaticalmente INCORRECTA:",
+              "prompt": "Which sentence is grammatically WRONG?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -10108,7 +10108,7 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'Le lo' es agramatical en español; la cacofonía exige 'se lo'."
+              "explanation": "'Le lo dije ayer' is wrong: 'le' + 'lo' must become 'se lo' ('Se lo dije ayer')."
             }
           ]
         },
@@ -10121,26 +10121,26 @@
             {
               "id": "es-u8-l2-q1",
               "type": "multiple_choice",
-              "prompt": "En una tienda de ropa, ¿cómo preguntas al dependiente por tu tamaño adecuado?",
+              "prompt": "In a clothes shop, how do you ask if they have your size?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [
                 "¿Tiene este pantalón en la talla 40?",
-                "¿Cuánto pesa este abrigo?",
-                "¿A qué hora cierra el tren?",
-                "¿Dónde está la autopista?"
+                "¿Tiene este pantalón en el número 40?",
+                "¿Cuánto cuesta este pantalón?",
+                "¿Puedo pagar con tarjeta?"
               ],
               "correctAnswer": "¿Tiene este pantalón en la talla 40?",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "Para la ropa se pregunta por la 'talla' (para calzado, 'número')."
+              "explanation": "For clothes, size is 'la talla'. For shoes it's 'el número'. The other questions ask about price and paying."
             },
             {
               "id": "es-u8-l2-q2",
               "type": "fill_blank",
-              "prompt": "",
+              "prompt": "Choose the word that completes the sentence.",
               "phrase": "",
               "sentence": "¿Dónde están los ___ para probarme esta chaqueta?",
               "missingWord": "probadores",
@@ -10154,12 +10154,12 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "El espacio para probarse prendas en una tienda de ropa son los 'probadores'."
+              "explanation": "'Los probadores' = the fitting rooms. 'Probarse' = to try on: '¿Puedo probármelo?' = Can I try it on?"
             },
             {
               "id": "es-u8-l2-q3",
               "type": "matching",
-              "prompt": "Empareja el vocabulario de hostelería con su descripción:",
+              "prompt": "Match the hotel words with their English meaning:",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -10170,27 +10170,27 @@
               "pairs": [
                 {
                   "native": "Habitación individual",
-                  "english": "Para un solo huésped"
+                  "english": "Single room"
                 },
                 {
                   "native": "Media pensión",
-                  "english": "Alojamiento, desayuno y una comida"
+                  "english": "Half board"
                 },
                 {
                   "native": "Pensión completa",
-                  "english": "Desayuno, almuerzo y cena incluidos"
+                  "english": "Full board"
                 },
                 {
                   "native": "Dejar la habitación",
-                  "english": "Salida formal del hotel"
+                  "english": "To check out"
                 }
               ],
-              "explanation": ""
+              "explanation": "Half board = breakfast and one other meal; full board = all three meals."
             },
             {
               "id": "es-u8-l2-q4",
               "type": "scramble",
-              "prompt": "Ordena las palabras para solicitar la cuenta en un restaurante:",
+              "prompt": "Put the words in order to ask for the bill in a restaurant:",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -10215,50 +10215,50 @@
                 "favor?"
               ],
               "pairs": [],
-              "explanation": "Fórmula cortés estándar en restaurantes hispanohablantes."
+              "explanation": "'Camarero, ¿nos trae la cuenta, por favor?' = Waiter, could you bring us the bill, please?"
             },
             {
               "id": "es-u8-l2-q5",
               "type": "audio_listen",
-              "prompt": "Escucha el diálogo en la recepción del hotel y selecciona el tipo de habitación solicitada:",
+              "prompt": "Listen at the hotel reception. What kind of room did the guest book?",
               "phrase": "Buenas tardes, tenemos una reserva para una habitación doble con vistas al mar.",
               "sentence": "",
               "missingWord": "",
               "options": [
-                "Habitación doble con vistas al mar",
-                "Habitación individual interior",
-                "Suite presidencial con jardín",
-                "Cama supletoria en el pasillo"
+                "A double room with a sea view",
+                "A single room with a sea view",
+                "A double room facing the courtyard",
+                "A twin room with a balcony"
               ],
-              "correctAnswer": "Habitación doble con vistas al mar",
+              "correctAnswer": "A double room with a sea view",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "El cliente especifica claramente 'habitación doble con vistas al mar'."
+              "explanation": "The guest says 'una habitación doble con vistas al mar' = a double room with a sea view."
             },
             {
               "id": "es-u8-l2-q6",
               "type": "multiple_choice",
-              "prompt": "¿Cómo se llama el período comercial en el que las tiendas ofrecen descuentos de precio significativos?",
+              "prompt": "What do you call the season when shops cut their prices?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [
                 "Las rebajas",
                 "Las propinas",
-                "Las fianzas",
-                "Las subastas"
+                "Las ofertas de trabajo",
+                "Las facturas"
               ],
               "correctAnswer": "Las rebajas",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "'Las rebajas' (sales / discounts) ocurren habitualmente en enero e invierno o en verano."
+              "explanation": "'Las rebajas' = the sales, usually in January and July in Spain. 'Propinas' are tips, 'facturas' are invoices."
             },
             {
               "id": "es-u8-l2-q7",
               "type": "matching",
-              "prompt": "Empareja las formas de pago con su expresión cotidiana:",
+              "prompt": "Match each way of paying with its Spanish expression:",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -10268,28 +10268,28 @@
               "correctTokens": [],
               "pairs": [
                 {
-                  "native": "Con billetes y monedas",
+                  "native": "With notes and coins",
                   "english": "Pagar en efectivo"
                 },
                 {
-                  "native": "Con plástico / TPV",
+                  "native": "With a bank card",
                   "english": "Pagar con tarjeta"
                 },
                 {
-                  "native": "En cuotas mensuales",
+                  "native": "In monthly payments",
                   "english": "Pagar a plazos"
                 },
                 {
-                  "native": "Dinero extra al camarero",
+                  "native": "Extra money for the waiter",
                   "english": "Dejar propina"
                 }
               ],
-              "explanation": ""
+              "explanation": "'¿Efectivo o tarjeta?' = Cash or card? is one of the most common questions at a till."
             },
             {
               "id": "es-u8-l2-q8",
               "type": "scramble",
-              "prompt": "Ordena las palabras para preguntar por el precio de una prenda:",
+              "prompt": "Put the words in order to ask how much something costs:",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
@@ -10310,12 +10310,12 @@
                 "negros?"
               ],
               "pairs": [],
-              "explanation": "Fórmula de precio con sujeto plural: ¿Cuánto cuestan + sustantivo plural?"
+              "explanation": "'¿Cuánto cuestan estos zapatos negros?' = How much are these black shoes? Plural things take 'cuestan'."
             },
             {
               "id": "es-u8-l2-q9",
               "type": "fill_blank",
-              "prompt": "",
+              "prompt": "Choose the word that completes the sentence.",
               "phrase": "",
               "sentence": "Esta falda me queda muy estrecha; necesito una talla más ___.",
               "missingWord": "grande",
@@ -10329,26 +10329,26 @@
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "Si queda estrecha, se necesita una talla mayor o 'más grande'."
+              "explanation": "'Me queda muy estrecha' = it's too tight on me, so you need a bigger size: 'una talla más grande'."
             },
             {
               "id": "es-u8-l2-q10",
               "type": "multiple_choice",
-              "prompt": "¿Cuál es la respuesta del camarero al preguntar '¿Qué nos recomienda de primero?'?",
+              "prompt": "In a restaurant you ask '¿Qué nos recomienda de primero?' (What do you recommend as a starter?). What does the waiter say?",
               "phrase": "",
               "sentence": "",
               "missingWord": "",
               "options": [
                 "Les recomiendo la sopa de marisco de la casa.",
-                "Cobramos con datáfono.",
-                "La habitación tiene llave.",
-                "Son las tres de la tarde."
+                "Les recomiendo el flan de postre.",
+                "Aquí tienen la cuenta.",
+                "Lo siento, la cocina está cerrada."
               ],
               "correctAnswer": "Les recomiendo la sopa de marisco de la casa.",
               "tokens": [],
               "correctTokens": [],
               "pairs": [],
-              "explanation": "Respuesta culinaria adecuada recomendando un plato del menú."
+              "explanation": "'Les recomiendo la sopa de marisco' = I recommend the house seafood soup. 'De primero' means the first course, so a dessert ('de postre') doesn't answer the question."
             }
           ]
         }
@@ -10466,7 +10466,7 @@
                   "english": "Acciones conectadas con el presente (hoy, esta semana)"
                 }
               ],
-              "explanation": ""
+              "explanation": "En un relato, el indefinido hace avanzar la acción ('llegó'), el imperfecto pinta el fondo ('llovía'), el pluscuamperfecto marca lo anterior ('ya había salido') y el perfecto compuesto conecta con el presente ('hoy he trabajado')."
             },
             {
               "id": "es-u9-l1-q5",
@@ -10516,7 +10516,7 @@
                   "english": "Muerto"
                 }
               ],
-              "explanation": ""
+              "explanation": "Estos participios son irregulares y hay que memorizarlos: abrir → abierto, romper → roto, volver → vuelto, morir → muerto. Nunca *abrido, *rompido, *volvido ni *morido."
             },
             {
               "id": "es-u9-l1-q7",
@@ -10703,7 +10703,7 @@
                   "english": "Inmediata anterioridad"
                 }
               ],
-              "explanation": ""
+              "explanation": "'Ya' indica que algo había ocurrido antes ('ya había comido'); 'todavía no', que aún estaba pendiente; 'al cabo de', el paso de un tiempo después ('al cabo de dos años'); 'poco antes de', algo inmediatamente anterior."
             },
             {
               "id": "es-u9-l2-q5",
@@ -10714,9 +10714,9 @@
               "missingWord": "",
               "options": [
                 "'Ya lo sabía' expresa conocimiento continuo previo; 'Lo supe ayer' el momento exacto en que me enteré",
+                "'Ya lo sabía' indica el momento exacto en que me enteré; 'Lo supe ayer' un conocimiento previo",
                 "Ambas significan exactamente lo mismo",
-                "'Ya lo sabía' es una orden",
-                "'Lo supe ayer' se refiere al futuro"
+                "'Lo supe ayer' expresa una costumbre del pasado"
               ],
               "correctAnswer": "'Ya lo sabía' expresa conocimiento continuo previo; 'Lo supe ayer' el momento exacto en que me enteré",
               "tokens": [],
@@ -10823,7 +10823,7 @@
                   "english": "Ser galardonado"
                 }
               ],
-              "explanation": ""
+              "explanation": "Vocabulario biográfico: graduarse o licenciarse (terminar la carrera), jubilarse (dejar de trabajar por edad), fundar o emprender (crear un negocio), ser galardonado (recibir un premio)."
             },
             {
               "id": "es-u9-l2-q10",
@@ -10960,7 +10960,7 @@
                   "english": "Subjuntivo (falsedad o duda)"
                 }
               ],
-              "explanation": ""
+              "explanation": "Las expresiones de opinión o certeza en afirmativo van con indicativo ('Pienso que es verdad'). Al negarlas, expresan duda y piden subjuntivo ('No pienso que sea verdad')."
             },
             {
               "id": "es-u10-l1-q5",
@@ -11029,7 +11029,7 @@
                   "english": "haya"
                 }
               ],
-              "explanation": ""
+              "explanation": "Ser, ir, saber y haber no forman el subjuntivo a partir de la 1ª persona del presente: sea, vaya, sepa, haya. Ej.: 'Espero que haya suerte'."
             },
             {
               "id": "es-u10-l1-q8",
@@ -11169,9 +11169,9 @@
               "missingWord": "",
               "options": [
                 "Está totalmente a favor del impacto positivo",
-                "Rechaza el uso de pantallas en clase",
-                "Niega que la tecnología exista",
-                "Prefiere no opinar"
+                "Está a favor, pero con serias reservas",
+                "Considera que el impacto ha sido negativo",
+                "Cree que todavía es pronto para valorarlo"
               ],
               "correctAnswer": "Está totalmente a favor del impacto positivo",
               "tokens": [],
@@ -11227,7 +11227,7 @@
                   "english": "Confirmar una afirmación previa"
                 }
               ],
-              "explanation": ""
+              "explanation": "'Por un lado… por otro' presenta dos puntos de vista; 'asimismo' añade un argumento; 'en efecto' confirma lo dicho; 'en conclusión' cierra el texto."
             },
             {
               "id": "es-u10-l2-q6",
@@ -11358,7 +11358,7 @@
                   "english": "Baja probabilidad (subjuntivo)"
                 }
               ],
-              "explanation": ""
+              "explanation": "Las expresiones de certeza ('estoy convencido de que', 'es evidente que') van con indicativo. Las de duda o baja probabilidad ('no estoy seguro de que', 'es poco probable que') exigen subjuntivo."
             }
           ]
         }
@@ -11522,7 +11522,7 @@
                   "english": "Pedir con vehemencia o súplica"
                 }
               ],
-              "explanation": ""
+              "explanation": "Prohibir (no dejar), recomendar (aconsejar), permitir (dejar) y rogar (pedir con insistencia) son verbos de influencia: con sujetos distintos llevan 'que' + subjuntivo ('Te ruego que vengas')."
             },
             {
               "id": "es-u11-l1-q8",
@@ -11591,7 +11591,7 @@
                   "english": "Enfado / Irritación (+ subjuntivo)"
                 }
               ],
-              "explanation": ""
+              "explanation": "Los verbos de sentimiento llevan subjuntivo cuando el sujeto cambia: 'Me alegro de que estés aquí', 'Siento que no puedas venir', 'Me da miedo que se pierda', 'Me molesta que grites'."
             }
           ]
         },
@@ -11766,7 +11766,7 @@
                   "english": "Mi más sentido pésame"
                 }
               ],
-              "explanation": ""
+              "explanation": "Fórmulas sociales: '¡Buen viaje!' al despedir a un viajero, '¡Que aproveche!' antes de comer, '¡Enhorabuena!' o '¡Felicidades!' en una boda, 'Mi más sentido pésame' ante un fallecimiento."
             },
             {
               "id": "es-u11-l2-q8",
@@ -11807,9 +11807,9 @@
               "missingWord": "",
               "options": [
                 "Extrañeza o asombro ante una situación inesperada",
-                "Una orden militar estricta",
-                "Una certeza del pasado",
-                "Un plan de compras para mañana"
+                "Alegría por una buena noticia",
+                "Indiferencia ante el retraso",
+                "Seguridad de que el paquete ya ha llegado"
               ],
               "correctAnswer": "Extrañeza o asombro ante una situación inesperada",
               "tokens": [],
@@ -11942,7 +11942,7 @@
                   "english": "dir- (diría)"
                 }
               ],
-              "explanation": ""
+              "explanation": "Futuro y condicional comparten raíz irregular: tener → tendr- (tendré, tendría), poner → pondr-, hacer → har-, decir → dir-. Las terminaciones son las regulares."
             },
             {
               "id": "es-u12-l1-q4",
@@ -12026,8 +12026,8 @@
               "options": [
                 "Probabilidad o aproximación en el pasado",
                 "Una condición irrealizable",
-                "Un mandato futuro",
-                "Un saludo protocolario"
+                "Una petición cortés",
+                "Un deseo referido al futuro"
               ],
               "correctAnswer": "Probabilidad o aproximación en el pasado",
               "tokens": [],
@@ -12064,7 +12064,7 @@
                   "english": "Expresión de deseo"
                 }
               ],
-              "explanation": ""
+              "explanation": "El condicional sirve para pedir con cortesía ('¿Me pasaría la sal?'), aconsejar ('Deberías…'), suponer sobre el pasado ('Tendría unos 40 años' = probablemente tenía) y expresar deseos ('Me encantaría…')."
             },
             {
               "id": "es-u12-l1-q9",
@@ -12247,7 +12247,7 @@
                   "english": "Salir"
                 }
               ],
-              "explanation": ""
+              "explanation": "Raíces irregulares de futuro y condicional: valer → valdr-, caber → cabr-, haber → habr-, salir → saldr-. Ej.: 'No cabría otra solución'."
             },
             {
               "id": "es-u12-l2-q7",
@@ -12288,9 +12288,9 @@
               "missingWord": "",
               "options": [
                 "Preferiría tomar un café solo, si es posible.",
-                "Prefiero ayer.",
-                "No he tomado nada el siglo pasado.",
-                "Tome usted café."
+                "Preferiré tomar un café solo, si es posible.",
+                "Prefería tomar un café solo, si es posible.",
+                "Prefiera tomar un café solo, si es posible."
               ],
               "correctAnswer": "Preferiría tomar un café solo, si es posible.",
               "tokens": [],
@@ -12560,7 +12560,7 @@
                   "english": "Estrategias de marca, publicidad y posicionamiento"
                 }
               ],
-              "explanation": ""
+              "explanation": "Recursos Humanos se ocupa del personal y las nóminas; I+D (Investigación y Desarrollo), de la innovación; Finanzas, del dinero y los presupuestos; Marketing, de la marca y la publicidad."
             },
             {
               "id": "es-u13-l1-q10",
@@ -12591,7 +12591,7 @@
                   "english": "Documento oficial del salario devengado"
                 }
               ],
-              "explanation": ""
+              "explanation": "Un puesto vacante está libre; la indemnización compensa el fin de un contrato; el período de prueba es la fase inicial antes de hacerte fijo; la nómina es el documento del sueldo mensual."
             }
           ]
         },
@@ -12630,7 +12630,7 @@
                   "english": "Imperfecto de Subjuntivo"
                 }
               ],
-              "explanation": ""
+              "explanation": "En estilo indirecto con verbo introductor en pasado, los tiempos retroceden: 'tengo' → 'tenía', 'tuve' → 'había tenido', 'tendré' → 'tendría', 'que venga' → 'que viniera'."
             },
             {
               "id": "es-u13-l2-q2",
@@ -12771,7 +12771,7 @@
                   "english": "Menos horas que la jornada completa estándar"
                 }
               ],
-              "explanation": ""
+              "explanation": "Un contrato indefinido no tiene fecha de fin; uno temporal dura un tiempo fijado; el de prácticas es para recién titulados; la jornada parcial tiene menos horas que la completa."
             },
             {
               "id": "es-u13-l2-q8",
@@ -12834,7 +12834,7 @@
               "options": [
                 "Quedo a su entera disposición para cualquier aclaración. Atentamente,",
                 "Un abrazo y nos vemos el lunes,",
-                "Chao bacano,",
+                "Quedo a tu disposición para lo que necesites. Besos,",
                 "Hasta la próxima vez,"
               ],
               "correctAnswer": "Quedo a su entera disposición para cualquier aclaración. Atentamente,",
@@ -12948,7 +12948,7 @@
                   "english": "Supiera / Supiese"
                 }
               ],
-              "explanation": ""
+              "explanation": "El imperfecto de subjuntivo se forma desde la 3ª persona plural del indefinido sin '-ron': tuvieron → tuviera/tuviese, fueron → fuera/fuese, pusieron → pusiera/pusiese, supieron → supiera/supiese."
             },
             {
               "id": "es-u14-l1-q5",
@@ -13135,7 +13135,7 @@
                   "english": "Narración cronológica valorativa de un acontecimiento"
                 }
               ],
-              "explanation": ""
+              "explanation": "El editorial expresa la postura del periódico (sin firma); la columna, la opinión firmada de un autor; el reportaje investiga a fondo; la crónica narra y valora un hecho en orden cronológico."
             },
             {
               "id": "es-u14-l2-q3",
@@ -13219,7 +13219,7 @@
                   "english": "División extrema de la opinión pública en bandos"
                 }
               ],
-              "explanation": ""
+              "explanation": "Una cámara de eco solo refuerza opiniones afines; el sesgo de confirmación nos hace aceptar lo que coincide con lo que ya pensamos; la polarización divide a la sociedad en bandos."
             },
             {
               "id": "es-u14-l2-q6",
@@ -13283,9 +13283,9 @@
               "missingWord": "",
               "options": [
                 "Asumir la responsabilidad públicamente ante un problema",
-                "Operarse estéticamente el rostro",
                 "Esconderse de los periodistas",
-                "Pintar un retrato al óleo"
+                "Echar la culpa a otras personas",
+                "Cambiar de opinión en público"
               ],
               "correctAnswer": "Asumir la responsabilidad públicamente ante un problema",
               "tokens": [],
@@ -13322,7 +13322,7 @@
                   "english": "Última hora antes de imprimir o emitir"
                 }
               ],
-              "explanation": ""
+              "explanation": "'Según fuentes oficiales' cita a portavoces autorizados; 'bajo anonimato', a alguien que no quiere ser identificado; 'en exclusiva', una información que solo tiene ese medio; 'al cierre de edición', lo último antes de publicar."
             },
             {
               "id": "es-u14-l2-q10",
@@ -13461,7 +13461,7 @@
                   "english": "Destinatario final (para)"
                 }
               ],
-              "explanation": ""
+              "explanation": "'Por' indica el autor ('escrito por Cervantes') y el lugar por donde se pasa ('pasear por el museo'); 'para', la fecha límite ('para el viernes') y el destinatario ('un poema para su musa')."
             },
             {
               "id": "es-u15-l1-q5",
@@ -13492,8 +13492,8 @@
               "options": [
                 "Acción pendiente o inacabada que aún falta por realizar",
                 "Acción ya finalizada con éxito",
-                "Deseo de viajar",
-                "Una prohibición legal"
+                "Acción que se repite habitualmente",
+                "Acción realizada por otra persona"
               ],
               "correctAnswer": "Acción pendiente o inacabada que aún falta por realizar",
               "tokens": [],
@@ -13530,7 +13530,7 @@
                   "english": "Añadido que empeora la situación"
                 }
               ],
-              "explanation": ""
+              "explanation": "'Estar para + infinitivo' = estar a punto de; 'estar por + infinitivo' = tener ganas de o estar casi decidido; 'por si acaso' = como precaución; 'para colmo' = y, encima, algo peor."
             },
             {
               "id": "es-u15-l1-q8",
@@ -13679,7 +13679,7 @@
                   "english": "Realismo y naturalismo decimonónico"
                 }
               ],
-              "explanation": ""
+              "explanation": "Cervantes pertenece al Siglo de Oro; García Márquez, al realismo mágico y el Boom; García Lorca, a la Generación del 27; Pérez Galdós, al realismo del siglo XIX."
             },
             {
               "id": "es-u15-l2-q4",
@@ -13726,7 +13726,7 @@
                 "Elogia la maestría técnica del claroscuro y la atmósfera",
                 "Critica la falta de color y luz en el cuadro",
                 "Opina que la obra carece de técnica",
-                "Recomienda quemar el cuadro"
+                "Considera que la atmósfera resulta fría y distante"
               ],
               "correctAnswer": "Elogia la maestría técnica del claroscuro y la atmósfera",
               "tokens": [],
@@ -13816,7 +13816,7 @@
                   "english": "Contraste polar antagónico"
                 }
               ],
-              "explanation": ""
+              "explanation": "'A pesar de que' es el conector concesivo más común; 'pese a' es más formal; 'no obstante' equivale a 'sin embargo'; 'por el contrario' presenta la idea opuesta."
             },
             {
               "id": "es-u15-l2-q9",
@@ -13862,8 +13862,8 @@
               "options": [
                 "Descubrir el sentido implícito o subyacente que no está escrito explícitamente",
                 "Leer saltándose una línea de cada dos",
-                "Corregir erratas tipográficas en imprenta",
-                "Memorizar una poesía de memoria"
+                "Leer solo el resumen de la obra",
+                "Interpretar el texto de forma literal"
               ],
               "correctAnswer": "Descubrir el sentido implícito o subyacente que no está escrito explícitamente",
               "tokens": [],
@@ -13967,9 +13967,9 @@
               "missingWord": "",
               "options": [
                 "Una condición irreal en el pasado: la persona no fue a la conferencia y por tanto no aprendió",
-                "Una orden que debe cumplirse mañana",
-                "Un hecho real que está ocurriendo hoy",
-                "Una certeza científica inmutable"
+                "Una condición posible en el futuro",
+                "Una condición poco probable en el presente",
+                "Un hecho real que está ocurriendo hoy"
               ],
               "correctAnswer": "Una condición irreal en el pasado: la persona no fue a la conferencia y por tanto no aprendió",
               "tokens": [],
@@ -14025,7 +14025,7 @@
                   "english": "...ahora hablarías dos lenguas"
                 }
               ],
-              "explanation": ""
+              "explanation": "Condición real: 'Si estudias, aprobarás'. Improbable o irreal en el presente: 'Si estudiaras, aprobarías'. Irreal en el pasado: 'Si hubieras estudiado, habrías aprobado'. Mixta: pasado irreal con efecto en el presente ('…ahora hablarías dos lenguas')."
             },
             {
               "id": "es-u16-l1-q7",
@@ -14038,7 +14038,7 @@
                 "Hipótesis o conjetura explicativa referida a un hecho pasado",
                 "Una confirmación documentada",
                 "Una promesa futura",
-                "Un mandato imperativo"
+                "Una acción habitual en el pasado"
               ],
               "correctAnswer": "Hipótesis o conjetura explicativa referida a un hecho pasado",
               "tokens": [],
@@ -14153,7 +14153,7 @@
                   "english": "Modelo de reciclaje, reutilización y residuo cero"
                 }
               ],
-              "explanation": ""
+              "explanation": "La huella de carbono mide los gases emitidos; las fuentes limpias son la energía solar, eólica, etc.; la biodiversidad es la variedad de especies; la economía circular reutiliza y recicla para no generar residuos."
             },
             {
               "id": "es-u16-l2-q2",
@@ -14198,9 +14198,9 @@
               "missingWord": "",
               "options": [
                 "Emisiones netas cero para el año 2050",
-                "Aumentar el uso de centrales de carbón",
-                "Suspender los acuerdos medioambientales",
-                "Trasladar las industrias a zonas protegidas"
+                "Emisiones netas cero para el año 2030",
+                "Reducir las emisiones a la mitad para 2050",
+                "Duplicar la inversión en energía nuclear"
               ],
               "correctAnswer": "Emisiones netas cero para el año 2050",
               "tokens": [],
@@ -14218,8 +14218,8 @@
               "options": [
                 "Efecto invernadero",
                 "Lluvia ácida",
-                "Falla geológica",
-                "Erosión marina"
+                "Agujero de la capa de ozono",
+                "Inversión térmica"
               ],
               "correctAnswer": "Efecto invernadero",
               "tokens": [],
@@ -14256,7 +14256,7 @@
                   "english": "Pérdida de cubierta vegetal por sequías y sobreexplotación"
                 }
               ],
-              "explanation": ""
+              "explanation": "La IA generativa trabaja con modelos de lenguaje; la descarbonización abandona los combustibles fósiles; los residuos radiactivos exigen almacenamiento seguro; la degradación del suelo se debe a sequías y sobreexplotación."
             },
             {
               "id": "es-u16-l2-q6",
@@ -14357,7 +14357,7 @@
                   "english": "Atenuar o suavizar la gravedad de un impacto"
                 }
               ],
-              "explanation": ""
+              "explanation": "Extinguirse = desaparecer para siempre; regenerarse = recuperarse de forma natural; contaminar = introducir sustancias dañinas; mitigar = reducir la gravedad de algo."
             },
             {
               "id": "es-u16-l2-q10",
@@ -14406,9 +14406,9 @@
               "missingWord": "",
               "options": [
                 "En el uso del pronombre 'vos' en lugar de 'tú' para la segunda persona singular de confianza",
-                "En hablar siempre en tono poético",
-                "En sustituir 'nosotros' por 'vosotros'",
-                "En eliminar las consonantes finales"
+                "En el uso de 'vosotros' en lugar de 'ustedes'",
+                "En el uso de 'usted' con amigos y familiares",
+                "En sustituir 'nosotros' por 'vosotros'"
               ],
               "correctAnswer": "En el uso del pronombre 'vos' en lugar de 'tú' para la segunda persona singular de confianza",
               "tokens": [],
@@ -14464,7 +14464,7 @@
                   "english": "Vos podés"
                 }
               ],
-              "explanation": ""
+              "explanation": "En el voseo rioplatense el presente lleva el acento en la terminación: vos cantás, comés, salís, podés. No hay cambio de raíz: 'podés', no 'puedes'."
             },
             {
               "id": "es-u17-l1-q4",
@@ -14525,8 +14525,8 @@
               "options": [
                 "El seseo (pronunciar 'c' ante e/i y 'z' con el sonido /s/)",
                 "El uso del pronombre vosotros",
-                "El ceceo andaluz estricto",
-                "La desaparición total de las vocales"
+                "La distinción entre los sonidos de 's' y 'z'",
+                "El ceceo andaluz estricto"
               ],
               "correctAnswer": "El seseo (pronunciar 'c' ante e/i y 'z' con el sonido /s/)",
               "tokens": [],
@@ -14583,7 +14583,7 @@
                 "La pronunciación de 'll' e 'y' con fricativa posalveolar sonora o sorda (como 'sh' o 'zh')",
                 "La eliminación completa de la letra 'y'",
                 "Pronunciar la 'r' como una 'l'",
-                "Hablar cantando ópera"
+                "Pronunciar la 's' final como una 'h' aspirada"
               ],
               "correctAnswer": "La pronunciación de 'll' e 'y' con fricativa posalveolar sonora o sorda (como 'sh' o 'zh')",
               "tokens": [],
@@ -14647,7 +14647,7 @@
                   "english": "Guagua"
                 }
               ],
-              "explanation": ""
+              "explanation": "El autobús urbano cambia de nombre según el país: autobús en España, camión en México, colectivo en Argentina y guagua en Cuba y Canarias."
             },
             {
               "id": "es-u17-l2-q2",
@@ -14727,7 +14727,7 @@
                   "english": "Plata / Lucas"
                 }
               ],
-              "explanation": ""
+              "explanation": "Palabras coloquiales para 'dinero': pasta (España), lana (México), guita (Argentina) y plata o lucas (Chile). 'Plata' se usa en casi toda Hispanoamérica."
             },
             {
               "id": "es-u17-l2-q5",
@@ -14770,9 +14770,9 @@
               "missingWord": "",
               "options": [
                 "La ASALE (Asociación de Academias de la Lengua Española)",
-                "La UNESCO únicamente",
-                "El Banco Mundial",
-                "El Parlamento Europeo"
+                "El Instituto Cervantes",
+                "La Real Academia Española en solitario",
+                "La UNESCO únicamente"
               ],
               "correctAnswer": "La ASALE (Asociación de Academias de la Lengua Española)",
               "tokens": [],
@@ -14809,7 +14809,7 @@
                   "english": "Jaguar, tapioca, maraca"
                 }
               ],
-              "explanation": ""
+              "explanation": "Muchas palabras españolas vienen de lenguas indígenas: del náhuatl (tomate, chocolate), del taíno (canoa, huracán), del quechua (cóndor, papa) y del guaraní (jaguar, tapioca)."
             },
             {
               "id": "es-u17-l2-q8",
@@ -14855,8 +14855,8 @@
               "options": [
                 "Una jerga popular originada en los barrios y orillas de Buenos Aires y Montevideo vinculada al tango",
                 "Un tipo de danza folclórica andina",
-                "Una ley constitucional de 1810",
-                "Un instrumento de viento indígena"
+                "Una jerga juvenil surgida en internet",
+                "El dialecto de las zonas rurales de la Patagonia"
               ],
               "correctAnswer": "Una jerga popular originada en los barrios y orillas de Buenos Aires y Montevideo vinculada al tango",
               "tokens": [],
@@ -14873,7 +14873,7 @@
               "missingWord": "",
               "options": [
                 "Que va de inmediato o al instante",
-                "Que va a disparar un rifle",
+                "Que irá cuando tenga tiempo",
                 "Que no tiene ganas de ir",
                 "Que llegará mañana"
               ],
@@ -15003,7 +15003,7 @@
                   "english": "Énfasis de certeza o reiteración verbal"
                 }
               ],
-              "explanation": ""
+              "explanation": "Las estructuras enfáticas destacan un elemento: el momento ('Fue en 1939 cuando…'), la causa ('Es por ese motivo por el que…'), el modo ('Fue así como…') o la certeza, repitiendo el verbo ('Llegar, llegará')."
             },
             {
               "id": "es-u18-l1-q5",
@@ -15066,8 +15066,8 @@
               "options": [
                 "Recapitular y condensar la tesis principal tras la argumentación previa",
                 "Introducir una contradicción insalvable",
-                "Iniciar un relato de ficción",
-                "Preguntar la hora al lector"
+                "Añadir un nuevo argumento a favor",
+                "Introducir un ejemplo concreto"
               ],
               "correctAnswer": "Recapitular y condensar la tesis principal tras la argumentación previa",
               "tokens": [],
@@ -15084,9 +15084,9 @@
               "missingWord": "",
               "options": [
                 "La traba principal es la hipertrofia burocrática, no el dinero en sí",
-                "Sobran científicos y falta dinero",
-                "La burocracia es la solución a todos los problemas",
-                "La ciencia carece de interés para la sociedad"
+                "El principal problema es la falta de recursos económicos",
+                "La burocracia y la falta de dinero pesan por igual",
+                "La investigación funciona bien gracias a una gestión eficaz"
               ],
               "correctAnswer": "La traba principal es la hipertrofia burocrática, no el dinero en sí",
               "tokens": [],
@@ -15122,9 +15122,9 @@
               "missingWord": "",
               "options": [
                 "Presagio o sospecha pesimista fundamentada y atenuada",
-                "Un ataque de pánico físico",
-                "Alegría incontenible",
-                "Una burla cómica"
+                "Una certeza absoluta y objetiva",
+                "Un deseo optimista",
+                "Un miedo físico intenso"
               ],
               "correctAnswer": "Presagio o sospecha pesimista fundamentada y atenuada",
               "tokens": [],
@@ -15188,7 +15188,7 @@
                   "english": "Escala progresiva de intensidad en los argumentos"
                 }
               ],
-              "explanation": ""
+              "explanation": "La interrogación retórica busca que el lector reflexione; la ironía dice lo contrario de lo que se quiere decir; la antítesis enfrenta ideas opuestas; la gradación ordena los argumentos de menor a mayor intensidad."
             },
             {
               "id": "es-u18-l2-q3",
@@ -15219,7 +15219,7 @@
                   "english": "Exigencia de máxima precisión objetiva"
                 }
               ],
-              "explanation": ""
+              "explanation": "Estos operadores matizan lo que se dice: 'hasta cierto punto' limita la afirmación, 'por así decirlo' suaviza una expresión, 'con la debida cautela' previene malentendidos y 'en rigor' exige precisión."
             },
             {
               "id": "es-u18-l2-q4",
@@ -15392,7 +15392,7 @@
                   "english": "Repetición insistente de nexos para marcar gravedad"
                 }
               ],
-              "explanation": ""
+              "explanation": "El hipérbaton altera el orden normal de la frase; el pleonasmo añade palabras redundantes ('lo vi con mis propios ojos'); el asíndeton suprime conjunciones; el polisíndeton las repite ('y… y… y')."
             }
           ]
         }
@@ -15423,8 +15423,8 @@
               "options": [
                 "La persona física o jurídica que firma y asume la autoría del documento",
                 "El secretario del tribunal",
-                "El acusado en un juicio penal",
-                "El testigo ocular ausente"
+                "El destinatario del documento",
+                "El abogado que representa a la otra parte"
               ],
               "correctAnswer": "La persona física o jurídica que firma y asume la autoría del documento",
               "tokens": [],
@@ -15497,7 +15497,7 @@
                   "english": "Principio de que la duda beneficia siempre al acusado"
                 }
               ],
-              "explanation": ""
+              "explanation": "Latinismos jurídicos: 'de facto' (en la práctica), 'de iure' (por derecho), 'habeas corpus' (derecho del detenido a ver a un juez) e 'in dubio pro reo' (en caso de duda, se favorece al acusado)."
             },
             {
               "id": "es-u19-l1-q4",
@@ -15583,8 +15583,8 @@
               "options": [
                 "Ilustrísimo Señor / Excelentísimo Señor",
                 "Vuestra Majestad",
-                "Estimado camarada",
-                "Señorito"
+                "Su Santidad",
+                "Magnífico Señor"
               ],
               "correctAnswer": "Ilustrísimo Señor / Excelentísimo Señor",
               "tokens": [],
@@ -15667,9 +15667,9 @@
               "missingWord": "",
               "options": [
                 "Distinguidos señores / Muy señores míos:",
-                "¿Qué tal, gente?",
+                "Queridos amigos:",
                 "Hola a todos y todas,",
-                "Buenos días colegas,"
+                "Buenos días, colegas:"
               ],
               "correctAnswer": "Distinguidos señores / Muy señores míos:",
               "tokens": [],
@@ -15733,7 +15733,7 @@
                   "english": "Perjuicio material o moral evaluable para indemnización"
                 }
               ],
-              "explanation": ""
+              "explanation": "Una cláusula rescisoria permite terminar el contrato; la fuerza mayor es un hecho imprevisible que exime de culpa; los vicios ocultos son defectos no visibles al comprar; los daños y perjuicios se indemnizan."
             },
             {
               "id": "es-u19-l2-q3",
@@ -15782,7 +15782,7 @@
               "missingWord": "",
               "options": [
                 "Que lo dispuesto se aplica sin menoscabo o anulación de lo previsto en otra norma",
-                "Que no habrá daños a la naturaleza",
+                "Que lo dispuesto sustituye y anula la otra norma",
                 "Que el documento queda anulado",
                 "Que se declara culpable al acusado"
               ],
@@ -15821,7 +15821,7 @@
                   "english": "Constatación notarial de hechos públicos conocidos"
                 }
               ],
-              "explanation": ""
+              "explanation": "El poder notarial autoriza a otra persona a actuar en tu nombre; la escritura pública la redacta y certifica un notario; el testamento ológrafo está escrito a mano por el testador; el acta de notoriedad constata hechos conocidos."
             },
             {
               "id": "es-u19-l2-q7",
@@ -15832,9 +15832,9 @@
               "missingWord": "",
               "options": [
                 "Porque es una incorrección sintáctica: el gerundio solo denota simultaneidad o anterioridad",
-                "Porque suena grosero",
+                "Porque solo se admite en textos literarios",
                 "Porque el gerundio está prohibido en las leyes",
-                "Porque es una palabra demasiado corta"
+                "Porque el gerundio siempre debe ir al principio de la oración"
               ],
               "correctAnswer": "Porque es una incorrección sintáctica: el gerundio solo denota simultaneidad o anterioridad",
               "tokens": [],
@@ -15890,7 +15890,7 @@
                   "english": "Efecto definitivo que impide reabrir un pleito ya resuelto"
                 }
               ],
-              "explanation": ""
+              "explanation": "El demandante inicia el juicio y el demandado es contra quien se dirige; las medidas cautelares aseguran provisionalmente el resultado; la cosa juzgada impide volver a juzgar un asunto ya resuelto."
             },
             {
               "id": "es-u19-l2-q10",
@@ -15903,7 +15903,7 @@
                 "Que contra ella ya no cabe ningún recurso ordinario en vía administrativa",
                 "Que el documento fue firmado con tinta indeleble",
                 "Que el funcionario ha cambiado de opinión",
-                "Que se archiva sin leer"
+                "Que todavía puede recurrirse ante el mismo órgano"
               ],
               "correctAnswer": "Que contra ella ya no cabe ningún recurso ordinario en vía administrativa",
               "tokens": [],
@@ -15997,7 +15997,7 @@
                   "english": "Federico García Lorca"
                 }
               ],
-              "explanation": ""
+              "explanation": "Obras clave: el Quijote (Cervantes, 1605), Cien años de soledad (García Márquez, 1967), Ficciones y El Aleph (Borges, años 40) y Poeta en Nueva York (García Lorca, publicado en 1940)."
             },
             {
               "id": "es-u20-l1-q4",
@@ -16041,8 +16041,8 @@
               "options": [
                 "En relatar acontecimientos futuros adelantándose al orden cronológico de la historia",
                 "En retroceder a la infancia del personaje",
-                "En describir una batalla naval",
-                "En utilizar únicamente versos alejandrinos"
+                "En narrar la misma escena desde varios puntos de vista",
+                "En dirigirse directamente al lector"
               ],
               "correctAnswer": "En relatar acontecimientos futuros adelantándose al orden cronológico de la historia",
               "tokens": [],
@@ -16098,7 +16098,7 @@
                   "english": "Ruptura de las tres unidades clásicas en verso polimétrico"
                 }
               ],
-              "explanation": ""
+              "explanation": "El culteranismo (Góngora) busca la belleza formal; el conceptismo (Quevedo), la agudeza y el juego de ideas; la poesía mística (San Juan de la Cruz), la unión del alma con Dios; la Comedia Nueva (Lope de Vega) rompe las tres unidades clásicas."
             },
             {
               "id": "es-u20-l1-q8",
@@ -16136,8 +16136,8 @@
               "options": [
                 "La integración de elementos sobrenaturales o inverosímiles con absoluta naturalidad en la realidad cotidiana",
                 "La descripción científica exacta y fría de experimentos",
-                "El rechazo absoluto de las metáforas",
-                "La ambientación en naves espaciales del futuro"
+                "La crítica social mediante la sátira y la caricatura",
+                "La narración en verso de hazañas heroicas"
               ],
               "correctAnswer": "La integración de elementos sobrenaturales o inverosímiles con absoluta naturalidad en la realidad cotidiana",
               "tokens": [],
@@ -16155,7 +16155,7 @@
               "options": [
                 "El apego a la realidad empírica, el sentido común y la sabiduría popular frente al idealismo trascendente",
                 "Un enemigo que intenta destruir al caballero andante",
-                "Un comerciante que solo busca dinero",
+                "Un caballero rival que compite por el amor de Dulcinea",
                 "El narrador omnisciente de la historia"
               ],
               "correctAnswer": "El apego a la realidad empírica, el sentido común y la sabiduría popular frente al idealismo trascendente",
@@ -16181,9 +16181,9 @@
               "missingWord": "",
               "options": [
                 "La vida entendida como un río que desemboca inexorablemente en la muerte",
-                "El mar como fuente inagotable de riqueza pesquera",
-                "La velocidad del agua en los arroyos de montaña",
-                "Un viaje en barco de vapor por el Guadalquivir"
+                "El mar como símbolo de la libertad y la aventura",
+                "El río como imagen del paso de las estaciones",
+                "La vida como un camino lleno de obstáculos"
               ],
               "correctAnswer": "La vida entendida como un río que desemboca inexorablemente en la muerte",
               "tokens": [],
@@ -16258,7 +16258,7 @@
                   "english": "Repetición intencionada de palabras al inicio de verso o frase"
                 }
               ],
-              "explanation": ""
+              "explanation": "Sinestesia: mezclar sentidos ('dulce fragancia dorada'). Encabalgamiento: la frase continúa en el verso siguiente. Metonimia: nombrar algo por otra cosa cercana ('leer a Cervantes'). Anáfora: repetir palabras al inicio de versos."
             },
             {
               "id": "es-u20-l2-q5",
@@ -16361,7 +16361,7 @@
                   "english": "España (Generación del 27)"
                 }
               ],
-              "explanation": ""
+              "explanation": "Gabriela Mistral (Chile, 1945) fue la primera latinoamericana premiada; Octavio Paz (México, 1990); Mario Vargas Llosa (Perú, 2010; también nacionalidad española); Vicente Aleixandre (España, 1977)."
             },
             {
               "id": "es-u20-l2-q9",
@@ -16406,9 +16406,9 @@
               "missingWord": "",
               "options": [
                 "La indagación ontológica, psicológica e histórica sobre la identidad y máscaras del mexicano",
-                "Un estudio botánico sobre la selva de Yucatán",
-                "Un recetario de gastronomía prehispánica",
-                "La historia del ferrocarril en Norteamérica"
+                "Una crónica de la Revolución mexicana",
+                "Un tratado sobre la poesía amorosa del Siglo de Oro",
+                "Una biografía de Sor Juana Inés de la Cruz"
               ],
               "correctAnswer": "La indagación ontológica, psicológica e histórica sobre la identidad y máscaras del mexicano",
               "tokens": [],

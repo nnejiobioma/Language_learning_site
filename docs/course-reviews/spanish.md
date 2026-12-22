@@ -1,7 +1,7 @@
 # Spanish course review
 
 Reviewed: 22 December 2026
-Status: steps 1–3 of the plan below are done (see section 4).
+Status: steps 1–5 of the plan below are done (see section 4). Step 6 needs approval.
 Source reviewed: `src/data/cms/curricula/spanish.json`. This is the version the site actually serves: when the CMS file has units, it replaces the `spanishLessons*.js` files.
 
 | | |
@@ -182,8 +182,8 @@ From B1 onwards, many cards are grammar terms instead of vocabulary (e.g. "Pret�
 | 1 | Shuffle answer options in lesson quizzes **and exams** | Code change | Done. Fixes 1.1 for every language |
 | 2 | Restore listening text (Spanish, German, Portuguese, Mandarin, Swedish: 139 questions) and the Spanish matching answers (73 questions) | Script | Done. Fixes 1.2 and 1.3 |
 | 3 | Fix the content errors in section 2 | Spanish CMS file | Done (21 edits) |
-| 4 | English instructions and explanations for A1–A2 (Units 1–8, 160 questions) | Rewrite | Beginners can use the course |
-| 5 | Add explanations to all 75 matching questions; replace joke wrong options | Rewrite | Better feedback |
+| 4 | English instructions and explanations for A1–A2 (Units 1–8, 160 questions) | Rewrite | Done. All 160 A1–A2 questions have English instructions and explanations |
+| 5 | Add explanations to all 75 matching questions; replace joke wrong options | Rewrite | Done. 75 matching explanations; joke options replaced in 43 questions |
 | 6 | Expand A1–A2 to 3–4 lessons per unit; rebalance C1/C2 | New content | Larger change; approve separately |
 
 Steps 1–3 are fixes with no judgement calls. Steps 4–5 rewrite existing content without changing the course's structure. Step 6 adds new lessons, so it needs your approval.
@@ -191,6 +191,15 @@ Steps 1–3 are fixes with no judgement calls. Steps 4–5 rewrite existing cont
 ## 5. Notes from carrying out steps 1–3
 
 - **Exams.** Exam answers were not in random order either. Depending on the exam, the correct answer was almost always option 1 or option 2. Exams now shuffle their options too. Options labelled `A)`… `D)` are relabelled in the new order. Two exam explanations that said "option B" now say "the correct answer".
-- **Matching.** The Spanish matching pairs were restored from the original lesson files, so some vocabulary pairs at A1–A2 now use short Spanish definitions instead of English glosses. This matches their instructions, but it is harder for beginners; step 4 should revisit it.
+- **Matching.** The Spanish matching pairs were restored from the original lesson files, so some vocabulary pairs at A1–A2 now use short Spanish definitions instead of English glosses. This matches their instructions, but it is harder for beginners; step 4 switched the vocabulary pairs back to English meanings.
 - **Yoruba.** Some question IDs are used twice (for example `y-u1-l1-q2` appears for two different questions). Nothing seems to break, but it should be checked when Yoruba is reviewed.
 - **Old lesson files.** The `spanishLessons*.js` files were not edited, because the site serves the CMS version.
+
+## 6. Notes from carrying out steps 4–5
+
+- **What stays in Spanish at A1–A2.** Instructions, explanations and comprehension answers ("What is Laura's job?" → "A doctor at a hospital") are now in English. The Spanish being practised stays in Spanish: the fill-in sentences, the word tiles, the audio, and options that are Spanish forms or sentences.
+- **Fill-in-the-blank instruction.** At A1–A2 every fill-in question now shows "Choose the word that completes the sentence." above the sentence. From B1 up these keep showing only the sentence.
+- **Matching at A1–A2.** Thirteen sets were rewritten, most so that the Spanish word is paired with its English meaning (for example *Ducharse ↔ To take a shower*). Grammar sets (ser forms, opposites, nationalities, irregular commands) still pair Spanish with Spanish.
+- **B1 and above.** Explanations stay in Spanish, as at that level the learner is expected to read them. New matching explanations at these levels are in Spanish too, and shorter than the old ones.
+- **Wrong options.** Joke options were replaced with mistakes a learner could plausibly make: the wrong tense (*Preferiré / Prefería / Prefiera* instead of *Preferiría*), the opposite meaning, or a near-miss (*2030* instead of *2050*). Options that are obviously wrong but test a literal misreading (for example *Leer saltándose una línea* for *leer entre líneas*) were kept.
+- **Checks.** After the rewrite every question has an explanation, every correct answer is among its options, and every sentence-builder has matching word tiles.
