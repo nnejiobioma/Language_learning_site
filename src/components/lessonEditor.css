@@ -940,3 +940,148 @@
 .proverb-spotlight-box .culture-edit-btn {
   margin-top: 0.75rem;
 }
+
+/* Home page editor (HomeEditor.jsx) */
+.lp-section,
+.lp-footer,
+.lp-final-cta,
+.lp-subscribe-banner,
+.lp-announcement {
+  position: relative;
+}
+
+.home-edit-btn {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 6;
+  background: var(--surface);
+  box-shadow: var(--shadow-sm);
+}
+
+.home-edit-btn.home-edit-inline {
+  top: 50%;
+  transform: translateY(-50%);
+  padding-block: 2px;
+}
+
+.home-edit-btn.home-edit-announcement {
+  position: fixed;
+  top: auto;
+  right: auto;
+  bottom: 16px;
+  left: 16px;
+  z-index: 60;
+}
+
+.he-dialog {
+  width: min(1080px, 100%);
+}
+
+.he-toggle {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 600;
+  margin-bottom: var(--space-3);
+}
+
+.he-toggle input {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--brand);
+}
+
+.he-list {
+  border: 0;
+  padding: 0;
+  margin: 0 0 var(--space-4);
+  min-width: 0;
+}
+
+.he-item {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: var(--space-3);
+  margin: var(--space-2) 0;
+  background: var(--surface);
+}
+
+.he-item-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--space-2);
+}
+
+.he-item-head .le-kicker {
+  text-transform: capitalize;
+  margin: 0;
+}
+
+.he-item-head > span:last-child {
+  display: flex;
+  gap: 4px;
+}
+
+.he-item-fields {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 var(--space-3);
+}
+
+.he-item-fields .le-field {
+  flex: 1 1 180px;
+  min-width: 0;
+}
+
+.he-item-fields .le-field.he-short {
+  flex: 0 0 80px;
+}
+
+.he-preview {
+  zoom: 0.62;
+  border: 1px dashed var(--border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-6);
+  background: var(--bg);
+  pointer-events: none;
+}
+
+.he-preview .lp-final-cta,
+.he-preview .lp-subscribe-banner {
+  margin: 0;
+}
+
+.he-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.he-bubbles {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: var(--space-4);
+}
+
+.he-float {
+  position: static;
+  animation: none;
+}
+
+.he-footer {
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+@media (max-width: 640px) {
+  .home-edit-btn {
+    top: 6px;
+    right: 6px;
+  }
+}
+
+.lp-root.he-preview {
+  min-height: 0;
+  max-width: none;
+}

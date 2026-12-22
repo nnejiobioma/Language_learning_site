@@ -1,0 +1,468 @@
+'use client';
+
+// In-app editing for the home page, for the site's editors only. The home
+// page's text lives in src/data/cms/site_settings.json, one block per section.
+// HomeEditProvider checks once whether the visitor is an editor; each section
+// carries a HomeEditButton that opens the editor for its block. A save reads
+// the latest saved file, replaces just that block, and saves the file.
+
+import React, { createContext, useContext, useEffect, useState } from 'react';
+import { ArrowDown, ArrowUp, Loader2, Pencil, Plus, Save, Trash2, X } from 'lucide-react';
+import { useAuth } from '../context/AuthContext';
+import { readContentFile, saveContentFile, useCanEditLessons } from '../lib/lessonEditing';
+import './lessonEditor.css';
+
+const SETTINGS_PATH = 'src/data/cms/site_settings.json';
+
+const t = (key, label, extra = {}) => ({ key, label, ...extra });
+
+// What each section of the home page lets you change.
+export const HOME_SECTIONS = {
+  announcement: {
+    label: 'Announcement bar',
+    fields: [
+      t('enabled', 'Show the announcement bar at the top of the home page', { toggle: true }),
+      t('text', 'Message'),
+      t('linkText', 'Link text', { optional: true }),
+      t('linkUrl', 'Link goes to', { url: true, optional: true }),
+    ],
+  },
+  hero: {
+    label: 'Top of the page',
+    fields: [
+      t('pill', 'Small label above the title', { optional: true }),
+      t('title', 'Title'),
+      t('highlight', 'Coloured end of the title', { optional: true }),
+      t('lead', 'Text under the title', { area: true }),
+      t('primaryCtaText', 'Main button text'),
+      t('primaryCtaUrl', 'Main button goes to', { url: true }),
+      t('secondaryCtaText', 'Second button text'),
+      t('secondaryCtaUrl', 'Second button goes to', { url: true }),
+      t('stats', 'Numbers under the buttons', {
+        list: [t('value', 'Number'), t('label', 'Label')],
+        item: 'number',
+        max: 4,
+      }),
+      t('floatingBadgeA', 'Bubble 1 beside the picture', { optional: true }),
+      t('floatingBadgeB', 'Bubble 2 beside the picture', { optional: true }),
+      t('floatingBadgeC', 'Bubble 3 beside the picture', { optional: true }),
+    ],
+  },
+  languagesSection: {
+    label: '“Choose your language”',
+    fields: [t('heading', 'Heading'), t('subheading', 'Text under the heading', { area: true, optional: true })],
+  },
+  featuresSection: {
+    label: 'Features',
+    fields: [
+      t('heading', 'Heading'),
+      t('subheading', 'Text under the heading', { optional: true }),
+      t('features', 'Feature cards', {
+        list: [t('icon', 'Emoji', { short: true }), t('title', 'Title'), t('text', 'Text', { area: true })],
+        item: 'card',
+        max: 9,
+      }),
+    ],
+  },
+  howItWorksSection: {
+    label: 'How it works',
+    fields: [
+      t('heading', 'Heading'),
+      t('steps', 'Steps', { list: [t('title', 'Title'), t('text', 'Text', { area: true })], item: 'step', max: 6, numbered: true }),
+    ],
+  },
+  ctaBanner: {
+    label: 'Green sign-up banner',
+    fields: [
+      t('heading', 'Heading'),
+      t('subheading', 'Text', { area: true, optional: true }),
+      t('buttonText', 'Button text'),
+      t('buttonUrl', 'Button goes to', { url: true }),
+    ],
+  },
+  newsletterBanner: {
+    label: 'Newsletter banner',
+    fields: [
+      t('tag', 'Small label', { optional: true }),
+      t('heading', 'Heading'),
+      t('subheading', 'Text', { area: true, optional: true }),
+      t('buttonLabel', 'Button text'),
+    ],
+  },
+  footer: {
+    label: 'Footer',
+    fields: [t('copyrightText', 'Text after “© year”')],
+  },
+};
+
+const HomeEditContext = createContext(null);
+
+export function HomeEditProvider({ settings, children }) {
+  const canEdit = useCanEditLessons();
+  const [section, setSection] = useState(null);
+  const [toast, setToast] = useState('');
+
+  useEffect(() => {
+    if (!toast) return undefined;
+    const timer = setTimeout(() => setToast(''), 12000);
+    return () => clearTimeout(timer);
+  }, [toast]);
+
+  return (
+    <HomeEditContext.Provider value={{ canEdit, open: setSection }}>
+      {children}
+      {canEdit && !settings.announcement?.enabled && (
+        <button type="button" className="lesson-edit-btn home-edit-btn home-edit-announcement" onClick={() => setSection('announcement')}>
+          <Pencil size={13} /> Announcement bar (off)
+        </button>
+      )}
+      {section && (
+        <HomeSectionEditor
+          sectionKey={section}
+          initial={settings[section] || {}}
+          onClose={() => setSection(null)}
+          onSaved={(label) => {
+            setSection(null);
+            setToast(`${label} saved. The home page updates for everyone, you included, in about 2–3 minutes, once the site has rebuilt.`);
+          }}
+        />
+      )}
+      {toast && (
+        <div className="editor-toast" role="status">
+          <span>{toast}</span>
+          <button type="button" onClick={() => setToast('')} aria-label="Dismiss">✕</button>
+        </div>
+      )}
+    </HomeEditContext.Provider>
+  );
+}
+
+export function HomeEditButton({ section, className = '' }) {
+  const ctx = useContext(HomeEditContext);
+  if (!ctx?.canEdit) return null;
+  return (
+    <button type="button" className={`lesson-edit-btn home-edit-btn ${className}`} onClick={() => ctx.open(section)}>
+      <Pencil size={13} /> Edit {HOME_SECTIONS[section].label.replace(/^Top of the page$/, 'top of page')}
+    </button>
+  );
+}
+
+function blankItem(spec) {
+  return Object.fromEntries(spec.list.map((f) => [f.key, '']));
+}
+
+function sectionProblems(spec, block) {
+  const problems = [];
+  for (const f of spec.fields) {
+    const v = block[f.key];
+    if (f.toggle) continue;
+    if (f.list) {
+      const items = Array.isArray(v) ? v : [];
+      if (!items.length) problems.push(`Add at least one ${f.item}.`);
+      items.forEach((it, i) => {
+        f.list.forEach((sub) => {
+          if (!String(it[sub.key] || '').trim()) problems.push(`${f.label}, ${f.item} ${i + 1}: fill in “${sub.label}”.`);
+        });
+      });
+      continue;
+    }
+    const s = String(v || '').trim();
+    if (!s && !f.optional && !(spec === HOME_SECTIONS.announcement && !block.enabled)) problems.push(`Fill in “${f.label}”.`);
+    if (s && f.url && !/^(\/|https?:\/\/|mailto:|#)/.test(s)) problems.push(`“${f.label}” must start with / (a page on this site) or https://.`);
+  }
+  return problems;
+}
+
+function HomeSectionEditor({ sectionKey, initial, onClose, onSaved }) {
+  const { user } = useAuth();
+  const spec = HOME_SECTIONS[sectionKey];
+  const [block, setBlock] = useState(() => {
+    const b = { ...initial };
+    for (const f of spec.fields) {
+      if (f.list) b[f.key] = (Array.isArray(initial[f.key]) ? initial[f.key] : []).map((x) => ({ ...x }));
+      else if (f.toggle) b[f.key] = !!initial[f.key];
+      else b[f.key] = initial[f.key] ?? '';
+    }
+    return b;
+  });
+  const [dirty, setDirty] = useState(false);
+  const [busy, setBusy] = useState(false);
+  const [problems, setProblems] = useState([]);
+  const [error, setError] = useState('');
+
+  const set = (k, v) => {
+    setBlock((b) => ({ ...b, [k]: v }));
+    setDirty(true);
+    setProblems([]);
+    setError('');
+  };
+  const setItem = (k, i, sub, v) => set(k, block[k].map((it, n) => (n === i ? { ...it, [sub]: v } : it)));
+  const moveItem = (k, i, d) => {
+    const list = [...block[k]];
+    [list[i], list[i + d]] = [list[i + d], list[i]];
+    set(k, list);
+  };
+
+  const close = () => {
+    if (dirty && !window.confirm('Leave without saving? Your changes will be lost.')) return;
+    onClose();
+  };
+
+  useEffect(() => {
+    const onKey = (e) => {
+      if (e.key === 'Escape') close();
+    };
+    window.addEventListener('keydown', onKey);
+    const prev = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+    return () => {
+      window.removeEventListener('keydown', onKey);
+      document.body.style.overflow = prev;
+    };
+  });
+
+  const save = async () => {
+    const clean = { ...block };
+    for (const f of spec.fields) {
+      if (f.list) {
+        clean[f.key] = block[f.key].map((it, i) => {
+          const out = { ...it };
+          f.list.forEach((sub) => (out[sub.key] = String(it[sub.key] || '').trim()));
+          if (f.numbered) out.n = String(i + 1);
+          return out;
+        });
+      } else if (!f.toggle) clean[f.key] = String(block[f.key] || '').trim();
+    }
+    const found = sectionProblems(spec, clean);
+    if (found.length) {
+      setProblems(found);
+      return;
+    }
+    setBusy(true);
+    try {
+      const settings = await readContentFile(user, SETTINGS_PATH);
+      // Keep anything in the saved block this form doesn't show.
+      const next = { ...settings, [sectionKey]: { ...(settings[sectionKey] || {}), ...clean } };
+      await saveContentFile(user, SETTINGS_PATH, next, `Edit home page: ${spec.label.replace(/[“”]/g, '')} (in-app editor)`);
+      onSaved(spec.label);
+    } catch (e) {
+      setError(`Not saved: ${e.message}`);
+    } finally {
+      setBusy(false);
+    }
+  };
+
+  return (
+    <div className="le-overlay fe-overlay" role="dialog" aria-modal="true" aria-labelledby="he-title" onClick={(e) => e.target === e.currentTarget && close()}>
+      <div className="fe-dialog he-dialog">
+        <header className="fe-head">
+          <div>
+            <p className="le-kicker">Edit home page</p>
+            <h2 id="he-title">{spec.label}</h2>
+          </div>
+          <button type="button" className="le-icon-btn le-close" onClick={close} aria-label="Close">
+            <X size={20} />
+          </button>
+        </header>
+
+        <div className="fe-body">
+          <div className="fe-form">
+            {spec.fields.map((f) =>
+              f.toggle ? (
+                <label key={f.key} className="he-toggle">
+                  <input type="checkbox" checked={!!block[f.key]} onChange={(e) => set(f.key, e.target.checked)} />
+                  <span>{f.label}</span>
+                </label>
+              ) : f.list ? (
+                <fieldset key={f.key} className="he-list">
+                  <legend className="le-label">{f.label}</legend>
+                  {block[f.key].map((it, i) => (
+                    <div key={i} className="he-item">
+                      <div className="he-item-head">
+                        <span className="le-kicker">{f.item} {i + 1}</span>
+                        <span>
+                          <button type="button" className="le-icon-btn" disabled={i === 0} onClick={() => moveItem(f.key, i, -1)} aria-label="Move up">
+                            <ArrowUp size={15} />
+                          </button>
+                          <button type="button" className="le-icon-btn" disabled={i === block[f.key].length - 1} onClick={() => moveItem(f.key, i, 1)} aria-label="Move down">
+                            <ArrowDown size={15} />
+                          </button>
+                          <button
+                            type="button"
+                            className="le-icon-btn is-danger"
+                            onClick={() => set(f.key, block[f.key].filter((_, n) => n !== i))}
+                            aria-label={`Remove ${f.item} ${i + 1}`}
+                          >
+                            <Trash2 size={15} />
+                          </button>
+                        </span>
+                      </div>
+                      <div className="he-item-fields">
+                        {f.list.map((sub) => (
+                          <label key={sub.key} className={`le-field ${sub.short ? 'he-short' : ''}`}>
+                            <span className="le-label">{sub.label}</span>
+                            {sub.area ? (
+                              <textarea rows={2} value={it[sub.key] || ''} onChange={(e) => setItem(f.key, i, sub.key, e.target.value)} />
+                            ) : (
+                              <input value={it[sub.key] || ''} onChange={(e) => setItem(f.key, i, sub.key, e.target.value)} />
+                            )}
+                          </label>
+                        ))}
+                      </div>
+                    </div>
+                  ))}
+                  {block[f.key].length < f.max && (
+                    <button type="button" className="le-btn le-btn-add" onClick={() => set(f.key, [...block[f.key], blankItem(f)])}>
+                      <Plus size={15} /> Add {f.item}
+                    </button>
+                  )}
+                </fieldset>
+              ) : (
+                <label key={f.key} className="le-field">
+                  <span className="le-label">{f.label}{f.optional ? ' (optional)' : ''}</span>
+                  {f.area ? (
+                    <textarea rows={3} value={block[f.key]} onChange={(e) => set(f.key, e.target.value)} />
+                  ) : (
+                    <input value={block[f.key]} onChange={(e) => set(f.key, e.target.value)} placeholder={f.url ? 'e.g. /signup' : undefined} />
+                  )}
+                  {f.url && <span className="le-hint">A page on this site starts with /, for example /signup or /about.</span>}
+                </label>
+              )
+            )}
+          </div>
+
+          <div className="fe-preview" aria-label="Preview">
+            <p className="le-kicker">Preview</p>
+            <div className="lp-root he-preview">
+              <SectionPreview sectionKey={sectionKey} b={block} />
+            </div>
+          </div>
+        </div>
+
+        {(problems.length > 0 || error) && (
+          <div className="le-banner is-error fe-error">
+            {error || (
+              <>
+                <strong>Fix these first:</strong>
+                <ul>{problems.map((p) => <li key={p}>{p}</li>)}</ul>
+              </>
+            )}
+          </div>
+        )}
+
+        <footer className="fe-foot">
+          <span />
+          <div className="fe-foot-right">
+            <button type="button" className="le-btn le-btn-ghost" onClick={close} disabled={busy}>Cancel</button>
+            <button type="button" className="le-btn le-btn-primary" onClick={save} disabled={busy}>
+              {busy ? <Loader2 className="le-spin" size={15} /> : <Save size={15} />} Save
+            </button>
+          </div>
+        </footer>
+      </div>
+    </div>
+  );
+}
+
+// A small copy of each section using the home page's own styles.
+function SectionPreview({ sectionKey, b }) {
+  switch (sectionKey) {
+    case 'announcement':
+      return b.enabled ? (
+        <div className="lp-announcement">
+          <span>{b.text} </span>
+          {b.linkUrl && <span className="lp-announcement-link">{b.linkText || 'Learn more →'}</span>}
+        </div>
+      ) : (
+        <p className="le-hint">The bar is switched off, so visitors don’t see it.</p>
+      );
+    case 'hero':
+      return (
+        <div className="lp-hero-copy">
+          {b.pill && <span className="lp-pill">{b.pill}</span>}
+          <h1 className="lp-h1">
+            {b.title} <span className="lp-highlight">{b.highlight}</span>
+          </h1>
+          <p className="lp-lead">{b.lead}</p>
+          <div className="lp-cta-row">
+            <span className="lp-btn lp-btn-primary">{b.primaryCtaText}</span>
+            <span className="lp-btn lp-btn-ghost">{b.secondaryCtaText}</span>
+          </div>
+          <ul className="lp-stats">
+            {b.stats.map((st, i) => (
+              <li key={i}>
+                <strong>{st.value}</strong>
+                <span>{st.label}</span>
+              </li>
+            ))}
+          </ul>
+          <div className="he-bubbles">
+            {[b.floatingBadgeA, b.floatingBadgeB, b.floatingBadgeC].filter(Boolean).map((x, i) => (
+              <span key={i} className="lp-float he-float">{x}</span>
+            ))}
+          </div>
+        </div>
+      );
+    case 'languagesSection':
+      return (
+        <>
+          <h2 className="lp-h2">{b.heading}</h2>
+          <p className="lp-sub">{b.subheading}</p>
+        </>
+      );
+    case 'featuresSection':
+      return (
+        <>
+          <h2 className="lp-h2">{b.heading}</h2>
+          <p className="lp-sub">{b.subheading}</p>
+          <div className="lp-feature-grid he-grid">
+            {b.features.map((f, i) => (
+              <article key={i} className="lp-feature">
+                <span className="lp-feature-icon">{f.icon}</span>
+                <h3>{f.title}</h3>
+                <p>{f.text}</p>
+              </article>
+            ))}
+          </div>
+        </>
+      );
+    case 'howItWorksSection':
+      return (
+        <>
+          <h2 className="lp-h2">{b.heading}</h2>
+          <div className="lp-steps he-grid">
+            {b.steps.map((s, i) => (
+              <div key={i} className="lp-step">
+                <span className="lp-step-num">{i + 1}</span>
+                <h3>{s.title}</h3>
+                <p>{s.text}</p>
+              </div>
+            ))}
+          </div>
+        </>
+      );
+    case 'ctaBanner':
+      return (
+        <div className="lp-final-cta">
+          <h2>{b.heading}</h2>
+          <p>{b.subheading}</p>
+          <span className="lp-btn lp-btn-light">{b.buttonText}</span>
+        </div>
+      );
+    case 'newsletterBanner':
+      return (
+        <div className="lp-subscribe-banner">
+          <div className="lp-subscribe-copy">
+            {b.tag && <span className="lp-sub-tag">{b.tag}</span>}
+            <h3 className="lp-sub-title">{b.heading}</h3>
+            <p className="lp-sub-text">{b.subheading}</p>
+          </div>
+          <span className="lp-btn lp-btn-primary">{b.buttonLabel}</span>
+        </div>
+      );
+    case 'footer':
+      return <p className="he-footer">© {new Date().getFullYear()} {b.copyrightText}</p>;
+    default:
+      return null;
+  }
+}
