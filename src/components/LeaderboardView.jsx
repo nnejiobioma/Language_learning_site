@@ -68,7 +68,8 @@ function useInView(ref) {
   return seen;
 }
 
-const REFRESH_MS = 90 * 1000; // re-read the league while the tab is open and visible
+// The league is re-read when you come back to the tab, at most this often.
+const MIN_REFRESH_GAP_MS = 30 * 1000;
 
 const MEDALS = ['🥇', '🥈', '🥉'];
 const PLACES = ['gold', 'silver', 'bronze'];
@@ -142,10 +143,14 @@ export default function LeaderboardView() {
         if (!cancelled && first) { setFailed(true); setEntries([]); }
       });
     load(true);
-    const tick = () => { if (document.visibilityState === 'visible') load(false); };
-    const timer = setInterval(tick, REFRESH_MS);
-    document.addEventListener('visibilitychange', tick);
-    return () => { cancelled = true; clearInterval(timer); document.removeEventListener('visibilitychange', tick); };
+    let lastLoad = Date.now();
+    const onReturn = () => {
+      if (document.visibilityState !== 'visible' || Date.now() - lastLoad < MIN_REFRESH_GAP_MS) return;
+      lastLoad = Date.now();
+      load(false);
+    };
+    document.addEventListener('visibilitychange', onReturn);
+    return () => { cancelled = true; document.removeEventListener('visibilitychange', onReturn); };
   }, [live]);
 
   const me = {
