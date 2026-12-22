@@ -29,6 +29,7 @@ import { soundEngine } from '../lib/audio';
 import { learnPath } from '../lib/learnTabs';
 import { splitCourseTitle, groupUnitsByLevel, levelCode } from '../lib/courseText';
 import TutoringCard from './TutoringCard';
+import LanguageEditor from './LanguageEditor';
 import './lessonPath.css';
 
 const getUnitKey = (u, idx) => u.id || u.unitId || `unit-${idx}`;
@@ -72,6 +73,7 @@ export default function LessonPath() {
   const savedEdits = useSavedLessonOverrides(canEdit);
   const [editorTarget, setEditorTarget] = useState(null);
   const [editorToast, setEditorToast] = useState('');
+  const [editingLanguage, setEditingLanguage] = useState(false);
 
   const langData = LANGUAGES[currentLanguage] || LANGUAGES.pidgin;
   const units = useMemo(
@@ -186,6 +188,11 @@ export default function LessonPath() {
             <Volume2 size={16} aria-hidden="true" />
             <span>{langData.greeting}</span>
           </button>
+          {canEdit && (
+            <button type="button" className="lesson-edit-btn" onClick={() => setEditingLanguage(true)}>
+              <Pencil size={13} /> Edit language
+            </button>
+          )}
         </div>
 
         <div className="next-card">
@@ -498,6 +505,16 @@ export default function LessonPath() {
           onSaved={(message) => {
             setEditorTarget(null);
             setEditorToast(`${message} Everyone else sees it in about 2–3 minutes, once the site has rebuilt.`);
+          }}
+        />
+      )}
+      {editingLanguage && (
+        <LanguageEditor
+          lang={langData}
+          onClose={() => setEditingLanguage(false)}
+          onSaved={(message) => {
+            setEditingLanguage(false);
+            setEditorToast(message);
           }}
         />
       )}

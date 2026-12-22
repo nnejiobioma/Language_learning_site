@@ -130,8 +130,8 @@ export default function LandingPage() {
             <h2 className="lp-h2">{siteSettings.languagesSection?.heading || 'Choose your language'}</h2>
             <p className="lp-sub">{siteSettings.languagesSection?.subheading || 'From global favourites to African languages you will not find everywhere.'}</p>
             <LanguagePicker
-              languages={languages.map(({ id, name, nativeName, badge, greeting, accentColor }) => ({
-                id, name, nativeName, badge, greeting, accentColor,
+              languages={languages.map(({ id, name, nativeName, badge, greeting, accentColor, secondaryColor, motto, description, flag }) => ({
+                id, name, nativeName, badge, greeting, accentColor, secondaryColor, motto, description, flag,
               }))}
             />
           </div>

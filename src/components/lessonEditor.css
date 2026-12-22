@@ -1142,3 +1142,59 @@
 .tutoring-card-hidden p {
   margin: 0;
 }
+
+/* Language editor (LanguageEditor.jsx) */
+.lge-swatch {
+  flex: 0 0 44px;
+  width: 44px;
+  height: 40px;
+  padding: 2px;
+  cursor: pointer;
+}
+
+.lge-tile {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 14px;
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+  border: 2px solid var(--lge-accent);
+  box-shadow: 0 6px 18px color-mix(in srgb, var(--lge-accent) 25%, transparent);
+}
+
+.lge-tile strong {
+  display: block;
+  color: var(--text-primary);
+}
+
+.lge-native {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+}
+
+.lge-badge {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+.lp-lang-edit {
+  gap: 4px;
+  cursor: pointer;
+}
+
+.lp-lang-edit select {
+  border: 0;
+  background: transparent;
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+}
+
+.lp-lang-toolbar {
+  gap: 10px;
+  flex-wrap: wrap;
+  align-items: center;
+}

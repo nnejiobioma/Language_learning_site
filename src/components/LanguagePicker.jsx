@@ -3,6 +3,8 @@
 import { useEffect, useRef, useState } from 'react';
 import { useRouter } from 'next/navigation';
 import { soundEngine } from '../lib/audio';
+import { useCanEditLessons } from '../lib/lessonEditing';
+import LanguageEditor from './LanguageEditor';
 
 const SOUND_KEY = 'lingo_landing_sound';
 // A pentatonic scale, so any card played after any other sounds pleasant.
@@ -69,6 +71,15 @@ export default function LanguagePicker({ languages }) {
   const gridRef = useRef(null);
   const [visible, setVisible] = useState(false);
   const [soundOn, setSoundOn] = useState(true);
+  // Editors (the site's admin accounts) can pick a language to edit.
+  const canEdit = useCanEditLessons();
+  const [editing, setEditing] = useState(null);
+  const [toast, setToast] = useState('');
+  useEffect(() => {
+    if (!toast) return undefined;
+    const t = setTimeout(() => setToast(''), 12000);
+    return () => clearTimeout(t);
+  }, [toast]);
   const [speakingId, setSpeakingId] = useState(null);
 
   useEffect(() => {
@@ -132,7 +143,38 @@ export default function LanguagePicker({ languages }) {
           <span aria-hidden="true">{soundOn ? '🔊' : '🔇'}</span>
           {soundOn ? 'Sound on: tap a language to hear it' : 'Sound off'}
         </button>
+        {canEdit && (
+          <label className="lesson-edit-btn lp-lang-edit">
+            <span aria-hidden="true">✎</span>
+            <select
+              value=""
+              onChange={(e) => setEditing(languages.find((l) => l.id === e.target.value) || null)}
+              aria-label="Edit a language"
+            >
+              <option value="">Edit a language…</option>
+              {languages.map((l) => (
+                <option key={l.id} value={l.id}>{l.name}</option>
+              ))}
+            </select>
+          </label>
+        )}
       </div>
+      {editing && (
+        <LanguageEditor
+          lang={editing}
+          onClose={() => setEditing(null)}
+          onSaved={(message) => {
+            setEditing(null);
+            setToast(message);
+          }}
+        />
+      )}
+      {toast && (
+        <div className="editor-toast" role="status">
+          <span>{toast}</span>
+          <button type="button" onClick={() => setToast('')} aria-label="Dismiss">✕</button>
+        </div>
+      )}
       <div ref={gridRef} className={`lp-lang-grid${visible ? ' is-visible' : ''}`}>
         {languages.map((lang, i) => (
           <a
