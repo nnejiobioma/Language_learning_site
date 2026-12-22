@@ -46,9 +46,8 @@ export async function GET() {
     status: 'online',
     service: 'FliksLingo Contact & Inquiries Service',
     endpoint: '/api/contact',
-    recipients: RECIPIENT_EMAILS,
     totalMessagesLogged: messages.length,
-    description: 'Direct contact routing to nnejieb@gmail.com and nneji.obioma@gmail.com'
+    description: 'Contact requests are routed to the FliksLingo team inbox.'
   }, { status: 200 });
 }
 
@@ -179,9 +178,8 @@ export async function POST(request) {
     return NextResponse.json(
       {
         success: true,
-        message: `Thank you, ${cleanName}! Your message has been received and routed to our team (${RECIPIENT_EMAILS.join(', ')}). We will respond to ${cleanEmail} shortly.`,
+        message: `Thank you, ${cleanName}! Your message has been received and routed to our team. We will respond to ${cleanEmail} shortly.`,
         id: messageId,
-        recipients: RECIPIENT_EMAILS,
         createdAt,
         emailDelivery: emailResult
       },
@@ -192,7 +190,7 @@ export async function POST(request) {
     return NextResponse.json(
       { 
         success: false, 
-        error: 'An unexpected server error occurred while sending your message. Please try again or email us directly at nnejieb@gmail.com and nneji.obioma@gmail.com.' 
+        error: 'An unexpected server error occurred while sending your message. Please try again in a moment.' 
       }, 
       { status: 500 }
     );

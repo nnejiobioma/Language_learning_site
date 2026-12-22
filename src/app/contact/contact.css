@@ -244,85 +244,15 @@
 }
 
 /* Recipient Email Cards */
-.recipients-list {
-  display: flex;
-  flex-direction: column;
-  gap: 0.75rem;
-}
 
-.recipient-row {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  background: var(--surface-2);
-  border: 1px solid var(--border);
-  border-radius: 12px;
-  padding: 0.75rem 1rem;
-  transition: all 0.2s ease;
-  gap: 0.75rem;
-}
 
-.recipient-row:hover {
-  background: var(--surface-2);
-  border-color: var(--brand-border);
-}
 
-.recipient-details {
-  display: flex;
-  flex-direction: column;
-  min-width: 0;
-}
 
-.recipient-tag {
-  font-size: 0.72rem;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
-  font-weight: 700;
-  color: var(--brand-text);
-}
 
-.recipient-email {
-  font-size: 0.95rem;
-  font-weight: 600;
-  color: var(--text);
-  text-decoration: none;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-}
 
-.recipient-actions {
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
-  flex-shrink: 0;
-}
 
-.copy-pill-btn {
-  background: transparent;
-  border: 1px solid var(--border);
-  color: var(--text-2);
-  border-radius: 8px;
-  padding: 0.4rem 0.65rem;
-  font-size: 0.78rem;
-  cursor: pointer;
-  display: inline-flex;
-  align-items: center;
-  gap: 0.35rem;
-  transition: all 0.15s ease;
-}
 
-.copy-pill-btn:hover {
-  background: var(--brand-soft);
-  color: var(--brand-text);
-  border-color: #10b981;
-}
 
-.copy-pill-btn.copied {
-  background: var(--brand-strong);
-  color: #ffffff;
-  border-color: #10b981;
-}
 
 /* Bullet list of topics */
 .topics-list {
@@ -450,6 +380,11 @@
   position: relative;
   display: flex;
   align-items: center;
+  gap: 0;
+  padding: 0;
+  border: none;
+  border-radius: 0;
+  background: none;
 }
 
 .input-icon {
@@ -616,27 +551,7 @@
 }
 
 /* Direct mailto fallback button */
-.mailto-fallback-btn {
-  background: transparent;
-  border: 1px dashed var(--border);
-  color: var(--text-2);
-  font-size: 0.85rem;
-  padding: 0.65rem 1rem;
-  border-radius: 10px;
-  cursor: pointer;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 0.45rem;
-  transition: all 0.2s ease;
-  text-decoration: none;
-}
 
-.mailto-fallback-btn:hover {
-  border-color: #10b981;
-  color: var(--brand-text);
-  background: var(--brand-soft);
-}
 
 /* Success Card */
 .form-success-card {
@@ -713,18 +628,6 @@
 }
 
 /* Alert Error Banner */
-.form-alert-error {
-  display: flex;
-  align-items: flex-start;
-  gap: 0.75rem;
-  padding: 0.9rem 1.1rem;
-  border-radius: 12px;
-  background: var(--danger-soft);
-  border: 1px solid var(--danger-border);
-  color: var(--danger-text);
-  font-size: 0.9rem;
-  line-height: 1.5;
-}
 
 /* --------------------------------------------------------------------------
    FAQ Section
@@ -847,27 +750,25 @@
 }
 
 /* Small helpers (moved from inline styles) */
-.form-subtitle-email {
-  color: var(--text);
-}
 
-.form-alert-icon {
-  flex-shrink: 0;
-  margin-top: 2px;
-}
 
-.form-alert-fallback {
-  margin-top: 6px;
-}
 
-.form-alert-link {
-  color: inherit;
-  text-decoration: underline;
-  font-weight: 600;
-}
 
 .form-field-footer {
   display: flex;
   justify-content: space-between;
   align-items: center;
+}
+
+.success-recipients-box {
+  text-decoration: none;
+}
+
+.success-recipients-box:hover {
+  text-decoration: underline;
+}
+
+.form-send-hint {
+  display: block;
+  text-align: center;
 }

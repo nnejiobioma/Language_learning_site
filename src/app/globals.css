@@ -160,7 +160,8 @@ button:active {
   color: var(--text-3);
 }
 
-.input-with-icon input {
+/* :where keeps this low-priority so pages can restyle their own inputs */
+:where(.input-with-icon) input {
   background: none;
   border: none;
   outline: none;

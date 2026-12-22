@@ -205,8 +205,8 @@ export default function AboutUsPage() {
                     <span className={`team-lead-role ${member.roleClass || ''}`}>{member.role}</span>
                     <p className="team-lead-bio">{member.bio}</p>
                     <div className="team-contact-actions">
-                      <a href={`mailto:${member.email}`} className="team-email-pill" title={`Email ${member.name}`}>
-                        <Mail size={14} /> {member.email}
+                      <a href={`mailto:${member.email}`} className="team-email-pill">
+                        <Mail size={14} /> Email {member.name.split(' ')[0]}
                       </a>
                       <Link href="/contact" className={`team-email-pill team-contact-link ${member.roleClass === 'gold' ? 'is-gold' : ''}`}>
                         <ArrowRight size={14} /> Contact Team

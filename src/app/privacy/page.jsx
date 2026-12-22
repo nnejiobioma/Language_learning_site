@@ -248,7 +248,7 @@ export default function PrivacyPolicyPage() {
               </p>
               <div className="terms-contact-card">
                 <p><strong>FliksLingo Data Protection & Support Team</strong></p>
-                <p>Direct Inboxes: <a href="mailto:nnejieb@gmail.com">nnejieb@gmail.com</a> &amp; <a href="mailto:nneji.obioma@gmail.com">nneji.obioma@gmail.com</a></p>
+                <p>Email: <a href="mailto:nnejieb@gmail.com,nneji.obioma@gmail.com" className="legal-link">Email the FliksLingo team</a></p>
                 <p>Online Contact Form: <Link href="/contact" className="legal-link">flikslingo.com/contact</Link></p>
               </div>
             </section>

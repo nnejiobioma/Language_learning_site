@@ -16,13 +16,9 @@ import {
   AlertCircle, 
   Sparkles, 
   Clock, 
-  HelpCircle, 
-  Copy, 
-  Check, 
   Globe2, 
   Tag, 
   Phone,
-  ExternalLink,
   ChevronDown
 } from 'lucide-react';
 import './contact.css';
@@ -47,9 +43,14 @@ const CATEGORIES = contactData.categories || [
 const FAQ_ITEMS = contactData.faqs || [
   {
     question: 'Who receives my contact request?',
-    answer: 'Your submission is dispatched immediately to both nnejieb@gmail.com and nneji.obioma@gmail.com. We also securely log the message so that no learner request is ever lost.'
+    answer: 'Your message goes straight to the FliksLingo team. When you press Send, your email app opens with everything filled in, ready to send.'
   }
 ];
+
+// Addresses live only inside the mailto link; they are never shown on the page.
+const MAILTO_RECIPIENTS = RECIPIENT_EMAILS.map((r) => r.email).join(',');
+
+const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
 export default function ContactPage() {
   const [formData, setFormData] = useState({
@@ -63,10 +64,7 @@ export default function ContactPage() {
   });
 
   const [touched, setTouched] = useState({});
-  const [status, setStatus] = useState('idle'); // 'idle' | 'submitting' | 'success' | 'error'
-  const [errorMessage, setErrorMessage] = useState('');
-  const [successInfo, setSuccessInfo] = useState(null);
-  const [copiedEmail, setCopiedEmail] = useState(null);
+  const [status, setStatus] = useState('idle'); // 'idle' | 'opened'
   const [openFaqIndex, setOpenFaqIndex] = useState(0);
 
   const languagesList = Object.values(LANGUAGES);
@@ -97,15 +95,6 @@ export default function ContactPage() {
     setTouched((prev) => ({ ...prev, [name]: true }));
   };
 
-  // Copy email to clipboard helper
-  const handleCopyEmail = (email) => {
-    if (navigator.clipboard) {
-      navigator.clipboard.writeText(email);
-      setCopiedEmail(email);
-      setTimeout(() => setCopiedEmail(null), 2500);
-    }
-  };
-
   // Trigger celebration confetti
   const triggerConfetti = () => {
     try {
@@ -119,35 +108,39 @@ export default function ContactPage() {
     }
   };
 
-  // Submit handler
-  const handleSubmit = async (e) => {
+  const isFormValid =
+    formData.name.trim().length >= 2 &&
+    EMAIL_PATTERN.test(formData.email.trim()) &&
+    formData.subject.trim().length >= 3 &&
+    formData.message.trim().length >= 10;
+
+  // Pre-filled email for the visitor's own mail app
+  const mailtoHref = `mailto:${MAILTO_RECIPIENTS}?subject=${encodeURIComponent(
+    formData.subject || 'FliksLingo Inquiry'
+  )}&body=${encodeURIComponent(
+    [
+      'Hello FliksLingo Team,',
+      '',
+      `Name: ${formData.name}`,
+      `Email: ${formData.email}`,
+      formData.phone ? `Phone: ${formData.phone}` : null,
+      `Category: ${formData.category}`,
+      `Language: ${formData.language}`,
+      '',
+      formData.message,
+    ].filter((line) => line !== null).join('\n')
+  )}`;
+
+  // Submit: check the fields, then hand the message to the visitor's email app
+  const handleSubmit = (e) => {
     e.preventDefault();
-    setStatus('submitting');
-    setErrorMessage('');
-
-    try {
-      const res = await fetch('/api/contact', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(formData)
-      });
-
-      const data = await res.json();
-
-      if (!res.ok || !data.success) {
-        throw new Error(data.error || 'Failed to submit contact request.');
-      }
-
-      setStatus('success');
-      setSuccessInfo(data);
-      triggerConfetti();
-    } catch (err) {
-      console.error('Contact form submission failed:', err);
-      setStatus('error');
-      setErrorMessage(
-        err.message || 'Something went wrong while submitting your request. Please try again or email us directly.'
-      );
+    if (!isFormValid) {
+      setTouched({ name: true, email: true, subject: true, message: true });
+      return;
     }
+    window.location.href = mailtoHref;
+    setStatus('opened');
+    triggerConfetti();
   };
 
   // Reset form to send another message
@@ -163,16 +156,7 @@ export default function ContactPage() {
     });
     setTouched({});
     setStatus('idle');
-    setErrorMessage('');
-    setSuccessInfo(null);
   };
-
-  // Generate pre-filled mailto URL for desktop/phone mail client
-  const mailtoHref = `mailto:nnejieb@gmail.com,nneji.obioma@gmail.com?subject=${encodeURIComponent(
-    formData.subject || 'FliksLingo Inquiry'
-  )}&body=${encodeURIComponent(
-    `Hello FliksLingo Team,\n\nName: ${formData.name || ''}\nCategory: ${formData.category}\nLanguage: ${formData.language}\n\nMessage:\n${formData.message || ''}`
-  )}`;
 
   return (
     <div className="contact-page-root">
@@ -219,54 +203,6 @@ export default function ContactPage() {
         <div className="contact-main-grid">
           {/* Left Column: Direct Contact Info & Support */}
           <aside className="contact-info-col">
-            {/* Direct Email Cards */}
-            <div className="contact-info-card">
-              <div className="info-card-header">
-                <div className="info-icon-box">
-                  <Mail size={22} />
-                </div>
-                <div>
-                  <h3>Direct Contacts</h3>
-                  <span className="form-hint">Messages are routed immediately to both emails</span>
-                </div>
-              </div>
-              <p className="info-card-text">
-                Every request submitted through the form or sent directly goes straight to our core team inbox:
-              </p>
-
-              <div className="recipients-list">
-                {RECIPIENT_EMAILS.map((item) => {
-                  const isCopied = copiedEmail === item.email;
-                  return (
-                    <div key={item.email} className="recipient-row">
-                      <div className="recipient-details">
-                        <span className="recipient-tag">{item.label}</span>
-                        <a 
-                          href={`mailto:${item.email}`} 
-                          className="recipient-email" 
-                          title={`Email ${item.email}`}
-                        >
-                          {item.email}
-                        </a>
-                      </div>
-                      <div className="recipient-actions">
-                        <button
-                          type="button"
-                          className={`copy-pill-btn ${isCopied ? 'copied' : ''}`}
-                          onClick={() => handleCopyEmail(item.email)}
-                          aria-label={`Copy ${item.email} to clipboard`}
-                          title="Copy email"
-                        >
-                          {isCopied ? <Check size={13} /> : <Copy size={13} />}
-                          <span>{isCopied ? 'Copied' : 'Copy'}</span>
-                        </button>
-                      </div>
-                    </div>
-                  );
-                })}
-              </div>
-            </div>
-
             {/* What you can reach out for */}
             <div className="contact-info-card">
               <div className="info-card-header">
@@ -307,22 +243,21 @@ export default function ContactPage() {
 
           {/* Right Column: Contact Form */}
           <section className="contact-form-wrapper" aria-labelledby="form-heading">
-            {status === 'success' ? (
+            {status === 'opened' ? (
               <div className="form-success-card">
                 <div className="success-icon-large">
                   <CheckCircle2 size={36} />
                 </div>
-                <h2 className="success-title">Message Sent Successfully!</h2>
+                <h2 className="success-title">Your email app should now be open</h2>
                 <p className="success-message">
-                  Thank you, <strong>{formData.name}</strong>. Your request has been delivered to{' '}
-                  <strong>nnejieb@gmail.com</strong> and <strong>nneji.obioma@gmail.com</strong>.
-                  We will review your message and reply back to <strong>{formData.email}</strong> shortly.
+                  Thanks, <strong>{formData.name}</strong>. Your message is ready in a new email — just press
+                  Send there. We&apos;ll reply to <strong>{formData.email}</strong>.
                 </p>
 
-                <div className="success-recipients-box">
+                <a href={mailtoHref} className="success-recipients-box" id="contact-reopen-mail-link">
                   <Mail size={16} />
-                  <span>Dispatched to nnejieb@gmail.com & nneji.obioma@gmail.com</span>
-                </div>
+                  <span>Nothing opened? Open the email again</span>
+                </a>
 
                 <button 
                   type="button" 
@@ -330,7 +265,7 @@ export default function ContactPage() {
                   onClick={handleReset}
                   id="send-another-message-btn"
                 >
-                  Send Another Inquiry
+                  Write another message
                 </button>
               </div>
             ) : (
@@ -338,26 +273,9 @@ export default function ContactPage() {
                 <div className="form-header">
                   <h2 id="form-heading" className="form-title">Send a Request</h2>
                   <p className="form-subtitle">
-                    Fill out the form below. Your message will be routed directly to 
-                    <strong className="form-subtitle-email"> nnejieb@gmail.com</strong> and 
-                    <strong className="form-subtitle-email"> nneji.obioma@gmail.com</strong>.
+                    Fill in the form and press Send. Your email app will open with your message ready to go.
                   </p>
                 </div>
-
-                {status === 'error' && (
-                  <div className="form-alert-error" role="alert">
-                    <AlertCircle size={20} className="form-alert-icon" />
-                    <div>
-                      <strong>Unable to deliver form:</strong> {errorMessage}
-                      <div className="form-alert-fallback">
-                        You can also write to us directly at{' '}
-                        <a href={mailtoHref} className="form-alert-link">
-                          nnejieb@gmail.com & nneji.obioma@gmail.com
-                        </a>.
-                      </div>
-                    </div>
-                  </div>
-                )}
 
                 <form onSubmit={handleSubmit} className="contact-form" noValidate>
                   {/* Row 1: Name and Email */}
@@ -550,33 +468,13 @@ export default function ContactPage() {
                   <div className="form-actions">
                     <button
                       type="submit"
-                      disabled={status === 'submitting'}
                       className="submit-btn"
                       id="contact-submit-button"
                     >
-                      {status === 'submitting' ? (
-                        <>
-                          <Clock size={18} className="spinner-icon" />
-                          <span>Sending Request...</span>
-                        </>
-                      ) : (
-                        <>
-                          <Send size={18} />
-                          <span>Send Request to nnejieb@gmail.com & nneji.obioma@gmail.com</span>
-                        </>
-                      )}
+                      <Send size={18} />
+                      <span>Send</span>
                     </button>
-
-                    <a 
-                      href={mailtoHref} 
-                      className="mailto-fallback-btn"
-                      title="Open in your default email client"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                    >
-                      <ExternalLink size={14} />
-                      <span>Prefer your desktop or mobile email app? Click to compose email directly</span>
-                    </a>
+                    <p className="form-hint form-send-hint">Opens your email app with the message filled in.</p>
                   </div>
                 </form>
               </>
