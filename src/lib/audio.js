@@ -132,13 +132,16 @@ class SoundEngine {
     }
   }
 
-  speak(text, lang = 'spanish') {
-    if (typeof window === 'undefined' || !('speechSynthesis' in window)) return;
+  // options: { rate, onEnd } — onEnd runs when speech finishes or fails.
+  speak(text, lang = 'spanish', { rate = 0.9, onEnd } = {}) {
+    if (typeof window === 'undefined' || !('speechSynthesis' in window)) { onEnd?.(); return; }
     try {
       window.speechSynthesis.cancel();
       const utterance = new SpeechSynthesisUtterance(text);
-      utterance.rate = 0.9;
+      utterance.rate = rate;
       utterance.pitch = 1.0;
+      utterance.volume = 1; // the maximum the browser allows
+      if (onEnd) { utterance.onend = onEnd; utterance.onerror = onEnd; }
 
       const langCodeMap = {
         spanish: ['es-ES', 'es-MX', 'es'],
@@ -171,6 +174,7 @@ class SoundEngine {
       window.speechSynthesis.speak(utterance);
     } catch (e) {
       console.warn("Speech synthesis error:", e);
+      onEnd?.();
     }
   }
 }

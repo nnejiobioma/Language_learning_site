@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import ThemeSwitcher from '../components/ThemeSwitcher';
 import SubscribeButton from '../components/SubscribeButton';
+import LanguagePicker from '../components/LanguagePicker';
 import { LANGUAGES } from '../data/languages';
 import siteSettings from '../data/cms/site_settings.json';
 
@@ -117,23 +118,11 @@ export default function LandingPage() {
           <div className="lp-container">
             <h2 className="lp-h2">{siteSettings.languagesSection?.heading || 'Choose your language'}</h2>
             <p className="lp-sub">{siteSettings.languagesSection?.subheading || 'From global favourites to African languages you will not find everywhere.'}</p>
-            <div className="lp-lang-grid">
-              {languages.map((lang) => (
-                <Link
-                  key={lang.id}
-                  href={`/learn?lang=${lang.id}`}
-                  className="lp-lang-card"
-                  id={`landing-lang-${lang.id}`}
-                >
-                  <img src={lang.badge} alt="" className="lp-lang-img" loading="lazy" />
-                  <div className="lp-lang-meta">
-                    <span className="lp-lang-name">{lang.name}</span>
-                    <span className="lp-lang-native">{lang.nativeName}</span>
-                  </div>
-                  <span className="lp-lang-arrow" aria-hidden="true">→</span>
-                </Link>
-              ))}
-            </div>
+            <LanguagePicker
+              languages={languages.map(({ id, name, nativeName, badge, greeting, accentColor }) => ({
+                id, name, nativeName, badge, greeting, accentColor,
+              }))}
+            />
           </div>
         </section>
 
