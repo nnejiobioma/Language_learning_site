@@ -253,7 +253,7 @@ export default function LessonPath() {
                     <span className="level-header-text">
                       <span className="level-header-title">{levelName(group.level)}</span>
                       <span className="level-header-meta">
-                        {group.items.length} units · {groupDone} of {groupLessons.length} lessons done
+                        {group.items.length} {group.items.length === 1 ? 'unit' : 'units'} · {groupDone} of {groupLessons.length} lessons done
                       </span>
                     </span>
                     <span className="mini-track" aria-hidden="true">
