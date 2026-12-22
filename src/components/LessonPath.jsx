@@ -1,69 +1,109 @@
 'use client';
 
-import React, { useState, useEffect } from 'react';
-import { useGame } from '../context/GameContext';
-import { LANGUAGES } from '../data/languages';
-import { Award, Check, ChevronDown, ChevronRight, Flame, Lock, Play, Sparkles, Volume2 } from 'lucide-react';
-import { soundEngine } from '../lib/audio';
+import React, { useState, useEffect, useMemo } from 'react';
 import Link from 'next/link';
-import TutoringCard from './TutoringCard';
+import {
+  Award,
+  BookOpen,
+  Check,
+  ChevronDown,
+  ChevronRight,
+  Flame,
+  GraduationCap,
+  Heart,
+  Layers,
+  Lock,
+  Play,
+  Sparkles,
+  Star,
+  Volume2,
+} from 'lucide-react';
+import { useGame } from '../context/GameContext';
+import { useAuth } from '../context/AuthContext';
+import { LANGUAGES } from '../data/languages';
+import { soundEngine } from '../lib/audio';
 import { learnPath } from '../lib/learnTabs';
+import { splitCourseTitle, groupUnitsByLevel, levelCode } from '../lib/courseText';
+import TutoringCard from './TutoringCard';
 import './lessonPath.css';
 
+const getUnitKey = (u, idx) => u.id || u.unitId || `unit-${idx}`;
+
+const isReviewLesson = (lesson) =>
+  lesson.isReview || lesson.id.includes('review') || lesson.title.toLowerCase().includes('review');
+
+// "Nivel A1: Inicial (Principiante)" -> "Inicial (Principiante)"
+const levelName = (level) => level.replace(/^[^:]{1,40}:\s*/, '') || level;
+
+function ProgressRing({ percent }) {
+  const r = 34;
+  const c = 2 * Math.PI * r;
+  return (
+    <div className="progress-ring" role="img" aria-label={`${percent}% of the course complete`}>
+      <svg viewBox="0 0 80 80" aria-hidden="true">
+        <circle className="progress-ring-track" cx="40" cy="40" r={r} />
+        <circle
+          className="progress-ring-fill"
+          cx="40"
+          cy="40"
+          r={r}
+          strokeDasharray={c}
+          strokeDashoffset={c - (c * percent) / 100}
+        />
+      </svg>
+      <span className="progress-ring-label">
+        <strong>{percent}%</strong>
+        <span>done</span>
+      </span>
+    </div>
+  );
+}
+
 export default function LessonPath() {
-  const { 
-    currentLanguage, 
-    startLesson, 
-    completedLessons, 
-    xp
-  } = useGame();
+  const { currentLanguage, startLesson, completedLessons, xp, streak, hearts } = useGame();
+  const { user, profile } = useAuth();
 
   const langData = LANGUAGES[currentLanguage] || LANGUAGES.pidgin;
-
-  const getUnitKey = (u, idx) => u.id || u.unitId || `unit-${idx}`;
-
-  // Only the unit holding the next lesson starts open.
-  const firstOpenUnitKey = () => {
-    const units = langData.units || [];
-    const idx = units.findIndex((u) => u.lessons.some((l) => !completedLessons.includes(l.id)));
-    const unitIdx = idx === -1 ? 0 : idx;
-    return units[unitIdx] ? getUnitKey(units[unitIdx], unitIdx) : null;
-  };
-  const [openUnitIds, setOpenUnitIds] = useState(() => new Set([firstOpenUnitKey()].filter(Boolean)));
-
-  // Reset when the language changes
-  useEffect(() => {
-    setOpenUnitIds(new Set([firstOpenUnitKey()].filter(Boolean)));
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [currentLanguage]);
-
-  const toggleUnit = (unitId) => {
-    setOpenUnitIds(prev => {
-      const next = new Set(prev);
-      if (next.has(unitId)) {
-        next.delete(unitId);
-      } else {
-        next.add(unitId);
-      }
-      return next;
-    });
-  };
-
-  const handleSpeak = (text) => {
-    soundEngine.speak(text, currentLanguage);
-  };
+  const units = langData.units || [];
 
   // Flatten the course into one ordered list so we can find the next lesson.
-  const allLessons = langData.units.flatMap((unit, unitIdx) =>
-    unit.lessons.map((lesson, lessonIdx) => ({ lesson, unitIdx, lessonIdx }))
+  const allLessons = useMemo(
+    () =>
+      units.flatMap((unit, unitIdx) =>
+        unit.lessons.map((lesson, lessonIdx) => ({ lesson, unitIdx, lessonIdx }))
+      ),
+    [units]
   );
   const totalLessons = allLessons.length;
   const doneCount = allLessons.filter(({ lesson }) => completedLessons.includes(lesson.id)).length;
   const nextUp = allLessons.find(({ lesson }) => !completedLessons.includes(lesson.id)) || null;
   const coursePct = totalLessons ? Math.round((doneCount / totalLessons) * 100) : 0;
 
-  const isReviewLesson = (lesson) =>
-    lesson.isReview || lesson.id.includes('review') || lesson.title.toLowerCase().includes('review');
+  const levelGroups = useMemo(() => groupUnitsByLevel(units), [units]);
+  const groups = levelGroups || [{ level: '', items: units.map((unit, unitIdx) => ({ unit, unitIdx })) }];
+
+  const focusUnitIdx = nextUp ? nextUp.unitIdx : 0;
+  const focusGroupIdx = Math.max(0, groups.findIndex((g) => g.items.some((it) => it.unitIdx === focusUnitIdx)));
+
+  // Only the level and unit holding the next lesson start open.
+  const initialOpen = () => ({
+    units: new Set(units[focusUnitIdx] ? [getUnitKey(units[focusUnitIdx], focusUnitIdx)] : []),
+    levels: new Set([focusGroupIdx]),
+  });
+  const [open, setOpen] = useState(initialOpen);
+
+  useEffect(() => {
+    setOpen(initialOpen());
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [currentLanguage]);
+
+  const toggle = (kind, key) =>
+    setOpen((prev) => {
+      const next = new Set(prev[kind]);
+      if (next.has(key)) next.delete(key);
+      else next.add(key);
+      return { ...prev, [kind]: next };
+    });
 
   // A lesson is open once every lesson before it is done.
   const isLessonUnlocked = (unitIdx, lessonIdx) => {
@@ -73,200 +113,323 @@ export default function LessonPath() {
     return completedLessons.includes(allLessons[flatIdx - 1].lesson.id);
   };
 
+  // The profile starts with the placeholder name 'Learner'; don't greet people with it.
+  const fullName = [profile?.displayName, user?.displayName].find((n) => n && n.trim() && n.trim() !== 'Learner') || '';
+  const firstName = fullName.trim().split(/\s+/)[0];
+  const nextUnit = nextUp ? units[nextUp.unitIdx] : null;
+  const nextLessonText = nextUp ? splitCourseTitle(nextUp.lesson.title) : null;
+  const nextUnitText = nextUnit ? splitCourseTitle(nextUnit.title) : null;
+  const nextLevel = nextUnit ? levelCode(nextUnit.level) || nextUnitText.tag : '';
+
+  const proverb = langData.cultureVault?.proverbOfDay;
+
   return (
-    <div className="curriculum-container">
-      <section className="course-header">
-        <img src={langData.badge} alt="" className="course-header-badge" />
-        <div className="course-header-text">
-          <h1 className="course-header-title">{langData.name}</h1>
-          <p className="course-header-motto">{langData.motto}</p>
+    <div className="learn-page">
+      {/* Welcome + next lesson */}
+      <section className="learn-hero" aria-labelledby="learn-hero-title">
+        <div className="learn-hero-top">
+          <img src={langData.badge} alt="" className="learn-hero-badge" />
+          <div className="learn-hero-greeting">
+            <p className="learn-hero-kicker">{langData.name} course</p>
+            <h1 id="learn-hero-title" className="learn-hero-title">
+              {doneCount === 0 ? 'Welcome' : 'Welcome back'}
+              {firstName ? `, ${firstName}` : ''}
+            </h1>
+          </div>
+          <button
+            type="button"
+            className="greeting-chip"
+            onClick={() => soundEngine.speak(langData.greeting, currentLanguage)}
+            aria-label={`Listen: ${langData.greeting}`}
+          >
+            <Volume2 size={16} aria-hidden="true" />
+            <span>{langData.greeting}</span>
+          </button>
         </div>
-        <button
-          type="button"
-          className="course-greeting-btn"
-          onClick={() => handleSpeak(langData.greeting)}
-          aria-label={`Listen: ${langData.greeting}`}
-        >
-          <Volume2 size={16} />
-          <span>{langData.greeting}</span>
-        </button>
-      </section>
 
-      <div className="curriculum-layout">
-        <div className="units-roadmap-flow">
-          <section className="continue-card">
-            <div className="continue-card-text">
-              {nextUp ? (
-                <>
-                  <span className="continue-eyebrow">
-                    Up next · Unit {nextUp.unitIdx + 1}, {isReviewLesson(nextUp.lesson) ? 'Checkpoint' : `Lesson ${nextUp.lessonIdx + 1}`}
+        <div className="next-card">
+          <div className="next-card-main">
+            {nextUp ? (
+              <>
+                <p className="next-card-eyebrow">
+                  <span className="next-card-dot" aria-hidden="true" />
+                  Up next
+                  {nextLevel && <span className="level-chip level-chip-sm">{nextLevel}</span>}
+                  <span className="next-card-where">
+                    Unit {nextUp.unitIdx + 1} ·{' '}
+                    {isReviewLesson(nextUp.lesson) ? 'Checkpoint' : `Lesson ${nextUp.lessonIdx + 1}`}
                   </span>
-                  <h2 className="continue-title">{nextUp.lesson.title}</h2>
-                </>
-              ) : (
-                <>
-                  <span className="continue-eyebrow">Course complete</span>
-                  <h2 className="continue-title">You've finished every {langData.name} lesson</h2>
-                </>
-              )}
-              <div className="continue-progress">
-                <div className="continue-progress-track">
-                  <div className="continue-progress-fill" style={{ width: `${coursePct}%` }} />
-                </div>
-                <span className="continue-progress-label">{doneCount} of {totalLessons} lessons</span>
-              </div>
-            </div>
-            {nextUp && (
-              <button
-                type="button"
-                className="continue-btn"
-                onClick={() => startLesson(nextUp.lesson)}
-              >
-                {doneCount === 0 ? 'Start' : 'Continue'} <ChevronRight size={18} />
-              </button>
-            )}
-          </section>
-
-          <div className="unit-list">
-            {langData.units.map((unit, unitIdx) => {
-              const unitKey = getUnitKey(unit, unitIdx);
-              const isOpen = openUnitIds.has(unitKey);
-              const completedInUnit = unit.lessons.filter((l) => completedLessons.includes(l.id)).length;
-              const unitPct = unit.lessons.length ? Math.round((completedInUnit / unit.lessons.length) * 100) : 0;
-              const isUnitComplete = completedInUnit === unit.lessons.length && unit.lessons.length > 0;
-              const panelId = `unit-panel-${unitKey}`;
-
-              return (
-                <div key={unitKey} className={`unit-row ${isOpen ? 'is-open' : ''}`}>
+                </p>
+                <h2 className="next-card-title">{nextLessonText.title}</h2>
+                <p className="next-card-sub">
+                  {nextUnitText.title}
+                  {nextLessonText.gloss ? ` · ${nextLessonText.gloss}` : ''}
+                </p>
+                <div className="next-card-actions">
                   <button
                     type="button"
-                    className="unit-row-header"
-                    aria-expanded={isOpen}
-                    aria-controls={panelId}
-                    onClick={() => toggleUnit(unitKey)}
+                    className="next-card-btn"
+                    onClick={() => startLesson(nextUp.lesson)}
                   >
-                    <span className={`unit-number ${isUnitComplete ? 'is-complete' : ''}`}>
-                      {isUnitComplete ? <Check size={16} strokeWidth={3} /> : unitIdx + 1}
-                    </span>
-                    <span className="unit-row-text">
-                      <span className="unit-row-title">{unit.title}</span>
-                      <span className="unit-row-desc">{unit.subtitle}</span>
-                    </span>
-                    <span className="unit-row-progress" aria-label={`${completedInUnit} of ${unit.lessons.length} lessons done`}>
-                      <span className="unit-row-track">
-                        <span className="unit-row-fill" style={{ width: `${unitPct}%` }} />
-                      </span>
-                      <span className="unit-row-count">{completedInUnit}/{unit.lessons.length}</span>
-                    </span>
-                    <ChevronDown size={18} className="unit-row-chevron" aria-hidden="true" />
+                    <Play size={16} fill="currentColor" aria-hidden="true" />
+                    {doneCount === 0 ? 'Start first lesson' : 'Continue'}
                   </button>
-
-                  {isOpen && (
-                    <ol className="lesson-list" id={panelId}>
-                      {unit.lessons.map((lesson, lessonIdx) => {
-                        const isCompleted = completedLessons.includes(lesson.id);
-                        const isReview = isReviewLesson(lesson);
-                        const isUnlocked = isLessonUnlocked(unitIdx, lessonIdx);
-                        const isNext = nextUp && nextUp.lesson.id === lesson.id;
-                        const state = isCompleted ? 'is-done' : isUnlocked ? 'is-open' : 'is-locked';
-
-                        return (
-                          <li key={lesson.id} className={`lesson-row ${state} ${isNext ? 'is-next' : ''} ${isReview ? 'is-review' : ''}`}>
-                            <span className="lesson-status" aria-hidden="true">
-                              {isCompleted ? (
-                                <Check size={16} strokeWidth={3} />
-                              ) : isReview ? (
-                                <Award size={16} />
-                              ) : isUnlocked ? (
-                                <Play size={14} fill="currentColor" />
-                              ) : (
-                                <Lock size={14} />
-                              )}
-                            </span>
-                            <span className="lesson-row-text">
-                              <span className="lesson-row-eyebrow">
-                                {isReview ? 'Checkpoint' : `Lesson ${lessonIdx + 1}`} · +{lesson.xp} XP
-                              </span>
-                              <span className="lesson-row-title">{lesson.title}</span>
-                              <span className="lesson-row-desc">{lesson.description}</span>
-                            </span>
-                            {isUnlocked ? (
-                              <button
-                                type="button"
-                                id={`lesson-node-${lesson.id}`}
-                                className={`node-start-label-btn ${isNext ? 'is-primary' : ''}`}
-                                onClick={() => startLesson(lesson)}
-                              >
-                                {isCompleted ? 'Redo' : 'Start'}
-                              </button>
-                            ) : (
-                              <span className="lesson-locked-label">Locked</span>
-                            )}
-                          </li>
-                        );
-                      })}
-                    </ol>
-                  )}
+                  <span className="next-card-meta">
+                    {nextUp.lesson.questions?.length || 10} questions · +{nextUp.lesson.xp || 20} XP
+                  </span>
                 </div>
-              );
-            })}
+              </>
+            ) : (
+              <>
+                <p className="next-card-eyebrow">Course complete</p>
+                <h2 className="next-card-title">You've finished every {langData.name} lesson</h2>
+                <p className="next-card-sub">Redo any lesson below, or test yourself in Exams.</p>
+                <div className="next-card-actions">
+                  <Link href={learnPath('cbt')} className="next-card-btn">
+                    <GraduationCap size={16} aria-hidden="true" /> Go to Exams
+                  </Link>
+                </div>
+              </>
+            )}
           </div>
+          <ProgressRing percent={coursePct} />
         </div>
 
-        <aside className="curriculum-sidebar">
-          {/* Daily Quest Card */}
-          <div className="sidebar-widget quest-widget">
-            <div className="widget-header">
-              <Flame size={18} className="flame-accent" />
-              <h3>Today's Quests</h3>
-            </div>
-            <div className="quest-list">
-              <div className="quest-item">
-                <div className="quest-info">
-                  <span className="quest-title">Earn 50 XP</span>
-                  <div className="quest-progress-bar">
-                    <div 
-                      className="quest-fill" 
-                      style={{ width: `${Math.min(100, xp % 100)}%` }} 
-                    />
-                  </div>
-                </div>
-                <span className="quest-reward">🌟 +10 Bonus</span>
-              </div>
+        <dl className="stat-row">
+          <div className="stat-tile">
+            <dt><Flame size={16} className="stat-icon is-streak" aria-hidden="true" /> Streak</dt>
+            <dd>{streak || 0}</dd>
+          </div>
+          <div className="stat-tile">
+            <dt><Star size={16} className="stat-icon is-xp" aria-hidden="true" /> Total XP</dt>
+            <dd>{xp || 0}</dd>
+          </div>
+          <div className="stat-tile">
+            <dt><Heart size={16} className="stat-icon is-heart" aria-hidden="true" /> Hearts</dt>
+            <dd>{hearts ?? 5}<span className="stat-of">/5</span></dd>
+          </div>
+          <div className="stat-tile">
+            <dt><BookOpen size={16} className="stat-icon is-lessons" aria-hidden="true" /> Lessons</dt>
+            <dd>{doneCount}<span className="stat-of">/{totalLessons}</span></dd>
+          </div>
+        </dl>
+      </section>
 
-              <div className="quest-item">
-                <div className="quest-info">
-                  <span className="quest-title">Complete 1 Lesson</span>
-                  <div className="quest-progress-bar">
-                    <div 
-                      className="quest-fill" 
-                      style={{ width: `${completedLessons.length > 0 ? 100 : 0}%` }} 
-                    />
-                  </div>
-                </div>
-                <span className="quest-reward">🔥 Maintain Streak</span>
-              </div>
-            </div>
+      <div className="learn-layout">
+        {/* Course map */}
+        <section className="course-map" aria-labelledby="course-map-title">
+          <div className="course-map-head">
+            <h2 id="course-map-title">Course map</h2>
+            <span className="course-map-count">
+              {units.length} units · {totalLessons} lessons
+            </span>
           </div>
 
-          <TutoringCard />
+          {groups.map((group, groupIdx) => {
+            const groupLessons = group.items.flatMap(({ unit }) => unit.lessons);
+            const groupDone = groupLessons.filter((l) => completedLessons.includes(l.id)).length;
+            const groupPct = groupLessons.length ? Math.round((groupDone / groupLessons.length) * 100) : 0;
+            const isGrouped = Boolean(levelGroups);
+            const isGroupOpen = !isGrouped || open.levels.has(groupIdx);
+            const groupPanelId = `level-panel-${groupIdx}`;
+            const code = levelCode(group.level) || String(groupIdx + 1);
 
-          {/* Culture Snack Widget */}
-          <div className="sidebar-widget culture-snack-widget">
+            return (
+              <div
+                key={`${group.level}-${groupIdx}`}
+                className={`level-block ${isGroupOpen ? 'is-open' : ''} ${groupIdx === focusGroupIdx ? 'is-current' : ''}`}
+              >
+                {isGrouped && (
+                  <button
+                    type="button"
+                    className="level-header"
+                    aria-expanded={isGroupOpen}
+                    aria-controls={groupPanelId}
+                    onClick={() => toggle('levels', groupIdx)}
+                  >
+                    <span className={`level-chip ${groupDone === groupLessons.length && groupLessons.length ? 'is-complete' : ''}`}>
+                      {code}
+                    </span>
+                    <span className="level-header-text">
+                      <span className="level-header-title">{levelName(group.level)}</span>
+                      <span className="level-header-meta">
+                        {group.items.length} units · {groupDone} of {groupLessons.length} lessons done
+                      </span>
+                    </span>
+                    <span className="mini-track" aria-hidden="true">
+                      <span className="mini-fill" style={{ width: `${groupPct}%` }} />
+                    </span>
+                    <ChevronDown size={18} className="chevron" aria-hidden="true" />
+                  </button>
+                )}
+
+                {isGroupOpen && (
+                  <div className="unit-stack" id={isGrouped ? groupPanelId : undefined}>
+                    {group.items.map(({ unit, unitIdx }) => {
+                      const unitKey = getUnitKey(unit, unitIdx);
+                      const isOpen = open.units.has(unitKey);
+                      const doneInUnit = unit.lessons.filter((l) => completedLessons.includes(l.id)).length;
+                      const unitPct = unit.lessons.length ? Math.round((doneInUnit / unit.lessons.length) * 100) : 0;
+                      const isUnitComplete = doneInUnit === unit.lessons.length && unit.lessons.length > 0;
+                      const isUnitLocked = !isUnitComplete && !isLessonUnlocked(unitIdx, 0);
+                      const isCurrent = unitIdx === focusUnitIdx && !!nextUp;
+                      const { title, gloss, tag } = splitCourseTitle(unit.title);
+                      const panelId = `unit-panel-${unitKey}`;
+
+                      return (
+                        <div
+                          key={unitKey}
+                          className={`unit-card ${isOpen ? 'is-open' : ''} ${isCurrent ? 'is-current' : ''} ${isUnitLocked ? 'is-locked' : ''} ${isUnitComplete ? 'is-complete' : ''}`}
+                        >
+                          <button
+                            type="button"
+                            className="unit-card-header"
+                            aria-expanded={isOpen}
+                            aria-controls={panelId}
+                            onClick={() => toggle('units', unitKey)}
+                          >
+                            <span className="unit-badge" aria-hidden="true">
+                              {isUnitComplete ? (
+                                <Check size={18} strokeWidth={3} />
+                              ) : isUnitLocked ? (
+                                <Lock size={15} />
+                              ) : (
+                                unitIdx + 1
+                              )}
+                            </span>
+                            <span className="unit-card-text">
+                              <span className="unit-card-eyebrow">
+                                Unit {unitIdx + 1}
+                                {!isGrouped && tag && <span className="level-chip level-chip-sm">{tag}</span>}
+                                {isCurrent && <span className="current-pill">In progress</span>}
+                              </span>
+                              <span className="unit-card-title">{title}</span>
+                              {(gloss || unit.subtitle) && (
+                                <span className="unit-card-desc">{gloss || unit.subtitle}</span>
+                              )}
+                            </span>
+                            <span
+                              className="unit-card-progress"
+                              aria-label={`${doneInUnit} of ${unit.lessons.length} lessons done`}
+                            >
+                              <span className="mini-track">
+                                <span className="mini-fill" style={{ width: `${unitPct}%` }} />
+                              </span>
+                              <span className="unit-card-count">
+                                {doneInUnit}/{unit.lessons.length}
+                              </span>
+                            </span>
+                            <ChevronDown size={18} className="chevron" aria-hidden="true" />
+                          </button>
+
+                          {isOpen && (
+                            <div className="unit-card-body" id={panelId}>
+                              {gloss && unit.subtitle && <p className="unit-card-summary">{unit.subtitle}</p>}
+                              <ol className="lesson-list">
+                                {unit.lessons.map((lesson, lessonIdx) => {
+                                  const isCompleted = completedLessons.includes(lesson.id);
+                                  const isReview = isReviewLesson(lesson);
+                                  const isUnlocked = isLessonUnlocked(unitIdx, lessonIdx);
+                                  const isNext = nextUp && nextUp.lesson.id === lesson.id;
+                                  const state = isCompleted ? 'is-done' : isUnlocked ? 'is-open' : 'is-locked';
+                                  const lt = splitCourseTitle(lesson.title);
+
+                                  return (
+                                    <li
+                                      key={lesson.id}
+                                      className={`lesson-item ${state} ${isNext ? 'is-next' : ''} ${isReview ? 'is-review' : ''}`}
+                                    >
+                                      <span className="lesson-dot" aria-hidden="true">
+                                        {isCompleted ? (
+                                          <Check size={15} strokeWidth={3} />
+                                        ) : isReview ? (
+                                          <Award size={15} />
+                                        ) : isUnlocked ? (
+                                          <Play size={13} fill="currentColor" />
+                                        ) : (
+                                          <Lock size={13} />
+                                        )}
+                                      </span>
+                                      <span className="lesson-item-text">
+                                        <span className="lesson-item-eyebrow">
+                                          {isReview ? 'Checkpoint' : `Lesson ${lessonIdx + 1}`} · +{lesson.xp || 20} XP
+                                          {isCompleted && <span className="done-pill">Done</span>}
+                                        </span>
+                                        <span className="lesson-item-title">{lt.title}</span>
+                                        {lt.gloss && <span className="lesson-item-gloss">{lt.gloss}</span>}
+                                        {lesson.description && (
+                                          <span className="lesson-item-desc">{lesson.description}</span>
+                                        )}
+                                      </span>
+                                      {isUnlocked ? (
+                                        <button
+                                          type="button"
+                                          id={`lesson-node-${lesson.id}`}
+                                          className={`lesson-btn ${isNext ? 'is-primary' : ''}`}
+                                          onClick={() => startLesson(lesson)}
+                                          aria-label={`${isCompleted ? 'Redo' : 'Start'} ${lt.title}`}
+                                        >
+                                          {isCompleted ? 'Redo' : 'Start'}
+                                        </button>
+                                      ) : (
+                                        <span className="lesson-locked">Locked</span>
+                                      )}
+                                    </li>
+                                  );
+                                })}
+                              </ol>
+                            </div>
+                          )}
+                        </div>
+                      );
+                    })}
+                  </div>
+                )}
+              </div>
+            );
+          })}
+        </section>
+
+        {/* Sidebar */}
+        <aside className="learn-sidebar" aria-label="More ways to practise">
+          <div className="sidebar-widget practice-card">
             <div className="widget-header">
-              <Sparkles size={18} className="sparkle-accent" />
-              <h3>Lingo Culture Snack</h3>
+              <Layers size={18} className="practice-icon" aria-hidden="true" />
+              <h3>Practice</h3>
             </div>
-            <blockquote className="proverb-quote">
-              "{langData.cultureVault.proverbOfDay.proverb}"
-            </blockquote>
-            <p className="proverb-meaning">
-              <strong>Meaning:</strong> {langData.cultureVault.proverbOfDay.translation}
-            </p>
-            <Link href={learnPath('culture')} className="view-vault-btn">
-              Explore Culture Vault <ChevronRight size={15} />
+            <Link href={learnPath('flashcards')} className="practice-link">
+              <span className="practice-link-icon is-cards" aria-hidden="true"><Layers size={18} /></span>
+              <span className="practice-link-text">
+                <strong>Flashcards</strong>
+                <span>Review words for each unit</span>
+              </span>
+              <ChevronRight size={16} aria-hidden="true" />
+            </Link>
+            <Link href={learnPath('cbt')} className="practice-link">
+              <span className="practice-link-icon is-exams" aria-hidden="true"><GraduationCap size={18} /></span>
+              <span className="practice-link-text">
+                <strong>Practice exams</strong>
+                <span>Timed tests by level</span>
+              </span>
+              <ChevronRight size={16} aria-hidden="true" />
             </Link>
           </div>
+
+          {proverb && (
+            <div className="sidebar-widget proverb-card">
+              <div className="widget-header">
+                <Sparkles size={18} className="proverb-icon" aria-hidden="true" />
+                <h3>Saying of the day</h3>
+              </div>
+              <blockquote className="proverb-quote">“{proverb.proverb}”</blockquote>
+              <p className="proverb-meaning">{proverb.translation}</p>
+              <Link href={learnPath('culture')} className="proverb-link">
+                More in Culture <ChevronRight size={15} aria-hidden="true" />
+              </Link>
+            </div>
+          )}
+
+          <TutoringCard />
         </aside>
       </div>
     </div>

@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useState, useEffect, useMemo } from 'react';
+import React, { useState, useEffect, useMemo, useRef } from 'react';
 import { useGame } from '../context/GameContext';
 import { soundEngine } from '../lib/audio';
 import { LANGUAGES } from '../data/languages';
@@ -13,9 +13,13 @@ import {
   Sparkles, 
   ArrowRight, 
   RotateCcw,
-  Award
+  Award,
+  Trophy,
+  Target,
+  Zap
 } from 'lucide-react';
 import { shuffleAllOptions } from '../lib/shuffleOptions';
+import { splitCourseTitle } from '../lib/courseText';
 import './quizModal.css';
 
 // Helper to safely get native/foreign term from a pair
@@ -96,6 +100,10 @@ export default function QuizModal() {
   const [feedbackStatus, setFeedbackStatus] = useState(null); // 'correct' | 'wrong' | null
   const [isFinished, setIsFinished] = useState(false);
   const [earnedLessonXp, setEarnedLessonXp] = useState(0);
+  const [confirmQuit, setConfirmQuit] = useState(false);
+  const [wrongIds, setWrongIds] = useState([]); // questions missed at least once
+  const [bestCombo, setBestCombo] = useState(0);
+  const keyHandlerRef = useRef(null);
 
   // Review mode tracking: ensures learner masters every mistake before advancing
   const [missedQuestionIds, setMissedQuestionIds] = useState([]);
@@ -127,6 +135,9 @@ export default function QuizModal() {
       setMissedQuestionIds([]);
       setIsReviewPhase(false);
       setHadReview(false);
+      setConfirmQuit(false);
+      setWrongIds([]);
+      setBestCombo(0);
       setShuffledQuestions(shuffleQuestions(activeLesson.questions));
     } else {
       setShuffledQuestions([]);
@@ -154,6 +165,26 @@ export default function QuizModal() {
       if (text) soundEngine.speak(text, currentLanguage);
     }
   }, [currentIndex, currentQ, currentLanguage]);
+
+  useEffect(() => {
+    if (combo > bestCombo) setBestCombo(combo);
+  }, [combo, bestCombo]);
+
+  // Keyboard shortcuts: 1-4 pick an option, Enter checks or continues, Esc asks to leave
+  useEffect(() => {
+    if (!activeLesson) return undefined;
+    const onKey = (e) => keyHandlerRef.current && keyHandlerRef.current(e);
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [activeLesson]);
+
+  // Keep the page behind the lesson from scrolling
+  useEffect(() => {
+    if (!activeLesson) return undefined;
+    const prev = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+    return () => { document.body.style.overflow = prev; };
+  }, [activeLesson]);
 
   if (!activeLesson || !currentQ) return null;
 
@@ -248,6 +279,9 @@ export default function QuizModal() {
     } else {
       onAnswerWrong();
       setFeedbackStatus('wrong');
+      if (!isReviewPhase) {
+        setWrongIds(prev => (prev.includes(currentQ.id) ? prev : [...prev, currentQ.id]));
+      }
       // Track this question to be reviewed at the end of the lesson
       setMissedQuestionIds(prev => (prev.includes(currentQ.id) ? prev : [...prev, currentQ.id]));
     }
@@ -276,281 +310,359 @@ export default function QuizModal() {
     }
   };
 
-  const progressPercent = ((currentIndex + (feedbackStatus === 'correct' ? 1 : 0)) / questions.length) * 100;
+  const totalQuestions = activeLesson.questions?.length || questions.length || 1;
+  const answeredCount = currentIndex + (feedbackStatus ? 1 : 0);
+  const progressPercent = isReviewPhase ? 100 : (answeredCount / questions.length) * 100;
+  const accuracy = Math.max(0, Math.round(((totalQuestions - wrongIds.length) / totalQuestions) * 100));
+  const lessonText = splitCourseTitle(activeLesson.title || '');
+
+  const isChoice = currentQ.type === 'multiple_choice' || currentQ.type === 'audio_listen' || currentQ.type === 'fill_blank';
+  const canCheck = !(
+    (currentQ.type === 'scramble' && scrambleAnswer.length === 0) ||
+    (isChoice && !selectedOption) ||
+    (currentQ.type === 'matching' && matchedPairs.length < (currentQ.pairs || []).length)
+  );
+
+  const TYPE_LABELS = {
+    multiple_choice: 'Choose the right answer',
+    audio_listen: 'Listen and choose',
+    fill_blank: 'Fill in the blank',
+    scramble: 'Build the sentence',
+    matching: 'Match the pairs',
+  };
+
+  const requestClose = () => {
+    if (isFinished || (currentIndex === 0 && !feedbackStatus)) {
+      closeLesson();
+    } else {
+      setConfirmQuit(true);
+    }
+  };
+
+  keyHandlerRef.current = (e) => {
+    if (e.defaultPrevented || e.altKey || e.ctrlKey || e.metaKey) return;
+    const tag = (e.target && e.target.tagName) || '';
+    if (tag === 'INPUT' || tag === 'TEXTAREA') return;
+    if (e.key === 'Escape') {
+      e.preventDefault();
+      if (confirmQuit) setConfirmQuit(false);
+      else requestClose();
+      return;
+    }
+    if (confirmQuit) return;
+    if (isFinished) {
+      if (e.key === 'Enter') { e.preventDefault(); closeLesson(); }
+      return;
+    }
+    if (e.key === 'Enter') {
+      e.preventDefault();
+      if (feedbackStatus) handleNextQuestion();
+      else if (canCheck) handleCheckAnswer(false);
+      return;
+    }
+    if (!feedbackStatus && isChoice && /^[1-9]$/.test(e.key)) {
+      const opt = (currentQ.options || [])[Number(e.key) - 1];
+      if (opt !== undefined) setSelectedOption(opt);
+    }
+  };
 
   return (
-    <div className="quiz-modal-overlay">
+    <div className="quiz-modal-overlay" role="dialog" aria-modal="true" aria-label={`Lesson: ${lessonText.title}`}>
       <div className="quiz-modal-container">
-        {/* Top Header */}
+        {/* Top bar */}
         <div className="quiz-top-bar">
-          <button 
-            className="quiz-close-btn" 
-            onClick={closeLesson}
-            aria-label="Exit lesson"
+          <button
+            className="quiz-close-btn"
+            onClick={requestClose}
+            aria-label="Leave lesson"
           >
             <X size={22} />
           </button>
 
-          {/* Progress bar */}
-          <div className="quiz-progress-track">
-            <div 
-              className="quiz-progress-fill" 
-              style={{ width: `${progressPercent}%` }}
-            />
+          <div className="quiz-progress">
+            <div
+              className="quiz-progress-track"
+              role="progressbar"
+              aria-valuemin={0}
+              aria-valuemax={questions.length}
+              aria-valuenow={isFinished ? questions.length : answeredCount}
+              aria-label="Lesson progress"
+            >
+              <div
+                className={`quiz-progress-fill ${isReviewPhase && !isFinished ? 'is-review' : ''}`}
+                style={{ width: `${isFinished ? 100 : progressPercent}%` }}
+              />
+            </div>
+            {!isFinished && (
+              <span className="quiz-progress-count">
+                {isReviewPhase ? 'Review ' : ''}{currentIndex + 1}/{questions.length}
+              </span>
+            )}
           </div>
 
-          {/* Hearts indicator */}
-          <div className="quiz-hearts-pill">
+          <div className="quiz-hearts-pill" aria-label={`${hearts} hearts left`}>
             <Heart size={20} className="heart-fill-icon" />
             <span>{hearts}</span>
           </div>
         </div>
 
-        {/* Finished Screen */}
+        {/* Leave confirmation */}
+        {confirmQuit && (
+          <div className="quiz-quit-bar" role="alertdialog" aria-label="Leave this lesson?">
+            <p>
+              <strong>Leave this lesson?</strong> Your answers so far won't be saved.
+            </p>
+            <div className="quiz-quit-actions">
+              <button className="quiz-quit-stay" onClick={() => setConfirmQuit(false)} autoFocus>
+                Keep going
+              </button>
+              <button className="quiz-quit-leave" onClick={closeLesson}>
+                Leave
+              </button>
+            </div>
+          </div>
+        )}
+
         {isFinished ? (
+          /* Finished screen */
           <div className="lesson-finished-screen">
-            <div className="celebration-mascot-wrap">
-              <img 
-                src="/images/mascot.jpg" 
-                alt="FliksLingo celebration" 
-                className="mascot-finish-img"
-              />
+            <div className="finish-badge" aria-hidden="true">
+              <Trophy size={44} />
             </div>
-            <div className="trophy-sparkle-row">
-              <Sparkles size={28} className="gold-sparkle" />
-              <h2 className="finish-title">Lesson Completed!</h2>
-              <Sparkles size={28} className="gold-sparkle" />
-            </div>
+            <h2 className="finish-title">Lesson complete!</h2>
             <p className="finish-subtitle">
-              You are mastering {LANGUAGES[currentLanguage]?.name || 'a new language'} like a champion!
+              {lessonText.title} · {LANGUAGES[currentLanguage]?.name || 'your course'}
             </p>
 
             {hadReview && (
               <div className="review-mastered-note">
                 <Sparkles size={16} />
-                <span>All missed questions reviewed & mastered!</span>
+                <span>You went back over every question you missed</span>
               </div>
             )}
 
             <div className="finish-metrics-grid">
-              <div className="finish-metric-card">
-                <span className="metric-label">XP Gained</span>
-                <span className="metric-val xp-val">+{earnedLessonXp + (activeLesson.xp || 20)} XP</span>
+              <div className="finish-metric-card is-xp">
+                <span className="metric-icon"><Zap size={18} /></span>
+                <span className="metric-val">+{earnedLessonXp + (activeLesson.xp || 20)}</span>
+                <span className="metric-label">XP earned</span>
               </div>
-              <div className="finish-metric-card">
-                <span className="metric-label">Accuracy</span>
-                <span className="metric-val">100% Mastered</span>
+              <div className="finish-metric-card is-accuracy">
+                <span className="metric-icon"><Target size={18} /></span>
+                <span className="metric-val">{accuracy}%</span>
+                <span className="metric-label">First-try accuracy</span>
               </div>
-              <div className="finish-metric-card">
-                <span className="metric-label">Combo Multiplier</span>
-                <span className="metric-val combo-val">{combo}x Streak</span>
+              <div className="finish-metric-card is-combo">
+                <span className="metric-icon"><Award size={18} /></span>
+                <span className="metric-val">{bestCombo}</span>
+                <span className="metric-label">Best streak</span>
               </div>
             </div>
 
-            <button 
-              className="continue-big-btn finish-btn"
-              onClick={closeLesson}
-            >
-              Continue Learning <ArrowRight size={20} />
+            <button className="continue-big-btn finish-btn" onClick={closeLesson} autoFocus>
+              Continue <ArrowRight size={20} />
             </button>
           </div>
         ) : (
-          /* Active Question Screen */
-          <div className="quiz-body-content">
-            {/* Combo indicator */}
-            {combo > 1 && (
-              <div className="combo-floating-badge">
-                🔥 {combo} In a Row! Keep the flame alive!
+          /* Active question */
+          <div className="quiz-body-scroll">
+            <div className="quiz-body-content">
+              <div className="quiz-badges">
+                <span className="quiz-type-label">{TYPE_LABELS[currentQ.type] || 'Question'}</span>
+                {isReviewPhase && (
+                  <span className="review-phase-badge">
+                    <RotateCcw size={14} />
+                    Practising what you missed
+                  </span>
+                )}
+                {combo > 1 && (
+                  <span className="combo-floating-badge">🔥 {combo} in a row</span>
+                )}
               </div>
-            )}
 
-            {/* Review mode indicator */}
-            {isReviewPhase && (
-              <div className="review-phase-badge">
-                <RotateCcw size={15} />
-                <span>Review Mode · Practice what you missed ({currentIndex + 1} of {questions.length})</span>
-              </div>
-            )}
+              {/* Question prompt */}
+              <div className="question-prompt-header">
+                {(currentQ.type !== 'fill_blank' || currentQ.sentence) && (
+                  <h2 className="q-prompt-text">{currentQ.prompt}</h2>
+                )}
 
-            {/* Question prompt header */}
-            <div className="question-prompt-header">
-              <h2 className="q-prompt-text">{currentQ.prompt}</h2>
-
-              {currentQ.type === 'audio_listen' && (
-                <div className="audio-prompt-box">
-                  <button 
-                    className="big-audio-play-btn"
-                    onClick={playAudioPrompt}
-                    aria-label="Play audio snippet"
-                  >
-                    <Volume2 size={36} />
-                  </button>
-                  <span className="audio-tap-hint">Tap to listen to pronunciation</span>
-                </div>
-              )}
-            </div>
-
-            {/* Question Formats */}
-            <div className="question-interactive-area">
-              {/* 1. Multiple Choice & Audio Listen */}
-              {(currentQ.type === 'multiple_choice' || currentQ.type === 'audio_listen') && (
-                <div className="options-grid">
-                  {currentQ.options.map((opt, idx) => (
+                {currentQ.type === 'audio_listen' && (
+                  <div className="audio-prompt-box">
                     <button
-                      key={idx}
-                      className={`option-card-btn ${selectedOption === opt ? 'selected' : ''}`}
-                      onClick={() => !feedbackStatus && setSelectedOption(opt)}
-                      disabled={feedbackStatus !== null}
+                      className="big-audio-play-btn"
+                      onClick={playAudioPrompt}
+                      aria-label="Play the audio again"
                     >
-                      <span className="option-index">{idx + 1}</span>
-                      <span className="option-text">{opt}</span>
+                      <Volume2 size={32} />
                     </button>
-                  ))}
-                </div>
-              )}
+                    <span className="audio-tap-hint">Tap to hear it again</span>
+                  </div>
+                )}
+              </div>
 
-              {/* 2. Scramble / Sentence Builder */}
-              {currentQ.type === 'scramble' && (
-                <div className="scramble-builder-area">
-                  {/* Target constructed sentence line */}
-                  <div className="scramble-drop-line">
-                    {scrambleAnswer.length === 0 ? (
-                      <span className="drop-placeholder">Tap words below to arrange your sentence</span>
-                    ) : (
-                      scrambleAnswer.map((tok) => (
+              <div className="question-interactive-area">
+                {/* Multiple choice & listening */}
+                {(currentQ.type === 'multiple_choice' || currentQ.type === 'audio_listen') && (
+                  <div className="options-grid">
+                    {currentQ.options.map((opt, idx) => {
+                      const isPicked = selectedOption === opt;
+                      const isRight = feedbackStatus && opt === currentQ.correctAnswer;
+                      const isWrongPick = feedbackStatus === 'wrong' && isPicked;
+                      return (
+                        <button
+                          key={idx}
+                          className={`option-card-btn ${isPicked ? 'selected' : ''} ${isRight ? 'is-right' : ''} ${isWrongPick ? 'is-wrong' : ''}`}
+                          onClick={() => !feedbackStatus && setSelectedOption(opt)}
+                          disabled={feedbackStatus !== null}
+                          aria-pressed={isPicked}
+                        >
+                          <span className="option-index">{idx + 1}</span>
+                          <span className="option-text">{opt}</span>
+                        </button>
+                      );
+                    })}
+                  </div>
+                )}
+
+                {/* Sentence builder */}
+                {currentQ.type === 'scramble' && (
+                  <div className="scramble-builder-area">
+                    <div className="scramble-drop-line">
+                      {scrambleAnswer.length === 0 ? (
+                        <span className="drop-placeholder">Tap the words below in the right order</span>
+                      ) : (
+                        scrambleAnswer.map((tok) => (
+                          <button
+                            key={tok.id}
+                            className="word-token-chip active"
+                            onClick={() => handleReturnToken(tok)}
+                          >
+                            {tok.word}
+                          </button>
+                        ))
+                      )}
+                    </div>
+
+                    <div className="word-bank-tray">
+                      {availableTokens.map((tok) => (
                         <button
                           key={tok.id}
-                          className="word-token-chip active"
-                          onClick={() => handleReturnToken(tok)}
+                          className="word-token-chip"
+                          onClick={() => handleSelectToken(tok)}
                         >
                           {tok.word}
                         </button>
-                      ))
-                    )}
-                  </div>
-
-                  {/* Available word bank */}
-                  <div className="word-bank-tray">
-                    {availableTokens.map((tok) => (
-                      <button
-                        key={tok.id}
-                        className="word-token-chip"
-                        onClick={() => handleSelectToken(tok)}
-                      >
-                        {tok.word}
-                      </button>
-                    ))}
-                  </div>
-                </div>
-              )}
-
-              {/* 3. Matching Pairs */}
-              {currentQ.type === 'matching' && (
-                <div className="matching-columns-grid">
-                  <div className="matching-col">
-                    <span className="col-label">Native Phrase</span>
-                    {(currentQ.pairs || []).map((p, i) => {
-                      const nativeText = getPairNative(p);
-                      const isMatched = matchedPairs.includes(nativeText);
-                      const isSelected = selectedNative === nativeText;
-                      return (
-                        <button
-                          key={i}
-                          className={`match-tile-btn ${isMatched ? 'matched' : ''} ${isSelected ? 'selected' : ''}`}
-                          onClick={() => !isMatched && handleMatchSelect('native', nativeText)}
-                          disabled={isMatched}
-                        >
-                          {nativeText}
-                        </button>
-                      );
-                    })}
-                  </div>
-
-                  <div className="matching-col">
-                    <span className="col-label">English Translation</span>
-                    {(shuffledEnglishPairs.length > 0 ? shuffledEnglishPairs : (currentQ.pairs || [])).map((p, i) => {
-                      const nativeKey = getPairNative(p);
-                      const englishText = getPairEnglish(p);
-                      const isMatched = matchedPairs.includes(nativeKey);
-                      const isSelected = selectedEnglish === englishText;
-                      return (
-                        <button
-                          key={`${englishText}-${i}`}
-                          className={`match-tile-btn ${isMatched ? 'matched' : ''} ${isSelected ? 'selected' : ''}`}
-                          onClick={() => !isMatched && handleMatchSelect('english', englishText)}
-                          disabled={isMatched}
-                        >
-                          {englishText}
-                        </button>
-                      );
-                    })}
-                  </div>
-                </div>
-              )}
-
-              {/* 4. Fill in the Blank */}
-              {currentQ.type === 'fill_blank' && (() => {
-                const raw = currentQ.sentence || currentQ.prompt || '';
-                const normalized = raw.includes('___') ? raw : raw.replace(/_{3,}/g, '___');
-                const parts = normalized.includes('___') ? normalized.split('___') : [normalized, ''];
-                return (
-                  <div className="fill-blank-area">
-                    <div className="sentence-with-blank">
-                      {parts.map((part, i, arr) => (
-                        <React.Fragment key={i}>
-                          <span>{part}</span>
-                          {i < arr.length - 1 && (
-                            <span className={`blank-slot ${selectedOption ? 'filled' : ''}`}>
-                              {selectedOption || '_____'}
-                            </span>
-                          )}
-                        </React.Fragment>
-                      ))}
-                    </div>
-
-                    <div className="blank-options-row">
-                      {(currentQ.options || []).map((opt, i) => (
-                        <button
-                          key={i}
-                          className={`blank-option-chip ${selectedOption === opt ? 'selected' : ''}`}
-                          onClick={() => !feedbackStatus && setSelectedOption(opt)}
-                          disabled={feedbackStatus !== null}
-                        >
-                          {opt}
-                        </button>
                       ))}
                     </div>
                   </div>
-                );
-              })()}
+                )}
+
+                {/* Matching pairs */}
+                {currentQ.type === 'matching' && (
+                  <div className="matching-columns-grid">
+                    <div className="matching-col">
+                      {(currentQ.pairs || []).map((p, i) => {
+                        const nativeText = getPairNative(p);
+                        const isMatched = matchedPairs.includes(nativeText);
+                        const isSelected = selectedNative === nativeText;
+                        return (
+                          <button
+                            key={i}
+                            className={`match-tile-btn ${isMatched ? 'matched' : ''} ${isSelected ? 'selected' : ''}`}
+                            onClick={() => !isMatched && handleMatchSelect('native', nativeText)}
+                            disabled={isMatched}
+                          >
+                            {nativeText}
+                          </button>
+                        );
+                      })}
+                    </div>
+
+                    <div className="matching-col">
+                      {(shuffledEnglishPairs.length > 0 ? shuffledEnglishPairs : (currentQ.pairs || [])).map((p, i) => {
+                        const nativeKey = getPairNative(p);
+                        const englishText = getPairEnglish(p);
+                        const isMatched = matchedPairs.includes(nativeKey);
+                        const isSelected = selectedEnglish === englishText;
+                        return (
+                          <button
+                            key={`${englishText}-${i}`}
+                            className={`match-tile-btn ${isMatched ? 'matched' : ''} ${isSelected ? 'selected' : ''}`}
+                            onClick={() => !isMatched && handleMatchSelect('english', englishText)}
+                            disabled={isMatched}
+                          >
+                            {englishText}
+                          </button>
+                        );
+                      })}
+                    </div>
+                  </div>
+                )}
+
+                {/* Fill in the blank */}
+                {currentQ.type === 'fill_blank' && (() => {
+                  const raw = currentQ.sentence || currentQ.prompt || '';
+                  const normalized = raw.includes('___') ? raw : raw.replace(/_{3,}/g, '___');
+                  const parts = normalized.includes('___') ? normalized.split('___') : [normalized, ''];
+                  return (
+                    <div className="fill-blank-area">
+                      <p className="sentence-with-blank">
+                        {parts.map((part, i, arr) => (
+                          <React.Fragment key={i}>
+                            <span>{part}</span>
+                            {i < arr.length - 1 && (
+                              <span className={`blank-slot ${selectedOption ? 'filled' : ''} ${feedbackStatus || ''}`}>
+                                {selectedOption || '\u00a0'}
+                              </span>
+                            )}
+                          </React.Fragment>
+                        ))}
+                      </p>
+
+                      <div className="blank-options-row">
+                        {(currentQ.options || []).map((opt, i) => (
+                          <button
+                            key={i}
+                            className={`blank-option-chip ${selectedOption === opt ? 'selected' : ''} ${feedbackStatus && opt === currentQ.correctAnswer ? 'is-right' : ''} ${feedbackStatus === 'wrong' && selectedOption === opt ? 'is-wrong' : ''}`}
+                            onClick={() => !feedbackStatus && setSelectedOption(opt)}
+                            disabled={feedbackStatus !== null}
+                            aria-pressed={selectedOption === opt}
+                          >
+                            {opt}
+                          </button>
+                        ))}
+                      </div>
+                    </div>
+                  );
+                })()}
+              </div>
             </div>
           </div>
         )}
 
-        {/* Bottom Evaluation Tray */}
+        {/* Bottom tray: check button, then feedback */}
         {!isFinished && (
-          <div className={`quiz-footer-tray ${feedbackStatus || ''}`}>
+          <div className={`quiz-footer-tray ${feedbackStatus || ''}`} aria-live="polite">
             <div className="footer-tray-inner">
-              {feedbackStatus === 'correct' && (
-                <div className="feedback-message correct">
-                  <CheckCircle2 size={30} className="feedback-icon" />
+              {feedbackStatus ? (
+                <div className={`feedback-message ${feedbackStatus}`}>
+                  <span className="feedback-icon" aria-hidden="true">
+                    {feedbackStatus === 'correct' ? <CheckCircle2 size={26} /> : <XCircle size={26} />}
+                  </span>
                   <div className="feedback-text">
-                    <strong>{isReviewPhase ? 'Great comeback! You mastered it!' : 'Excellent! Correct answer!'}</strong>
-                    {currentQ.explanation && (
-                      <p className="explanation-text">{currentQ.explanation}</p>
-                    )}
-                  </div>
-                </div>
-              )}
-
-              {feedbackStatus === 'wrong' && (
-                <div className="feedback-message wrong">
-                  <XCircle size={30} className="feedback-icon" />
-                  <div className="feedback-text">
-                    <strong>Not quite!</strong>
-                    {currentQ.correctAnswer && (
+                    <strong className="feedback-title">
+                      {feedbackStatus === 'correct'
+                        ? (isReviewPhase ? 'Got it this time!' : 'Correct!')
+                        : 'Not quite'}
+                    </strong>
+                    {feedbackStatus === 'wrong' && currentQ.correctAnswer && (
                       <p className="correct-answer-text">
-                        Correct answer: <strong>{currentQ.correctAnswer}</strong>
+                        Answer: <strong>{currentQ.correctAnswer}</strong>
+                      </p>
+                    )}
+                    {feedbackStatus === 'wrong' && !currentQ.correctAnswer && currentQ.type === 'scramble' && (
+                      <p className="correct-answer-text">
+                        Answer: <strong>{(currentQ.correctTokens || []).join(' ')}</strong>
                       </p>
                     )}
                     {currentQ.explanation && (
@@ -558,26 +670,27 @@ export default function QuizModal() {
                     )}
                   </div>
                 </div>
+              ) : (
+                <p className="footer-hint">
+                  {isChoice ? 'Press 1–4 to choose, then Enter' : 'Press Enter to check'}
+                </p>
               )}
 
               {!feedbackStatus ? (
                 <button
                   className="check-answer-btn"
                   onClick={() => handleCheckAnswer(false)}
-                  disabled={
-                    (currentQ.type === 'scramble' && scrambleAnswer.length === 0) ||
-                    ((currentQ.type === 'multiple_choice' || currentQ.type === 'audio_listen' || currentQ.type === 'fill_blank') && !selectedOption) ||
-                    (currentQ.type === 'matching' && matchedPairs.length < currentQ.pairs.length)
-                  }
+                  disabled={!canCheck}
                   id="quiz-check-answer-button"
                 >
-                  Check Answer
+                  Check
                 </button>
               ) : (
                 <button
                   className={`continue-big-btn ${feedbackStatus}`}
                   onClick={handleNextQuestion}
                   id="quiz-continue-button"
+                  autoFocus
                 >
                   Continue <ArrowRight size={20} />
                 </button>
