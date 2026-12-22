@@ -1,0 +1,236 @@
+/* Newsletter subscribers page (editors only) */
+.subs-page {
+  flex: 1;
+  width: 100%;
+  min-width: 0;
+  padding: var(--space-10) var(--space-6) var(--space-12);
+}
+
+.subs-container {
+  max-width: 1040px;
+  margin: 0 auto;
+}
+
+.subs-title {
+  font-family: var(--font-heading);
+  font-size: var(--text-3xl, 2rem);
+  margin: 0 0 var(--space-2);
+  color: var(--text-primary);
+}
+
+.subs-subtitle {
+  margin: 0 0 var(--space-6);
+  color: var(--text-secondary);
+}
+
+.subs-stats {
+  display: flex;
+  gap: var(--space-4);
+  margin-bottom: var(--space-5);
+}
+
+.subs-stats > div {
+  flex: 0 1 200px;
+  padding: var(--space-4) var(--space-5);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+}
+
+.subs-stats strong {
+  display: block;
+  font-family: var(--font-heading);
+  font-size: 1.8rem;
+  color: var(--brand-strong);
+}
+
+.subs-stats span {
+  color: var(--text-secondary);
+  font-size: var(--text-sm);
+}
+
+.subs-alert {
+  margin-bottom: var(--space-5);
+  padding: var(--space-4) var(--space-5);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--gold, #f59e0b);
+  background: var(--gold-soft, #fef3c7);
+  color: var(--text-primary);
+  font-size: var(--text-sm);
+}
+
+.subs-alert p {
+  margin: var(--space-2) 0;
+}
+
+.subs-alert pre {
+  margin: 0;
+  padding: var(--space-3);
+  overflow-x: auto;
+  border-radius: var(--radius-md);
+  background: var(--surface);
+  font-size: 0.8rem;
+  white-space: pre;
+}
+
+.subs-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--space-4);
+}
+
+.subs-search {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: 1 1 260px;
+  max-width: 380px;
+  padding: 0 12px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background: var(--surface);
+  color: var(--text-secondary);
+}
+
+.subs-search input {
+  flex: 1;
+  min-width: 0;
+  border: 0;
+  background: transparent;
+  padding: 10px 0;
+  font: inherit;
+  font-size: 16px;
+  color: var(--text-primary);
+  outline: none;
+}
+
+.subs-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.subs-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 9px 14px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--brand-strong);
+  background: var(--brand-strong);
+  color: var(--text-on-accent, #fff);
+  font: inherit;
+  font-weight: 600;
+  font-size: var(--text-sm);
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.subs-btn.is-ghost {
+  background: var(--surface);
+  color: var(--text-primary);
+  border-color: var(--border);
+}
+
+.subs-btn:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+.subs-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-3);
+  padding: var(--space-8) 0;
+  color: var(--text-secondary);
+}
+
+.subs-table-wrap {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+  overflow: hidden;
+}
+
+.subs-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--text-sm);
+}
+
+.subs-table th {
+  text-align: left;
+  padding: 12px 16px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  background: var(--bg);
+  border-bottom: 1px solid var(--border);
+}
+
+.subs-table td {
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--border);
+  color: var(--text-primary);
+  word-break: break-word;
+}
+
+.subs-table tr:last-child td {
+  border-bottom: 0;
+}
+
+.subs-table a {
+  color: var(--brand-strong);
+}
+
+.subs-remove {
+  width: 48px;
+  text-align: right;
+}
+
+/* Phones: each subscriber becomes a small card. */
+@media (max-width: 640px) {
+  .subs-page {
+    padding: var(--space-6) var(--space-4) var(--space-10);
+  }
+
+  .subs-table thead {
+    display: none;
+  }
+
+  .subs-table tr {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    padding: 10px 14px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .subs-table tr:last-child {
+    border-bottom: 0;
+  }
+
+  .subs-table td {
+    border: 0;
+    padding: 2px 0;
+    grid-column: 1;
+  }
+
+  .subs-table td[data-label='Name'] {
+    font-weight: 600;
+  }
+
+  .subs-table td[data-label='From'],
+  .subs-table td[data-label='Date'] {
+    color: var(--text-secondary);
+    font-size: 0.8rem;
+  }
+
+  .subs-remove {
+    grid-column: 2;
+    grid-row: 1 / span 4;
+    align-self: center;
+  }
+}

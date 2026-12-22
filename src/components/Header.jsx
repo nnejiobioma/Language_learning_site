@@ -5,6 +5,7 @@ import Link from 'next/link';
 import { useRouter, usePathname } from 'next/navigation';
 import { useGame } from '../context/GameContext';
 import { useAuth } from '../context/AuthContext';
+import { useCanEditLessons } from '../lib/lessonEditing';
 import { useTheme } from '../context/ThemeContext';
 import Avatar from './Avatar';
 import { LANGUAGES } from '../data/languages';
@@ -62,6 +63,7 @@ export default function Header() {
   // Highlight a tab only on /learn pages (not on /profile)
   const activeTab = tabFromPath(pathname) || (pathname.startsWith('/learn') ? 'learn' : null);
   const { user, profile, isFirebaseConfigured, logout } = useAuth();
+  const canEdit = useCanEditLessons();
   const { themePreference, setThemePreference } = useTheme();
   const [langOpen, setLangOpen] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
@@ -248,6 +250,12 @@ export default function Header() {
                     <User size={16} />
                     <span>Profile & settings</span>
                   </button>
+                  {canEdit && (
+                    <button type="button" className="ah-menu-item" onClick={() => go('/subscribers')} id="header-subscribers-btn">
+                      <Mail size={16} />
+                      <span>Newsletter subscribers</span>
+                    </button>
+                  )}
                   <button type="button" className="ah-menu-item" onClick={() => go('/about')} id="header-about-btn">
                     <Info size={16} />
                     <span>About FliksLingo</span>
