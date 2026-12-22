@@ -1,18 +1,16 @@
 'use client';
 
-// In-app editing for the home page, for the site's editors only. The home
-// page's text lives in src/data/cms/site_settings.json, one block per section.
-// HomeEditProvider checks once whether the visitor is an editor; each section
-// carries a HomeEditButton that opens the editor for its block. A save reads
-// the latest saved file, replaces just that block, and saves the file.
+// In-app editing for the home, About and Contact pages, for the site's editors
+// only. Each page's text lives in one JSON file under src/data/cms/.
+// PageEditProvider checks once whether the visitor is an editor; each section
+// carries a PageEditButton that opens the editor for its part of the file. A
+// save reads the latest saved file, replaces just those fields, and saves it.
 
 import React, { createContext, useContext, useEffect, useState } from 'react';
 import { ArrowDown, ArrowUp, Loader2, Pencil, Plus, Save, Trash2, X } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
-import { readContentFile, saveContentFile, useCanEditLessons } from '../lib/lessonEditing';
+import { readContentFile, rememberSavedPage, saveContentFile, useCanEditLessons } from '../lib/lessonEditing';
 import './lessonEditor.css';
-
-const SETTINGS_PATH = 'src/data/cms/site_settings.json';
 
 const t = (key, label, extra = {}) => ({ key, label, ...extra });
 
@@ -95,9 +93,125 @@ export const HOME_SECTIONS = {
   },
 };
 
-const HomeEditContext = createContext(null);
+// On the home page each section is its own block of site_settings.json.
+Object.entries(HOME_SECTIONS).forEach(([k, v]) => {
+  v.block = k;
+});
 
-export function HomeEditProvider({ settings, children }) {
+const ICON_NAMES = ['Sparkles', 'Globe2', 'Compass', 'GraduationCap', 'Heart', 'Award', 'BookOpen'];
+
+const ABOUT_SECTIONS = {
+  intro: {
+    label: 'Introduction',
+    fields: [
+      t('heroBadge', 'Small label above the title', { optional: true }),
+      t('heroTitle', 'Title'),
+      t('heroHighlight', 'Coloured end of the title', { optional: true }),
+      t('heroSubtitle', 'Text under the title', { area: true }),
+    ],
+  },
+  metrics: {
+    label: 'Numbers',
+    fields: [t('metrics', 'Numbers', { list: [t('value', 'Number'), t('label', 'Label')], item: 'number', max: 6 })],
+  },
+  story: {
+    label: 'Our story',
+    block: 'story',
+    fields: [
+      t('heading', 'Heading'),
+      t('lead', 'First line (larger text)', { area: true }),
+      t('paragraph1', 'Paragraph 1', { area: true, optional: true }),
+      t('paragraph2', 'Paragraph 2', { area: true, optional: true }),
+      t('quoteText', 'Quote'),
+      t('quoteAuthor', 'Who said it'),
+    ],
+  },
+  pillars: {
+    label: 'What makes us different',
+    fields: [
+      t('pillarsHeading', 'Heading'),
+      t('pillarsSubheading', 'Text under the heading', { optional: true }),
+      t('pillars', 'Cards', {
+        list: [t('icon', 'Icon', { select: ICON_NAMES, short: true }), t('title', 'Title'), t('desc', 'Text', { area: true })],
+        item: 'card',
+        max: 8,
+      }),
+    ],
+  },
+  team: {
+    label: 'Team',
+    fields: [
+      t('teamHeading', 'Heading'),
+      t('teamSubheading', 'Text under the heading', { optional: true }),
+      t('teamMembers', 'People', {
+        list: [
+          t('name', 'Name'),
+          t('initials', 'Initials', { short: true }),
+          t('role', 'Role'),
+          t('bio', 'About them', { area: true }),
+          t('email', 'Email (for the “Email …” button)', { email: true, optional: true }),
+        ],
+        item: 'person',
+        max: 8,
+      }),
+    ],
+  },
+  cta: {
+    label: 'Sign-up banner',
+    block: 'cta',
+    fields: [
+      t('heading', 'Heading'),
+      t('subheading', 'Text', { area: true, optional: true }),
+      t('primaryBtnText', 'Main button text'),
+      t('primaryBtnUrl', 'Main button goes to', { url: true }),
+      t('secondaryBtnText', 'Second button text'),
+      t('secondaryBtnUrl', 'Second button goes to', { url: true }),
+    ],
+  },
+};
+
+const CONTACT_SECTIONS = {
+  intro: {
+    label: 'Introduction',
+    fields: [
+      t('heroBadge', 'Small label above the title', { optional: true }),
+      t('heroTitle', 'Title'),
+      t('heroSubtitle', 'Text under the title', { area: true }),
+    ],
+  },
+  recipients: {
+    label: 'Where messages go',
+    fields: [
+      t('recipientEmails', 'Email addresses', {
+        list: [t('email', 'Email address', { email: true }), t('label', 'Who this is (only you see this)')],
+        item: 'address',
+        max: 4,
+        hint: 'When a visitor presses Send, their email app opens a message to all of these addresses. The addresses are never shown on the page.',
+      }),
+    ],
+  },
+  categories: {
+    label: 'Topics in the form',
+    fields: [t('categories', 'Topics', { list: [t('label', 'Topic')], item: 'topic', max: 15, idFrom: 'label' })],
+  },
+  faqs: {
+    label: 'Questions and answers',
+    fields: [t('faqs', 'Questions', { list: [t('question', 'Question'), t('answer', 'Answer', { area: true })], item: 'question', max: 15 })],
+  },
+};
+
+export const PAGES = {
+  home: { path: 'src/data/cms/site_settings.json', name: 'home page', sections: HOME_SECTIONS, live: false },
+  about: { path: 'src/data/cms/about.json', name: 'About page', sections: ABOUT_SECTIONS, live: true },
+  contact: { path: 'src/data/cms/contact.json', name: 'Contact page', sections: CONTACT_SECTIONS, live: true },
+};
+
+const fieldsOf = (spec, data) => (spec.block ? data?.[spec.block] : data) || {};
+
+const PageEditContext = createContext(null);
+
+export function PageEditProvider({ page, data, children }) {
+  const cfg = PAGES[page];
   const canEdit = useCanEditLessons();
   const [section, setSection] = useState(null);
   const [toast, setToast] = useState('');
@@ -109,21 +223,26 @@ export function HomeEditProvider({ settings, children }) {
   }, [toast]);
 
   return (
-    <HomeEditContext.Provider value={{ canEdit, open: setSection }}>
+    <PageEditContext.Provider value={{ canEdit, open: setSection, cfg }}>
       {children}
-      {canEdit && !settings.announcement?.enabled && (
+      {canEdit && page === 'home' && !data.announcement?.enabled && (
         <button type="button" className="lesson-edit-btn home-edit-btn home-edit-announcement" onClick={() => setSection('announcement')}>
           <Pencil size={13} /> Announcement bar (off)
         </button>
       )}
       {section && (
-        <HomeSectionEditor
+        <PageSectionEditor
+          page={page}
           sectionKey={section}
-          initial={settings[section] || {}}
+          initial={fieldsOf(cfg.sections[section], data)}
           onClose={() => setSection(null)}
           onSaved={(label) => {
             setSection(null);
-            setToast(`${label} saved. The home page updates for everyone, you included, in about 2–3 minutes, once the site has rebuilt.`);
+            setToast(
+              cfg.live
+                ? `${label} saved. You see it now; everyone else sees it in about 2–3 minutes, once the site has rebuilt.`
+                : `${label} saved. The ${cfg.name} updates for everyone, you included, in about 2–3 minutes, once the site has rebuilt.`
+            );
           }}
         />
       )}
@@ -133,22 +252,29 @@ export function HomeEditProvider({ settings, children }) {
           <button type="button" onClick={() => setToast('')} aria-label="Dismiss">✕</button>
         </div>
       )}
-    </HomeEditContext.Provider>
+    </PageEditContext.Provider>
   );
 }
 
-export function HomeEditButton({ section, className = '' }) {
-  const ctx = useContext(HomeEditContext);
+export function PageEditButton({ section, className = '' }) {
+  const ctx = useContext(PageEditContext);
   if (!ctx?.canEdit) return null;
+  const label = ctx.cfg.sections[section].label;
   return (
     <button type="button" className={`lesson-edit-btn home-edit-btn ${className}`} onClick={() => ctx.open(section)}>
-      <Pencil size={13} /> Edit {HOME_SECTIONS[section].label.replace(/^Top of the page$/, 'top of page')}
+      <Pencil size={13} /> Edit {label === 'Top of the page' ? 'top of page' : label.charAt(0) === '“' ? label : label.toLowerCase()}
     </button>
   );
 }
 
+const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+function slug(text) {
+  return String(text).toLowerCase().normalize('NFKD').replace(/[^a-z0-9]+/g, '_').replace(/^_|_$/g, '').slice(0, 40) || 'topic';
+}
+
 function blankItem(spec) {
-  return Object.fromEntries(spec.list.map((f) => [f.key, '']));
+  return Object.fromEntries(spec.list.map((f) => [f.key, f.select ? f.select[0] : '']));
 }
 
 function sectionProblems(spec, block) {
@@ -161,7 +287,9 @@ function sectionProblems(spec, block) {
       if (!items.length) problems.push(`Add at least one ${f.item}.`);
       items.forEach((it, i) => {
         f.list.forEach((sub) => {
-          if (!String(it[sub.key] || '').trim()) problems.push(`${f.label}, ${f.item} ${i + 1}: fill in “${sub.label}”.`);
+          const s = String(it[sub.key] || '').trim();
+          if (!s && !sub.optional) problems.push(`${f.label}, ${f.item} ${i + 1}: fill in “${sub.label}”.`);
+          if (s && sub.email && !EMAIL_RE.test(s)) problems.push(`${f.label}, ${f.item} ${i + 1}: “${s}” is not a valid email address.`);
         });
       });
       continue;
@@ -169,13 +297,16 @@ function sectionProblems(spec, block) {
     const s = String(v || '').trim();
     if (!s && !f.optional && !(spec === HOME_SECTIONS.announcement && !block.enabled)) problems.push(`Fill in “${f.label}”.`);
     if (s && f.url && !/^(\/|https?:\/\/|mailto:|#)/.test(s)) problems.push(`“${f.label}” must start with / (a page on this site) or https://.`);
+    if (s && f.email && !EMAIL_RE.test(s)) problems.push(`“${f.label}” is not a valid email address.`);
   }
   return problems;
 }
 
-function HomeSectionEditor({ sectionKey, initial, onClose, onSaved }) {
+function PageSectionEditor({ page, sectionKey, initial, onClose, onSaved }) {
   const { user } = useAuth();
-  const spec = HOME_SECTIONS[sectionKey];
+  const cfg = PAGES[page];
+  const spec = cfg.sections[sectionKey];
+  const hasPreview = page === 'home';
   const [block, setBlock] = useState(() => {
     const b = { ...initial };
     for (const f of spec.fields) {
@@ -229,8 +360,21 @@ function HomeSectionEditor({ sectionKey, initial, onClose, onSaved }) {
           const out = { ...it };
           f.list.forEach((sub) => (out[sub.key] = String(it[sub.key] || '').trim()));
           if (f.numbered) out.n = String(i + 1);
+          f.list.forEach((sub) => {
+            if (sub.optional && !out[sub.key]) delete out[sub.key];
+          });
           return out;
         });
+        if (f.idFrom) {
+          const used = new Set(clean[f.key].map((it) => it.id).filter(Boolean));
+          clean[f.key].forEach((it) => {
+            if (it.id) return;
+            let id = slug(it[f.idFrom]);
+            for (let n = 2; used.has(id); n++) id = `${slug(it[f.idFrom])}_${n}`;
+            used.add(id);
+            it.id = id;
+          });
+        }
       } else if (!f.toggle) clean[f.key] = String(block[f.key] || '').trim();
     }
     const found = sectionProblems(spec, clean);
@@ -240,10 +384,11 @@ function HomeSectionEditor({ sectionKey, initial, onClose, onSaved }) {
     }
     setBusy(true);
     try {
-      const settings = await readContentFile(user, SETTINGS_PATH);
-      // Keep anything in the saved block this form doesn't show.
-      const next = { ...settings, [sectionKey]: { ...(settings[sectionKey] || {}), ...clean } };
-      await saveContentFile(user, SETTINGS_PATH, next, `Edit home page: ${spec.label.replace(/[“”]/g, '')} (in-app editor)`);
+      const file = await readContentFile(user, cfg.path);
+      // Keep anything in the saved file this form doesn't show.
+      const next = spec.block ? { ...file, [spec.block]: { ...(file[spec.block] || {}), ...clean } } : { ...file, ...clean };
+      await saveContentFile(user, cfg.path, next, `Edit ${cfg.name}: ${spec.label.replace(/[“”]/g, '')} (in-app editor)`);
+      if (cfg.live) rememberSavedPage(cfg.path, next);
       onSaved(spec.label);
     } catch (e) {
       setError(`Not saved: ${e.message}`);
@@ -257,7 +402,7 @@ function HomeSectionEditor({ sectionKey, initial, onClose, onSaved }) {
       <div className="fe-dialog he-dialog">
         <header className="fe-head">
           <div>
-            <p className="le-kicker">Edit home page</p>
+            <p className="le-kicker">Edit {cfg.name}</p>
             <h2 id="he-title">{spec.label}</h2>
           </div>
           <button type="button" className="le-icon-btn le-close" onClick={close} aria-label="Close">
@@ -265,7 +410,7 @@ function HomeSectionEditor({ sectionKey, initial, onClose, onSaved }) {
           </button>
         </header>
 
-        <div className="fe-body">
+        <div className={`fe-body ${hasPreview ? '' : 'he-single'}`}>
           <div className="fe-form">
             {spec.fields.map((f) =>
               f.toggle ? (
@@ -276,6 +421,7 @@ function HomeSectionEditor({ sectionKey, initial, onClose, onSaved }) {
               ) : f.list ? (
                 <fieldset key={f.key} className="he-list">
                   <legend className="le-label">{f.label}</legend>
+                  {f.hint && <p className="le-hint">{f.hint}</p>}
                   {block[f.key].map((it, i) => (
                     <div key={i} className="he-item">
                       <div className="he-item-head">
@@ -301,8 +447,12 @@ function HomeSectionEditor({ sectionKey, initial, onClose, onSaved }) {
                         {f.list.map((sub) => (
                           <label key={sub.key} className={`le-field ${sub.short ? 'he-short' : ''}`}>
                             <span className="le-label">{sub.label}</span>
-                            {sub.area ? (
-                              <textarea rows={2} value={it[sub.key] || ''} onChange={(e) => setItem(f.key, i, sub.key, e.target.value)} />
+                            {sub.select ? (
+                              <select value={it[sub.key] || sub.select[0]} onChange={(e) => setItem(f.key, i, sub.key, e.target.value)}>
+                                {sub.select.map((o) => <option key={o} value={o}>{o}</option>)}
+                              </select>
+                            ) : sub.area ? (
+                              <textarea rows={sub.key === 'bio' || sub.key === 'answer' || sub.key === 'desc' ? 3 : 2} value={it[sub.key] || ''} onChange={(e) => setItem(f.key, i, sub.key, e.target.value)} />
                             ) : (
                               <input value={it[sub.key] || ''} onChange={(e) => setItem(f.key, i, sub.key, e.target.value)} />
                             )}
@@ -331,12 +481,14 @@ function HomeSectionEditor({ sectionKey, initial, onClose, onSaved }) {
             )}
           </div>
 
-          <div className="fe-preview" aria-label="Preview">
-            <p className="le-kicker">Preview</p>
-            <div className="lp-root he-preview">
-              <SectionPreview sectionKey={sectionKey} b={block} />
+          {hasPreview && (
+            <div className="fe-preview" aria-label="Preview">
+              <p className="le-kicker">Preview</p>
+              <div className="lp-root he-preview">
+                <SectionPreview sectionKey={sectionKey} b={block} />
+              </div>
             </div>
-          </div>
+          )}
         </div>
 
         {(problems.length > 0 || error) && (

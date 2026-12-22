@@ -5,7 +5,9 @@ import confetti from 'canvas-confetti';
 import PublicHeader from '../../components/PublicHeader';
 import SiteFooter from '../../components/SiteFooter';
 import { LANGUAGES } from '../../data/languages';
-import contactData from '../../data/cms/contact.json';
+import contactJson from '../../data/cms/contact.json';
+import { PageEditProvider, PageEditButton } from '../../components/PageEditor';
+import { useSavedPageData } from '../../lib/lessonEditing';
 import { 
   Mail, 
   Send, 
@@ -21,36 +23,37 @@ import {
 } from 'lucide-react';
 import './contact.css';
 
-const RECIPIENT_EMAILS = contactData.recipientEmails || [
-  { email: 'nnejieb@gmail.com', label: 'Primary Contact' },
-  { email: 'nneji.obioma@gmail.com', label: 'Founder & Academic Lead' }
-];
-
-const CATEGORIES = contactData.categories || [
-  { id: 'tutoring', label: 'One-on-One Tutoring / Private Coaching' },
-  { id: 'general', label: 'General Inquiry' },
-  { id: 'feedback', label: 'Feedback & Feature Suggestions' },
-  { id: 'language_request', label: 'Request a New Language / Dialect' },
-  { id: 'content_correction', label: 'Report Translation or Audio Issue' },
-  { id: 'technical_bug', label: 'Technical Support / Bug Report' },
-  { id: 'partnership', label: 'School / Institutional Partnership' },
-  { id: 'press', label: 'Press & Media' },
-  { id: 'other', label: 'Other Topic' }
-];
-
-const FAQ_ITEMS = contactData.faqs || [
-  {
-    question: 'Who receives my contact request?',
-    answer: 'Your message goes straight to the FliksLingo team. When you press Send, your email app opens with everything filled in, ready to send.'
-  }
-];
-
-// Addresses live only inside the mailto link; they are never shown on the page.
-const MAILTO_RECIPIENTS = RECIPIENT_EMAILS.map((r) => r.email).join(',');
-
 const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
 export default function ContactPage() {
+  const contactData = useSavedPageData('src/data/cms/contact.json', contactJson);
+  const RECIPIENT_EMAILS = contactData.recipientEmails || [
+    { email: 'nnejieb@gmail.com', label: 'Primary Contact' },
+    { email: 'nneji.obioma@gmail.com', label: 'Founder & Academic Lead' }
+  ];
+
+  const CATEGORIES = contactData.categories || [
+    { id: 'tutoring', label: 'One-on-One Tutoring / Private Coaching' },
+    { id: 'general', label: 'General Inquiry' },
+    { id: 'feedback', label: 'Feedback & Feature Suggestions' },
+    { id: 'language_request', label: 'Request a New Language / Dialect' },
+    { id: 'content_correction', label: 'Report Translation or Audio Issue' },
+    { id: 'technical_bug', label: 'Technical Support / Bug Report' },
+    { id: 'partnership', label: 'School / Institutional Partnership' },
+    { id: 'press', label: 'Press & Media' },
+    { id: 'other', label: 'Other Topic' }
+  ];
+
+  const FAQ_ITEMS = contactData.faqs || [
+    {
+      question: 'Who receives my contact request?',
+      answer: 'Your message goes straight to the FliksLingo team. When you press Send, your email app opens with everything filled in, ready to send.'
+    }
+  ];
+
+  // Addresses live only inside the mailto link; they are never shown on the page.
+  const MAILTO_RECIPIENTS = RECIPIENT_EMAILS.map((r) => r.email).join(',');
+
   const [formData, setFormData] = useState({
     name: '',
     email: '',
@@ -156,12 +159,14 @@ export default function ContactPage() {
   };
 
   return (
+    <PageEditProvider page="contact" data={contactData}>
     <div className="pp-root">
       <PublicHeader />
 
       <main className="pp-main">
         <div className="pp-container">
           <section className="pp-intro">
+            <PageEditButton section="intro" />
             <span className="pp-eyebrow">{contactData.heroBadge || 'We are here to help'}</span>
             <h1 className="pp-title">{contactData.heroTitle || 'Get in Touch with FliksLingo'}</h1>
             <p className="pp-lead">
@@ -172,6 +177,10 @@ export default function ContactPage() {
         <div className="contact-main-grid">
           {/* Right Column: Contact Form */}
           <section className="contact-form-wrapper" aria-labelledby="form-heading">
+            <div className="contact-edit-row">
+              <PageEditButton section="recipients" />
+              <PageEditButton section="categories" />
+            </div>
             {status === 'opened' ? (
               <div className="form-success-card">
                 <div className="success-icon-large">
@@ -453,6 +462,7 @@ export default function ContactPage() {
 
         {/* FAQ Section */}
         <section className="contact-faq-section" aria-labelledby="faq-heading">
+          <PageEditButton section="faqs" />
           <h2 id="faq-heading" className="pp-section-title">Frequently asked questions</h2>
           <div className="faq-list">
             {FAQ_ITEMS.map((item, idx) => (
@@ -468,5 +478,6 @@ export default function ContactPage() {
 
       <SiteFooter source="contact_footer" />
     </div>
+    </PageEditProvider>
   );
 }

@@ -5,7 +5,9 @@ import Link from 'next/link';
 import PublicHeader from '../../components/PublicHeader';
 import SiteFooter from '../../components/SiteFooter';
 import { LANGUAGES } from '../../data/languages';
-import aboutData from '../../data/cms/about.json';
+import aboutJson from '../../data/cms/about.json';
+import { PageEditProvider, PageEditButton } from '../../components/PageEditor';
+import { useSavedPageData } from '../../lib/lessonEditing';
 import { Globe2, Sparkles, Award, Heart, BookOpen, GraduationCap, Compass, Mail } from 'lucide-react';
 import './about.css';
 
@@ -19,11 +21,13 @@ const DEFAULT_METRICS = [
 ];
 
 export default function AboutUsPage() {
+  const aboutData = useSavedPageData('src/data/cms/about.json', aboutJson);
   const languages = Object.values(LANGUAGES);
   const story = aboutData.story || {};
   const cta = aboutData.cta || {};
 
   return (
+    <PageEditProvider page="about" data={aboutData}>
     <div className="pp-root">
       <PublicHeader />
 
@@ -31,6 +35,7 @@ export default function AboutUsPage() {
         <div className="pp-container">
           {/* Intro */}
           <section className="pp-intro">
+            <PageEditButton section="intro" />
             <span className="pp-eyebrow">{aboutData.heroBadge || 'Our Mission & Story'}</span>
             <h1 className="pp-title">
               {aboutData.heroTitle || 'Bridging Cultures,'}{' '}
@@ -42,6 +47,8 @@ export default function AboutUsPage() {
             </p>
           </section>
 
+          <div className="pp-edit-anchor">
+          <PageEditButton section="metrics" />
           <dl className="about-stats">
             {(aboutData.metrics || DEFAULT_METRICS).map((m) => (
               <div key={m.label} className="about-stat">
@@ -50,10 +57,12 @@ export default function AboutUsPage() {
               </div>
             ))}
           </dl>
+          </div>
         </div>
 
         {/* Story */}
         <section className="pp-section">
+          <PageEditButton section="story" />
           <div className="pp-container about-story">
             <div>
               <h2 className="pp-section-title">{story.heading || 'Why We Built FliksLingo'}</h2>
@@ -74,6 +83,7 @@ export default function AboutUsPage() {
 
         {/* What makes it different */}
         <section className="pp-section">
+          <PageEditButton section="pillars" />
           <div className="pp-container">
             <div className="pp-section-head">
               <h2 className="pp-section-title">{aboutData.pillarsHeading || 'The FliksLingo Difference'}</h2>
@@ -119,6 +129,7 @@ export default function AboutUsPage() {
 
         {/* Team */}
         <section className="pp-section">
+          <PageEditButton section="team" />
           <div className="pp-container">
             <div className="pp-section-head">
               <h2 className="pp-section-title">{aboutData.teamHeading || 'Leadership & Academic Team'}</h2>
@@ -152,7 +163,8 @@ export default function AboutUsPage() {
 
         {/* Call to action */}
         <section className="pp-container">
-          <div className="about-cta">
+          <div className="about-cta pp-edit-anchor">
+            <PageEditButton section="cta" />
             <div>
               <h2>{cta.heading || 'Ready to Speak a New Language?'}</h2>
               <p>{cta.subheading || 'Start today with bite-sized lessons, native audio, and interactive quizzes.'}</p>
@@ -171,5 +183,6 @@ export default function AboutUsPage() {
 
       <SiteFooter source="about_footer" />
     </div>
+    </PageEditProvider>
   );
 }

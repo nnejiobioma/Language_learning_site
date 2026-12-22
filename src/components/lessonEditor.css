@@ -1085,3 +1085,40 @@
   min-height: 0;
   max-width: none;
 }
+
+.fe-body.he-single {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.he-dialog:has(.he-single) {
+  width: min(760px, 100%);
+}
+
+.pp-intro,
+.pp-section,
+.contact-form-wrapper,
+.contact-faq-section,
+.about-cta-wrap {
+  position: relative;
+}
+
+.pp-edit-anchor {
+  position: relative;
+}
+
+/* Contact: the two buttons sit in a row above the form, not over it. */
+.contact-edit-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-bottom: var(--space-3);
+}
+
+.contact-edit-row:empty {
+  display: none;
+}
+
+.contact-edit-row .home-edit-btn {
+  position: static;
+}

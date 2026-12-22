@@ -4,7 +4,7 @@ import SubscribeButton from '../components/SubscribeButton';
 import LanguagePicker from '../components/LanguagePicker';
 import { LANGUAGES } from '../data/languages';
 import siteSettings from '../data/cms/site_settings.json';
-import { HomeEditProvider, HomeEditButton } from '../components/HomeEditor';
+import { PageEditProvider, PageEditButton } from '../components/PageEditor';
 
 // The parts of the settings the in-app editor shows (nothing private).
 const EDITABLE = Object.fromEntries(
@@ -39,11 +39,11 @@ export default function LandingPage() {
   const announcement = siteSettings.announcement || {};
 
   return (
-    <HomeEditProvider settings={EDITABLE}>
+    <PageEditProvider page="home" data={EDITABLE}>
     <div className="lp-root">
       {announcement.enabled && announcement.text && (
         <div className="lp-announcement">
-          <HomeEditButton section="announcement" className="home-edit-inline" />
+          <PageEditButton section="announcement" className="home-edit-inline" />
           <span>{announcement.text} </span>
           {announcement.linkUrl && (
             <Link href={announcement.linkUrl} className="lp-announcement-link">
@@ -80,7 +80,7 @@ export default function LandingPage() {
 
       <main>
         <section className="lp-hero">
-          <HomeEditButton section="hero" />
+          <PageEditButton section="hero" />
           <div className="lp-container lp-hero-grid">
             <div className="lp-hero-copy">
               <span className="lp-pill">{hero.pill || '🌍 12 languages · free to start'}</span>
@@ -125,7 +125,7 @@ export default function LandingPage() {
         </section>
 
         <section id="languages" className="lp-section lp-section-tint">
-          <HomeEditButton section="languagesSection" />
+          <PageEditButton section="languagesSection" />
           <div className="lp-container">
             <h2 className="lp-h2">{siteSettings.languagesSection?.heading || 'Choose your language'}</h2>
             <p className="lp-sub">{siteSettings.languagesSection?.subheading || 'From global favourites to African languages you will not find everywhere.'}</p>
@@ -138,7 +138,7 @@ export default function LandingPage() {
         </section>
 
         <section id="features" className="lp-section">
-          <HomeEditButton section="featuresSection" />
+          <PageEditButton section="featuresSection" />
           <div className="lp-container">
             <h2 className="lp-h2">{siteSettings.featuresSection?.heading || 'Everything you need to stay motivated'}</h2>
             <p className="lp-sub">{siteSettings.featuresSection?.subheading || 'Built to make practice feel like play.'}</p>
@@ -155,7 +155,7 @@ export default function LandingPage() {
         </section>
 
         <section id="how" className="lp-section lp-section-tint">
-          <HomeEditButton section="howItWorksSection" />
+          <PageEditButton section="howItWorksSection" />
           <div className="lp-container">
             <h2 className="lp-h2">{siteSettings.howItWorksSection?.heading || 'How it works'}</h2>
             <div className="lp-steps">
@@ -173,7 +173,7 @@ export default function LandingPage() {
         <section className="lp-section">
           <div className="lp-container">
             <div className="lp-final-cta">
-              <HomeEditButton section="ctaBanner" />
+              <PageEditButton section="ctaBanner" />
               <h2>{siteSettings.ctaBanner?.heading || 'Ready to speak a new language?'}</h2>
               <p>{siteSettings.ctaBanner?.subheading || 'Create your free account in seconds and start your first lesson today.'}</p>
               <Link href={siteSettings.ctaBanner?.buttonUrl || '/signup'} className="lp-btn lp-btn-light" id="landing-final-start">
@@ -185,7 +185,7 @@ export default function LandingPage() {
         <section className="lp-section lp-section-subscribe">
           <div className="lp-container">
             <div className="lp-subscribe-banner">
-              <HomeEditButton section="newsletterBanner" />
+              <PageEditButton section="newsletterBanner" />
               <div className="lp-subscribe-copy">
                 <span className="lp-sub-tag">{siteSettings.newsletterBanner?.tag || 'Free Weekly Newsletter'}</span>
                 <h3 className="lp-sub-title">{siteSettings.newsletterBanner?.heading || 'Learn faster with our weekly vocabulary drops'}</h3>
@@ -204,7 +204,7 @@ export default function LandingPage() {
       </main>
 
       <footer className="lp-footer">
-        <HomeEditButton section="footer" />
+        <PageEditButton section="footer" />
         <div className="lp-container lp-footer-inner">
           <span>© {new Date().getFullYear()} {siteSettings.footer?.copyrightText || 'FliksLingo. Master world languages.'}</span>
           <div className="lp-footer-links">
@@ -225,6 +225,6 @@ export default function LandingPage() {
         </div>
       </footer>
     </div>
-    </HomeEditProvider>
+    </PageEditProvider>
   );
 }

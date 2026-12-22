@@ -389,3 +389,40 @@ export function useSavedCulture(enabled, language, vault) {
     slangs: saved.slangs?.length ? saved.slangs : vault.slangs,
   };
 }
+
+// ---- About and Contact pages: just-saved page text ----
+
+const PAGES_KEY = 'fl_page_edits';
+const pageListeners = new Set();
+
+function readPageOverrides() {
+  try {
+    const all = JSON.parse(localStorage.getItem(PAGES_KEY) || '{}');
+    const now = Date.now();
+    return Object.fromEntries(Object.entries(all).filter(([, o]) => now - o.savedAt < OVERRIDE_TTL_MS));
+  } catch {
+    return {};
+  }
+}
+
+export function rememberSavedPage(path, data) {
+  const next = { ...readPageOverrides(), [path]: { data, savedAt: Date.now() } };
+  try {
+    localStorage.setItem(PAGES_KEY, JSON.stringify(next));
+  } catch {
+    // Storage full: the change still shows once the site has rebuilt.
+  }
+  pageListeners.forEach((fn) => fn(next));
+}
+
+// The page text to show: the editor's just-saved version, if any. Only an
+// editor's browser ever holds one.
+export function useSavedPageData(path, data) {
+  const [overrides, setOverrides] = useState({});
+  useEffect(() => {
+    setOverrides(readPageOverrides());
+    pageListeners.add(setOverrides);
+    return () => pageListeners.delete(setOverrides);
+  }, []);
+  return overrides[path]?.data || data;
+}
