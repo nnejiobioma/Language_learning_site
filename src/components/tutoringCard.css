@@ -1,9 +1,79 @@
 /* Styles for TutoringCard.jsx.
    Colours, spacing and type come from styles/tokens.css. */
 
-/* Tutoring offer (sidebar card; replaces the old floating banner) */
+/* The angle of the colour border, animated so the colours travel round the card */
+@property --tc-angle {
+  syntax: '<angle>';
+  initial-value: 0deg;
+  inherits: false;
+}
+
+.sidebar-widget.tutoring-card {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  border: 2px solid transparent;
+  background:
+    linear-gradient(135deg, color-mix(in srgb, var(--brand) 9%, var(--surface)), var(--surface) 60%) padding-box,
+    conic-gradient(from var(--tc-angle), var(--brand), #facc15, #f472b6, #38bdf8, var(--brand)) border-box;
+  animation:
+    tcSpin 6s linear infinite,
+    tcGlow 7s ease-in-out infinite;
+}
+
+.sidebar-widget.tutoring-card:hover {
+  animation-play-state: running, paused;
+  box-shadow:
+    0 0 0 4px color-mix(in srgb, var(--brand) 22%, transparent),
+    0 14px 34px -10px color-mix(in srgb, var(--brand) 65%, transparent);
+}
+
+/* A band of light that sweeps across the card with each glow */
+.tutoring-card-shine {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background: linear-gradient(105deg, transparent 30%, rgba(255, 255, 255, 0.55) 48%, transparent 66%);
+  transform: translateX(-130%);
+  animation: tcShine 7s ease-in-out infinite;
+}
+
+.tutoring-card-tag {
+  position: absolute;
+  top: 0.85rem;
+  right: 0.85rem;
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #f97316, #facc15);
+  color: #fff;
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  box-shadow: 0 4px 10px -3px rgba(249, 115, 22, 0.6);
+  animation: tcTag 7s ease-in-out infinite;
+}
+
+.tutoring-card .widget-header {
+  padding-right: 5.5rem;
+}
+
+.tutoring-card-icon-wrap {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  flex-shrink: 0;
+  border-radius: 12px;
+  background: var(--brand);
+  box-shadow: 0 6px 14px -4px color-mix(in srgb, var(--brand) 70%, transparent);
+  animation: tcWiggle 7s ease-in-out infinite;
+}
+
 .tutoring-card-icon {
-  color: var(--brand);
+  color: #fff;
 }
 
 .tutoring-card-desc {
@@ -14,15 +84,95 @@
 }
 
 .tutoring-card-link {
-  display: inline-flex;
+  position: relative;
+  overflow: hidden;
+  display: flex;
   align-items: center;
+  justify-content: center;
   gap: 0.4rem;
-  font-size: 0.85rem;
-  font-weight: 700;
-  color: var(--brand);
+  width: 100%;
+  padding: 0.7rem 1rem;
+  border-radius: 12px;
+  background: var(--brand);
+  color: #fff;
+  font-size: 0.9rem;
+  font-weight: 800;
   text-decoration: none;
+  box-shadow: 0 4px 0 var(--brand-strong, #15803d);
+  transition: transform 0.15s ease, box-shadow 0.15s ease, filter 0.15s ease;
+}
+
+.tutoring-card-link svg {
+  transition: transform 0.2s ease;
 }
 
 .tutoring-card-link:hover {
-  text-decoration: underline;
+  filter: brightness(1.06);
+  transform: translateY(-1px);
+}
+
+.tutoring-card-link:hover svg {
+  transform: translateX(4px);
+}
+
+.tutoring-card-link:active {
+  transform: translateY(3px);
+  box-shadow: 0 1px 0 var(--brand-strong, #15803d);
+}
+
+@keyframes tcSpin {
+  to { --tc-angle: 360deg; }
+}
+
+/* Quiet most of the time, then a bright glow and a small lift about every 7 seconds */
+@keyframes tcGlow {
+  0%, 70%, 100% {
+    transform: none;
+    box-shadow: var(--shadow-sm);
+  }
+  78% {
+    transform: translateY(-3px) scale(1.015);
+    box-shadow:
+      0 0 0 6px color-mix(in srgb, var(--brand) 25%, transparent),
+      0 0 34px 6px color-mix(in srgb, #facc15 45%, transparent);
+  }
+  88% {
+    transform: none;
+    box-shadow:
+      0 0 0 2px color-mix(in srgb, var(--brand) 12%, transparent),
+      0 0 18px 2px color-mix(in srgb, #facc15 20%, transparent);
+  }
+}
+
+@keyframes tcShine {
+  0%, 70% { transform: translateX(-130%); }
+  86%, 100% { transform: translateX(130%); }
+}
+
+@keyframes tcWiggle {
+  0%, 70%, 90%, 100% { transform: none; }
+  74% { transform: rotate(-12deg) scale(1.1); }
+  78% { transform: rotate(10deg) scale(1.15); }
+  82% { transform: rotate(-6deg) scale(1.08); }
+  86% { transform: rotate(3deg); }
+}
+
+@keyframes tcTag {
+  0%, 72%, 86%, 100% { transform: none; }
+  78% { transform: scale(1.15); }
+}
+
+/* Visitors who ask for less motion get the colour border and glow, standing still */
+@media (prefers-reduced-motion: reduce) {
+  .sidebar-widget.tutoring-card,
+  .tutoring-card-shine,
+  .tutoring-card-tag,
+  .tutoring-card-icon-wrap {
+    animation: none;
+  }
+  .sidebar-widget.tutoring-card {
+    box-shadow:
+      0 0 0 3px color-mix(in srgb, var(--brand) 18%, transparent),
+      0 10px 26px -10px color-mix(in srgb, var(--brand) 55%, transparent);
+  }
 }
