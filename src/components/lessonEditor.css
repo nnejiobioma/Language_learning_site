@@ -907,3 +907,36 @@
     grid-template-columns: minmax(0, 1fr);
   }
 }
+
+/* Culture editor (CultureEditor.jsx) and its buttons on the Culture tab */
+.fe-card.ce-left {
+  align-items: flex-start;
+  text-align: left;
+}
+
+.ce-title {
+  font-family: var(--font-heading);
+  font-size: 1.1rem;
+  color: var(--text-primary);
+}
+
+.ce-text {
+  font-size: 0.92rem;
+  line-height: 1.5;
+  color: var(--text-secondary);
+  white-space: pre-wrap;
+}
+
+.culture-edit-btn {
+  margin-top: auto;
+  align-self: flex-start;
+}
+
+.culture-add-btn {
+  grid-column: 1 / -1;
+  justify-self: start;
+}
+
+.proverb-spotlight-box .culture-edit-btn {
+  margin-top: 0.75rem;
+}

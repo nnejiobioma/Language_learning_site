@@ -341,3 +341,51 @@ export function useSavedCards(enabled, language, cards) {
   const known = new Map(cards.map((c) => [c.id, c]));
   return saved.filter((c) => c && (c.front || c.back)).map((c) => ({ ...(known.get(c.id) || {}), ...c }));
 }
+
+// ---- Culture tab: just-saved proverb, tips and slang (same idea as flashcards) ----
+
+const CULTURE_KEY = 'fl_culture_edits';
+const cultureListeners = new Set();
+
+function readCultureOverrides() {
+  try {
+    const all = JSON.parse(localStorage.getItem(CULTURE_KEY) || '{}');
+    const now = Date.now();
+    return Object.fromEntries(Object.entries(all).filter(([, o]) => now - o.savedAt < OVERRIDE_TTL_MS));
+  } catch {
+    return {};
+  }
+}
+
+export function rememberSavedCulture(language, vault) {
+  const next = { ...readCultureOverrides(), [language]: { vault, savedAt: Date.now() } };
+  try {
+    localStorage.setItem(CULTURE_KEY, JSON.stringify(next));
+  } catch {
+    // Storage full: the change still shows once the site has rebuilt.
+  }
+  cultureListeners.forEach((fn) => fn(next));
+}
+
+// The culture data to show: the just-saved version for this language, merged
+// the same way the site merges the course file over its built-in data.
+export function useSavedCulture(enabled, language, vault) {
+  const [overrides, setOverrides] = useState({});
+  useEffect(() => {
+    if (!enabled) {
+      setOverrides({});
+      return undefined;
+    }
+    setOverrides(readCultureOverrides());
+    cultureListeners.add(setOverrides);
+    return () => cultureListeners.delete(setOverrides);
+  }, [enabled]);
+  const saved = overrides[language]?.vault;
+  if (!saved) return vault;
+  return {
+    ...vault,
+    proverbOfDay: saved.proverbOfDay?.proverb ? { ...vault.proverbOfDay, ...saved.proverbOfDay } : vault.proverbOfDay,
+    cultureTips: saved.cultureTips?.length ? saved.cultureTips : vault.cultureTips,
+    slangs: saved.slangs?.length ? saved.slangs : vault.slangs,
+  };
+}

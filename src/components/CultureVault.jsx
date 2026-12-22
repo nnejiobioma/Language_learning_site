@@ -20,8 +20,12 @@ import {
   Coffee,
   Building,
   Check,
-  FolderOpen
+  FolderOpen,
+  Pencil,
+  Plus
 } from 'lucide-react';
+import { useCanEditLessons, useSavedCulture } from '../lib/lessonEditing';
+import CultureEditor from './CultureEditor';
 import './cultureVault.css';
 
 // Helper icon selector based on subsection name
@@ -60,7 +64,21 @@ function getSubSectionIcon(categoryName) {
 export default function CultureVault() {
   const { currentLanguage } = useGame();
   const langData = LANGUAGES[currentLanguage] || LANGUAGES.pidgin;
-  const vault = langData.cultureVault;
+
+  // Editors (the site's admin accounts) can edit the proverb, tips and slang.
+  const canEdit = useCanEditLessons();
+  const vault = useSavedCulture(canEdit, currentLanguage, langData.cultureVault);
+  const [editor, setEditor] = useState(null);
+  const [editorToast, setEditorToast] = useState('');
+  useEffect(() => {
+    if (!editorToast) return undefined;
+    const t = setTimeout(() => setEditorToast(''), 9000);
+    return () => clearTimeout(t);
+  }, [editorToast]);
+  const openEditor = (kind, mode, extra = {}) =>
+    setEditor({ kind, mode, language: currentLanguage, languageName: langData.name, ...extra });
+  const tipGroups = [...new Set((vault.cultureTips || []).map((t) => t.category).filter(Boolean))];
+  const slangGroups = [...new Set((vault.slangs || []).map((t) => t.category).filter(Boolean))];
 
   const [searchQuery, setSearchQuery] = useState('');
 
@@ -77,7 +95,7 @@ export default function CultureVault() {
 
   // Filter slangs by search query
   const filteredSlangs = useMemo(() => {
-    return (vault.slangs || []).filter(s => 
+    return (vault.slangs || []).map((s, i) => ({ ...s, slangIndex: i })).filter(s => 
       s.term.toLowerCase().includes(searchQuery.toLowerCase()) ||
       s.meaning.toLowerCase().includes(searchQuery.toLowerCase()) ||
       s.example.toLowerCase().includes(searchQuery.toLowerCase()) ||
@@ -91,7 +109,7 @@ export default function CultureVault() {
     filteredSlangs.forEach((slang, idx) => {
       const cat = slang.category || 'General Street Slang & Phrases';
       if (!groups[cat]) groups[cat] = [];
-      groups[cat].push({ ...slang, originalIndex: idx });
+      groups[cat].push({ ...slang, originalIndex: slang.slangIndex });
     });
     return groups;
   }, [filteredSlangs]);
@@ -188,6 +206,15 @@ export default function CultureVault() {
             <Volume2 size={18} />
             <span>Hear Native Tone</span>
           </button>
+          {canEdit && (
+            <button
+              type="button"
+              className="lesson-edit-btn culture-edit-btn"
+              onClick={() => openEditor('proverb', 'edit', { item: vault.proverbOfDay })}
+            >
+              <Pencil size={13} /> Edit proverb
+            </button>
+          )}
         </div>
       </div>
 
@@ -263,8 +290,26 @@ export default function CultureVault() {
                         </div>
                         <h5 className="tip-title">{tip.title}</h5>
                         <p className="tip-desc">{tip.description}</p>
+                        {canEdit && (
+                          <button
+                            type="button"
+                            className="lesson-edit-btn culture-edit-btn"
+                            onClick={() => openEditor('tip', 'edit', { item: vault.cultureTips[tip.originalIndex], index: tip.originalIndex, groups: tipGroups })}
+                          >
+                            <Pencil size={13} /> Edit
+                          </button>
+                        )}
                       </div>
                     ))}
+                    {canEdit && (
+                      <button
+                        type="button"
+                        className="lesson-edit-btn culture-add-btn"
+                        onClick={() => openEditor('tip', 'new', { groups: tipGroups, defaultCategory: tips[0]?.category || '' })}
+                      >
+                        <Plus size={13} /> Add tip to this group
+                      </button>
+                    )}
                   </div>
                 )}
               </div>
@@ -378,8 +423,26 @@ export default function CultureVault() {
                             <span className="bubble-label">Usage:</span>
                             <p className="bubble-example">{slang.example}</p>
                           </div>
+                          {canEdit && (
+                            <button
+                              type="button"
+                              className="lesson-edit-btn culture-edit-btn"
+                              onClick={() => openEditor('slang', 'edit', { item: vault.slangs[slang.originalIndex], index: slang.originalIndex, groups: slangGroups })}
+                            >
+                              <Pencil size={13} /> Edit
+                            </button>
+                          )}
                         </div>
                       ))}
+                      {canEdit && (
+                        <button
+                          type="button"
+                          className="lesson-edit-btn culture-add-btn"
+                          onClick={() => openEditor('slang', 'new', { groups: slangGroups, defaultCategory: slangs[0]?.category || '' })}
+                        >
+                          <Plus size={13} /> Add expression to this group
+                        </button>
+                      )}
                     </div>
                   )}
                 </div>
@@ -388,6 +451,23 @@ export default function CultureVault() {
           )}
         </div>
       </section>
+
+      {editor && (
+        <CultureEditor
+          target={editor}
+          onClose={() => setEditor(null)}
+          onSaved={(message) => {
+            setEditor(null);
+            setEditorToast(`${message} Everyone else sees it in about 2–3 minutes, once the site has rebuilt.`);
+          }}
+        />
+      )}
+      {editorToast && (
+        <div className="editor-toast" role="status">
+          <span>{editorToast}</span>
+          <button type="button" onClick={() => setEditorToast('')} aria-label="Dismiss">✕</button>
+        </div>
+      )}
     </div>
   );
 }
