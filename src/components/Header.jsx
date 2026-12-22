@@ -29,6 +29,7 @@ import {
   Sun,
   Moon,
   Laptop,
+  HelpCircle
 } from 'lucide-react';
 import './appHeader.css';
 
@@ -254,6 +255,12 @@ export default function Header() {
                     <button type="button" className="ah-menu-item" onClick={() => go('/subscribers')} id="header-subscribers-btn">
                       <Mail size={16} />
                       <span>Newsletter subscribers</span>
+                    </button>
+                  )}
+                  {canEdit && (
+                    <button type="button" className="ah-menu-item" onClick={() => go('/editor-help')} id="header-editor-help-btn">
+                      <HelpCircle size={16} />
+                      <span>How to edit the site</span>
                     </button>
                   )}
                   <button type="button" className="ah-menu-item" onClick={() => go('/about')} id="header-about-btn">

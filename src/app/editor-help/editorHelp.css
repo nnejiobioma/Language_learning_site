@@ -1,0 +1,44 @@
+/* In-app editing guide (editors only); layout comes from subscribers.css */
+.eh section {
+  margin-bottom: var(--space-8);
+}
+
+.eh h2 {
+  font-family: var(--font-heading);
+  font-size: 1.3rem;
+  margin: 0 0 var(--space-3);
+  color: var(--text-primary);
+}
+
+.eh ul {
+  margin: 0;
+  padding-left: 1.3em;
+  color: var(--text-primary);
+  line-height: 1.65;
+}
+
+.eh li {
+  margin-bottom: 6px;
+}
+
+.eh ul ul {
+  margin-top: 6px;
+}
+
+.eh code,
+.eh kbd {
+  padding: 1px 6px;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  font-size: 0.88em;
+}
+
+.eh-table td:first-child {
+  font-weight: 600;
+  width: 28%;
+}
+
+.eh-table td:last-child {
+  color: var(--text-secondary);
+}
