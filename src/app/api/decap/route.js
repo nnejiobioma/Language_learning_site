@@ -1,6 +1,7 @@
 import { NextResponse } from 'next/server';
 import fs from 'fs';
 import path from 'path';
+import { getAdmin, isSameOrigin } from '../../../lib/adminAuth';
 
 // Statically bundled CMS data so serverless environments (/var/task) always have every file available
 import siteSettingsJson from '../../../data/cms/site_settings.json';
@@ -75,10 +76,47 @@ function normalizeRelPath(relPath = '') {
   return String(relPath).replace(/^[/\\]+/, '').split(path.sep).join('/');
 }
 
+// The editor may only touch content: the CMS JSON files, the subscriber list
+// and uploaded images. Never site code, settings or anything outside these.
+const CONTENT_FILE = /^src\/data\/cms\/(?:[a-z0-9_-]+\/)*[a-z0-9_-]+\.json$/i;
+const SUBSCRIBERS_FILE = 'src/data/subscribers.json';
+const UPLOAD_FILE = /^public\/images\/uploads\/[a-z0-9._ -]+\.(?:jpe?g|png|gif|webp|avif)$/i;
+
+const hasDotSegments = (p) => p.split('/').some((seg) => seg === '..' || seg === '.');
+
+function contentPath(relPath) {
+  const p = normalizeRelPath(relPath);
+  if (hasDotSegments(p) || !(CONTENT_FILE.test(p) || p === SUBSCRIBERS_FILE)) {
+    throw new Error(`The editor can't open or save "${p}".`);
+  }
+  return p;
+}
+
+function uploadPath(relPath) {
+  const p = normalizeRelPath(relPath);
+  if (hasDotSegments(p) || !UPLOAD_FILE.test(p)) {
+    throw new Error(`Images can only be uploaded to public/images/uploads (jpg, png, gif, webp or avif): "${p}".`);
+  }
+  return p;
+}
+
+function folderPath(folder) {
+  const p = normalizeRelPath(folder).replace(/\/+$/, '');
+  if (hasDotSegments(p) || !/^src\/data\/cms(?:\/[a-z0-9_-]+)*$/i.test(p)) {
+    throw new Error(`The editor can't list "${p}".`);
+  }
+  return p;
+}
+
+const notSignedIn = () => NextResponse.json(
+  { error: 'Your editor session has ended. Reload /admin and sign in again.' },
+  { status: 401 }
+);
+
 function resolveSafePath(relPath = '') {
   const clean = normalizeRelPath(relPath);
   const resolved = path.resolve(/*turbopackIgnore: true*/ ROOT_DIR, clean);
-  if (!resolved.startsWith(ROOT_DIR)) {
+  if (resolved !== ROOT_DIR && !resolved.startsWith(ROOT_DIR + path.sep)) {
     throw new Error('Path traversal outside workspace is not allowed.');
   }
   return resolved;
@@ -172,7 +210,8 @@ async function commitFileToGitHub(relPath, contentBase64, commitMessage) {
   return true;
 }
 
-export async function GET() {
+export async function GET(req) {
+  if (!(await getAdmin(req))) return notSignedIn();
   return NextResponse.json({
     repo: 'Language_learning_site',
     publish_modes: ['simple'],
@@ -181,6 +220,10 @@ export async function GET() {
 }
 
 export async function POST(req) {
+  if (!isSameOrigin(req)) {
+    return NextResponse.json({ error: 'Cross-site request refused.' }, { status: 403 });
+  }
+  if (!(await getAdmin(req))) return notSignedIn();
   try {
     const body = await req.json();
     const { action, params = {} } = body;
@@ -196,7 +239,7 @@ export async function POST(req) {
 
       case 'entriesByFolder': {
         const { folder, extension } = params;
-        const cleanFolder = normalizeRelPath(folder).replace(/\/+$/, '');
+        const cleanFolder = folderPath(folder);
         const extSuffix = extension ? `.${extension.toLowerCase()}` : '.json';
 
         // Collect all candidate paths from both bundled files and local disk
@@ -245,7 +288,7 @@ export async function POST(req) {
         const nowIso = new Date().toISOString();
         const entries = await Promise.all(
           files.map(async (f) => {
-            const relPath = normalizeRelPath(f.path);
+            const relPath = contentPath(f.path);
             const data = await readEntryContent(relPath);
             if (data === null) return null;
             return {
@@ -265,7 +308,7 @@ export async function POST(req) {
 
       case 'getEntry': {
         const { path: filePath } = params;
-        const relPath = normalizeRelPath(filePath);
+        const relPath = contentPath(filePath);
         const data = await readEntryContent(relPath);
         if (data === null) {
           return NextResponse.json({ error: `Entry not found: ${relPath}` }, { status: 404 });
@@ -289,9 +332,13 @@ export async function POST(req) {
         let wroteLocally = false;
         let wroteGitHub = false;
 
+        // Check every path first so a bad one can't leave a half-saved entry.
+        filesToWrite.forEach((df) => df?.path && contentPath(df.path));
+        assets.forEach((a) => a?.path && uploadPath(a.path));
+
         for (const df of filesToWrite) {
           if (!df || !df.path) continue;
-          const cleanPath = normalizeRelPath(df.path);
+          const cleanPath = contentPath(df.path);
 
           // Update in-memory bundle cache for current lambda instance
           try {
@@ -317,7 +364,7 @@ export async function POST(req) {
 
         for (const asset of assets) {
           if (!asset || !asset.path) continue;
-          const cleanAssetPath = normalizeRelPath(asset.path);
+          const cleanAssetPath = uploadPath(asset.path);
           const buf = Buffer.from(asset.content, asset.encoding || 'base64');
 
           if (!IS_SERVERLESS) {
@@ -361,8 +408,7 @@ export async function POST(req) {
 
         if (!IS_SERVERLESS) {
           try {
-            const { mediaFolder = 'public/images/uploads' } = params;
-            const dirsToScan = [resolveSafePath(mediaFolder), resolveSafePath('public/images')];
+            const dirsToScan = [resolveSafePath('public/images/uploads'), resolveSafePath('public/images')];
             for (const scanDir of dirsToScan) {
               if (!fs.existsSync(/*turbopackIgnore: true*/ scanDir)) continue;
               const items = fs.readdirSync(/*turbopackIgnore: true*/ scanDir, { withFileTypes: true });
@@ -409,8 +455,8 @@ export async function POST(req) {
         if (!asset || !asset.path) {
           return NextResponse.json({ error: 'Invalid media asset' }, { status: 400 });
         }
+        const relPath = uploadPath(asset.path);
         const buf = Buffer.from(asset.content, asset.encoding || 'base64');
-        const relPath = normalizeRelPath(asset.path);
 
         if (!IS_SERVERLESS) {
           try {
@@ -443,7 +489,7 @@ export async function POST(req) {
         if (!IS_SERVERLESS) {
           for (const p of paths) {
             try {
-              const absFile = resolveSafePath(p);
+              const absFile = resolveSafePath(uploadPath(p));
               if (fs.existsSync(/*turbopackIgnore: true*/ absFile)) {
                 fs.unlinkSync(/*turbopackIgnore: true*/ absFile);
               }

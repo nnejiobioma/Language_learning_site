@@ -2,6 +2,7 @@ import { NextResponse } from 'next/server';
 import fs from 'fs';
 import path from 'path';
 import { db, isFirebaseConfigured, doc, setDoc, getDoc, collection, getDocs } from '../../../lib/firebase';
+import { getAdmin } from '../../../lib/adminAuth';
 
 const SUBSCRIBERS_FILE = path.join(process.cwd(), 'src', 'data', 'subscribers.json');
 
@@ -34,7 +35,11 @@ function saveSubscribers(list) {
 // Basic email validation regex
 const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
-export async function GET() {
+// The subscriber list (names and emails) is for signed-in editors only.
+export async function GET(request) {
+  if (!(await getAdmin(request))) {
+    return NextResponse.json({ status: 'online', service: 'FliksLingo Newsletter & Updates Service' }, { status: 200 });
+  }
   let subscribers = getSubscribers();
 
   // If Firestore is available, fetch live list
